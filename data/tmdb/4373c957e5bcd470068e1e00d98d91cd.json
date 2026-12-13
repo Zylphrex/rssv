@@ -1,0 +1,277 @@
+{
+  "canonical_series_id": 572,
+  "title": "鳳凰四重奏",
+  "english_title": "Maiden's Vow",
+  "normalized_key": "鳳凰四重奏",
+  "md5": "4373c957e5bcd470068e1e00d98d91cd",
+  "matched": true,
+  "query": "鳳凰四重奏",
+  "query_source": "title",
+  "tmdb_id": 4210,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bAWowBCUpismdMZgTap41staBST.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 4210,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "鳳凰四重奏",
+        "overview": "本劇向人們講述了四個不同時代的女子的愛情及婚姻，反映出愛情、婚姻關係隨著時代的變化而變遷的過程。\n\n清朝末年，千金小姐魏瑜鳳（佘詩曼 飾）知書識禮，與家中廚師餘賜（馬德鍾 飾）自小青梅竹馬一起長大，兩人暗生情愫。可惜後來魏家衰落，瑜鳳被迫嫁給了太史家的二世祖汪毓麟。毓麟揮霍無度，很快將家業敗光。這時餘賜已經拜了禦廚為師，學習廚藝，他想帶著瑜鳳離開重新開始。瑜鳳不忍看見汪家就此衰落，於是將餘賜送給自己的玉筷子賣了，開辦了一家小食肆——鳳凰樓。後來瑜鳳和餘賜雙雙在事故中身亡。鳳凰樓見證了兩人未結果的愛情。\n\n五四時期，瑜鳳的女兒子君（佘詩曼 飾）喜歡上了已經有了未婚妻的青年教師李吉祥（馬德鍾 飾）。子君不想像母親那樣只留一段未結果的愛情就過世，於是一直在向吉祥表白自己的心跡。吉祥終於被打動了，兩人一起私奔到了天津。可惜，隨後兩人分手了，吉祥投身革命，而子君則回家打理鳳凰樓。最後，兩人發現仍深愛對方，可惜吉祥不得不再次離開革命，留下了子君母女。\n\n……",
+        "popularity": 7.0893,
+        "poster_path": "/4eZCzv6MdSaiFqOtvZrAXU7rNao.jpg",
+        "first_air_date": "2006-08-28",
+        "softcore": false,
+        "name": "鳳凰四重奏",
+        "vote_average": 6.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bAWowBCUpismdMZgTap41staBST.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "5e129c94d64ac2001464ada0",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2006-08-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/maidensvow0001_115894/Maidens'-Vow/",
+    "id": 4210,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2006-10-06",
+    "last_episode_to_air": {
+      "id": 2040178,
+      "name": "居中調停和氣收場（現代）",
+      "overview": "(大絡局) 得吉告之真相，嘉終於明白安與欣的婚姻只是誤會一場，在雪居中調停下，終和解收場。因鳳凰玉筷成廚神大賽獎品，為取回此物，吉代表鳳凰樓出賽。出賽前夕吉與嘉、安三人糾纏不清的關係曝光，令情勢變得不樂觀。比賽當天安失蹤，吉在壓力下表現失準首戰失利，幸最後安在及時趕上送來珍貴食材，一舉扭轉敗局。在事業感情兩得意下，貞終與鵬結為一對。嘉在便利店重遇昌，得知其離婚後的苦況。貞婚禮上安排讓嘉接下花球，卻人算不如天算。安在情人節求婚，更安排無人婚禮，苦心靜候嘉。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2006-10-06",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 4210,
+      "still_path": null
+    },
+    "name": "鳳凰四重奏",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "鳳凰四重奏",
+    "overview": "本劇向人們講述了四個不同時代的女子的愛情及婚姻，反映出愛情、婚姻關係隨著時代的變化而變遷的過程。\n\n清朝末年，千金小姐魏瑜鳳（佘詩曼 飾）知書識禮，與家中廚師餘賜（馬德鍾 飾）自小青梅竹馬一起長大，兩人暗生情愫。可惜後來魏家衰落，瑜鳳被迫嫁給了太史家的二世祖汪毓麟。毓麟揮霍無度，很快將家業敗光。這時餘賜已經拜了禦廚為師，學習廚藝，他想帶著瑜鳳離開重新開始。瑜鳳不忍看見汪家就此衰落，於是將餘賜送給自己的玉筷子賣了，開辦了一家小食肆——鳳凰樓。後來瑜鳳和餘賜雙雙在事故中身亡。鳳凰樓見證了兩人未結果的愛情。\n\n五四時期，瑜鳳的女兒子君（佘詩曼 飾）喜歡上了已經有了未婚妻的青年教師李吉祥（馬德鍾 飾）。子君不想像母親那樣只留一段未結果的愛情就過世，於是一直在向吉祥表白自己的心跡。吉祥終於被打動了，兩人一起私奔到了天津。可惜，隨後兩人分手了，吉祥投身革命，而子君則回家打理鳳凰樓。最後，兩人發現仍深愛對方，可惜吉祥不得不再次離開革命，留下了子君母女。\n\n……",
+    "popularity": 7.0893,
+    "poster_path": "/4eZCzv6MdSaiFqOtvZrAXU7rNao.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2006-08-28",
+        "episode_count": 30,
+        "id": 12323,
+        "name": "第 1 季",
+        "overview": "第一代故事（清末）\n\n《鳳凰四重奏》主要寫中國四代女人的愛情故事。第一代以清末年間一段盲婚啞嫁婚姻作為故事之序幕。女主角魏瑜鳳是個知書識禮、外柔內剛、性格堅毅的千金小姐，她與家中的廚師餘賜有段青梅竹馬的感情。可惜因為家道中落，瑜鳳被逼嫁給太史公的兒子汪毓麟，為了一段政治婚姻放棄一段大好姻緣。\n\n第二代故事（五四） 第二代女主角汪子君是「鳳凰樓」創辦人瑜鳳之女，是個性格佻皮活潑的高中女生，暗戀一個熱血青年教師李吉祥。可惜李吉祥已經有個盲婚啞嫁但未過門的妻子，子君不想步母親後塵抱憾終身，於是主動爭取，終於打動吉祥，兩個人為了愛情雙雙私奔到天津過二人世界的生活。然而，貧賤夫妻百事哀，激情過後，兩夫妻開始因為柴米油鹽等生活鎖事而產生磨擦，加上種種誤會，在一時意氣之下分手，一個重投革命事業，一個回老家打理家族事業。\n\n第三代故事（六十年代末）\n\n第三代的女主角白慧珍是第二代主角子君的外孫女。慧珍精明能幹，充滿活力，不過其丈夫戴立仁偏偏是個愛面子的大男人，立仁認為「男主外，女主內」，所以婚後不讓妻子工作。\n\n故事講述慧珍如何在機緣巧合下瞞著丈夫在外面一間公關公司工作。後來卻讓立仁發現，但陰差陽錯，慧珍成了立仁的上司。慧珍家庭事業兩兼顧，無理取鬧的立仁便帶領一班老婆奴的兄弟走私偷情，以宣示大男人的尊嚴。最後給太太團成功捉姦，一班男人個個投降，只有立仁聲大夾惡，慧珍忍無可忍之下決定離婚。就在此時，慧珍和立仁被公司派去接手做一個宣傳「鳳凰樓」的計劃，原來由北京移師來香港經營的「鳳凰樓」正面臨結業危機。\n\n第四代故事（現代）\n\n女主角戴思嘉是個啤酒妹，性格獨立自我，感情生活開放但是有底線。跟時下部分年青人一樣，思嘉抗拒婚姻。至於男主角方家安，是個要求嚴謹的會計師，做事按部就班有計劃。兩個性格南轅北轍的人邂逅相戀，接著同居。因為大家對婚姻有不同理解與期望，結果和平分手。",
+        "poster_path": "/6LUBDbleHYthWbNuOBZvBw0A856.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Ngai Yu-Fung / Wang Chi-Kwun / Bak Wai-Jan / Dai Sze-Ka",
+          "credit_id": "52575e0119c29531db1af1ce",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Yu Chi / Li Kat-Cheung / Dai Lap-Yan / Fong Ka-On",
+          "credit_id": "52575e0019c29531db1af1ae",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222624,
+          "known_for_department": "Acting",
+          "name": "陳鍵鋒",
+          "original_name": "陳鍵鋒",
+          "popularity": 1.5182,
+          "profile_path": "/emuTVeFoAewmALU0EVzpDxk3dEn.jpg",
+          "character": "Wang Yuk-Leun / Sheung Yat-Kat",
+          "credit_id": "52575e0019c29531db1af19e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "Tung Dai-Hei",
+          "credit_id": "5e126f565907de0012de0f9d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Cheung Lei",
+          "credit_id": "52575e0019c29531db1af1be",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Wang Sin-Kei",
+          "credit_id": "5e126f72fc5f0600178fb6bc",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Bat Ha-Kau (Henry)",
+          "credit_id": "5e126f7b9020120015b65fde",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1498964,
+          "known_for_department": "Creator",
+          "name": "莊偉建",
+          "original_name": "莊偉建",
+          "popularity": 1.1012,
+          "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg",
+          "credit_id": "5e129c9fd64ac2001464adbc",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10111874",
+      "freebase_mid": "/m/0276n1z",
+      "freebase_id": "/en/maidens_vow",
+      "tvdb_id": 84386,
+      "tvrage_id": null,
+      "wikidata_id": "Q4919056",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "VN",
+          "title": "Số Phận Hồng Nhan",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

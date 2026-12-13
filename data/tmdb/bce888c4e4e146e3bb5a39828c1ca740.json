@@ -1,0 +1,371 @@
+{
+  "canonical_series_id": 854,
+  "title": "富貴門",
+  "english_title": "Born Rich",
+  "normalized_key": "富貴門",
+  "md5": "bce888c4e4e146e3bb5a39828c1ca740",
+  "matched": true,
+  "query": "富貴門",
+  "query_source": "title",
+  "tmdb_id": 18140,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sP9Bp5O2hsgNq23OeASVyWva7Ff.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 18140,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "富貴門",
+        "overview": "一起意外事故，讓本來是老千的沙富搖身一變，成為了卓家老爺多年在外的私生子卓一鳴（羅嘉良 飾）。卓家的大哥卓一元（呂良偉 飾）是個正直的銀行家，對於一鳴的身份從未表示過懷疑。不僅一元對一鳴百般照顧，善於討人歡心的一鳴還得到了卓家上上下下的喜愛，而這其中包括了卓家的女兒卓一心（袁詠儀 飾）的愛。但礙於與一鳴的這份“兄妹”關係，讓一心陷入到了痛苦之中。\n\n一開始只準備在卓家撈一筆錢的富來，漸漸忘記了最初的目的，在一鳴的身份下，貪念在不斷膨脹。那些之前未曾享受過的親情、愛情和權利，讓他想要更多的掠奪。而再好的偽裝也終究有被揭穿的一天，一鳴和卓家最終會何去何從……",
+        "popularity": 11.3941,
+        "poster_path": "/fPoVEYJyXsSPlnyo2L7RaYkle9r.jpg",
+        "first_air_date": "2009-10-19",
+        "softcore": false,
+        "name": "富貴門",
+        "vote_average": 8.0,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sP9Bp5O2hsgNq23OeASVyWva7Ff.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "5dd5d6637f1d83001360f350",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2009-10-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bornrich0003_125831/Born-Rich/",
+    "id": 18140,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2009-12-14",
+    "last_episode_to_air": {
+      "id": 1828147,
+      "name": "第 41 集",
+      "overview": "民從心口中的説話得到線索趕到別墅，但卻沒法找到她，一心於浴缸被水蓋過頭，生死一線。正當民欲拋棄之時他看到灑水器突然作動，而把視線轉到工人用的獨立屋中。被打暈的元醒來後，發現地上的電腦畫面中，元看到鳴與眾家人。鳴説已在六十八樓安置了炸藥，如果元想救家人，便得一個人上來與他見面。警方不許元前往，元只得持槍脅持祿到電梯前；鳴提出如元肯吞槍自殺，便放過他的家人，看著眼前的家人，元只得將槍指向太陽穴，準備把板機扣下。元與鳴大戰，鳴雖不敵，但卻把桌上的引爆計時器開動，這時六十八樓的電視屏幕突然傳來了來的聲音。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-12-14",
+      "episode_number": 41,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 18140,
+      "still_path": null
+    },
+    "name": "富貴門",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 41,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "富貴門",
+    "overview": "一起意外事故，讓本來是老千的沙富搖身一變，成為了卓家老爺多年在外的私生子卓一鳴（羅嘉良 飾）。卓家的大哥卓一元（呂良偉 飾）是個正直的銀行家，對於一鳴的身份從未表示過懷疑。不僅一元對一鳴百般照顧，善於討人歡心的一鳴還得到了卓家上上下下的喜愛，而這其中包括了卓家的女兒卓一心（袁詠儀 飾）的愛。但礙於與一鳴的這份“兄妹”關係，讓一心陷入到了痛苦之中。\n\n一開始只準備在卓家撈一筆錢的富來，漸漸忘記了最初的目的，在一鳴的身份下，貪念在不斷膨脹。那些之前未曾享受過的親情、愛情和權利，讓他想要更多的掠奪。而再好的偽裝也終究有被揭穿的一天，一鳴和卓家最終會何去何從……",
+    "popularity": 11.3941,
+    "poster_path": "/fPoVEYJyXsSPlnyo2L7RaYkle9r.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2009-10-19",
+        "episode_count": 41,
+        "id": 28839,
+        "name": "第 1 季",
+        "overview": "一起意外事故，讓本來是老千的沙富搖身一變，成為了卓家老爺多年在外的私生子卓一鳴（羅嘉良 飾）。卓家的大哥卓一元（呂良偉 飾）是個正直的銀行家，對於一鳴的身份從未表示過懷疑。不僅一元對一鳴百般照顧，善於討人歡心的一鳴還得到了卓家上上下下的喜愛，而這其中包括了卓家的女兒卓一心（袁詠儀 飾）的愛。但礙於與一鳴的這份“兄妹”關係，讓一心陷入到了痛苦之中。\n\n一開始只準備在卓家撈一筆錢的富來，漸漸忘記了最初的目的，在一鳴的身份下，貪念在不斷膨脹。那些之前未曾享受過的親情、愛情和權利，讓他想要更多的掠奪。而再好的偽裝也終究有被揭穿的一天，一鳴和卓家最終會何去何從……",
+        "poster_path": "/kVC9pjevf6qmttBFv7SgHdhUyft.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "Marcus Cheuk Yat-yuen",
+          "credit_id": "525854f0760ee3466108de63",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "Sha Fu-loi / Cheuk Yat-ming",
+          "credit_id": "525854f0760ee3466108de23",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64895,
+          "known_for_department": "Acting",
+          "name": "袁詠儀",
+          "original_name": "袁詠儀",
+          "popularity": 2.2617,
+          "profile_path": "/xRywJ1OYahh1xD7Keuslx6aWVKw.jpg",
+          "character": "Rene Cheuk Yat-sum",
+          "credit_id": "525854f0760ee3466108de33",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222248,
+          "known_for_department": "Acting",
+          "name": "郭可盈",
+          "original_name": "郭可盈",
+          "popularity": 1.735,
+          "profile_path": "/aHAGGlVjwNPZ82Log9xPKY4d99Z.jpg",
+          "character": "Angie Tung Ling-chi",
+          "credit_id": "525854ef760ee3466108dde3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1246123,
+          "known_for_department": "Acting",
+          "name": "戚美珍",
+          "original_name": "戚美珍",
+          "popularity": 1.3805,
+          "profile_path": "/oORwwMfGolApqrBktq2chLbr1Rz.jpg",
+          "character": "Connie Ho Tseuk-nin",
+          "credit_id": "525854f0760ee3466108de43",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "\"Topman\" Ko Tok-man",
+          "credit_id": "525854ef760ee3466108ddf3",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Sha Po-loi",
+          "credit_id": "525854ef760ee3466108ddd3",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "Yan Dai",
+          "credit_id": "525854ef760ee3466108de03",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 987137,
+          "known_for_department": "Acting",
+          "name": "薛家燕",
+          "original_name": "薛家燕",
+          "popularity": 2.13,
+          "profile_path": "/vaa8WG3iml4ZNbBwXJFiXqtIcyH.jpg",
+          "character": "Musa \"Mu Jie\" Sheung",
+          "credit_id": "525854f0760ee3466108de13",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Dai Wing-luk",
+          "credit_id": "525854f0760ee3466108de53",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Cheuk Song-hei",
+          "credit_id": "5de80379a313b80018923077",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Lau Fung-king",
+          "credit_id": "5de80382a313b8001892307f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Fong Hok Man",
+          "credit_id": "6808c30ab2b722aedf89fdc9",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1498964,
+          "known_for_department": "Creator",
+          "name": "莊偉建",
+          "original_name": "莊偉建",
+          "popularity": 1.1012,
+          "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg",
+          "credit_id": "5dd5d75f28723c0014508f4f",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1592623",
+      "freebase_mid": "/m/05q98tq",
+      "freebase_id": null,
+      "tvdb_id": 119241,
+      "tvrage_id": 23374,
+      "wikidata_id": "Q4945842",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Root of Evil",
+          "type": "Production Name"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Born Rich",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

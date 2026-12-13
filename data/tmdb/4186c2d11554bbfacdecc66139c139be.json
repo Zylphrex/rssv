@@ -1,0 +1,211 @@
+{
+  "canonical_series_id": 1136,
+  "title": "我想身體健康",
+  "english_title": "Wish you good health",
+  "normalized_key": "我想身體健康",
+  "md5": "4186c2d11554bbfacdecc66139c139be",
+  "matched": true,
+  "query": "我想身體健康",
+  "query_source": "title",
+  "tmdb_id": 294888,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3DGAU7hbju4rkJVYDPMfSxzDGE1.jpg",
+        "genre_ids": [],
+        "id": 294888,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我想身體健康",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "popularity": 7.1912,
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "first_air_date": "2023-06-18",
+        "softcore": false,
+        "name": "我想身體健康",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3DGAU7hbju4rkJVYDPMfSxzDGE1.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-06-18",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/wish-you-good-health",
+    "id": 294888,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-25",
+    "last_episode_to_air": {
+      "id": 8177731,
+      "name": "第 148 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-29",
+      "episode_number": 148,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 6,
+      "show_id": 294888,
+      "still_path": null
+    },
+    "name": "我想身體健康",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 241,
+    "number_of_seasons": 6,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我想身體健康",
+    "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+    "popularity": 7.1912,
+    "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-06-18",
+        "episode_count": 125,
+        "id": 463002,
+        "name": "第 1 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 18,
+        "id": 517573,
+        "name": "第 2 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 25,
+        "id": 517574,
+        "name": "第 3 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 23,
+        "id": 517575,
+        "name": "第 4 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 48,
+        "id": 517576,
+        "name": "第 5 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": "/8JmIPdPmIagDqDtWofApd0Ivg1C.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 7,
+        "id": 551332,
+        "name": "第 6 季",
+        "overview": "一次頭痛、流鼻水、咳嗽，看似是小病，其實可能屬於某一種嚴重疾病的失兆！大家應好好認識不同病症，以防患於未然，或及時對症下藥！本節目將搜羅各醫科常見的都市病，或奇難雜症，或觀眾難於啟齒的身體問題。每集針對一疾病主題，從不同角度，解答病症知識，破除醫學迷思！當中並邀請中西醫學家分享專業意見，一同挑戰並突破醫學界限！",
+        "poster_path": null,
+        "season_number": 6,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3035681,
+          "known_for_department": "Acting",
+          "name": "許博文",
+          "original_name": "許博文",
+          "popularity": 1.0133,
+          "profile_path": "/g9zoUtQBIRgYonast0N5cbMmU3v.jpg",
+          "character": "",
+          "credit_id": "6ad49809e1235242700d8d43",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

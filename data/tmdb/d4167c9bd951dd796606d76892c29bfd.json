@@ -1,0 +1,485 @@
+{
+  "canonical_series_id": 485,
+  "title": "歎息橋",
+  "english_title": "The Gutter",
+  "normalized_key": "歎息橋",
+  "md5": "d4167c9bd951dd796606d76892c29bfd",
+  "matched": true,
+  "query": "歎息橋",
+  "query_source": "title",
+  "tmdb_id": 101244,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xFOyR0U2oEHWhR4qKorTpAR7AVm.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 101244,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "歎息橋",
+        "overview": "李子勇 Thomas (林保怡飾) 出生貧窮，年輕時為了賺取母親的醫藥費，拼命打工賺錢，認識了同在茶餐廳打工的少女 方小薇 Sammy (周家怡飾)，自此成了好朋友。母親離世後，Thomas開了一間餐應，生意不俗，與 好友兼拍檔 Sammy 一起打拼。一天，Thomas 重遇在比利時結識的何樂兒 Joyce (衛詩雅飾)。二人一拍即合，很快便走在一起...",
+        "popularity": 5.0435,
+        "poster_path": "/1yfSbcLPD5Mot7uN4LGtbAaJy2I.jpg",
+        "first_air_date": "2020-03-28",
+        "softcore": false,
+        "name": "歎息橋",
+        "vote_average": 8.0,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xFOyR0U2oEHWhR4qKorTpAR7AVm.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-03-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/the-gutter",
+    "id": 101244,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-07-04",
+    "last_episode_to_air": {
+      "id": 2208019,
+      "name": "Sammy: 承諾",
+      "overview": "看似毫無關連的人, 也許冥冥中早已連在一起, 那時候故事還沒展開, 但大家卻以不熟悉的姿態相遇了。",
+      "vote_average": 7.0,
+      "vote_count": 1,
+      "air_date": "2020-07-04",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 101244,
+      "still_path": "/nem3Fx9iOvsKVdEZN7auiROEseq.jpg"
+    },
+    "name": "歎息橋",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "歎息橋",
+    "overview": "李子勇 Thomas (林保怡飾) 出生貧窮，年輕時為了賺取母親的醫藥費，拼命打工賺錢，認識了同在茶餐廳打工的少女 方小薇 Sammy (周家怡飾)，自此成了好朋友。母親離世後，Thomas開了一間餐應，生意不俗，與 好友兼拍檔 Sammy 一起打拼。一天，Thomas 重遇在比利時結識的何樂兒 Joyce (衛詩雅飾)。二人一拍即合，很快便走在一起...",
+    "popularity": 5.0435,
+    "poster_path": "/1yfSbcLPD5Mot7uN4LGtbAaJy2I.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-03-28",
+        "episode_count": 15,
+        "id": 146540,
+        "name": "第 1 季",
+        "overview": "李子勇 Thomas (林保怡飾) 出生貧窮，年輕時為了賺取母親的醫藥費，拼命打工賺錢，認識了同在茶餐廳打工的少女 方小薇 Sammy (周家怡飾)，自此成了好朋友。母親離世後，Thomas開了一間餐應，生意不俗，與 好友兼拍檔 Sammy 一起打拼。一天，Thomas 重遇在比利時結識的何樂兒 Joyce (衛詩雅飾)。二人一拍即合，很快便走在一起...",
+        "poster_path": "/fEbeFnYnSH66YGTD8zil313SfYl.jpg",
+        "season_number": 1,
+        "vote_average": 7.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "Thomas",
+          "credit_id": "5e8fa702d35dea0013741c09",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "Sammy",
+          "credit_id": "5ec7ba93140bad001d1ae7bb",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191740,
+          "known_for_department": "Acting",
+          "name": "陳奐仁",
+          "original_name": "陳奐仁",
+          "popularity": 0.6042,
+          "profile_path": "/oHW7bBT91QcblsDcqFW2cX5H9VZ.jpg",
+          "character": "Ken",
+          "credit_id": "658b446b7646fd5176057951",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1005911,
+          "known_for_department": "Acting",
+          "name": "衛詩雅",
+          "original_name": "衛詩雅",
+          "popularity": 2.8909,
+          "profile_path": "/hsQOe3LU8g2Ck53AS8Gqi2fSlVI.jpg",
+          "character": "Joyce",
+          "credit_id": "5ec7bafc8e2e00002125cb79",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "Catherine",
+          "credit_id": "5ec7bb15ae281100203b7196",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "Kevin",
+          "credit_id": "5ec7bb319979d2002139f7a1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Uncle Chang",
+          "credit_id": "626ba5eec74eba0e2866479e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "Li Wentao",
+          "credit_id": "626ba610c74eba0e286647b7",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "Ryan",
+          "credit_id": "626ba62c7cffda0b371f10dc",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "Li Mingnan",
+          "credit_id": "626ba6792385130d98199943",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "Hu Caiyun",
+          "credit_id": "626ba69d7cffda0b371f1174",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "Young Catherine",
+          "credit_id": "626ba6d9d363e50a56b3e22b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1537551,
+          "known_for_department": "Acting",
+          "name": "陳健朗",
+          "original_name": "陳健朗",
+          "popularity": 0.6463,
+          "profile_path": "/vmzZ8E6sKOAn0Zan9RdOui567pg.jpg",
+          "character": "Young Thomas",
+          "credit_id": "626ba711cdbaff0cde8eea1d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1674433,
+          "known_for_department": "Acting",
+          "name": "談善言",
+          "original_name": "談善言",
+          "popularity": 0.8782,
+          "profile_path": "/ynHaIWDDZ9saWz7xC7QG78XUCEJ.jpg",
+          "character": "Young Sammy",
+          "credit_id": "626ba740b09bde009c2e4ad6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2595841,
+          "known_for_department": "Acting",
+          "name": "楊偲泳",
+          "original_name": "楊偲泳",
+          "popularity": 0.8404,
+          "profile_path": "/7dZLxDa7aeHfAOVpImsPRWjvMkv.jpg",
+          "character": "Young Joyce",
+          "credit_id": "626ba769d363e50a499ab7d3",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217492,
+          "known_for_department": "Acting",
+          "name": "黃定謙",
+          "original_name": "黃定謙",
+          "popularity": 0.5667,
+          "profile_path": null,
+          "character": "Young Ken",
+          "credit_id": "626ba78ce3fa2f0a1fdad5b1",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266160,
+          "known_for_department": "Acting",
+          "name": "黃溢濠",
+          "original_name": "黃溢濠",
+          "popularity": 0.8712,
+          "profile_path": "/tG53lFh0a3j52JPy9pvfmRpntbS.jpg",
+          "character": "Young Li Mingnan",
+          "credit_id": "626ba7bfd363e50a48e11306",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "Middle-Aged He Yongchang",
+          "credit_id": "626ba7e57cffda0b29eb23e6",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "Middle-Aged Li Wentao",
+          "credit_id": "626ba80ae3fa2f0a21ddb6a6",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3528560,
+          "known_for_department": "Acting",
+          "name": "邵美君",
+          "original_name": "邵美君",
+          "popularity": 0.4792,
+          "profile_path": "/yGqWSbEHW9MYBUCzeYPUHQaP2YP.jpg",
+          "character": "Middle-aged Hu Caiyun",
+          "credit_id": "626ba87ed7107e009980f210",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1976503,
+          "known_for_department": "Acting",
+          "name": "淩文龍",
+          "original_name": "淩文龍",
+          "popularity": 0.5942,
+          "profile_path": "/9QdaYqA1mVFXDHx9xh5Ea5X1xn4.jpg",
+          "character": "Young Ryan",
+          "credit_id": "626ba836b09bde0066409bab",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3033439,
+          "known_for_department": "Acting",
+          "name": "易健兒",
+          "original_name": "Creamy Yick",
+          "popularity": 0.1719,
+          "profile_path": null,
+          "character": "Milky",
+          "credit_id": "626ba8c3cdbaff0cde8eecaf",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3202177,
+          "known_for_department": "Acting",
+          "name": "楊偉倫",
+          "original_name": "楊偉倫",
+          "popularity": 1.1694,
+          "profile_path": "/g5Mu76URAgs6uAsD3WG1PTMnbUF.jpg",
+          "character": "Andrew",
+          "credit_id": "626ba91ba6c1040052297e54",
+          "order": 22
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "credit_id": "5e8fa9c200fb6b0015a02741",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt12699114",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 379601,
+      "tvrage_id": null,
+      "wikidata_id": "Q89988236",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "叹息桥",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "歎息橋",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "canonical_series_id": 233,
+  "title": "花樣中年",
+  "english_title": "LIFE BEGINS AT FORTY (2003)",
+  "normalized_key": "花樣中年",
+  "md5": "153e469ffc211d8cec28197528c6f01e",
+  "matched": true,
+  "query": "花樣中年",
+  "query_source": "title",
+  "tmdb_id": 21673,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ckdjCp2JN8wR56TjyUogCrabkHx.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 21673,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "花樣中年",
+        "overview": "韋福榮、陳炳基、羅家輝這三個同居客兼好友，各人背景不同、遭遇各異、郄同樣有著“男人四十”的困惑……。韋福榮，卅九歲，獨身，AW 廣告公司創作總監，曾經是廣告界的風雲人物，從事廣告 創作的十數年間，屢獲本地及國際廣告大獎，相信只要有電視機及廣告牌的地方，便會有他的廣告。陳炳基，卅九歲，獨身，尖端補習社校長兼創辦人，人稱“補習天王之父”。羅家輝，卅八歲，獨身，是秋天話劇團的成員暨文書暨打雜暨茶水……也是個戲劇極端狂熱愛好者，立志獻身戲劇藝術。\n\n三個中年男人，三個好朋友，住在同一屋簷下，一同經歷著男人四十的種種衝擊與考驗，一起嘗試從失敗中學習成長，但到最後方領悟到，原來最可怕的並不在於年老、失業又或是失戀，而是失去了自我自信，其實豐盛富足的人生只在於四個字─活得精彩！",
+        "popularity": 5.7386,
+        "poster_path": "/65PUgNpfsowmWTIKWW6B13xm9cr.jpg",
+        "first_air_date": "2003-12-22",
+        "softcore": false,
+        "name": "花樣中年",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ckdjCp2JN8wR56TjyUogCrabkHx.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "5dd52128b39e3574dd8c606f",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2003-12-22",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/lifebeginsatforty0001_109574/LIFE-BEGINS-AT-FORTY/",
+    "id": 21673,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-01-16",
+    "last_episode_to_air": {
+      "id": 3411503,
+      "name": "楊寧向炳基逼婚",
+      "overview": "楊寧見子淇結婚，又見曉男為雜誌拍婚紗相，大感羨慕，向炳基逼婚，炳基大驚，向福榮和家輝吐苦水，二人卻不同情他。曉男對家輝體貼温柔，給豫他家庭生活，家輝感動，曉男叫他欲報答她，便給家男買新衣服。\n\n家輝自知時日無多，故意給家男買了大量不同年齡的衣服和文具，曉男見狀感悽然。炳基勸家輝應對曉男表明心意，家輝克服內心掙紮，為免聯累而拒絕曉男，曉男明白他的心意，含淚離去。\n\n福榮千方百計要求與王慧復合，但王慧認為二人性格不合，地位也不符，堅決與他分手，並向公司上下宣佈回復上司下屬關係，福榮沒趣。子淇給電郵福榮，但給下屬洗掉，福榮表面不在乎，但暗地設法找回卻不果。炳基對楊寧的逼婚不勝其煩，向伊彤吐苦水，其對話被楊寧聽到。楊寧警告炳基，稱他在結婚和分手中選其一，炳基選擇分手，楊寧傷心欲絕，離開香港。\n\n三男同一時間失戀，回憶前塵往事，感友情更可貴。家輝參演的舞台劇公演，炳基和福榮到後台為他打氣，曉男在台下細心欣賞。家輝邀請德信到場欣賞，德信本想拒絕，最終也到場支持。在出場前家輝看曉男和家男的錄影帶，不禁陷入思潮中。一年後，福榮被大公司挖角，事業再上一層樓，此時卻聞子淇離婚。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-01-16",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 21673,
+      "still_path": null
+    },
+    "name": "花樣中年",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "花樣中年",
+    "overview": "韋福榮、陳炳基、羅家輝這三個同居客兼好友，各人背景不同、遭遇各異、郄同樣有著“男人四十”的困惑……。韋福榮，卅九歲，獨身，AW 廣告公司創作總監，曾經是廣告界的風雲人物，從事廣告 創作的十數年間，屢獲本地及國際廣告大獎，相信只要有電視機及廣告牌的地方，便會有他的廣告。陳炳基，卅九歲，獨身，尖端補習社校長兼創辦人，人稱“補習天王之父”。羅家輝，卅八歲，獨身，是秋天話劇團的成員暨文書暨打雜暨茶水……也是個戲劇極端狂熱愛好者，立志獻身戲劇藝術。\n\n三個中年男人，三個好朋友，住在同一屋簷下，一同經歷著男人四十的種種衝擊與考驗，一起嘗試從失敗中學習成長，但到最後方領悟到，原來最可怕的並不在於年老、失業又或是失戀，而是失去了自我自信，其實豐盛富足的人生只在於四個字─活得精彩！",
+    "popularity": 5.7386,
+    "poster_path": "/65PUgNpfsowmWTIKWW6B13xm9cr.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-12-22",
+        "episode_count": 20,
+        "id": 136189,
+        "name": "第 1 季",
+        "overview": "韋福榮、陳炳基、羅家輝這三個同居客兼好友，各人背景不同、遭遇各異、郄同樣有著“男人四十”的困惑。韋福榮，卅九歲，獨身，AW 廣告公司創作總監，曾經是廣告界的風雲人物，從事廣告創作的十數年間，屢獲本地及國際廣告大獎，相信只要有電視機及廣告牌的地方，便會有他的廣告。陳炳基，卅九歲，獨身，尖端補習社校長兼創辦人，人稱“補習天王之父”。羅家輝，卅八歲，獨身，是秋天話劇團的成員暨文書暨打雜暨茶水。也是個戲劇極端狂熱愛好者，立志獻身戲劇藝術。\n\n三個中年男人，三個好朋友，住在同一屋簷下，一同經歷著男人四十的種種衝擊與考驗，一起嘗試從失敗中學習成長，但到最後方領悟到，原來最可怕的並不在於年老、失業又或是失戀，而是失去了自我自信，其實豐盛富足的人生只在於四個字─活得精彩。",
+        "poster_path": "/b5GYzZAKpZWaLfDSpyVWouCw1Uk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "Wei Fuk Wing",
+          "credit_id": "5dd5e8712634620012b88735",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148884,
+          "known_for_department": "Acting",
+          "name": "錢嘉樂",
+          "original_name": "錢嘉樂",
+          "popularity": 2.9409,
+          "profile_path": "/1C8uMztrOOBYlhOj2VKHsfDzQv9.jpg",
+          "character": "Chan Bing Gei",
+          "credit_id": "5dd5e8837f1d83001361220c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "Lo Ga Fai",
+          "credit_id": "5dd5e8e67f1d83001361233c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Kwan Tze Kei",
+          "credit_id": "5dd5e87b3faba00013f5a623",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "Mok Hui Nam",
+          "credit_id": "5dd5e88d3faba00015f593a0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233366,
+          "known_for_department": "Acting",
+          "name": "楊思琦",
+          "original_name": "楊思琦",
+          "popularity": 1.2843,
+          "profile_path": "/xAZ36bayNij4diOzIm4HAkLcBMz.jpg",
+          "character": "Yuen Siu Mui",
+          "credit_id": "5dd5e8ef2634620012b88860",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "立",
+          "credit_id": "621ada0a05b549001b17c111",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "642e72bbc9dbf900f42a9bb7",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "",
+          "credit_id": "642e72c354a8ac0b114e7148",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394711,
+          "known_for_department": "Acting",
+          "name": "李鴻傑",
+          "original_name": "李鴻傑",
+          "popularity": 0.8274,
+          "profile_path": "/v8gA3Sf9gsoLJlmXukWj8UZdZAu.jpg",
+          "character": "",
+          "credit_id": "642e732f2dc44e00789c243b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "642e7337158c8500e0b858de",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1138519,
+          "known_for_department": "Acting",
+          "name": "黃泆潼",
+          "original_name": "黃泆潼",
+          "popularity": 0.9235,
+          "profile_path": "/k9mvF87wyJHw7Cqp6KA0uGznD8z.jpg",
+          "character": "",
+          "credit_id": "642e73400d2f5300d5daebd2",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185960,
+          "known_for_department": "Acting",
+          "name": "陳思齊",
+          "original_name": "陳思齊",
+          "popularity": 0.5673,
+          "profile_path": "/r1GTV8PF5sbH2ZAW37057soRfjl.jpg",
+          "character": "",
+          "credit_id": "642e734a2dc44e009b117135",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "",
+          "credit_id": "642e735954a8ac0b5758b401",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "642e7363c9dbf90077099be6",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2108324,
+          "known_for_department": "Acting",
+          "name": "楊英偉",
+          "original_name": "楊英偉",
+          "popularity": 1.0777,
+          "profile_path": "/22gUMyvs4BzOfs513pEUZuTHzNm.jpg",
+          "character": "",
+          "credit_id": "642e736c2dc44e012711ec48",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "",
+          "credit_id": "642e73750d2f5300f4f7c14f",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 229302,
+          "known_for_department": "Acting",
+          "name": "谷峰",
+          "original_name": "谷峰",
+          "popularity": 4.6411,
+          "profile_path": "/xHapsB0Px5nbwpjh5cnVkDuzUwA.jpg",
+          "character": "",
+          "credit_id": "642e737ec9dbf900d50cf1b5",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642e73862dc44e0104e36082",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "",
+          "credit_id": "642e738e54a8ac0b5758b41b",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1576145,
+          "known_for_department": "Acting",
+          "name": "梁葆貞",
+          "original_name": "梁葆貞",
+          "popularity": 0.9279,
+          "profile_path": "/vkFhg53LQgWXQXi22p6DH2LmN5B.jpg",
+          "character": "",
+          "credit_id": "642e739658361b0111545128",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3539382,
+          "known_for_department": "Acting",
+          "name": "汪琳",
+          "original_name": "汪琳",
+          "popularity": 0.9585,
+          "profile_path": "/o67hPHEgcmlTNr3hufE0r6Nt3db.jpg",
+          "character": "",
+          "credit_id": "642e739d0d2f53011361a472",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936010,
+          "known_for_department": "Acting",
+          "name": "鄭祖",
+          "original_name": "鄭祖",
+          "popularity": 0.6964,
+          "profile_path": "/dIQc13rN1xfcr3GW17nsixdAMoo.jpg",
+          "character": "",
+          "credit_id": "642e73a70d2f53011361a478",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "642e73b0c9dbf90113de71c2",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "642e73db0d2f5300f4f7c183",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "5dd5e833af85de00137cbea7",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0843187",
+      "freebase_mid": "/m/06zp7l7",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q3832174",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Life Begins at Forty",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

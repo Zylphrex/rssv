@@ -1,0 +1,216 @@
+{
+  "canonical_series_id": 5,
+  "title": "愛.回家之三代同糖",
+  "english_title": "Like Mother, Like Daughter",
+  "normalized_key": "愛回家之三代同糖",
+  "md5": "e1c1b6b456f859aa0a9984f546834d78",
+  "matched": true,
+  "query": "愛.回家之三代同糖",
+  "query_source": "title",
+  "tmdb_id": 331026,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hKKLhUTEyFSgdyJ4d0BPTbI1gUk.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 331026,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家之三代同糖",
+        "overview": "公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……",
+        "popularity": 12.2306,
+        "poster_path": "/qdWZcK1cmAOPqzxfA1SR4WfYQkz.jpg",
+        "first_air_date": "2026-08-10",
+        "softcore": false,
+        "name": "愛·回家之三代同糖",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hKKLhUTEyFSgdyJ4d0BPTbI1gUk.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-08-10",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/likemotherlikedaughter_146867/%E6%84%9B%EF%BC%8E%E5%9B%9E%E5%AE%B6%E4%B9%8B%E4%B8%89%E4%BB%A3%E5%90%8C%E7%B3%96",
+    "id": 331026,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-20",
+    "last_episode_to_air": {
+      "id": 8215044,
+      "name": "「媳」怒難平",
+      "overview": "圓圓以改善婆媳矛盾為切入點的洗碗碟機宣傳方案贏得客戶讚賞，卻令師傅Kamilla感到地位受威脅。另一方面，圓圓出席活動時與Kamilla撞鞋，被迫換上尺寸不合的後備鞋，結果弄傷雙腳；龔喜得悉後即為她出頭。冠一亦心疼不已，揚言要爭取表現盼早日接掌集團，不再讓圓圓受委屈。朱基請龔喜多加照顧圓圓，龔喜的「關心」卻令圓圓漸感吃不消。圓圓向冠一訴苦，著他代向龔喜轉達心聲，龔喜果然對圓圓態度大變……",
+      "vote_average": 2.0,
+      "vote_count": 1,
+      "air_date": "2026-12-09",
+      "episode_number": 86,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 331026,
+      "still_path": null
+    },
+    "name": "愛·回家之三代同糖",
+    "next_episode_to_air": {
+      "id": 8215045,
+      "name": "希靈的日與夜",
+      "overview": "戴嘉婷的飲食集團尋找新代言人，唐芯、希靈推薦以尖銳評語走紅的網紅「串嘴BB」，深得嘉婷歡心，惟對方要求多多，更要先看試片才決定是否合作。替身演員未能掌握其神髓，只好由最清楚拍攝要求的希靈改變形象親自演繹；她更提議突擊評核餐廳廚房的宣傳構思，獲嘉婷採納。希靈設法投入角色，拍攝試片時卻遭遇不少阻滯，更與廚師針鋒相對……試片最終獲認可，正當眾人準備商討合約之際，一個意外發現卻打亂計劃，更要撤換代言人……",
+      "vote_average": 2.0,
+      "vote_count": 1,
+      "air_date": "2026-12-10",
+      "episode_number": 87,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 331026,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 78,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛·回家之三代同糖",
+    "overview": "公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……",
+    "popularity": 12.2306,
+    "poster_path": "/qdWZcK1cmAOPqzxfA1SR4WfYQkz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-08-10",
+        "episode_count": 88,
+        "id": 535082,
+        "name": "Season 1",
+        "overview": "公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……",
+        "poster_path": "/di21rFxRPMw7xr2qx1ahKJLaSoh.jpg",
+        "season_number": 1,
+        "vote_average": 1.8
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "6a753a104861667c3039f625",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6597550,
+          "known_for_department": "Art",
+          "name": "張濟仁",
+          "original_name": "張濟仁",
+          "popularity": 0.1185,
+          "profile_path": "/4inSeCmpklecfKqHCj7r40HdvDe.jpg",
+          "credit_id": "6aec772c106dcc636663f353",
+          "department": "Art",
+          "job": "Graphic Designer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt44073756",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 481369,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Come Home Love: Like Mother, Like Daughter",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Like Mother Like Daughter",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

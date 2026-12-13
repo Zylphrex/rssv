@@ -1,0 +1,439 @@
+{
+  "canonical_series_id": 514,
+  "title": "黑市",
+  "english_title": "Dark City",
+  "normalized_key": "黑市",
+  "md5": "1e355e1fdfc12d841033cd7a65b46b8e",
+  "matched": true,
+  "query": "黑市",
+  "query_source": "title",
+  "tmdb_id": 122437,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/akIbvewe3LOCf3M57yk8rMU1HXh.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 122437,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "黑市",
+        "overview": "Dark City。城巿白天看起來越是光明亮麗，晚上就越是黑暗骯髒。城巿的黑暗，不完全在於貧窮，更在於人們的慾望。人心比城巿的污水渠更深不見底，腥臭深邃。每個人暗裡都是另一個人，每個人心裡都有抑壓的慾望與黑暗面，只是現實裡他們一直無法宣洩，只能默默啞忍，像行屍走肉那樣低頭生活，直到有天，當他們接通了另一個世界，看到這個世界的黑暗腥臭一面，他們的人生，也就再也回不了去...",
+        "popularity": 2.3866,
+        "poster_path": "/4NKBHCmOZLGQ0PuLHyJKvOrYFHw.jpg",
+        "first_air_date": "2019-12-25",
+        "softcore": false,
+        "name": "黑市",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1Ubeox4ztJQKEYrneKDDk8EEkB1.jpg",
+        "genre_ids": [
+          99,
+          80,
+          10764
+        ],
+        "id": 113888,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Trafficked with Mariana van Zeller",
+        "overview": "屢獲殊榮的記者瑪麗安娜凡塞勒探索全球黑社會最危險的黑市內部運作，從毒品到槍支再到老虎器官，每一集會探索一個不同的黑市，去認識參與者和了解業務操作，並挖掘創造價值數億美元的世界影子經濟的地緣政治環境和背景。",
+        "popularity": 5.7549,
+        "poster_path": "/8tlWxs6anE0A9LWKW3twllkjcwR.jpg",
+        "first_air_date": "2020-12-02",
+        "softcore": false,
+        "name": "地下黑市",
+        "vote_average": 8.321,
+        "vote_count": 28
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bSYxD3pbvlKl8S1Z17I0OvxiSJS.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 66986,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Black Market",
+        "overview": "邁克爾·K·威廉姆斯（Michael K.Williams）在他迄今為止最私人的項目中探索了美國和世界各地的地下經濟。",
+        "popularity": 1.4798,
+        "poster_path": "/dV2OzMsr1uVBflp23kXJynr0JOL.jpg",
+        "first_air_date": "2016-07-05",
+        "softcore": false,
+        "name": "黑市",
+        "vote_average": 7.214,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/adX0RHOewWc2jNX5RanPsEMyA2D.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 247510,
+        "origin_country": [
+          "NZ"
+        ],
+        "original_language": "en",
+        "original_name": "Dark City: The Cleaner",
+        "overview": "白天，喬是警察局的清潔工。但到了晚上，他就有了另一份工作——他是一名被稱為「基督城雕刻家」的聯環殺手。當另一名婦女被謀殺時，警方懷疑卡佛是兇手，但喬知道不是他。",
+        "popularity": 3.9614,
+        "poster_path": "/aUU1xYvlreXgEwyXHnIvJL0WRCB.jpg",
+        "first_air_date": "2024-03-04",
+        "softcore": false,
+        "name": "黑暗城市- 清掃魔",
+        "vote_average": 6.6,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pBeromoLUKlw7TNjus5glQnJTD9.jpg",
+        "genre_ids": [
+          16,
+          10765,
+          10759,
+          80,
+          18
+        ],
+        "id": 288055,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Star Wars: Tales of the Underworld",
+        "overview": "兩個亡命之徒闖蕩銀河危險的地下世界，譜寫自己的命運。",
+        "popularity": 10.4576,
+        "poster_path": "/qyYt1ZTVkRPqDdpCSpWoBM7opN.jpg",
+        "first_air_date": "2025-05-04",
+        "softcore": false,
+        "name": "星球大戰：黑市傳說 Star Wars: Tales of the Underworld",
+        "vote_average": 7.223,
+        "vote_count": 146
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 325772,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "传奇黑客在都市",
+        "overview": "",
+        "popularity": 0.3728,
+        "poster_path": "/wr47ggkAo7XcrqgOhiyxJNLRLrV.jpg",
+        "first_air_date": "2025-11-06",
+        "softcore": false,
+        "name": "传奇黑客在都市",
+        "vote_average": 0.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kcI4ywdGQfbe8hhKJul02de0tTa.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 123485,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "股市人生",
+        "overview": "陳寶國、宋春麗二巨星再聯手，傾心打造年度精彩大戲。\n\n命運弄人，陷入無邊地獄；人定勝天，誰能衝出羈絆。",
+        "popularity": 2.3006,
+        "poster_path": "/xDcdDKJDzUQUa98ErOu9xHKTONF.jpg",
+        "first_air_date": "1998-01-01",
+        "softcore": false,
+        "name": "股市人生",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/69m3FfcZn7GvIpXdo5K4CP176Ki.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 65425,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Underworld, Inc.",
+        "overview": "",
+        "popularity": 0.5203,
+        "poster_path": "/ogghZ3tIybaRdqWDgoENIoi8Lpv.jpg",
+        "first_air_date": "2015-01-07",
+        "softcore": false,
+        "name": "Underworld, Inc.",
+        "vote_average": 7.2,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/akIbvewe3LOCf3M57yk8rMU1HXh.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-12-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/dark-city",
+    "id": 122437,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-01-22",
+    "last_episode_to_air": {
+      "id": 2849841,
+      "name": "死神",
+      "overview": "Dark City。城巿白天看起來越是光明亮麗，晚上就越是黑暗骯髒。城巿的黑暗，不完全在於貧窮，更在於人們的慾望。人心比城巿的污水渠更深不見底，腥臭深邃。每個人暗裡都是另一個人，每個人心裡都有抑壓的慾望與黑暗面，只是現實裡他們一直無法宣洩",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-01-22",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 122437,
+      "still_path": "/dY1ePRTJKSL7cOki8dAMazPknhz.jpg"
+    },
+    "name": "黑市",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "黑市",
+    "overview": "Dark City。城巿白天看起來越是光明亮麗，晚上就越是黑暗骯髒。城巿的黑暗，不完全在於貧窮，更在於人們的慾望。人心比城巿的污水渠更深不見底，腥臭深邃。每個人暗裡都是另一個人，每個人心裡都有抑壓的慾望與黑暗面，只是現實裡他們一直無法宣洩，只能默默啞忍，像行屍走肉那樣低頭生活，直到有天，當他們接通了另一個世界，看到這個世界的黑暗腥臭一面，他們的人生，也就再也回不了去...",
+    "popularity": 2.3866,
+    "poster_path": "/4NKBHCmOZLGQ0PuLHyJKvOrYFHw.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-12-25",
+        "episode_count": 20,
+        "id": 189112,
+        "name": "第 1 季",
+        "overview": "本劇由 20 個單元劇組成，主題圍繞人性黑暗面與奇幻情節，為繼《VR 驅魔人》後，第二套由王貽興及劉翁編劇的 ViuTV 劇集；及繼《理想國》後，該台制作的第二套單元劇。",
+        "poster_path": "/4NKBHCmOZLGQ0PuLHyJKvOrYFHw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2595841,
+          "known_for_department": "Acting",
+          "name": "楊偲泳",
+          "original_name": "楊偲泳",
+          "popularity": 0.8404,
+          "profile_path": "/7dZLxDa7aeHfAOVpImsPRWjvMkv.jpg",
+          "character": "",
+          "credit_id": "64463bf4b5400202fb2707ea",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64441,
+          "known_for_department": "Acting",
+          "name": "詹瑞文",
+          "original_name": "詹瑞文",
+          "popularity": 1.0036,
+          "profile_path": "/hIsSzLZsOkBAbKcvSv6yCdMhpJ3.jpg",
+          "character": "",
+          "credit_id": "64463bfab3f6f504f49f7606",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "64463c0105822458bc32547f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "64463c07764841047cbe404d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1617685,
+          "known_for_department": "Acting",
+          "name": "張紋嘉",
+          "original_name": "張紋嘉",
+          "popularity": 0.8571,
+          "profile_path": "/5ZwZZPrguthlb910vy6GG8AzwjW.jpg",
+          "character": "",
+          "credit_id": "64463c10c8f3c4047544ee0d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "64463c1ac8f3c404f344ee08",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "",
+          "credit_id": "64463c2f058224588f3254a8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631335,
+          "known_for_department": "Acting",
+          "name": "陳俞希",
+          "original_name": "陳俞希",
+          "popularity": 0.7522,
+          "profile_path": "/viTgykljLli7lChOWlRx4Zr0E74.jpg",
+          "character": "",
+          "credit_id": "64d32f9bb6c26400adaa9a84",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3358003,
+          "known_for_department": "Acting",
+          "name": "魯文傑",
+          "original_name": "魯文傑",
+          "popularity": 1.0679,
+          "profile_path": "/uSVtHNWPggSUf9mUp40DDrDvGVZ.jpg",
+          "character": "",
+          "credit_id": "64463c4376484104d0be3d10",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 382110,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Dark City",
+          "type": "anthology series"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Dark City",
+          "type": "anthology series"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

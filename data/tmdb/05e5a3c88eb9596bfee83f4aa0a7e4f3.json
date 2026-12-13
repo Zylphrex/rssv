@@ -1,0 +1,365 @@
+{
+  "canonical_series_id": 437,
+  "title": "鐵拳英雄",
+  "english_title": "The Righteous Fists",
+  "normalized_key": "鐵拳英雄",
+  "md5": "05e5a3c88eb9596bfee83f4aa0a7e4f3",
+  "matched": true,
+  "query": "鐵拳英雄",
+  "query_source": "title",
+  "tmdb_id": 155204,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tBTJnpIfkt8yb5eFcNtqoFyls6K.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10759
+        ],
+        "id": 155204,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "鐵拳英雄",
+        "overview": "三十年代，步青雲一家來到罪惡橫行的曼谷唐仁街，父親步天下聯同聯震山與路向東反抗，壯烈犧牲。青雲弟妹亦意外失蹤，母親丁細鳳半瘋半痴。廿五年後，青雲再踏足唐仁街，認識以行騙謀生的錢芊芊。震山兒子聯棘卻成為貪汙警察，勾結彭堅與金龍為首的兩大黑幫。彭堅獨子偕未婚妻程安娜回到曼谷，他卻遇刺身亡，令兩幫爆發衝突。青雲成立華僑會，與夥伴們扶善懲惡。惟華僑會面對重重波折，幾乎潰散。眾人要覓得太平，還有漫長的路……",
+        "popularity": 5.107,
+        "poster_path": "/54Nzsq2E54m9i4nFx0h8NuDpHQz.jpg",
+        "first_air_date": "2022-01-10",
+        "softcore": false,
+        "name": "鐵拳英雄",
+        "vote_average": 6.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tBTJnpIfkt8yb5eFcNtqoFyls6K.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-01-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/chinatown",
+    "id": 155204,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-02-19",
+    "last_episode_to_air": {
+      "id": 3437909,
+      "name": "- 天下、震山之死真相揭盅",
+      "overview": "(大結局) 為了掩護芊芊將青雲送往醫院搶救，來吉、聯棘、福妹聯手頑抗主謀，還從其口中得知當年天下倒戈，與震山同歸於盡的真相。另邊廂，芊芊於危急之際出下策逼出自身功夫對付佐治與主謀，卻失控攻擊青雲……芊芊對不能自控感到痛苦不已，欲就此了結。唐仁街回復太平，青雲回想與芊芊的甜蜜回憶，其病情同時越來越嚴重。聯棘和福妹舉行婚禮，青雲在人羣中看到芊芊的身影……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-02-19",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 155204,
+      "still_path": null
+    },
+    "name": "鐵拳英雄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "鐵拳英雄",
+    "overview": "三十年代，步青雲一家來到罪惡橫行的曼谷唐仁街，父親步天下聯同聯震山與路向東反抗，壯烈犧牲。青雲弟妹亦意外失蹤，母親丁細鳳半瘋半痴。廿五年後，青雲再踏足唐仁街，認識以行騙謀生的錢芊芊。震山兒子聯棘卻成為貪汙警察，勾結彭堅與金龍為首的兩大黑幫。彭堅獨子偕未婚妻程安娜回到曼谷，他卻遇刺身亡，令兩幫爆發衝突。青雲成立華僑會，與夥伴們扶善懲惡。惟華僑會面對重重波折，幾乎潰散。眾人要覓得太平，還有漫長的路……",
+    "popularity": 5.107,
+    "poster_path": "/54Nzsq2E54m9i4nFx0h8NuDpHQz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-01-10",
+        "episode_count": 30,
+        "id": 239206,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1Ra4I2u69uQrut7oD2OhJ41o0Ik.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Bo Ching-wan / Bo Tin-ha",
+          "credit_id": "61da8b76efea7a00426369c4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Chin Chin-chin",
+          "credit_id": "61da8bb125cd85006a0f0111",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Lin Gik",
+          "credit_id": "61da8c3daf43240099c8ea85",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "",
+          "credit_id": "61da8c7e05f9cf00665ac51c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 100585,
+          "known_for_department": "Acting",
+          "name": "伍允龍",
+          "original_name": "伍允龍",
+          "popularity": 1.5335,
+          "profile_path": "/dUvw7dvUyfAiXhyzGWNV0Gd5ycN.jpg",
+          "character": "",
+          "credit_id": "61da8ca46c84920041bbb6c3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119426,
+          "known_for_department": "Acting",
+          "name": "元秋",
+          "original_name": "元秋",
+          "popularity": 2.2967,
+          "profile_path": "/5S70RuTmpHXCcyZNzx1sTjamOKw.jpg",
+          "character": "Ting Sai-fung",
+          "credit_id": "61da8dad6cf3d50042e38dbc",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "Ching On-na",
+          "credit_id": "61da8ddad6d64d001aef6bfb",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "",
+          "credit_id": "61da8e020bb076001cd7f339",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "Kam Lung",
+          "credit_id": "61da8f727352050066cac4ea",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "61da8f7f4539d0008e425579",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Pang Kin",
+          "credit_id": "61da8fc04539d00066a39964",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847710,
+          "known_for_department": "Acting",
+          "name": "陳國峰",
+          "original_name": "Chan Kwok-Fung",
+          "popularity": 0.2995,
+          "profile_path": "/4nRfkNc6IUnjQPjURU1T9GZDJ6I.jpg",
+          "character": "金灿龙",
+          "credit_id": "63ab5bc61f748b00c8b666b9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847717,
+          "known_for_department": "Acting",
+          "name": "鄭世豪",
+          "original_name": "鄭世豪",
+          "popularity": 0.5462,
+          "profile_path": "/sez2oMsfGGfJNUxlG1OghvIbqCY.jpg",
+          "character": "步青原 / 毕易 / 豆仔",
+          "credit_id": "642d459f6476540111d4d4f7",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1639531,
+          "known_for_department": "Acting",
+          "name": "王海楱",
+          "original_name": "王海楱",
+          "popularity": 0.6307,
+          "profile_path": "/zaakRVAd5MCEpT6FzRAQ7LEhwJC.jpg",
+          "character": "Lam Doh Choi",
+          "credit_id": "67962c82d4ba1725f12afb3c",
+          "order": 13
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 414443,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Chinatown",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "鐵拳英雄",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Righteous Fists",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

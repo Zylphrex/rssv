@@ -1,0 +1,309 @@
+{
+  "canonical_series_id": 886,
+  "title": "詭探",
+  "english_title": "Psycho Detective",
+  "normalized_key": "詭探",
+  "md5": "4258c4ad718aea37b9ca7b7c599908b2",
+  "matched": true,
+  "query": "詭探",
+  "query_source": "title",
+  "tmdb_id": 81563,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pCDVRuhx24irmB5CJ0hnYHXm1Ez.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 81563,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "詭探",
+        "overview": "香港警隊的「第七行動」部門，專門調查科學不能解釋之神秘案件。實幹女警遇上瘋癲茅山師父，合力調查廣告幽靈、公屋兇案、西貢結界、高街鬼屋等詭異都市傳説。",
+        "popularity": 3.7478,
+        "poster_path": "/exE2A9mUAeR0F2Z6q5nYthmJ4c5.jpg",
+        "first_air_date": "2017-05-29",
+        "softcore": false,
+        "name": "詭探",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7I3zXQzShKFjBgKz4X8fHmVllGO.jpg",
+        "genre_ids": [
+          9648,
+          10765
+        ],
+        "id": 89413,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "詭探前傳",
+        "overview": "道觀主持彭百表面是道家師父，同時是哲學賢者。先後遇上張漢忠、徐伯強、司馬至全三個年青人，並收為徒弟。四師徒屢為街坊破解鬧鬼問題，警方的第七行動組也向他們求助，四人接聯破案，成為第一代「詭探」！",
+        "popularity": 2.8615,
+        "poster_path": "/oMwQpKt7gdVbDXl1wtzkOfxtgjJ.jpg",
+        "first_air_date": "2019-04-29",
+        "softcore": false,
+        "name": "詭探前傳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 258112,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "民国侦探诡事录",
+        "overview": "張子遠、莫莉陽這對情侶偵探組合無意間被捲入了幽靈索命事件，深入虎穴，與幕後黑手進行一次次博弈，撥開層層迷霧，最終查明幽靈索命事件背後的真相。劇情跌宕起伏，反轉不斷，在為觀眾帶來一場精彩刺激的頭腦風暴的同時，著重探討了慾望與人性這一話題，劇中的反派或沉淪於慾望，或迷失於貪婪，多行不義，最後遭到了反噬。而主角張子遠和莫莉陽等人一直初心不變，始終堅守著正義與善良的品格，不懼艱險，不畏強權。最終不但找到了真相，也憑借其人性的光輝成功的感染了身邊的每一個人，化解了幕後之人周晨心中的仇恨。",
+        "popularity": 0.5599,
+        "poster_path": "/v0hCNqFe4Seoi86xtuRQwS3GpWR.jpg",
+        "first_air_date": "2024-06-28",
+        "softcore": false,
+        "name": "民國偵探詭事錄",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/pCDVRuhx24irmB5CJ0hnYHXm1Ez.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      25
+    ],
+    "first_air_date": "2017-05-29",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/psycho-detective",
+    "id": 81563,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-07-07",
+    "last_episode_to_air": {
+      "id": 2378639,
+      "name": "大結局",
+      "overview": "最後大結局，忠 Sir 踏上邪道，為名利做出違背情義的事。第七行動組受到神婆離世、Joe 退出等等重大打擊，決定解散……另一邊廂，司馬至全被邪人所害，背上罪名被迫逃亡；方怡為了找出一切真相，決定做出與她的科學理性完全相反的決定！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-07-07",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 81563,
+      "still_path": "/tsy7WQjWF2305xonu5cV1s6rPDN.jpg"
+    },
+    "name": "詭探",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "詭探",
+    "overview": "香港警隊的「第七行動」部門，專門調查科學不能解釋之神秘案件。實幹女警遇上瘋癲茅山師父，合力調查廣告幽靈、公屋兇案、西貢結界、高街鬼屋等詭異都市傳説。",
+    "popularity": 3.7478,
+    "poster_path": "/exE2A9mUAeR0F2Z6q5nYthmJ4c5.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      },
+      {
+        "id": 116064,
+        "logo_path": null,
+        "name": "香港电视娱乐",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-05-29",
+        "episode_count": 30,
+        "id": 107733,
+        "name": "第 1 季",
+        "overview": "香港警隊的「第七行動」部門，專門調查科學不能解釋之神秘案件。實幹女警遇上瘋癲茅山師父，合力調查廣告幽靈、公屋兇案、西貢結界、高街鬼屋等詭異都市傳説。",
+        "poster_path": "/jnfoOaoPevX2mbxvghsm2Wh7tmP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1558964,
+          "known_for_department": "Acting",
+          "name": "邵仲衡",
+          "original_name": "邵仲衡",
+          "popularity": 0.9515,
+          "profile_path": "/9VNKWjo22ItlIYRbHYIykgTy8dU.jpg",
+          "character": "",
+          "credit_id": "68c582bd5df7dd11032b3874",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92833,
+          "known_for_department": "Acting",
+          "name": "尹揚明",
+          "original_name": "尹揚明",
+          "popularity": 1.089,
+          "profile_path": "/8agLdueNkpvOvwXVthDbuaO0bEW.jpg",
+          "character": "",
+          "credit_id": "68c582cb42c2865a85088e68",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "",
+          "credit_id": "68c582d319dfbe1214acadc5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "",
+          "credit_id": "68c582e0346e7a341d2b38d6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1272816,
+          "known_for_department": "Acting",
+          "name": "余曉彤",
+          "original_name": "余曉彤",
+          "popularity": 0.5019,
+          "profile_path": "/yYF3lmxKCniZSebjzUgAye5xlb3.jpg",
+          "character": "",
+          "credit_id": "68c582eca12089997daa3c65",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2595841,
+          "known_for_department": "Acting",
+          "name": "楊偲泳",
+          "original_name": "楊偲泳",
+          "popularity": 0.8404,
+          "profile_path": "/7dZLxDa7aeHfAOVpImsPRWjvMkv.jpg",
+          "character": "",
+          "credit_id": "68c582f45a7033ae2da92b48",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5893815,
+          "known_for_department": "Writing",
+          "name": "黃志邦",
+          "original_name": "黃志邦",
+          "popularity": 0.3929,
+          "profile_path": null,
+          "credit_id": "694a23c229dcd3763f7ac871",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 330776,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "诡探",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Detective Psycho",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

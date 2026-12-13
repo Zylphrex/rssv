@@ -1,0 +1,172 @@
+{
+  "canonical_series_id": 758,
+  "title": "學警出更",
+  "english_title": "On The First Beat",
+  "normalized_key": "學警出更",
+  "md5": "bd6e445be5a0fffbfb411f86563999f6",
+  "matched": true,
+  "query": "學警出更",
+  "query_source": "title",
+  "tmdb_id": 344306,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 344306,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "學警出更",
+        "overview": "",
+        "popularity": 0.3472,
+        "poster_path": "/ifskCSVYplbDSd0Tx7uUyJUYPwq.jpg",
+        "first_air_date": "2007-06-11",
+        "softcore": false,
+        "name": "學警出更",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2007-06-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 344306,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2007-09-10",
+    "last_episode_to_air": {
+      "id": 8200269,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-09-10",
+      "episode_number": 30,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 344306,
+      "still_path": null
+    },
+    "name": "學警出更",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "學警出更",
+    "overview": "",
+    "popularity": 0.3472,
+    "poster_path": "/ifskCSVYplbDSd0Tx7uUyJUYPwq.jpg",
+    "production_companies": [
+      {
+        "id": 322035,
+        "logo_path": null,
+        "name": "香港电视广播有限公司",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2007-06-11",
+        "episode_count": 30,
+        "id": 561621,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "钟立文",
+          "credit_id": "6b0e6bc7c0d15ad206ee5c9d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "张景峰",
+          "credit_id": "6b0e6be9c0d15ad206ee5ca0",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt1527418",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 84418,
+      "tvrage_id": null,
+      "wikidata_id": "Q5113165",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "斗气冤家好兄弟",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "学警出更",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

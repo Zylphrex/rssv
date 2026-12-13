@@ -1,0 +1,517 @@
+{
+  "canonical_series_id": 1128,
+  "title": "天命之戰",
+  "english_title": "The Chosen One",
+  "normalized_key": "天命之戰",
+  "md5": "391d3fa9e5511fd1fbb4a0e38690e40b",
+  "matched": true,
+  "query": "The Chosen One",
+  "query_source": "english_title",
+  "tmdb_id": 221823,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          10759
+        ],
+        "id": 221823,
+        "origin_country": [
+          "NG"
+        ],
+        "original_language": "en",
+        "original_name": "Jay Jay: The Chosen One",
+        "overview": "",
+        "popularity": 0.728,
+        "poster_path": null,
+        "first_air_date": "2023-04-06",
+        "softcore": false,
+        "name": "Jay Jay: The Chosen One",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2QmE2JxtUYEWHNbGzOTNg4qv6mX.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 18078,
+        "origin_country": [
+          "PH"
+        ],
+        "original_language": "tl",
+        "original_name": "Sugo",
+        "overview": "",
+        "popularity": 18.0529,
+        "poster_path": "/rMsHJ4kpSSWKJtWL5RBEvzQgm7W.jpg",
+        "first_air_date": "2005-07-04",
+        "softcore": false,
+        "name": "Sugo",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tHUTky5uZdpngfChbJzUgrrcCOW.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 223400,
+        "origin_country": [
+          "MX"
+        ],
+        "original_language": "es",
+        "original_name": "El elegido",
+        "overview": "喬迪十二歲，住在南下加州，發現自己擁有和耶穌相似的力量。他會回應使命的召喚，實現自己的命運嗎？",
+        "popularity": 5.6318,
+        "poster_path": "/9FXAxIL08jokkah8SR6dxvAJQG.jpg",
+        "first_air_date": "2023-08-16",
+        "softcore": false,
+        "name": "天命所歸",
+        "vote_average": 6.1,
+        "vote_count": 70
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6o7hrNBOOFf5QHyeJtEisbwB37S.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 300599,
+        "origin_country": [
+          "RU"
+        ],
+        "original_language": "ru",
+        "original_name": "Избранный",
+        "overview": "",
+        "popularity": 7.5708,
+        "poster_path": "/sy1yBZkiWqDcUJlbMQ8dQ8iEbMn.jpg",
+        "first_air_date": "2025-09-01",
+        "softcore": false,
+        "name": "Избранный",
+        "vote_average": 6.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yOcNDSOVgImo0uBEPVReE9dLMO9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 90290,
+        "origin_country": [
+          "BR"
+        ],
+        "original_language": "pt",
+        "original_name": "O Escolhido",
+        "overview": "三位醫生決心要把茲卡病毒疫苗帶到偏遠的潘特納爾，他們和一位信仰治療者起了衝突，還深陷他的邪教疑雲中。\n\n此節目改編自墨西哥影集《Niño Santo》，由《Dragons of Ether》的作者拉斐爾·德拉空與著有《Keeping Up with Magic》的卡羅麗娜·芒霍斯，兩人聯手改寫。",
+        "popularity": 3.7518,
+        "poster_path": "/kbAheGTyuU0vCWOjzeFkd24bPuJ.jpg",
+        "first_air_date": "2019-06-28",
+        "softcore": false,
+        "name": "疫戰神人",
+        "vote_average": 6.7,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ArT7KVK1J1wbGmYBX0xafjlUnEQ.jpg",
+        "genre_ids": [
+          16,
+          9648,
+          10765
+        ],
+        "id": 297092,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "谷围南亭",
+        "overview": "",
+        "popularity": 3.5368,
+        "poster_path": "/t05KFFkjQErl8lANZiP6IiPD4u2.jpg",
+        "first_air_date": "2025-09-30",
+        "softcore": false,
+        "name": "谷围南亭",
+        "vote_average": 7.333,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hPkTlyxdtTEK5k4jDYqR7HeqefL.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765
+        ],
+        "id": 101023,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "望古神话之天选者",
+        "overview": "堡壘紀元 2115 年，邊境部隊出身的女少校“位沁”，來到中央堡壘參加天選者選拔，並因暗中追查“邊境慘案”而屢遭暗殺。此時，堡壘頭號公敵“元一”策動了一場詭譎浩大的反抗行動。一時間，各方勢力都被捲入這場行動。",
+        "popularity": 2.8944,
+        "poster_path": "/rknGDmTMvF87WQkWO9CjwZkx3Cm.jpg",
+        "first_air_date": "2020-04-07",
+        "softcore": false,
+        "name": "望古神話之天選者",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pJa2T0RQ1aWQbuXzEKjTocTlvHJ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 295115,
+        "origin_country": [
+          "DE"
+        ],
+        "original_language": "de",
+        "original_name": "Dalai Lama - Schicksalsjahre eines Auserwählten",
+        "overview": "",
+        "popularity": 1.3256,
+        "poster_path": "/hMWvRv9gHvgWcbOALABJtghZBiL.jpg",
+        "first_air_date": "2025-07-01",
+        "softcore": false,
+        "name": "Dalai Lama - Schicksalsjahre eines Auserwählten",
+        "vote_average": 7.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qyzNzxhnut8CR2dEFY1PvgOEt3X.jpg",
+        "genre_ids": [
+          10765,
+          35
+        ],
+        "id": 230622,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "勇者ヨシヒコと導かれし七人",
+        "overview": "為了對抗強大的天空魔王，佛祖（佐藤二朗 飾）再度復活了義彥（山田孝之 飾）一行人，這一次，僅靠他們的力量無法打敗魔王，他們所要做的最重要的事情，就是尋找七位被選中的同伴，這些人散落在各個村落之中，持有的憑證是會發光的珠子，有了這些珠子，便可以在最終的戰鬥中召喚這些同伴。\n\n就這樣，義彥、團丈（宅麻伸 飾）、美列布（室毅 飾）和阿紫（木南晴夏 飾）踏上旅途。全村人都在跳舞的歌劇之村，充斥著小偷的盜賊之村，白天寂靜無人夜裏喪屍橫行的殭屍之村，在這些村落裏，義彥他們會又怎樣的奇遇呢？當夥伴集結完畢，他們是否又能如之前一樣，打敗魔王，獲得最終的勝利呢？",
+        "popularity": 3.9093,
+        "poster_path": "/t8Fc15mPuJR1NPIOVwazH4GoVZq.jpg",
+        "first_air_date": "2016-10-08",
+        "softcore": false,
+        "name": "勇者義彥與被引導的七人",
+        "vote_average": 7.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rv6BylXzLOmp3xxkTKNmDTP4fWm.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 122027,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "我不是笨小孩",
+        "overview": "《我不是笨小孩》是一部長時間觀察閲讀障礙兒童成長的紀錄片。通過對三個閲讀障礙兒童家庭長達三年的系統追蹤跟拍，真實而深入地反映了他們的生存困境和成長變化，以及家長、教師和孩子們的不懈努力。",
+        "popularity": 0.4429,
+        "poster_path": "/cciBe541Lk0IPfqkclHc55Jp5ko.jpg",
+        "first_air_date": "2021-01-25",
+        "softcore": false,
+        "name": "我不是笨小孩",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tsnpSmXTSnLttpRIJHGoZXml8n3.jpg",
+        "genre_ids": [
+          9648,
+          10765,
+          18
+        ],
+        "id": 98638,
+        "origin_country": [
+          "SE"
+        ],
+        "original_language": "sv",
+        "original_name": "De utvalda",
+        "overview": "",
+        "popularity": 2.2901,
+        "poster_path": "/ymiNmckfa6feHwe0jnshtndHVGw.jpg",
+        "first_air_date": "2020-01-17",
+        "softcore": false,
+        "name": "De utvalda",
+        "vote_average": 5.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          9648,
+          10765
+        ],
+        "id": 88349,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "诡使神差",
+        "overview": "《詭使神差》是由曹大偉執導，馮建宇、彭渤、王藴凡、陶思源、餘心恬聯袂主演的幽默荒誕黑色喜劇網路劇。\n\n本劇主要講述男主角肖逸、吳信、尹正風三人被錯錄入命運系統中，受邀成為守命人，重回人間，奔波於營救「將死者」的故事。",
+        "popularity": 1.1869,
+        "poster_path": "/tfCw6buZOLUeoq2hW03HUyALcOc.jpg",
+        "first_air_date": "2019-01-01",
+        "softcore": false,
+        "name": "詭使神差",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 12
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-04-06",
+    "genres": [
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.showmax.com/za/stream/series/jay-jay-the-chosen-one/b77539b8-0f2e-3bef-881a-4b7e83ed1ebb",
+    "id": 221823,
+    "in_production": true,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2023-06-29",
+    "last_episode_to_air": {
+      "id": 5586102,
+      "name": "第 13 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-06-29",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 17,
+      "season_number": 1,
+      "show_id": 221823,
+      "still_path": null
+    },
+    "name": "Jay Jay: The Chosen One",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2265,
+        "logo_path": "/q34eWeq5RcHA17V5nwneKSrGy4g.png",
+        "name": "Showmax",
+        "origin_country": ""
+      }
+    ],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "NG"
+    ],
+    "original_language": "en",
+    "original_name": "Jay Jay: The Chosen One",
+    "overview": "",
+    "popularity": 0.728,
+    "poster_path": null,
+    "production_companies": [
+      {
+        "id": 195205,
+        "logo_path": null,
+        "name": "Nihilent Limited",
+        "origin_country": ""
+      },
+      {
+        "id": 195206,
+        "logo_path": null,
+        "name": "5th Dimension",
+        "origin_country": ""
+      },
+      {
+        "id": 195207,
+        "logo_path": null,
+        "name": "I-Realities",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "IN",
+        "name": "India"
+      },
+      {
+        "iso_3166_1": "ZA",
+        "name": "South Africa"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-04-06",
+        "episode_count": 13,
+        "id": 331618,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "In Production",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3953212,
+          "known_for_department": "Acting",
+          "name": "Junior-Prince Unigwe",
+          "original_name": "Junior-Prince Unigwe",
+          "popularity": 0.0129,
+          "profile_path": null,
+          "character": "Jay Jay (voice)",
+          "credit_id": "6407648ebbd0b0007c481c4a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1174434,
+          "known_for_department": "Acting",
+          "name": "Chinedu Ikedieze",
+          "original_name": "Chinedu Ikedieze",
+          "popularity": 0.2984,
+          "profile_path": null,
+          "character": "(voice)",
+          "credit_id": "640764c73e2ec800c9163659",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3646002,
+          "known_for_department": "Acting",
+          "name": "Samuel Ajibola",
+          "original_name": "Samuel Ajibola",
+          "popularity": 0.138,
+          "profile_path": null,
+          "character": "(voice)",
+          "credit_id": "640764d07f4f21007f7f89f7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2857112,
+          "known_for_department": "Acting",
+          "name": "Eric Obinna",
+          "original_name": "Eric Obinna",
+          "popularity": 0.2178,
+          "profile_path": null,
+          "character": "(voice)",
+          "credit_id": "640764dec8f3c40083d60fc1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3048240,
+          "known_for_department": "Acting",
+          "name": "Mena Sodje",
+          "original_name": "Mena Sodje",
+          "popularity": 0.1623,
+          "profile_path": "/u7k4i7ND9uqLtqSFr1CYlGcuwRD.jpg",
+          "character": "(voice)",
+          "credit_id": "640764e63e2ec800c9163662",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3953223,
+          "known_for_department": "Acting",
+          "name": "Lexan Peters",
+          "original_name": "Lexan Peters",
+          "popularity": 0.2118,
+          "profile_path": null,
+          "character": "(voice)",
+          "credit_id": "640765283e2ec800d8a6042e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2807828,
+          "known_for_department": "Acting",
+          "name": "Pamilerin Ayodeji",
+          "original_name": "Pamilerin Ayodeji",
+          "popularity": 0.2429,
+          "profile_path": null,
+          "character": "(voice)",
+          "credit_id": "6407653dc8f3c4007c6fec9d",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt27045689",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "ZA",
+          "rating": "PG"
+        }
+      ]
+    }
+  },
+  "fallback_query": "The Chosen One"
+}

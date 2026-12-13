@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 1180,
+  "title": "香港系列之細間始終你好",
+  "english_title": "Hong Kong: Never Too Small",
+  "normalized_key": "香港系列之細間始終你好",
+  "md5": "afec54fd0516811d061351b2930de71e",
+  "matched": true,
+  "query": "香港系列之細間始終你好",
+  "query_source": "title",
+  "tmdb_id": 322194,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qEh5U5zk5VhQ0K4S00tZnznkYpO.jpg",
+        "genre_ids": [],
+        "id": 322194,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "香港系列之細間始終你好",
+        "overview": "",
+        "popularity": 0.0361,
+        "poster_path": "/sj9e2UJ8Oja6lggTINdqiSwvFTm.jpg",
+        "first_air_date": "2026-02-28",
+        "softcore": false,
+        "name": "香港系列之細間始終你好",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qEh5U5zk5VhQ0K4S00tZnznkYpO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-02-28",
+    "genres": [],
+    "homepage": "",
+    "id": 322194,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-03-14",
+    "last_episode_to_air": {
+      "id": 7258571,
+      "name": "第 3 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-14",
+      "episode_number": 3,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 322194,
+      "still_path": null
+    },
+    "name": "香港系列之細間始終你好",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 3,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "香港系列之細間始終你好",
+    "overview": "",
+    "popularity": 0.0361,
+    "poster_path": "/sj9e2UJ8Oja6lggTINdqiSwvFTm.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-02-28",
+        "episode_count": 3,
+        "id": 515862,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

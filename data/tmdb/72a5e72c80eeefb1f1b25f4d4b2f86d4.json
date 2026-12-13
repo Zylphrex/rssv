@@ -1,0 +1,423 @@
+{
+  "canonical_series_id": 444,
+  "title": "愛上我的衰神",
+  "english_title": "Hello Misfortune",
+  "normalized_key": "愛上我的衰神",
+  "md5": "72a5e72c80eeefb1f1b25f4d4b2f86d4",
+  "matched": true,
+  "query": "愛上我的衰神",
+  "query_source": "title",
+  "tmdb_id": 154195,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hm95E38HKiEZrnG0FuMjK8SjFb8.jpg",
+        "genre_ids": [
+          10765,
+          9648,
+          18
+        ],
+        "id": 154195,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛上我的衰神",
+        "overview": "由多個維度組成的世界裏，潘小渝於第一維度「人間」死後，進入第二維度，後來加入人生管理局成為新手「命運管理員」。小渝要管理的對象是人間送餐員陳北河，北河每天日曬雨淋，賺取微薄收入，家人卻漠不關心，生活的挫折已將他壓得喘不過氣，還要承受「衰神」小渝在工作期間派發的黴運……小渝漸漸同情北河，此時北河也發現這名神秘女子暗中幫了自己許多忙，兩人及後更不顧一切，發展出一段可能沒結果的愛情故事……",
+        "popularity": 2.0075,
+        "poster_path": "/4QVFvxE8j1TrMGpXJsMmfnR9dNY.jpg",
+        "first_air_date": "2021-12-27",
+        "softcore": false,
+        "name": "愛上我的衰神",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hm95E38HKiEZrnG0FuMjK8SjFb8.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-12-27",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/hellomissfortune_134052/Hello-Missfortune/",
+    "id": 154195,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-01-07",
+    "last_episode_to_air": {
+      "id": 3410164,
+      "name": "- 小渝與北河情侶般相處",
+      "overview": "(大結局) 北河一直輪迴於當日未能救助小渝的痛苦中，無法自拔。小渝終找到北河的意識，原諒並鼓勵他，令北河從昏迷中甦醒過來。嘉倩想在身上紋上火龍果，Santino 現身阻止……Santino 可升上第三維度，向秀玉表白心意，想邀她一同離開；崑崙喝至酩酊大醉，被秀玉與 Santino 發現其身分。小渝突然出現，與北河同遊校園，二人儼如情侶般拍拖牽手。北河以為終可和小渝正式走在一起，豈料……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-01-07",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 154195,
+      "still_path": "/esA4JKWtEHcXxHyZTzqIwLhEZj7.jpg"
+    },
+    "name": "愛上我的衰神",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛上我的衰神",
+    "overview": "由多個維度組成的世界裏，潘小渝於第一維度「人間」死後，進入第二維度，後來加入人生管理局成為新手「命運管理員」。小渝要管理的對象是人間送餐員陳北河，北河每天日曬雨淋，賺取微薄收入，家人卻漠不關心，生活的挫折已將他壓得喘不過氣，還要承受「衰神」小渝在工作期間派發的黴運……小渝漸漸同情北河，此時北河也發現這名神秘女子暗中幫了自己許多忙，兩人及後更不顧一切，發展出一段可能沒結果的愛情故事……",
+    "popularity": 2.0075,
+    "poster_path": "/4QVFvxE8j1TrMGpXJsMmfnR9dNY.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-12-27",
+        "episode_count": 10,
+        "id": 237296,
+        "name": "第 1 季",
+        "overview": "由多個維度組成的世界裏，潘小渝（陳嘉慧 飾）於第一維度「人間」死後，進入第二維度，後來加入人生管理局成為新手「命運管理員」。小渝要管理的對象是人間送餐員陳北河（胡鴻鈞 飾），北河每天日曬雨淋，賺取微薄收入，家人卻漠不關心，生活的挫折已將他壓得喘不過氣，還要承受「衰神」小渝在工作期間派發的黴運……小渝漸漸同情北河，此時北河也發現這名神秘女子暗中幫了自己許多忙，兩人及後更不顧一切，發展出一段可能沒結果的愛情故事",
+        "poster_path": "/4QVFvxE8j1TrMGpXJsMmfnR9dNY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "Poon Siu-yu",
+          "credit_id": "61c8e6a3647654001c96141c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071065,
+          "known_for_department": "Acting",
+          "name": "胡鴻鈞",
+          "original_name": "Hubert Wu",
+          "popularity": 0.911,
+          "profile_path": "/wUwG6yplwRoIrQChpbUB0LEehfQ.jpg",
+          "character": "Chan Pei-ho",
+          "credit_id": "61c8e68063a69500416d6a6e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196016,
+          "known_for_department": "Acting",
+          "name": "麥美恩",
+          "original_name": "麥美恩",
+          "popularity": 0.9706,
+          "profile_path": "/zhx0RbFuAB3NpsShaNwDts9PcdW.jpg",
+          "character": "Pau Sau-yuk",
+          "credit_id": "61c8e6ddf5f1c50061b8de6b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "Santino",
+          "credit_id": "61c8e6c53e6f2b006027b4fb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1274608,
+          "known_for_department": "Acting",
+          "name": "謝雪心",
+          "original_name": "謝雪心",
+          "popularity": 1.2867,
+          "profile_path": "/4K66G20ntTiQX3hPD9tHIaTHLE2.jpg",
+          "character": "Bong Yeung Ka-sin",
+          "credit_id": "61c8e6f763a69500416d6b6f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "Lam Sze-mei",
+          "credit_id": "61c8e6b5a055ef008e467065",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "Szema Kwan-leun",
+          "credit_id": "61c8e6eabe2d4900421fc4c8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3359545,
+          "known_for_department": "Acting",
+          "name": "程浩駿",
+          "original_name": "程浩駿",
+          "popularity": 0.3271,
+          "profile_path": "/rn88a9JNAMw90BMGlroHf9exsOM.jpg",
+          "character": "Chung Chi-bin",
+          "credit_id": "61c8ef8aecaef500679d419e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3359539,
+          "known_for_department": "Acting",
+          "name": "谷婭溦",
+          "original_name": "谷娅溦",
+          "popularity": 0.4562,
+          "profile_path": "/ohVhmtEEHGbfrmgfxd0R1Z2xvjU.jpg",
+          "character": "Kam-yan",
+          "credit_id": "61c8ed22549dda0065ad0d31",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3359543,
+          "known_for_department": "Acting",
+          "name": "許俊豪",
+          "original_name": "許俊豪",
+          "popularity": 0.5048,
+          "profile_path": "/beUkzNpAi1BVjpbD7KnXN7Rc59e.jpg",
+          "character": "Alvin Tau Jit-yan",
+          "credit_id": "61c8ee7ecdbaff0064bcaea7",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3359548,
+          "known_for_department": "Acting",
+          "name": "吳珮如",
+          "original_name": "吳珮如",
+          "popularity": 0.2192,
+          "profile_path": "/k5k2pZpoRxVpppFVhre1I0zSGqY.jpg",
+          "character": "Chan Lai-chi",
+          "credit_id": "61c8f079e72fe800417c6a71",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "Chan Chuen",
+          "credit_id": "643a2245e8d0b402ec9dfc92",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136400,
+          "known_for_department": "Acting",
+          "name": "鄭詩君",
+          "original_name": "鄭詩君",
+          "popularity": 1.0194,
+          "profile_path": "/lO0Xj0q6EZKgBjE53cPfaPuXxXm.jpg",
+          "character": "Fa",
+          "credit_id": "643a2254b6c26404c039a053",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4832277,
+          "known_for_department": "Writing",
+          "name": "楊雪兒",
+          "original_name": "杨雪儿",
+          "popularity": 0.2631,
+          "profile_path": null,
+          "credit_id": "66961bb4a5834eb8f77800a0",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4832310,
+          "known_for_department": "Writing",
+          "name": "劉智玲",
+          "original_name": "刘智玲",
+          "popularity": 0.1165,
+          "profile_path": null,
+          "credit_id": "6696288db34b37d6de73ae53",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4832311,
+          "known_for_department": "Writing",
+          "name": "周曉紅",
+          "original_name": "周晓红",
+          "popularity": 0.046,
+          "profile_path": null,
+          "credit_id": "669628cf1cbf8f0327359cbf",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4832313,
+          "known_for_department": "Directing",
+          "name": "黃穎珊",
+          "original_name": "黄颖珊",
+          "popularity": 0.0686,
+          "profile_path": null,
+          "credit_id": "6696293e0206db610848e704",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2463792,
+          "known_for_department": "Creator",
+          "name": "方駿釗",
+          "original_name": "方駿釗",
+          "popularity": 0.5128,
+          "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg",
+          "credit_id": "669629e39b21878805f3afe9",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt29880057",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 413863,
+      "tvrage_id": null,
+      "wikidata_id": "Q108692758",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Hello Missfortune",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Hello Misfortune",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "愛上我的衰神",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Hello Miss Fortune",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

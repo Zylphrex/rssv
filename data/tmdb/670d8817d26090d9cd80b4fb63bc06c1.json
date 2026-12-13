@@ -1,0 +1,415 @@
+{
+  "canonical_series_id": 280,
+  "title": "公私三文治",
+  "english_title": "Everybody Loves Somebody",
+  "normalized_key": "公私三文治",
+  "md5": "670d8817d26090d9cd80b4fb63bc06c1",
+  "matched": true,
+  "query": "公私三文治",
+  "query_source": "title",
+  "tmdb_id": 109856,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/90X53sNciuCiUzKcF0rsxW1LRmb.jpg",
+        "genre_ids": [],
+        "id": 109856,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "公私三文治",
+        "overview": "故事主線講述一名開通的爺爺張通，因兒子及媳婦突於飛機失事，他遂負起照顧男孫子輝，孫女佩玲、佩麗、佩珊的責任。一家人相親相愛，卻又常因各人性格不同，產生不少拗撬，發生很多事故。子輝畢業後，進入廣告公司工作。故事會從子輝這個人物，帶出辦公室政治，將其中種種矛盾之處，以嬉笑怒罵的方式加以諷刺，令人會心微笑。",
+        "popularity": 13.5475,
+        "poster_path": "/oFX2Ud80picLNcAzBRJUCP9GnyG.jpg",
+        "first_air_date": "1989-07-10",
+        "softcore": false,
+        "name": "公私三文治",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/90X53sNciuCiUzKcF0rsxW1LRmb.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1989-07-10",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/everybodylovessomebody_118380/EVERYBODY-LOVES-SOMEBODY/",
+    "id": 109856,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-10-22",
+    "last_episode_to_air": {
+      "id": 3681461,
+      "name": "完結篇 (六)",
+      "overview": "朗與玲忙碌地預備婚事，他們叫朋友到他們家裏去，輝意外地和 Joanne 一起出現，各人對此都感高興。\n\nCindy 有孕，同時佳找到更有前途的工作，他很高興 Cindy 在這時候懷孕。\n\n德妻因為麻雀打輸了而不快，她又怪德在買給佳的禮物太貴，德為其妻的態度感到生氣。\n\n在結婚當日，所有朋友都來道賀一對新人，聰也帶新女友出現，終於愉快收場。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-10-22",
+      "episode_number": 77,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 109856,
+      "still_path": null
+    },
+    "name": "公私三文治",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 77,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "公私三文治",
+    "overview": "故事主線講述一名開通的爺爺張通，因兒子及媳婦突於飛機失事，他遂負起照顧男孫子輝，孫女佩玲、佩麗、佩珊的責任。一家人相親相愛，卻又常因各人性格不同，產生不少拗撬，發生很多事故。子輝畢業後，進入廣告公司工作。故事會從子輝這個人物，帶出辦公室政治，將其中種種矛盾之處，以嬉笑怒罵的方式加以諷刺，令人會心微笑。",
+    "popularity": 13.5475,
+    "poster_path": "/oFX2Ud80picLNcAzBRJUCP9GnyG.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-07-10",
+        "episode_count": 77,
+        "id": 162796,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/oFX2Ud80picLNcAzBRJUCP9GnyG.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "",
+          "credit_id": "6212040c96670e00417ef991",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174084,
+          "known_for_department": "Acting",
+          "name": "曾華倩",
+          "original_name": "曾華倩",
+          "popularity": 1.3489,
+          "profile_path": "/Ai8aHTmCxoDpOUwFIChyJo50dlE.jpg",
+          "character": "",
+          "credit_id": "621203d3e0ca7f004375ab46",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2080207,
+          "known_for_department": "Acting",
+          "name": "楊羚",
+          "original_name": "楊羚",
+          "popularity": 1.3744,
+          "profile_path": "/qMx3sI2bxdaTTcp4VSwVXQDHYf0.jpg",
+          "character": "",
+          "credit_id": "621203f0d100b60042fec80b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "",
+          "credit_id": "6212044741465c001b877131",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990778,
+          "known_for_department": "Acting",
+          "name": "林蛟",
+          "original_name": "Lam Kau",
+          "popularity": 0.8473,
+          "profile_path": "/7P4smSKH60iAvfFI9Xg6Eu6m9mL.jpg",
+          "character": "",
+          "credit_id": "642faa2f9a6435065eacdc97",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "6212040420e6a5006841e1e1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3242833,
+          "known_for_department": "Acting",
+          "name": "楊美儀",
+          "original_name": "Angela Yeung",
+          "popularity": 0.3141,
+          "profile_path": "/oqfDOABbvHMu8ywpaM1BxoLi0Az.jpg",
+          "character": "",
+          "credit_id": "642fab2c1f98d101f6452447",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1576140,
+          "known_for_department": "Acting",
+          "name": "顏國樑",
+          "original_name": "顏國樑",
+          "popularity": 0.8685,
+          "profile_path": "/baMCXrJr1SLTjpuNC33ZDnZJHme.jpg",
+          "character": "",
+          "credit_id": "6212043d89b561001b7efd6c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2229166,
+          "known_for_department": "Acting",
+          "name": "周國麟",
+          "original_name": "Chow Kwok-Lun",
+          "popularity": 0.1839,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "69f98c7c82eea8b6d2795de7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1171386,
+          "known_for_department": "Acting",
+          "name": "李婉華",
+          "original_name": "李婉華",
+          "popularity": 1.4125,
+          "profile_path": "/qhewnFSse7fTMzBfy3dOoN6sCDw.jpg",
+          "character": "",
+          "credit_id": "621203dfe0ca7f004375ab62",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "62120414a84ff70020d7f991",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2147724,
+          "known_for_department": "Acting",
+          "name": "韋以茵",
+          "original_name": "韋以茵",
+          "popularity": 0.6869,
+          "profile_path": "/vUiWNiMooml0prg113rnzJ5smKO.jpg",
+          "character": "",
+          "credit_id": "69f9a1d2b63fc3cf63e9c278",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5385437,
+          "known_for_department": "Acting",
+          "name": "林燕明",
+          "original_name": "林燕明",
+          "popularity": 0.2839,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "69ff5bb55f96a0f0eeed77bf",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5385421,
+          "known_for_department": "Acting",
+          "name": "侯蔚雲",
+          "original_name": "侯蔚雲",
+          "popularity": 0.1294,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "69ff5bad68d38b8220317236",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "642fab3e310325009a20b24a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135378,
+          "known_for_department": "Acting",
+          "name": "杜麗莎",
+          "original_name": "杜麗莎",
+          "popularity": 1.1389,
+          "profile_path": "/euY8raVYghh4Gy3sxxYErt6Ll1F.jpg",
+          "character": "",
+          "credit_id": "642fab469a643506f1af9879",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1425770,
+          "known_for_department": "Acting",
+          "name": "謝月美",
+          "original_name": "謝月美",
+          "popularity": 0.7488,
+          "profile_path": "/8lCkIWAU4NMtyoCzPHq7cOYkAPY.jpg",
+          "character": "",
+          "credit_id": "642faae2b2681f00d56b32a2",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3998786,
+          "known_for_department": "Acting",
+          "name": "鄭豔鳳",
+          "original_name": "Cheng Yim-Fung",
+          "popularity": 0.3032,
+          "profile_path": "/tWFzOyarmsDaB3D3uafLakri2HV.jpg",
+          "character": "",
+          "credit_id": "643026306dea3a0096dba294",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "642fab62e92d83011306d2d5",
+          "order": 18
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1372991,
+          "known_for_department": "Writing",
+          "name": "張小嫻",
+          "original_name": "Cheung Siu-Han",
+          "popularity": 0.3729,
+          "profile_path": null,
+          "credit_id": "66b4bb3b2b5ba3c5ab93a185",
+          "department": "Writing",
+          "job": "Screenplay"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Everybody Loves Somebody",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

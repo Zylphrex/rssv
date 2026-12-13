@@ -1,0 +1,245 @@
+{
+  "canonical_series_id": 268,
+  "title": "刑事情報科",
+  "english_title": "C.I.B. Files",
+  "normalized_key": "刑事情報科",
+  "md5": "3c64121a9cb82e231a0c4859e135c0d4",
+  "matched": true,
+  "query": "刑事情報科",
+  "query_source": "title",
+  "tmdb_id": 8052,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o4vQQZwZbHh5tyFxiPras0M96N6.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 8052,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "刑事情報科",
+        "overview": "鍾信（林保怡 飾）和鍾正（王喜 飾）是情同手足的親兄弟，兩人共同隸屬於情報科，一人負責監聽和發展線人，一人負責分析情報。身處繁華而又忙碌的香港，警局裏工作和任務的繁重可想而知，鍾信和鍾正一心想要背負起肩上沉重的責任，卻疎忽了他們生命中最重要亦最珍貴的人。\n\n鍾信和妻子程美麗（伍詠薇 飾）結婚多年，聚少離多，彼此之間感情早就所剩無幾，而鍾正和女友許心言（邵美琪 飾）之間亦分分合合總無定數。巧合的是，許心言竟在誤打誤撞之中來到了程美麗所在的雜志社工作，成為了她的下屬，在這兩個女人之間，一場明爭暗鬥正在悄悄拉開序幕。",
+        "popularity": 4.7284,
+        "poster_path": "/4HkoBPjPDP0MnQr33IXPeBzpA8n.jpg",
+        "first_air_date": "2006-08-14",
+        "softcore": false,
+        "name": "刑事情報科",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/o4vQQZwZbHh5tyFxiPras0M96N6.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2006-08-14",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/cibfiles_103111/C.I.B.-Files/",
+    "id": 8052,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2006-09-08",
+    "last_episode_to_air": {
+      "id": 3236267,
+      "name": "偉倫説謊嫌疑大增（大結局）",
+      "overview": "偉倫回來，主要是想與心言重修舊好，但心言處處迴避，更搬到美麗家中居住；另一方面，CIB 發現偉倫的回港時間與申報有異，對他展開調查。\n\nElaine 再找美麗，希望她交出恩強通姦證據，美麗感到不勝其煩。\n\n恩強欲除去美麗，竟向心言提出晉升她為總編輯，心言感到事有蹊蹺，本欲通知美麗，一時卻未能找到她，心言焦急。\n\nJoey 認出偉倫早月前已經回港，更與一女子在時鐘酒店消遣，令心言聯想到偉倫有可能是謀害鍾正之人，所以到鍾正家查探，怎料遇上偉倫，但心言不明情由地，將偉倫擊暈。\n\nSimon 在警署內發難，奪去警鎗指嚇鍾正，而明華與嘉年剛巧返回總部，鍾正面對 Simon 毫無懼色，千鈞一髮之際，浩祥及時趕到開鎗擊殺 Simon，眾人總算逃過一劫。\n\n但是美麗在誌社中，被陷入瘋狂狀態的 Wendy 從背後刺了一刀。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2006-09-08",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 8052,
+      "still_path": null
+    },
+    "name": "刑事情報科",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "刑事情報科",
+    "overview": "鍾信（林保怡 飾）和鍾正（王喜 飾）是情同手足的親兄弟，兩人共同隸屬於情報科，一人負責監聽和發展線人，一人負責分析情報。身處繁華而又忙碌的香港，警局裏工作和任務的繁重可想而知，鍾信和鍾正一心想要背負起肩上沉重的責任，卻疎忽了他們生命中最重要亦最珍貴的人。\n\n鍾信和妻子程美麗（伍詠薇 飾）結婚多年，聚少離多，彼此之間感情早就所剩無幾，而鍾正和女友許心言（邵美琪 飾）之間亦分分合合總無定數。巧合的是，許心言竟在誤打誤撞之中來到了程美麗所在的雜志社工作，成為了她的下屬，在這兩個女人之間，一場明爭暗鬥正在悄悄拉開序幕。",
+    "popularity": 4.7284,
+    "poster_path": "/4HkoBPjPDP0MnQr33IXPeBzpA8n.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2006-08-14",
+        "episode_count": 20,
+        "id": 106199,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4HkoBPjPDP0MnQr33IXPeBzpA8n.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "",
+          "credit_id": "642a62e9c0442901f002f2ff",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178563,
+          "known_for_department": "Acting",
+          "name": "王喜",
+          "original_name": "王喜",
+          "popularity": 1.3039,
+          "profile_path": "/hycF3GCcNTnPVRabdLEjyGFm9BJ.jpg",
+          "character": "",
+          "credit_id": "642a62f2b39e350093eb50c6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "",
+          "credit_id": "642a62fcb39e3500b484d98f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "",
+          "credit_id": "642a6305c044290213066469",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "642a63100f36550110797f85",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "",
+          "credit_id": "642a631bc044290236cbf5d0",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04n0_lt",
+      "freebase_id": "/en/c_i_b_files",
+      "tvdb_id": 289228,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

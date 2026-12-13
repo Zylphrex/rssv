@@ -1,0 +1,300 @@
+{
+  "canonical_series_id": 859,
+  "title": "東山飄雨西關晴",
+  "english_title": "When Easterly Showers Fall on the Sunny West",
+  "normalized_key": "東山飄雨西關晴",
+  "md5": "da71e20219280e2cb2e5e69b7825c28f",
+  "matched": true,
+  "query": "東山飄雨西關晴",
+  "query_source": "title",
+  "tmdb_id": 8023,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f87rZI7nmHeP771p058Zdsyhm0U.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 8023,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "東山飄雨西關晴",
+        "overview": "《東山飄雨西關晴》（英文：When Easterly Showers Fall On The Sunny West），香港電視廣播有限公司民初電視劇，講述發生在廣州東山和西關的愛情故事。此劇為 2008 無線節目精選第二季劇集之一，41 週年台慶劇，由汪明荃領銜主演，監制關永忠。",
+        "popularity": 5.8343,
+        "poster_path": "/ybhzlUNXzCTSaECCKzbqTe6T7Tu.jpg",
+        "first_air_date": "2008-10-27",
+        "softcore": false,
+        "name": "東山飄雨西關晴",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/f87rZI7nmHeP771p058Zdsyhm0U.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2008-10-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/wheneasterlyshowersfallonthesunnywest0002_124492/When-Easterly-Showers-Fall-On-The-Sunny-West/",
+    "id": 8023,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-12-05",
+    "last_episode_to_air": {
+      "id": 2009061,
+      "name": "日本侵華，眾人逃難",
+      "overview": "時局動盪，日本侵華的消息傳到廣州，市民紛紛到銀行提走存款，東商銀行亦面臨資金短缺的問題。胡部長為穩定人心，要求東商留守廣州；穆興認為時勢造英雄，答應留守的要求。鳳儀不知穆興把金姐辭退，獨自在書房找尋東西時發現卓華房間的鎖匙；鳳儀看見自己與卓華的合照，因此喚回了記憶。\n\n鳳儀請穆興陪她郊遊，穆興奇怪鳳儀竟能記起當日捉魚的情景，終知道母親已恢復記憶。穆興突遭人伏擊，鳳儀為救穆興中槍倒地；穆興看見鳳儀死在自己懷況悲痛不已，只得把鳳儀屍首抱回潘家。\n\n聚喜樓亦因戰亂而結束營業，大家各奔前程但又依依不捨。下人詠竹對向晴説出穆興把自己困在房中，向晴到潘家找穆興，見他落泊非常。穆興自責令鳳儀枉死，向晴對穆興表示悔改仍來得及，穆興決心與向晴到香港生活。穆興先安排向晴到香港，自己則在廣州安排退出東商。\n\n胡部長發現此事後，以高官厚祿引誘穆興，要他留守廣州為軍政府作榜樣。穆興認為能讓潘家事業發揚光大，決定暫緩出發。向晴在香港等候穆興，而穆興多次派人到香港卻找不著向晴。日軍正式入侵，廣州與香港亦相繼淪陷……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-12-05",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 8023,
+      "still_path": null
+    },
+    "name": "東山飄雨西關晴",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "東山飄雨西關晴",
+    "overview": "《東山飄雨西關晴》（英文：When Easterly Showers Fall On The Sunny West），香港電視廣播有限公司民初電視劇，講述發生在廣州東山和西關的愛情故事。此劇為 2008 無線節目精選第二季劇集之一，41 週年台慶劇，由汪明荃領銜主演，監制關永忠。",
+    "popularity": 5.8343,
+    "poster_path": "/ybhzlUNXzCTSaECCKzbqTe6T7Tu.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-10-27",
+        "episode_count": 30,
+        "id": 18102,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8owimJnSDlpVWnGWzRtP0hWhcCp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "Chong Fung-yi",
+          "credit_id": "52578f7a760ee36aaa6bc132",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Poon Cheuk-hing / Poon Muk-hing",
+          "credit_id": "52578f7a760ee36aaa6bc142",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Yip Heung-ching",
+          "credit_id": "52578f7a760ee36aaa6bc152",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "Poon Cheuk-wah",
+          "credit_id": "52578f7a760ee36aaa6bc162",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Fong Bo-kei",
+          "credit_id": "5dec37c585da12001747e18b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Tsui Yiu-chung",
+          "credit_id": "5dec37ee85da12001a47e1a3",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "Poon Siu-tong",
+          "credit_id": "5dec3809daf57c0019eacfa3",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "Chong Fung-tak",
+          "credit_id": "5dec37d3eee18600128bc0df",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Kwan Ho-cheung",
+          "credit_id": "5dec37de158c850013810912",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "黎老板",
+          "credit_id": "621a60e379a1c30043fed1f8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Chong Suk-woon",
+          "credit_id": "6a92ebf33e9419ce8f5ae45d",
+          "order": 10
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04n2rr7",
+      "freebase_id": "/en/when_easterly_showers_fall_on_the_sunny_west",
+      "tvdb_id": 102181,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

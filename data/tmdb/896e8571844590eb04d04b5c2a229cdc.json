@@ -1,0 +1,228 @@
+{
+  "canonical_series_id": 661,
+  "title": "暗算天機",
+  "english_title": "Dark Secret",
+  "normalized_key": "暗算天機",
+  "md5": "896e8571844590eb04d04b5c2a229cdc",
+  "matched": true,
+  "query": "暗算天機",
+  "query_source": "title",
+  "tmdb_id": 113489,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vQWl93VGBgIlCfCJkuk8eQeSckH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 113489,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "暗算天機",
+        "overview": "在風雲詭變的投資世界，暗殺事件接二連三的發生。懵然不知的統計學博士方戰憑「反隨機理論」獲邀加入兩極基金控股國際，方戰巧遇舊同學貝嘉文，二人愛苗漸漸萌芽。方戰的上司刑正風與大慈善家古學淵私交甚密，為連串的職場的角力賽徒添幾分神秘。方戰正為不尋常的業績而煩惱，同時卻漸漸墜進了幕後黑手策劃的一場大陰謀……",
+        "popularity": 1.1793,
+        "poster_path": "/q4hUy584QuteumHrrdYudaLBmsl.jpg",
+        "first_air_date": "2018-05-11",
+        "softcore": false,
+        "name": "暗算天機",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vQWl93VGBgIlCfCJkuk8eQeSckH.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      20
+    ],
+    "first_air_date": "2018-05-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 113489,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-05-25",
+    "last_episode_to_air": {
+      "id": 2519392,
+      "name": "第 3 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-05-25",
+      "episode_number": 3,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 20,
+      "season_number": 1,
+      "show_id": 113489,
+      "still_path": null
+    },
+    "name": "暗算天機",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "暗算天機",
+    "overview": "在風雲詭變的投資世界，暗殺事件接二連三的發生。懵然不知的統計學博士方戰憑「反隨機理論」獲邀加入兩極基金控股國際，方戰巧遇舊同學貝嘉文，二人愛苗漸漸萌芽。方戰的上司刑正風與大慈善家古學淵私交甚密，為連串的職場的角力賽徒添幾分神秘。方戰正為不尋常的業績而煩惱，同時卻漸漸墜進了幕後黑手策劃的一場大陰謀……",
+    "popularity": 1.1793,
+    "poster_path": "/q4hUy584QuteumHrrdYudaLBmsl.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-05-11",
+        "episode_count": 10,
+        "id": 169602,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/q4hUy584QuteumHrrdYudaLBmsl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "Fang Zhan",
+          "credit_id": "6069561ea14bef005846ba9c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "Bei Jiawen",
+          "credit_id": "6069563d12c60400296068ff",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1467341,
+          "known_for_department": "Acting",
+          "name": "郭偉亮",
+          "original_name": "郭偉亮",
+          "popularity": 0.9425,
+          "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg",
+          "character": "Xing Zhengfeng",
+          "credit_id": "606956809ca7590040981e5e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92833,
+          "known_for_department": "Acting",
+          "name": "尹揚明",
+          "original_name": "尹揚明",
+          "popularity": 1.089,
+          "profile_path": "/8agLdueNkpvOvwXVthDbuaO0bEW.jpg",
+          "character": "Gu Xueyuan",
+          "credit_id": "6069574058361b002a947c2c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2101007,
+          "known_for_department": "Acting",
+          "name": "鄒文正",
+          "original_name": "鄒文正",
+          "popularity": 0.4689,
+          "profile_path": "/1qrjueDN9ptFmi5J2GpkwHhFGgi.jpg",
+          "character": "Cui Zijie",
+          "credit_id": "60695789c14fee0029262c3b",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Dark Secret",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

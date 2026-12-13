@@ -1,0 +1,339 @@
+{
+  "canonical_series_id": 438,
+  "title": "青春不要臉",
+  "english_title": "Freedom Memories",
+  "normalized_key": "青春不要臉",
+  "md5": "f75dab10998e1c24f2c0f7e459aff51c",
+  "matched": true,
+  "query": "青春不要臉",
+  "query_source": "title",
+  "tmdb_id": 155769,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fR5gWzMMssm2KJ4qd1mGwPeFu4A.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 155769,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "青春不要臉",
+        "overview": "好兄弟柳德榮和齊輕舟為了考入藝員訓練班，決心減肥、增高，並與香港小姐亞軍姜之雁、星二代温楚瑜等人，努力追尋青春一片天。醉心演戲的輕舟為夢想揮灑汗水，但苦無出頭機會；德榮卻誤打誤撞一炮而紅，兩人的演藝路際遇多次交替逆轉。德榮視之雁的親姊姜之妍為女神，及後發現默默守護自己的人竟是之雁。後來，輕舟憑無釐頭喜劇成名，他與楚瑜的感情卻經歷離離合合。而一場續約風波，還令德榮、輕舟走到決裂的臨界點……",
+        "popularity": 2.7286,
+        "poster_path": "/acFJDAfAMXDxuutc8L1HuEvPjUb.jpg",
+        "first_air_date": "2022-01-17",
+        "softcore": false,
+        "name": "青春不要臉",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fR5gWzMMssm2KJ4qd1mGwPeFu4A.jpg",
+    "created_by": [
+      {
+        "id": 4575701,
+        "credit_id": "65e82ee4caab6d018596262a",
+        "name": "Hang Lam",
+        "original_name": "Hang Lam",
+        "gender": 2,
+        "profile_path": "/eyzHJqFvxLQkEvtJ4KZgpDV67GA.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-01-17",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/freedommemories_134255/Freedom-Memories/",
+    "id": 155769,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-02-05",
+    "last_episode_to_air": {
+      "id": 3452105,
+      "name": "- 歡樂今宵",
+      "overview": "(大結局) 電視台決定停辦藝員訓練班，德榮驚悉事情因自己拒絕續約而起，遂往找高層理論，不惜以續約換取公司收回成命。之雁渴望參演其中構思的新片，以開展電影事業新一頁。楚瑜以為輕舟有心安排德榮充當臨時演員，德榮卻明白輕舟的想法。士賓迷失自我，沉迷賭博，眾好友不離不棄，合力拯救士賓。藝訓班一眾畢業生表達心聲，盼可打動高層改變初衷……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-02-05",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 155769,
+      "still_path": null
+    },
+    "name": "青春不要臉",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "青春不要臉",
+    "overview": "好兄弟柳德榮和齊輕舟為了考入藝員訓練班，決心減肥、增高，並與香港小姐亞軍姜之雁、星二代温楚瑜等人，努力追尋青春一片天。醉心演戲的輕舟為夢想揮灑汗水，但苦無出頭機會；德榮卻誤打誤撞一炮而紅，兩人的演藝路際遇多次交替逆轉。德榮視之雁的親姊姜之妍為女神，及後發現默默守護自己的人竟是之雁。後來，輕舟憑無釐頭喜劇成名，他與楚瑜的感情卻經歷離離合合。而一場續約風波，還令德榮、輕舟走到決裂的臨界點……",
+    "popularity": 2.7286,
+    "poster_path": "/acFJDAfAMXDxuutc8L1HuEvPjUb.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-01-17",
+        "episode_count": 15,
+        "id": 240362,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ngfBc1RRXkNsHRy5Z7IGhlvvKjd.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386073,
+          "known_for_department": "Acting",
+          "name": "伍樂怡",
+          "original_name": "Kelly Ng",
+          "popularity": 0.105,
+          "profile_path": "/8HQyZz0S60nPEZi93aNhRWsyGYi.jpg",
+          "character": "",
+          "credit_id": "61e512032d93750066f19120",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386075,
+          "known_for_department": "Acting",
+          "name": "林正峰",
+          "original_name": "林正峰",
+          "popularity": 0.6537,
+          "profile_path": "/4kSuZ4Qly2BDMVKdB3iqi27GyKj.jpg",
+          "character": "",
+          "credit_id": "61e5123c7304b5006c188be3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "",
+          "credit_id": "61e512779ecf1800919ba782",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386077,
+          "known_for_department": "Acting",
+          "name": "孔德賢",
+          "original_name": "Danny Hung",
+          "popularity": 0.4912,
+          "profile_path": "/zqhLL1tF4QlQDfvOE3Mb4PFvzNF.jpg",
+          "character": "",
+          "credit_id": "61e512a91065d3001c38e477",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Chai Hing-chau",
+          "credit_id": "61e51155ca0e17001ee6f927",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3234049,
+          "known_for_department": "Acting",
+          "name": "余德丞",
+          "original_name": "Dickson Yu",
+          "popularity": 0.2895,
+          "profile_path": "/8fTu2SzR4W4CmFAMLZKIvKLS8O5.jpg",
+          "character": "Lau Tak-wing",
+          "credit_id": "61e51167fdc4fa0040069291",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "Keung Chi-ngan",
+          "credit_id": "61e511924f5801009ba7baa3",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Wan Chor-yue",
+          "credit_id": "61e511a70cd32a009de819d5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3007599,
+          "known_for_department": "Acting",
+          "name": "謝可逸",
+          "original_name": "謝可逸",
+          "popularity": 0.4902,
+          "profile_path": "/i2ijfdvqae2TRPCXiKNDGD46LKd.jpg",
+          "character": "",
+          "credit_id": "61e5134a4e4dff00429cd30d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "627e32e420e6a53486772ff8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6188949,
+          "known_for_department": "Acting",
+          "name": "黃婧靈",
+          "original_name": "黃婧靈",
+          "popularity": 0.4811,
+          "profile_path": "/6s9bZJzZlgtDoLuAW6gDudPXbCo.jpg",
+          "character": "訓練班學員",
+          "credit_id": "69f8b6b1947a429b4f338129",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4687562,
+          "known_for_department": "Acting",
+          "name": "冼靖峰",
+          "original_name": "Archie Sin",
+          "popularity": 0.3775,
+          "profile_path": "/5bLZ2w3mqOvFzK8u2DC29MRgD5K.jpg",
+          "credit_id": "68ab15d922347146a8781dd5",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 414751,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "青春不要脸",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "青春不要臉",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Freedom Memories",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "canonical_series_id": 264,
+  "title": "执法者们 (2025)",
+  "english_title": "Prism Breaker",
+  "normalized_key": "执法者们2025",
+  "md5": "2bf7fe05fa415357a97030e2a9a5039f",
+  "matched": true,
+  "query": "Prism Breaker",
+  "query_source": "english_title",
+  "tmdb_id": 283770,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8cFhxuTh57c0bapveV0LdpuQIIU.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 283770,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "執法者們",
+        "overview": "警方高級督察周俊傑在追查犯罪集團首腦戴祖福的過程中，經歷了摯愛犧牲、同僚背叛的重重打擊。廉政公署高級調查主任高浩然在追查內鬼的過程中，不斷在親情、正義之間掙紮，而律政司副刑事檢控專員劉宇凡則在法理與人情之間尋求平衡。執法者們在迷霧重重的冰與火之歌中，抽絲剝繭，最終將罪惡繩之以法。",
+        "popularity": 8.6712,
+        "poster_path": "/2FIB188fJvA90ABMMX6UHuknpL4.jpg",
+        "first_air_date": "2025-05-07",
+        "softcore": false,
+        "name": "執法者們",
+        "vote_average": 7.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8cFhxuTh57c0bapveV0LdpuQIIU.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-05-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://v.youku.com/video?s=cdfeceae16d041d8b83f",
+    "id": 283770,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-05-24",
+    "last_episode_to_air": {
+      "id": 6213546,
+      "name": "戴祖福鋃鐺入獄",
+      "overview": "(大結局)「戴祖福貪汙案」正式開庭，雷學森作為汙點證庭，被戴祖福痛斥忘恩負義。突然，一眾槍手闖入法庭，戴祖福瞬間操控全場，囂張地取笑所有人。突然，三人對槍手作出反抗，戴祖福趁亂逃脱，雷學森不慎被槍手擊斃。憤怒的周俊傑打算開車撞死戴祖福，但被劉宇凡、高浩然攔下。此時，戴祖福卻開車撞向三人，周俊傑把劉宇凡、高浩然推開，自己身受重傷。劉宇凡對昏迷的周俊傑交代之後的事，因戴永強交出的證據，最終戴祖福被成功定罪，劉宇凡也離開律政司，改做私人律師並幫助李雅文勝訴。周俊傑夢回與何天茹相處的快樂時光，何天茹讓周俊傑好好面對生活，幫助有需要的人。周俊傑最終醒來，他到獄中看戴祖福，宣告執法者們必定會將與他同類的人繩之於法。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-05-24",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 283770,
+      "still_path": "/sLNrzLeGmDkI8Q6lA83ERUtbSK6.jpg"
+    },
+    "name": "執法者們",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "執法者們",
+    "overview": "警方高級督察周俊傑在追查犯罪集團首腦戴祖福的過程中，經歷了摯愛犧牲、同僚背叛的重重打擊。廉政公署高級調查主任高浩然在追查內鬼的過程中，不斷在親情、正義之間掙紮，而律政司副刑事檢控專員劉宇凡則在法理與人情之間尋求平衡。執法者們在迷霧重重的冰與火之歌中，抽絲剝繭，最終將罪惡繩之以法。",
+    "popularity": 8.6712,
+    "poster_path": "/2FIB188fJvA90ABMMX6UHuknpL4.jpg",
+    "production_companies": [
+      {
+        "id": 5798,
+        "logo_path": "/tmuI9BGXgpWLmokhlxpnG3IGNQB.png",
+        "name": "Shaw Brothers",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-05-07",
+        "episode_count": 25,
+        "id": 441616,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4fL4TFGlF0G4yajNZM2A5lcvVJ2.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Chow Chun-kit",
+          "credit_id": "67a962af1ca858ae110601c7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Ko Ho-yin",
+          "credit_id": "67a962c01ca858ae110601d0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Lau Yu-fan",
+          "credit_id": "67a962caa4c0118f9e936d2e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Lee Ah-man",
+          "credit_id": "67a962f66ca81546040f6e44",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Ho Tin-yu",
+          "credit_id": "681833c6aafedde9c4487783",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Chow Yan-ting",
+          "credit_id": "681833ccc34d18caec913657",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "Lui Hok-sum",
+          "credit_id": "67a962d62fbac40b90936b38",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "Tai Cho-fuk",
+          "credit_id": "6818b8c48c372dbd88a217f4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Au-yeung Kwan",
+          "credit_id": "6818b8cf200060f4d19138f4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Tsui Sze-sze",
+          "credit_id": "6818b8f915c9102d2008a5bd",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "Tai Wing-keung",
+          "credit_id": "681833ae89615297191d0f1f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Cheung Kin-bong",
+          "credit_id": "681833bc298e7bc3336c6665",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Ting Siu-fei",
+          "credit_id": "6818b8ea200060f4d19138f7",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "",
+          "credit_id": "683946074c924a45272b6058",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1939300,
+          "known_for_department": "Directing",
+          "name": "黃國強",
+          "original_name": "黃國強",
+          "popularity": 0.3268,
+          "profile_path": null,
+          "credit_id": "67a9627bf54bc6c5ba0f6c28",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 134992,
+          "known_for_department": "Production",
+          "name": "樂易玲",
+          "original_name": "樂易玲",
+          "popularity": 0.4711,
+          "profile_path": "/iJWaUqjgvGSO3yI9ZG45C1mgmwA.jpg",
+          "credit_id": "67b5fd8d9e32f72b4d88eaba",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172507,
+          "known_for_department": "Writing",
+          "name": "呂冠南",
+          "original_name": "呂冠南",
+          "popularity": 0.978,
+          "profile_path": null,
+          "credit_id": "67b5fdf3902f5e20a688d6d4",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143715,
+          "known_for_department": "Writing",
+          "name": "譚廣源",
+          "original_name": "谭广源",
+          "popularity": 0.7021,
+          "profile_path": null,
+          "credit_id": "67b5fdfe902f5e20a688d6e8",
+          "department": "Writing",
+          "job": "Script Editor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt36820687",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 460063,
+      "tvrage_id": null,
+      "wikidata_id": "Q134998542",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Prism Breaker"
+}

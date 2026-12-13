@@ -1,0 +1,511 @@
+{
+  "canonical_series_id": 426,
+  "title": "曙光",
+  "english_title": "Silver Lining",
+  "normalized_key": "曙光",
+  "md5": "e1a7c8b9eefdb99a2219217c90154490",
+  "matched": true,
+  "query": "曙光",
+  "query_source": "title",
+  "tmdb_id": 26674,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5NVIijd8tReEDTXyO1rSrz4XTtS.jpg",
+        "genre_ids": [
+          10759,
+          16,
+          18,
+          10765
+        ],
+        "id": 26674,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ソルティレイ",
+        "overview": "在公元已經足以紀年的未來，一個稱作「R.U. C. 」的巨大企業創造了巨大的高現代化都市，而人類就在其中創造著新的歷史。秘密被製造出來的「索爾提」是世界上唯一的全部由機械製造的人形生命，同時她也擁有自我的意識。不久，索爾提逃出了出生的地方，為了躲避來自秘密勢力的追捕而在城市裏逃亡。失去了記憶，也不知道該去何方的她，在城市裏陸續結識了善良的人們，開始像一個鑿鑿有據孩子那樣成長……",
+        "popularity": 16.2308,
+        "poster_path": "/u8ONAAB4eWjn9CkE8s0JPMdcOUN.jpg",
+        "first_air_date": "2005-10-07",
+        "softcore": false,
+        "name": "曙光少女",
+        "vote_average": 6.5,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yexDTVJhu43t8SaYNb1FsA06xoo.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765
+        ],
+        "id": 80899,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "末日曙光",
+        "overview": "根據晉江文學城大神非天夜翔同名小説改編，7.9 億點擊積分神作，企鵝影視攜手七瞳映畫開啟熱血國漫新篇章！鐘聲敲響，病毒肆虐，你想怎麼辦？是退縮？還是勇往直前？是放下武器拋棄希望；還是在亂世之中崛起，成就一段蕩氣迴腸的英雄之歌？用熱血和生命，捍衞人類美好家園！",
+        "popularity": 2.6604,
+        "poster_path": "/g3W75kFykkmGx6IPNyTeabQPjW4.jpg",
+        "first_air_date": "2018-05-20",
+        "softcore": false,
+        "name": "末日曙光",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7p8x6uzCzw4dCSe9dOv0ekyaVLw.jpg",
+        "genre_ids": [
+          16,
+          10765,
+          9648
+        ],
+        "id": 132018,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "トワイライトQ",
+        "overview": "其中第一話《交錯的時空》由望月望月智充，第二話《迷宮物件 FILE538》由押井守監督，主題是時間和迷宮的無限循環。\n\n《迷宮物件》是日本動畫大師押井守的早期作品集。迷宮物件是一部實驗性質很重的作品。這點不但可以從其內容看出，更反映在這部動畫的制作方式。基本上本片大部分的畫面都是靜止的，完全靠著聲優千葉繁的獨白來帶領觀眾——這點跟天使之卵是完全相反。更值得注意的是，大部分的靜止畫面根本就是拿照片經過高反差處理後再塗色而成。所以有人看完戲説：原來用幻燈片就可以拍成動畫啊。這種顛覆動畫制作的方式在之後被庵野秀明發揚光大，無論是從 EVA 中開始出現寫實照片，到男女翹翹版的完全廢棄賽璐絡片的演出都可以看出。",
+        "popularity": 3.1562,
+        "poster_path": "/vK0lCTf7TjBPLGlG8TY6LofJq4r.jpg",
+        "first_air_date": "1987-02-28",
+        "softcore": false,
+        "name": "曙光 Q",
+        "vote_average": 6.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f7IxKWg4isIIsR1kC4EjgVE7GU4.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 195821,
+        "origin_country": [
+          "AU",
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Last Light",
+        "overview": "石油化學家安迪·葉芝和他的家人分散在各大洲，必須在突發的全球石油危機的致命影響中生存下來，並找到這一切背後的主謀。",
+        "popularity": 4.4352,
+        "poster_path": "/eO3lnmd5ubKoweXhrGpoieGhmkJ.jpg",
+        "first_air_date": "2022-09-08",
+        "softcore": false,
+        "name": "最後曙光",
+        "vote_average": 6.015,
+        "vote_count": 67
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/687pxRnMeAnVGO5FUdTCtRizOju.jpg",
+        "genre_ids": [
+          10759,
+          10762,
+          18
+        ],
+        "id": 226548,
+        "origin_country": [
+          "BR"
+        ],
+        "original_language": "pt",
+        "original_name": "Luz",
+        "overview": "勇於冒險的小學童露絲由一個慈愛的坎剛族家庭撫養長大，她和螢火蟲夥伴一起出發，追尋有關自己身世的真相。",
+        "popularity": 5.9799,
+        "poster_path": "/vP5UpjQppVXa0PuvtL7ilkPmLtA.jpg",
+        "first_air_date": "2024-02-07",
+        "softcore": false,
+        "name": "小孤女露絲：心之曙光",
+        "vote_average": 7.0,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jiYofGRkjajDCXafGi2XnBShVSB.jpg",
+        "genre_ids": [],
+        "id": 111663,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "曙光",
+        "overview": "",
+        "popularity": 0.0211,
+        "poster_path": "/QPcG4UtdQNR5QyMae80XA1Vd0J.jpg",
+        "first_air_date": "2013-03-18",
+        "softcore": false,
+        "name": "曙光",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 276653,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "黎明的曙光",
+        "overview": "",
+        "popularity": 0.0363,
+        "poster_path": "/3q3x9kDFBBfUisDck46xwKlixUe.jpg",
+        "first_air_date": "2024-10-15",
+        "softcore": false,
+        "name": "黎明的曙光",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 286880,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "爱在曙光微露时",
+        "overview": "",
+        "popularity": 0.4137,
+        "poster_path": "/5h2ZVNEvRLKTWEzOLBkJrtl3coY.jpg",
+        "first_air_date": "2025-02-02",
+        "softcore": false,
+        "name": "爱在曙光微露时",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/e5rOtnsRxHMXR5rnE2RtTEsMbaF.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 345084,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "超级工程——曙光8000",
+        "overview": "",
+        "popularity": 0.078,
+        "poster_path": "/nCTzqiFa1E5nNyOlJKQBVcurZ3z.jpg",
+        "first_air_date": "2026-09-25",
+        "softcore": false,
+        "name": "超级工程——曙光8000",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xiU9ZGeOffI5ulnKAYwmL7yK4JS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 205768,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "回歸",
+        "overview": "區耀祖（郭晉安 飾）與鄧麗娟（陳煒 飾）離婚後，各自在香港、內地經營菜館「粵德居」，多年來相安無事。直至香港回歸祖國25週年之際，麗娟突然回港開設分店，更揚言要透過法律途徑爭奪「粵德居」商標！兩人的幼子區家健（周嘉洛 飾）參加大灣區創業比賽，遇上擔任導師的哥哥區家謙（吳偉豪 飾），還有對手張萊（戴祖儀 飾），卻從磨擦與打擊中加深認識，並攜手創建出「元宇宙粵德居」。實體店和元宇宙的粵德居同樣被控侵權，耀祖、麗娟、家健、家謙面臨不同難關，一家人之間的連繫，又能否令彼此關係回到最初的幸福溫馨？",
+        "popularity": 3.6539,
+        "poster_path": "/x2Hk8Sp4EPEOuRWDbQsb6bP9NJn.jpg",
+        "first_air_date": "2022-07-11",
+        "softcore": false,
+        "name": "回歸",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 10
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5NVIijd8tReEDTXyO1rSrz4XTtS.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2005-10-07",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "http://www.solty.net/",
+    "id": 26674,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2006-03-31",
+    "last_episode_to_air": {
+      "id": 674037,
+      "name": "從今以後",
+      "overview": "天真無邪的機械少女索露緹，她在與羅伊這段奇妙的共同生活中學到了許多事。索露緹在與眾多人交流後，得到了許多無可取代的東西；為了保護這些東西，索露緹前往最後的決戰。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2006-03-31",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 26674,
+      "still_path": "/AsdqEy0D2SAPhw6H5N7JfhI1HvQ.jpg"
+    },
+    "name": "曙光少女",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 103,
+        "logo_path": "/j3xAzk1SYQQwrQOD7acdSz675Wa.png",
+        "name": "tv asahi",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "ソルティレイ",
+    "overview": "在公元已經足以紀年的未來，一個稱作「R.U. C. 」的巨大企業創造了巨大的高現代化都市，而人類就在其中創造著新的歷史。秘密被製造出來的「索爾提」是世界上唯一的全部由機械製造的人形生命，同時她也擁有自我的意識。不久，索爾提逃出了出生的地方，為了躲避來自秘密勢力的追捕而在城市裏逃亡。失去了記憶，也不知道該去何方的她，在城市裏陸續結識了善良的人們，開始像一個鑿鑿有據孩子那樣成長……",
+    "popularity": 16.2308,
+    "poster_path": "/u8ONAAB4eWjn9CkE8s0JPMdcOUN.jpg",
+    "production_companies": [
+      {
+        "id": 1077,
+        "logo_path": "/1tpNgC6BptieT9oF2LJ7H6pbG6S.png",
+        "name": "GONZO",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "JP",
+        "name": "Japan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2006-07-26",
+        "episode_count": 1,
+        "id": 37235,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2005-10-07",
+        "episode_count": 24,
+        "id": 37234,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/lppCrrPpEQouG2H6nRuPJF0Jnr7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 14,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 23987,
+          "known_for_department": "Acting",
+          "name": "中田讓治",
+          "original_name": "中田譲治",
+          "popularity": 3.4356,
+          "profile_path": "/wYhv4BtQnc6bZp2Qnh6GiYjmNKC.jpg",
+          "character": "Roy Revant (voice)",
+          "credit_id": "525880fb760ee3466139b08c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1252385,
+          "known_for_department": "Acting",
+          "name": "齋藤桃子",
+          "original_name": "斎藤桃子",
+          "popularity": 1.0151,
+          "profile_path": null,
+          "character": "Solty Revant (voice)",
+          "credit_id": "5f136c4965c26c0038bcf1f5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1221873,
+          "known_for_department": "Acting",
+          "name": "桑谷夏子",
+          "original_name": "桑谷夏子",
+          "popularity": 1.767,
+          "profile_path": "/8GdiAlp9DEosPBuZdraWbfoyQd4.jpg",
+          "character": "Kasha Maverick (voice)",
+          "credit_id": "525880fb760ee3466139b0a2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148447,
+          "known_for_department": "Acting",
+          "name": "大原沙耶香",
+          "original_name": "大原さやか",
+          "popularity": 4.786,
+          "profile_path": "/4lAqrOmkOP3U9Owwijtvc8PaCDx.jpg",
+          "character": "Miranda Maverick (voice)",
+          "credit_id": "5f136c9a1c6aa7003481319b",
+          "order": 3
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550814,
+          "known_for_department": "Visual Effects",
+          "name": "園田健一",
+          "original_name": "園田健一",
+          "popularity": 0.5885,
+          "profile_path": null,
+          "credit_id": "6272a97899c9640051871389",
+          "department": "Art",
+          "job": "Conceptual Design"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5291284,
+          "known_for_department": "Art",
+          "name": "佐藤肇",
+          "original_name": "佐藤肇",
+          "popularity": 0.3799,
+          "profile_path": null,
+          "credit_id": "67ccabf09a3f7013fa4f97fd",
+          "department": "Art",
+          "job": "Art Designer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0972735",
+      "freebase_mid": "/m/07cgjj7",
+      "freebase_id": null,
+      "tvdb_id": 79282,
+      "tvrage_id": null,
+      "wikidata_id": "Q569023",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "Solty Rei",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "SoltyRei",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "United Arab Emirates",
+          "title": "الصياد",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "B-15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "M"
+        }
+      ]
+    }
+  }
+}

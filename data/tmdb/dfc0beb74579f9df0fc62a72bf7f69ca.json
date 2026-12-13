@@ -1,0 +1,537 @@
+{
+  "canonical_series_id": 611,
+  "title": "驚艷一槍",
+  "english_title": "Strike at Heart",
+  "normalized_key": "驚艷一槍",
+  "md5": "dfc0beb74579f9df0fc62a72bf7f69ca",
+  "matched": true,
+  "query": "Strike at Heart",
+  "query_source": "english_title",
+  "tmdb_id": 40291,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rT1pZklUE7cBeoLGPwvy0XG2QMJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 40291,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "驚豔一槍",
+        "overview": "諸葛正我（馬德鍾 飾）、元十三限（歐錦棠 飾）和天依居（陳錦鴻 飾）是情同手足的同門師兄弟，其中，天依居自知無法在武學上有所造詣，所以退而求其次，開始研究起了奇門遁甲。而諸葛正我和元十三限都是習武的人才，兩人水平不分高下，是師門中勢均力敵的對手。\n\n令元十三限感到遺憾的是，直到學成下山，他都未能夠打敗諸葛正我，因此對此格外執著，下山之後，元十三限選擇隱居山林精進武藝，並將諸葛正我視為唯一的對手。而諸葛正我則投身於朝廷之中，為國效力。與此同時，一位名叫小靜（佘詩曼 飾）的女子走進了兩人的生活，令兩人之間的矛盾再度升級。",
+        "popularity": 6.7972,
+        "poster_path": "/rGYCizgyUJPUvdsh2fmazbMnr7A.jpg",
+        "first_air_date": "2005-05-05",
+        "softcore": false,
+        "name": "驚豔一槍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rT1pZklUE7cBeoLGPwvy0XG2QMJ.jpg",
+    "created_by": [
+      {
+        "id": 2650102,
+        "credit_id": "5ec8cfd76c849200202f4e23",
+        "name": "温瑞安",
+        "original_name": "温瑞安",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 1155320,
+        "credit_id": "673121c9d2352682d920aa66",
+        "name": "唐基明",
+        "original_name": "唐基明",
+        "gender": 2,
+        "profile_path": "/njCWjoWBxp5s0KykxETUOsPCaFs.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-05-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/strikeatheart0001_119134/STRIKE-AT-HEART/",
+    "id": 40291,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-06-01",
+    "last_episode_to_air": {
+      "id": 3142073,
+      "name": "第 20 集",
+      "overview": "天衣以「奇門遁甲」引開元，與破浪及驚魂搶手諭，元打傷三人，要求與諸葛定下議和日決一生死。決戰前夕，諸葛仍未突破槍法，鏡擔心。諸葛清晨潛入議和地點。議和決裂，諸葛與破浪等出現救駕，與蔡對戰。鏡向在外守候的元求諒，元雖恨鏡卻不忍殺她。當鏡説出當日為了幫他而被三鞭汙辱時，元心痛不已。時諸葛與蔡對戰至元身旁，鏡自盡以補償元；元頓悟，重傷蔡，鏡滿足的死在諸葛懷中。蔡被徽宗廢掉武功並挑斷手筋、腳筋逐出塞外。徽宗改任諸葛為相。諸葛拜祭鏡，元到墳前要求與他比試。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-06-01",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 40291,
+      "still_path": null
+    },
+    "name": "驚豔一槍",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "驚豔一槍",
+    "overview": "諸葛正我（馬德鍾 飾）、元十三限（歐錦棠 飾）和天依居（陳錦鴻 飾）是情同手足的同門師兄弟，其中，天依居自知無法在武學上有所造詣，所以退而求其次，開始研究起了奇門遁甲。而諸葛正我和元十三限都是習武的人才，兩人水平不分高下，是師門中勢均力敵的對手。\n\n令元十三限感到遺憾的是，直到學成下山，他都未能夠打敗諸葛正我，因此對此格外執著，下山之後，元十三限選擇隱居山林精進武藝，並將諸葛正我視為唯一的對手。而諸葛正我則投身於朝廷之中，為國效力。與此同時，一位名叫小靜（佘詩曼 飾）的女子走進了兩人的生活，令兩人之間的矛盾再度升級。",
+    "popularity": 6.7972,
+    "poster_path": "/rGYCizgyUJPUvdsh2fmazbMnr7A.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-05-05",
+        "episode_count": 20,
+        "id": 183370,
+        "name": "驚豔一槍",
+        "overview": "諸葛正我、元十三限、及大師兄許笑一三位師兄弟多年不見，難得的一次重聚，竟又勢成水火，落得劍拔弩張的局面……\n\n原來三人自幼同門學藝，感情深厚，許笑一 因體質所限，武功難有所成，因而轉向研究奇門遁甲。諸葛正我及元十三限則是學武的一時瑜亮。元十三限以成為當世第一高手為人生目標，但是叫他耿耿於懷的是，他直至下山前都始終打不過諸葛正我。\n\n諸葛正我下山後效力朝廷，元十三限則歸隱苦練，希望有一日能挫敗諸葛。元再踏進江湖之時，諸葛正我已成了聞名天下的驚豔一槍，忙於應付奸臣蔡京（石修）。然而正因為蔡京的緣故，諸葛正我始終避不過與元十三限的一場決鬥。決鬥中，元十三限使出絕學“傷心小箭”，諸葛正我則使出“驚豔一槍”……\n\n諸葛其實從來沒有與元競爭之心，然而或許是宿命使然，他們竟又同時愛上了細心温柔、開朗活潑的小鏡。三人愛恨糾纏，難逃命運的撥弄, 而天衣居士與織女結為夫妻……",
+        "poster_path": "/afVbTUKv91gKZzt6Xp9bl7Hyo44.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Chu Kot Ching Ngor",
+          "credit_id": "611f62473a4a120046e15586",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "Yuen Sap Sam Han",
+          "credit_id": "611f627bf03174005d57c0a3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "Hui Siu Yat (Tin Yee Householder)",
+          "credit_id": "611f6296387651007315c25b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Siu Keng",
+          "credit_id": "611f62acd1a8930072550115",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125103,
+          "known_for_department": "Acting",
+          "name": "文頌嫻",
+          "original_name": "文頌嫻",
+          "popularity": 2.092,
+          "profile_path": "/hCSVR85GSucnwUvsuq6M0jmTwMY.jpg",
+          "character": "Fu Ting Ling Fung (Chik Nui)",
+          "credit_id": "611f62c6387651007315c267",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "Mung Tip",
+          "credit_id": "611f62d7cca7de002ab3bd5c",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "Choi King",
+          "credit_id": "611f62f1594c94004597247e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "米公公",
+          "credit_id": "621a554219ab59001c72f2d9",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "6440d139fcec2e04bdd8a87b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "",
+          "credit_id": "6440d18863536a0454720ebf",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187925,
+          "known_for_department": "Acting",
+          "name": "莫家堯",
+          "original_name": "莫家堯",
+          "popularity": 0.9911,
+          "profile_path": "/mqxT6ZeRwleXsfsk44pA1a28uDf.jpg",
+          "character": "",
+          "credit_id": "6440d1efd35dea0481fa1c36",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "6440d1f5e2bca804df429536",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2699762,
+          "known_for_department": "Acting",
+          "name": "甄志強",
+          "original_name": "甄志強",
+          "popularity": 1.0415,
+          "profile_path": "/rcmxqqAcmbTQ32Kw65NrVYIDoSq.jpg",
+          "character": "",
+          "credit_id": "6440d1fce2bca80461429450",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "6440d203cee2f6044b3526a8",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "6440d20ae2bca80461429459",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "6440d210b3f6f502fc9d2d4f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "6440d21663536a0508720eed",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "",
+          "credit_id": "6440d21d651fcf045e9bc420",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224028,
+          "known_for_department": "Acting",
+          "name": "李焯寧",
+          "original_name": "李焯寧",
+          "popularity": 0.9082,
+          "profile_path": "/yZeMDOFrtNeaKvWIMprvjYmP7qU.jpg",
+          "character": "",
+          "credit_id": "6440d22363536a02fb720e73",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "6440d22afcec2e0439d8a701",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "6440d230e2bca8048b4295a2",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "6440d236fcec2e04e9d8a7f1",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "",
+          "credit_id": "6440d23dcee2f602fb3525eb",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "6440d243cee2f602fb3525f1",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 229302,
+          "known_for_department": "Acting",
+          "name": "谷峰",
+          "original_name": "谷峰",
+          "popularity": 4.6411,
+          "profile_path": "/xHapsB0Px5nbwpjh5cnVkDuzUwA.jpg",
+          "character": "",
+          "credit_id": "6440d249e2bca804b5429541",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797906,
+          "known_for_department": "Acting",
+          "name": "郭卓樺",
+          "original_name": "郭卓樺",
+          "popularity": 0.6147,
+          "profile_path": "/i8Ot9cd5lWMZQdVEr1YiOV9Q4es.jpg",
+          "character": "",
+          "credit_id": "6440d250651fcf04dc9bc442",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "6440d25dd35dea0455fa1d0b",
+          "order": 26
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0h3vty8",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Strike At Heart",
+          "type": "武侠"
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tuyệt Thế Vũ Khí",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Strike at Heart"
+}

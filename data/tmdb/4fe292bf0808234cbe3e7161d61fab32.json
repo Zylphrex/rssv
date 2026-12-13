@@ -1,0 +1,268 @@
+{
+  "canonical_series_id": 511,
+  "title": "丫鬟大聯盟",
+  "english_title": "Handmaidens United",
+  "normalized_key": "丫鬟大聯盟",
+  "md5": "4fe292bf0808234cbe3e7161d61fab32",
+  "matched": true,
+  "query": "丫鬟大聯盟",
+  "query_source": "title",
+  "tmdb_id": 97037,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q3cEuWX08YvHzR98tH9ABVOqgFc.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 97037,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "丫鬟大聯盟",
+        "overview": "　　明朝年間，以兵部侍郎裘府丫鬟月盈（黃心穎 飾）為首的六部丫鬟組成聯盟，互通消息，一起賺錢。月皎（湯洛雯 飾）為籌錢給愛郎傅有為（謝東閔 飾）上京赴考，賣身為婢。月盈與月皎分別服侍大夫人官之姵（郭少芸 飾）和二夫人上官雲英（張慧儀 飾），各為其主，互相鬥法。\n\n　　少爺裘其進（洪永城 飾）與月盈情投意合，可惜遭父裘正（鄭子誠 飾）打壓。裘正犯事被降職，其進決心考取功名，重振家聲。兵部尚書霍奔（潘志文 飾）之女霍燕貞（劉思希 飾）也看上有為，多番引誘。月盈、月皎害怕情郎高中後失去對方，誓要他們狀元夢碎。兩對戀人面臨決裂之際，竟捲入賣國漩渦中……",
+        "popularity": 2.0913,
+        "poster_path": "/ldMdxSjgDMZTb3vIsGTGlM5g2Ml.jpg",
+        "first_air_date": "2019-12-30",
+        "softcore": false,
+        "name": "丫鬟大聯盟",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/q3cEuWX08YvHzR98tH9ABVOqgFc.jpg",
+    "created_by": [
+      {
+        "id": 2063803,
+        "credit_id": "5e1b4d4ce7c0970017539fd6",
+        "name": "歐耀興",
+        "original_name": "Au Yiu-Hing",
+        "gender": 2,
+        "profile_path": "/bYELWXY8veh0vtH9PgaAxlI6vVg.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-12-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/handmaidensunited0001_124978/Handmaidens-United/",
+    "id": 97037,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-01-17",
+    "last_episode_to_air": {
+      "id": 2033194,
+      "name": "「同心盟」丫鬟合力平息叛亂",
+      "overview": "(大結局) 裘正與霍奔冰釋前嫌，一起謀求對策，決心在誓師大會揪出賈徹勾結女真族的證據。月盈與眾丫鬟假扮波斯舞孃，其進假扮樂師，混入賈府。燕貞來到，拆穿眾人身分，賈徹將一幹人等囚在山洞。月盈使計引信鴿燕青來相救，燕青率領羣鳥攻擊敵人。眾人合力將賈徹等人捉拿，平息叛亂。裘正一心悔改，當眾向之姵及雲英認錯。皇上恩準有為應考殿試，有為成為狀元，迎娶月皎。其進主動與月盈重修舊好，月盈自覺二人沒有發展的可能……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-01-17",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 97037,
+      "still_path": null
+    },
+    "name": "丫鬟大聯盟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "丫鬟大聯盟",
+    "overview": "　　明朝年間，以兵部侍郎裘府丫鬟月盈（黃心穎 飾）為首的六部丫鬟組成聯盟，互通消息，一起賺錢。月皎（湯洛雯 飾）為籌錢給愛郎傅有為（謝東閔 飾）上京赴考，賣身為婢。月盈與月皎分別服侍大夫人官之姵（郭少芸 飾）和二夫人上官雲英（張慧儀 飾），各為其主，互相鬥法。\n\n　　少爺裘其進（洪永城 飾）與月盈情投意合，可惜遭父裘正（鄭子誠 飾）打壓。裘正犯事被降職，其進決心考取功名，重振家聲。兵部尚書霍奔（潘志文 飾）之女霍燕貞（劉思希 飾）也看上有為，多番引誘。月盈、月皎害怕情郎高中後失去對方，誓要他們狀元夢碎。兩對戀人面臨決裂之際，竟捲入賣國漩渦中……",
+    "popularity": 2.0913,
+    "poster_path": "/ldMdxSjgDMZTb3vIsGTGlM5g2Ml.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-12-30",
+        "episode_count": 15,
+        "id": 139453,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tStfWadNcowcp8GXwsnT3nbU9oW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064573,
+          "known_for_department": "Acting",
+          "name": "黃心穎",
+          "original_name": "黃心穎",
+          "popularity": 0.8724,
+          "profile_path": "/u85jMNRQ57SKraD0fO3hDAkhexT.jpg",
+          "character": "Yuet Jing",
+          "credit_id": "5e0ac57d8741c4001707e83d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "Yuet Gau",
+          "credit_id": "5e0ac5bb896b8f001981b256",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "Koon Chi Pui",
+          "credit_id": "5e0ac5d76082eb0012809860",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "官雲英",
+          "credit_id": "5e0ac627be6d880011008368",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "Fu Yau Wai",
+          "credit_id": "5e0ac64abe6d880011008375",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Kau Kei Chun",
+          "credit_id": "5e0ac661ae2811001840d0c0",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "Kau Ching",
+          "credit_id": "5e1b4dfee7c0970013539efa",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 374369,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Handmaidens United",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

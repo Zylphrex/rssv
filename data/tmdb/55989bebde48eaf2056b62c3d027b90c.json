@@ -1,0 +1,415 @@
+{
+  "canonical_series_id": 430,
+  "title": "母親的乒乓球",
+  "english_title": "My Mom, My Ping Pong",
+  "normalized_key": "母親的乒乓球",
+  "md5": "55989bebde48eaf2056b62c3d027b90c",
+  "matched": true,
+  "query": "母親的乒乓球",
+  "query_source": "title",
+  "tmdb_id": 207343,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ofJVoWHqUqMnKQcTG50IPFjFjK6.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 207343,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "母親的乒乓球",
+        "overview": "十歲的餘卓穎熱愛打乒乓球，命運讓她遇上內地專才計劃來港的教練--郭一，在專業指導下成績驕人。惟卓穎勝負心重，遇上挫敗而陷入低潮期，加上與母親--芷昕溝通不足，漸生隔閡。卓穎因態度問題遭郭一訓斥，意氣下揚言拋棄打乒乓球，芷昕欲勸勉反增彼此矛盾。郭一要求卓穎在一天之內訓練母親成一個合格的乒乓球手，以此要卓穎衝破難關。卓穎為求歸隊，毅然接受這個近乎不可能的任務…借著乒乓的魅力，卓穎逐漸拉近母女的距離。更明白教練與母親，是支持自己最強大的後盾。",
+        "popularity": 1.5356,
+        "poster_path": "/rBsMDZH4oH2aWmLLCVqas0JL4IG.jpg",
+        "first_air_date": "2022-07-05",
+        "softcore": false,
+        "name": "母親的乒乓球",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ofJVoWHqUqMnKQcTG50IPFjFjK6.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2022-07-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/mymommypingpong_135819/My-Mom%2C-My-Ping-Pong/",
+    "id": 207343,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-07-05",
+    "last_episode_to_air": {
+      "id": 3868144,
+      "name": "卓穎訓練母親芷昕打乒乓球",
+      "overview": "女童餘卓穎於乒乓球教練郭一指導下，接聯在館內賽勝出。卓穎不擅面對逆境，一次球賽落敗大受打擊，及後又與同伴起衝突而被郭一訓斥，她意氣下聲言不再打乒乓球。江芷昕跟女兒卓穎相依為命，本想開解卓穎，卻產生磨擦，讓芷昕反思母女之間缺乏溝通。郭一提出讓卓穎擔任一日導師，為芷昕進行乒乓球特訓，藉以幫助卓穎衝破心理障礙。特訓過後，母女修補關係，卓穎也重拾正確心態，再次於館內賽取勝，並得到與國家青年隊切磋的機會。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-07-05",
+      "episode_number": 1,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 207343,
+      "still_path": null
+    },
+    "name": "母親的乒乓球",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "母親的乒乓球",
+    "overview": "十歲的餘卓穎熱愛打乒乓球，命運讓她遇上內地專才計劃來港的教練--郭一，在專業指導下成績驕人。惟卓穎勝負心重，遇上挫敗而陷入低潮期，加上與母親--芷昕溝通不足，漸生隔閡。卓穎因態度問題遭郭一訓斥，意氣下揚言拋棄打乒乓球，芷昕欲勸勉反增彼此矛盾。郭一要求卓穎在一天之內訓練母親成一個合格的乒乓球手，以此要卓穎衝破難關。卓穎為求歸隊，毅然接受這個近乎不可能的任務…借著乒乓的魅力，卓穎逐漸拉近母女的距離。更明白教練與母親，是支持自己最強大的後盾。",
+    "popularity": 1.5356,
+    "poster_path": "/rBsMDZH4oH2aWmLLCVqas0JL4IG.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-07-05",
+        "episode_count": 1,
+        "id": 303228,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2kGhprdPQEVi9WaLncGPeCWCYuA.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Kwok Yat",
+          "credit_id": "6446f7beb54002243226ba06",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Kong Tsz Yan",
+          "credit_id": "6446f7c4b54002268326ad4f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3626785,
+          "known_for_department": "Acting",
+          "name": "李欣禧",
+          "original_name": "Nikky Lee Yen-Hei",
+          "popularity": 0.1419,
+          "profile_path": null,
+          "character": "Yu Cheuk Wing",
+          "credit_id": "6446f7d66dc5070549d4ba03",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "6446f7e30582246aed328f53",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "6446f7f1b540020464275c91",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394863,
+          "known_for_department": "Acting",
+          "name": "梁珈詠",
+          "original_name": "梁珈詠",
+          "popularity": 0.6906,
+          "profile_path": "/yWtDyXlGHqFxmxMCcDBCMOpWaGK.jpg",
+          "character": "",
+          "credit_id": "6446f7f76dc5070549d4ba10",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "6446f7fc67e0f7053730850a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "6446f807058224686b329006",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "6446f812c8f3c40475454972",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671078,
+          "known_for_department": "Acting",
+          "name": "蘇麗明",
+          "original_name": "蘇麗明",
+          "popularity": 0.4635,
+          "profile_path": "/abdxeCYJhgmA1N6yW1bkVyatxul.jpg",
+          "character": "",
+          "credit_id": "6446f81bc8f3c42e8f4548fa",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "6446f8210582246f0e329083",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "6446f826c8f3c42e8f4548fe",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "6446f83267e0f70561308390",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4021860,
+          "known_for_department": "Acting",
+          "name": "黃梓瑋",
+          "original_name": "黃梓瑋",
+          "popularity": 0.51,
+          "profile_path": "/wiKTUtMieE6MXWtdJuvsSvoCWCx.jpg",
+          "character": "",
+          "credit_id": "6446f840b540020464275ca5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853495,
+          "known_for_department": "Acting",
+          "name": "尹詩沛",
+          "original_name": "尹詩沛",
+          "popularity": 0.6213,
+          "profile_path": "/7SIepYUyvsQCLALOXSqWsPz4lYr.jpg",
+          "character": "",
+          "credit_id": "6446f85e6dc5070b69d4bb00",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "",
+          "credit_id": "6446f86bc8f3c42e4e45492d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "6446f871a06efe0f9da52740",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3928405,
+          "known_for_department": "Acting",
+          "name": "胡敏芝",
+          "original_name": "胡敏芝",
+          "popularity": 0.3402,
+          "profile_path": "/2gm6oZO9pNw0tLxoTB5ST3t43wg.jpg",
+          "character": "",
+          "credit_id": "646cac08d185720120828dde",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2673398,
+          "known_for_department": "Acting",
+          "name": "楊依依",
+          "original_name": "楊依依",
+          "popularity": 0.5818,
+          "profile_path": "/4ZXM8vNfawD5jJuwl9EjyplMj1L.jpg",
+          "character": "Granny",
+          "credit_id": "6940c2191b2415eb3dc018c7",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Jade My Mom My Ping Pong",
+          "type": "PT"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "My Mom My Ping Pong",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

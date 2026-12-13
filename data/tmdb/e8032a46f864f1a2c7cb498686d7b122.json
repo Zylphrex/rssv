@@ -1,0 +1,339 @@
+{
+  "canonical_series_id": 175,
+  "title": "飛常日誌",
+  "english_title": "The Airport Diary",
+  "normalized_key": "飛常日誌",
+  "md5": "e8032a46f864f1a2c7cb498686d7b122",
+  "matched": true,
+  "query": "飛常日誌",
+  "query_source": "title",
+  "tmdb_id": 243236,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ujacltSODEsLTLTXUvReoyjomiA.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 243236,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "飛常日誌",
+        "overview": "　　香港國際機場中央控制中心值班經理楊尚偉（馬國明 飾），年輕時見證了機場從啟德遷往赤鱲角的歷史時刻。25年後，他與四位好友兼同事並肩作戰——機場客運經理呂芷珊（高海寧 飾）、飛行區運作經理李勝祥（徐榮 飾）、機場保安經理陳傑（洪永城 飾）。四人既是同事亦份屬好友，合力處理機場發生的各類大小事故，包括台風吹襲、旅客遺失護照、孕婦在航機上作動、小孩與家長失散、發現疑似爆炸品、濃霧瀰漫、乘客登機前醉酒鬧事、企圖偷帶寵物入禁區、轉機旅客失蹤、紅色閃電警號等。\n\n　　在工作的同時，各人的個人生活亦波瀾起伏。楊尚偉的前妻張若玲（蔡思貝 飾）是港灣航空駐機場主管，兩人在工作時有交集。白朗航空空服員高雅雯（劉穎鏇 飾）是楊尚偉的前度女友，港灣航空機長郭啟光（朱敏瀚 飾）則對張若玲展開熱烈追求，四人陷入剪不斷理還亂的四角關係。楊尚偉的助手方可兒（郭柏妍 飾）對他甚為仰慕，但自覺無法取代張若玲而放棄感情。\n\n　　呂芷珊為與前夫爭奪女兒撫養權一度考慮辭工，幸得陳傑暗中說服其前夫，兩人最終發展出戀情。李勝祥患有認知障礙症的父親李福（吳大強 飾）出現在機場，欲乘飛機前往加拿大尋子；當父親再赴機場時，李勝祥發現正在自己部門實習的航空學院學員關宇安（吳偉豪 飾），其實是自己的親弟弟。張若玲之妹、空服員張穎（戴祖儀 飾）因被乘客投訴引發姊妹爭吵。楊尚偉屢次收到杜拜機場的挖角邀請，事業及感情上面臨雙重抉擇。",
+        "popularity": 4.8192,
+        "poster_path": "/ylt1gbKqAiVaS0mYt3GvbjMaJkp.jpg",
+        "first_air_date": "2024-01-15",
+        "softcore": false,
+        "name": "飛常日誌",
+        "vote_average": 5.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ujacltSODEsLTLTXUvReoyjomiA.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-01-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/theairportdiary_140234",
+    "id": 243236,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-26",
+    "last_episode_to_air": {
+      "id": 7233370,
+      "name": "機場各人譜寫新篇章",
+      "overview": "(大結局)一班客機於惡劣天氣降落時偏離跑道，北跑道被迫緊急關閉，尚偉、芷珊、雅雯等人迅速作出人流管制和航班編排，確保機場維持正常運轉的同時，也可盡快恢復跑道運行。尚偉被安排參與拍攝機場宣傳片，其生澀表現令人會心一笑。二副機師可兒迎來飛行生涯的重要考驗，在機長啟光嚴格監督下接受升級考試……「機場百年印記」展覽舉行，尚偉向記者闡述未來藍圖「SKYTOPIA」，展望每位員工都能在崗位上譜寫獨特篇章……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-26",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 2,
+      "show_id": 243236,
+      "still_path": "/q5hYD0wMke3vLa7w4dGm7zyv23.jpg"
+    },
+    "name": "飛常日誌",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "飛常日誌",
+    "overview": "　　香港國際機場中央控制中心值班經理楊尚偉（馬國明 飾），年輕時見證了機場從啟德遷往赤鱲角的歷史時刻。25年後，他與四位好友兼同事並肩作戰——機場客運經理呂芷珊（高海寧 飾）、飛行區運作經理李勝祥（徐榮 飾）、機場保安經理陳傑（洪永城 飾）。四人既是同事亦份屬好友，合力處理機場發生的各類大小事故，包括台風吹襲、旅客遺失護照、孕婦在航機上作動、小孩與家長失散、發現疑似爆炸品、濃霧瀰漫、乘客登機前醉酒鬧事、企圖偷帶寵物入禁區、轉機旅客失蹤、紅色閃電警號等。\n\n　　在工作的同時，各人的個人生活亦波瀾起伏。楊尚偉的前妻張若玲（蔡思貝 飾）是港灣航空駐機場主管，兩人在工作時有交集。白朗航空空服員高雅雯（劉穎鏇 飾）是楊尚偉的前度女友，港灣航空機長郭啟光（朱敏瀚 飾）則對張若玲展開熱烈追求，四人陷入剪不斷理還亂的四角關係。楊尚偉的助手方可兒（郭柏妍 飾）對他甚為仰慕，但自覺無法取代張若玲而放棄感情。\n\n　　呂芷珊為與前夫爭奪女兒撫養權一度考慮辭工，幸得陳傑暗中說服其前夫，兩人最終發展出戀情。李勝祥患有認知障礙症的父親李福（吳大強 飾）出現在機場，欲乘飛機前往加拿大尋子；當父親再赴機場時，李勝祥發現正在自己部門實習的航空學院學員關宇安（吳偉豪 飾），其實是自己的親弟弟。張若玲之妹、空服員張穎（戴祖儀 飾）因被乘客投訴引發姊妹爭吵。楊尚偉屢次收到杜拜機場的挖角邀請，事業及感情上面臨雙重抉擇。",
+    "popularity": 4.8192,
+    "poster_path": "/ylt1gbKqAiVaS0mYt3GvbjMaJkp.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-01-15",
+        "episode_count": 10,
+        "id": 373505,
+        "name": "第 1 季",
+        "overview": "楊尚偉（馬國明 飾）年輕時見證了香港國際機場從啟德遷往赤鱲角的歷史時刻，廿五年後，偉亦成為了機場中央控制中心的值班經理，負責監察整個機場，確保一切運作正常. . . . . . 他們是機場最出色的組合，能化解所有危機。一天，台風正面吹襲機場，這時候港灣航空的一班客機竟要緊急降落……",
+        "poster_path": "/vzVrXZvbfZ8U3jYZv71pEqBkbXM.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-06-15",
+        "episode_count": 10,
+        "id": 514729,
+        "name": "第2季",
+        "overview": "香港國際機場繁忙運轉，突遇全球系統故障而出現混亂，客運大樓及旅客體驗總經理楊尚偉與夥伴呂芷珊、陳杰、李勝祥，率各部門迅速應變。港灣航空機長郭啟光因飛行爭議，面臨停飛處分，新任駐機場主管高雅雯的一票影響大局……機師方可兒出現狀況，翱翔天際或受阻礙。尚偉徒弟程日飛參與統籌跨境項目，也遇波折。空服員張穎從藍天落地、前偶像車成軒轉型機場保安，轉換跑道下命運交織……眾人於難關中砥礪前行，同迎機場發展新篇章！",
+        "poster_path": "/7562bBNJfUMwK4Girqee7iqWKhx.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Yeung Sheung-wai",
+          "credit_id": "659cc157ca4f67025910f58b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Lui Chi-shan (Joyce)",
+          "credit_id": "659cc1c2f29d6601a5cca63c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Chan Kit",
+          "credit_id": "659cc1d47fcab3020071f11b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Kwok Kai-kwong (Captain K)",
+          "credit_id": "659cc2eccf48a10148baefed",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "Ko Nga-man (Karman)",
+          "credit_id": "659cc2f6c4904800942f4161",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "Fong Ho-yee (Chloe)",
+          "credit_id": "659cc304c4904801a231f8c9",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "",
+          "credit_id": "659cc3213faba0014a1b9fec",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "6a40eb2eedd4ce45ebb982f2",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "",
+          "credit_id": "6a40eb39aa6faab07120458b",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "",
+          "credit_id": "6a40eb56c57918edf6e7f27c",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6005378,
+          "known_for_department": "Acting",
+          "name": "鍾柔美",
+          "original_name": "鍾柔美",
+          "popularity": 0.2957,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6a40eb9c7e494755d932c37a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "廖淑贤 / 怀孕少妇",
+          "credit_id": "6ad5c0c1bfea06bc4120e026",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt31066683",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 444460,
+      "tvrage_id": null,
+      "wikidata_id": "Q124290430",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Airport Diary",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "飛常日誌",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Nhật Ký Nghề Bay",
+          "type": "TV Drama"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

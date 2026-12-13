@@ -1,0 +1,540 @@
+{
+  "canonical_series_id": 447,
+  "title": "換命真相",
+  "english_title": "Take Two",
+  "normalized_key": "換命真相",
+  "md5": "38d7b28d46ec41a436426294ee1e29db",
+  "matched": true,
+  "query": "換命真相",
+  "query_source": "title",
+  "tmdb_id": 136301,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yakBXYvKIypD8UzimvShVVAnHUf.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 136301,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "換命真相",
+        "overview": "唐樓維利大廈突然倒塌，多人離世。工程師時光曾為大廈做評估，認為塌樓事有蹺蹊，私下調查。漸有眉目之際，時光任職發展商律師的女友張旻車禍身亡，同父異母的妹妹歐陽家純相繼遇害，時光更遭滅口。時光醒來，竟回到塌樓事件還未發生時，是上天給了他一個重生的機會！時光懷疑塌樓跟發展商老闆康永仁與師父英耀華有關，並要阻止災難發生。為避免聯累張旻和家純，時光決定先不與妹妹相認，也不跟張旻發展戀情，只暗中守護二人……",
+        "popularity": 4.3039,
+        "poster_path": "/lgsHeXLl5YV5NtSrRqs44oVTlFd.jpg",
+        "first_air_date": "2021-10-18",
+        "softcore": false,
+        "name": "換命真相",
+        "vote_average": 1.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yakBXYvKIypD8UzimvShVVAnHUf.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-10-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/taketwo0001",
+    "id": 136301,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-11-21",
+    "last_episode_to_air": {
+      "id": 3280651,
+      "name": "時光要與永仁同歸於盡",
+      "overview": "(大結局) 時光與廉署合作使計引導永亮背叛永仁，成功令永亮疑神疑鬼。永亮懷疑永仁會將自己滅口，暗中錄下永仁買兇殺人的罪證，意欲先下手為強令永仁永不翻身。永亮找來黑道中人火燒維利大廈，竟被仲琪意外撞破，更拍下永亮的犯罪證據，永亮殺心頓起，將仲琪困於維利大廈。時光趕至，維利大廈火光熊熊，仲琪身陷險境。永仁失去理性，恐嚇將殺掉時光身邊所有人，時光為了保護所愛，決定犧牲自己，與永仁同歸於盡……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-11-21",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 136301,
+      "still_path": null
+    },
+    "name": "換命真相",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "換命真相",
+    "overview": "唐樓維利大廈突然倒塌，多人離世。工程師時光曾為大廈做評估，認為塌樓事有蹺蹊，私下調查。漸有眉目之際，時光任職發展商律師的女友張旻車禍身亡，同父異母的妹妹歐陽家純相繼遇害，時光更遭滅口。時光醒來，竟回到塌樓事件還未發生時，是上天給了他一個重生的機會！時光懷疑塌樓跟發展商老闆康永仁與師父英耀華有關，並要阻止災難發生。為避免聯累張旻和家純，時光決定先不與妹妹相認，也不跟張旻發展戀情，只暗中守護二人……",
+    "popularity": 4.3039,
+    "poster_path": "/lgsHeXLl5YV5NtSrRqs44oVTlFd.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-10-18",
+        "episode_count": 25,
+        "id": 215518,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2Ctdltu1rXiB9iHS3R7QN2TsDj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 1.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Sze Kwong",
+          "credit_id": "61670fc3d43f010065f40db9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1496386,
+          "known_for_department": "Acting",
+          "name": "鄧佩儀",
+          "original_name": "鄧佩儀",
+          "popularity": 1.2948,
+          "profile_path": "/uy8LUiXjSBVuabihsmz7H84BRKC.jpg",
+          "character": "Cheung Man",
+          "credit_id": "61670fd5d43f010042172210",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Auyeung Ka-shun",
+          "credit_id": "61670fee9d592c006139f605",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "Ying Yiu-wa",
+          "credit_id": "61671063d43f010042172341",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "",
+          "credit_id": "61779c92cf4b8b002c09ecd6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "",
+          "credit_id": "61779ca3cf4b8b004292c680",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Yeung Zi-san",
+          "credit_id": "61779cdcf85958006434206e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "",
+          "credit_id": "61779d8dcf4b8b004292c758",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "",
+          "credit_id": "6a325e79425c65a72195de4b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "Hong Wing-yan",
+          "credit_id": "6433b0566dea3a00b54fc969",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6433b2d431032501269805d2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "",
+          "credit_id": "6433b361e92d8300d59de74a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "6433b36d4b6d9d0d6b430458",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "6433b3736dea3a0096dce8c1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "6433b3791f98d101cba71dd4",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "",
+          "credit_id": "6433b37fe92d8300f46d5af6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631739,
+          "known_for_department": "Acting",
+          "name": "王綺琴",
+          "original_name": "王綺琴",
+          "popularity": 1.0593,
+          "profile_path": "/6JmCeA7w2WslWVbo0pnnxBVaRSz.jpg",
+          "character": "",
+          "credit_id": "6433b386391b9c00d5f3c221",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "6433b38b1f98d1022221f581",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3787033,
+          "known_for_department": "Acting",
+          "name": "劉温馨",
+          "original_name": "劉温馨",
+          "popularity": 0.4153,
+          "profile_path": "/lk6etjLc9lKTiphgwq1akvtEunt.jpg",
+          "character": "",
+          "credit_id": "6433b396391b9c0077478c7c",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "6433b3a21f98d101cba71e00",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "6433b3a8ec45520112810102",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "6433b3aeec45520078d2b5d2",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3849694,
+          "known_for_department": "Acting",
+          "name": "趙樂賢",
+          "original_name": "趙樂賢",
+          "popularity": 0.3683,
+          "profile_path": "/sbuVVTnQcvq5hRLgFGCmxNJFLPL.jpg",
+          "character": "",
+          "credit_id": "6433b3b81f98d101d370147a",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "6433b3cbe92d830097c640fa",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "character": "",
+          "credit_id": "6433b3d5391b9c009783f81b",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a3259d4d8b8e2892486e2d3",
+          "order": 25
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4615603,
+          "known_for_department": "Writing",
+          "name": "馬俊縈",
+          "original_name": "Ma Jun Ying",
+          "popularity": 0.2184,
+          "profile_path": null,
+          "credit_id": "660291a2b84cdd017df73011",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 411360,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Take Two",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "換命真相",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "逆襲人生",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "逆袭人生",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Hoán Đổi Chân Tướng",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "canonical_series_id": 1162,
+  "title": "爆谷一周",
+  "english_title": "The Popcorn Show",
+  "normalized_key": "爆谷一周",
+  "md5": "dbd34b8e83288e4f7ab18e336cbd6c59",
+  "matched": true,
+  "query": "爆谷一周",
+  "query_source": "title",
+  "tmdb_id": 298858,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uuj4FqtyIKfAZRMaNl3jV9UgmWD.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 298858,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "爆谷一周",
+        "overview": "如果史提芬史匹堡、湯告魯斯、茱利亞羅拔絲要來港宣傳，這節目將會是全港唯一選擇！比Talk show更多口水，比綜藝更多娛樂。上至荷里活巨星，下至市井小人物，將會直接面對群眾，由谷德昭發掘前所未見、最貼地的一面。",
+        "popularity": 3.9224,
+        "poster_path": "/2PYfT7t78v9yyjgfCh66fdP8Fqg.jpg",
+        "first_air_date": "2022-01-22",
+        "softcore": false,
+        "name": "爆谷一周",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uuj4FqtyIKfAZRMaNl3jV9UgmWD.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-01-22",
+    "genres": [
+      {
+        "id": 10767,
+        "name": "脱口秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/the-popcorn-show-4",
+    "id": 298858,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-22",
+    "last_episode_to_air": {
+      "id": 8147529,
+      "name": "劇集《悠長假期》 - 嘉賓：呂爵安、林愷鈴、李佳芯、楊承恩、李紹波",
+      "overview": "《悠長假期》導演費盡心思以香港視角重製經典日劇IP，音樂場面寫實拍攝超越原作，只是有人殺青後手指痛？主演們鏡頭前愛火迸發，現實中又是否接受姊弟戀？觀賞前無須預習，Don't worry, be happy！一同推翻「褻瀆神劇」指控！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-22",
+      "episode_number": 26,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 4,
+      "show_id": 298858,
+      "still_path": "/sDoKeb5BSnyLFnklZ65kilTCnT6.jpg"
+    },
+    "name": "爆谷一周",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 129,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "爆谷一周",
+    "overview": "如果史提芬史匹堡、湯告魯斯、茱利亞羅拔絲要來港宣傳，這節目將會是全港唯一選擇！比Talk show更多口水，比綜藝更多娛樂。上至荷里活巨星，下至市井小人物，將會直接面對群眾，由谷德昭發掘前所未見、最貼地的一面。",
+    "popularity": 3.9224,
+    "poster_path": "/2PYfT7t78v9yyjgfCh66fdP8Fqg.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-02-14",
+        "episode_count": 2,
+        "id": 516040,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-01-22",
+        "episode_count": 48,
+        "id": 471010,
+        "name": "第 1 季",
+        "overview": "如果史提芬史匹堡、湯告魯斯、茱利亞羅拔絲要來港宣傳，這節目將會是全港唯一選擇！比Talk show更多口水，比綜藝更多娛樂。上至荷里活巨星，下至市井小人物，將會直接面對群眾，由谷德昭發掘前所未見、最貼地的一面。",
+        "poster_path": "/e4YHYxXk27TlZQWFw7HyPiMKrcY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2023-06-24",
+        "episode_count": 29,
+        "id": 514247,
+        "name": "第 2 季",
+        "overview": "爆谷一周捲土重來，谷德昭繼續穿針引線，為觀眾帶來全城、甚至全球電影、電視、演唱會、舞台劇等最熱話題，上至荷里活巨星，下至市井小人物，將會直接面對群眾 ，由谷德昭發掘前所未見、最貼地的一面。",
+        "poster_path": "/9T4RSGDeVfLZYChlJWZdxLkNVTw.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-11-02",
+        "episode_count": 26,
+        "id": 514248,
+        "name": "第 3 季",
+        "overview": "新一輯《爆谷一周》秉承兩年來的使命，繼續為觀眾帶來全城，以至全球電影、電視、 演唱會、舞台劇等最熱話題！主持谷德昭會邀請各界名人巨星，繼續「不設防」，天南地北無所不談！今輯除了繼續為觀眾，爭取更多名人、甚至荷里活巨星大導現身作深度對談，更不定期推出「大師班」環節，由一班影視界新星，拜會各門各路大師級人馬！兩代即席交流學習，將大師班多年來實戰得來的歷練心法，傳承下去！",
+        "poster_path": "/dUG3ZOdOS43zTfMUZfV8tgAglw4.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-05-24",
+        "episode_count": 26,
+        "id": 516728,
+        "name": "第 4 季",
+        "overview": "《爆谷一周》返嚟喇！作為全城最重磅影視娛樂訪談節目，今輯繼續為觀眾請來最新話題大作的焦點人物，盡訴幕後心中情，演員主創齊齊不設底線談天講地！除介紹令人翹首以待的首輪猛片，更有多集以香港影壇經典為主題，邀來各路影視英雄將影畫史娓娓道來，一同回顧經典，細述用無盡汗水鋪出的光影路！另設全新環節貼身追蹤電影生力軍嘅日常，了解他們不懈籌備新作的苦與樂！《爆谷一周》重裝上陣，共你一同穿梭香港電影的「現在」、「過去」與「未來」！",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65934,
+          "known_for_department": "Acting",
+          "name": "谷德昭",
+          "original_name": "谷德昭",
+          "popularity": 1.4463,
+          "profile_path": "/cqtx2omdRUFyQsoPbWcGkP4oI8I.jpg",
+          "character": "",
+          "credit_id": "69f5e057f68a536d93c2619f",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Popcorn Show",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "爆谷一周",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

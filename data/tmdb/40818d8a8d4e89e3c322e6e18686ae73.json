@@ -1,0 +1,365 @@
+{
+  "canonical_series_id": 103,
+  "title": "午夜太陽",
+  "english_title": "When Things Get Tough",
+  "normalized_key": "午夜太陽",
+  "md5": "40818d8a8d4e89e3c322e6e18686ae73",
+  "matched": true,
+  "query": "午夜太陽",
+  "query_source": "title",
+  "tmdb_id": 109258,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xBY7aewALyyj2sLvohzOmLyXlGr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109258,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "午夜太陽",
+        "overview": "警員林文剛（劉兆銘 飾）手下有兩名得力幹將韋志豪（吳鎮宇 飾）和程軍（黃秋生 飾），雖然這兩人的個性迥異，做事的風格也天差地別，但是他們相處默契，宛如兩塊拼圖一樣的天衣無縫。韋志豪和程軍雙雙愛上了林文剛的女兒林靜（黎美嫻 飾），然而程軍自覺的自己的條件步入韋志豪，於是選擇了退出這段三角戀情。\n\n之後，程軍邂逅了名為方寶兒（林其欣 飾）的心理醫生，雖然兩人短暫的交往過一段時間，但很快方寶兒就發現程軍的心裏還是忘不了林靜。程軍的表妹李笑妹（姚正菁 飾）也痴痴的愛著自己的表哥，可是也遭到了程軍的冷靜拒絕。",
+        "popularity": 5.4548,
+        "poster_path": "/zBlY6AID78ajzseAqUorNMoogn2.jpg",
+        "first_air_date": "1990-06-25",
+        "softcore": false,
+        "name": "午夜太陽",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xBY7aewALyyj2sLvohzOmLyXlGr.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1990-06-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/whenthingsgettough0002_122231/WHEN-THINGS-GET-TOUGH/",
+    "id": 109258,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1990-07-20",
+    "last_episode_to_air": {
+      "id": 2494470,
+      "name": "林靜槍傷文剛",
+      "overview": "玉蘭求寶兒代查真相。寶兒運用心理實驗，帶林靜到志豪出事現場，與程軍合力向林靜旁敲側擊。林靜極力回憶事件過程之際，文剛趕至，以為林靜已將此事和盤託出，欲殺寶兒與程軍滅口，林靜欲加制止，竟不慎開槍傷及文剛。林靜恢復記憶後，向警方提供線索指證文剛，文剛大受打擊，被送入入獄時，變得痴痴呆呆。林靜向程軍表白只視為兄妹，還要程軍快追回寶兒。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1990-07-20",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109258,
+      "still_path": null
+    },
+    "name": "午夜太陽",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "午夜太陽",
+    "overview": "警員林文剛（劉兆銘 飾）手下有兩名得力幹將韋志豪（吳鎮宇 飾）和程軍（黃秋生 飾），雖然這兩人的個性迥異，做事的風格也天差地別，但是他們相處默契，宛如兩塊拼圖一樣的天衣無縫。韋志豪和程軍雙雙愛上了林文剛的女兒林靜（黎美嫻 飾），然而程軍自覺的自己的條件步入韋志豪，於是選擇了退出這段三角戀情。\n\n之後，程軍邂逅了名為方寶兒（林其欣 飾）的心理醫生，雖然兩人短暫的交往過一段時間，但很快方寶兒就發現程軍的心裏還是忘不了林靜。程軍的表妹李笑妹（姚正菁 飾）也痴痴的愛著自己的表哥，可是也遭到了程軍的冷靜拒絕。",
+    "popularity": 5.4548,
+    "poster_path": "/zBlY6AID78ajzseAqUorNMoogn2.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1990-06-25",
+        "episode_count": 20,
+        "id": 161944,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/mUgbEBH4ZtTfilo9Suvu7iawC0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "",
+          "credit_id": "5fa3f649d11e0e004290e4fe",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "",
+          "credit_id": "5fa3f65b43494f003f17d0a0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414203,
+          "known_for_department": "Acting",
+          "name": "黎美嫻",
+          "original_name": "黎美嫻",
+          "popularity": 1.3585,
+          "profile_path": "/iEakUavfU0fgQceRL2bUYF3Zz5s.jpg",
+          "character": "",
+          "credit_id": "5fa3f66bc68b69003e9e2657",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21908,
+          "known_for_department": "Acting",
+          "name": "郭富城",
+          "original_name": "郭富城",
+          "popularity": 3.0183,
+          "profile_path": "/j75L4x5TaI3fIUG8qHgn2W4CM0l.jpg",
+          "character": "",
+          "credit_id": "5fa3f6783a340b003fbd0dae",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "614562e5e33f83008b22de46",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "614562f1e33f83002c170df4",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "642fc1e331032501036e437f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2694412,
+          "known_for_department": "Acting",
+          "name": "姚正菁",
+          "original_name": "Ching-Ching Yiu",
+          "popularity": 0.7423,
+          "profile_path": "/jQyoWjidlBKWU9MpfbQNpOPXLz6.jpg",
+          "character": "",
+          "credit_id": "642fc1fb9a643506ab77cc55",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "642fc2031f98d10222209494",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "642fc2326dea3a0096db7b31",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615354,
+          "known_for_department": "Acting",
+          "name": "李耀敬",
+          "original_name": "李耀敬",
+          "popularity": 0.7204,
+          "profile_path": "/cxT0uwf96a31jUp0bvF6uDZLsVO.jpg",
+          "character": "",
+          "credit_id": "642fc2389a643506f1afa23f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "",
+          "credit_id": "642fc23e6dea3a00d436c016",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "642fc2456dea3a0096db7b38",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "642fc250e92d8300f46be7c6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1088673,
+          "known_for_department": "Acting",
+          "name": "顏仟汶",
+          "original_name": "顏仟汶",
+          "popularity": 1.7058,
+          "profile_path": "/9nusuXMcK7AKVB4D2RRaBSVfqUi.jpg",
+          "character": "",
+          "credit_id": "642fc2589a643506f1afa24d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "642fc26031032500e0dc32ad",
+          "order": 15
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

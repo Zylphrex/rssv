@@ -1,0 +1,896 @@
+{
+  "canonical_series_id": 152,
+  "title": "千王之王",
+  "english_title": "The Shell Game",
+  "normalized_key": "千王之王",
+  "md5": "a58486c1f3afd5508ec698589f90edfe",
+  "matched": true,
+  "query": "千王之王",
+  "query_source": "title",
+  "tmdb_id": 81393,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t5k0rO84MiktPbYffO8bNPDuu0x.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 81393,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "千王之王",
+        "overview": "故事發生於 1930 年的廣州，當時賭業蓬勃，土豪洪彪、洪豹父子企圖吞並廣州全部賭場，幸得有“南神眼”之稱的羅四海 (謝賢飾) 鎮壓搗亂，旦洪彪父子因此而懷恨在心。譚小棠 (汪明荃飾) 是當時著名花旦，而弟譚升 (任達華飾) 因在賭場出千而被四海所擒，小棠為救弟與四海談判，期後更發展出一段感人的愛情故事。",
+        "popularity": 12.0708,
+        "poster_path": "/2GoJFMQYbeNVjckX9MiYiqmNqlv.jpg",
+        "first_air_date": "1980-09-15",
+        "softcore": false,
+        "name": "千王之王",
+        "vote_average": 5.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2fAmhSxQL0SHUVGZp1hMBlQ4YZ6.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 80166,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "千王之王重出江湖",
+        "overview": "上世紀 20 年代舊上海，儼然一個冒險家的樂園。成千上萬的人蜂擁至此，只為實現那“一朝富貴，平步青雲”的美夢。當然，正引起巨大的誘惑性，各色人等紛繁踏至，魚龍混雜，好一個混亂喧鬧所在。\n\n經曆七年牢獄之災，賭界名人龍四爺重返上海灘，追被奪回他所失去的一切。在火車上，龍四結識包括藍鷹、杜百川、徐大山、成昆等十幾位好漢，這十三人雖結為兄弟，同闖天下。龍四初戰告捷，一戰打敗黃海所有高手，並將其賭場據為己有，隨後更拿下賭場大鱷其善。前後只用七天時間，龍四重新稱霸上海賭場。在此之後，他將旗下賭場分給十二位結拜兄弟打理。然而自古“苦同享、富難當”，利慾燻心的成昆意欲藉此作大，上演了手足相殘的聯番惡鬥……",
+        "popularity": 9.4206,
+        "poster_path": "/WINUunPKZqU4g6tfmWrkdCY9mZ.jpg",
+        "first_air_date": "1996-04-15",
+        "softcore": false,
+        "name": "千王之王重出江湖",
+        "vote_average": 8.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 81392,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "千王之王",
+        "overview": "",
+        "popularity": 0.031,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "千王之王",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 81391,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "千王之王",
+        "overview": "",
+        "popularity": 0.0258,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "千王之王",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 252050,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "顶级高手之千王之王",
+        "overview": "",
+        "popularity": 0.4585,
+        "poster_path": "/fgkWKV5SgEcAKZjP506uqhjUSWN.jpg",
+        "first_air_date": "2023-11-17",
+        "softcore": false,
+        "name": "顶级高手之千王之王",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vchDF58dKfMyqQ82TrdfNAOvZWt.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 84435,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "火王之破晓之战",
+        "overview": "千年以前，宇宙中有一星域，那裏山川秀美，景色宜人。火王仲天、風神千睸、山神帝昀等六位神明在眾神之首尚軒的帶領下共同維護星域的和平。在一次與黑暗勢力​​的對抗中，眾神遭受重創，千睸為救愛人仲天生死未卜，星域面臨滅頂之災。仲天為了尋找拯救家園的能量，在尚軒指引下，尋找新的生機。幾經跋涉，仲天來到遙遠的東域，並在此仲天遇到了與愛人千睸長相一樣的司徒奉劍。兩人經歷一次次磨難後相愛，卻又因此陷入了更大的生死危機中。而此時，黑暗勢力也跟隨至此，原來這一切幕後黑手竟然就是仲天曾經的好兄弟帝昀。在歷經親情、友情、愛情的種種抗衡後，善念終於戰勝邪惡，仲天和帝昀也重新攜手，共同找尋拯救星域的希望，重建美好家園。",
+        "popularity": 11.4316,
+        "poster_path": "/2efQczjuivumDgfc33RKgvofa8B.jpg",
+        "first_air_date": "2018-11-26",
+        "softcore": false,
+        "name": "火王之破曉之戰",
+        "vote_average": 5.9,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/in5mzLR9rslfJgm2uKp06guDGaO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 110045,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "千王群英會",
+        "overview": "描寫民初時代老千之間鬥法的故事的戲集「千王羣英會」卡士龐大，深入揭露人性和描寫人與人之間的感情。\n\n阿龍 (周潤發飾) 略懂千術，到縣城挑戰名聞四海的第一號老千屠一笑 (謝賢飾)，大敗而回，屠賞識其膽色頭腦，收龍為徒。二人同到上海發展，認識了熱心文化工作的霍思靈 (汪明荃飾)，霍品性善良，清麗脱俗，龍展開熱烈追求，但霍卻對屠有好感，而屠曾經歷婚姻挫折，故對霍之心意，只好埋藏心底。\n\n屠與龍不久成為上海最有威望的老千，他倆樂於助人，到處受人尊敬，但卻招惹大天二杜天處處與屠鬥法，杜落敗，手上地盤、財富亦被屠取去。杜與隱退多時的老千王仇大千之妻於蘭 (呂有慧飾) 合謀，利用仇之子仇鏗，迫仇東山復出挑戰屠，屠得悉霍欲與龍成親，大受打擊，接納仇挑戰。這次大鬥爭以屠失敗告終，更依承諾切下右手。之後龍以卧底身份混入仇大千陣中，更使計奪去仇大千一目。仇大千後來反撲，在一場賭局中，龍輸給大千，被迫跳樓自殺。之後屠東山再起，終擊敗仇大千，仇大千跳樓身亡。",
+        "popularity": 6.3364,
+        "poster_path": "/yKwLvDV3yjetWLqroOU5DyEGpfz.jpg",
+        "first_air_date": "1981-04-13",
+        "softcore": false,
+        "name": "千王羣英會",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg",
+        "genre_ids": [
+          16,
+          10765
+        ],
+        "id": 326191,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "身代わり令嬢を救ったのは冷酷無慈悲な氷の王子の愛でした",
+        "overview": "不能讓人發現我是作為替身來到這裏的──\n\n母親過世後，卡特琳娜飽受繼母一家的虐待，被迫淪為僕人，當她的繼妹被命令前往遙遠的北方邊境接受禮儀訓練時，家人便派卡特琳娜代替她前往。卡特琳娜懷著恐懼，以為會遭到傳聞中「詛咒王子」的殘酷對待，卻意外地受到了王子的善待。一位心地善良的貴族小姐和一位冷漠孤僻的王子，展開了一段浪漫的邂逅，愛情慢慢融化了冰封的心。",
+        "popularity": 3.4124,
+        "poster_path": "/z7eiFN1vFFsc0WueqWkQMIgYsPr.jpg",
+        "first_air_date": "2026-07-07",
+        "softcore": false,
+        "name": "被冰冷王子的擁抱所拯救",
+        "vote_average": 5.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/t5k0rO84MiktPbYffO8bNPDuu0x.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1980-09-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theshellgame_103638/The-Shell-Game/",
+    "id": 81393,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-05-08",
+    "last_episode_to_air": {
+      "id": 1539727,
+      "name": "第 20 集",
+      "overview": "一笑正式向仇大千挑戰，仇大千要賭一笑剩下的左手，一笑卻在考慮時，心臟病發暈倒。\n\n一笑被送往醫院，並將底牌告知思靈，著思靈與大千對賭一次。\n\n思靈於是出手接續賭局，他聽過一笑説的底牌後，滿懷信心與大千對賭。\n\n她得到銀行支持，不但與大千賭身家，更與大千賭命，大千見思靈信心十足，以為她手中是大牌，多番考慮後認輸，怎料底牌揭盅，原來一笑的牌根本不大，大千輸得冤枉。\n\n思靈也是大吃一驚，原來一笑才告訴她手中的是同花順，讓她充滿信心去賭，因為思靈不懂得賭，所以令仇大千估計錯誤，最後一笑險中求勝。\n\n大千大為吃驚之際，一笑才出現，説花了四個月裝心臟病，以騙過仇大千，大千激動下跳樓而死。\n\n這時一笑才揭穿所謂銀行支持，原來也是騙局一場。\n\n事後思靈怒責一笑騙了自己四個月，並用她的命用注碼，一怒離去。\n\n一笑本答應在與仇大千一戰後退出江湖，但還是放不下，結果被人暗殺。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-05-08",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 2,
+      "show_id": 81393,
+      "still_path": null
+    },
+    "name": "千王之王",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 45,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "千王之王",
+    "overview": "故事發生於 1930 年的廣州，當時賭業蓬勃，土豪洪彪、洪豹父子企圖吞並廣州全部賭場，幸得有“南神眼”之稱的羅四海 (謝賢飾) 鎮壓搗亂，旦洪彪父子因此而懷恨在心。譚小棠 (汪明荃飾) 是當時著名花旦，而弟譚升 (任達華飾) 因在賭場出千而被四海所擒，小棠為救弟與四海談判，期後更發展出一段感人的愛情故事。",
+    "popularity": 12.0708,
+    "poster_path": "/2GoJFMQYbeNVjckX9MiYiqmNqlv.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-09-15",
+        "episode_count": 25,
+        "id": 107375,
+        "name": "千王之王 I 1980",
+        "overview": "故事發生於 1930 年的廣州，當時賭業蓬勃，土豪洪彪、洪豹父子企圖吞並廣州全部賭場，幸得有“南神眼”之稱的羅四海 (謝賢飾) 鎮壓搗亂，旦洪彪父子因此而懷恨在心。譚小棠 (汪明荃飾) 是當時著名花旦，而弟譚升 (任達華飾) 因在賭場出千而被四海所擒，小棠為救弟與四海談判，期後更發展出一段感人的愛情故事。\n\n洪彪陷害四海不遂，遂聘有北方千王之稱的“北千手”卓一夫 (楊群飾) 與四海鬥法，結果兩人打成平手。洪彪唯有改以收買南北千王於旗下。在一次鴉片買賣中，南北千王被洪彪利用，幸得小棠姊弟相救。可惜兩人最終逃不過洪彪父子的種種陰謀，四海因致雙目失明，而一夫則被暗藏禍心的養女卓莉 (曾慶瑜飾) 挑斷手筋。\n\n為報血海深仇，兩人決集千術之精華授豫譚升，而譚升因此得以擊敗卓莉，但是卓莉卻因她的兒子遭譚升殺害而精神崩潰，從而看到幻象從山坡上跌下身亡，譚升得到“千王之王”的稱號成為最終的贏家。",
+        "poster_path": "/kWbWqShIX5RNO2L8v23FSYb7g0o.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1981-04-13",
+        "episode_count": 20,
+        "id": 107376,
+        "name": "千王之王 II 群英會",
+        "overview": "“看不清勝負成敗，難料結局悲喜境。……以真愛換情義，拼他一拼! 贏人生最後勝! ……”描寫民初時代，老千之間鬥法的故事的戲集“千王群英會”卡士龐大，深入揭露人性和描寫人與人之間的感情。\n\n阿龍 (周潤發) 略懂千術，到縣城挑戰名聞四海的第一號老千屠一笑 (謝賢)，大敗而回，屠賞識其膽色頭腦，收龍為徒。二人同到上海發展，認識了熱心文化工作的霍思靈 (汪明荃)，霍品性善良，清麗脱俗，龍展開熱烈追求，但霍卻對屠有好感，而屠曾經歷婚姻挫折，故對霍之心意，只好埋藏心底。\n\n屠與龍不久成為上海最有威望的老千，他倆樂於助人，到處受人尊敬，但卻招惹大天二杜天處處與屠鬥法，杜落敗，手上地盤、財富亦被屠取去。杜與隱退多時的老千王仇大千之妻於蘭 (呂有慧) 合謀，利用仇之子仇鏗，迫仇東山復出挑戰屠，屠得悉霍欲與龍成親，大受打擊，接納仇挑戰。這次大鬥爭究竟誰勝誰負? 就是“千王群英會”裏最精彩之處。",
+        "poster_path": "/72pFkBXkydut9ywgmjfi0Z5mddG.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70439,
+          "known_for_department": "Acting",
+          "name": "謝賢",
+          "original_name": "謝賢",
+          "popularity": 2.2253,
+          "profile_path": "/noXRAPzDWtOfZW5rjqD5R60Scn0.jpg",
+          "character": "罗四海",
+          "credit_id": "5b66f72692514168b6024b6b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "谭小棠",
+          "credit_id": "5b66f766c3a368188f0a33f8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "谭升",
+          "credit_id": "60d1d99a95c0af002ca8f615",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619,
+          "known_for_department": "Acting",
+          "name": "周潤發",
+          "original_name": "周潤發",
+          "popularity": 4.7745,
+          "profile_path": "/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg",
+          "character": "",
+          "credit_id": "681623500b34549c5d8b5f71",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "",
+          "credit_id": "681623632604300d478b5ee1",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "6816239922884627a78b5f0d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415778,
+          "known_for_department": "Acting",
+          "name": "梁愛",
+          "original_name": "梁愛",
+          "popularity": 0.7552,
+          "profile_path": "/7HnTDBqovuPraCEcFIrzLhJ9tNN.jpg",
+          "character": "",
+          "credit_id": "6816244dd16520892ef48022",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "",
+          "credit_id": "6467c1fcd1857201802c497c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "6467c2062bcf6700e3ba16ea",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2820878,
+          "known_for_department": "Acting",
+          "name": "嚴秋華",
+          "original_name": "Jeem Yim",
+          "popularity": 0.7485,
+          "profile_path": "/gXitsyyfi7HU3i1Ehr9jJgDBVp2.jpg",
+          "character": "",
+          "credit_id": "6467c213d18572016190fe71",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415775,
+          "known_for_department": "Acting",
+          "name": "莊文清",
+          "original_name": "莊文清",
+          "popularity": 0.7624,
+          "profile_path": "/3ZaopDcvWVuw06R6FRZ4HLkJIXB.jpg",
+          "character": "",
+          "credit_id": "6467c21ac3514c0157796d42",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "character": "",
+          "credit_id": "6467c222d18572016190fe7a",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56861,
+          "known_for_department": "Acting",
+          "name": "梁家輝",
+          "original_name": "梁家輝",
+          "popularity": 5.1092,
+          "profile_path": "/sPDShFDtDx1pMNwHEx14o4WHrEH.jpg",
+          "character": "",
+          "credit_id": "6467c2302bcf6700e3ba16f6",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1025807,
+          "known_for_department": "Acting",
+          "name": "羅青浩",
+          "original_name": "羅青浩",
+          "popularity": 0.8618,
+          "profile_path": "/jQD2ekgyl1lral16L5HVkU7puLg.jpg",
+          "character": "",
+          "credit_id": "6467c236006b0100e6b3c2c2",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1246123,
+          "known_for_department": "Acting",
+          "name": "戚美珍",
+          "original_name": "戚美珍",
+          "popularity": 1.3805,
+          "profile_path": "/oORwwMfGolApqrBktq2chLbr1Rz.jpg",
+          "character": "",
+          "credit_id": "6467c23d006b0100e6b3c2c6",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "6467c24433a376013b3d7f4e",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1285082,
+          "known_for_department": "Acting",
+          "name": "南紅",
+          "original_name": "南紅",
+          "popularity": 1.423,
+          "profile_path": "/qhFqUwlupveSWi8KOpJqwQLiGZD.jpg",
+          "character": "",
+          "credit_id": "6467c24ca5046e01474c6cfc",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "",
+          "credit_id": "6467c2532bcf670172b0bbb6",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "",
+          "credit_id": "6467c25ca5046e01683663d8",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "6467c263006b010189580d85",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415784,
+          "known_for_department": "Acting",
+          "name": "廖駿雄",
+          "original_name": "廖駿雄",
+          "popularity": 0.8427,
+          "profile_path": "/bLtpSLTjnrkmV5ZKSfsChfuNYwU.jpg",
+          "character": "",
+          "credit_id": "6467c27033a3760175d24bf7",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "6467c27d006b010147e961df",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83631,
+          "known_for_department": "Acting",
+          "name": "徐錦江",
+          "original_name": "徐錦江",
+          "popularity": 4.4257,
+          "profile_path": "/cMz6Cnd16AQRSnYwVAW5KH6SKxb.jpg",
+          "character": "",
+          "credit_id": "6467c284006b010105899f73",
+          "order": 41
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767367,
+          "known_for_department": "Acting",
+          "name": "虞天偉",
+          "original_name": "虞天偉",
+          "popularity": 0.6715,
+          "profile_path": "/bfVAnsee50IRuT5D8mvQwbsCyRd.jpg",
+          "character": "",
+          "credit_id": "6467c29c2bcf67013894237a",
+          "order": 43
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415790,
+          "known_for_department": "Acting",
+          "name": "文潔雲",
+          "original_name": "文潔雲",
+          "popularity": 0.5473,
+          "profile_path": "/dBwoFWcYH1rJNOpZxUf0khACPFV.jpg",
+          "character": "",
+          "credit_id": "6467c2a233a37600e679f7c2",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1964896,
+          "known_for_department": "Acting",
+          "name": "譚玉瑛",
+          "original_name": "譚玉瑛",
+          "popularity": 0.7326,
+          "profile_path": "/lIXgyNXQKoNoQ3dna74zccbD1lX.jpg",
+          "character": "",
+          "credit_id": "6467c2a9c3514c0100fd8a33",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416311,
+          "known_for_department": "Acting",
+          "name": "徐廣林",
+          "original_name": "徐廣林",
+          "popularity": 0.6935,
+          "profile_path": "/wDpRRbA5KzH507U7ZsklbLax3UK.jpg",
+          "character": "",
+          "credit_id": "6467c2b0c3514c00e5dcb4ec",
+          "order": 47
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25254,
+          "known_for_department": "Acting",
+          "name": "林偉健",
+          "original_name": "林偉健",
+          "popularity": 1.5706,
+          "profile_path": "/kILpB4tYArXyuRguZG4Lae4wtJB.jpg",
+          "character": "",
+          "credit_id": "6467c2c02bcf670155824196",
+          "order": 48
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "6467c2d42bcf6700e3ba171c",
+          "order": 49
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "6467c2da2bcf6701558241a0",
+          "order": 50
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "",
+          "credit_id": "6467c2e1d1857201802c49be",
+          "order": 51
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "6467c2e833a3760158d92fb3",
+          "order": 52
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1062780,
+          "known_for_department": "Acting",
+          "name": "關聰",
+          "original_name": "關聰",
+          "popularity": 1.5315,
+          "profile_path": "/aIOjjAeFpJhGPGBaPWssCg7T961.jpg",
+          "character": "",
+          "credit_id": "6467c2f2c3514c0157796d88",
+          "order": 53
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "",
+          "credit_id": "6467c2fb33a37600e679f7cc",
+          "order": 54
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "6467c302d1857200e5a3895b",
+          "order": 55
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "6467c309d185720120805b2c",
+          "order": 56
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "6467c311d185720120805b31",
+          "order": 57
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404423,
+          "known_for_department": "Acting",
+          "name": "吳麗珠",
+          "original_name": "吳麗珠",
+          "popularity": 0.7663,
+          "profile_path": "/q3CzoBprJXHsvjzzmgE8jcY4ObY.jpg",
+          "character": "",
+          "credit_id": "6467c31ac3514c0100fd8a52",
+          "order": 58
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "6467c3212bcf670138942398",
+          "order": 59
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6467c32d006b010126f562ba",
+          "order": 60
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "6467c338d185720140305879",
+          "order": 61
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "6467c33f33a376013b3d7f87",
+          "order": 62
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "6467c353a5046e018940dba0",
+          "order": 63
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "6467c35bc3514c013a552588",
+          "order": 64
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "6467c36b2bcf6701389423aa",
+          "order": 65
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Shell Game",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

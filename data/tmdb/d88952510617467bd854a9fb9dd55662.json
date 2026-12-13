@@ -1,0 +1,315 @@
+{
+  "canonical_series_id": 934,
+  "title": "愛.回家之八時入席",
+  "english_title": "Come Home Love: Dinner at Eight",
+  "normalized_key": "愛回家之八時入席",
+  "md5": "d88952510617467bd854a9fb9dd55662",
+  "matched": true,
+  "query": "愛.回家之八時入席",
+  "query_source": "title",
+  "tmdb_id": 93983,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2ym67ScNgpZrk3aYtvWPu3F9nqi.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          35
+        ],
+        "id": 93983,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家之八時入席",
+        "overview": "古曉臣任職的電視台正值多事之秋，管理層空降雲飛飛出任總經理進行大革新，曉臣負責監制的婦女節目首當其衝，新節目首天即遇意外，曉臣隨機應變，指派剛從會計部調來的秘書林小小上場頂替缺席的星級大廚，小小口才兼廚藝了得令節目爆紅，曉臣威逼小小繼續兼任節目主持，小小討價還價，以不解僱其發型師好友趙麗虹及固定上下班時間為交換條件，皆因小小有比她年輕的孻叔林以默要照顧，準時開飯是她的天職，工種轉變後，這個女人仔耍盡法寶應付諸多要求的曉臣。相對事業正處於樽頸位的曉臣，步步為營，恐防飛飛對他耍花樣。一位化妝 妝間小助理林禾，介入曉臣與老爸古力行的平靜生活，帶來了無法想像的衝擊……",
+        "popularity": 30.5703,
+        "poster_path": "/2tVfZs2s1zciGUsV6eZIsiTzQsy.jpg",
+        "first_air_date": "2016-04-04",
+        "softcore": false,
+        "name": "愛回家之八時入席",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2ym67ScNgpZrk3aYtvWPu3F9nqi.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      25
+    ],
+    "first_air_date": "2016-04-04",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/dinnerat8_106559/Come-Home-Love%3A-Dinner-At-8/e/",
+    "id": 93983,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-01-06",
+    "last_episode_to_air": {
+      "id": 1971963,
+      "name": "開拓未來的路 (下)",
+      "overview": "結局",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-01-06",
+      "episode_number": 200,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 25,
+      "season_number": 1,
+      "show_id": 93983,
+      "still_path": null
+    },
+    "name": "愛回家之八時入席",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 200,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛·回家之八時入席",
+    "overview": "古曉臣任職的電視台正值多事之秋，管理層空降雲飛飛出任總經理進行大革新，曉臣負責監制的婦女節目首當其衝，新節目首天即遇意外，曉臣隨機應變，指派剛從會計部調來的秘書林小小上場頂替缺席的星級大廚，小小口才兼廚藝了得令節目爆紅，曉臣威逼小小繼續兼任節目主持，小小討價還價，以不解僱其發型師好友趙麗虹及固定上下班時間為交換條件，皆因小小有比她年輕的孻叔林以默要照顧，準時開飯是她的天職，工種轉變後，這個女人仔耍盡法寶應付諸多要求的曉臣。相對事業正處於樽頸位的曉臣，步步為營，恐防飛飛對他耍花樣。一位化妝 妝間小助理林禾，介入曉臣與老爸古力行的平靜生活，帶來了無法想像的衝擊……",
+    "popularity": 30.5703,
+    "poster_path": "/2tVfZs2s1zciGUsV6eZIsiTzQsy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2016-04-04",
+        "episode_count": 200,
+        "id": 133036,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4TMIuzS99ig6yBxmASc1ZgU8dSH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "古小臣",
+          "credit_id": "5d8d76ca79b3d40027893a50",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "林以默",
+          "credit_id": "5d8d7718109cd000213f3d74",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 70590,
+          "known_for_department": "Acting",
+          "name": "毛舜筠",
+          "original_name": "毛舜筠",
+          "popularity": 2.264,
+          "profile_path": "/21iZ6Fa2TIj1zgqCujvyfoTH2qD.jpg",
+          "character": "林小小",
+          "credit_id": "5f8cf1b689f7490039002c77",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "6117ae28ec370c00450a0c43",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "",
+          "credit_id": "6117ae3087f3f2002c2cc2d8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1733672,
+          "known_for_department": "Acting",
+          "name": "李天翔",
+          "original_name": "李天翔",
+          "popularity": 0.6289,
+          "profile_path": "/nqMqZzPimjPq9e7oBg9VcUXZJWj.jpg",
+          "character": "",
+          "credit_id": "6117ae3f87f3f2004546bade",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "古力行",
+          "credit_id": "621adbe82811a1001c242b51",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "",
+          "credit_id": "6ab2a768029a008de9086406",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4615731,
+          "known_for_department": "Acting",
+          "name": "李偉健",
+          "original_name": "李偉健",
+          "popularity": 0.4075,
+          "profile_path": "/6zq0SVKXKtXyvDXd9QCRIwQVShb.jpg",
+          "character": "",
+          "credit_id": "6ab2a7793a5e494120236ec1",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 310301,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "爱回家之八时入席",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Dinner at Eight",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Mái Ấm Gia Đình 3",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "8 Giờ Vào Bếp",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Ái Hồi Gia Chi Bát Thì Nhập Tịch",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Mái Ấm Gia Đình 3: Bữa Cơm Tối",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

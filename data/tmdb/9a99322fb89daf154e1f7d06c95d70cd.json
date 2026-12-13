@@ -1,0 +1,644 @@
+{
+  "canonical_series_id": 144,
+  "title": "廉政狙击",
+  "english_title": "Mission Run",
+  "normalized_key": "廉政狙击",
+  "md5": "9a99322fb89daf154e1f7d06c95d70cd",
+  "matched": true,
+  "query": "廉政狙击",
+  "query_source": "title",
+  "tmdb_id": 210773,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i6CtC0Jf9EW7EiOXnT7NSCILEiY.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 210773,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "廉政狙擊",
+        "overview": "一羣小夥伴從小一起長大，一場塌樓意外令他們失散，也從此徹底改變他們命運。多年後再重遇的他們早已經身份懸殊、敵我難分，不過也嚐試在公義和友誼之間掙紮。",
+        "popularity": 6.8775,
+        "poster_path": "/ctBEeuZo2tUUn5SbgFm8JKxta9x.jpg",
+        "first_air_date": "2023-02-20",
+        "softcore": false,
+        "name": "廉政狙擊",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/i6CtC0Jf9EW7EiOXnT7NSCILEiY.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-02-20",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "",
+    "id": 210773,
+    "in_production": false,
+    "languages": [
+      "cn",
+      "zh"
+    ],
+    "last_air_date": "2023-03-25",
+    "last_episode_to_air": {
+      "id": 4101125,
+      "name": "屠敏綁架卓廷光全家",
+      "overview": "三個情同兄弟的玩伴因遇上一宗由貪汙事件引發的意外以致各自人生產生了巨變。十多年後，三人發現當年的意外是一場精心策劃的騙局，掩埋著層層真相。所謂命運的枷鎖，原來是權力和金錢編織而成的龐大謊言. . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-03-25",
+      "episode_number": 26,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 84,
+      "season_number": 1,
+      "show_id": 210773,
+      "still_path": "/2JNWUHDUSNC5bI90YgsM9mWExqc.jpg"
+    },
+    "name": "廉政狙擊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "廉政狙擊",
+    "overview": "一羣小夥伴從小一起長大，一場塌樓意外令他們失散，也從此徹底改變他們命運。多年後再重遇的他們早已經身份懸殊、敵我難分，不過也嚐試在公義和友誼之間掙紮。",
+    "popularity": 6.8775,
+    "poster_path": "/ctBEeuZo2tUUn5SbgFm8JKxta9x.jpg",
+    "production_companies": [
+      {
+        "id": 5798,
+        "logo_path": "/tmuI9BGXgpWLmokhlxpnG3IGNQB.png",
+        "name": "Shaw Brothers",
+        "origin_country": "HK"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-02-20",
+        "episode_count": 26,
+        "id": 309670,
+        "name": "第 1 季",
+        "overview": "一羣小夥伴從小一起長大，一場塌樓意外令他們失散，也從此徹底改變他們命運。多年後再重遇的他們早已經身份懸殊、敵我難分，不過也嘗試在公義和友誼之間掙紮。",
+        "poster_path": "/ctBEeuZo2tUUn5SbgFm8JKxta9x.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      },
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Lok Tsz-fung",
+          "credit_id": "632c650ed71fb4007a83a4bb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "Cheuk Yi-fan",
+          "credit_id": "632c6524459ad60092767ee7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Wai Kai-ming",
+          "credit_id": "632c6548a3b5e6007a20bd06",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Lai Hiu-san",
+          "credit_id": "632c6561ba48020081728295",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Fong Ka-ching",
+          "credit_id": "632c656decbde9007e15e1e8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "To Man",
+          "credit_id": "632c657ec8f3c4007e74eb82",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "",
+          "credit_id": "6431178db076e50097f655a8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "",
+          "credit_id": "643117b3b076e500f45357c2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "643117ce1b72940110bd7ba3",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "",
+          "credit_id": "643117d76dea3a00f39761ec",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "643117dd9a643506cebcad91",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545283,
+          "known_for_department": "Acting",
+          "name": "方力申",
+          "original_name": "方力申",
+          "popularity": 1.2016,
+          "profile_path": "/8Q64snS8ruOPW1jdA59DzkZVCMQ.jpg",
+          "character": "",
+          "credit_id": "643117e46dea3a0076bcd105",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240854,
+          "known_for_department": "Acting",
+          "name": "高鈞賢",
+          "original_name": "高鈞賢",
+          "popularity": 0.817,
+          "profile_path": "/ve3Aa62QmWrEuTAIwdNJ0h6OZZt.jpg",
+          "character": "",
+          "credit_id": "643117eb6dea3a0112e42dd8",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "",
+          "credit_id": "643117f11f98d102a62abaf3",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "",
+          "credit_id": "643117f99a643506cebcada7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "",
+          "credit_id": "64311800e92d8300f46c62b9",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064574,
+          "known_for_department": "Acting",
+          "name": "羅霖",
+          "original_name": "羅霖",
+          "popularity": 0.946,
+          "profile_path": "/ek1ZgPDV2oSGfgVDa5ZsQ7Amjhi.jpg",
+          "character": "",
+          "credit_id": "643118091b729400b325c4bc",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1169410,
+          "known_for_department": "Acting",
+          "name": "黎燕珊",
+          "original_name": "黎燕珊",
+          "popularity": 0.9015,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64311811e92d8300f46c62bf",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "",
+          "credit_id": "643118181f98d10268b1dbe1",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3999927,
+          "known_for_department": "Acting",
+          "name": "陳楨怡",
+          "original_name": "陳楨怡",
+          "popularity": 1.3146,
+          "profile_path": "/grFxwxeSuIsiOSsjbVodwiP8zQQ.jpg",
+          "character": "",
+          "credit_id": "64311858e92d8300f46c62e0",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "",
+          "credit_id": "643119211b729400b325c54d",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232940,
+          "known_for_department": "Acting",
+          "name": "徐忠信",
+          "original_name": "徐忠信",
+          "popularity": 1.0322,
+          "profile_path": "/44IsmIYerb9YgmrQpN5vyIxVp0G.jpg",
+          "character": "",
+          "credit_id": "6431192b1f98d101cba6191a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2448748,
+          "known_for_department": "Acting",
+          "name": "梁皓楷",
+          "original_name": "梁皓楷",
+          "popularity": 0.4438,
+          "profile_path": "/ul8Pf1dyDYa8SrzFfvEt5Crd9bO.jpg",
+          "character": "",
+          "credit_id": "6431199be92d8300b6e4837d",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377754,
+          "known_for_department": "Acting",
+          "name": "鄧英敏",
+          "original_name": "鄧英敏",
+          "popularity": 0.6721,
+          "profile_path": "/gqVkI0UfyNvIw4qyfZqrilxYsN6.jpg",
+          "character": "",
+          "credit_id": "643119a5e92d8301130753de",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1156272,
+          "known_for_department": "Acting",
+          "name": "胡渭康",
+          "original_name": "Woo Wai-Hong",
+          "popularity": 0.3701,
+          "profile_path": "/oyOQAQKzuU4YoFW01mOcTy3ZjUq.jpg",
+          "character": "",
+          "credit_id": "643119b0b076e500b679a129",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "643119bb1f98d102a62abba3",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1836712,
+          "known_for_department": "Acting",
+          "name": "杜大偉",
+          "original_name": "杜大偉",
+          "popularity": 0.4553,
+          "profile_path": "/fIe7uoYBRRNwVDWqOy4repkYpUQ.jpg",
+          "character": "",
+          "credit_id": "643119c79a64350666c700d8",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277925,
+          "known_for_department": "Acting",
+          "name": "詹秉熙",
+          "original_name": "詹秉熙",
+          "popularity": 0.8531,
+          "profile_path": "/cZGWEXnFNnqIiVyYge1l5ZNJqIP.jpg",
+          "character": "",
+          "credit_id": "643119d21f98d102a62abbb1",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3853633,
+          "known_for_department": "Acting",
+          "name": "劉頌鵬",
+          "original_name": "劉頌鵬",
+          "popularity": 0.6446,
+          "profile_path": "/3I9TRCGZpPXyhhL44Ww4IhSktsp.jpg",
+          "character": "",
+          "credit_id": "643119e2e92d830077f7f53f",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "",
+          "credit_id": "643119f531032500e0dca80b",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "",
+          "credit_id": "643119fdb076e50077f8e4cd",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3270591,
+          "known_for_department": "Acting",
+          "name": "黃梓賢",
+          "original_name": "黃梓賢",
+          "popularity": 0.3264,
+          "profile_path": "/lBw8rhTwnONwh7SzoC412bTBA9l.jpg",
+          "character": "Cheuk Yi-fan(child)",
+          "credit_id": "6b10253bd92b77800fac7619",
+          "order": 31
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1939300,
+          "known_for_department": "Directing",
+          "name": "黃國強",
+          "original_name": "黃國強",
+          "popularity": 0.3268,
+          "profile_path": null,
+          "credit_id": "632c67eaecbde9009238a329",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3370179,
+          "known_for_department": "Directing",
+          "name": "曾敏珊",
+          "original_name": "Minshan Huang",
+          "popularity": 0.0274,
+          "profile_path": null,
+          "credit_id": "68518d492d1c4972436aeafe",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "廉政狙击",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "廉政狙击·黑幕",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "廉政狙擊",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

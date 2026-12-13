@@ -1,0 +1,356 @@
+{
+  "canonical_series_id": 331,
+  "title": "妳不是她",
+  "english_title": "You're Just Not Her",
+  "normalized_key": "妳不是她",
+  "md5": "e1cd4c1cd63413e48a371732610c3a20",
+  "matched": true,
+  "query": "妳不是她",
+  "query_source": "title",
+  "tmdb_id": 241452,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vDgLMXgIY7nxMUH3OeJHMqMwoe9.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          35
+        ],
+        "id": 241452,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "妳不是她",
+        "overview": "食品公司銷售經理林信（丁子朗 飾）與時裝店老闆夏莉（馮盈盈 飾）同居多年，感情漸趨平淡。因價值觀和對未來的分歧，兩人積累的矛盾在一次激烈爭吵中爆發，並引發嚴重車禍。\n\n經歷生死一剎後，原本踏實賢淑的夏莉竟奇蹟般絲毫無損，性格更是判若兩人——變得熱情率性、事事以林信為中心，甚至開始強勢介入林信的生活圈子。這位「新」夏莉為林信的姐姐林善（車婉婉 飾）、上司麥美娜（姚嘉妮 飾）、競爭對手駱偉滔（張頴康 飾）以及好兄弟穆家傑（馬貫東 飾）和區文（黃庭鋒 飾）帶來了巨大衝擊。\n\n林信雖與夏莉重拾初相識的浪漫與激情，但眼前的她猶如換了個人。在不斷追查之下，林信發現車禍後的夏莉竟來自另一個平行時空。這個「7G夏莉」行事直接、愛情至上，與原來那個「管家婆」性格的夏莉截然不同。林信不禁思疑：眼前這個與自己熱戀的女人，還是自己真正愛的那個人嗎？",
+        "popularity": 2.6856,
+        "poster_path": "/l4veeDmELimYkxdSafKrdA0K8Kt.jpg",
+        "first_air_date": "2023-12-25",
+        "softcore": false,
+        "name": "妳不是她",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vDgLMXgIY7nxMUH3OeJHMqMwoe9.jpg",
+    "created_by": [
+      {
+        "id": 2277993,
+        "credit_id": "657fe257bf0f63089361bdc9",
+        "name": "徐正康",
+        "original_name": "徐正康",
+        "gender": 2,
+        "profile_path": "/w4783j9dq5gQLcQeik0RzSS6cLM.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-12-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/yourejustnother_140089/%E5%A6%B3%E4%B8%8D%E6%98%AF%E5%A5%B9",
+    "id": 241452,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-01-12",
+    "last_episode_to_air": {
+      "id": 5006504,
+      "name": "夏莉、林信再次迎來車禍",
+      "overview": "(大結局) 林信試著整理思緖，細想夏莉於車禍前後的變化。慧雅終於再和全相見，原來他之所以失去聯絡，只因想幫慧雅從龍友手上奪去藏有照片的手機，慧雅感動不已；二人和好之際，卻遭到龍友報復，幸得夏莉出手相助。林信剛巧遇見，終忍不住向夏莉問起心中疑惑。愛貓 Nana 因吃了朱古力被送往寵物醫院，林信誤以為是夏莉故意餵 Nana；二人吵著吵著，終將一切説清……冥冥之中，林信和夏莉又同坐在那輛車上，再次迎來車禍……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-01-12",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 241452,
+      "still_path": null
+    },
+    "name": "妳不是她",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "妳不是她",
+    "overview": "食品公司銷售經理林信（丁子朗 飾）與時裝店老闆夏莉（馮盈盈 飾）同居多年，感情漸趨平淡。因價值觀和對未來的分歧，兩人積累的矛盾在一次激烈爭吵中爆發，並引發嚴重車禍。\n\n經歷生死一剎後，原本踏實賢淑的夏莉竟奇蹟般絲毫無損，性格更是判若兩人——變得熱情率性、事事以林信為中心，甚至開始強勢介入林信的生活圈子。這位「新」夏莉為林信的姐姐林善（車婉婉 飾）、上司麥美娜（姚嘉妮 飾）、競爭對手駱偉滔（張頴康 飾）以及好兄弟穆家傑（馬貫東 飾）和區文（黃庭鋒 飾）帶來了巨大衝擊。\n\n林信雖與夏莉重拾初相識的浪漫與激情，但眼前的她猶如換了個人。在不斷追查之下，林信發現車禍後的夏莉竟來自另一個平行時空。這個「7G夏莉」行事直接、愛情至上，與原來那個「管家婆」性格的夏莉截然不同。林信不禁思疑：眼前這個與自己熱戀的女人，還是自己真正愛的那個人嗎？",
+    "popularity": 2.6856,
+    "poster_path": "/l4veeDmELimYkxdSafKrdA0K8Kt.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-12-25",
+        "episode_count": 15,
+        "id": 369621,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/l4veeDmELimYkxdSafKrdA0K8Kt.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Lam Shun",
+          "credit_id": "6579211b35a61e01000c1353",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070449,
+          "known_for_department": "Acting",
+          "name": "馮盈盈",
+          "original_name": "馮盈盈",
+          "popularity": 1.2363,
+          "profile_path": "/gXuY9TOeS0CP7hrq2pzg3rTnkT4.jpg",
+          "character": "Ha Lee",
+          "credit_id": "65792123564ec7011b20ce66",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "6579212bec8a4300aa6d1ee4",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "",
+          "credit_id": "65792136af58cb00cc84a148",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "6579213ba1d33200e1b8c185",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "",
+          "credit_id": "65792141e93e95218eab6b10",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976693,
+          "known_for_department": "Acting",
+          "name": "彭慧中",
+          "original_name": "彭慧中",
+          "popularity": 0.7072,
+          "profile_path": "/7IcQKsuAvuVFdH76yZS9bdvCc9p.jpg",
+          "character": "",
+          "credit_id": "65792148564ec7011b20ce8d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "65792156af58cb00e926ab10",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "6579215cbbe1dd00e15f2997",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "",
+          "credit_id": "6579216220ecaf013acbbd16",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539732,
+          "known_for_department": "Acting",
+          "name": "黃庭鋒",
+          "original_name": "黃庭鋒",
+          "popularity": 0.8591,
+          "profile_path": "/wPWe00yzkYvwPwnIfNAyKKTLZW.jpg",
+          "character": "",
+          "credit_id": "657921664bfa545cff9172af",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4427275,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "Bowie Wu",
+          "popularity": 0.0944,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6579217fec8a4300c33aaac1",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6188949,
+          "known_for_department": "Acting",
+          "name": "黃婧靈",
+          "original_name": "黃婧靈",
+          "popularity": 0.4811,
+          "profile_path": "/6s9bZJzZlgtDoLuAW6gDudPXbCo.jpg",
+          "character": "周慧雅（Yuki）",
+          "credit_id": "69f8b7a0b86027be00c603d2",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 443789,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "You're Just Not Her",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "妳不是她",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 1211,
+  "title": "聲的築城者",
+  "english_title": "Builders of Sound",
+  "normalized_key": "聲的築城者",
+  "md5": "d5c98f49e5f94e609577ba7bfac20423",
+  "matched": true,
+  "query": "聲的築城者",
+  "query_source": "title",
+  "tmdb_id": 322931,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pa6mKVfauPUZ2163bDhRck3Kz2J.jpg",
+        "genre_ids": [],
+        "id": 322931,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "聲的築城者",
+        "overview": "《聲的築城者》是⼀個以香港為舞台的⽂化紀錄節⽬，透過鏡頭走訪⾳樂產業的不同⾓落，尋找那些推動香港⾳樂⽂化發展的靈魂⼈物。從舞台上光芒四射的歌⼿，到幕後默默耕耘的作曲家、填詞⼈、編曲⼈、監製，再到塑造市場與⾳樂⽅向的唱⽚公司，以及承載無數回憶的現場⾳樂表演場地──節⽬將全⾯呈現香港⾳樂⽣態背後的⼒量與故事。",
+        "popularity": 0.3153,
+        "poster_path": "/v7iZogmXWMCDSiW4ycGnyHUn7O5.jpg",
+        "first_air_date": "2026-03-01",
+        "softcore": false,
+        "name": "聲的築城者",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/pa6mKVfauPUZ2163bDhRck3Kz2J.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-03-01",
+    "genres": [],
+    "homepage": "",
+    "id": 322931,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-08-02",
+    "last_episode_to_air": {
+      "id": 7808023,
+      "name": "表演場地 西九文化區",
+      "overview": "西九文化區作為香港表演場地的推動者，承載無數演出與觀眾記憶，見證香港表演藝術的流動與成長。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-08-02",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 322931,
+      "still_path": "/8DAcSm5Qbcbwf8ycspR35dWtL3C.jpg"
+    },
+    "name": "聲的築城者",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "聲的築城者",
+    "overview": "《聲的築城者》是⼀個以香港為舞台的⽂化紀錄節⽬，透過鏡頭走訪⾳樂產業的不同⾓落，尋找那些推動香港⾳樂⽂化發展的靈魂⼈物。從舞台上光芒四射的歌⼿，到幕後默默耕耘的作曲家、填詞⼈、編曲⼈、監製，再到塑造市場與⾳樂⽅向的唱⽚公司，以及承載無數回憶的現場⾳樂表演場地──節⽬將全⾯呈現香港⾳樂⽣態背後的⼒量與故事。",
+    "popularity": 0.3153,
+    "poster_path": "/v7iZogmXWMCDSiW4ycGnyHUn7O5.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-03-01",
+        "episode_count": 20,
+        "id": 517181,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/v7iZogmXWMCDSiW4ycGnyHUn7O5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

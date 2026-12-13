@@ -1,0 +1,459 @@
+{
+  "canonical_series_id": 391,
+  "title": "隱形戰隊",
+  "english_title": "The Invisibles",
+  "normalized_key": "隱形戰隊",
+  "md5": "e6b0a5f8c6cda7d7ae19e5cca04aecd4",
+  "matched": true,
+  "query": "隱形戰隊",
+  "query_source": "title",
+  "tmdb_id": 221557,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9dIbP09Z3iq1xrH47meunr5eEd.jpg",
+        "genre_ids": [
+          18,
+          80,
+          10759
+        ],
+        "id": 221557,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "隱形戰隊",
+        "overview": "簡曜洋、顧家強、喬寶寶、喬帶囡曾是反恐特勤隊的「四劍俠」，一次行動的一個錯誤決定，令四人各散東西，情誼不再。後來，一宗無差別殺人事件令四人重遇，惟當中的怨恨仍糾纏不清。隱形任務戰略部隊是反恐情報組另一精鋭，主管方國希賞識寶寶，招攬麾下；隊內仰慕拍檔曜洋的杜小婕得悉寶寶與曜洋的前戀人關係，從此「開戰」。鬧市發生聯串爆炸案，寶寶調查時向獄中極度重犯匡勝天求教，過程意外地順利，原來勝天潛藏著巨大陰謀……",
+        "popularity": 6.752,
+        "poster_path": "/wTJ44DMu8nuVElW7ea6Zty0Zldp.jpg",
+        "first_air_date": "2023-03-06",
+        "softcore": false,
+        "name": "隱形戰隊",
+        "vote_average": 8.9,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9dIbP09Z3iq1xrH47meunr5eEd.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-03-06",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theinvisibles_137966/The-Invisibles/",
+    "id": 221557,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-04-14",
+    "last_episode_to_air": {
+      "id": 4280874,
+      "name": "- 曜洋抱起寶寶跳海逃難",
+      "overview": "(大結局) 國希激勵眾人抖擻精神，回復士氣。隱形戰隊接報全港各區持續發生爆炸事件，隊內電腦被黑客攻擊，疑犯亦提出交換條件。對於聯串事件，國希推斷疑犯的實際圖謀……曜洋從寶寶影片留下的暗示拆解其被困所在，聯同家強終找到疑犯，並與他聯場苦戰。曜洋找到寶寶，但現場裝置的炸彈已被啟動，曜洋及時抱著寶寶跳海避過一劫。寶寶醒後，曜洋不知所蹤……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-04-14",
+      "episode_number": 30,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 221557,
+      "still_path": "/nnNVujzzLNnsoHM4ya6R9SB1J3U.jpg"
+    },
+    "name": "隱形戰隊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "隱形戰隊",
+    "overview": "簡曜洋、顧家強、喬寶寶、喬帶囡曾是反恐特勤隊的「四劍俠」，一次行動的一個錯誤決定，令四人各散東西，情誼不再。後來，一宗無差別殺人事件令四人重遇，惟當中的怨恨仍糾纏不清。隱形任務戰略部隊是反恐情報組另一精鋭，主管方國希賞識寶寶，招攬麾下；隊內仰慕拍檔曜洋的杜小婕得悉寶寶與曜洋的前戀人關係，從此「開戰」。鬧市發生聯串爆炸案，寶寶調查時向獄中極度重犯匡勝天求教，過程意外地順利，原來勝天潛藏著巨大陰謀……",
+    "popularity": 6.752,
+    "poster_path": "/wTJ44DMu8nuVElW7ea6Zty0Zldp.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-03-06",
+        "episode_count": 30,
+        "id": 331121,
+        "name": "第 1 季",
+        "overview": "該劇以隱形任務戰略部隊及反恐特勤隊為主題，講述了一眾反恐精英與不法分子掀起聯場激鬥的故事。",
+        "poster_path": "/wTJ44DMu8nuVElW7ea6Zty0Zldp.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.9,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Kan Yiu-yeung (Shawn)",
+          "credit_id": "6401abb59f1be700cd62db53",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Kiu Po-po",
+          "credit_id": "6401abc07a4ee700a23f8e86",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Koo Ka-keung",
+          "credit_id": "6401abcb699fb7007d8f8add",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "Ying Fung",
+          "credit_id": "6401abdf699fb700e6feb50a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "To Siu-jie",
+          "credit_id": "6401abeec7176d00a8e99c2a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "Fong Kwok-hei",
+          "credit_id": "6401ac039653f600853e1d8d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "Wan Ngou-sing",
+          "credit_id": "6401ac40c7176d009d6f5fb8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "6401ac4e7a4ee700a23f8ed0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2587186,
+          "known_for_department": "Acting",
+          "name": "郭子豪",
+          "original_name": "郭子豪",
+          "popularity": 0.636,
+          "profile_path": "/nq19MrVbWGwwDZcQcOlxyEY4rhB.jpg",
+          "character": "Chau Lok-hang (Matthew)",
+          "credit_id": "6401ac5c7a4ee700f0fae2d5",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "San Si Lam",
+          "credit_id": "6403f952383df20086942980",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "Ying Siu-ling",
+          "credit_id": "6403ffb2e61e6d00963c02d2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "Lok Nga-shuen",
+          "credit_id": "640401be392712008d329ced",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "Koo Fong-ting (Queen)",
+          "credit_id": "64040304136545009e7b7fae",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "馬詩婷",
+          "credit_id": "6501230b6a222700fd209879",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a3261dc528edbda8386e145",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1680238,
+          "known_for_department": "Directing",
+          "name": "文偉鴻",
+          "original_name": "文偉鴻",
+          "popularity": 0.6741,
+          "profile_path": "/1sg3ACbMe8G9R3FS8qtJP0h11TT.jpg",
+          "credit_id": "6403e73513654500791b927d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3949173,
+          "known_for_department": "Writing",
+          "name": "麥世龍",
+          "original_name": "麥世龍",
+          "popularity": 0.1552,
+          "profile_path": null,
+          "credit_id": "6403ec71e61e6d008e3fcf3e",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3949164,
+          "known_for_department": "Writing",
+          "name": "林麗媚",
+          "original_name": "Lin Li Mei",
+          "popularity": 0.1094,
+          "profile_path": null,
+          "credit_id": "6403e85b67dcc90085f60561",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3949188,
+          "known_for_department": "Writing",
+          "name": "劉芷恆",
+          "original_name": "劉芷恆",
+          "popularity": 0.1104,
+          "profile_path": null,
+          "credit_id": "6403eff6021cee0079d1b61b",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1928311,
+          "known_for_department": "Writing",
+          "name": "梁恩東",
+          "original_name": "梁恩東",
+          "popularity": 0.4264,
+          "profile_path": "/1QMaIAzk1yx2SSk3yLaSjbexP6u.jpg",
+          "credit_id": "6403eba0e61e6d00963bf506",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 431895,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Phantom Operation and Tactic Team",
+          "type": "电视剧"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "隱形戰隊",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Invisibles",
+          "type": "电视剧"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Jade The Invisibles",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "隐形战队",
+          "type": "电视剧"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Invisible Squad",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

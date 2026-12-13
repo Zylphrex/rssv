@@ -1,0 +1,669 @@
+{
+  "canonical_series_id": 364,
+  "title": "季節 (第一輯)",
+  "english_title": "The Seasons",
+  "normalized_key": "季節第一輯",
+  "md5": "414ee0c31d62181cc7e4a1bb62dce6f7",
+  "matched": true,
+  "query": "The Seasons",
+  "query_source": "english_title",
+  "tmdb_id": 219783,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cSGIZSkGEKxZD2HWWu1kgFnXXoU.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 219783,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "더 시즌즈",
+        "overview": "",
+        "popularity": 39.7882,
+        "poster_path": "/5WUFnTXfJkadGV5Ho5JzhdZ3sH0.jpg",
+        "first_air_date": "2023-02-05",
+        "softcore": false,
+        "name": "The Seasons",
+        "vote_average": 7.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xJATsbyFLf4LMtJBOco08RNxqPE.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 243316,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Four Seasons",
+        "overview": "三對已婚伴侶習慣每一季選個週末結伴出遊，但其中一對離婚後，安排行程變得複雜起來，也讓他們維持數十年的友誼面臨考驗。",
+        "popularity": 18.278,
+        "poster_path": "/62mfAg6SEeRmezE9DZHlojxBN0J.jpg",
+        "first_air_date": "2025-05-01",
+        "softcore": false,
+        "name": "他們的春夏秋冬",
+        "vote_average": 6.908,
+        "vote_count": 211
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iQ9pvGPwpJQGKfhuZaM1EFZG16z.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 51246,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "en",
+        "original_name": "Seasoning the Seasons",
+        "overview": "",
+        "popularity": 2.4716,
+        "poster_path": "/z9II5BYYTI19SfGY4eCeRXkaTuC.jpg",
+        "first_air_date": "2012-04-04",
+        "softcore": false,
+        "name": "Seasoning the Seasons",
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 23719,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Four Seasons",
+        "overview": "",
+        "popularity": 3.855,
+        "poster_path": "/c8n7Lr8RQah71hu5EINRKjnf9HO.jpg",
+        "first_air_date": "1984-01-29",
+        "softcore": false,
+        "name": "The Four Seasons",
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 342402,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Seasons of the Year",
+        "overview": "",
+        "popularity": 1.618,
+        "poster_path": null,
+        "first_air_date": "1971-06-14",
+        "softcore": false,
+        "name": "Seasons of the Year",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/y3r7ySdcB7jdqzFblaAO5R4e1HN.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 246409,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "en",
+        "original_name": "The Seasons of Yamato",
+        "overview": "",
+        "popularity": 1.9723,
+        "poster_path": "/hiWh5GwPz2A2I5nccblES1v05un.jpg",
+        "first_air_date": "2021-05-16",
+        "softcore": false,
+        "name": "The Seasons of Yamato",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1yD6tr8lif0wyg5mtm2TyVZnYGs.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 83714,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Seasons of the Wild",
+        "overview": "",
+        "popularity": 0.5214,
+        "poster_path": "/z6xYTESz0ascUtwqNAam0cgdDnS.jpg",
+        "first_air_date": "2015-01-01",
+        "softcore": false,
+        "name": "Seasons of the Wild",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 331815,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Four Seasons of Rosie Carr",
+        "overview": "",
+        "popularity": 2.6554,
+        "poster_path": null,
+        "first_air_date": "1964-07-04",
+        "softcore": false,
+        "name": "The Four Seasons of Rosie Carr",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8nQPdTFD6PcfpN8QXTE29MvqaJN.jpg",
+        "genre_ids": [],
+        "id": 132756,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "The Four Seasons",
+        "overview": "",
+        "popularity": 0.1304,
+        "poster_path": null,
+        "first_air_date": "2012-03-27",
+        "softcore": false,
+        "name": "The Four Seasons",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/11syCwze9fJy0s1WKKqkyS1xISC.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 104258,
+        "origin_country": [],
+        "original_language": "en",
+        "original_name": "The Bachelor: The Greatest Seasons - Ever!",
+        "overview": "",
+        "popularity": 0.9608,
+        "poster_path": "/27XB0TYZsBYgo904lU1Tq4ELjeZ.jpg",
+        "first_air_date": "2020-06-08",
+        "softcore": false,
+        "name": "The Bachelor: The Greatest Seasons - Ever!",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/toPqbqMboHDLHWOsZG3PIAjBUSM.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 285266,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Inside the Four Seasons: Park Lane",
+        "overview": "",
+        "popularity": 2.0802,
+        "poster_path": "/wpUW10VGATNOdeWqEZs1l2HMLfE.jpg",
+        "first_air_date": "2025-02-23",
+        "softcore": false,
+        "name": "Inside the Four Seasons: Park Lane",
+        "vote_average": 7.5,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jFDUL8mMdXlTFVfYoaEwVf8Q7K0.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 203705,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Inside the Forest Seasons of Wonder",
+        "overview": "",
+        "popularity": 1.7978,
+        "poster_path": "/kzbWpbPnW8kRmYZGPPlkkHyjZq.jpg",
+        "first_air_date": "2021-11-16",
+        "softcore": false,
+        "name": "Inside the Forest Seasons of Wonder",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2YJ32DYzwNnSLEVetp8ma7hs9UL.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 38015,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Seasons with Alan Titchmarsh",
+        "overview": "",
+        "popularity": 0.6246,
+        "poster_path": "/A097Ikwc5bGo1ZFJuvQOVF31emc.jpg",
+        "first_air_date": "2010-05-09",
+        "softcore": false,
+        "name": "The Seasons with Alan Titchmarsh",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 214795,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Castle Howard: Through the Seasons",
+        "overview": "",
+        "popularity": 0.1049,
+        "poster_path": "/jKVLSCgJFN81HMy8FXcdfzJnj6v.jpg",
+        "first_air_date": "2022-11-12",
+        "softcore": false,
+        "name": "Castle Howard: Through the Seasons",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iAskiMxPnnLCD8u9fCMSUxDzmbg.jpg",
+        "genre_ids": [],
+        "id": 283870,
+        "origin_country": [
+          "SA"
+        ],
+        "original_language": "ar",
+        "original_name": "Mini Pet Pals - The Four Seasons",
+        "overview": "",
+        "popularity": 0.0515,
+        "poster_path": "/1k549eQpqLu7ZMGyoUhtxMYbPVq.jpg",
+        "first_air_date": "2018-02-11",
+        "softcore": false,
+        "name": "Mini Pet Pals - The Four Seasons",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zvXJy0j61AYQlYaoI7lJFpqdfKH.jpg",
+        "genre_ids": [],
+        "id": 104440,
+        "origin_country": [],
+        "original_language": "en",
+        "original_name": "Legacy: 100 Seasons of the Green Bay Packers",
+        "overview": "",
+        "popularity": 0.8015,
+        "poster_path": "/3lkS4PCF2yJJfejVVA4t8Iri7Mt.jpg",
+        "first_air_date": "2020-04-02",
+        "softcore": false,
+        "name": "Legacy: 100 Seasons of the Green Bay Packers",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/s1gFb4nGubODX8aY7V6Q7PNpwBv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 6972,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "季節",
+        "overview": "李淑德 (鄧碧雲飾) 將大家庭的爭鬥處理得頭頭是道，是眾人心中地位崇高的「媽打」。\n\n故事的核心發生在唐家一門之中，唐泰 (朱瑞棠飾)、唐仁 (盧海鵬飾)、唐麗珠 (盧宛茵飾) 三人是異母兄妹。\n\n泰之母親因為遺失了一塊玉，指證仁之生母偷走，故仁之母親自殺而死，唐泰的弟弟唐仁二十年來誤會其兄害死其母，相處一直不睦，後來終搞清真相，與泰和好如初。\n\n仁與妻陳幼蘭 (陳嘉儀飾) 結婚後，因喪母之心理問題，經常醉酒打妻，幼蘭憤而出走，留下兒子康俊 (李家聲飾) 豫仁撫養成人。其妻後來患了末期癌症，死前得到仁的原諒，夫妻總算團圓。\n\n唐泰的妹妹麗珠回香港，她為人吝嗇，言語刻薄，卻依附唐家生活，令家中不時產生爭執。後來珠與淑德弟婦的叔叔拍拖，最後更成功結婚。\n\n唐家大兒子家偉 (顏國樑飾) 結識了胡玉河 (林建明飾)，更令河懷孕，偉、河結婚之日，媽打賭氣不出席婚宴，後在泰的力勸下才出席，並代為解決宴會上各種問題。之後家偉兩度與青梅竹馬的媚媚攪婚外情，與玉河離婚，玉河離婚之後被鍾克強追求，但最後她選擇重回家偉身邊。\n\n唐家的養子貴全 (郭峯飾) 原來是唐泰在外面的私生子，此事被揭發後引來許多風風雨雨；而貴全娶的妻子周珮青 (商天娥飾) 是個貪財陰險的小人，亦為唐家帶來諸般風浪。\n\n唐泰的次子家禮 (羅嘉良飾)、三女嘉文 (姚正菁飾)，都各有其愛情故事，但都是失戀收場。",
+        "popularity": 31.9277,
+        "poster_path": "/z6WBeqlRVSvqgyPz1we4FHMVcIL.jpg",
+        "first_air_date": "1987-03-09",
+        "softcore": false,
+        "name": "季節",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
+        "genre_ids": [
+          16,
+          18,
+          10765
+        ],
+        "id": 288659,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "春夏秋冬代行者 春の舞",
+        "overview": "在只有冬季的世界裏，難忍孤獨的冬天削減自己的生命，創造了春天。後來為順應大地的心願，夏天與秋天隨之誕生，形成四季。季節轉換的重責落在人類之子身上，負責的人稱為「四季代行者」──\n\n此時，一名少女神正懷抱著使命感挺身而出。四季之神賜與她的季節為『春季』，母親授與她的名字是「雛菊」。她就是十年前消失在這個國家的春天。雛菊克服千辛萬苦，以現人神之姿重返世上。為應戰綁架自己、使自己長年來飽受屈辱的對手，她與隨從少女一同前進。她在內心深處，如同神話那般戀慕著冬天。",
+        "popularity": 14.6539,
+        "poster_path": "/2cirNjbZoRkaFzJf8O99Ps6H6UZ.jpg",
+        "first_air_date": "2026-03-29",
+        "softcore": false,
+        "name": "春夏秋冬代行者 春之舞",
+        "vote_average": 7.2,
+        "vote_count": 28
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aFmlmoKFXLMIUJy7xkKUZ0qqexC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 89765,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "태양의 계절",
+        "overview": "講述於孤兒院出身的男主角，於瀕臨死亡後改名換姓成另一身份向陽地集團復仇，和嫁入陽地集團找尋男主角死亡真相與報復的女主角多年後重逢的故事。",
+        "popularity": 8.8447,
+        "poster_path": "/iCQTcnq1iVuz3HnVGLTVXvAirKy.jpg",
+        "first_air_date": "2019-06-03",
+        "softcore": false,
+        "name": "太陽的季節",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lkVKG4gpVn85MiQpUVXpmRtHvPe.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          35
+        ],
+        "id": 116528,
+        "origin_country": [
+          "SY"
+        ],
+        "original_language": "ar",
+        "original_name": "الفصول الأربعة",
+        "overview": "",
+        "popularity": 6.8336,
+        "poster_path": "/dz8CBbXj2ryUucDk5fN0Wqbn1Fq.jpg",
+        "first_air_date": "1999-12-08",
+        "softcore": false,
+        "name": "الفصول الأربعة",
+        "vote_average": 10.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 24
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cSGIZSkGEKxZD2HWWu1kgFnXXoU.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-02-05",
+    "genres": [
+      {
+        "id": 10767,
+        "name": "脱口秀"
+      }
+    ],
+    "homepage": "https://program.kbs.co.kr/2tv/enter/theseasons/pc/index.html",
+    "id": 219783,
+    "in_production": true,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2026-11-20",
+    "last_episode_to_air": {
+      "id": 8217596,
+      "name": "第 34 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-04",
+      "episode_number": 34,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 9,
+      "show_id": 219783,
+      "still_path": null
+    },
+    "name": "The Seasons",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 342,
+        "logo_path": "/nFmWwUAf2D3iAtizUcmkxufaM0q.png",
+        "name": "KBS2",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 168,
+    "number_of_seasons": 9,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "더 시즌즈",
+    "overview": "",
+    "popularity": 39.7882,
+    "poster_path": "/5WUFnTXfJkadGV5Ho5JzhdZ3sH0.jpg",
+    "production_companies": [
+      {
+        "id": 74238,
+        "logo_path": "/9wDgX5ryoIZr4LLxZ261S7DAvBW.png",
+        "name": "KBS",
+        "origin_country": "KR"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-09-20",
+        "episode_count": 1,
+        "id": 522522,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2023-02-05",
+        "episode_count": 12,
+        "id": 327515,
+        "name": "朴宰範的 Drive",
+        "overview": "“一週之始與終共存的週日夜晚。一場滿載能幫你驅散所有煩惱與憂慮的音樂和談話的秀。Let's go for a drive” KBS 2TV 的季節制深夜音樂節目《The Seasons》的第一季。由朴載範擔任主持。標題《朴載範的 Drive》雖然源自朴載範 2016 年發布的歌曲《DRIVE》，但在開啟《The Seasons》之際，他與制作人 WOOGIE 共同創作了新曲《Sunday Night Drive》。這首歌曲被用作《The Seasons》的開場和結尾插曲。",
+        "poster_path": "/21GDnusL4C44q1XtmgBZc1ZC8Pa.jpg",
+        "season_number": 1,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "2023-05-14",
+        "episode_count": 14,
+        "id": 339844,
+        "name": "崔政勛的夜之公園",
+        "overview": "“寬容之夜棲息之所，歡迎來到夜晚公園”\n\nKBS 2TV 季度制深夜音樂節目《The Seasons》的第二季。由崔政勛擔任主持。節目標題《崔政勛的夜晚公園》取自樂隊野猴子（Jannabi）正規三輯《幻想國度》的收錄曲《夜晚公園》。",
+        "poster_path": "/zmRaRYxDoG61sjDc5l7Wn9SlKiG.jpg",
+        "season_number": 2,
+        "vote_average": 8.7
+      },
+      {
+        "air_date": "2023-09-01",
+        "episode_count": 14,
+        "id": 354210,
+        "name": "AKMU 的長日長夜",
+        "overview": "",
+        "poster_path": "/xIEl6bJIXWwZmlGAVv5knxdfAES.jpg",
+        "season_number": 3,
+        "vote_average": 9.7
+      },
+      {
+        "air_date": "2024-01-05",
+        "episode_count": 13,
+        "id": 371649,
+        "name": "李孝利的紅毯",
+        "overview": "“這一夜，為我們這些璀璨的人們，與你我眼前鋪展的紅毯，為所有人喝彩。”\n\nKBS 2TV 季度制深夜音樂節目《The Seasons》的第四季。由李孝利擔任主持。",
+        "poster_path": "/ePxa0REZuMmCge3LhXeauR08wa0.jpg",
+        "season_number": 4,
+        "vote_average": 9.8
+      },
+      {
+        "air_date": "2024-04-26",
+        "episode_count": 17,
+        "id": 388666,
+        "name": "ZICO 的藝術家",
+        "overview": "“人生是短暫的，藝術是永恆的！我們都是藝術家。靈感迸發的夜晚，徵兆如此美妙。在音樂面前，我們皆是追尋美學的旅人。”\n\n這是 KBS 2TV 季度制深夜音樂節目《The Seasons》的第五季。由 Zico 擔任主持。節目名稱\"Zico 的藝術家\"源自 Zico 的歌曲《Artist》。",
+        "poster_path": "/u2XWPDfmKdwShc3eVxqjiAaxbS0.jpg",
+        "season_number": 5,
+        "vote_average": 8.7
+      },
+      {
+        "air_date": "2024-09-27",
+        "episode_count": 20,
+        "id": 419447,
+        "name": "李泳知的彩虹",
+        "overview": "“【紅橙黃綠青藍紫】用承載故事的音樂為世界染上色彩——與音樂人的特別邂逅！”\n\nKBS 2TV 季度制深夜音樂節目《The Seasons》的第六季。由李英智擔任主持。",
+        "poster_path": "/sseqyHZKiQ8Oon74nXs4EPxXLOa.jpg",
+        "season_number": 6,
+        "vote_average": 9.6
+      },
+      {
+        "air_date": "2025-03-14",
+        "episode_count": 21,
+        "id": 444749,
+        "name": "朴寶劍的 Cantabile",
+        "overview": "\"一檔用音樂來談話「驅散你所有煩惱與憂慮」的棟篤笑，“cantabile：如歌般地”. . . 當音樂家的音符匯聚成世間休止符的瞬間. \"\n\nKBS 2TV 季度制深夜音樂節目《The Seasons》第七季, 由朴寶劍主持.",
+        "poster_path": "/vFjZHitUA78RCIQllO7FhNo37ea.jpg",
+        "season_number": 7,
+        "vote_average": 9.8
+      },
+      {
+        "air_date": "2025-09-05",
+        "episode_count": 25,
+        "id": 471328,
+        "name": "10CM 的撫摸撫摸",
+        "overview": "",
+        "poster_path": "/cv3rZ6zcH4fCCLlfVikc1YTg4B8.jpg",
+        "season_number": 8,
+        "vote_average": 9.0
+      },
+      {
+        "air_date": "2026-03-27",
+        "episode_count": 34,
+        "id": 505629,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": "/1SGB23LR7QVQKWgD3KksS20aMGc.jpg",
+        "season_number": 9,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 7.5,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1250844,
+          "known_for_department": "Acting",
+          "name": "成始璄",
+          "original_name": "성시경",
+          "popularity": 1.6513,
+          "profile_path": "/oWPWv63iibnfNQNxKlX6M2zuXYl.jpg",
+          "character": "Self - Host",
+          "credit_id": "69b94960bfd765812c57ca1d",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 430505,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": "theseasons2023",
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "KR",
+          "title": "더 시즌즈",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Seasons",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  },
+  "fallback_query": "The Seasons"
+}

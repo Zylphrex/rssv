@@ -1,0 +1,539 @@
+{
+  "canonical_series_id": 10,
+  "title": "碧血青天楊家將",
+  "english_title": "Heroic Legend of the Yang's Family",
+  "normalized_key": "碧血青天楊家將",
+  "md5": "d0061579bc0eb9943f41763c25a8e546",
+  "matched": true,
+  "query": "碧血青天楊家將",
+  "query_source": "title",
+  "tmdb_id": 109063,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fsjlWftSInJmwtVonkfcemZ3fI.jpg",
+        "genre_ids": [
+          10768,
+          10759
+        ],
+        "id": 109063,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "碧血青天楊家將",
+        "overview": "楊延昭被龐龍出賣，戰死沙場。延昭之子楊宗保與龐龍公堂對質，二人各執一詞，開封府府尹包拯設計讓龐龍親自寫下罪狀，龐龍被判龍頭鍘。喪子的太師龐雄誓殺包拯和楊家將，楊家將聯同包拯一起展開對抗龐太師的局面……",
+        "popularity": 6.6449,
+        "poster_path": "/lvfjOR24bFQrRCHdcxpNBuMB3PG.jpg",
+        "first_air_date": "1994-09-26",
+        "softcore": false,
+        "name": "碧血青天楊家將",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4Wh3VKKlNxgAxwNqBPmohQ34wWt.jpg",
+        "genre_ids": [
+          10768,
+          10759
+        ],
+        "id": 109071,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "碧血青天珍珠旗",
+        "overview": "相傳宋太祖得天賜神器烈火珍珠旗之助，奠基立國，一統天下。但這件鎮國之寶，卻被蜀國的花蕊夫人偷走，陪她殉國而下落不明。\n\n八十年後，宋仁宗（潘志文飾）天聖年間，紫微星暗淡，三顆煞星出現，威脅到仁宗的帝位、宋室的存亡。仁宗派天波府將領楊宗保（徐少強飾）及安樂侯狄青（劉松仁飾）往找珍珠旗的下落，以克制貪狼星和七殺星轉世的襄陽王趙德蔭（王戎飾），以及西夏國王李元昊（呂頌賢飾）。然而，仁宗始料不到宗保竟然命屬破軍星，對他處處猜忌；另一邊廂，宗保覓得珍珠旗後，無意中發現內藏一個跟自己有關、足以令天下大亂的秘密……",
+        "popularity": 7.7388,
+        "poster_path": "/1tLTmMM7F3xfDCtixmSlURcFAa9.jpg",
+        "first_air_date": "1994-11-07",
+        "softcore": false,
+        "name": "碧血青天珍珠旗",
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fsjlWftSInJmwtVonkfcemZ3fI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1994-09-26",
+    "genres": [
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/heroiclegendoftheyangsfamily_111075/",
+    "id": 109063,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-11-04",
+    "last_episode_to_air": {
+      "id": 3201095,
+      "name": "第 30 集",
+      "overview": "（大結局）桂英、靈兒、文廣殺掉西鄯，宗保擒獲太師，仁宗論功行賞，又將靈兒賜婚給文廣，並特許宗源夫婦歸國。龐妃被貶為庶民後，在望月亭重遇展昭。包拯本判太師龍頭鍘，時聖旨來貶他為庶民，最終他被狗頭鍘正法。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-11-04",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 109063,
+      "still_path": null
+    },
+    "name": "碧血青天楊家將",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "碧血青天楊家將",
+    "overview": "楊延昭被龐龍出賣，戰死沙場。延昭之子楊宗保與龐龍公堂對質，二人各執一詞，開封府府尹包拯設計讓龐龍親自寫下罪狀，龐龍被判龍頭鍘。喪子的太師龐雄誓殺包拯和楊家將，楊家將聯同包拯一起展開對抗龐太師的局面……",
+    "popularity": 6.6449,
+    "poster_path": "/lvfjOR24bFQrRCHdcxpNBuMB3PG.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-09-26",
+        "episode_count": 30,
+        "id": 161671,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6L6q1xjAo5IZSiXNllPdCbc6ERR.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1260190,
+          "known_for_department": "Acting",
+          "name": "金超群",
+          "original_name": "金超群",
+          "popularity": 1.2957,
+          "profile_path": "/e6EkRZzVLsjRaAVKv4MTaLiiTlB.jpg",
+          "character": "",
+          "credit_id": "648b534442bf01013bbb7b51",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148891,
+          "known_for_department": "Acting",
+          "name": "李香琴",
+          "original_name": "李香琴",
+          "popularity": 2.272,
+          "profile_path": "/op6w2CwSN7TcLXa9M1f8fs8j6Mf.jpg",
+          "character": "",
+          "credit_id": "648b534b26346200eb749bb6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3643608,
+          "known_for_department": "Acting",
+          "name": "麥景婷",
+          "original_name": "麦景婷",
+          "popularity": 0.8212,
+          "profile_path": "/yvopyF74KPf8dzI1XJwLqRTxBUk.jpg",
+          "character": "",
+          "credit_id": "648b535226346200ae1a601a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 551898,
+          "known_for_department": "Acting",
+          "name": "楊玉梅",
+          "original_name": "楊玉梅",
+          "popularity": 1.9802,
+          "profile_path": "/qYe4jZdOkHnNINlSNC7wXaD6m7V.jpg",
+          "character": "",
+          "credit_id": "648b5358c2ff3d00e2deaa57",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2820893,
+          "known_for_department": "Acting",
+          "name": "陳麗斯",
+          "original_name": "Chan Lai-Sze",
+          "popularity": 0.4056,
+          "profile_path": "/3Ve1WjYo6iNKbWwM6x0IGaW4Kxh.jpg",
+          "character": "",
+          "credit_id": "648b5360c2ff3d00e2deaa5e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70674,
+          "known_for_department": "Acting",
+          "name": "徐少強",
+          "original_name": "徐少強",
+          "popularity": 4.0598,
+          "profile_path": "/xRczTORdFubrnaGdK4vJSP6RyXp.jpg",
+          "character": "",
+          "credit_id": "648b5366c2ff3d00ad0085db",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2208110,
+          "known_for_department": "Acting",
+          "name": "蔡濟文",
+          "original_name": "Raymond Choi",
+          "popularity": 0.3079,
+          "profile_path": "/zFFCxFeh9CZ1xS8vK71DuWFujar.jpg",
+          "character": "",
+          "credit_id": "648b536c076ce8014424f25b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4113328,
+          "known_for_department": "Acting",
+          "name": "王艷娜",
+          "original_name": "Kylie Wong Yim-Na",
+          "popularity": 0.2559,
+          "profile_path": "/3sFyJpIWhhDijVBvYeLNADOSG1Z.jpg",
+          "character": "",
+          "credit_id": "648b5372076ce8010610361f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 223915,
+          "known_for_department": "Acting",
+          "name": "呂頌賢",
+          "original_name": "呂頌賢",
+          "popularity": 2.0205,
+          "profile_path": "/yumQULnmz9fOYnBFafX0ufKIs41.jpg",
+          "character": "",
+          "credit_id": "648b5379076ce800ad722080",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "648b537f076ce800c8b96043",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2699762,
+          "known_for_department": "Acting",
+          "name": "甄志強",
+          "original_name": "甄志強",
+          "popularity": 1.0415,
+          "profile_path": "/rcmxqqAcmbTQ32Kw65NrVYIDoSq.jpg",
+          "character": "",
+          "credit_id": "648b53f2c3c891014ebc305b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "",
+          "credit_id": "648b541bc3c891012d5c3db3",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1035980,
+          "known_for_department": "Acting",
+          "name": "鮑起靜",
+          "original_name": "鮑起靜",
+          "popularity": 2.2007,
+          "profile_path": "/wQFuXG8F4LIMcO2vtH5IxBGE5wx.jpg",
+          "character": "",
+          "credit_id": "648b542242bf0100c7fa09a5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134505,
+          "known_for_department": "Acting",
+          "name": "王清河",
+          "original_name": "王清河",
+          "popularity": 1.1033,
+          "profile_path": "/sVkRZLdHiaGZeGE7cA3jPGy1XQU.jpg",
+          "character": "",
+          "credit_id": "648b543642bf01011e71a9cf",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140478,
+          "known_for_department": "Acting",
+          "name": "姜皓文",
+          "original_name": "姜皓文",
+          "popularity": 3.1864,
+          "profile_path": "/sy07oaWguC4Q4c45dRkFuRTYld0.jpg",
+          "character": "",
+          "credit_id": "648b543dc2ff3d00c5988e91",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "",
+          "credit_id": "648b544342bf01011e71a9d3",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Pong Hung [Grand tutor]",
+          "credit_id": "648b544942bf0100c7fa09b3",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139045,
+          "known_for_department": "Acting",
+          "name": "吳廷燁",
+          "original_name": "吳廷燁",
+          "popularity": 1.516,
+          "profile_path": "/m5xPhFT6li4ZasJzVAZAgBWnPw3.jpg",
+          "character": "",
+          "credit_id": "648b5450076ce8014424f2a2",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "",
+          "credit_id": "648b545642bf0100e49cff68",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395296,
+          "known_for_department": "Acting",
+          "name": "蔡曉儀",
+          "original_name": "蔡曉儀",
+          "popularity": 1.343,
+          "profile_path": "/wgHfHiRsFBxawFAYuZuwN6GzvCH.jpg",
+          "character": "",
+          "credit_id": "648b545fc2ff3d0139aca412",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "648b546642bf0100c7fa09bb",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "",
+          "credit_id": "648b546cc2ff3d011cb7ec64",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3432044,
+          "known_for_department": "Acting",
+          "name": "梁珊",
+          "original_name": "梁珊",
+          "popularity": 0.9898,
+          "profile_path": "/qighL7Wsot2JfVAceBRifLa522z.jpg",
+          "character": "",
+          "credit_id": "648b5473559d2200e204cae6",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227806,
+          "known_for_department": "Acting",
+          "name": "吳毅將",
+          "original_name": "吳毅將",
+          "popularity": 1.6874,
+          "profile_path": "/pLrwuLaPMjatIERpdsxEr0DsCS6.jpg",
+          "character": "",
+          "credit_id": "648b547b42bf01013bbb7b9d",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414035,
+          "known_for_department": "Acting",
+          "name": "陳靖允",
+          "original_name": "陳靖允",
+          "popularity": 0.7328,
+          "profile_path": "/4CfNWZ4VedInzJ4h4FbT7Di0mjK.jpg",
+          "character": "",
+          "credit_id": "648b5483076ce8014424f2ad",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1180787,
+          "known_for_department": "Acting",
+          "name": "司馬華龍",
+          "original_name": "司馬華龍",
+          "popularity": 0.9611,
+          "profile_path": "/nMd3jxwZ1CvDAI51WZDA1zYUb.jpg",
+          "character": "",
+          "credit_id": "648b5493c2ff3d00ad008631",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "",
+          "credit_id": "648b549b559d2200c5751eed",
+          "order": 26
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "碧血青天珍珠旗 前作",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

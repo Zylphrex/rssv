@@ -1,0 +1,483 @@
+{
+  "canonical_series_id": 802,
+  "title": "地獄天使",
+  "english_title": "One Good Turn Deserves Another",
+  "normalized_key": "地獄天使",
+  "md5": "a43d4fd9cc81056c53c27aed8d9c182c",
+  "matched": true,
+  "query": "地獄天使",
+  "query_source": "title",
+  "tmdb_id": 109644,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v1ewbsg1q8F87xpBEN0cqPPrDDN.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 109644,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "地獄天使",
+        "overview": "年輕貌美的區學兒（張可頤 飾）背景神祕複雜，因牽涉毒殺富翁及爭奪遺產案，找來精明強幹的律師趙抱石（陳啟泰 飾）為其辯護。她有意無意地對趙抱石作出挑逗，令他留下深刻印象。\n\n原來，區學兒竟是趙抱石妻子周芷珊（蘇玉華 飾）同父異母的姐姐。她痛恨芷珊母親當年搶走其父，致使母女二人流落美國，不幸遭遇接連而來，令她大受打擊，心中深深埋下仇恨的種子。她刻意接近趙抱石，目的就是要破壞芷珊與抱石美滿的婚姻，向芷珊母女進行大報復。\n\n在區學兒的精心佈局下，芷珊連遭噩運，終使抱石誤會並離她而去，抱石更漸漸投入學兒的懷抱。就在學兒眼見目標已達、準備抽身離去時，卻發現自己竟已愛上了抱石……一張復仇之網，最終將織網者困於其中。",
+        "popularity": 4.5119,
+        "poster_path": "/dHyqM8GrssgdiYc3Bfx2oqzyChz.jpg",
+        "first_air_date": "1996-12-09",
+        "softcore": false,
+        "name": "地獄天使",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pCs7PbPkclCWRjIVsc0XUq8yPl3.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 63259,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Angel from Hell",
+        "overview": "艾莉森不確定她的新朋友艾米是她的守護天使還是瘋子。",
+        "popularity": 4.7222,
+        "poster_path": "/wDisTsrsZwGAnFZcQtXUsaRNFYU.jpg",
+        "first_air_date": "2016-01-07",
+        "softcore": false,
+        "name": "地獄天使",
+        "vote_average": 5.895,
+        "vote_count": 38
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/v1ewbsg1q8F87xpBEN0cqPPrDDN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1996-12-09",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/onegoodturndeservesanother_108705/ONE-GOOD-TURN-DESERVES-ANOTHER/",
+    "id": 109644,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-01-03",
+    "last_episode_to_air": {
+      "id": 3200784,
+      "name": "家樂要脅學兒指證抱石",
+      "overview": "家樂運用卑鄙手段，以玉芬要脅學兒，要學兒留港指證抱石，學兒矛盾。石母欲見學兒，求學兒澄清四百萬元的來歷，學兒逃避不見，石母死纏爛打，在門口等候，學兒冷淡對待，與家樂乘車離去，石母氣極暈倒。\n\n芷珊往醫院探望石母，石母大為感動，二人冰釋前嫌。時芷珊接抱石來電，即與石母同往保釋抱石。志雄突從菲回港，向學兒借錢以逃避家樂之追殺，原來家樂欲借刀殺人，將所有罪名推在志雄身上，志雄幸能逃出生天，惜跛了一隻腳，學兒萬分感慨。學兒將錢交豫志雄，志雄留下一隻光碟，內有家樂洗黑錢之犯罪證據，學兒矛盾不已。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-01-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109644,
+      "still_path": null
+    },
+    "name": "地獄天使",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "地獄天使",
+    "overview": "年輕貌美的區學兒（張可頤 飾）背景神祕複雜，因牽涉毒殺富翁及爭奪遺產案，找來精明強幹的律師趙抱石（陳啟泰 飾）為其辯護。她有意無意地對趙抱石作出挑逗，令他留下深刻印象。\n\n原來，區學兒竟是趙抱石妻子周芷珊（蘇玉華 飾）同父異母的姐姐。她痛恨芷珊母親當年搶走其父，致使母女二人流落美國，不幸遭遇接連而來，令她大受打擊，心中深深埋下仇恨的種子。她刻意接近趙抱石，目的就是要破壞芷珊與抱石美滿的婚姻，向芷珊母女進行大報復。\n\n在區學兒的精心佈局下，芷珊連遭噩運，終使抱石誤會並離她而去，抱石更漸漸投入學兒的懷抱。就在學兒眼見目標已達、準備抽身離去時，卻發現自己竟已愛上了抱石……一張復仇之網，最終將織網者困於其中。",
+    "popularity": 4.5119,
+    "poster_path": "/dHyqM8GrssgdiYc3Bfx2oqzyChz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-12-09",
+        "episode_count": 20,
+        "id": 162513,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/uSgFJxHdMGZGDkvRpw9urg0n3Ei.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "qu xue er",
+          "credit_id": "61387ae6b1f68d0062caa827",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "Zhao bao shi",
+          "credit_id": "61387afb0b7316002acebcd1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222763,
+          "known_for_department": "Acting",
+          "name": "蘇玉華",
+          "original_name": "蘇玉華",
+          "popularity": 1.4575,
+          "profile_path": "/AvNFl6AxHBSnKZ5zJnxn2P5AU4b.jpg",
+          "character": "Zhou zhi shan",
+          "credit_id": "61387b0ab7abb5008ea02d6b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "Guan jia le",
+          "credit_id": "61387b232cde980044d4c615",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Yu shao dong",
+          "credit_id": "61387b36f29d6600600d315c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "642fdf161f98d101f6453903",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "",
+          "credit_id": "642fdf1e1f98d101cba5a91b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "",
+          "credit_id": "642fdf4531032500bd55bb47",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "642fdf4de92d8300f46bf2e4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "",
+          "credit_id": "642fdf67310325009a20c500",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "642fdf6d1f98d101d36ec26b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "642fdf7ce92d8300f46bf2ef",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404424,
+          "known_for_department": "Acting",
+          "name": "黃愷欣",
+          "original_name": "黃愷欣",
+          "popularity": 1.1738,
+          "profile_path": "/syadvZaxfRwwXYlrqEWY964yA5d.jpg",
+          "character": "",
+          "credit_id": "642fdf821f98d10268b17068",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "642fdf896dea3a0096db863f",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "642fdf903103250126969e3a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377754,
+          "known_for_department": "Acting",
+          "name": "鄧英敏",
+          "original_name": "鄧英敏",
+          "popularity": 0.6721,
+          "profile_path": "/gqVkI0UfyNvIw4qyfZqrilxYsN6.jpg",
+          "character": "",
+          "credit_id": "642fdf989a643506cebc466a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642fdfa1e92d8300f46bf2fe",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "",
+          "credit_id": "642fdfac9a643506cebc467f",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "642fdfb4e92d830077f78c60",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "642fdfbc1f98d101cba5a966",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "642fdfce6dea3a00d436cb8a",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "642fdfe59a64350666c68f08",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "642fdfeee92d8300f46bf319",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0855438",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 437282,
+      "tvrage_id": null,
+      "wikidata_id": "Q10928338",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Dei yuk tin si",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "canonical_series_id": 151,
+  "title": "千王群英會",
+  "english_title": "The Shell Game 2",
+  "normalized_key": "千王群英會",
+  "md5": "7967cf058ec93c7dac0bd7e5e1bdad7e",
+  "matched": true,
+  "query": "千王群英會",
+  "query_source": "title",
+  "tmdb_id": 110045,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/in5mzLR9rslfJgm2uKp06guDGaO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 110045,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "千王群英會",
+        "overview": "描寫民初時代老千之間鬥法的故事的戲集「千王羣英會」卡士龐大，深入揭露人性和描寫人與人之間的感情。\n\n阿龍 (周潤發飾) 略懂千術，到縣城挑戰名聞四海的第一號老千屠一笑 (謝賢飾)，大敗而回，屠賞識其膽色頭腦，收龍為徒。二人同到上海發展，認識了熱心文化工作的霍思靈 (汪明荃飾)，霍品性善良，清麗脱俗，龍展開熱烈追求，但霍卻對屠有好感，而屠曾經歷婚姻挫折，故對霍之心意，只好埋藏心底。\n\n屠與龍不久成為上海最有威望的老千，他倆樂於助人，到處受人尊敬，但卻招惹大天二杜天處處與屠鬥法，杜落敗，手上地盤、財富亦被屠取去。杜與隱退多時的老千王仇大千之妻於蘭 (呂有慧飾) 合謀，利用仇之子仇鏗，迫仇東山復出挑戰屠，屠得悉霍欲與龍成親，大受打擊，接納仇挑戰。這次大鬥爭以屠失敗告終，更依承諾切下右手。之後龍以卧底身份混入仇大千陣中，更使計奪去仇大千一目。仇大千後來反撲，在一場賭局中，龍輸給大千，被迫跳樓自殺。之後屠東山再起，終擊敗仇大千，仇大千跳樓身亡。",
+        "popularity": 6.3364,
+        "poster_path": "/yKwLvDV3yjetWLqroOU5DyEGpfz.jpg",
+        "first_air_date": "1981-04-13",
+        "softcore": false,
+        "name": "千王羣英會",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/in5mzLR9rslfJgm2uKp06guDGaO.jpg",
+    "created_by": [
+      {
+        "id": 945583,
+        "credit_id": "65974a8fef9d725d0b12b842",
+        "name": "王天林",
+        "original_name": "王天林",
+        "gender": 2,
+        "profile_path": "/nNw8LwY3rcrIQKUPbSnBHBhiiUi.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1981-04-13",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theshellgameii_103192/THE-SHELL-GAME-(II)/",
+    "id": 110045,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-05-08",
+    "last_episode_to_air": {
+      "id": 2491716,
+      "name": "第 20 集",
+      "overview": "一笑正式向仇大千挑戰，仇大千要賭一笑剩下的左手，一笑卻在考慮時，心臟病發暈倒。\n\n一笑被送往醫院，並將底牌告知思靈，著思靈與大千對賭一次。\n\n思靈於是出手接續賭局，他聽過一笑説的底牌後，滿懷信心與大千對賭。\n\n她得到銀行支持，不但與大千賭身家，更與大千賭命，大千見思靈信心十足，以為她手中是大牌，多番考慮後認輸，怎料底牌揭盅，原來一笑的牌根本不大，大千輸得冤枉。\n\n思靈也是大吃一驚，原來一笑才告訴她手中的是同花順，讓她充滿信心去賭，因為思靈不懂得賭，所以令仇大千估計錯誤，最後一笑險中求勝。\n\n大千大為吃驚之際，一笑才出現，説花了四個月裝心臟病，以騙過仇大千，大千激動下跳樓而死。\n\n這時一笑才揭穿所謂銀行支持，原來也是騙局一場。\n\n事後思靈怒責一笑騙了自己四個月，並用她的命用注碼，一怒離去。\n\n一笑本答應在與仇大千一戰後退出江湖，但還是放不下，結果被人暗殺。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-05-08",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 110045,
+      "still_path": null
+    },
+    "name": "千王羣英會",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "千王群英會",
+    "overview": "描寫民初時代老千之間鬥法的故事的戲集「千王羣英會」卡士龐大，深入揭露人性和描寫人與人之間的感情。\n\n阿龍 (周潤發飾) 略懂千術，到縣城挑戰名聞四海的第一號老千屠一笑 (謝賢飾)，大敗而回，屠賞識其膽色頭腦，收龍為徒。二人同到上海發展，認識了熱心文化工作的霍思靈 (汪明荃飾)，霍品性善良，清麗脱俗，龍展開熱烈追求，但霍卻對屠有好感，而屠曾經歷婚姻挫折，故對霍之心意，只好埋藏心底。\n\n屠與龍不久成為上海最有威望的老千，他倆樂於助人，到處受人尊敬，但卻招惹大天二杜天處處與屠鬥法，杜落敗，手上地盤、財富亦被屠取去。杜與隱退多時的老千王仇大千之妻於蘭 (呂有慧飾) 合謀，利用仇之子仇鏗，迫仇東山復出挑戰屠，屠得悉霍欲與龍成親，大受打擊，接納仇挑戰。這次大鬥爭以屠失敗告終，更依承諾切下右手。之後龍以卧底身份混入仇大千陣中，更使計奪去仇大千一目。仇大千後來反撲，在一場賭局中，龍輸給大千，被迫跳樓自殺。之後屠東山再起，終擊敗仇大千，仇大千跳樓身亡。",
+    "popularity": 6.3364,
+    "poster_path": "/yKwLvDV3yjetWLqroOU5DyEGpfz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1981-04-13",
+        "episode_count": 20,
+        "id": 163056,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5MPeujEoFUUK0sxNzYbW3cNDVtb.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70439,
+          "known_for_department": "Acting",
+          "name": "謝賢",
+          "original_name": "謝賢",
+          "popularity": 2.2253,
+          "profile_path": "/noXRAPzDWtOfZW5rjqD5R60Scn0.jpg",
+          "character": "屠一笑",
+          "credit_id": "6376575a11c06600abe2950a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "霍思灵",
+          "credit_id": "637657742faf4d00b4179f0b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619,
+          "known_for_department": "Acting",
+          "name": "周潤發",
+          "original_name": "周潤發",
+          "popularity": 4.7745,
+          "profile_path": "/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg",
+          "character": "阿龙",
+          "credit_id": "637657831cc4ff00788d3eac",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "于兰",
+          "credit_id": "637657d35b2f47007fd5a8a2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "仇铿",
+          "credit_id": "6376580d2faf4d00dc995653",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "仇大千",
+          "credit_id": "637657c1e8999b008ed33a26",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "樂綺眉",
+          "credit_id": "6752e22d84ca928d00ca0947",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "黃克夫",
+          "credit_id": "6752e3824624397fa81179c2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "杜天",
+          "credit_id": "637658222faf4d007f317fc5",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "陈炎伯",
+          "credit_id": "6376583b11c06600f39aba2c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415775,
+          "known_for_department": "Acting",
+          "name": "莊文清",
+          "original_name": "莊文清",
+          "popularity": 0.7624,
+          "profile_path": "/3ZaopDcvWVuw06R6FRZ4HLkJIXB.jpg",
+          "character": "阿宝",
+          "credit_id": "637657972faf4d00dc995639",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "乐市长",
+          "credit_id": "6376585dfab3fa00aacd216d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "老猫",
+          "credit_id": "6376588f1cc4ff00788d3eed",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "Pierre",
+          "credit_id": "637658a6156cc7008217799c",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1964896,
+          "known_for_department": "Acting",
+          "name": "譚玉瑛",
+          "original_name": "譚玉瑛",
+          "popularity": 0.7326,
+          "profile_path": "/lIXgyNXQKoNoQ3dna74zccbD1lX.jpg",
+          "character": "阿芳",
+          "credit_id": "637658b9fab3fa007fbe2bef",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "芳姐",
+          "credit_id": "637658d1e8999b008ed33a69",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404423,
+          "known_for_department": "Acting",
+          "name": "吳麗珠",
+          "original_name": "吳麗珠",
+          "popularity": 0.7663,
+          "profile_path": "/q3CzoBprJXHsvjzzmgE8jcY4ObY.jpg",
+          "character": "小歌女",
+          "credit_id": "637658e42faf4d00dc995684",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4267980,
+          "known_for_department": "Acting",
+          "name": "廖詠湘",
+          "original_name": "廖詠湘",
+          "popularity": 0.3896,
+          "profile_path": "/8PsYU5bA8wTOj2gniAAi9QzUAut.jpg",
+          "character": "",
+          "credit_id": "6ac0fbed339e4b21729c761a",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0843180",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "千王羣英會",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "千王之王 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "千王之王 II",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Vua Bịp 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Đại Bịp Tranh Hùng",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

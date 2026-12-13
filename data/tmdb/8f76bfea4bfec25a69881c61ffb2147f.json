@@ -1,0 +1,127 @@
+{
+  "canonical_series_id": 779,
+  "title": "學警狙擊",
+  "english_title": "E.U. Emergency Unit",
+  "normalized_key": "學警狙擊",
+  "md5": "8f76bfea4bfec25a69881c61ffb2147f",
+  "matched": true,
+  "query": "學警狙擊",
+  "query_source": "title",
+  "tmdb_id": 344540,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 344540,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "學警狙擊",
+        "overview": "",
+        "popularity": 0.1026,
+        "poster_path": "/o2cnjdg60uypCjadxtYVGDObMYm.jpg",
+        "first_air_date": "2009-02-16",
+        "softcore": false,
+        "name": "學警狙擊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2009-02-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 344540,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2009-02-23",
+    "last_episode_to_air": {
+      "id": 8209888,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-02-23",
+      "episode_number": 30,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 344540,
+      "still_path": null
+    },
+    "name": "學警狙擊",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "學警狙擊",
+    "overview": "",
+    "popularity": 0.1026,
+    "poster_path": "/o2cnjdg60uypCjadxtYVGDObMYm.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2009-02-16",
+        "episode_count": 2,
+        "id": 561985,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/o2cnjdg60uypCjadxtYVGDObMYm.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt1517115",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 85134,
+      "tvrage_id": null,
+      "wikidata_id": "Q1012548",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

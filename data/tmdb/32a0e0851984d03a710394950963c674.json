@@ -1,0 +1,349 @@
+{
+  "canonical_series_id": 393,
+  "title": "和解在後",
+  "english_title": "Beyond the Common Ground",
+  "normalized_key": "和解在後",
+  "md5": "32a0e0851984d03a710394950963c674",
+  "matched": true,
+  "query": "和解在後",
+  "query_source": "title",
+  "tmdb_id": 223363,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AshX97xHATJ4DosGheq50MtiPwM.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 223363,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "和解在後",
+        "overview": "衝突的外相也許無足輕重，也許喧鬧之中我們忘卻真正的執著，要探尋衝突背後的因，方得化解矛盾的果。兩種不一樣的觀點和立場，怎樣才可找到共存的空間？",
+        "popularity": 2.0343,
+        "poster_path": "/ai5rmycdegYN5GT6qncfLGyHv6H.jpg",
+        "first_air_date": "2023-03-27",
+        "softcore": false,
+        "name": "和解在後",
+        "vote_average": 8.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/AshX97xHATJ4DosGheq50MtiPwM.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2023-03-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/beyond-the-common-ground",
+    "id": 223363,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-04-14",
+    "last_episode_to_air": {
+      "id": 4352576,
+      "name": "紅蟻與黑蟻",
+      "overview": "「軒仔殺魚」事件受全城矚目，軒仔情緖崩潰，阿凡努力查找真相。\n\n方圓在律師樓的工作中發現自己無法投入， 更決心與價值觀已相去甚遠的男友 Oscar 分道揚鑣。Amber 在假調解後的自責之中決定辭職，信立還在掙紮應否及時示愛。\n\n阿凡終在葉廣生口中探知了金魚街背後的陰謀，卻無力改變，只能陪伴軒仔前往公開調解，希望幫他澄清， 沒料到將引發更大的災難……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-04-14",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 223363,
+      "still_path": null
+    },
+    "name": "和解在後",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "和解在後",
+    "overview": "衝突的外相也許無足輕重，也許喧鬧之中我們忘卻真正的執著，要探尋衝突背後的因，方得化解矛盾的果。兩種不一樣的觀點和立場，怎樣才可找到共存的空間？",
+    "popularity": 2.0343,
+    "poster_path": "/ai5rmycdegYN5GT6qncfLGyHv6H.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-03-27",
+        "episode_count": 15,
+        "id": 334636,
+        "name": "第 1 季",
+        "overview": "衝突的外相也許無足輕重，也許喧鬧之中我們忘卻真正的執著，要探尋衝突背後的因，方得化解矛盾的果。兩種不一樣的觀點和立場，怎樣才可找到共存的空間？",
+        "poster_path": "/4VHeEalflGAiHdgbEAk5EDYfwqz.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173604,
+          "known_for_department": "Acting",
+          "name": "趙善恆",
+          "original_name": "趙善恆",
+          "popularity": 0.6102,
+          "profile_path": "/lLF1obcaKdUl7S8vDBMwBxFjHNI.jpg",
+          "character": "Yip Chi Fan",
+          "credit_id": "644540dfd35dea0455fc32dc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4014011,
+          "known_for_department": "Acting",
+          "name": "蘇雅琳",
+          "original_name": "蘇雅琳",
+          "popularity": 0.3987,
+          "profile_path": "/1hnErdh7UQGocqBwqaGurOBtKKV.jpg",
+          "character": "Fong Yuen",
+          "credit_id": "64454111d35dea0481fc5661",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65934,
+          "known_for_department": "Acting",
+          "name": "谷德昭",
+          "original_name": "谷德昭",
+          "popularity": 1.4463,
+          "profile_path": "/cqtx2omdRUFyQsoPbWcGkP4oI8I.jpg",
+          "character": "",
+          "credit_id": "6445410005822404bf335b0b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551605,
+          "known_for_department": "Acting",
+          "name": "袁富華",
+          "original_name": "袁富華",
+          "popularity": 1.3847,
+          "profile_path": "/XFt49WTIm48LRjsELMIaDozNLw.jpg",
+          "character": "",
+          "credit_id": "671163271ee56769cea4cc65",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1617687,
+          "known_for_department": "Acting",
+          "name": "梁祖堯",
+          "original_name": "梁祖堯",
+          "popularity": 0.5508,
+          "profile_path": "/fkMLu8Liltf9pOdIPAyKaWHp3WW.jpg",
+          "character": "Cliff",
+          "credit_id": "67116338a2cfe125fb96100b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "671162f765ca1e72a0e80682",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1195006,
+          "known_for_department": "Acting",
+          "name": "李敏",
+          "original_name": "李敏",
+          "popularity": 1.012,
+          "profile_path": "/w4ylcwDofcpMTaXnoU0BuJfGjHx.jpg",
+          "character": "Amber",
+          "credit_id": "692dffece5de37472a3ea557",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3571622,
+          "known_for_department": "Acting",
+          "name": "Yem Yuen",
+          "original_name": "Yem Yuen",
+          "popularity": 0.1946,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "692e0424ace5eb970264ac8d",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173604,
+          "known_for_department": "Acting",
+          "name": "趙善恆",
+          "original_name": "趙善恆",
+          "popularity": 0.6102,
+          "profile_path": "/lLF1obcaKdUl7S8vDBMwBxFjHNI.jpg",
+          "credit_id": "692e02ab567356891c398e27",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4016315,
+          "known_for_department": "Directing",
+          "name": "駱子康",
+          "original_name": "駱子康",
+          "popularity": 0.0689,
+          "profile_path": null,
+          "credit_id": "692e02d9567356891c398e2a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1843857,
+          "known_for_department": "Writing",
+          "name": "張鎬濂",
+          "original_name": "Ashley Cheung",
+          "popularity": 0.2102,
+          "profile_path": null,
+          "credit_id": "692e03111165bf8c6426ef64",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6055112,
+          "known_for_department": "Writing",
+          "name": "歐穎瑤",
+          "original_name": "Yoyo Au",
+          "popularity": 0.2294,
+          "profile_path": null,
+          "credit_id": "69ac450db7ec478facae78cc",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5954365,
+          "known_for_department": "Writing",
+          "name": "李瑞娜",
+          "original_name": "李瑞娜",
+          "popularity": 0.1456,
+          "profile_path": null,
+          "credit_id": "6af69b88c4e6faa72eb2bde1",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt27557017",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 432690,
+      "tvrage_id": null,
+      "wikidata_id": "Q116777560",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "和解在後",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Beyond The Common Ground",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-PG"
+        }
+      ]
+    }
+  }
+}

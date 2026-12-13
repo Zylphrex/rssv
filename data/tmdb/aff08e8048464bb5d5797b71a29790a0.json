@@ -1,0 +1,310 @@
+{
+  "canonical_series_id": 436,
+  "title": "食腦喪B",
+  "english_title": "Story of Zom-B",
+  "normalized_key": "食腦喪b",
+  "md5": "aff08e8048464bb5d5797b71a29790a0",
+  "matched": true,
+  "query": "食腦喪B",
+  "query_source": "title",
+  "tmdb_id": 129730,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hABDSXAQHcAycyrkTHbhc4WMdOs.jpg",
+        "genre_ids": [
+          10765,
+          35,
+          18
+        ],
+        "id": 129730,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "食腦喪B",
+        "overview": "做人要食腦，做喪屍都要「食腦」！廢青餘陽光驚覺身體有異，失常跑到殮房，在好友法醫實習生古德明和道士華倫面前，吃下血淋淋的人腦！從此，陽光進食其他人腦袋就會擁有其記憶及技能。一日，陽光餓得想吃掉麻雀館千金莫笑春的腦袋，二人不打不相識。陽光成為食腦喪屍後，透過他人腦袋體驗各種精彩人生，歷練下終有所覺悟，決意守護家傳火鍋店。此時，叔公餘果在陽光身邊神出鬼沒，更掀出餘家的秘密，而一場喪屍災難亦已迫在眉睫……",
+        "popularity": 3.8952,
+        "poster_path": "/mOYwhorUyLkEt5skXDpcFf9ZZwB.jpg",
+        "first_air_date": "2021-07-23",
+        "softcore": false,
+        "name": "食腦喪 B",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hABDSXAQHcAycyrkTHbhc4WMdOs.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-07-23",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 129730,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-08-06",
+    "last_episode_to_air": {
+      "id": 3090476,
+      "name": "- 大批喪屍襲擊勤爐",
+      "overview": "(大結局) 祥劍為阻擋喪屍追殺陽光和晨曦，終於毅然有所決定。陽光、晨曦尋回異變的華倫，陽光及後卻暗自離開……另邊廂，史葛逃走期間遭突襲咬傷。陽光離去，餘家和笑春感到難過。笑春收到陽光預早送贈的盆栽，獲得鼓勵，重拾動力，要好好活下去。香港半年來被喪屍圍剿，香港島被迫封島隔離，儼如死城。一晚，勤爐有大批喪屍來襲，眾人整裝待發，準備與喪屍拼命相搏……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-08-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 129730,
+      "still_path": null
+    },
+    "name": "食腦喪 B",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "食腦喪B",
+    "overview": "做人要食腦，做喪屍都要「食腦」！廢青餘陽光驚覺身體有異，失常跑到殮房，在好友法醫實習生古德明和道士華倫面前，吃下血淋淋的人腦！從此，陽光進食其他人腦袋就會擁有其記憶及技能。一日，陽光餓得想吃掉麻雀館千金莫笑春的腦袋，二人不打不相識。陽光成為食腦喪屍後，透過他人腦袋體驗各種精彩人生，歷練下終有所覺悟，決意守護家傳火鍋店。此時，叔公餘果在陽光身邊神出鬼沒，更掀出餘家的秘密，而一場喪屍災難亦已迫在眉睫……",
+    "popularity": 3.8952,
+    "poster_path": "/mOYwhorUyLkEt5skXDpcFf9ZZwB.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-07-23",
+        "episode_count": 20,
+        "id": 203402,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "",
+          "credit_id": "625ce0183dd126009cba2b0d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Yu Yeung-kwong",
+          "credit_id": "60fc43e71684f70046c14799",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2587186,
+          "known_for_department": "Acting",
+          "name": "郭子豪",
+          "original_name": "郭子豪",
+          "popularity": 0.636,
+          "profile_path": "/nq19MrVbWGwwDZcQcOlxyEY4rhB.jpg",
+          "character": "Koo Tak-ming",
+          "credit_id": "60fc43ff1684f70046c147f7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2448435,
+          "known_for_department": "Acting",
+          "name": "方紹聰",
+          "original_name": "方紹聰",
+          "popularity": 0.5977,
+          "profile_path": "/552iGNFbOAyYnSoc3NbE960bQ0K.jpg",
+          "character": "Wah Lun",
+          "credit_id": "60fc44140fb398005d8b68c9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Mok Siu-chun",
+          "credit_id": "60fc44daf29d66005d2be9eb",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "Yu Gor",
+          "credit_id": "60fc44f32afb2500461e6de5",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "",
+          "credit_id": "625ce08c945d360067b584ba",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "",
+          "credit_id": "625ce0a29661fc0066c2c7a0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "625ce0af9661fc00506ade94",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt28626872",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 407416,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "食脑丧B",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "窃脑宅男",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Story of Zom-B",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "食腦喪B",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Story of Zom B",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "canonical_series_id": 609,
+  "title": "射鵰英雄傳 1994",
+  "english_title": "The Legend Of The Condor Heroes (1994)",
+  "normalized_key": "射鵰英雄傳1994",
+  "md5": "44b75ad818ce9bb0823901fe7ed2db4b",
+  "matched": true,
+  "query": "射鵰英雄傳 1994",
+  "query_source": "title",
+  "tmdb_id": 80935,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6hyrVfcpAWtYCOZnRATLKsGm1lv.jpg",
+        "genre_ids": [
+          10759,
+          10765
+        ],
+        "id": 80935,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "射雕英雄传",
+        "overview": "故事發生在南宋末年，郭靖和楊康分別是郭家和楊家最後的傳人，郭靖生長於大漠之中，受高人指點研習武藝，為人忠厚正直，而楊康則被金人完顏洪烈收養，成為了太子。\n\n某日，郭靖南下，結識了名為黃蓉的伶俐女子，隨著時間的推移，兩人之間情愫漸生，漸漸走到了一起。與此同時，郭靖更得到了北丐洪七公和周伯通的指點，分別習得了江湖失傳已久的降龍十八掌及九陰真經。一次意外中，楊康得知了完顏洪烈正是自己的殺父仇人，然而，在利益的驅使下，他認賊作父，更聯合邪惡的西毒歐陽鋒，企圖從郭靖手上奪取武林秘籍。",
+        "popularity": 10.3336,
+        "poster_path": "/wFc9q0aukqLipT1Oyt1fk4udjyV.jpg",
+        "first_air_date": "1994-08-01",
+        "softcore": false,
+        "name": "射鵰英雄傳",
+        "vote_average": 9.2,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6hyrVfcpAWtYCOZnRATLKsGm1lv.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1994-08-01",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/legendofthecondorheroes1994the_119871/THE-LEGEND-OF-THE-CONDOR-HEROES-1994/",
+    "id": 80935,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-09-16",
+    "last_episode_to_air": {
+      "id": 1658186,
+      "name": "郭靖黃蓉留守襄陽城",
+      "overview": "千仞在一燈點化後，痛悟前非，跟隨一燈離去，瑛姑則窮追伯通不捨。\n\n靖、蓉隨師、七回桃花島途中，得知蒙古兵進攻襄陽，靖、蓉趕往通知，途中遇念慈遭彭聯虎施暴，黃蓉殺聯虎，郭靖得知念慈為楊康產下一子，替他命名楊過。靖、蓉抵襄陽，但呂知縣竟挾帶私逃，靖、蓉決留在襄陽守城，但雙方兵力懸殊，靖、蓉處於劣勢。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-09-16",
+      "episode_number": 35,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 80935,
+      "still_path": null
+    },
+    "name": "射鵰英雄傳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 35,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "射雕英雄传",
+    "overview": "故事發生在南宋末年，郭靖和楊康分別是郭家和楊家最後的傳人，郭靖生長於大漠之中，受高人指點研習武藝，為人忠厚正直，而楊康則被金人完顏洪烈收養，成為了太子。\n\n某日，郭靖南下，結識了名為黃蓉的伶俐女子，隨著時間的推移，兩人之間情愫漸生，漸漸走到了一起。與此同時，郭靖更得到了北丐洪七公和周伯通的指點，分別習得了江湖失傳已久的降龍十八掌及九陰真經。一次意外中，楊康得知了完顏洪烈正是自己的殺父仇人，然而，在利益的驅使下，他認賊作父，更聯合邪惡的西毒歐陽鋒，企圖從郭靖手上奪取武林秘籍。",
+    "popularity": 10.3336,
+    "poster_path": "/wFc9q0aukqLipT1Oyt1fk4udjyV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-08-01",
+        "episode_count": 35,
+        "id": 106501,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wFc9q0aukqLipT1Oyt1fk4udjyV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.2,
+    "vote_count": 8,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "郭靖 Kwok Ching",
+          "credit_id": "5b67c676c3a3685375032047",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87942,
+          "known_for_department": "Acting",
+          "name": "朱茵",
+          "original_name": "朱茵",
+          "popularity": 3.9648,
+          "profile_path": "/g0CvpJUxQ1ROr6sDWt4gsFGMars.jpg",
+          "character": "黄蓉 Wong Yung",
+          "credit_id": "5b67c6820e0a267ef80bd008",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "杨康 Yeung Hong",
+          "credit_id": "5d5f5f9d924ce5001614f9b3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "穆念慈 Muk Nim-chi",
+          "credit_id": "5ec590898e2e0000201d8f4c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "黄药师 Wong Yeuk-see",
+          "credit_id": "5d5f5fe6a894d609af9afb8f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "周伯通 Chow Pak-tung",
+          "credit_id": "5ec5909fe635710022cc8ce0",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "洪七公 Hung Tsat-kung",
+          "credit_id": "5ec590b2c39266001e8791a7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "欧阳峰 Au-yeung Fung",
+          "credit_id": "60c59e5493828e007835fe75",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "欧阳克 Au-yeung Hak",
+          "credit_id": "60c59e3c988afd00405511aa",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "杨铁心 Yeung Tit-sam",
+          "credit_id": "6283336287a27a00678563f5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "郭啸天 Kwok Siu-tin",
+          "credit_id": "6283338f982f7400685550bb",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1577825,
+          "known_for_department": "Acting",
+          "name": "梁婉靜",
+          "original_name": "梁婉靜",
+          "popularity": 0.8788,
+          "profile_path": "/nvaOr0aaiS60zaNSYklW0LpEunn.jpg",
+          "character": "包惜弱 Bau Si-yeuk",
+          "credit_id": "628333d50d5d85456261ce96",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404423,
+          "known_for_department": "Acting",
+          "name": "吳麗珠",
+          "original_name": "吳麗珠",
+          "popularity": 0.7663,
+          "profile_path": "/q3CzoBprJXHsvjzzmgE8jcY4ObY.jpg",
+          "character": "李萍 Lee Ping",
+          "credit_id": "6283342f031a1d14ae218bba",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "铁木真 Genghis Khan",
+          "credit_id": "60c5a14e18864b004012fa3b",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "拖雷 Tolui",
+          "credit_id": "628335c7cee481544b17afe1",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 589746,
+          "known_for_department": "Acting",
+          "name": "陳珮珊",
+          "original_name": "陳珮珊",
+          "popularity": 0.9222,
+          "profile_path": "/hgNHUuRJRxSWC1ZIGdx0GyEuR2u.jpg",
+          "character": "华筝 Wah-tsang",
+          "credit_id": "628335f88d77c40050737264",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "柯镇恶 Or Chan-ngok",
+          "credit_id": "62833b7cec455200669e13cf",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "朱聪 Chu Cung",
+          "credit_id": "62833bb18d77c400a4bdd281",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "韩宝驹 Hon Bo-kui",
+          "credit_id": "62833c0820e6a51a1830304c",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "南希仁 Nam Hei-yan",
+          "credit_id": "62833d78ec455200669e180d",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377748,
+          "known_for_department": "Acting",
+          "name": "吳博君",
+          "original_name": "吳博君",
+          "popularity": 0.3122,
+          "profile_path": "/vWbp63PnASe8VxHEnKnAQPXxEKO.jpg",
+          "character": "全金发 Chuen Kam-fat",
+          "credit_id": "62833dde0582240e6f89bd00",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615354,
+          "known_for_department": "Acting",
+          "name": "李耀敬",
+          "original_name": "李耀敬",
+          "popularity": 0.7204,
+          "profile_path": "/cxT0uwf96a31jUp0bvF6uDZLsVO.jpg",
+          "character": "张阿生 Cheung Ah-sang",
+          "credit_id": "62833f7f0d5d85456261e3e6",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "韩小莹 Hon Siu-ying",
+          "credit_id": "62833fa420e6a51a26dd7995",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1191059,
+          "known_for_department": "Acting",
+          "name": "麥翠嫻",
+          "original_name": "麥翠嫻",
+          "popularity": 2.0135,
+          "profile_path": "/kBe3Q1s5AUJblzNRYkXq1dDYmdX.jpg",
+          "character": "梅超风 Mui Chiu-fung",
+          "credit_id": "628336880d5d85456261d442",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "陈玄风 Chan Yuen-fung",
+          "credit_id": "628336dddcf875334cbe486f",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277926,
+          "known_for_department": "Acting",
+          "name": "林尚武",
+          "original_name": "林尚武",
+          "popularity": 0.9008,
+          "profile_path": "/8oWH8D2WEvTmvsirY1Nw1j3uz9z.jpg",
+          "character": "丘处机 Yau Chui-kai",
+          "credit_id": "6283374dcee481544b17b1d5",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "王处一 Wong Chui-yat",
+          "credit_id": "62833b2fdcf875334e4e0c48",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "王重阳 Wong Chung-yeung",
+          "credit_id": "62833a5a873f006bb239c02a",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "马钰 Ma Yuk",
+          "credit_id": "628338e5ec455200a517b550",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "尹志平 Wan Chi-ping",
+          "credit_id": "60c5a1b748333a002a398176",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "段智兴（一灯大师） Yat-dang",
+          "credit_id": "6283333fdcf875334dd2236f",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3538657,
+          "known_for_department": "Acting",
+          "name": "蔣文端",
+          "original_name": "蒋文端",
+          "popularity": 0.9211,
+          "profile_path": "/tRGSbAgDlw86AKqcR4cw9CM9BOR.jpg",
+          "character": "刘瑛 Lau Ying",
+          "credit_id": "62834101abf8e2128a042a96",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 231724,
+          "known_for_department": "Acting",
+          "name": "陳潔儀",
+          "original_name": "陈洁仪",
+          "popularity": 0.6988,
+          "profile_path": "/7NlROxI6G77GmOvOxDbeg3yNZ6o.jpg",
+          "character": "傻姑 Sor-ku",
+          "credit_id": "6283400f8d77c400a4bddc02",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "完颜洪烈 Yuen-ngan Hung-lit",
+          "credit_id": "60c5a1e26c0b360041575ebd",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "完颜洪熙 Yuen-ngan Hong-hei",
+          "credit_id": "628343ecfd140b300d1fa65c",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "陆冠英 Luk Koon-ying",
+          "credit_id": "60c5a1c2c3514c0029ee8c07",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3553210,
+          "known_for_department": "Acting",
+          "name": "洪朝豐",
+          "original_name": "洪朝豐",
+          "popularity": 0.7451,
+          "profile_path": "/nUrH4CWcrFdGPNhYr8MquSw3xAi.jpg",
+          "character": "裘千仞 Kau Chin-yan",
+          "credit_id": "6283416c149565009d204cf6",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "段天德 Duen Tin-tak",
+          "credit_id": "60c5a1ac47c9fb007813c47b",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3821617,
+          "known_for_department": "Acting",
+          "name": "曹濟",
+          "original_name": "曹濟",
+          "popularity": 0.7534,
+          "profile_path": "/4wLkPpKa0XLLQUNahmZEcuYYltE.jpg",
+          "character": "Spiritual man",
+          "credit_id": "63923a17cee2f600e27bb72d",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671093,
+          "known_for_department": "Acting",
+          "name": "陳燕航",
+          "original_name": "陳燕航",
+          "popularity": 0.3957,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6669f7fe857eeef4d7a6e5dc",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5003058,
+          "known_for_department": "Acting",
+          "name": "李煌生",
+          "original_name": "李煌生",
+          "popularity": 0.5907,
+          "profile_path": "/3ldC4RhpIi6nGHLbIXgt6JfXAN.jpg",
+          "character": "木華黎 Muqali",
+          "credit_id": "6753576adf3ae97e1c2f3709",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5182312,
+          "known_for_department": "Acting",
+          "name": "許實賢",
+          "original_name": "许实贤",
+          "popularity": 0.2605,
+          "profile_path": "/oFclH3TZiyE0stmjyLAY8Tr7B57.jpg",
+          "character": "赤老温",
+          "credit_id": "691d767b37de96ccc92c9c33",
+          "order": 41
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "credit_id": "6620b498e4c9eb017cf55fa6",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "6613db1759008601627d041c",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10662838",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 261487,
+      "tvrage_id": null,
+      "wikidata_id": "Q855851",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "射雕英雄传张智霖版",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "射雕英雄传",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "射雕英雄传 1994",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "She Diao Ying Xiong Zhuan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "射雕英雄傳",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "사조영웅전",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Legend of the Condor Heroes",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Legend of the Condor Heroes 1994",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

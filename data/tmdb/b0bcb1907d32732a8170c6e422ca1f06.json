@@ -1,0 +1,187 @@
+{
+  "canonical_series_id": 1353,
+  "title": "原住台灣",
+  "english_title": "Bona Fide Taiwan",
+  "normalized_key": "原住台灣",
+  "md5": "b0bcb1907d32732a8170c6e422ca1f06",
+  "matched": true,
+  "query": "原住台灣",
+  "query_source": "title",
+  "tmdb_id": 211739,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gzO90NbJ9UWXqkJceRYrVBQNEwg.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 211739,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "原住臺灣",
+        "overview": "",
+        "popularity": 0.2037,
+        "poster_path": "/dLOBYOx0pnVSrLoM2albvjJIYNS.jpg",
+        "first_air_date": "2018-05-12",
+        "softcore": false,
+        "name": "原住臺灣",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gzO90NbJ9UWXqkJceRYrVBQNEwg.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2018-05-12",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bonafidetaiwan_116658/Bona-Fide-Taiwan/",
+    "id": 211739,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-08-10",
+    "last_episode_to_air": {
+      "id": 4429748,
+      "name": "第 6 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-08-10",
+      "episode_number": 6,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 3,
+      "show_id": 211739,
+      "still_path": null
+    },
+    "name": "原住臺灣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 31,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "原住臺灣",
+    "overview": "",
+    "popularity": 0.2037,
+    "poster_path": "/dLOBYOx0pnVSrLoM2albvjJIYNS.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-05-12",
+        "episode_count": 10,
+        "id": 311484,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/dLOBYOx0pnVSrLoM2albvjJIYNS.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-03-16",
+        "episode_count": 15,
+        "id": 311487,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/jQ3jrnhsHBImZfwGycSmSW9vj57.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-07-06",
+        "episode_count": 6,
+        "id": 311488,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/pnPd0p1B8Z4iT9M7H41Mh1qsIKH.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Bona Fide Taiwan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Bona Fide Taiwan",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

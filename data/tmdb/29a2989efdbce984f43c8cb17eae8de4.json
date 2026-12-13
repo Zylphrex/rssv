@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 1300,
+  "title": "即刻食好西",
+  "english_title": "Delicious Woo!",
+  "normalized_key": "即刻食好西",
+  "md5": "29a2989efdbce984f43c8cb17eae8de4",
+  "matched": true,
+  "query": "即刻食好西",
+  "query_source": "title",
+  "tmdb_id": 239359,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 239359,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "即刻食好西",
+        "overview": "",
+        "popularity": 0.0449,
+        "poster_path": "/5r6JmZu3IzEc1EqgcYZB2W9wyDU.jpg",
+        "first_air_date": "2022-10-03",
+        "softcore": false,
+        "name": "即刻食好西",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-10-03",
+    "genres": [],
+    "homepage": "",
+    "id": 239359,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2022-10-21",
+    "last_episode_to_air": {
+      "id": 4915950,
+      "name": "第 15 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-10-21",
+      "episode_number": 15,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 239359,
+      "still_path": null
+    },
+    "name": "即刻食好西",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "即刻食好西",
+    "overview": "",
+    "popularity": 0.0449,
+    "poster_path": "/5r6JmZu3IzEc1EqgcYZB2W9wyDU.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2022-10-03",
+        "episode_count": 15,
+        "id": 365385,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5r6JmZu3IzEc1EqgcYZB2W9wyDU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

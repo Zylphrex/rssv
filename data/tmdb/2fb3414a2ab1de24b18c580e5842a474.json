@@ -1,0 +1,303 @@
+{
+  "canonical_series_id": 174,
+  "title": "重案解密",
+  "english_title": "Case X Decoded (2026)",
+  "normalized_key": "重案解密",
+  "md5": "2fb3414a2ab1de24b18c580e5842a474",
+  "matched": true,
+  "query": "重案解密",
+  "query_source": "title",
+  "tmdb_id": 290700,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iIs3yBoBwDa9nfFpsc6efw449wg.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 290700,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "重案解密",
+        "overview": "香港平均每年發生 34 樁兇殺案，當中不乏轟動世界的奇案，本劇呈現多宗由真實案件改編的香港懸疑奇案：《剖腹奪嬰案》《公仔藏屍案》等等。本劇時間線順延數宗案件鋪展，展現破案經過。警長杜凱斌和女警嚴灼穎因一起懸案而心生隔閡，在一次追查懸案的過程中兩人冰釋前嫌，又在屢次合作辦案中滋長出並肩作戰的情誼。兩人的身分、心態、際遇不斷發展變化，唯一不變的，是他們為受害者伸張正義的決心。",
+        "popularity": 5.4666,
+        "poster_path": "/wTAPiOLwQSVRs6kv6oKxRrGBHTj.jpg",
+        "first_air_date": "2026-04-16",
+        "softcore": false,
+        "name": "重案解密",
+        "vote_average": 7.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iIs3yBoBwDa9nfFpsc6efw449wg.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-04-16",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.youku.com/video?s=bbaf2557249a4f2a9447",
+    "id": 290700,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-04-23",
+    "last_episode_to_air": {
+      "id": 7151105,
+      "name": "凱斌救妻擒兇為妹報仇",
+      "overview": "香港首富賀家長子賀仲昆被綁架，賀家私下支付贖金後綁匪仍多日不放人，賀家只好報警。警方調查發現綁匪駕駛的車輛正是早前找到周永權指紋的那輛失車，綁架案應與周永權有關，然而賀仲昆已經遇害。警方順藤摸瓜逮捕了周永權的手下，但周永權仍然在逃。之後周永權現身杜凱斌家中，他以李思怡性命要挾杜凱斌前往證券公司取出杜震華賬戶下的所有不義之財，最終杜凱斌與嚴灼穎默契配合成功將周永權擊倒，救出李思怡。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-04-23",
+      "episode_number": 12,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 290700,
+      "still_path": "/xKszSxiNeHe8YfJf22Ok5APYnLe.jpg"
+    },
+    "name": "重案解密",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "重案解密",
+    "overview": "香港平均每年發生 34 樁兇殺案，當中不乏轟動世界的奇案，本劇呈現多宗由真實案件改編的香港懸疑奇案：《剖腹奪嬰案》《公仔藏屍案》等等。本劇時間線順延數宗案件鋪展，展現破案經過。警長杜凱斌和女警嚴灼穎因一起懸案而心生隔閡，在一次追查懸案的過程中兩人冰釋前嫌，又在屢次合作辦案中滋長出並肩作戰的情誼。兩人的身分、心態、際遇不斷發展變化，唯一不變的，是他們為受害者伸張正義的決心。",
+    "popularity": 5.4666,
+    "poster_path": "/wTAPiOLwQSVRs6kv6oKxRrGBHTj.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-04-16",
+        "episode_count": 12,
+        "id": 454945,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wTAPiOLwQSVRs6kv6oKxRrGBHTj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "To Hoi-pan",
+          "credit_id": "6819d8f5d05b25128cc63402",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1688880,
+          "known_for_department": "Acting",
+          "name": "岑麗香",
+          "original_name": "岑麗香",
+          "popularity": 1.1578,
+          "profile_path": "/cBjklXUuITK69b75HaEVltOdwnC.jpg",
+          "character": "Yim Cheuk-wing",
+          "credit_id": "6819d941ee8ae870ed84d9c7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1733672,
+          "known_for_department": "Acting",
+          "name": "李天翔",
+          "original_name": "李天翔",
+          "popularity": 0.6289,
+          "profile_path": "/nqMqZzPimjPq9e7oBg9VcUXZJWj.jpg",
+          "character": "Mak Sau-ching",
+          "credit_id": "69ea30fc68dd8bc8320abc9b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1278468,
+          "known_for_department": "Acting",
+          "name": "陳嘉寶",
+          "original_name": "陳嘉寶",
+          "popularity": 0.7914,
+          "profile_path": "/uqoZ15MK2reuCQD9FlRVvx7Su6l.jpg",
+          "character": "Man Ching",
+          "credit_id": "69ea3119e1976314520abd90",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5897984,
+          "known_for_department": "Acting",
+          "name": "胡卓希",
+          "original_name": "胡卓希",
+          "popularity": 0.2681,
+          "profile_path": null,
+          "character": "Chu Chun-fung",
+          "credit_id": "69ea3142a78d00134bbb1ed0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "Tai Sung-pak",
+          "credit_id": "69ea319327233a9547bb1f20",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1338535,
+          "known_for_department": "Directing",
+          "name": "蔡晶盛",
+          "original_name": "蔡晶盛",
+          "popularity": 0.5199,
+          "profile_path": "/ipyelKmEyo149aec9YVi8bE6VlQ.jpg",
+          "credit_id": "6819d960cbf9c5e4476404c3",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954341,
+          "known_for_department": "Camera",
+          "name": "李旨溢",
+          "original_name": "李旨溢",
+          "popularity": 0.0197,
+          "profile_path": null,
+          "credit_id": "69e60c93ba804739a984f6c5",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4851443,
+          "known_for_department": "Production",
+          "name": "孟鈞",
+          "original_name": "孟钧",
+          "popularity": 0.9037,
+          "profile_path": "/uG0nghm8rWv821H4gqyelDHjN0.jpg",
+          "credit_id": "69e617eb643b7ebe0f064360",
+          "department": "Crew",
+          "job": "Presenter"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4232988,
+          "known_for_department": "Production",
+          "name": "陳德修",
+          "original_name": "陳德修",
+          "popularity": 0.0872,
+          "profile_path": null,
+          "credit_id": "69e619196a9199952d84f7e2",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2061967,
+          "known_for_department": "Writing",
+          "name": "鄧特希",
+          "original_name": "鄧特希",
+          "popularity": 0.4718,
+          "profile_path": "/kCHlN92jDdvHwAZWd3Nk9DMyXlY.jpg",
+          "credit_id": "6ac696a626f8223f6ca31981",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt41835879",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 476765,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Case X Decoded",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

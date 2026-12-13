@@ -1,0 +1,239 @@
+{
+  "canonical_series_id": 435,
+  "title": "金宵大廈2",
+  "english_title": "Barrack O'Karma 1968",
+  "normalized_key": "金宵大廈2",
+  "md5": "f64100d50d5dee0929d43f12745b5d76",
+  "matched": true,
+  "query": "金宵大廈2",
+  "query_source": "title",
+  "tmdb_id": 196752,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6RqptYMWmE55jqrw4nHRuPOesuT.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 196752,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金宵大廈2",
+        "overview": "Maurice 在金宵大廈離奇失蹤，雖大難不死被尋回，卻喪失所有記憶，還性格大變。其女友 Ella 感覺對方有所不同，要解開謎團，唯一方法就是由金宵大廈開始……金宵大廈不斷發生怪事，有電競隊闖入虛擬世界、有孰真孰假的綁架故事、也有彗星粒子引發的「韓瘋」等等。遇過種種奇人怪事，Maurice 和 Ella 的愛情卻比過往愛得更轟烈，認定對方為一生所愛。然而，Ella 所愛上的，可能並非真正的 Maurice……",
+        "popularity": 5.9525,
+        "poster_path": "/ngAnOtqnJ58Kqg1CuKWMUgfJPEq.jpg",
+        "first_air_date": "2022-04-04",
+        "softcore": false,
+        "name": "金宵大廈 2",
+        "vote_average": 7.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6RqptYMWmE55jqrw4nHRuPOesuT.jpg",
+    "created_by": [
+      {
+        "id": 2422025,
+        "credit_id": "6ac37652bf1e9f11a5dcc92e",
+        "name": "葉鎮輝",
+        "original_name": "葉鎮輝",
+        "gender": 2,
+        "profile_path": "/3oRDFLhyDOIgoqMIQqeNOFVGwk8.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-04-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/barrackokarma1968/",
+    "id": 196752,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-04-29",
+    "last_episode_to_air": {
+      "id": 3640456,
+      "name": "原點 (下)",
+      "overview": "(大結局) 由於阿 Lam 的影響，使悲慘結局再次發生，讓 Joey 感到無能為力，徹底崩潰。其時 Lydia 也鑽牛角尖企圖輕生，Joey 為救她墮進了一個神秘空間……故事再次來到了原點，而且千迴百轉似是走不出的困局。現實世界，Ella 等待跟 Joey 重逢。平行世界，Joey 與 Lydia 獲告知，穿越世界不止經七樓半這個方法……精神病院內，女醫生看畢男病人留下的筆記；她來到金宵大廈，希望找出病人給她的故事結局……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-04-29",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 196752,
+      "still_path": "/1Y1CijttyWEXXCZ2wCTvQRtXCeF.jpg"
+    },
+    "name": "金宵大廈 2",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金宵大廈2",
+    "overview": "Maurice 在金宵大廈離奇失蹤，雖大難不死被尋回，卻喪失所有記憶，還性格大變。其女友 Ella 感覺對方有所不同，要解開謎團，唯一方法就是由金宵大廈開始……金宵大廈不斷發生怪事，有電競隊闖入虛擬世界、有孰真孰假的綁架故事、也有彗星粒子引發的「韓瘋」等等。遇過種種奇人怪事，Maurice 和 Ella 的愛情卻比過往愛得更轟烈，認定對方為一生所愛。然而，Ella 所愛上的，可能並非真正的 Maurice……",
+    "popularity": 5.9525,
+    "poster_path": "/ngAnOtqnJ58Kqg1CuKWMUgfJPEq.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-04-04",
+        "episode_count": 20,
+        "id": 286181,
+        "name": "金宵大廈 2",
+        "overview": "Ella（李施嬅飾）與 Maurice（陳山聰飾）本是不比看好的一對，Maurice 在金宵大廈離奇失蹤，最後雖然被尋回，大難不死卻喪失所有記憶。Ella 要解開這個謎，唯有由金宵大廈開始… 金宵大廈怪事不斷：誤闖虛擬世界的電競隊、專業賣慘的母女、孰真孰假的綁架故事、長命契約的活死人…遇過種種奇人怪事，Maurice 與 Ella 的愛情卻愛得更轟烈，認定對方為一生所愛。然而 Ella 愛上並非真正的 Maurice，而是因為宇宙引力失衡，而出現的另一個他…",
+        "poster_path": "/ngAnOtqnJ58Kqg1CuKWMUgfJPEq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Maurice / Joey",
+          "credit_id": "6248ae2f19418600639f6b5b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Ella / Female Doctor  / Lydia",
+          "credit_id": "6248ae4f17c44300a25ca00b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1651602,
+          "known_for_department": "Acting",
+          "name": "張彥博",
+          "original_name": "張彥博",
+          "popularity": 0.8926,
+          "profile_path": "/3g2Wp9QOQtPZmJA8argh4X4TeUJ.jpg",
+          "character": "Ah Lam",
+          "credit_id": "68db28cac99913e8d0bb1418",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "Sei Ye / Jessie Yuen",
+          "credit_id": "68db290ffab6402503bb1108",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt30413494",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 418550,
+      "tvrage_id": null,
+      "wikidata_id": "Q111370583",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "金宵大廈2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Barrack O'Karma 1968",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Golden Building 2",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

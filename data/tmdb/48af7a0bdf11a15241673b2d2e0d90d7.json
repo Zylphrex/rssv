@@ -1,0 +1,830 @@
+{
+  "canonical_series_id": 45,
+  "title": "金裝四大才子",
+  "english_title": "The Legendary Four Aces",
+  "normalized_key": "金裝四大才子",
+  "md5": "48af7a0bdf11a15241673b2d2e0d90d7",
+  "matched": true,
+  "query": "金裝四大才子",
+  "query_source": "title",
+  "tmdb_id": 87602,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6tdTK4WgFEYlK8E6qc5uyGxYawl.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 87602,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金裝四大才子",
+        "overview": "唐伯虎（張家輝飾）、祝枝山（歐陽振華飾）、文徵明（林家棟飾）三人青梅竹馬，一同受學於六藝書院，聞名於江南一帶。然而樹大招風，得罪寧王義子朱子健，健為了對付三人，招攬來自波斯奇才周文賓（魏俊傑飾），周文賓一為私仇、二為揚名，就不擇手段擊倒三人。唐伯虎、祝枝山、文徵明三人揭穿了賓的劣行，致使健棄之如敝屣，幸得唐伯虎等人不記前嫌，施以援手，最後四人成為八拜之交。\n\n寧王（高雄飾）賞識四人才情，引為幕僚，並安排四人研究一塊刻有古怪文字的瓦片，原來瓦片乃涉及一個寶藏，而藏寶處極有可能為華太師府，唐伯虎為了寶藏、秋香，遂到太師府充當書童，易名華安。\n\n唐伯虎終於發覺寧王欲奪寶藏以作謀反之資，他不欲同謀，遂佯狂玩世，在長樂坊寄情詩畫，期間竟遇上微服江南的正德皇（蔡子健飾），唐伯虎更助正德皇成就一段龍鳳緣，但在此時，寧王趁皇身在宮外，謀反的故事就此拉開。",
+        "popularity": 14.0727,
+        "poster_path": "/dXdkr8R6wNApE4YMvzobzWEB6Ne.jpg",
+        "first_air_date": "2000-08-07",
+        "softcore": false,
+        "name": "金裝四大才子",
+        "vote_average": 7.5,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6tdTK4WgFEYlK8E6qc5uyGxYawl.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2000-08-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/legendaryfouracesthe0001_125152/THE-LEGENDARY-FOUR-ACES/",
+    "id": 87602,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2000-10-17",
+    "last_episode_to_air": {
+      "id": 1968606,
+      "name": "四大才子智取麻兒德魯",
+      "overview": "三子終想到水中寫字的方法，三子在碧玉潭水上寫出「大明江山、千秋萬載」，全場掌聲雷動。第二題目「無中生畫」快要舉行，伯虎與秋香在最後一刻趕到，伯虎滿面自信畫出聖山。\n\n德魯叫手下將軍送上馬奶酒，伯虎一見將軍即時魂飛魄散，原來將軍即是當日帶路之牧羊人，伯虎恍然中計。德魯哈哈大笑之際，奇蹟突然出現……\n\n四子險勝，皇上決定重賞，伯虎與枝山聽到做官則嚇得搖頭拒絕。\n\n七年後，長樂坊一洗以往烏煙瘴氣，秋月更現身長樂坊？至於四大才子情況如何？東瀛才子前來挑戰四子，他們將會怎樣應付？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2000-10-17",
+      "episode_number": 52,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 87602,
+      "still_path": null
+    },
+    "name": "金裝四大才子",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 52,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金裝四大才子",
+    "overview": "唐伯虎（張家輝飾）、祝枝山（歐陽振華飾）、文徵明（林家棟飾）三人青梅竹馬，一同受學於六藝書院，聞名於江南一帶。然而樹大招風，得罪寧王義子朱子健，健為了對付三人，招攬來自波斯奇才周文賓（魏俊傑飾），周文賓一為私仇、二為揚名，就不擇手段擊倒三人。唐伯虎、祝枝山、文徵明三人揭穿了賓的劣行，致使健棄之如敝屣，幸得唐伯虎等人不記前嫌，施以援手，最後四人成為八拜之交。\n\n寧王（高雄飾）賞識四人才情，引為幕僚，並安排四人研究一塊刻有古怪文字的瓦片，原來瓦片乃涉及一個寶藏，而藏寶處極有可能為華太師府，唐伯虎為了寶藏、秋香，遂到太師府充當書童，易名華安。\n\n唐伯虎終於發覺寧王欲奪寶藏以作謀反之資，他不欲同謀，遂佯狂玩世，在長樂坊寄情詩畫，期間竟遇上微服江南的正德皇（蔡子健飾），唐伯虎更助正德皇成就一段龍鳳緣，但在此時，寧王趁皇身在宮外，謀反的故事就此拉開。",
+    "popularity": 14.0727,
+    "poster_path": "/dXdkr8R6wNApE4YMvzobzWEB6Ne.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2000-08-07",
+        "episode_count": 52,
+        "id": 120484,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vPP4K3Fnah7erbFNrelx6Otz6qL.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72731,
+          "known_for_department": "Acting",
+          "name": "張家輝",
+          "original_name": "張家輝",
+          "popularity": 2.5536,
+          "profile_path": "/yjjSMT1bCX7vlJMVt2BiPVwOATo.jpg",
+          "character": "唐伯虎",
+          "credit_id": "5db6658e0f2fbd001770810e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 979045,
+          "known_for_department": "Acting",
+          "name": "關詠荷",
+          "original_name": "關詠荷",
+          "popularity": 1.4553,
+          "profile_path": "/43nk9kqjGHOD0itdrYsNY67ee08.jpg",
+          "character": "秋香/秋月",
+          "credit_id": "5db665e73faba00014365a13",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "祝枝山",
+          "credit_id": "5db665a80f2fbd001470699e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "周文宾",
+          "credit_id": "5db665d80792e1001541d5d5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "文征明",
+          "credit_id": "5db665b4d2c0c1001b14e446",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 122822,
+          "known_for_department": "Acting",
+          "name": "翁虹",
+          "original_name": "翁虹",
+          "popularity": 1.3368,
+          "profile_path": "/tipKKgJYkbVPyD8AeCyZe3o3QXi.jpg",
+          "character": "石榴",
+          "credit_id": "5db665f70f2fbd001770824b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125103,
+          "known_for_department": "Acting",
+          "name": "文頌嫻",
+          "original_name": "文頌嫻",
+          "popularity": 2.092,
+          "profile_path": "/hCSVR85GSucnwUvsuq6M0jmTwMY.jpg",
+          "character": "祝晓莲",
+          "credit_id": "60d2d87c67b613002c65c4a7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "朱娉婷",
+          "credit_id": "60d2d8b135c30a0073d98c6a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "宁王",
+          "credit_id": "60d2d8ecdbad500027316ae7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "朱子健",
+          "credit_id": "60d2d95a65e0a2002df875c2",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "华太师",
+          "credit_id": "68733ab14cc77f68c0ed7a78",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "蓝红玉",
+          "credit_id": "68733ab9900a7bccc4ed7b8c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "正德皇帝",
+          "credit_id": "68733b9742ca3ce553c5ba43",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "李凤姐",
+          "credit_id": "68733bb11c3020f297c096d0",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "李龙",
+          "credit_id": "68733bd42c4efacbc1541f6d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "刘瑾",
+          "credit_id": "60d2d902dbad5000735c5c18",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "杨名声",
+          "credit_id": "621b0328a88587004221548e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "张素素",
+          "credit_id": "642a9aa69cc67b05bf6fe105",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "唐广德",
+          "credit_id": "68733a0f900a7bccc4ed7b83",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "王小蝶",
+          "credit_id": "68733a1dba81d2d162ed79f4",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 96546,
+          "known_for_department": "Directing",
+          "name": "楚原",
+          "original_name": "楚原",
+          "popularity": 2.0925,
+          "profile_path": "/bmIprwCgrGQPU07oBpBu5Yt9emw.jpg",
+          "character": "沈周",
+          "credit_id": "68733c0848bea9d2d054248b",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "王巨力",
+          "credit_id": "68733a616036f18987542621",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "陆昭容",
+          "credit_id": "68733a2b6fd4890921542748",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "唐庆",
+          "credit_id": "68733a46900a7bccc4ed7b89",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797286,
+          "known_for_department": "Acting",
+          "name": "李子奇",
+          "original_name": "李子奇",
+          "popularity": 0.9783,
+          "profile_path": "/xnVOx0WUyoBKg2PC1Nn7S0QoO2r.jpg",
+          "character": "卜吉日",
+          "credit_id": "68733a7cbba85b5ba454212a",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1395297,
+          "known_for_department": "Acting",
+          "name": "駱達華",
+          "original_name": "駱達華",
+          "popularity": 1.6453,
+          "profile_path": "/j1omPKdvfWNnDEoRc8Or7e8Zw1J.jpg",
+          "character": "欧阳东",
+          "credit_id": "68733a8aa5a9370ce3105abd",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175961,
+          "known_for_department": "Acting",
+          "name": "鄧一君",
+          "original_name": "鄧一君",
+          "popularity": 1.0655,
+          "profile_path": "/pPbWHlkZhjofhuH3I0BgjdVGBzA.jpg",
+          "character": "华文武",
+          "credit_id": "68733ac4e097f755b8105c5e",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "夏香",
+          "credit_id": "68733ad50944d3129dc5b901",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3794190,
+          "known_for_department": "Acting",
+          "name": "梁雪湄",
+          "original_name": "梁雪湄",
+          "popularity": 0.8781,
+          "profile_path": "/L3GcwgfyUprWJQmbOA6J12HcAJ.jpg",
+          "character": "春香",
+          "credit_id": "68733ae085075e1d00c5bb14",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1953357,
+          "known_for_department": "Acting",
+          "name": "趙靜儀",
+          "original_name": "趙靜儀",
+          "popularity": 0.9386,
+          "profile_path": "/kNAjJx77wQoQTOVF3HX1Z8WHOTR.jpg",
+          "character": "冬香",
+          "credit_id": "68733aec4a4b44a0daa98212",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414033,
+          "known_for_department": "Acting",
+          "name": "施念慈",
+          "original_name": "施念慈",
+          "popularity": 0.5274,
+          "profile_path": "/orsZGSUWATaGcV1AuxwLyCWl3Wx.jpg",
+          "character": "良辰",
+          "credit_id": "68733a99af21e0729cba37e6",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "美景",
+          "credit_id": "68733aa588dc95a8ddba3711",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "关仁贵",
+          "credit_id": "68733b07a2223230c3ed8222",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "陈忠",
+          "credit_id": "68733b23a46a022c97a97d20",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "张慈",
+          "credit_id": "68733b383f0f248c45c5bb17",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1359092,
+          "known_for_department": "Acting",
+          "name": "程小龍",
+          "original_name": "程小龍",
+          "popularity": 1.01,
+          "profile_path": "/ipXqD5gEJnq9UBvVg2EQwQ1tKWR.jpg",
+          "character": "李孝",
+          "credit_id": "68733b4a327a052ea4542265",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "黄祥",
+          "credit_id": "68733b5929130765637053d8",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "孔玉书",
+          "credit_id": "68733b1881b46675365421ca",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "柳如花",
+          "credit_id": "68733b681d0ef79eab7052c4",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224028,
+          "known_for_department": "Acting",
+          "name": "李焯寧",
+          "original_name": "李焯寧",
+          "popularity": 0.9082,
+          "profile_path": "/yZeMDOFrtNeaKvWIMprvjYmP7qU.jpg",
+          "character": "安安",
+          "credit_id": "68733b7ae4742656bdc094b2",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "夏皇后",
+          "credit_id": "68733ba7adbf23ebc9a98054",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "华丙寅",
+          "credit_id": "68733a729dbe918916105896",
+          "order": 41
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "王守仁",
+          "credit_id": "68733bc5ce4b63e06954240a",
+          "order": 42
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "周臣",
+          "credit_id": "68733bf55a3c40c6005424e0",
+          "order": 43
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "麻儿德鲁",
+          "credit_id": "68733c633f0f248c45c5bb21",
+          "order": 44
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "張彪",
+          "credit_id": "69ac0a168f6a9618aa526834",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "趙豹",
+          "credit_id": "69ac0a2416fe53231e7ecffb",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1628747,
+          "known_for_department": "Acting",
+          "name": "周暘",
+          "original_name": "周暘",
+          "popularity": 0.2415,
+          "profile_path": null,
+          "character": "小達子",
+          "credit_id": "6a642244a2eb44f40dd6dd97",
+          "order": 47
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3454389,
+          "known_for_department": "Directing",
+          "name": "鄺業生",
+          "original_name": "鄺業生",
+          "popularity": 0.557,
+          "profile_path": "/k8Kp8g8RiOK0MivuYxdf9gTYAIM.jpg",
+          "credit_id": "687336c6af6b528508ed7f95",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357898,
+          "known_for_department": "Writing",
+          "name": "關頌玲",
+          "original_name": "關頌玲",
+          "popularity": 0.2724,
+          "profile_path": null,
+          "credit_id": "6a2dfac85bb78209cdcf39aa",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11472920",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 277290,
+      "tvrage_id": null,
+      "wikidata_id": "Q15903898",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "金裝四大才子",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Legendary Four Aces",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

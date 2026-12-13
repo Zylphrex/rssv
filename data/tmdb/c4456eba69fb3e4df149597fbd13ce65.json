@@ -1,0 +1,380 @@
+{
+  "canonical_series_id": 339,
+  "title": "香港人在北京",
+  "english_title": "From Hong Kong to Beijing",
+  "normalized_key": "香港人在北京",
+  "md5": "c4456eba69fb3e4df149597fbd13ce65",
+  "matched": true,
+  "query": "香港人在北京",
+  "query_source": "title",
+  "tmdb_id": 234874,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/koBW1oVje76TjLdiJ8XxueezxwV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 234874,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港人在北京",
+        "overview": "物業管理公司高層徐港仁藉運氣幫助，事業一帆風順，卻與太太鄺海倫誤墮投資騙局，損失慘重。港仁獲派往北京分公司出任 CEO，視之為翻身機會，遂偕海倫北上發展，怎料遇中年危機。港仁因昔日宿敵丁志強明升暗降，為面子被迫留守；他及後亦重遇多年不見的蘇菲，婚姻面臨考驗。美食網紅徐港文、街頭歌手徐寶怡各有原因北上投靠大哥港仁，一家人集思廣益，想將廢棄變壓廠改造成文創園。「佛系主義」的港仁，要認真為人生打場硬仗！",
+        "popularity": 4.4883,
+        "poster_path": "/nuWoiinj5CneTSdBIZCkqNjSdzS.jpg",
+        "first_air_date": "2023-10-09",
+        "softcore": false,
+        "name": "香港人在北京",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/koBW1oVje76TjLdiJ8XxueezxwV.jpg",
+    "created_by": [
+      {
+        "id": 1026359,
+        "credit_id": "65046e646a2227011a7cb47d",
+        "name": "鍾澍佳",
+        "original_name": "鍾澍佳",
+        "gender": 2,
+        "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg"
+      },
+      {
+        "id": 2064095,
+        "credit_id": "6524a74ab0040a00ad3dca9a",
+        "name": "黃國輝",
+        "original_name": "黃國輝",
+        "gender": 2,
+        "profile_path": "/zzQpAkaaIKCniCA4B4FQlKBLNEl.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-10-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/fromhongkongtobeijing_139557/",
+    "id": 234874,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-11-03",
+    "last_episode_to_air": {
+      "id": 4733207,
+      "name": "港仁為事業與愛情奮鬥",
+      "overview": "(大結局) 淼淼決意搬走，要港文正視內心所愛。編劇丁小春望助港仁追回海倫，為二人度身訂造劇本。海倫應港仁之約，遇社團尋仇，夫妻經歷驚心時刻下破鏡重圓。歌唱比賽決賽終舉行，寶怡在舞台上憑歌寄意，感動眾人……芬妮跟隨方晴出發前往非洲，港文鼓起勇氣要追回芬妮，可惜晚了一步。文創園一年限期將至，港仁努力發展文創園，眼看文創園危機解除，志強相約港仁見面……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-11-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 234874,
+      "still_path": "/1Xxv52TxnUVH7KCl6eGOCOkJJzO.jpg"
+    },
+    "name": "香港人在北京",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港人在北京",
+    "overview": "物業管理公司高層徐港仁藉運氣幫助，事業一帆風順，卻與太太鄺海倫誤墮投資騙局，損失慘重。港仁獲派往北京分公司出任 CEO，視之為翻身機會，遂偕海倫北上發展，怎料遇中年危機。港仁因昔日宿敵丁志強明升暗降，為面子被迫留守；他及後亦重遇多年不見的蘇菲，婚姻面臨考驗。美食網紅徐港文、街頭歌手徐寶怡各有原因北上投靠大哥港仁，一家人集思廣益，想將廢棄變壓廠改造成文創園。「佛系主義」的港仁，要認真為人生打場硬仗！",
+    "popularity": 4.4883,
+    "poster_path": "/nuWoiinj5CneTSdBIZCkqNjSdzS.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-10-09",
+        "episode_count": 20,
+        "id": 356958,
+        "name": "第 1 季",
+        "overview": "物業管理公司高層徐港仁 (陳展鵬飾) 借運氣幫助，事業一帆風順，卻與太太鄺海倫 (吳若希飾) 誤墮投資騙局，損失慘重。港仁獲派往北京分公司出任 CEO，視之為翻身機會，遂偕海倫北上發展，怎料遇中年危機。港仁因昔日宿敵丁志強明升暗降，為面子被迫留守；他及後亦重遇多年不見的蘇菲 (蔡潔飾)，婚姻面臨考驗。美食網紅徐港文 (洪永城飾)、街頭歌手徐寶怡 (戴祖儀飾) 各有原因北上投靠大哥港仁，一家人集思廣益，想將廢棄變壓廠改造成文創園。「佛系主義」的港仁，要認真為人生打場硬仗！",
+        "poster_path": "/mH0CHdLZmpr2OMxGNm2xBpxf9NK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Tsui Gong-Yan",
+          "credit_id": "65047018db4ed61038578fd3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1263928,
+          "known_for_department": "Acting",
+          "name": "吳若希",
+          "original_name": "吳若希",
+          "popularity": 1.2315,
+          "profile_path": "/tTmNIuXf4DP2yxv4ZPeDUPtMWGa.jpg",
+          "character": "Helen",
+          "credit_id": "65047041ea37e000ad38d946",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Raymond",
+          "credit_id": "65047057ffc9de0ee178b467",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Tsui Bo Yi / Bowie",
+          "credit_id": "6504706a63aad200c44f1980",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "So Fei",
+          "credit_id": "65047075c390c500ac64f314",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "",
+          "credit_id": "6504708c63aad2011b234972",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "",
+          "credit_id": "650470b263aad200fe2b7d56",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "",
+          "credit_id": "65047361c390c500fe6886a1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110846,
+          "known_for_department": "Acting",
+          "name": "梁漢文",
+          "original_name": "Edmond Leung",
+          "popularity": 1.0287,
+          "profile_path": "/kjbq0Xs1qlazEJ700t1VLEH2G0O.jpg",
+          "character": "",
+          "credit_id": "65047369e0ca7f00ae40fd1f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "",
+          "credit_id": "650473b1b513a800e3f59f16",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853573,
+          "known_for_department": "Acting",
+          "name": "袁潔儀",
+          "original_name": "袁潔儀",
+          "popularity": 1.074,
+          "profile_path": "/ngfj7XBUbepu8arrkibnJVrv4oS.jpg",
+          "character": "",
+          "credit_id": "650473c7d7dcd200c538ca88",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "",
+          "credit_id": "650473d56a222701372f00dc",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2063812,
+          "known_for_department": "Acting",
+          "name": "吳沚默",
+          "original_name": "吳沚默",
+          "popularity": 0.987,
+          "profile_path": "/7ahrNVUk7fp6T5sAeobo7AwapSV.jpg",
+          "character": "",
+          "credit_id": "650473db6a222700fd2247d0",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615887,
+          "known_for_department": "Acting",
+          "name": "盧慶輝",
+          "original_name": "盧慶輝",
+          "popularity": 0.4601,
+          "profile_path": "/wyhhjEstOyTbmAWoVwGf7wZeier.jpg",
+          "character": "",
+          "credit_id": "652604e881383100acf58177",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976694,
+          "known_for_department": "Acting",
+          "name": "陳星妤",
+          "original_name": "陳星妤",
+          "popularity": 1.0414,
+          "profile_path": "/2ldzDgXjuXBnoHKtudTtd9Mh9UZ.jpg",
+          "character": "",
+          "credit_id": "6b02e23c9d3426625c9c12e4",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 440593,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "From Hong Kong To Beijing",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "香港人在北京",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

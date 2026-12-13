@@ -1,0 +1,369 @@
+{
+  "canonical_series_id": 722,
+  "title": "大囍之家",
+  "english_title": "Lost in Love",
+  "normalized_key": "大囍之家",
+  "md5": "107121a937e8b8a9deffe15db373e3f2",
+  "matched": true,
+  "query": "大囍之家",
+  "query_source": "title",
+  "tmdb_id": 108239,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hCLzSeRTNIQIja3xz3QceYQajUI.jpg",
+        "genre_ids": [],
+        "id": 108239,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大囍之家",
+        "overview": "李添祿為裙褂店老闆，妻子辭世多年，亦無再婚念頭，直至遇上謝淑美。淑美是釋囚，添祿因同情其遭遇，遂讓淑美在其裙褂店裏工作，更與淑美發展出一段黃婚戀。正因添祿對裙褂的一針一線都有感情，故不願與師弟天樂經營的婚紗店合作，抗拒將裙褂機械化、工業化。\n\n添祿有一子一女，長女頌恩安於平淡的婚姻生活，察覺不到婚姻背後的暗湧，頌恩丈夫聯天偉已厭倦工作和婚姻，遇上志趣相投的攝影女助手高嵐，遂熱烈追求高嵐，後更與頌恩弄致離婚收場。添祿次子頌賢與何曉儀相戀多年，合資買樓結婚，卻遇上金融風暴，二人雖常為此而爭執，但仍無損兩口子的感情。\n\n天偉兄天樂經常周旋在前妻呂靜珊、現任妻子劉飛飛及情人鞏慧之間，盡享齊人之福，直至生意失敗，才發現一直支持自己的只有靜珊。頌恩之好友趙柏芝，對男友楊定堅情深一往，更資助定堅到外國留學，可惜定堅卻見異思遷，轉而追求法律世家出身的唐亦舒。柏芝經此打擊，對愛情失去信心，隨後卻遇上充滿情趣的電腦奇才岑立三，但對立三卻保持戒心，幸立三體諒包容，二人終於步入教堂。",
+        "popularity": 4.1241,
+        "poster_path": "/r18XfJi2SgzqkrrILXDULJrIvBf.jpg",
+        "first_air_date": "2000-01-03",
+        "softcore": false,
+        "name": "大囍之家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hCLzSeRTNIQIja3xz3QceYQajUI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2000-01-03",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/lostinlove0001_117374/LOST-IN-LOVE/",
+    "id": 108239,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2000-01-28",
+    "last_episode_to_air": {
+      "id": 3064454,
+      "name": "第 20 集",
+      "overview": "官司尾聲，定堅請來南派刺繡宗師梁歡出庭作證，因梁歡雖長居美國，但刺繡藝術仍巧奪天工，證明外國人也可發揚中國文化，添祿決定與梁歡在庭上一比高下。二人各刺繡龍鳳一對，然後互相評價，經過一場令人目不暇給的決戰之後，梁歡竟甘拜下風，添祿卻心況有數。最後，法官判添祿勝了這場官司，天樂沮喪，怪責鞏慧有此主張而害了自己，鞏慧即坦言天樂已沒有利用價值，決定離他而去。添祿與梁寬惺惺相惜，希望淑美到美國跟梁寬學南派刺繡技術，要她將南北兩派合二為一，發揚光大，淑美卻猶豫不決。高嵐終找到天偉的照片，她更主動找頌恩，邀請她出席天偉的影展，頌恩欣然答應。天偉為影展而張得徹夜難眠，高嵐則為他整理的衣服，然後便不辭而別。曉儀、柏芝決定同一日結婚，曉儀興奮不已，但柏芝著了婚紗卻心事重重，最後更玩失蹤，令教堂眾人焦急不已，立三找不到柏芝更是垂頭喪氣，惟有叫頌賢、曉儀如常舉行婚禮。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2000-01-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 108239,
+      "still_path": null
+    },
+    "name": "大囍之家",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大囍之家",
+    "overview": "李添祿為裙褂店老闆，妻子辭世多年，亦無再婚念頭，直至遇上謝淑美。淑美是釋囚，添祿因同情其遭遇，遂讓淑美在其裙褂店裏工作，更與淑美發展出一段黃婚戀。正因添祿對裙褂的一針一線都有感情，故不願與師弟天樂經營的婚紗店合作，抗拒將裙褂機械化、工業化。\n\n添祿有一子一女，長女頌恩安於平淡的婚姻生活，察覺不到婚姻背後的暗湧，頌恩丈夫聯天偉已厭倦工作和婚姻，遇上志趣相投的攝影女助手高嵐，遂熱烈追求高嵐，後更與頌恩弄致離婚收場。添祿次子頌賢與何曉儀相戀多年，合資買樓結婚，卻遇上金融風暴，二人雖常為此而爭執，但仍無損兩口子的感情。\n\n天偉兄天樂經常周旋在前妻呂靜珊、現任妻子劉飛飛及情人鞏慧之間，盡享齊人之福，直至生意失敗，才發現一直支持自己的只有靜珊。頌恩之好友趙柏芝，對男友楊定堅情深一往，更資助定堅到外國留學，可惜定堅卻見異思遷，轉而追求法律世家出身的唐亦舒。柏芝經此打擊，對愛情失去信心，隨後卻遇上充滿情趣的電腦奇才岑立三，但對立三卻保持戒心，幸立三體諒包容，二人終於步入教堂。",
+    "popularity": 4.1241,
+    "poster_path": "/r18XfJi2SgzqkrrILXDULJrIvBf.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2000-01-03",
+        "episode_count": 20,
+        "id": 160380,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/j34GFLlleyO67wvixiSKqWfHNHR.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Lei Tim",
+          "credit_id": "642d864f2dc44e009b1107ed",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1136866,
+          "known_for_department": "Acting",
+          "name": "陳妙瑛",
+          "original_name": "陳妙瑛",
+          "popularity": 1.2116,
+          "profile_path": "/7QW89OCEpexB2SPGxr1yUrtKHGX.jpg",
+          "character": "",
+          "credit_id": "642d865858361b00f2f0a6d8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 579216,
+          "known_for_department": "Acting",
+          "name": "袁潔瑩",
+          "original_name": "袁潔瑩",
+          "popularity": 2.2021,
+          "profile_path": "/llUSfx8YXRRvqwhN3NbITGQXm44.jpg",
+          "character": "",
+          "credit_id": "642d8663158c8500e0b7f207",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 223915,
+          "known_for_department": "Acting",
+          "name": "呂頌賢",
+          "original_name": "呂頌賢",
+          "popularity": 2.0205,
+          "profile_path": "/yumQULnmz9fOYnBFafX0ufKIs41.jpg",
+          "character": "",
+          "credit_id": "642d866b0d2f5300b6cbb9fb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222763,
+          "known_for_department": "Acting",
+          "name": "蘇玉華",
+          "original_name": "蘇玉華",
+          "popularity": 1.4575,
+          "profile_path": "/AvNFl6AxHBSnKZ5zJnxn2P5AU4b.jpg",
+          "character": "",
+          "credit_id": "642d867464765400d3ca2b8e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139041,
+          "known_for_department": "Acting",
+          "name": "蘇志威",
+          "original_name": "蘇志威",
+          "popularity": 0.8827,
+          "profile_path": "/t4E8bPDbaVNiC16v8g0ZoW5RX7j.jpg",
+          "character": "",
+          "credit_id": "642d867e2dc44e00e1ea9b16",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "",
+          "credit_id": "642d86860d2f5300d5da8483",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25249,
+          "known_for_department": "Acting",
+          "name": "李子雄",
+          "original_name": "李子雄",
+          "popularity": 3.8731,
+          "profile_path": "/4ajNY6SMdCAbNh0kWCRAl4yrTJ.jpg",
+          "character": "",
+          "credit_id": "642d86900d2f530097374816",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "642d869b0d2f530113614378",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "642d86d80d2f5300d5da84b0",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "642d86e158361b011153ed2f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "642d86ec58361b011153ed33",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "642d86f8158c8500bdcba2c7",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 998015,
+          "known_for_department": "Acting",
+          "name": "何嘉莉",
+          "original_name": "何嘉莉",
+          "popularity": 0.8242,
+          "profile_path": "/ffF4opdGDavWXcRQfZbWlaVcLtp.jpg",
+          "character": "",
+          "credit_id": "642d87012dc44e00789bc739",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "642d8709647654009320c2ac",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "642d871164765400771b606b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395260,
+          "known_for_department": "Acting",
+          "name": "江希文",
+          "original_name": "江希文",
+          "popularity": 0.9405,
+          "profile_path": "/sZf1wZjeUjKsi5RXm1iICOvx3E1.jpg",
+          "character": "",
+          "credit_id": "642d871b54a8ac0b34849adb",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

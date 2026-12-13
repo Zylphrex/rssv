@@ -1,0 +1,19 @@
+{
+  "canonical_series_id": 1150,
+  "title": "我和牠的故事",
+  "english_title": "Pet Time Story",
+  "normalized_key": "我和牠的故事",
+  "md5": "5ec5add4f68dc9e388e39b740e8c18ca",
+  "matched": false,
+  "query": "我和牠的故事",
+  "query_source": "title",
+  "tmdb_id": null,
+  "search": {
+    "page": 1,
+    "results": [],
+    "total_pages": 1,
+    "total_results": 0
+  },
+  "details": null,
+  "fallback_query": "Pet Time Story"
+}

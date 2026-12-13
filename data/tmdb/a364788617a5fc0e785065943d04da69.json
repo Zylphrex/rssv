@@ -1,0 +1,282 @@
+{
+  "canonical_series_id": 298,
+  "title": "企業強人",
+  "english_title": "Big Biz Duel (2024)",
+  "normalized_key": "企業強人",
+  "md5": "a364788617a5fc0e785065943d04da69",
+  "matched": true,
+  "query": "企業強人",
+  "query_source": "title",
+  "tmdb_id": 270738,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6wKhyan2uZkPHmCYs3JRrkqC0Bh.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 270738,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "企業強人",
+        "overview": "巨企「世代物流」紮根香港，總部落戶大灣區，主席趙愷深信企業以人為本，重視每位員工。代表風投公司「成峯資本」的世代董事徐道明別具眼光，但在經營企業的理念上與趙愷大不同，兩人惺惺相惜，難為知己難為敵。趙愷於前妻兼成峯始創人宋翹、鄉鎮加盟商出身的夥伴方芳助力下，藉著將世代強勢回歸股市，逐步實踐其企業家信念。此時，重返世代的道明、世代另一董事邢文浩、外地物流巨擘等背後各方資本勢力，卻暗潮洶湧，各有算計……",
+        "popularity": 4.0354,
+        "poster_path": "/phu7Ysk1nKJEXAcilCFN1C32Vxy.jpg",
+        "first_air_date": "2024-09-16",
+        "softcore": false,
+        "name": "企業強人",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6wKhyan2uZkPHmCYs3JRrkqC0Bh.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-09-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/bigbizduelhongkongversion_141803/",
+    "id": 270738,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-09-26",
+    "last_episode_to_air": {
+      "id": 5604413,
+      "name": "世代計劃興建自家機場",
+      "overview": "(大結局) 道明請求叮嚀把信件轉交宋翹；宋翹聯絡方芳，交上自己的計劃書，建議世代興建自家機場，還叮囑方芳不要告訴趙愷這是她的主意。宋翹打開信封之際，竟見道明在身後出現……方芳把計劃書交給趙愷，原來趙愷與宋翹的想法不謀而合。趙愷猜到撰寫計劃書之人是宋翹，決意要於宋翹再離港前，將提案交上董事會。董事們擔心興建機場成本高昂而反對，趙愷、道明和方芳不卑不亢，力陳興建機場是帶領世代物流走向新一頁必走的一步……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-09-26",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 270738,
+      "still_path": null
+    },
+    "name": "企業強人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "企業強人",
+    "overview": "巨企「世代物流」紮根香港，總部落戶大灣區，主席趙愷深信企業以人為本，重視每位員工。代表風投公司「成峯資本」的世代董事徐道明別具眼光，但在經營企業的理念上與趙愷大不同，兩人惺惺相惜，難為知己難為敵。趙愷於前妻兼成峯始創人宋翹、鄉鎮加盟商出身的夥伴方芳助力下，藉著將世代強勢回歸股市，逐步實踐其企業家信念。此時，重返世代的道明、世代另一董事邢文浩、外地物流巨擘等背後各方資本勢力，卻暗潮洶湧，各有算計……",
+    "popularity": 4.0354,
+    "poster_path": "/phu7Ysk1nKJEXAcilCFN1C32Vxy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 84946,
+        "logo_path": "/8wrAXwrNZ5zHImKb0SyVLQbXkaM.png",
+        "name": "Tencent Penguin Pictures",
+        "origin_country": "CN"
+      },
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-09-16",
+        "episode_count": 25,
+        "id": 417129,
+        "name": "第 1 季",
+        "overview": "巨企“世代物流”紮根香港，總部落戶大灣區，主席趙愷深信企業以人為本，重視每位員工。代表風投公司“成峯資本”的世代董事徐道明別具眼光，但在經營企業的理念上與趙愷大不同，兩人惺惺相惜，難為知己難為敵。趙愷於前妻兼成峯始創人宋翹、鄉鎮加盟商出身的夥伴方芳助力下，藉著將世代強勢回歸股市，逐步實踐其企業家信念。此時，重返世代的道明、世代另一董事邢文浩、外地物流巨擘等背後各方資本勢力，卻暗潮洶湧，各有算計……",
+        "poster_path": "/phu7Ysk1nKJEXAcilCFN1C32Vxy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Chiu Hoi",
+          "credit_id": "66dc056bb70cc7f6fd785936",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Tsui To-ming",
+          "credit_id": "66dc05714cc344f735f9a515",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Fong Fong",
+          "credit_id": "66dc05781a6274862f9db89c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Sung Kiu",
+          "credit_id": "66dc057e4ab203f9ceb92208",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Ying Man-ho",
+          "credit_id": "66e5495bf3d3f8bff96d7b37",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99c7c57f42245e7224369",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "66dc04dd892b872103ec4d06",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt33376989",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 454417,
+      "tvrage_id": null,
+      "wikidata_id": "Q130317644",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "企业强人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Big biz duel",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

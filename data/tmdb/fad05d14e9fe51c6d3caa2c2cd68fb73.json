@@ -1,0 +1,259 @@
+{
+  "canonical_series_id": 505,
+  "title": "黃金有罪",
+  "english_title": "Of Greed And Ants",
+  "normalized_key": "黃金有罪",
+  "md5": "fad05d14e9fe51c6d3caa2c2cd68fb73",
+  "matched": true,
+  "query": "黃金有罪",
+  "query_source": "title",
+  "tmdb_id": 97427,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9ePcjSqCtBoEjn7xn9YlgZOxZBN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 97427,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "黃金有罪",
+        "overview": "七十年代香港經濟起飛，股票市場就是貪婪的戰場。泰國華僑榮木桐 (張兆輝飾)，因父親的悲慘遭遇，人生觀徹底扭轉。他由泰國潛逃香港，認識到股票市場的力量，立志成為操控者。草根正直的錢永進 (蕭正楠飾) 與好友莊帶喜 (洪永城飾)、陸小虎 (何遠東飾)，三個各有理想的年輕人，沒想到被股壇風浪衝擊得遍體鱗傷……\n\n永進家住進三母女，姊妹水敏晶 (姚子羚飾) 與水敏婷 (陳瀅飾) 性格南轅北轍，同樣等候一個可改變命運的機. . .",
+        "popularity": 5.0183,
+        "poster_path": "/ke3eMcjPhoAsrIJSRqpBTD2UX4u.jpg",
+        "first_air_date": "2020-01-06",
+        "softcore": false,
+        "name": "黃金有罪",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9ePcjSqCtBoEjn7xn9YlgZOxZBN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2020-01-06",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://programme.tvb.com/drama/ofgreedandants/",
+    "id": 97427,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-02-14",
+    "last_episode_to_air": {
+      "id": 2041298,
+      "name": "帶喜指證木桐",
+      "overview": "柱國憑其數學天分，終找到木桐賄賂沙瑪等人的罪證，關鍵是要找到帶喜並勸服他轉做汙點證人。敏婷相約帶喜見面，答應與帶喜一同離開，並質問敏晶之死與木桐的關係；突然有殺手出現，二人分頭逃命期間，敏婷身受重傷……帶喜在永進與柱國苦苦相勸下，終肯指證木桐。廉署通緝木桐，永進靈機一觸，及時找到木桐藏身之處，二人大打出手，永進性命危在旦夕……榮木桐一代神話終究落幕，人繼續心存貪念，歷史只會不斷重演。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-02-14",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 97427,
+      "still_path": null
+    },
+    "name": "黃金有罪",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "黃金有罪",
+    "overview": "七十年代香港經濟起飛，股票市場就是貪婪的戰場。泰國華僑榮木桐 (張兆輝飾)，因父親的悲慘遭遇，人生觀徹底扭轉。他由泰國潛逃香港，認識到股票市場的力量，立志成為操控者。草根正直的錢永進 (蕭正楠飾) 與好友莊帶喜 (洪永城飾)、陸小虎 (何遠東飾)，三個各有理想的年輕人，沒想到被股壇風浪衝擊得遍體鱗傷……\n\n永進家住進三母女，姊妹水敏晶 (姚子羚飾) 與水敏婷 (陳瀅飾) 性格南轅北轍，同樣等候一個可改變命運的機. . .",
+    "popularity": 5.0183,
+    "poster_path": "/ke3eMcjPhoAsrIJSRqpBTD2UX4u.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-01-06",
+        "episode_count": 30,
+        "id": 140172,
+        "name": "第 1 季",
+        "overview": "1970 年代，香港經濟起飛，股票市場就是貪婪的戰場。泰國華僑榮木桐，因父親的悲慘遭遇，人生觀徹底扭轉。他由泰國潛逃香港，認識到股票市場的力量，立志成為操控者。草根正直的錢永進與好友莊帶喜、陸小虎，三個各有理想的年輕人，沒想到被股壇風浪衝擊得遍體鱗傷……永進家住進三母女，姊妹水敏晶與水敏婷性格南轅北轍，同樣等候一個可改變命運的機會。木桐成功攀附富豪唐昊峯，逐步實現人生大計，永進等人同時被牽引，命運從此改寫……",
+        "poster_path": "/ke3eMcjPhoAsrIJSRqpBTD2UX4u.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "Wing Mok Tong (Gordon)",
+          "credit_id": "5e140fe0d8af670012c0db2f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Ching Wing Chun (Steve)",
+          "credit_id": "5e140ff7d8af670012c0db78",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Chong Dai Hei (Hugo)",
+          "credit_id": "5e141016d8af670012c0dbf0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Tong Hau Fung",
+          "credit_id": "5e310fbf4ca67600144b7744",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Sui Man Jing",
+          "credit_id": "5e310facc56d2d001a503d42",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Chou Ming Yuet (Mona)",
+          "credit_id": "5e310ff3326c1900161e0da6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Sui Man Ting",
+          "credit_id": "5e310fda6743fa00111e7dcb",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Golden Crime",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "黄金有罪",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

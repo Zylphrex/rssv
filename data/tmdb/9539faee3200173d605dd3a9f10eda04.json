@@ -1,0 +1,195 @@
+{
+  "canonical_series_id": 1339,
+  "title": "帶阿姐看世界",
+  "english_title": "Take Liza to the World",
+  "normalized_key": "帶阿姐看世界",
+  "md5": "9539faee3200173d605dd3a9f10eda04",
+  "matched": true,
+  "query": "帶阿姐看世界",
+  "query_source": "title",
+  "tmdb_id": 307497,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vIVMTF4gVWYdHOxs8SNl79Mkmta.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 307497,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "帶阿姐看世界",
+        "overview": "",
+        "popularity": 1.5354,
+        "poster_path": "/s4glgG7II7lKZvrfxlAL7Fg8E0c.jpg",
+        "first_air_date": "2025-11-24",
+        "softcore": false,
+        "name": "帶阿姐看世界",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vIVMTF4gVWYdHOxs8SNl79Mkmta.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-11-24",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 307497,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-12-15",
+    "last_episode_to_air": {
+      "id": 6835262,
+      "name": "第 12 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-12-15",
+      "episode_number": 12,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 307497,
+      "still_path": null
+    },
+    "name": "帶阿姐看世界",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "帶阿姐看世界",
+    "overview": "",
+    "popularity": 1.5354,
+    "poster_path": "/s4glgG7II7lKZvrfxlAL7Fg8E0c.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-11-24",
+        "episode_count": 12,
+        "id": 487992,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/s4glgG7II7lKZvrfxlAL7Fg8E0c.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "In Production",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "",
+          "credit_id": "69319dc320cac3ce0cc1ea9d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "",
+          "credit_id": "69319dcfba750a110af5bb2b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "",
+          "credit_id": "69319dde61caeb676fc1eba0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87944,
+          "known_for_department": "Acting",
+          "name": "羅家英",
+          "original_name": "羅家英",
+          "popularity": 2.2963,
+          "profile_path": "/7iyYjMjSzMSp5OMGVbbmIszpF9m.jpg",
+          "character": "",
+          "credit_id": "69319de5bde76173ad295c2a",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "canonical_series_id": 57,
+  "title": "拳賭雙至尊",
+  "english_title": "Money And Fame",
+  "normalized_key": "拳賭雙至尊",
+  "md5": "35083454698249189ed84a22f669ecb1",
+  "matched": true,
+  "query": "拳賭雙至尊",
+  "query_source": "title",
+  "tmdb_id": 109886,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/237j8mJdrrNgXu48NdxOWARZ2eM.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 109886,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "拳賭雙至尊",
+        "overview": "輝（張衞健）和健（吳剛）是在泰國長大的好友，輝熱衷於賭術，健醉心打拳。兩人因生活所迫，逃至香港，途中結識少女芳（關秀媚），芳對輝產生情愫。三人寄居健的姨媽家，表妹對健一見傾心。輝在賭王張嘯天賭場做事，少爺張明（江欣燕），原來就是輝和健在泰國有一面之緣的夢中情人夏小雪，輝和健嚮明展開追求，捲入家族爭鬥中。輝被逼離開香港，從而成為廣州賭王。倪俊傑（歐陽震華）為父報仇，設計害死張嘯天。輝和健助明報仇，一場惡戰即將展開。",
+        "popularity": 5.4444,
+        "poster_path": "/3tx43UsxiT90vrcYv4Ti8Q8AbIE.jpg",
+        "first_air_date": "1992-06-29",
+        "softcore": false,
+        "name": "拳賭雙至尊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/237j8mJdrrNgXu48NdxOWARZ2eM.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1992-06-29",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/moneyandfame_102905/Money-And-Fame/",
+    "id": 109886,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-07-24",
+    "last_episode_to_air": {
+      "id": 3191640,
+      "name": "第 20 集",
+      "overview": "高健誤會是浩輝殺死素貞，對他痛恨不已。\n\n浩輝拿著五百萬支票到錢莊要求兑現，俊傑迫於無奈，唯有將物業抵押，套現金來交豫浩輝，然後派人慾將錢搶走，但浩輝料敵先機，安然度過險境。\n\n浩輝展開收購俊傑產業之行動，俊傑四出籌錢進行反收購，浩輝棋高一著，收購得俊傑大部份產業，但俊傑始終不肯與浩輝對賭，時高健刺殺俊傑，浩輝阻止，俊傑為保性命，才答允與浩輝對賭。\n\n傑、輝以性命作賭注，二人互鬥千術，傑雖佔先機，但浩輝臨危不亂，終贏俊傑，俊傑挾持張明逃走，輝、健聯手將他殺死。\n\n高健為替素貞報仇，約浩輝作生死決鬥，浩輝無奈答允，二人鬥車，輝車飛墮下懸崖。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-07-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109886,
+      "still_path": null
+    },
+    "name": "拳賭雙至尊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "拳賭雙至尊",
+    "overview": "輝（張衞健）和健（吳剛）是在泰國長大的好友，輝熱衷於賭術，健醉心打拳。兩人因生活所迫，逃至香港，途中結識少女芳（關秀媚），芳對輝產生情愫。三人寄居健的姨媽家，表妹對健一見傾心。輝在賭王張嘯天賭場做事，少爺張明（江欣燕），原來就是輝和健在泰國有一面之緣的夢中情人夏小雪，輝和健嚮明展開追求，捲入家族爭鬥中。輝被逼離開香港，從而成為廣州賭王。倪俊傑（歐陽震華）為父報仇，設計害死張嘯天。輝和健助明報仇，一場惡戰即將展開。",
+    "popularity": 5.4444,
+    "poster_path": "/3tx43UsxiT90vrcYv4Ti8Q8AbIE.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-06-29",
+        "episode_count": 20,
+        "id": 162828,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/9bHQFm6Z1URq0WbhCqrvbO8yEW7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "郭浩輝",
+          "credit_id": "613cf1e246aed400437ec1d3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "張　明",
+          "credit_id": "613cf3a908cf8700896c2773",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "倪振傑",
+          "credit_id": "613cf3e56af9dd0066867132",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227804,
+          "known_for_department": "Acting",
+          "name": "關秀媚",
+          "original_name": "關秀媚",
+          "popularity": 1.7599,
+          "profile_path": "/tHHsZzWsfInMPT8kJJO6JW0DNv0.jpg",
+          "character": "白桂芳",
+          "credit_id": "613cf7b4aaf897002afa3b2e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1347052,
+          "known_for_department": "Acting",
+          "name": "黎海珊",
+          "original_name": "黎海珊",
+          "popularity": 1.0087,
+          "profile_path": "/k6iU6hT8j8wHXtbdBKdWonsDslo.jpg",
+          "character": "",
+          "credit_id": "642af6d09cc67b0571588dd4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "64314ea09a6435065ead6663",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "64314eab1b72940110bd9166",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "64314ecb31032501036ed214",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "64314ed71f98d101f645c129",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "64314edd6dea3a0076bce49a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "64314ee4e92d8300d59cfc0d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "64314eeb1f98d10222211bd9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "64314ef71f98d10222211bde",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "64314f036dea3a0096dc07e6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1918366,
+          "known_for_department": "Acting",
+          "name": "麥天恩",
+          "original_name": "麥天恩",
+          "popularity": 0.8179,
+          "profile_path": "/lRWikoQthhazOh7onTOM00MF3Bv.jpg",
+          "character": "",
+          "credit_id": "64314f0a1b729400f1e23e3d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "64314f11e92d8300f46c7887",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "64314f1731032500bd5640a7",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "64314f1e6dea3a0076bce4af",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "64314f2431032500bd5640ad",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "64314f2a9a64350689481277",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "64314f326dea3a00d4375774",
+          "order": 20
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "拳王賭至尊",
+          "type": "别名"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Money and Fame",
+          "type": "English"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

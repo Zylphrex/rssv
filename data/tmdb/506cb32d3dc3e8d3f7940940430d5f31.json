@@ -1,0 +1,455 @@
+{
+  "canonical_series_id": 422,
+  "title": "回歸",
+  "english_title": "Communion",
+  "normalized_key": "回歸",
+  "md5": "506cb32d3dc3e8d3f7940940430d5f31",
+  "matched": true,
+  "query": "回歸",
+  "query_source": "title",
+  "tmdb_id": 205768,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xiU9ZGeOffI5ulnKAYwmL7yK4JS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 205768,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "回歸",
+        "overview": "區耀祖（郭晉安 飾）與鄧麗娟（陳煒 飾）離婚後，各自在香港、內地經營菜館「粵德居」，多年來相安無事。直至香港回歸祖國25週年之際，麗娟突然回港開設分店，更揚言要透過法律途徑爭奪「粵德居」商標！兩人的幼子區家健（周嘉洛 飾）參加大灣區創業比賽，遇上擔任導師的哥哥區家謙（吳偉豪 飾），還有對手張萊（戴祖儀 飾），卻從磨擦與打擊中加深認識，並攜手創建出「元宇宙粵德居」。實體店和元宇宙的粵德居同樣被控侵權，耀祖、麗娟、家健、家謙面臨不同難關，一家人之間的連繫，又能否令彼此關係回到最初的幸福溫馨？",
+        "popularity": 3.6539,
+        "poster_path": "/x2Hk8Sp4EPEOuRWDbQsb6bP9NJn.jpg",
+        "first_air_date": "2022-07-11",
+        "softcore": false,
+        "name": "回歸",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
+        "genre_ids": [
+          10759,
+          80,
+          18
+        ],
+        "id": 296206,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "김부장",
+        "overview": "故事講述外表平凡、唯唯諾諾的銀行經理兼單親爸爸金部長（蘇志燮 飾），原本與青春期女兒金敏智（徐壽敏 飾）過著安穩生活。直到女兒因校園霸凌事件而離奇失蹤並遭到綁架，逼使他不得不重新啟動過去隱瞞的頂級黑特工（Black-Ops）身份與絕技，不惜摧毀一切擋路的勢力來拯救女兒。",
+        "popularity": 19.2895,
+        "poster_path": "/qhQDBIuzNHru06O3q3Q9IC0Nam3.jpg",
+        "first_air_date": "2026-06-26",
+        "softcore": false,
+        "name": "金特務：本色回歸",
+        "vote_average": 8.352,
+        "vote_count": 237
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bFbW7h3Ywk130v4mWwQK8Z2QPv7.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          99,
+          10764
+        ],
+        "id": 205708,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "回歸光影頌",
+        "overview": "TVB 製作「香港回歸 25 週年」系列劇集。共有五個單元劇「究竟天有幾高」、「母親的乒乓球」、「我的驕傲」、「神奇的燈泡」、「曙光」及一套十五集聯續劇「回歸」。羅永賢、陳耀全、文偉鴻、陳維冠及林志華五大實力監製，動用近 90 名三代小生及花旦攜手演出與主題呼應的故事。",
+        "popularity": 3.0718,
+        "poster_path": "/3sMavmKfjvYXbOb6QGLGD5C9kPV.jpg",
+        "first_air_date": "2022-07-04",
+        "softcore": false,
+        "name": "回歸光影頌",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 205659,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "ฟ้าเพียงดิน",
+        "overview": "",
+        "popularity": 1.3661,
+        "poster_path": "/lYjRJJ48lr2WcrYMqf3fkzZTRUe.jpg",
+        "first_air_date": "2022-07-06",
+        "softcore": false,
+        "name": "回歸大地",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9AEi1twvgO7gDUc5bHo9Mi4YMDi.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          10765
+        ],
+        "id": 201836,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Way Home",
+        "overview": "該劇講述了蘭德裏家族三代堅強、任性、獨立女性的生活，她們踏上尋找彼此重逢之路的旅程，同時學習有關家族過去的重要教訓。“20 多年前，改變生活的事件促使 Kat 搬離了她所在的加拿大小鎮 Port Haven，至今她仍與 Del 疎遠。Alice 從未見過她的祖母，也不知道他們關係破裂的原因。凱特的婚姻即將結束，剛剛下崗，意外收到德爾催她回家的信後，她決定回家。雖然愛麗絲不太高興，但凱特和她的女兒到達她家的農場，盡管團聚並不是凱特所設想的。",
+        "popularity": 17.6003,
+        "poster_path": "/kfKsJktZvK22sYX2gV2LjsdIz3u.jpg",
+        "first_air_date": "2023-01-15",
+        "softcore": false,
+        "name": "歸家之旅",
+        "vote_average": 7.583,
+        "vote_count": 36
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6ak5RwMDtFRx7HDcD9Ae0szhe40.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 37893,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Tropic of Cancer",
+        "overview": "(2010)《北迴歸線》是 BBC 重金打造的又一紀行紀錄鉅作。 穿越過赤道、也遊覽過南迴歸線的 38 歲的主持人、探險家賽門李維（Simon Reeve），這次要圍繞北迴歸線環遊地球，線路從墨西哥出發，一路跨越加勒比海、北美大陸、沙特阿拉伯、埃及、印度、台灣，到夏威夷結束，全程 2 萬 3 千公里。 節目充滿知性旅遊，有數百萬觀眾收看。 西蒙也是名作家，他撰寫的多部書籍都登上「紐約時報」暢銷書排行榜。 節目中，西蒙． 裏夫親自遊走了北迴歸線所穿過的各個國家，瞭解各地的風土人情，感觸各地人民的生活狀況，一部很好看的紀錄片。\n\n北迴歸線是太陽在北半球能夠直射到的離赤道最遠的位置，其緯度值為黃赤交角，是一條緯線，大約在北緯 23.5 度。 每年夏至日，太陽直射點在北半球的緯度達到最大，此時正是北半球的盛夏，此後太陽直射點逐漸南移，並始終在北緯 23.5 度附近和南緯 23.5 度附近的兩個緯度圈之間周而復始地循環移動。 因此，把這兩個緯度圈分別稱為北迴歸線與南迴歸線。\n\n北迴歸線通過的國家及地區有：中華人民共和國、緬甸、印度、孟加拉、阿曼、阿拉伯聯合酋長國、沙特阿拉伯、埃及、利比亞、阿爾及利亞、西撒哈拉、巴哈馬、墨西哥及中國台灣等。",
+        "popularity": 1.1866,
+        "poster_path": "/rBE7UJNrnJW5rHsgfb23ILrBk8k.jpg",
+        "first_air_date": "2010-03-14",
+        "softcore": false,
+        "name": "北迴歸線",
+        "vote_average": 8.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 317001,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "满级老祖被虐后全皇室求我回归",
+        "overview": "",
+        "popularity": 0.2143,
+        "poster_path": "/6vGi6SA9RAMn64ZvTIJbe4zuGd3.jpg",
+        "first_air_date": "2026-02-02",
+        "softcore": false,
+        "name": "满级老祖被虐后全皇室求我回归",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xiU9ZGeOffI5ulnKAYwmL7yK4JS.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-07-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/communion",
+    "id": 205768,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-07-29",
+    "last_episode_to_air": {
+      "id": 3830817,
+      "name": "- 耀祖親身體驗元宇宙粵德居",
+      "overview": "(大結局) 麗娟早已懷疑志圖有不法行為，一直尋找證據，直至某位德高望重人物答應協助，終成功舉報志圖一夥，並重掌粵德居集團行政總裁一職。家健以為自此可一家和好，耀祖卻認為麗娟的計劃傷害了不少人，麗娟氣憤離開。巧瑤失蹤，家健緊張尋找，及後驚見巧瑤出事……家健未有拋棄研發元宇宙粵德居，還邀請耀祖親身體驗給意見，背後其實另有行動……創業比賽頒獎禮上，耀祖一家亦有出席，比賽永遠榮譽會長鍾慧芬為區家帶來好消息。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-07-29",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 205768,
+      "still_path": null
+    },
+    "name": "回歸",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "回歸",
+    "overview": "區耀祖（郭晉安 飾）與鄧麗娟（陳煒 飾）離婚後，各自在香港、內地經營菜館「粵德居」，多年來相安無事。直至香港回歸祖國25週年之際，麗娟突然回港開設分店，更揚言要透過法律途徑爭奪「粵德居」商標！兩人的幼子區家健（周嘉洛 飾）參加大灣區創業比賽，遇上擔任導師的哥哥區家謙（吳偉豪 飾），還有對手張萊（戴祖儀 飾），卻從磨擦與打擊中加深認識，並攜手創建出「元宇宙粵德居」。實體店和元宇宙的粵德居同樣被控侵權，耀祖、麗娟、家健、家謙面臨不同難關，一家人之間的連繫，又能否令彼此關係回到最初的幸福溫馨？",
+    "popularity": 3.6539,
+    "poster_path": "/x2Hk8Sp4EPEOuRWDbQsb6bP9NJn.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-07-04",
+        "episode_count": 5,
+        "id": 300627,
+        "name": "特別篇",
+        "overview": "《曙光》主要圍繞“粵德居”食店老闆與太太的走過一個又一個難關的創業及愛情故事……《回歸》是《曙光》的後傳，主線為“粵德居”老闆一家人的故事，當中更融合年輕人創業元素，既温情又勵志！",
+        "poster_path": "/af111fjQ2rCMSrlQ4hvhuu7DTgs.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-07-11",
+        "episode_count": 15,
+        "id": 300423,
+        "name": "第 1 季",
+        "overview": "區耀祖和鄧麗娟離婚後，各自在香港、內地經營菜館粵德居，多年來相安無事。2022 年，麗娟突然回港開設分店，更揚言要透過法律途徑爭奪粵德居商標！兩人的幼子區家健參加大灣區創業比賽，遇上了擔任導師的哥哥區家謙，還有對手張萊，卻從磨擦與打擊中加深認識，並攜手創建出元宇宙粵德居。實體店和元宇宙的粵德居同樣被控侵權，耀祖、麗娟、家健、家謙面臨不同難關，一家人之間的連系，又能否令彼此關係回到最初的幸福温馨？",
+        "poster_path": "/x2Hk8Sp4EPEOuRWDbQsb6bP9NJn.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "Au Yiu-cho",
+          "credit_id": "62cbe3894a4bfc004d1b5600",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Tang Lai-kuen",
+          "credit_id": "62cbe406e8d028004f19a00f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Young Lai-kuen",
+          "credit_id": "62d053340b5fd6004eee06ed",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Cheung Loi",
+          "credit_id": "62cbe596a9117f0054f1db8e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "",
+          "credit_id": "62d053ccfcf90705608700f6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Au Ka-kin",
+          "credit_id": "62cbe5f9e8d0280057a71efb",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "Au Ka-him",
+          "credit_id": "62cbe5c605f9cf00678706d2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Young Yiu-cho",
+          "credit_id": "62d053236d9fe809442a1b8d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "",
+          "credit_id": "62d053e1d5ffcb004c126628",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "",
+          "credit_id": "62d053c1fcf907055f499324",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 422257,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "回歸",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Communion",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Silver Lining",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "回歸光影頌",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "曙光",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

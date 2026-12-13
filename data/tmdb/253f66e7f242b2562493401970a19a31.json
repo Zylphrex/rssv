@@ -1,0 +1,177 @@
+{
+  "canonical_series_id": 1344,
+  "title": "空運世一",
+  "english_title": "A Race Against Time",
+  "normalized_key": "空運世一",
+  "md5": "253f66e7f242b2562493401970a19a31",
+  "matched": true,
+  "query": "A Race Against Time",
+  "query_source": "english_title",
+  "tmdb_id": 86251,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aWf5xbYXBCmvIi5hG6S01XdvkAZ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 86251,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Thames Shipwrecks: A Race Against Time",
+        "overview": "",
+        "popularity": 0.7012,
+        "poster_path": "/8UUZQjQjGGZq3Jtkw5eKJvgU2dG.jpg",
+        "first_air_date": "2008-08-26",
+        "softcore": false,
+        "name": "Thames Shipwrecks: A Race Against Time",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/aWf5xbYXBCmvIi5hG6S01XdvkAZ.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2008-08-26",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/b00d9g1s",
+    "id": 86251,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2008-09-02",
+    "last_episode_to_air": {
+      "id": 1687274,
+      "name": "第 2 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-09-02",
+      "episode_number": 2,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 60,
+      "season_number": 1,
+      "show_id": 86251,
+      "still_path": "/pcYmSh8vXqYzXMoyYa2BoF2QsnP.jpg"
+    },
+    "name": "Thames Shipwrecks: A Race Against Time",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 332,
+        "logo_path": "/7HVPn1p2w1nC5oRKBehXVHpss7e.png",
+        "name": "BBC Two",
+        "origin_country": "GB"
+      }
+    ],
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Thames Shipwrecks: A Race Against Time",
+    "overview": "",
+    "popularity": 0.7012,
+    "poster_path": "/8UUZQjQjGGZq3Jtkw5eKJvgU2dG.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "GB",
+        "name": "United Kingdom"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-08-26",
+        "episode_count": 2,
+        "id": 117725,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8UUZQjQjGGZq3Jtkw5eKJvgU2dG.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2228985,
+          "known_for_department": "Acting",
+          "name": "Frank Pope",
+          "original_name": "Frank Pope",
+          "popularity": 0.0805,
+          "profile_path": null,
+          "character": "Himself - Presenter",
+          "credit_id": "5c4f1f88c3a368477a94f237",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2228986,
+          "known_for_department": "Acting",
+          "name": "Tessa Dunlop",
+          "original_name": "Tessa Dunlop",
+          "popularity": 0.3316,
+          "profile_path": null,
+          "character": "Herself - Presenter",
+          "credit_id": "5c4f1f9bc3a368049c884fd3",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 267779,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "A Race Against Time"
+}

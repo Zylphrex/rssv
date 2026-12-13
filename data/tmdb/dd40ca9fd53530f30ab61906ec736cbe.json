@@ -1,0 +1,383 @@
+{
+  "canonical_series_id": 1051,
+  "title": "惡毒老人同盟",
+  "english_title": "The Wicked League",
+  "normalized_key": "惡毒老人同盟",
+  "md5": "dd40ca9fd53530f30ab61906ec736cbe",
+  "matched": true,
+  "query": "惡毒老人同盟",
+  "query_source": "title",
+  "tmdb_id": 112354,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kQaTm6y0GwBRrsceuhm56ehKGbh.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 112354,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "惡毒老人同盟",
+        "overview": "香港面臨人口老化的結構性轉變，老人的晚年生活未必個個如意。, 因為代溝而產生的家庭磨擦、院捨的不足、老年貧困等問題逐漸浮面。, 本劇以輕松幽默的手法，透過一幫老人因為受到忽視而「發惡」，最後組成同盟反抗不公現況的情節，鼓勵大眾主動關心身邊的老人。\n\n,\n\n他們當中有退休校長、有老夫少妻 、有被欺淩的院友、有縱壞仔女的老保安、還有積怨已久的老夫妻。, 眾人看起來風馬牛不相及，但也有一個共同目標：就是取回自己應有的尊嚴和待遇！\n\n, …",
+        "popularity": 3.7761,
+        "poster_path": "/fuJnqZm0WXxCAuli2o5luVZTWfn.jpg",
+        "first_air_date": "2015-06-22",
+        "softcore": false,
+        "name": "惡毒老人同盟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kQaTm6y0GwBRrsceuhm56ehKGbh.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2015-06-22",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "",
+    "id": 112354,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-07-17",
+    "last_episode_to_air": {
+      "id": 2831512,
+      "name": "第 20 集",
+      "overview": "守仁積極準備聯任，與家人相處融洽；幗春仔女文龍文鳳生性，分別創業及上大學；耀威與莉莉重修舊好，更誕下兩名子女；馬友獨裁不再，致力在老人院舉行普選；而繼星已經是國際知名的動作巨星，他和經理人曼莉組成夫妻檔，努力地在荷裏活打拼。惡毒老人同盟」再次在德華公園聚會，千嬌出現在眾老人前，他們不禁追問，丁豹下落如何，千嬌也沒頭緖，只聽過很多人在世界各地都見過丁豹的影蹤。「惡老同」的老人決定「向世界出發」，踏上「尋找他鄉的丁豹」的漫長旅途！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-07-17",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 112354,
+      "still_path": null
+    },
+    "name": "惡毒老人同盟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "惡毒老人同盟",
+    "overview": "香港面臨人口老化的結構性轉變，老人的晚年生活未必個個如意。, 因為代溝而產生的家庭磨擦、院捨的不足、老年貧困等問題逐漸浮面。, 本劇以輕松幽默的手法，透過一幫老人因為受到忽視而「發惡」，最後組成同盟反抗不公現況的情節，鼓勵大眾主動關心身邊的老人。\n\n,\n\n他們當中有退休校長、有老夫少妻 、有被欺淩的院友、有縱壞仔女的老保安、還有積怨已久的老夫妻。, 眾人看起來風馬牛不相及，但也有一個共同目標：就是取回自己應有的尊嚴和待遇！\n\n, …",
+    "popularity": 3.7761,
+    "poster_path": "/fuJnqZm0WXxCAuli2o5luVZTWfn.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-06-22",
+        "episode_count": 20,
+        "id": 167210,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/fr7UI1hNSXyF9u6x06i6UphMpm5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "毛守仁",
+          "credit_id": "60600ff37f6c8d0075a64798",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57609,
+          "known_for_department": "Acting",
+          "name": "元華",
+          "original_name": "元華",
+          "popularity": 3.5939,
+          "profile_path": "/yMkMgs0tWlJXdTjYkiMcjvhYnRw.jpg",
+          "character": "丁豹",
+          "credit_id": "6060101c0e64af00295c08d3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "朱继星",
+          "credit_id": "6060102fd2f5b5006a23de64",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1926681,
+          "known_for_department": "Acting",
+          "name": "陳佩思",
+          "original_name": "陳佩思",
+          "popularity": 0.7916,
+          "profile_path": "/szr7MEMHk8UqD0eFiMspQXkFf8S.jpg",
+          "character": "徐颖儿",
+          "credit_id": "60601058a39d0b0028ad71d0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "643aaf3a091e6202eb5e2f26",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "",
+          "credit_id": "643aaf4842f19f04f11e8c97",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "",
+          "credit_id": "643aaf4e091e6204d35e2efc",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "643aaf62e8d0b41018cd98c9",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1425770,
+          "known_for_department": "Acting",
+          "name": "謝月美",
+          "original_name": "謝月美",
+          "popularity": 0.7488,
+          "profile_path": "/8lCkIWAU4NMtyoCzPHq7cOYkAPY.jpg",
+          "character": "",
+          "credit_id": "643aaf68e8d0b41075cd9ee9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "",
+          "credit_id": "643aaf6eb6c26402ec39df0b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643aaf73091e6205335e2e9e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "",
+          "credit_id": "643aaf80b6c264046c39e0a0",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2183001,
+          "known_for_department": "Acting",
+          "name": "李忠希",
+          "original_name": "李忠希",
+          "popularity": 0.5222,
+          "profile_path": "/wpdmDUvtGiY9Rxjv0Hq9AcSPoj8.jpg",
+          "character": "",
+          "credit_id": "643aafdce8d0b41047cd9b8d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3289182,
+          "known_for_department": "Acting",
+          "name": "呂熙",
+          "original_name": "Lui Hei",
+          "popularity": 0.3053,
+          "profile_path": "/eJsxLtmCAJRE8bdXe5UN92Yo7J2.jpg",
+          "character": "",
+          "credit_id": "643aaff4e8d0b410bdcd9e25",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631334,
+          "known_for_department": "Acting",
+          "name": "林熹瞳",
+          "original_name": "林熹瞳",
+          "popularity": 0.771,
+          "profile_path": "/qbX4MhP9Wb6AMEtqtolBMxx0BqP.jpg",
+          "character": "",
+          "credit_id": "643ab00431234504c4d858b0",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2673398,
+          "known_for_department": "Acting",
+          "name": "楊依依",
+          "original_name": "楊依依",
+          "popularity": 0.5818,
+          "profile_path": "/4ZXM8vNfawD5jJuwl9EjyplMj1L.jpg",
+          "character": "太嫲",
+          "credit_id": "6940bf4ab2dcaa9cf89c4e5f",
+          "order": 15
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6203182,
+          "known_for_department": "Editing",
+          "name": "Man Wai-Ting",
+          "original_name": "Man Wai-Ting",
+          "popularity": 0.0602,
+          "profile_path": null,
+          "credit_id": "6a006a235d3dad52faa8d490",
+          "department": "Editing",
+          "job": "Editor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Wicked League",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

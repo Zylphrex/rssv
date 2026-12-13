@@ -1,0 +1,324 @@
+{
+  "canonical_series_id": 762,
+  "title": "天地男兒",
+  "english_title": "Cold Blood Warm Heart",
+  "normalized_key": "天地男兒",
+  "md5": "a95bca1a038c2e28c6ee0f977ea171e3",
+  "matched": true,
+  "query": "天地男兒",
+  "query_source": "title",
+  "tmdb_id": 87641,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m8tAxlI4ESyDnF909jnhdxtNV5M.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 87641,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "天地男兒",
+        "overview": "徐永邦因父親葉勝當年拋棄母親而拒絕與其相認，長大後與弟弟徐家立一同加入警隊。兩人因調查命案及捲入殺警案而陷入不同的命運，永邦出獄後更發現弟弟才是真兇，卻選擇隱瞞真相。家立此後逐漸走向歧途，兄弟間的情義與恩怨也愈發複雜。",
+        "popularity": 11.5402,
+        "poster_path": "/eufM3CK64UPDm7TjS9qVyGOQMc3.jpg",
+        "first_air_date": "1996-02-05",
+        "softcore": false,
+        "name": "天地男兒",
+        "vote_average": 7.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/m8tAxlI4ESyDnF909jnhdxtNV5M.jpg",
+    "created_by": [
+      {
+        "id": 1166325,
+        "credit_id": "6425406ca3e4ba011148eb62",
+        "name": "戚其義",
+        "original_name": "戚其義",
+        "gender": 2,
+        "profile_path": "/tqzySnsIP0xEdb97IUxUTBt64RG.jpg"
+      }
+    ],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "1996-02-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/coldbloodwarmheart0003_135264/COLD-BLOOD-WARM-HEART/",
+    "id": 87641,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "1996-05-03",
+    "last_episode_to_air": {
+      "id": 1861106,
+      "name": "第 65 集",
+      "overview": "健得悉蓉失了蹤，遂往方家展開調查。根據 Call 台計程車司機證實他曾載一徐姓男子及一女子往貨櫃碼頭落車，健趕往現場，竟一無所獲，還遭立施計戲弄一番。立遭哥倫比亞殺手追殺，被兩名武警相救，押回差館落案問話。豈料，商業罪案調查科要立做「證人」供出哥倫比亞販毒集團的資料，把立帶走，並安排立安全出國。臨上機前，立終約見邦，目的是託邦轉告健，稱蓉已經被他墊屍底。立被押往機場，洗手間內，立從廁格出，時健衝入，跪在立面前求他放蓉一馬，時清潔工人掏出手鎗，向立聯開兩鎗。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1996-05-03",
+      "episode_number": 65,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 87641,
+      "still_path": "/9PiPpayemGOwCT1usaNgkmdgxk5.jpg"
+    },
+    "name": "天地男兒",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 65,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "天地男兒",
+    "overview": "徐永邦因父親葉勝當年拋棄母親而拒絕與其相認，長大後與弟弟徐家立一同加入警隊。兩人因調查命案及捲入殺警案而陷入不同的命運，永邦出獄後更發現弟弟才是真兇，卻選擇隱瞞真相。家立此後逐漸走向歧途，兄弟間的情義與恩怨也愈發複雜。",
+    "popularity": 11.5402,
+    "poster_path": "/eufM3CK64UPDm7TjS9qVyGOQMc3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-02-05",
+        "episode_count": 65,
+        "id": 120551,
+        "name": "第 1 季",
+        "overview": "徐永邦痛恨富豪父親葉勝當年拋妻棄子。自小被養父徐堅培養，後來加入了警隊，而徐堅的親生兒子嘉立也成為了警察，不久更晉升為高級督察。永邦同夫異母的弟弟葉永基牽涉到了一宗命案裏，永邦及上司羅子建因此被停職，幸得線人陳飛行的幫助，永及才洗脱了罪名，與子建冰釋前嫌。永邦與子建的姐姐惠芳展開戀情，但波折不斷。子建與好友葉承康同時愛上了方巧容，同時嘉立一直喜歡永基的女兒葉曉冰也愛著子建……一段段斷豪門恩怨，兒女情仇，該如何解決？",
+        "poster_path": "/r3AoZlhVkSf77cHhwnvi9S12sWi.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "Tsui Wing-bong",
+          "credit_id": "5c8d0282c3a368611148da77",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "Tsui Ka-lap",
+          "credit_id": "5d5f6023a894d611c69b4959",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "Lo Chi-kin",
+          "credit_id": "5c8d02c29251410ffc9ebaa3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "Yip Sing-hong",
+          "credit_id": "5c8d02d9c3a368611f48f040",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Cheung Suet-ying",
+          "credit_id": "5c8d0325c3a368612248eedc",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "Fong Hau-yung",
+          "credit_id": "5d5f603aa894d65bd59b6276",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "Lo Wai-fung",
+          "credit_id": "64916f8f559d2200c57835e0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "Yip Hiu-bing",
+          "credit_id": "64916f9e263462010cbd6891",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1253376,
+          "known_for_department": "Acting",
+          "name": "陳芷菁",
+          "original_name": "陳芷菁",
+          "popularity": 0.798,
+          "profile_path": "/w4UYEcGywNH2WBGk2c4yExHLp6o.jpg",
+          "character": "Yip Hiu-fong",
+          "credit_id": "6afc915b651cac9e44f8127b",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166325,
+          "known_for_department": "Creator",
+          "name": "戚其義",
+          "original_name": "戚其義",
+          "popularity": 0.8959,
+          "profile_path": "/tqzySnsIP0xEdb97IUxUTBt64RG.jpg",
+          "credit_id": "642540a56905fb0077f029dc",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0855654",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 273951,
+      "tvrage_id": null,
+      "wikidata_id": "Q5142194",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "天地男儿",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Tin dei nam yee",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Cold Blood Warm Heart",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-G"
+        }
+      ]
+    }
+  }
+}

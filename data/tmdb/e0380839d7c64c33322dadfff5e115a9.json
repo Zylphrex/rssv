@@ -1,0 +1,287 @@
+{
+  "canonical_series_id": 294,
+  "title": "黑色月光",
+  "english_title": "Darkside of The Moon (2024)",
+  "normalized_key": "黑色月光",
+  "md5": "e0380839d7c64c33322dadfff5e115a9",
+  "matched": true,
+  "query": "黑色月光",
+  "query_source": "title",
+  "tmdb_id": 270704,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yqBCei9wbwnby6nNYh8jvYWz96F.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 270704,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "黑色月光",
+        "overview": "講述了公關餘滿月，在充滿競爭的女性職場中，與卓慧雲的鬥爭癒演癒烈，但命運的轉折出現了，成風的出現，像一道温暖的陽光，改變了她的人生軌蹟的故事。",
+        "popularity": 4.643,
+        "poster_path": "/kkpBLGXjQgMjEcXIm3yX714WZrD.jpg",
+        "first_air_date": "2024-10-09",
+        "softcore": false,
+        "name": "黑色月光",
+        "vote_average": 9.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yqBCei9wbwnby6nNYh8jvYWz96F.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-10-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://tvbanywherena.com/english/series/430-DarksideOfTheMoon",
+    "id": 270704,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-10-25",
+    "last_episode_to_air": {
+      "id": 5669961,
+      "name": "滿月要與慧雲了結多年恩怨",
+      "overview": "(大結局) 滿月在網上視頻找到永源被殺案的線索，希望替曦晨洗脱謀殺罪名……成風指慧雲的名牌王國要成功，需取得名牌 Carsoli 的支持，如今 Carsoli 正與妹妹打官司爭取繼承權，正是大好機會，終於成功誘使慧雲動用大筆資金去支持 Carsoli 的妹妹，一步步將慧雲誘進投資陷阱。慧雲去電視台錄影節目，享受登上皇后寶座的巔峯時刻。滿月現身與慧雲作最後對決，指慧雲即將失去一切，滿月要為多年來的痛苦劃上句號……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-10-25",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 270704,
+      "still_path": "/rIxqFrERsDfMrmu6YCSzy5T0XgZ.jpg"
+    },
+    "name": "黑色月光",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "黑色月光",
+    "overview": "講述了公關餘滿月，在充滿競爭的女性職場中，與卓慧雲的鬥爭癒演癒烈，但命運的轉折出現了，成風的出現，像一道温暖的陽光，改變了她的人生軌蹟的故事。",
+    "popularity": 4.643,
+    "poster_path": "/kkpBLGXjQgMjEcXIm3yX714WZrD.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-10-09",
+        "episode_count": 25,
+        "id": 417077,
+        "name": "第 1 季",
+        "overview": "人前光採亮麗的餘滿月，背負著一段不堪回首的可怕過去……滿月當年慘遭富三代蔣基俊施暴蹂躪、妹妹曦晨受創變成殘廢，及後父母受牽聯喪命、姐姐漫星疎遠離棄。十八年過去，滿月成上流圈炙手可熱的危機公關，處心積慮推行復仇大計，要將蔣家父子與共犯繩之於法。孤寂的復仇路上，滿月取得卓家千金慧雲信任，獲同路人成風支持，終查清昔日真相。面對始作俑者無情反撲，滿月不惜代價也要撕破華麗背後的暗黑虛偽，令惡人得到應有報應！",
+        "poster_path": "/kkpBLGXjQgMjEcXIm3yX714WZrD.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222259,
+          "known_for_department": "Acting",
+          "name": "楊茜堯",
+          "original_name": "楊茜堯",
+          "popularity": 1.6153,
+          "profile_path": "/tuvy2JTxuYPzkS6YqYJ0RvOlPlE.jpg",
+          "character": "Yue Moon-yuet",
+          "credit_id": "66db689f34759c24cb354d73",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Shing Fung (Morris)",
+          "credit_id": "66db68b5d9e13d57fef5b6ea",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Vivian",
+          "credit_id": "66db68cac50ab6734c643577",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1206204,
+          "known_for_department": "Acting",
+          "name": "馬志威",
+          "original_name": "馬志威",
+          "popularity": 0.6266,
+          "profile_path": "/5Dd0gVtOetCwpvD07DT2c24L435.jpg",
+          "character": "Cheung Kei-tsun 'Wilson'",
+          "credit_id": "66db69680bcea093a7783616",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "Yu Hei-san",
+          "credit_id": "66db69ad2e0bbb0257ee0060",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "66ff5f54b146282f7b850078",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2428236,
+          "known_for_department": "Writing",
+          "name": "梁敏華",
+          "original_name": "梁敏華",
+          "popularity": 0.3716,
+          "profile_path": null,
+          "credit_id": "6938dc2f495180829b3cecb2",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt33810406",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 454913,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "He Se Yue Guang",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Darkside of The Moon",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "نیمه تاریک ماه",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "canonical_series_id": 622,
+  "title": "談談情 練練武",
+  "english_title": "Fight for Love",
+  "normalized_key": "談談情練練武",
+  "md5": "4b3c074410fdc56817a6dbd4119cd483",
+  "matched": true,
+  "query": "談談情 練練武",
+  "query_source": "title",
+  "tmdb_id": 42289,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5ql4Ss7cRdnvEdVEhGlnu5B7ZCu.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 42289,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "談談情·練練武",
+        "overview": "吳家傑 (林保怡飾) 是電腦公司的推廣經理，被公司派往北京參加培訓計劃。傑沒想到，計劃竟包括艱辛的武術課程！更叫傑意外的是，他竟在武術學院重遇工作上的宿敵女歌星殷彩兒 (郭羨妮飾) 和被他辭退了的公司信差林木水 (鄧健泓飾)。這三個本來話不投機的香港人，身處異地捱苦受訓，不惜拋棄前嫌，聯成一線，視一絲不苟的北京武術教練孫正 (陳之輝飾) 為共同敵人。\n\n家傑對武術助教何丹 (龔蓓苾飾) 有好感，可惜她另有所愛。武術學院朝夕相對的日子，讓家傑、彩兒和木水終於明白到正的嚴格訓練，只為培養他們的堅毅精神，三人不禁對孫正改觀，家傑更與孫正成了莫逆之交。\n\n回到香港，家傑發現大權已失，便憤而辭職。另方面，彩兒的地位亦被新晉女歌手取替了。家傑和彩兒同病相憐，於是一同創業。當家傑以為與彩兒可以再進一步時，彩兒卻因事業有起色而否認戀情。此時，何丹為了助男友完成夢想而來香港當動作替身。家傑與何丹愛火重燃，彩兒看在眼裏滿不是味兒，卻因尊嚴而開不了口。",
+        "popularity": 5.031,
+        "poster_path": "/1NFIc3xOIuPJgc31QpspvuDqMIi.jpg",
+        "first_air_date": "2004-02-02",
+        "softcore": false,
+        "name": "談談情·練練武",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5ql4Ss7cRdnvEdVEhGlnu5B7ZCu.jpg",
+    "created_by": [
+      {
+        "id": 1166325,
+        "credit_id": "5dd491fa356a710012ee0c94",
+        "name": "戚其義",
+        "original_name": "戚其義",
+        "gender": 2,
+        "profile_path": "/tqzySnsIP0xEdb97IUxUTBt64RG.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2004-02-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/fightforlove0001_119135/FIGHT-FOR-LOVE/",
+    "id": 42289,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-02-27",
+    "last_episode_to_air": {
+      "id": 4433247,
+      "name": "第 20 集",
+      "overview": "正、波地獄式訓練水參加散打比賽，水在最後一埸比賽中陷入苦戰，幸得 Aka 力量之吻，終能反敗為勝奪得冠軍。傑故意嚮丹大獻殷勤，正怕失去丹，鼓起勇氣向丹表白，最後有情人終成眷屬。兒音訊全無，傑無奈，丹鼓勵他不要拋棄。傑長期留北京工作，巧合地租住了兒樓下的一個單位，可惜始終無緣碰面。二人兜兜轉轉，傑終於發現失蹤了兩年的兒其實近在眼前，正當兒回頭望到傑之際，竟被一貨車猛然撞倒，生死未卜。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-02-27",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 42289,
+      "still_path": null
+    },
+    "name": "談談情·練練武",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "談談情·練練武",
+    "overview": "吳家傑 (林保怡飾) 是電腦公司的推廣經理，被公司派往北京參加培訓計劃。傑沒想到，計劃竟包括艱辛的武術課程！更叫傑意外的是，他竟在武術學院重遇工作上的宿敵女歌星殷彩兒 (郭羨妮飾) 和被他辭退了的公司信差林木水 (鄧健泓飾)。這三個本來話不投機的香港人，身處異地捱苦受訓，不惜拋棄前嫌，聯成一線，視一絲不苟的北京武術教練孫正 (陳之輝飾) 為共同敵人。\n\n家傑對武術助教何丹 (龔蓓苾飾) 有好感，可惜她另有所愛。武術學院朝夕相對的日子，讓家傑、彩兒和木水終於明白到正的嚴格訓練，只為培養他們的堅毅精神，三人不禁對孫正改觀，家傑更與孫正成了莫逆之交。\n\n回到香港，家傑發現大權已失，便憤而辭職。另方面，彩兒的地位亦被新晉女歌手取替了。家傑和彩兒同病相憐，於是一同創業。當家傑以為與彩兒可以再進一步時，彩兒卻因事業有起色而否認戀情。此時，何丹為了助男友完成夢想而來香港當動作替身。家傑與何丹愛火重燃，彩兒看在眼裏滿不是味兒，卻因尊嚴而開不了口。",
+    "popularity": 5.031,
+    "poster_path": "/1NFIc3xOIuPJgc31QpspvuDqMIi.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-02-02",
+        "episode_count": 20,
+        "id": 136127,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1TKbTVcHa6V0ihSAgc8LUIsjSqt.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223071,
+          "known_for_department": "Acting",
+          "name": "郭羨妮",
+          "original_name": "郭羨妮",
+          "popularity": 1.62,
+          "profile_path": "/UPKGvicMcTMLHZ0vuc49sV0BoG.jpg",
+          "character": "Vivian Yan",
+          "credit_id": "5dd49263356a715875eb3984",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "Ng Ka-kit",
+          "credit_id": "5dd4925b3faba00013f39954",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63588,
+          "known_for_department": "Acting",
+          "name": "鄧健泓",
+          "original_name": "鄧健泓",
+          "popularity": 0.9823,
+          "profile_path": "/ics5Pode6UQsbUEqigmj3Fw7TJ0.jpg",
+          "character": "Lam Muk-sui",
+          "credit_id": "5dd4928ce267de00139c31ec",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 143602,
+          "known_for_department": "Acting",
+          "name": "龔蓓苾",
+          "original_name": "龚蓓苾",
+          "popularity": 1.2245,
+          "profile_path": "/iUVjXuyTeJy1rja1GpfsZ5L1fkV.jpg",
+          "character": "Ho Dan",
+          "credit_id": "5dd4926de267de00119c15b9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "Tsui Po",
+          "credit_id": "5dd492778c40f70012bc301c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541260,
+          "known_for_department": "Acting",
+          "name": "袁彩雲",
+          "original_name": "袁彩雲",
+          "popularity": 0.6898,
+          "profile_path": "/pOqKEcuFeXVxHWiUDI2KovBVqnC.jpg",
+          "character": "",
+          "credit_id": "643193856dea3a00d43770c1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1642269,
+          "known_for_department": "Acting",
+          "name": "曹眾",
+          "original_name": "曹眾",
+          "popularity": 0.6672,
+          "profile_path": "/z9GfKfoidH5pi52fnAyMndYDjiA.jpg",
+          "character": "",
+          "credit_id": "643193911b729400f1e255de",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "6431939c1b729400b325f46e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224927,
+          "known_for_department": "Acting",
+          "name": "陳之輝",
+          "original_name": "陈之辉",
+          "popularity": 1.2141,
+          "profile_path": "/13dhV4a6z90A0HH7MGgsNr7YFsy.jpg",
+          "character": "",
+          "credit_id": "643193e2e92d8300b6e4af68",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67256,
+          "known_for_department": "Acting",
+          "name": "黃佩霞",
+          "original_name": "黃佩霞",
+          "popularity": 1.1743,
+          "profile_path": "/xiSv7u3Ei2Zmcc1CFUNsqVUPieH.jpg",
+          "character": "",
+          "credit_id": "643193e8253fab00b6b20413",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "643193f631032501036eec81",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "643193fe1b72940094eb4826",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1571551,
+          "known_for_department": "Acting",
+          "name": "任港秀",
+          "original_name": "任港秀",
+          "popularity": 0.814,
+          "profile_path": "/afEuF3PjSYckBEM6ZSvETZSndAf.jpg",
+          "character": "",
+          "credit_id": "64319405924ce60097a0775c",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "",
+          "credit_id": "64319410253fab009794a878",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "6431941b6dea3a0112e45b9a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2519300,
+          "known_for_department": "Acting",
+          "name": "張曉龍",
+          "original_name": "张晓龙",
+          "popularity": 1.4112,
+          "profile_path": "/3pVvPQdd30ibYurI5e8HkIsLoaf.jpg",
+          "character": "",
+          "credit_id": "643194341f98d10222213494",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624914,
+          "known_for_department": "Acting",
+          "name": "海一天",
+          "original_name": "海一天",
+          "popularity": 1.4431,
+          "profile_path": "/dPBXfd0l0fVwkuKWc871ZTZHtGc.jpg",
+          "character": "",
+          "credit_id": "6431943b9a64350689482b87",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0hrb586",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "青春兵团",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Fight for Love",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

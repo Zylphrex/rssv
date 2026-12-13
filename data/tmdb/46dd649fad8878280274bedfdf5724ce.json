@@ -1,0 +1,434 @@
+{
+  "canonical_series_id": 232,
+  "title": "金式森林",
+  "english_title": "Golden Forest",
+  "normalized_key": "金式森林",
+  "md5": "46dd649fad8878280274bedfdf5724ce",
+  "matched": true,
+  "query": "金式森林",
+  "query_source": "title",
+  "tmdb_id": 275846,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n3fvVdchs1WiV5MEUZqhoTaUc0a.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 275846,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金式森林",
+        "overview": "方仰天領導著百億方氏商業帝國，三個兒子父慈子孝，是外界眼中的積善之家。某天仰天遇上車禍，康復之後竟牽著一個叫林澄的女人回來，並宣佈三件大事：1. 要迎娶這個比自己少三十歲的嫩妻 2. 為家族資產成立信託，自己名下遺產歸零 3. 負責管理信託的是一家聯閤家族辦公室，執行人為高深，是方家的對頭人…事件令方家大變天，仰天三名兒子慫恿祖母入稟法庭推翻信託；將家族榮耀看得比自己命根子還重要的仰天，寧願跟母親打官司、跟兒子翻臉也不肯就範，並誓要找出潛藏方家的車禍幕後黑手…",
+        "popularity": 8.9311,
+        "poster_path": "/ekEfcrMamaT5j0zrHq0NzqbpArP.jpg",
+        "first_air_date": "2025-09-17",
+        "softcore": false,
+        "name": "金式森林",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/n3fvVdchs1WiV5MEUZqhoTaUc0a.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-09-17",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc00200jrkd6b4.html",
+    "id": 275846,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-27",
+    "last_episode_to_air": {
+      "id": 6536200,
+      "name": "車禍真相終被揭開",
+      "overview": "(大結局) 在方家眾人以為塵埃落定，準備承受產業之際，林澄展開絕地反擊！林澄向警方謊稱自己受人指使，才會對超羣不利，還與該人展開心理戰。另邊廂，方家兄弟要求煥秋答應一事……煥秋、芷君卻因此事，母女矛盾激發。被虐待禁錮的有為，終肯説出當日車禍的始作俑者……其後，芷君遭人脅持，更被割傷頸部，急需輸血保命……事情告一段落，方家回歸平靜，林澄重返不時與仰天同往吃辣魚蛋的小店，百般滋味在心頭。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-27",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 275846,
+      "still_path": "/zn7jIJSJa0ttc7z8xh4aUxSNpnP.jpg"
+    },
+    "name": "金式森林",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金式森林",
+    "overview": "方仰天領導著百億方氏商業帝國，三個兒子父慈子孝，是外界眼中的積善之家。某天仰天遇上車禍，康復之後竟牽著一個叫林澄的女人回來，並宣佈三件大事：1. 要迎娶這個比自己少三十歲的嫩妻 2. 為家族資產成立信託，自己名下遺產歸零 3. 負責管理信託的是一家聯閤家族辦公室，執行人為高深，是方家的對頭人…事件令方家大變天，仰天三名兒子慫恿祖母入稟法庭推翻信託；將家族榮耀看得比自己命根子還重要的仰天，寧願跟母親打官司、跟兒子翻臉也不肯就範，並誓要找出潛藏方家的車禍幕後黑手…",
+    "popularity": 8.9311,
+    "poster_path": "/ekEfcrMamaT5j0zrHq0NzqbpArP.jpg",
+    "production_companies": [
+      {
+        "id": 84946,
+        "logo_path": "/8wrAXwrNZ5zHImKb0SyVLQbXkaM.png",
+        "name": "Tencent Penguin Pictures",
+        "origin_country": "CN"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      },
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-09-17",
+        "episode_count": 25,
+        "id": 426426,
+        "name": "第 1 季",
+        "overview": "所謂「富不過三代」，如何承傳家業，是每個豪門家族必然面對的難題。方仰天領導著百億方氏商業帝國，育有三子一女，是外界眼中的積善之家。豈料，仰天此時遇上車禍……仰天傷癒之後，竟帶著一個叫林澄的女人回來，宣佈要娶妻。而令方家兄弟更難接受的是仰天要成立家族信託，將自己名下的遺產歸零，信託的管理人除了林澄外，還有曾是方家對頭的高深。家中眾成員羣起反對仰天，三子還慫恿祖母入稟法庭，意圖推翻這份信託……",
+        "poster_path": "/ekEfcrMamaT5j0zrHq0NzqbpArP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "Fong Yeung-tin",
+          "credit_id": "67270e29aff7e01c6185df8f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Lam Ching",
+          "credit_id": "67270e3557722b55717a9ea9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Ko Shum",
+          "credit_id": "67270e42398c9043f80d0e9c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Cheung Wun-chow",
+          "credit_id": "67270e565af29e88553af4d4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "Fong Luk Chiu-Kwan",
+          "credit_id": "67270e655af29e88553af4da",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Fong Hok-lai",
+          "credit_id": "685ab6271eea56638fa5a780",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4027124,
+          "known_for_department": "Acting",
+          "name": "陳浚霆",
+          "original_name": "Andrew Chan",
+          "popularity": 0.5423,
+          "profile_path": "/nZtTpLcVPPYBqAXeuycKmzU2bBw.jpg",
+          "character": "Fong Hok-kan",
+          "credit_id": "68ca878fac11cc123f683484",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Fong Hok-yin",
+          "credit_id": "68ca879a98ffd54550e3631c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5518218,
+          "known_for_department": "Acting",
+          "name": "莊子璇",
+          "original_name": "莊子璇",
+          "popularity": 0.1892,
+          "profile_path": null,
+          "character": "Fong Chi-yan",
+          "credit_id": "68cf78dba6c9b8821c7495a6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "Kwong Sin-chuen",
+          "credit_id": "68d1525b27c236f3c1cd7abe",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976694,
+          "known_for_department": "Acting",
+          "name": "陳星妤",
+          "original_name": "陳星妤",
+          "popularity": 1.0414,
+          "profile_path": "/2ldzDgXjuXBnoHKtudTtd9Mh9UZ.jpg",
+          "character": "Tam Ka-yan",
+          "credit_id": "68d152a01fe1eea1cecec89e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99cdd1650eaf7c72243a6",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349729,
+          "known_for_department": "Production",
+          "name": "孫忠懷",
+          "original_name": "孙忠怀",
+          "popularity": 1.4663,
+          "profile_path": "/qlzs0FjAqYCayoA38Jf3PfxNrM3.jpg",
+          "credit_id": "68cea20946fc7a9aadfe8ed1",
+          "department": "Crew",
+          "job": "Presenter"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4051700,
+          "known_for_department": "Production",
+          "name": "王娟",
+          "original_name": "王娟",
+          "popularity": 1.0318,
+          "profile_path": "/oRIU14ViiTjElFNfhCkUCTZzZjZ.jpg",
+          "credit_id": "68cea2181ec443b100cd707f",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3857362,
+          "known_for_department": "Production",
+          "name": "李爾雲",
+          "original_name": "李尔云",
+          "popularity": 0.5993,
+          "profile_path": "/Vw85m9d0BvqlrvFcYHeoiRYaqv.jpg",
+          "credit_id": "68cea22702048cfe22ac7b3e",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3949173,
+          "known_for_department": "Writing",
+          "name": "麥世龍",
+          "original_name": "麥世龍",
+          "popularity": 0.1552,
+          "profile_path": null,
+          "credit_id": "68cea2814a73372dcdcebd78",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4036946,
+          "known_for_department": "Creator",
+          "name": "譚穗銘",
+          "original_name": "譚穗銘",
+          "popularity": 0.1589,
+          "profile_path": null,
+          "credit_id": "68cea5d5bf472f00a3cc2de8",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064059,
+          "known_for_department": "Creator",
+          "name": "林志華",
+          "original_name": "林志華",
+          "popularity": 0.7167,
+          "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg",
+          "credit_id": "68cea5fdafb194b888ac7c0a",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "68d6965f49d13b3cddd3cfea",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1933720,
+          "known_for_department": "Writing",
+          "name": "鄭成武",
+          "original_name": "郑成武",
+          "popularity": 0.1975,
+          "profile_path": null,
+          "credit_id": "6adde9797314583900d82787",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 468128,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Golden Forest",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "canonical_series_id": 1163,
+  "title": "香港連場好戲",
+  "english_title": "Hong Kong Good Take",
+  "normalized_key": "香港連場好戲",
+  "md5": "695e2dea38d2cb044dcfee371df1d2e4",
+  "matched": true,
+  "query": "香港連場好戲",
+  "query_source": "title",
+  "tmdb_id": 342827,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uiEBuTwxJL8e5dKZdtmu4LcfrZn.jpg",
+        "genre_ids": [
+          10763
+        ],
+        "id": 342827,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港連場好戲",
+        "overview": "",
+        "popularity": 0.5821,
+        "poster_path": "/uznIoJohlIeqrhKLrePp6z7HcJ9.jpg",
+        "first_air_date": "2026-10-24",
+        "softcore": false,
+        "name": "香港連場好戲",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uiEBuTwxJL8e5dKZdtmu4LcfrZn.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2026-10-24",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/hongkongtourismboardpresentshongkonggoodtake_147663/%E9%A6%99%E6%B8%AF%E9%80%A3%E5%A0%B4%E5%A5%BD%E6%88%B2",
+    "id": 342827,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-14",
+    "last_episode_to_air": {
+      "id": 8189776,
+      "name": "第 5 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-21",
+      "episode_number": 5,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 342827,
+      "still_path": "/AnVsF4z5bQXeUD1T886VrlZLf3T.jpg"
+    },
+    "name": "香港連場好戲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港連場好戲",
+    "overview": "",
+    "popularity": 0.5821,
+    "poster_path": "/uznIoJohlIeqrhKLrePp6z7HcJ9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-10-24",
+        "episode_count": 5,
+        "id": 559206,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/uznIoJohlIeqrhKLrePp6z7HcJ9.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "In Production",
+    "tagline": "",
+    "type": "News",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "",
+          "credit_id": "6b01207c3bbdb08a133de409",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "",
+          "credit_id": "6b0120900249cbd6943de009",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

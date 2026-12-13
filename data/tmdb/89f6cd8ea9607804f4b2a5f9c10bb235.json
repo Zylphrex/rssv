@@ -1,0 +1,645 @@
+{
+  "canonical_series_id": 460,
+  "title": "伙記辦大事",
+  "english_title": "Shadow of Justice",
+  "normalized_key": "伙記辦大事",
+  "md5": "89f6cd8ea9607804f4b2a5f9c10bb235",
+  "matched": true,
+  "query": "伙記辦大事",
+  "query_source": "title",
+  "tmdb_id": 122985,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mQrUX25FHeyD76ezW1DyLQWZx2h.jpg",
+        "genre_ids": [
+          10759,
+          80,
+          18
+        ],
+        "id": 122985,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "伙記辦大事",
+        "overview": "一次調遷安排、數宗曲折案件，促使交通部意外調查組總督察歐陽聰與重案組警司徐曦怡緊密合作，兩人惺惺相惜。物流公司太子女常笑認定歐陽聰拆散其家庭，對他懷恨在心。歐陽聰曾向已離世的常母承諾會忍讓常笑，卻發現常笑跟律師戴政君、社團老大戴政仁越走越近，並得悉同僚兼好友秦永熙是常笑舊愛，二人為引領她返回正途，盯上戴氏兄弟。歐陽聰、政君的價值觀不同，對公平一詞亦各有解讀，當兩雄相遇，一場高智角力戰已悄然引發……",
+        "popularity": 6.3905,
+        "poster_path": "/dxyqkgAKNJQSul2mqbyoGoEilNT.jpg",
+        "first_air_date": "2021-04-12",
+        "softcore": false,
+        "name": "伙記辦大事",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mQrUX25FHeyD76ezW1DyLQWZx2h.jpg",
+    "created_by": [
+      {
+        "id": 2462519,
+        "credit_id": "6072333b66565a0078ca0eaf",
+        "name": "陳耀全",
+        "original_name": "Andy Yiu-Chuen Chan",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-04-12",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/shadowofjustice_131581/Shadow-Of-Justice/",
+    "id": 122985,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-05-24",
+    "last_episode_to_air": {
+      "id": 2864630,
+      "name": "歐陽聰設局引政君行動",
+      "overview": "(大結局) 常笑察覺政君似有隱瞞，與永熙聯手調查。常笑潛入政君的辦公室，找到慧心的兩封遺書。歐陽聰瞥見曦怡夜半飲泣，認定曦怡對前度仍未忘情。常笑向曦怡請纓，重新執行卧底任務，決心將政君繩之於法。歐陽聰設下圈套，誘使政君提前行動。曦怡、永熙合力攔下政君，常笑突然現身，政君恍然女友竟是卧底，並講出賊贓下落……常笑向歐陽聰解釋曦怡當天流淚的真正原因，並將慧心的遺書交給他。歐陽聰讀畢遺書，走向曦怡……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-05-24",
+      "episode_number": 31,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 85,
+      "season_number": 1,
+      "show_id": 122985,
+      "still_path": null
+    },
+    "name": "伙記辦大事",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 32,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "伙記辦大事",
+    "overview": "一次調遷安排、數宗曲折案件，促使交通部意外調查組總督察歐陽聰與重案組警司徐曦怡緊密合作，兩人惺惺相惜。物流公司太子女常笑認定歐陽聰拆散其家庭，對他懷恨在心。歐陽聰曾向已離世的常母承諾會忍讓常笑，卻發現常笑跟律師戴政君、社團老大戴政仁越走越近，並得悉同僚兼好友秦永熙是常笑舊愛，二人為引領她返回正途，盯上戴氏兄弟。歐陽聰、政君的價值觀不同，對公平一詞亦各有解讀，當兩雄相遇，一場高智角力戰已悄然引發……",
+    "popularity": 6.3905,
+    "poster_path": "/dxyqkgAKNJQSul2mqbyoGoEilNT.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-04-12",
+        "episode_count": 32,
+        "id": 190034,
+        "name": "第 1 季",
+        "overview": "一次調遷安排、數宗曲折案件，促使交通部意外調查組總督察歐陽聰與重案組警司徐曦怡緊密合作，兩人惺惺相惜。物流公司太子女常笑認定歐陽聰拆散其家庭，對他懷恨在心。歐陽聰曾向已離世的常母承諾會忍讓常笑，卻發現常笑跟律師戴政君、社團老大戴政仁越走越近，並得悉同僚兼好友秦永熙是常笑舊愛，二人為引領她返回正途，盯上戴氏兄弟。歐陽聰、政君的價值觀不同，對公平一詞亦各有解讀，當兩雄相遇，一場高智角力戰已悄然引發……",
+        "poster_path": "/3JtaMZWjUmwGicjvJuI6dkrodwO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "Au Yeung Chung",
+          "credit_id": "607231ad7c6de30040452c40",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Tai Ching-kwan",
+          "credit_id": "607231c4498bc2006c804458",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1191930,
+          "known_for_department": "Acting",
+          "name": "萬綺雯",
+          "original_name": "萬綺雯",
+          "popularity": 1.9404,
+          "profile_path": "/psgy9zBVkitGqsUWxU3HDXVs8LL.jpg",
+          "character": "Tsui Hay-yi",
+          "credit_id": "607231d2ecc7e80040c55595",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Sheung Siu",
+          "credit_id": "607231ebdd471600401aacca",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "Chun Wing-hei",
+          "credit_id": "607232002f791500560707ec",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240871,
+          "known_for_department": "Acting",
+          "name": "敖嘉年",
+          "original_name": "敖嘉年",
+          "popularity": 1.1382,
+          "profile_path": "/cvFz4MA8jN7GXbfaIgjho1XYPCJ.jpg",
+          "character": "Tai Ching-yan",
+          "credit_id": "6072320d2a210c0058a2a083",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "Wu Mo Lan / Win Jie [Yeung Chung's subordinate and Sheung Siu's rival]",
+          "credit_id": "607232231da7a6005898b358",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6072322fd4b9d90058c86e7b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Kwok Keung / Kwok Sir [Senior Superintendent of Kowloon East Region]",
+          "credit_id": "60723247963864006e6df572",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "6915de89cecfcf4c7e9ad696",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3800237,
+          "known_for_department": "Acting",
+          "name": "煒烈",
+          "original_name": "煒烈",
+          "popularity": 1.0398,
+          "profile_path": "/46esYCOmgfjrVYCBbajDzgufSNv.jpg",
+          "character": "",
+          "credit_id": "6915d1633c6c3c652c4c98bf",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 551635,
+          "known_for_department": "Acting",
+          "name": "李漫芬",
+          "original_name": "李漫芬",
+          "popularity": 0.3829,
+          "profile_path": "/qFdzvECM8ePyTE3FbGYMJJBktFB.jpg",
+          "character": "Fanny",
+          "credit_id": "6915d18664a32b21624c93ef",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "6915d191560020a6de40e20d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "Madam Ma",
+          "credit_id": "6915d19a4ef72b612e31c674",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "6915d1a27a7eb793f69ad947",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "",
+          "credit_id": "6915d1a93a7b019fa89ad7f9",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629645,
+          "known_for_department": "Acting",
+          "name": "江富強",
+          "original_name": "江富強",
+          "popularity": 0.6191,
+          "profile_path": "/35LfcIapsg4Pl1lWk4BR1WGg4ti.jpg",
+          "character": "",
+          "credit_id": "6915d20eb83adf228eac24af",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614089,
+          "known_for_department": "Acting",
+          "name": "衛志豪",
+          "original_name": "衛志豪",
+          "popularity": 0.5863,
+          "profile_path": "/jgigDEmGAJFjxDuN4Z6aIDyMb49.jpg",
+          "character": "",
+          "credit_id": "6915d213dfa21e6e1340e20c",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3849694,
+          "known_for_department": "Acting",
+          "name": "趙樂賢",
+          "original_name": "趙樂賢",
+          "popularity": 0.3683,
+          "profile_path": "/sbuVVTnQcvq5hRLgFGCmxNJFLPL.jpg",
+          "character": "",
+          "credit_id": "6915d21a2c2055c6bf31c75d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "6915d22263fc15e27b9c512a",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4026850,
+          "known_for_department": "Acting",
+          "name": "崔建邦",
+          "original_name": "崔建邦",
+          "popularity": 0.2069,
+          "profile_path": "/7ghqNbFer3Z5MXFYQcnriDPq2GP.jpg",
+          "character": "",
+          "credit_id": "6915d22dc48e7e4aa7ac2376",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "",
+          "credit_id": "6915d248c5c5faff3aa0dd58",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3007599,
+          "known_for_department": "Acting",
+          "name": "謝可逸",
+          "original_name": "謝可逸",
+          "popularity": 0.4902,
+          "profile_path": "/i2ijfdvqae2TRPCXiKNDGD46LKd.jpg",
+          "character": "",
+          "credit_id": "6915d25378d69718849c510c",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1825704,
+          "known_for_department": "Acting",
+          "name": "何偉業",
+          "original_name": "何偉業",
+          "popularity": 0.5952,
+          "profile_path": "/yLunnQ4Cjh4OXILUNfzmg0mvP6B.jpg",
+          "character": "",
+          "credit_id": "6915d4bda04bfc56e49ad3bd",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5812589,
+          "known_for_department": "Acting",
+          "name": "張本立",
+          "original_name": "張本立",
+          "popularity": 0.1856,
+          "profile_path": "/28PmWrErvgtY9BXROM2a6jgCHGS.jpg",
+          "character": "",
+          "credit_id": "6915d4c3312ecd29889ad5ce",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3953814,
+          "known_for_department": "Acting",
+          "name": "姚亦澧",
+          "original_name": "姚亦澧",
+          "popularity": 0.3497,
+          "profile_path": "/gcI5wg8Or7WlTRMQsgUU2ozfgeL.jpg",
+          "character": "",
+          "credit_id": "6915d5e9ce9c1f48f79ad4a9",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "",
+          "credit_id": "6915d5f2567ac822129c50e9",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4379768,
+          "known_for_department": "Acting",
+          "name": "楊家寶",
+          "original_name": "楊家寶",
+          "popularity": 0.328,
+          "profile_path": "/9SKwdLRJjf8yk1Ng5X4duRFlZ91.jpg",
+          "character": "",
+          "credit_id": "6915d603e4f3f505af40e335",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "6915d63957e51d6fe73a4113",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3955465,
+          "known_for_department": "Acting",
+          "name": "崔錦棠",
+          "original_name": "崔錦棠",
+          "popularity": 0.383,
+          "profile_path": "/opRhIoihbNjiVYaf3TRAWMdTF7T.jpg",
+          "character": "",
+          "credit_id": "6915d64e526f9980699c4ea9",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377754,
+          "known_for_department": "Acting",
+          "name": "鄧英敏",
+          "original_name": "鄧英敏",
+          "popularity": 0.6721,
+          "profile_path": "/gqVkI0UfyNvIw4qyfZqrilxYsN6.jpg",
+          "character": "",
+          "credit_id": "6915d65363fc15e27b9c515d",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "6915d68fa04bfc56e49ad3c0",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1555922,
+          "known_for_department": "Acting",
+          "name": "區軒偉",
+          "original_name": "區軒偉",
+          "popularity": 0.9618,
+          "profile_path": "/i0ix1VVsZW5ODSl1GyGadwGFb30.jpg",
+          "character": "",
+          "credit_id": "6915de9e9de4988bb440e29a",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Fong Lok Yi [Zing Kwan's ex-girlfriend]",
+          "credit_id": "6ad5bedee1235242700da07a",
+          "order": 33
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 400878,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "伙计办大事",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Shadow of Justice",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "伙記辦大事",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "정의의 그림자",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 4,
+  "title": "你的保安 李寶安",
+  "english_title": "Keep Calm and Call Po On",
+  "normalized_key": "你的保安李寶安",
+  "md5": "9f1369af5149eccd99c506161868cdd8",
+  "matched": true,
+  "query": "你的保安 李寶安",
+  "query_source": "title",
+  "tmdb_id": 338600,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jbuzdLPE0ik7HMq6C0clxaF1Dto.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 338600,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "你的保安 李寶安",
+        "overview": "高級屋苑「臨海峯」保安隊人手嚴重不足，更面臨隨時被撤換的危機。隊長李寶安與副隊長邱得根別無選擇，唯有招聘新血。然而，視保安為至高專業的李寶安，卻招攬了一群「極品」新人：為了追女仔才硬著頭皮留下的「肥仔」麥峰；因失戀而迷信至極、凡事幫倒忙的畢好彩；還有背負著秘密任務的隱形富二代羅宋湯。",
+        "popularity": 3.3087,
+        "poster_path": "/vyTq40Yadws6gOYRFH9Rzb6qdEK.jpg",
+        "first_air_date": "2026-10-26",
+        "softcore": false,
+        "name": "你的保安 李寶安",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jbuzdLPE0ik7HMq6C0clxaF1Dto.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-26",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://hoy.tv/title/28283",
+    "id": 338600,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-12-08",
+    "last_episode_to_air": {
+      "id": 8215837,
+      "name": "我的同學羅宋湯（上）",
+      "overview": "臨海峯太子爺的羅宋湯低調當保安卻因提著外賣被舊同學 Richard 誤會落魄送外賣及遭嘲諷。保安部眾人得知後決定替他出頭，竟異想天開要將他包裝成「臨海峯太子爺」反擊。究竟這場荒誕的「太子爺」大龍鳳會如何展開，羅宋湯又能否守住秘密呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-09",
+      "episode_number": 27,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 338600,
+      "still_path": null
+    },
+    "name": "你的保安 李寶安",
+    "next_episode_to_air": {
+      "id": 8215838,
+      "name": "我的同學羅宋湯（下）",
+      "overview": "為助羅宋湯在舊同學Richard面前爭回一口氣，李寶安、邱副與畢好彩替他特訓「太子爺」形象，卻搞出連串荒誕笑話，更令他被誤會是「食軟飯」的小白臉。正當眾人以為鬧劇收場，唐金寶竟拋出提拔他回集團的橄欖枝。面對豪門高位與保安隊拍檔，羅宋湯究竟會華麗轉身，還是堅守臨海峯呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-10",
+      "episode_number": 28,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 338600,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 6833,
+        "logo_path": "/vyDJfHtdy4k8cOedt0caVcyMJNu.png",
+        "name": "HOY TV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 28,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "你的保安 李寶安",
+    "overview": "高級屋苑「臨海峯」保安隊人手嚴重不足，更面臨隨時被撤換的危機。隊長李寶安與副隊長邱得根別無選擇，唯有招聘新血。然而，視保安為至高專業的李寶安，卻招攬了一群「極品」新人：為了追女仔才硬著頭皮留下的「肥仔」麥峰；因失戀而迷信至極、凡事幫倒忙的畢好彩；還有背負著秘密任務的隱形富二代羅宋湯。",
+    "popularity": 3.3087,
+    "poster_path": "/vyTq40Yadws6gOYRFH9Rzb6qdEK.jpg",
+    "production_companies": [
+      {
+        "id": 198569,
+        "logo_path": "/vyDJfHtdy4k8cOedt0caVcyMJNu.png",
+        "name": "HOY TV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-10-26",
+        "episode_count": 28,
+        "id": 550597,
+        "name": "第 1 季",
+        "overview": "高級屋苑「臨海峯」保安隊人手嚴重不足，更面臨隨時被撤換的危機。隊長李寶安與副隊長邱得根別無選擇，唯有招聘新血。然而，視保安為至高專業的李寶安，卻招攬了一群「極品」新人：為了追女仔才硬著頭皮留下的「肥仔」麥峰；因失戀而迷信至極、凡事幫倒忙的畢好彩；還有背負著秘密任務的隱形富二代羅宋湯。",
+        "poster_path": "/7juTWVduPaeyMAYCsfRTXUyLiL1.jpg",
+        "season_number": 1,
+        "vote_average": 3.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173215,
+          "known_for_department": "Acting",
+          "name": "李尚正",
+          "original_name": "李尚正",
+          "popularity": 1.1445,
+          "profile_path": "/uCU0BUcaku2hNV3osUTX4R7bp1N.jpg",
+          "character": "Lee Po-on",
+          "credit_id": "6ad2afc466753ca5dccb4ec6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2816988,
+          "known_for_department": "Acting",
+          "name": "曾睿智",
+          "original_name": "曾睿智",
+          "popularity": 0.4266,
+          "profile_path": "/3HImZKMRFXxvjYrOcS2nbP2uUu7.jpg",
+          "character": "Yau Dak-gan",
+          "credit_id": "6adf089ea0ad02b9dce1e4f3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3827838,
+          "known_for_department": "Acting",
+          "name": "盧頌恩",
+          "original_name": "盧頌恩",
+          "popularity": 0.2932,
+          "profile_path": "/u9hA2RbvQiDYqO1OSeD5Hdl9VR.jpg",
+          "character": "Bat Hou-coi",
+          "credit_id": "6adf0889a0ad02b9dce1e4e6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6661957,
+          "known_for_department": "Acting",
+          "name": "王耀宏",
+          "original_name": "王耀宏",
+          "popularity": 0.155,
+          "profile_path": "/6i4trDrCs5xDqJyu60JMOwdpy3P.jpg",
+          "character": "唐樂琛（羅宋湯）",
+          "credit_id": "6af8af13098627b06d6dfce0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3202180,
+          "known_for_department": "Acting",
+          "name": "麥沛東",
+          "original_name": "麥沛東",
+          "popularity": 0.5143,
+          "profile_path": "/mhdaIJ9tgLmcW8jT6UHWBMINTDh.jpg",
+          "character": "Mak Fung",
+          "credit_id": "6adf089406bf5cf1e34d7214",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5744713,
+          "known_for_department": "Acting",
+          "name": "倪安慈",
+          "original_name": "Kathy Ngai On Chi",
+          "popularity": 0.2431,
+          "profile_path": "/4mmruUSq0Y9fjdembBCTKs4RKph.jpg",
+          "character": "池早香",
+          "credit_id": "6b10a97860c3e46863408b4f",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3639307,
+          "known_for_department": "Directing",
+          "name": "何爵天",
+          "original_name": "何爵天",
+          "popularity": 0.9314,
+          "profile_path": "/2AkX0grQZihXnEt7O8rqM6q8WoG.jpg",
+          "credit_id": "6adf0839a6862cdf644d71cb",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3721603,
+          "known_for_department": "Writing",
+          "name": "葉偉平",
+          "original_name": "葉偉平",
+          "popularity": 0.1638,
+          "profile_path": null,
+          "credit_id": "6adf085e9d05994a41c18236",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1194706,
+          "known_for_department": "Directing",
+          "name": "翁子光",
+          "original_name": "翁子光",
+          "popularity": 0.7744,
+          "profile_path": "/8CbV1Mh1p9g3momptVdng3PjRhP.jpg",
+          "credit_id": "6af3284a4424db66d51398a0",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt43723177",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 484612,
+      "tvrage_id": null,
+      "wikidata_id": "Q140766168",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "你的保安李寶安",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "你的保安 李寶安",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Keep Calm and Call Po On",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

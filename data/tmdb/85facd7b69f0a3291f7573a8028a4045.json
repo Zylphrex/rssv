@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 1197,
+  "title": "一路camp 一路遊",
+  "english_title": "Camping as you go",
+  "normalized_key": "一路camp一路遊",
+  "md5": "85facd7b69f0a3291f7573a8028a4045",
+  "matched": true,
+  "query": "一路camp 一路遊",
+  "query_source": "title",
+  "tmdb_id": 325123,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2iXPftttThA07l8LZXkRpQ1n1Z5.jpg",
+        "genre_ids": [],
+        "id": 325123,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "一路 camp 一路遊",
+        "overview": "《一路 Camp 一路遊》以露營車旅行為主題，主持人駕車走訪日本露營聖地之一「長野縣」，由北至南探索特色營地、壯麗絕景與在地風土人情。節目以公路旅行結合露營體驗，帶觀眾換個角度出發，玩盡更自由、更貼近自然的另一面日本。",
+        "popularity": 0.1455,
+        "poster_path": null,
+        "first_air_date": "2026-05-31",
+        "softcore": false,
+        "name": "一路 camp 一路遊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2iXPftttThA07l8LZXkRpQ1n1Z5.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-31",
+    "genres": [],
+    "homepage": "",
+    "id": 325123,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-09-06",
+    "last_episode_to_air": {
+      "id": 7810901,
+      "name": "再見長野！露營終章",
+      "overview": "最後一次全團大扎營，歡笑與不捨交織。團隊體驗山一工藝傳統木工，並在古民家享用季節料理後返回東京。最後一日大夥兒瘋狂採購露營手信，兩位主持感性分享這趟長野露營之旅的笑與淚，圓滿落幕。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-06",
+      "episode_number": 13,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 325123,
+      "still_path": "/8ZxJ66M0Tao1RPhipMNQJEf1AaX.jpg"
+    },
+    "name": "一路 camp 一路遊",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "一路 camp 一路遊",
+    "overview": "《一路 Camp 一路遊》以露營車旅行為主題，主持人駕車走訪日本露營聖地之一「長野縣」，由北至南探索特色營地、壯麗絕景與在地風土人情。節目以公路旅行結合露營體驗，帶觀眾換個角度出發，玩盡更自由、更貼近自然的另一面日本。",
+    "popularity": 0.1455,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-05-31",
+        "episode_count": 13,
+        "id": 521707,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

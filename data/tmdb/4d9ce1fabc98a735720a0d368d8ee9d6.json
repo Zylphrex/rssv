@@ -1,0 +1,202 @@
+{
+  "canonical_series_id": 1297,
+  "title": "在家宴客60道菜",
+  "english_title": "60 Delicacies For Guests",
+  "normalized_key": "在家宴客60道菜",
+  "md5": "4d9ce1fabc98a735720a0d368d8ee9d6",
+  "matched": true,
+  "query": "在家宴客60道菜",
+  "query_source": "title",
+  "tmdb_id": 312209,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dnNluwUH5At7Mq00oRYw00liyft.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 312209,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "在家宴客60道菜",
+        "overview": "",
+        "popularity": 1.3029,
+        "poster_path": "/1fhLXc46Y0uVomlP8obvOJpokBq.jpg",
+        "first_air_date": "2026-01-19",
+        "softcore": false,
+        "name": "在家宴客60道菜",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dnNluwUH5At7Mq00oRYw00liyft.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2026-01-19",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/60delicaciesforguests_145284/%E5%9C%A8%E5%AE%B6%E5%AE%B4%E5%AE%A260%E9%81%93%E8%8F%9C/",
+    "id": 312209,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-02-06",
+    "last_episode_to_air": {
+      "id": 6922814,
+      "name": "第 15 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-02-06",
+      "episode_number": 15,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 312209,
+      "still_path": "/79bbLlU2VmvKDdBJKKt6vAhMEbV.jpg"
+    },
+    "name": "在家宴客60道菜",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "在家宴客60道菜",
+    "overview": "",
+    "popularity": 1.3029,
+    "poster_path": "/1fhLXc46Y0uVomlP8obvOJpokBq.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-01-19",
+        "episode_count": 15,
+        "id": 496868,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1fhLXc46Y0uVomlP8obvOJpokBq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "",
+          "credit_id": "69743f1a7f28fbec26105b2d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "69743f2cff94ab7aae087e82",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 126852,
+          "known_for_department": "Acting",
+          "name": "瑪利亞",
+          "original_name": "瑪利亞",
+          "popularity": 1.1471,
+          "profile_path": "/4rg3srvLPOImX1rEKr38e0G3u76.jpg",
+          "character": "",
+          "credit_id": "69743f4efcfaaf82cb087e35",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "60 Delicacies For Guests",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

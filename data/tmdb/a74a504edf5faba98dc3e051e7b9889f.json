@@ -1,0 +1,328 @@
+{
+  "canonical_series_id": 363,
+  "title": "雷霆第一關",
+  "english_title": "A Matter of Customs",
+  "normalized_key": "雷霆第一關",
+  "md5": "a74a504edf5faba98dc3e051e7b9889f",
+  "matched": true,
+  "query": "雷霆第一關",
+  "query_source": "title",
+  "tmdb_id": 6402,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4A4API8GD1r8BRboPTcvs31J4gl.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 6402,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "雷霆第一關",
+        "overview": "本劇集講述香港海關特遣隊隊員在事業上和生活中的點滴故事。在事業上獨立果敢的海關特遣隊監督呂馥明（汪明荃飾）已投身海關二十多載，年過五十歲的她仍對愛執著，相信至死不渝的愛情存在。出版集團主席塗令山（李修賢飾）感情專一內斂，向不信情。海關督察林志剛（王喜飾）自小受父親嚴厲鞭策，性格急進。立志投身海關的特遣隊新成員馮滿芬（宣萱飾），做事勇往直前，對人生充滿理想。在事業上，這些特遣隊精英們屢立奇功，而在情感道路上，他們的生活也遭遇了愛的驚濤駭浪。\n\n32 集香港警務紀實電視劇《雷霆第一關》，由香港 TVB 知名藝人宣萱、王喜、汪明荃等聯袂出演。",
+        "popularity": 7.0738,
+        "poster_path": "/8AvSx8Rfi1KQlpC7Icto6drxpDp.jpg",
+        "first_air_date": "2000-09-04",
+        "softcore": false,
+        "name": "雷霆第一關",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/4A4API8GD1r8BRboPTcvs31J4gl.jpg",
+    "created_by": [
+      {
+        "id": 2066161,
+        "credit_id": "5de53e71cf4b8b001324acf3",
+        "name": "張乾文",
+        "original_name": "張乾文",
+        "gender": 2,
+        "profile_path": "/yIsOxzyxJpI74aqly88LjcbIsy8.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2000-09-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/matterofcustomsa_113646/MATTER-OF-CUSTOMS%2C-A/",
+    "id": 6402,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2000-10-17",
+    "last_episode_to_air": {
+      "id": 3809520,
+      "name": "Jacky 捉走滿芬要脅志剛",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2000-10-17",
+      "episode_number": 32,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 6402,
+      "still_path": null
+    },
+    "name": "雷霆第一關",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 32,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "雷霆第一關",
+    "overview": "本劇集講述香港海關特遣隊隊員在事業上和生活中的點滴故事。在事業上獨立果敢的海關特遣隊監督呂馥明（汪明荃飾）已投身海關二十多載，年過五十歲的她仍對愛執著，相信至死不渝的愛情存在。出版集團主席塗令山（李修賢飾）感情專一內斂，向不信情。海關督察林志剛（王喜飾）自小受父親嚴厲鞭策，性格急進。立志投身海關的特遣隊新成員馮滿芬（宣萱飾），做事勇往直前，對人生充滿理想。在事業上，這些特遣隊精英們屢立奇功，而在情感道路上，他們的生活也遭遇了愛的驚濤駭浪。\n\n32 集香港警務紀實電視劇《雷霆第一關》，由香港 TVB 知名藝人宣萱、王喜、汪明荃等聯袂出演。",
+    "popularity": 7.0738,
+    "poster_path": "/8AvSx8Rfi1KQlpC7Icto6drxpDp.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2000-09-04",
+        "episode_count": 32,
+        "id": 16549,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1aaUBlz5CEuBVaIokhpRa2fACvy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "Ming Lui Fuk-ming",
+          "credit_id": "52578633760ee36aaa63654f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Moon Fung Moon-fan",
+          "credit_id": "52578633760ee36aaa63655f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178563,
+          "known_for_department": "Acting",
+          "name": "王喜",
+          "original_name": "王喜",
+          "popularity": 1.3039,
+          "profile_path": "/hycF3GCcNTnPVRabdLEjyGFm9BJ.jpg",
+          "character": "Lam Chi-kong",
+          "credit_id": "5de53f3611386c0011513df2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26784,
+          "known_for_department": "Acting",
+          "name": "李修賢",
+          "original_name": "李修賢",
+          "popularity": 2.2842,
+          "profile_path": "/fyRGlzi1fF20d37ryTQx8aK6k49.jpg",
+          "character": "Tao Ling-shan",
+          "credit_id": "5de53f283faba000191026e5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Lam Chi-kit",
+          "credit_id": "5de53f4fa7e36300146e0fd3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "Pao Kei-kwan",
+          "credit_id": "5de53f5da7e36300196da47e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 974871,
+          "known_for_department": "Acting",
+          "name": "梁琤",
+          "original_name": "梁琤",
+          "popularity": 1.578,
+          "profile_path": "/nTTcZnIJ4agufCQ58MZhrPVF5cN.jpg",
+          "character": "Pao Kei-heung",
+          "credit_id": "5de53f69cf4b8b001824aebb",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "Lee Chu-shek",
+          "credit_id": "5de53f78a7e36300196da4a2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Lam Yat-bun",
+          "credit_id": "5de53f9e11386c0011513edc",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "Luk Kam-ho",
+          "credit_id": "5de53fae0cd44600123b9575",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "Elsa Wan Pui-ling",
+          "credit_id": "52578633760ee36aaa63656f",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2066161,
+          "known_for_department": "Creator",
+          "name": "張乾文",
+          "original_name": "張乾文",
+          "popularity": 0.8783,
+          "profile_path": "/yIsOxzyxJpI74aqly88LjcbIsy8.jpg",
+          "credit_id": "5de53e810cd44600143b50e1",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0df71m",
+      "freebase_id": "/en/a_matter_of_customs",
+      "tvdb_id": 258977,
+      "tvrage_id": null,
+      "wikidata_id": "Q4658155",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

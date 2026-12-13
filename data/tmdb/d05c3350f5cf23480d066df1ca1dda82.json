@@ -1,0 +1,150 @@
+{
+  "canonical_series_id": 1133,
+  "title": "J Music",
+  "english_title": "",
+  "normalized_key": "jmusic",
+  "md5": "d05c3350f5cf23480d066df1ca1dda82",
+  "matched": true,
+  "query": "J Music",
+  "query_source": "title",
+  "tmdb_id": 272272,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ASeUqFuruKQrhzqWUrUQxCXVLN.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 272272,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "J Music",
+        "overview": "",
+        "popularity": 15.6874,
+        "poster_path": "/4iEVvoYJ7xkpvaBcjatiOwwj2n7.jpg",
+        "first_air_date": "2023-06-04",
+        "softcore": false,
+        "name": "J Music",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1ASeUqFuruKQrhzqWUrUQxCXVLN.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-06-04",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 272272,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-09-13",
+    "last_episode_to_air": {
+      "id": 7832897,
+      "name": "第 32 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-13",
+      "episode_number": 32,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 272272,
+      "still_path": "/9TCGUB3Nh5qCJTtXjvH67ZKhxhO.jpg"
+    },
+    "name": "J Music",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 7047,
+        "logo_path": "/5Sd331jFGxtjgaozbJwCnDMeG6C.png",
+        "name": "myTV SUPER",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 122,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "J Music",
+    "overview": "",
+    "popularity": 15.6874,
+    "poster_path": "/4iEVvoYJ7xkpvaBcjatiOwwj2n7.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2023-06-04",
+        "episode_count": 90,
+        "id": 419933,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4iEVvoYJ7xkpvaBcjatiOwwj2n7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-01-24",
+        "episode_count": 32,
+        "id": 545021,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/9njq9U9JJFxMHUyBQhseitL6m5r.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

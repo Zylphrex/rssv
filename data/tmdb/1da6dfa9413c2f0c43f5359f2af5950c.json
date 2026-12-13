@@ -1,0 +1,899 @@
+{
+  "canonical_series_id": 546,
+  "title": "白色強人",
+  "english_title": "Big White Duel",
+  "normalized_key": "白色強人",
+  "md5": "1da6dfa9413c2f0c43f5359f2af5950c",
+  "matched": true,
+  "query": "白色強人",
+  "query_source": "title",
+  "tmdb_id": 90207,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zRDjJiKu3mAEu4509nlP83XCpnK.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 90207,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "白色強人",
+        "overview": "公營醫院龍頭「明成北」成為醫療改革的試點，副院長兼腦神經外科主管醫生楊逸滔計劃將明成北打造成集資百億的醫療王國，覬覦成為最高話事人！心胸肺外科主管醫生唐明本著捍衞病人生命，將人命置於醫療制度之上的理念，與徒弟潘懷德並肩作戰，卻被院長呂仲學拉進抗衡醫改的冰與火之歌。逸滔、唐明與心胸肺科醫生程洛雯、急症室醫生蘇怡、腦神經外科醫生呂靄寧等，一群身穿白袍的強者，他們的對手不只是疾病，還有人性貪婪和利慾薰心…",
+        "popularity": 17.2295,
+        "poster_path": "/ssZLatbbSnSxAD2iJmWa0MVZa5m.jpg",
+        "first_air_date": "2019-06-10",
+        "softcore": false,
+        "name": "白色強人",
+        "vote_average": 8.3,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zRDjJiKu3mAEu4509nlP83XCpnK.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "5dda30080cd446001929468a",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2019-06-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bigwhiteduelhongkongversion_122105/Big-White-Duel/",
+    "id": 90207,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-08-02",
+    "last_episode_to_air": {
+      "id": 3799497,
+      "name": "靄寧要逸滔為她戴上婚戒",
+      "overview": "(大結局) 唐明、葉晴、靄寧商討開腦手術，靄寧負責主刀，她對清除腦內全部腫瘤的方案意志堅定。靄寧、逸滔閒話家常般討論手術，靄寧突然拿出結婚戒指，要逸滔為她戴上。唐明回到家中，看到蘇怡留下一張張便條貼，唐明既窩心又傷感。靄寧開始手術，葉晴陪同在側給豫支持，卻又擔心極大的手術風險……唐明和葉晴出席立法會，等待一眾議員為草案的財政預算表決。半年後，葉晴以草案召集人身分接受張庭訪問，訴説對醫改的理念……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-08-02",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 2,
+      "show_id": 90207,
+      "still_path": "/gL3koWnVlVgAwpK8zxrIuPZsbTs.jpg"
+    },
+    "name": "白色強人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 55,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "白色強人",
+    "overview": "公營醫院龍頭「明成北」成為醫療改革的試點，副院長兼腦神經外科主管醫生楊逸滔計劃將明成北打造成集資百億的醫療王國，覬覦成為最高話事人！心胸肺外科主管醫生唐明本著捍衞病人生命，將人命置於醫療制度之上的理念，與徒弟潘懷德並肩作戰，卻被院長呂仲學拉進抗衡醫改的冰與火之歌。逸滔、唐明與心胸肺科醫生程洛雯、急症室醫生蘇怡、腦神經外科醫生呂靄寧等，一群身穿白袍的強者，他們的對手不只是疾病，還有人性貪婪和利慾薰心…",
+    "popularity": 17.2295,
+    "poster_path": "/ssZLatbbSnSxAD2iJmWa0MVZa5m.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-06-10",
+        "episode_count": 25,
+        "id": 125688,
+        "name": "白色強人",
+        "overview": "故事描述香港醫療改革事在必行，破格的改革方案是將公營醫院私有化，上市集資維持營運，公營醫院龍頭「明成北醫院」成為改革的試點。副院長兼腦神經外科主管醫生楊逸滔（郭晉安飾）部署五年，計劃將明成北打造成一間集資超過百億的醫療王國，更覬覦成為最高話事人！心胸肺外科主管醫生唐明（馬國明飾）與逸滔理念大相逕庭，前妻蘇怡（唐詩詠飾）被捲入他們漩渦裏，成為角力的磨心。三人本著捍衞病人生命，將人命置於醫療制度之上的理念，唐明與徒弟潘懷德（何廣沛飾）並肩作戰，卻被院長呂仲學（姜大衞飾）拉進抗衡醫改的冰與火之歌。逸滔、唐明與急診室醫生蘇怡、心胸肺科醫生程洛雯（李佳芯飾）、腦神經外科醫生呂靄寧（張曦雯飾）等，一群身穿白袍的強者，他們的對手不只是疾病，還有人性貪婪和利慾燻心……",
+        "poster_path": "/fHHYVwEmGkSgB7raiAIrGWEx0WV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-06-22",
+        "episode_count": 30,
+        "id": 298360,
+        "name": "白色強人II",
+        "overview": "明成北醫院，在院長楊逸滔、副院長唐明的領導下，急症室、心胸肺科、神經外科三個核心部門，每天都譜寫著拯救生命的醫患故事。逸滔希望推動全面開放藥物名冊，再也不會因為有人買不起藥而等死，卻受到腫瘤科專家葉晴的質疑。葉晴空降到明成北出任院長，跟逸滔分庭抗禮，怎料葉晴卻被唐明的人格魅力和精湛醫術所折服，但唐明只在乎未婚妻，急症室醫生蘇怡。與此同時，具備急症室和普通外科雙專業資格的李文信醫生，從無國界醫生退役，加入明成北急症室，他擅長處理種種奇難雜症，深得逸滔的器重，但他是逸滔女友呂靄寧醫生的前任。",
+        "poster_path": "/2B5C8mYETfBDh6mJfjmX7Wo7sV0.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.3,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "Yeung Yat-to / YT",
+          "credit_id": "5d0007600e0a26785cce0553",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Tong Ming",
+          "credit_id": "5d0006560e0a26040ece2ed3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "Ip Ching",
+          "credit_id": "62dd8f2b1a3248004e0c7f87",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Lui Oi-ling / Yan",
+          "credit_id": "5d21b634f495ee001236930d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "So Yee / Zoe",
+          "credit_id": "5d0007410e0a26040ece307a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "Yu Cham-sum / Samuel",
+          "credit_id": "5d0007500e0a263f96cc39fa",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Lee Man-shun",
+          "credit_id": "62dd8f4b5e1200004ff6d1c1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "Ho Bing-kwong / Hugo",
+          "credit_id": "6964caea34a41e7fe128488b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3787033,
+          "known_for_department": "Acting",
+          "name": "劉温馨",
+          "original_name": "劉温馨",
+          "popularity": 0.4153,
+          "profile_path": "/lk6etjLc9lKTiphgwq1akvtEunt.jpg",
+          "character": "Cheung Ting",
+          "credit_id": "69891c86ec6d453a583aa2c9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "Fan Wai-san",
+          "credit_id": "62fe6a3425cd85007b3055fb",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2093750,
+          "known_for_department": "Acting",
+          "name": "徐肇平",
+          "original_name": "Shaopin Tsui",
+          "popularity": 0.1513,
+          "profile_path": "/n2Kw0Kaq1vuZWcGxpGqaDtSVj9I.jpg",
+          "character": "Yuen Chan-fai",
+          "credit_id": "6a11ab8d158d78852208254e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3580172,
+          "known_for_department": "Acting",
+          "name": "林溥來",
+          "original_name": "林溥來",
+          "popularity": 0.4197,
+          "profile_path": "/sgU9YL2vk43TIsYPjm9U6tuECoR.jpg",
+          "character": "Ling Wai-hong / Ben",
+          "credit_id": "6a11a951a4d59b14e3fcd6fd",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6116006,
+          "known_for_department": "Acting",
+          "name": "王菲",
+          "original_name": "王菲",
+          "popularity": 0.3492,
+          "profile_path": "/eH8CUYelf38aQ7ylLtOnx3YTCiy.jpg",
+          "character": "Tsui Hiu-wan / Wendy",
+          "credit_id": "69cfee421f2eb029f7b2e5e7",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1380235,
+          "known_for_department": "Acting",
+          "name": "潘芳芳",
+          "original_name": "潘芳芳",
+          "popularity": 0.7877,
+          "profile_path": "/433fu3KCKLLnaiOhwGw91ZN9KQ1.jpg",
+          "character": "Wong Cheng",
+          "credit_id": "69b51bce0c7311400f672fd2",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025336,
+          "known_for_department": "Acting",
+          "name": "胡美貽",
+          "original_name": "胡美貽",
+          "popularity": 0.4887,
+          "profile_path": "/gDn8hnx7eiyVIxAasY2idmWcOfI.jpg",
+          "character": "Lau Kei Kei",
+          "credit_id": "69cff5eac2d8b57783a64588",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3953814,
+          "known_for_department": "Acting",
+          "name": "姚亦澧",
+          "original_name": "姚亦澧",
+          "popularity": 0.3497,
+          "profile_path": "/gcI5wg8Or7WlTRMQsgUU2ozfgeL.jpg",
+          "character": "Cheng Ka-wang / Calvin",
+          "credit_id": "69b51a249cca259fa05a6516",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4901082,
+          "known_for_department": "Acting",
+          "name": "趙璧渝",
+          "original_name": "趙璧渝",
+          "popularity": 0.506,
+          "profile_path": "/1kg2VRFnLKCHfiEy7q1zfCXEY3O.jpg",
+          "character": "Cheung Sin-hang / Jackie",
+          "credit_id": "69b51b138c0bdcf6336730ce",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130502,
+          "known_for_department": "Acting",
+          "name": "周麗欣",
+          "original_name": "周麗欣",
+          "popularity": 0.7023,
+          "profile_path": "/kaClvkbeG36mhK39B49sKz0B1U0.jpg",
+          "character": "Ma Wing-chi / Paula",
+          "credit_id": "69b51b31991a7daada95eae8",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "Au Chi-yau / Kate",
+          "credit_id": "69b51c004b296936fb70fd99",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4959531,
+          "known_for_department": "Acting",
+          "name": "容天佑",
+          "original_name": "容天佑",
+          "popularity": 0.5563,
+          "profile_path": "/7a1nlDpswrMIfv2sXs2vMQ10h8u.jpg",
+          "character": "Szeto Kit / Vincent",
+          "credit_id": "69b51b4e431b5ad4c65c92a2",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4639287,
+          "known_for_department": "Acting",
+          "name": "秦啟維",
+          "original_name": "秦啟維",
+          "popularity": 0.4735,
+          "profile_path": "/u5J8zBilbIUqynUTb9AYAnJ3G6m.jpg",
+          "character": "Li Kwan-hung / Roger",
+          "credit_id": "69b51b893f269eae45ce5acb",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3228587,
+          "known_for_department": "Acting",
+          "name": "胡㻗",
+          "original_name": "Fei Wu",
+          "popularity": 0.1272,
+          "profile_path": "/9WwsdocGDwssIyxyh1O8ldwMxSH.jpg",
+          "character": "Tse Ka-chun / Roy",
+          "credit_id": "69b51c1d44b4ac5f305a64e9",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5025772,
+          "known_for_department": "Acting",
+          "name": "林俊其",
+          "original_name": "林俊其",
+          "popularity": 0.1864,
+          "profile_path": "/9wD13TVqqHaAN8O4E2AEkLwuQ6N.jpg",
+          "character": "Lam Siu-leung / Don",
+          "credit_id": "6a11a6d52d632a34510824f9",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5102810,
+          "known_for_department": "Acting",
+          "name": "朱樂洺",
+          "original_name": "朱樂洺",
+          "popularity": 0.1668,
+          "profile_path": "/2iS4gSlGsvzydbRY6PnQSQXocD7.jpg",
+          "character": "Andy",
+          "credit_id": "6a11a968ac5142880be3ba3a",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3957277,
+          "known_for_department": "Acting",
+          "name": "丁樂鍶",
+          "original_name": "Janice Ting",
+          "popularity": 0.3247,
+          "profile_path": "/tp2DGbx1NMP73Mniw575VGGrTln.jpg",
+          "character": "",
+          "credit_id": "69b559b9c381c96b905c940d",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5414707,
+          "known_for_department": "Acting",
+          "name": "鄧美欣",
+          "original_name": "鄧美欣",
+          "popularity": 0.4011,
+          "profile_path": "/wo1GrOcnkcywF3t0hs3NI2b3Cyo.jpg",
+          "character": "Lam Ka-mei / Kami",
+          "credit_id": "6a11ace55d9887f526aec21f",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6234382,
+          "known_for_department": "Acting",
+          "name": "李顯曜",
+          "original_name": "李顯曜",
+          "popularity": 0.1067,
+          "profile_path": "/jv9F3jBYdxvBHyZZSiDuvTkpOe0.jpg",
+          "character": "Chan Tak-hin",
+          "credit_id": "6a11ad508ab977bc0e4b4b0d",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1738055,
+          "known_for_department": "Acting",
+          "name": "謝芷倫",
+          "original_name": "謝芷倫",
+          "popularity": 0.33,
+          "profile_path": "/99NQd7l0H4O4E7WJ8DTFTwI5rHC.jpg",
+          "character": "Ip Ching's Secretary",
+          "credit_id": "6a11b052ac5142880be3baad",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4960345,
+          "known_for_department": "Acting",
+          "name": "廖家爵",
+          "original_name": "廖家爵",
+          "popularity": 0.28,
+          "profile_path": "/98GpwS5ebDDlAspbRfi5LO0F91r.jpg",
+          "character": "Paramedic",
+          "credit_id": "6a13071cf1ef57ca9ed49a5b",
+          "order": 42
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6127006,
+          "known_for_department": "Acting",
+          "name": "馮顯藝",
+          "original_name": "馮顯藝",
+          "popularity": 0.1656,
+          "profile_path": "/zYlNhpBuF6tJH4YR8hkLqoq2PtE.jpg",
+          "character": "Paramedic",
+          "credit_id": "6a130734a4bbfe6427eacfd0",
+          "order": 44
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4948530,
+          "known_for_department": "Acting",
+          "name": "余應彤",
+          "original_name": "余應彤",
+          "popularity": 0.1196,
+          "profile_path": "/4WKnWG8ZAaxinPABtS88aUTp4QN.jpg",
+          "character": "Paramedic",
+          "credit_id": "6a130740893f3cfa8aa9cd79",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5243357,
+          "known_for_department": "Acting",
+          "name": "吳展驊",
+          "original_name": "吳展驊",
+          "popularity": 0.0984,
+          "profile_path": "/46d5ncsODHEvxj5228t0wrr5Xbl.jpg",
+          "character": "Anesthesiologist",
+          "credit_id": "6a130782fc6c26427dce4ec4",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5866311,
+          "known_for_department": "Acting",
+          "name": "關浩揚",
+          "original_name": "關浩揚",
+          "popularity": 0.2076,
+          "profile_path": "/v4c72djPsudWKdnKgyt1i8qxDd3.jpg",
+          "character": "Anesthesiologist",
+          "credit_id": "6a13079202cf56e033d49b3a",
+          "order": 47
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4034945,
+          "known_for_department": "Acting",
+          "name": "陳念君",
+          "original_name": "陳念君",
+          "popularity": 0.2893,
+          "profile_path": "/aSIH90HFRNWTyMml7eF14c0huq3.jpg",
+          "character": "Dr. Wong",
+          "credit_id": "6a13079d7c6fae21b75340f3",
+          "order": 49
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4631606,
+          "known_for_department": "Acting",
+          "name": "黃耀煌",
+          "original_name": "黃耀煌",
+          "popularity": 0.3883,
+          "profile_path": "/auQT2vBfDz74jxsbkHHYLMJsRLF.jpg",
+          "character": "Perfusionist",
+          "credit_id": "6a1307c902cf56e033d49b3f",
+          "order": 51
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4362578,
+          "known_for_department": "Acting",
+          "name": "劉天龍",
+          "original_name": "劉天龍",
+          "popularity": 0.2842,
+          "profile_path": "/hfR43fs0bEaERLUTFCAyfSkYH7d.jpg",
+          "character": "Paediatrician",
+          "credit_id": "6a1307eba4bbfe6427eacfeb",
+          "order": 53
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614089,
+          "known_for_department": "Acting",
+          "name": "衛志豪",
+          "original_name": "衛志豪",
+          "popularity": 0.5863,
+          "profile_path": "/jgigDEmGAJFjxDuN4Z6aIDyMb49.jpg",
+          "character": "Paediatrician",
+          "credit_id": "6a130805e599c9eef5534196",
+          "order": 55
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5243294,
+          "known_for_department": "Acting",
+          "name": "王致狄",
+          "original_name": "王致狄",
+          "popularity": 0.282,
+          "profile_path": "/eBqHIAU1CzMEXEWv0kOjfkDVi2.jpg",
+          "character": "Plastic Surgeon",
+          "credit_id": "6a1308386a2c38f668f7c113",
+          "order": 57
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6030701,
+          "known_for_department": "Acting",
+          "name": "潘梓峰",
+          "original_name": "潘梓峰",
+          "popularity": 0.1241,
+          "profile_path": "/csBbRV4qXzgwjnPmffJ0e31qCRX.jpg",
+          "character": "Plastic Surgeon",
+          "credit_id": "6a130842b5332fac4ea9cea1",
+          "order": 59
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671080,
+          "known_for_department": "Acting",
+          "name": "劉家聰",
+          "original_name": "劉家聰",
+          "popularity": 0.3518,
+          "profile_path": "/3xP1KysuyNFzmi6WtzfI35tri7D.jpg",
+          "character": "Doctor",
+          "credit_id": "6a13084bb5332fac4ea9cea4",
+          "order": 61
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1695505,
+          "known_for_department": "Acting",
+          "name": "何佩珉",
+          "original_name": "何佩珉",
+          "popularity": 0.5514,
+          "profile_path": "/mzhQm7vTVXdg5PnSScDk9RhSUGN.jpg",
+          "character": "Doctor",
+          "credit_id": "6a13085393653dc996e37d58",
+          "order": 63
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6236464,
+          "known_for_department": "Acting",
+          "name": "黃愷怡",
+          "original_name": "黃愷怡",
+          "popularity": 0.1077,
+          "profile_path": "/c6wfA1tGOmsXk7JpFfSuaYtqLbm.jpg",
+          "character": "ER Nurse",
+          "credit_id": "6a130897f1bca140056d7de5",
+          "order": 65
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6236479,
+          "known_for_department": "Acting",
+          "name": "倪嘉雯",
+          "original_name": "倪嘉雯",
+          "popularity": 0.2355,
+          "profile_path": "/G8BaaLsbD1CrCrJbg6M8yP6Cuz.jpg",
+          "character": "ER Nurse",
+          "credit_id": "6a130a3da41c4f99c6a9cde1",
+          "order": 67
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5737652,
+          "known_for_department": "Acting",
+          "name": "曾琬莎",
+          "original_name": "曾琬莎",
+          "popularity": 0.2214,
+          "profile_path": "/2hPCzLSjsxrOQVXUZluzFPcEPyS.jpg",
+          "character": "ER Nurse",
+          "credit_id": "6a130cc82f60cfbed8e37b89",
+          "order": 69
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4040692,
+          "known_for_department": "Acting",
+          "name": "沈愛琳",
+          "original_name": "沈愛琳",
+          "popularity": 0.2219,
+          "profile_path": "/xTihRTWtPvNVYNyRP1d2v9LCqqF.jpg",
+          "character": "ER Nurse",
+          "credit_id": "6a130cd59ad09a99e8f7c095",
+          "order": 71
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6236518,
+          "known_for_department": "Acting",
+          "name": "蔡菀庭",
+          "original_name": "蔡菀庭",
+          "popularity": 0.0583,
+          "profile_path": "/ipjyZQjtElMrzLm5l06k3LklDqt.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130d700682f0f67b266f42",
+          "order": 73
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6235766,
+          "known_for_department": "Acting",
+          "name": "林可悅",
+          "original_name": "林可悅",
+          "popularity": 0.0789,
+          "profile_path": "/mtrRJDpIAvRyTWNqVAvVLiCbRtD.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130dd9c075b1de95d49b0c",
+          "order": 75
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6236527,
+          "known_for_department": "Acting",
+          "name": "陳苑澄",
+          "original_name": "陳苑澄",
+          "popularity": 0.0416,
+          "profile_path": "/p0FDAx2dZnNklc1qK1d0bdCXljQ.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130eb62b8dfdc192f7c1ea",
+          "order": 77
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6235751,
+          "known_for_department": "Acting",
+          "name": "林慧君",
+          "original_name": "林慧君",
+          "popularity": 0.1213,
+          "profile_path": "/psROtxObAVRgUGoip1z8W0xYzfj.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130f4c9ccf9f7702533fc6",
+          "order": 79
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5154855,
+          "known_for_department": "Acting",
+          "name": "章景恆",
+          "original_name": "章景恆",
+          "popularity": 0.2434,
+          "profile_path": "/4WaRDBXs1RiBFaFwaSxgsFH2uQn.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130f5bb5332fac4ea9cf13",
+          "order": 81
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6071048,
+          "known_for_department": "Acting",
+          "name": "朱斐斐",
+          "original_name": "朱斐斐",
+          "popularity": 0.1003,
+          "profile_path": "/g8fV4sUaBpEuQEH5JjTAZ2bQ5Ni.jpg",
+          "character": "Nurse",
+          "credit_id": "6a130f639ccf9f7702533fcc",
+          "order": 83
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "5dda30130cd4460012292a88",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2852798,
+          "known_for_department": "Writing",
+          "name": "黃偉強",
+          "original_name": "黃偉強",
+          "popularity": 0.2673,
+          "profile_path": "/mrULrqVS6dYvcLJiBoX2jv9CoaP.jpg",
+          "credit_id": "6a129e007e6d92ec5d6efd19",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt21440910",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 364743,
+      "tvrage_id": null,
+      "wikidata_id": "Q48911051",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "白色强人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MO",
+          "title": "白色強人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "白色強人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Người Hùng Blouse Trắng",
+          "type": "Người Hùng Blouse Trắng"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

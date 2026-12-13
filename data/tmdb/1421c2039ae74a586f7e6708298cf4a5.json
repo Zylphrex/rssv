@@ -1,0 +1,324 @@
+{
+  "canonical_series_id": 521,
+  "title": "非誠勿擾",
+  "english_title": "If You Are The One",
+  "normalized_key": "非誠勿擾",
+  "md5": "1421c2039ae74a586f7e6708298cf4a5",
+  "matched": true,
+  "query": "If You Are The One",
+  "query_source": "english_title",
+  "tmdb_id": 103751,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/upeve1vOSjgS0ALgxMGsQ4hI0up.jpg",
+        "genre_ids": [],
+        "id": 103751,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "非诚勿扰",
+        "overview": "",
+        "popularity": 16.7638,
+        "poster_path": "/byyGU3dMbM1qAzNi9nV3oCrxin7.jpg",
+        "first_air_date": "2010-01-15",
+        "softcore": false,
+        "name": "非诚勿扰",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/upeve1vOSjgS0ALgxMGsQ4hI0up.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2010-01-15",
+    "genres": [],
+    "homepage": "https://tv.jstv.com/fcwr",
+    "id": 103751,
+    "in_production": true,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2025-06-07",
+    "last_episode_to_air": {
+      "id": 6296907,
+      "name": "第 23 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-06-07",
+      "episode_number": 23,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 16,
+      "show_id": 103751,
+      "still_path": null
+    },
+    "name": "非诚勿扰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1055,
+        "logo_path": "/7CFi6rsVElIVRgYKKO8zol0jxhB.png",
+        "name": "Jiangsu Television",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 1051,
+    "number_of_seasons": 16,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "非诚勿扰",
+    "overview": "",
+    "popularity": 16.7638,
+    "poster_path": "/byyGU3dMbM1qAzNi9nV3oCrxin7.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2010-01-15",
+        "episode_count": 101,
+        "id": 151422,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2011-01-01",
+        "episode_count": 106,
+        "id": 430242,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2012-01-01",
+        "episode_count": 104,
+        "id": 430243,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2013-01-05",
+        "episode_count": 104,
+        "id": 430244,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2014-01-04",
+        "episode_count": 104,
+        "id": 430245,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2015-01-03",
+        "episode_count": 53,
+        "id": 430246,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-01-02",
+        "episode_count": 50,
+        "id": 430247,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 7,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-01-07",
+        "episode_count": 52,
+        "id": 430248,
+        "name": "第 8 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 8,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-01-06",
+        "episode_count": 52,
+        "id": 430249,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 9,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-01-05",
+        "episode_count": 52,
+        "id": 430250,
+        "name": "第 10 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 10,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-01-04",
+        "episode_count": 50,
+        "id": 151423,
+        "name": "第 11 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 11,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-01-02",
+        "episode_count": 52,
+        "id": 430251,
+        "name": "第 12 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 12,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-01-01",
+        "episode_count": 49,
+        "id": 430252,
+        "name": "第 13 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 13,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2023-01-07",
+        "episode_count": 50,
+        "id": 430253,
+        "name": "第 14 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 14,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-01-06",
+        "episode_count": 49,
+        "id": 430254,
+        "name": "第 15 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 15,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2025-01-04",
+        "episode_count": 23,
+        "id": 438344,
+        "name": "第 16 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 16,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2466925,
+          "known_for_department": "Acting",
+          "name": "孟非",
+          "original_name": "孟非",
+          "popularity": 0.6339,
+          "profile_path": "/ooRD7N1PvM7SYLWbOTAorLAjuZI.jpg",
+          "character": "Host",
+          "credit_id": "5ec61761e635710022cd3d5e",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 274430,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Fei Cheng Wu Rao",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "非诚勿扰",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MY",
+          "title": "Perfect Match",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "PG"
+        }
+      ]
+    }
+  },
+  "fallback_query": "If You Are The One"
+}

@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 883,
+  "title": "靈異單元劇: 大凶捕",
+  "english_title": "Fierce Hunt",
+  "normalized_key": "靈異單元劇大凶捕",
+  "md5": "f4e9b4f547aa94b83d25156f39c4dab2",
+  "matched": true,
+  "query": "Fierce Hunt",
+  "query_source": "english_title",
+  "tmdb_id": 118967,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 118967,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "大凶捕",
+        "overview": "",
+        "popularity": 1.7143,
+        "poster_path": "/9q8CQ1alGiOIVG8jATQUGz5pRn.jpg",
+        "first_air_date": "2014-04-04",
+        "softcore": false,
+        "name": "大凶捕",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2014-04-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "",
+    "id": 118967,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2014-06-06",
+    "last_episode_to_air": {
+      "id": 3712144,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2014-06-06",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 118967,
+      "still_path": null
+    },
+    "name": "大凶捕",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "大凶捕",
+    "overview": "",
+    "popularity": 1.7143,
+    "poster_path": "/9q8CQ1alGiOIVG8jATQUGz5pRn.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2014-04-04",
+        "episode_count": 10,
+        "id": 182000,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "68c51020cd0738756132764b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "",
+          "credit_id": "68c510281113f82b31df9c64",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1633798,
+          "known_for_department": "Acting",
+          "name": "梁思浩",
+          "original_name": "梁思浩",
+          "popularity": 1.2016,
+          "profile_path": "/84j9beVsPCSf31VvtlzjdvjAeli.jpg",
+          "character": "",
+          "credit_id": "68c510307cc248996aa85f9a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "",
+          "credit_id": "68c5103755e9ca4cb0df9c78",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1624725,
+          "known_for_department": "Acting",
+          "name": "黃美棋",
+          "original_name": "黃美棋",
+          "popularity": 1.0688,
+          "profile_path": "/cncfhkAjX49VLwAdSrWXZjF8RYR.jpg",
+          "character": "",
+          "credit_id": "68c5103e5c050f9717327600",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178563,
+          "known_for_department": "Acting",
+          "name": "王喜",
+          "original_name": "王喜",
+          "popularity": 1.3039,
+          "profile_path": "/hycF3GCcNTnPVRabdLEjyGFm9BJ.jpg",
+          "character": "",
+          "credit_id": "68c510478b9a8855b74ca198",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1072191,
+          "known_for_department": "Acting",
+          "name": "陳彥行",
+          "original_name": "陳彥行",
+          "popularity": 0.7969,
+          "profile_path": "/r1d9CdOVdr7esIGVljdCfQqGy6u.jpg",
+          "character": "",
+          "credit_id": "68c5104ed158198bbe2b36a7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1350166,
+          "known_for_department": "Acting",
+          "name": "李雨陽",
+          "original_name": "李雨陽",
+          "popularity": 0.7766,
+          "profile_path": "/bpWfitEbW8haXDU2a2eNWj1DjZ9.jpg",
+          "character": "",
+          "credit_id": "68c51055bdd7d7e8582b3672",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3035681,
+          "known_for_department": "Acting",
+          "name": "許博文",
+          "original_name": "許博文",
+          "popularity": 1.0133,
+          "profile_path": "/g9zoUtQBIRgYonast0N5cbMmU3v.jpg",
+          "character": "",
+          "credit_id": "68c5105ed158198bbe2b36aa",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173215,
+          "known_for_department": "Acting",
+          "name": "李尚正",
+          "original_name": "李尚正",
+          "popularity": 1.1445,
+          "profile_path": "/uCU0BUcaku2hNV3osUTX4R7bp1N.jpg",
+          "character": "",
+          "credit_id": "68c51066d158198bbe2b36af",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1517591,
+          "known_for_department": "Editing",
+          "name": "Wai Ka Wah",
+          "original_name": "Wai Ka Wah",
+          "popularity": 0.0102,
+          "profile_path": null,
+          "credit_id": "68c50fe72504f4eba64ca12c",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1368288,
+          "known_for_department": "Writing",
+          "name": "江皓昕",
+          "original_name": "江皓昕",
+          "popularity": 0.5128,
+          "profile_path": null,
+          "credit_id": "68c5100c8b9a8855b74ca187",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Fierce Hunt"
+}

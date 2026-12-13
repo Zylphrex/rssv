@@ -1,0 +1,599 @@
+{
+  "canonical_series_id": 997,
+  "title": "醉打金枝",
+  "english_title": "Taming of the Princess",
+  "normalized_key": "醉打金枝",
+  "md5": "163b55b9215b4e4f73e77d67da2f68f1",
+  "matched": true,
+  "query": "醉打金枝",
+  "query_source": "title",
+  "tmdb_id": 36493,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ckw84ZztSQ3d3wN0HhSuO9aoP5e.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 36493,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "醉打金枝",
+        "overview": "刁蠻公主昇平（關詠荷 飾）冰雪聰明，熱情好動。皇上一直憂心她還沒有找到如意郎君，便決定把昇平嫁給回紇皇子（安德尊 飾）。昇平相當不甘，帶著丫環逃婚。以平民的身份來到了長樂坊，與不拘小節的郭曖（歐陽震華 飾）不打不相識。剛開始郭曖等人對昇平的“公主脾氣”十分厭惡，但後來眾人一起經歷了很多波折。尤其郭曖與昇平二人，患難中見真情。他們回到皇宮後正式成親，可是宮中的繁文縟節、鈎心鬥角令郭曖倍感壓力，昇平也不知如何處理婆媳關係，致使二人誤會聯聯。夫妻倆的不和竟被奸人利用，郭家被抄，發放邊疆，昇平也要再次面對遠嫁異邦的問題…",
+        "popularity": 6.9576,
+        "poster_path": "/kxLMFqaAKTeaBxLQjAJgvNrXUUJ.jpg",
+        "first_air_date": "1997-01-27",
+        "softcore": false,
+        "name": "醉打金枝",
+        "vote_average": 6.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/p1WMCtkEN1JbBf7FrayaXgMLrDa.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 121357,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新醉打金枝",
+        "overview": "唐代中葉，經歷過武後亂政、安史之亂後，終於暫享了一段太平盛世。及至代宗一朝，朝中的兩大勢力分別是以代宗堂兄晉王為首的一眾文臣，及汾陽王郭子儀所領的一眾武將。兩大陣營常因不同政見而爭持不休，晉王與子儀雖然表面關係和洽，但其實平和氣氛之下卻藏著暗湧……",
+        "popularity": 4.7599,
+        "poster_path": "/jKYX08E3sqN710SG8EUObWbBgmg.jpg",
+        "first_air_date": "2005-01-03",
+        "softcore": false,
+        "name": "新醉打金枝",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/umsuuZO2o2DgNQsOT22ThxElUS5.jpg",
+        "genre_ids": [],
+        "id": 109691,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "民間傳奇",
+        "overview": "《民間傳奇》把大量中國古代流傳下來近百個著名章回小説、戲曲故事、神話傳説，如「梁山伯與祝英台」、「嫦娥奔月」等等搬上螢光幕，常描寫古代百姓的悲歡離合、人生百態，堪稱電視史上中國民間故事的集大成者。劇情大多包含警世意義，儘管故事的結局不一定大團圓，大致上歌頌人間的真善美，唾棄邪惡無義的行徑，奸惡之徒多數惡有惡報，每每大快人心！過去每逢過年過節都會抽出應景的故事播出，是至今仍未被超越的經典之作。",
+        "popularity": 27.8805,
+        "poster_path": "/yg6vIhkazFq1ac6993Taw1TQ3eI.jpg",
+        "first_air_date": "1974-11-04",
+        "softcore": false,
+        "name": "民間傳奇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ckw84ZztSQ3d3wN0HhSuO9aoP5e.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1997-01-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tamingoftheprincess0002_125703/TAMING-OF-THE-PRINCESS/",
+    "id": 36493,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-02-21",
+    "last_episode_to_air": {
+      "id": 2299951,
+      "name": "淑妃陰謀奪位",
+      "overview": "郭曖等人幾經辛苦才把皇帝運離京城，他醒後發覺自己身處棺材中，極之驚慌，再看見八皇爺的樣子，更加如進了地府一樣。淑妃收到八皇爺的密函，要她交出玉璽，她馬上召來李適與李白等人相討，表面上對皇上的安危甚為著緊。\n\n朝中一日不能沒有君主，淑妃提議由李逸暫時替代，昇平一口反對，但李白表態支持淑妃，昇平心沉大海般，覺聯李白也倒戈相向，一切大勢已去，但對李白的表現，甚感懷疑。李逸安排了龐大的軍隊與火藥預備前赴城外的黑石林「救父」，淑妃、國舅與他均覺八皇爺的出現是天助他們。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-02-21",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 36493,
+      "still_path": "/ygsxneClFu1yLQonjlktjU4RDva.jpg"
+    },
+    "name": "醉打金枝",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "醉打金枝",
+    "overview": "刁蠻公主昇平（關詠荷 飾）冰雪聰明，熱情好動。皇上一直憂心她還沒有找到如意郎君，便決定把昇平嫁給回紇皇子（安德尊 飾）。昇平相當不甘，帶著丫環逃婚。以平民的身份來到了長樂坊，與不拘小節的郭曖（歐陽震華 飾）不打不相識。剛開始郭曖等人對昇平的“公主脾氣”十分厭惡，但後來眾人一起經歷了很多波折。尤其郭曖與昇平二人，患難中見真情。他們回到皇宮後正式成親，可是宮中的繁文縟節、鈎心鬥角令郭曖倍感壓力，昇平也不知如何處理婆媳關係，致使二人誤會聯聯。夫妻倆的不和竟被奸人利用，郭家被抄，發放邊疆，昇平也要再次面對遠嫁異邦的問題…",
+    "popularity": 6.9576,
+    "poster_path": "/kxLMFqaAKTeaBxLQjAJgvNrXUUJ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-01-27",
+        "episode_count": 20,
+        "id": 47487,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ndc03KE1eQsjwvKNbJHulfgdEQW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "郭暧",
+          "credit_id": "5edc492bb42242002191a3e9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 979045,
+          "known_for_department": "Acting",
+          "name": "關詠荷",
+          "original_name": "關詠荷",
+          "popularity": 1.4553,
+          "profile_path": "/43nk9kqjGHOD0itdrYsNY67ee08.jpg",
+          "character": "升平公主",
+          "credit_id": "5edc493db42242002191a3f4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "李白",
+          "credit_id": "642cfc55158c85007710978e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135386,
+          "known_for_department": "Acting",
+          "name": "傅明憲",
+          "original_name": "傅明宪",
+          "popularity": 0.8273,
+          "profile_path": "/qe8fEAyxC7xFT9yukhWwNXBFyOg.jpg",
+          "character": "花雕",
+          "credit_id": "642cfc4b54a8ac00f4e7065d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "方小玉",
+          "credit_id": "5edc49671dcb77002003531d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227782,
+          "known_for_department": "Acting",
+          "name": "梁家仁",
+          "original_name": "梁家仁",
+          "popularity": 3.6553,
+          "profile_path": "/541tNiNCEGnfjTqQPC9QNiSAsmZ.jpg",
+          "character": "郭子仪",
+          "credit_id": "642cfc5d0d2f5300b6cb7adb",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "如意",
+          "credit_id": "673892a4443543191ccbc241",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "吉祥",
+          "credit_id": "642cfd57cca7de00e0e124c4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "唐代宗皇帝",
+          "credit_id": "621a2f3c19ab59001c7288cf",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "八王爷",
+          "credit_id": "5edc494db42242002291e8c7",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "王大力",
+          "credit_id": "642cfcb52dffd800d40bd74a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "淑妃",
+          "credit_id": "642cfd616476540093208524",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1404925,
+          "known_for_department": "Acting",
+          "name": "鄧兆尊",
+          "original_name": "鄧兆尊",
+          "popularity": 0.8115,
+          "profile_path": "/nveZl7aShOzIuzZLovSOszv4Kyk.jpg",
+          "character": "李适",
+          "credit_id": "642cfd6c2dc44e00beafe96d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187925,
+          "known_for_department": "Acting",
+          "name": "莫家堯",
+          "original_name": "莫家堯",
+          "popularity": 0.9911,
+          "profile_path": "/mqxT6ZeRwleXsfsk44pA1a28uDf.jpg",
+          "character": "李逸",
+          "credit_id": "642cfd7554a8ac00f4e70700",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "凌坤",
+          "credit_id": "642cfd7d647654009320853c",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377746,
+          "known_for_department": "Acting",
+          "name": "安德尊",
+          "original_name": "安德尊",
+          "popularity": 0.7379,
+          "profile_path": "/u0kO6tQR8ytweUk4Z37jKesZx6I.jpg",
+          "character": "阿诺安德",
+          "credit_id": "642cfd8664765400d3c9eff5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797286,
+          "known_for_department": "Acting",
+          "name": "李子奇",
+          "original_name": "李子奇",
+          "popularity": 0.9783,
+          "profile_path": "/xnVOx0WUyoBKg2PC1Nn7S0QoO2r.jpg",
+          "character": "卜一卜",
+          "credit_id": "642cfd8d2dc44e0104e2c327",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "绿翘",
+          "credit_id": "642cfd9b54a8ac00d525ef9d",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "王大妈",
+          "credit_id": "642cfda354a8ac00f4e70725",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "王细妈",
+          "credit_id": "642cfdac2dc44e00beafe990",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "王大嫂",
+          "credit_id": "642cfdb40d2f5300b6cb7b94",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "王二嫂",
+          "credit_id": "642cfdbd54a8ac00f4e70738",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671097,
+          "known_for_department": "Acting",
+          "name": "黃成想",
+          "original_name": "黃成想",
+          "popularity": 0.6117,
+          "profile_path": "/tSLxGdqRsHBFErCJjZcF5JqDCCN.jpg",
+          "character": "王一威",
+          "credit_id": "642cfdca64765400f2bdec23",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "陈大利",
+          "credit_id": "642cfdd20d2f5300f4f71cc9",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "德叔",
+          "credit_id": "642cfdda2dc44e0104e2c349",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "阿润",
+          "credit_id": "642cfde2158c85009ad71395",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "耒学士",
+          "credit_id": "642cfdeb2dffd800962da7d1",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1072191,
+          "known_for_department": "Acting",
+          "name": "陳彥行",
+          "original_name": "陳彥行",
+          "popularity": 0.7969,
+          "profile_path": "/r1d9CdOVdr7esIGVljdCfQqGy6u.jpg",
+          "character": "玉真公主",
+          "credit_id": "643017db1f98d102a62a67de",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "华十八",
+          "credit_id": "6440b0c2651fcf04dc9bb5fc",
+          "order": 28
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3454389,
+          "known_for_department": "Directing",
+          "name": "鄺業生",
+          "original_name": "鄺業生",
+          "popularity": 0.557,
+          "profile_path": "/k8Kp8g8RiOK0MivuYxdf9gTYAIM.jpg",
+          "credit_id": "67389b1c35f1e6d17d2ea520",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11473060",
+      "freebase_mid": "/m/0gfwklx",
+      "freebase_id": null,
+      "tvdb_id": 314487,
+      "tvrage_id": 14572,
+      "wikidata_id": "Q15900243",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "醉打金枝",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

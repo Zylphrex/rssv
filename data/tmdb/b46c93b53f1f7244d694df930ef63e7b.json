@@ -1,0 +1,375 @@
+{
+  "canonical_series_id": 220,
+  "title": "江湖浪子",
+  "english_title": "The Young Wanderer (1985)",
+  "normalized_key": "江湖浪子",
+  "md5": "b46c93b53f1f7244d694df930ef63e7b",
+  "matched": true,
+  "query": "江湖浪子",
+  "query_source": "title",
+  "tmdb_id": 108064,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wZbohMl8FdBw4BRrN074p1w50w7.jpg",
+        "genre_ids": [],
+        "id": 108064,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "江湖浪子",
+        "overview": "描寫「江湖浪子」易水寒，生性疎懶，刁鑽古惑，不好武功實學，終日只顧招搖撞騙，投機取巧。無意間被牽涉入一宗江湖糾紛裏，更被迫學成絕世武功，而誤打誤撞下更成為多派武學掌門人，令他苦惱不已。其人又極重義氣，尤好打不平，對女性更是無微不至，因此惹下無數孽緣。",
+        "popularity": 4.5846,
+        "poster_path": "/hueCNaHupDeS7Tkv7kBBF2fSLda.jpg",
+        "first_air_date": "1985-01-21",
+        "softcore": false,
+        "name": "江湖浪子",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wZbohMl8FdBw4BRrN074p1w50w7.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1985-01-21",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/youngwandererthe0001_125532/THE-YOUNG-WANDERER/",
+    "id": 108064,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1985-02-15",
+    "last_episode_to_air": {
+      "id": 3196549,
+      "name": "第 20 集",
+      "overview": "紅葉發覺已不能自制，不欲傷害眾人，乘機逃去，被南宮宇帶走。\n\n赤髮老祖與南宮宇聯盟，水寒欲假扮赤髮老祖之隨從伺機殺南宮宇，但宮本雪突然出現，與赤髮老祖惡拼，宮本雪受重傷，被水寒等人救走。有我欲助宮本雪恢復常性，卻功敗垂成，使宮本雪變成白痴。\n\n南宮宇將紅葉嫁與赤髮老祖，水寒欲拚死相救，為有我所阻，玫瑰為向水寒報恩，冒死往救紅葉，陷於險境，幸有我及時趕至以九轉飛梭打敗赤髮老祖，救走玫瑰及紅葉，而南宮宇亦乘機將赤髮老祖殺死。\n\n有我成功地將紅葉醫好，命水寒與紅葉合練莞爾一笑劍法，時南宮宇欲殺玉虛，接管少林，有我等上南宮世家與南宮宇惡鬥，有我雖發現南宮宇之死穴所在，但水寒及紅葉卻仍沒法埋身劍刺南宮宇之死穴。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1985-02-15",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 108064,
+      "still_path": null
+    },
+    "name": "江湖浪子",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "江湖浪子",
+    "overview": "描寫「江湖浪子」易水寒，生性疎懶，刁鑽古惑，不好武功實學，終日只顧招搖撞騙，投機取巧。無意間被牽涉入一宗江湖糾紛裏，更被迫學成絕世武功，而誤打誤撞下更成為多派武學掌門人，令他苦惱不已。其人又極重義氣，尤好打不平，對女性更是無微不至，因此惹下無數孽緣。",
+    "popularity": 4.5846,
+    "poster_path": "/hueCNaHupDeS7Tkv7kBBF2fSLda.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1985-01-21",
+        "episode_count": 20,
+        "id": 160089,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/hueCNaHupDeS7Tkv7kBBF2fSLda.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "64418003cee2f602fb3580bb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "6441800ae2bca8050942ea2d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404424,
+          "known_for_department": "Acting",
+          "name": "黃愷欣",
+          "original_name": "黃愷欣",
+          "popularity": 1.1738,
+          "profile_path": "/syadvZaxfRwwXYlrqEWY964yA5d.jpg",
+          "character": "",
+          "credit_id": "6441800fcee2f6044b358290",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "64418018fcec2e0465d9061a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1356188,
+          "known_for_department": "Acting",
+          "name": "黃曼凝",
+          "original_name": "黄曼凝",
+          "popularity": 1.4859,
+          "profile_path": "/gAykA4c8RgldLFELBHmZ7VI2kxk.jpg",
+          "character": "",
+          "credit_id": "64418037d35dea02fcfa71cd",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "",
+          "credit_id": "64418064d35dea0505fa7535",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 576413,
+          "known_for_department": "Acting",
+          "name": "楊盼盼",
+          "original_name": "楊盼盼",
+          "popularity": 1.4639,
+          "profile_path": "/85NmVCvbyWMPgn6UrKyVJzklXNc.jpg",
+          "character": "",
+          "credit_id": "6441806dcee2f60475357f90",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2794874,
+          "known_for_department": "Acting",
+          "name": "莊靜而",
+          "original_name": "莊靜而",
+          "popularity": 0.9963,
+          "profile_path": "/maB4bZPPVnaFFrbhKfn0UHPqg7D.jpg",
+          "character": "",
+          "credit_id": "6441809e651fcf04889c18a8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "",
+          "credit_id": "644180abe2bca8048b42e7ed",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794837,
+          "known_for_department": "Acting",
+          "name": "甘國衞",
+          "original_name": "甘国卫",
+          "popularity": 0.6104,
+          "profile_path": "/8e5lDT9VlfG9z5qYgx8aBwzvZGT.jpg",
+          "character": "",
+          "credit_id": "644180b1b3f6f5049c9d81b5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123218,
+          "known_for_department": "Directing",
+          "name": "葉天行",
+          "original_name": "葉天行",
+          "popularity": 0.8628,
+          "profile_path": "/g0fPTWl1k4sw8iE1aecfZKKIvaw.jpg",
+          "character": "",
+          "credit_id": "644180be651fcf04b29c1b87",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135160,
+          "known_for_department": "Acting",
+          "name": "黃敏儀",
+          "original_name": "黃敏儀",
+          "popularity": 1.3247,
+          "profile_path": "/ld1wCznlHabwSayZymm1Ir29CoL.jpg",
+          "character": "",
+          "credit_id": "644180c4e2bca802fc42e802",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767367,
+          "known_for_department": "Acting",
+          "name": "虞天偉",
+          "original_name": "虞天偉",
+          "popularity": 0.6715,
+          "profile_path": "/bfVAnsee50IRuT5D8mvQwbsCyRd.jpg",
+          "character": "",
+          "credit_id": "644180cbd35dea0455fa7596",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394646,
+          "known_for_department": "Acting",
+          "name": "鄧汝超",
+          "original_name": "鄧汝超",
+          "popularity": 0.6569,
+          "profile_path": "/3XH2YXyRnbUzevyeAEPOwK158ru.jpg",
+          "character": "",
+          "credit_id": "644180d1e2bca804df42e824",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "644180d7bf31f20527a8c40a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1133981,
+          "known_for_department": "Acting",
+          "name": "鄭少萍",
+          "original_name": "鄭少萍",
+          "popularity": 0.9333,
+          "profile_path": "/dEr03oisIuBsrjW7Amx7x8LWQ0r.jpg",
+          "character": "",
+          "credit_id": "644180dfb3f6f5049c9d81c7",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a3eec8ebc4fd2da6e118",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Young Wanderer",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

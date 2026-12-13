@@ -1,0 +1,407 @@
+{
+  "canonical_series_id": 428,
+  "title": "神奇的燈泡",
+  "english_title": "You Light Me Up",
+  "normalized_key": "神奇的燈泡",
+  "md5": "078a2304a55e906bee5cf5a63778eadb",
+  "matched": true,
+  "query": "神奇的燈泡",
+  "query_source": "title",
+  "tmdb_id": 207341,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sW9nEiT9wLnWcRqMeGaLcrzgP1y.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 207341,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "神奇的燈泡",
+        "overview": "一場停電，打亂了三個平凡人的生活。天性樂觀、夢想開咖啡店的青年周港康（周嘉洛 飾），失意女編劇黎湘文（江嘉敏 飾），以及性格暴躁的鄭忠（鄭子誠 飾），為生活都當上了外賣員。三人各有抱負，卻因停電而陷入困境。正當前路茫茫之際，三人得知世上竟存在著一個神奇燈泡，只要把燈泡燃亮，即可願望成真！不過，燈泡只得一個實現夢想的機會，三人當中必有犧牲……",
+        "popularity": 1.7636,
+        "poster_path": "/8d7GhbQq4dhsb37uVml1xWQmNX5.jpg",
+        "first_air_date": "2022-07-07",
+        "softcore": false,
+        "name": "神奇的燈泡",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sW9nEiT9wLnWcRqMeGaLcrzgP1y.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2022-07-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/youlightmeup_135817/You-Light-Me-Up/",
+    "id": 207341,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-07-07",
+    "last_episode_to_air": {
+      "id": 3868134,
+      "name": "港康等三人找到神奇燈泡",
+      "overview": "周港康性格樂觀，夢想成為咖啡店老闆，為賺取開業資金當上兼職外賣員，期間遇上失意女編劇黎湘文與雙失中年鄭忠。三人同為生活、夢想打拼，壞事卻接踵而來，正感前路茫茫，無意中得知世上有一神奇燈泡，可助他們扭轉厄運。三人幾經波折終找到神奇燈泡，卻發現燈泡只得一個實現願望的機會……三人感慨失意時，始知大家都於一場停電意外後，生活遭逢大變。原以為不能翻身的悲劇人生，隨著三人齊心跨過黑暗，意想不到的奇蹟竟然降臨！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-07-07",
+      "episode_number": 1,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 207341,
+      "still_path": null
+    },
+    "name": "神奇的燈泡",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "神奇的燈泡",
+    "overview": "一場停電，打亂了三個平凡人的生活。天性樂觀、夢想開咖啡店的青年周港康（周嘉洛 飾），失意女編劇黎湘文（江嘉敏 飾），以及性格暴躁的鄭忠（鄭子誠 飾），為生活都當上了外賣員。三人各有抱負，卻因停電而陷入困境。正當前路茫茫之際，三人得知世上竟存在著一個神奇燈泡，只要把燈泡燃亮，即可願望成真！不過，燈泡只得一個實現夢想的機會，三人當中必有犧牲……",
+    "popularity": 1.7636,
+    "poster_path": "/8d7GhbQq4dhsb37uVml1xWQmNX5.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-07-07",
+        "episode_count": 1,
+        "id": 303226,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/A0WJfG0gGwRGX7nXDyQpbtGrU2H.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "",
+          "credit_id": "6446f5bbc8f3c42e8f454825",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "",
+          "credit_id": "6446f5c1c8f3c42e8f454829",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6446f5c705822458bc32ba46",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "",
+          "credit_id": "6446f5cea06efe5d3da527f0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "6446f5d5b3f6f535df9d0af9",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "6446f5db67e0f705613082be",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "6446f6236dc5070998d4b993",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "",
+          "credit_id": "6446f6290582245908328f67",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3955461,
+          "known_for_department": "Acting",
+          "name": "彭翔翎",
+          "original_name": "彭翔翎",
+          "popularity": 0.38,
+          "profile_path": "/92jDSf4H2cFzFewUABAgQvJ2G7G.jpg",
+          "character": "",
+          "credit_id": "6446f62e6dc50702fbd4b988",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "6446f63305822458bc32baac",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "6446f63aa06efe5cf7a526d3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4023105,
+          "known_for_department": "Acting",
+          "name": "鄒兆霆",
+          "original_name": "鄒兆霆",
+          "popularity": 0.2258,
+          "profile_path": "/8l4if4qBNi9noOFdLeg8H5NYBJz.jpg",
+          "character": "",
+          "credit_id": "6446f641b540022a5e26ad18",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671078,
+          "known_for_department": "Acting",
+          "name": "蘇麗明",
+          "original_name": "蘇麗明",
+          "popularity": 0.4635,
+          "profile_path": "/abdxeCYJhgmA1N6yW1bkVyatxul.jpg",
+          "character": "",
+          "credit_id": "6446f6556dc5070549d4b97f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4011360,
+          "known_for_department": "Acting",
+          "name": "關曜儁",
+          "original_name": "關曜儁",
+          "popularity": 0.5137,
+          "profile_path": "/et7Hpsf1ebd7VYi5rj4JJ6mfzJZ.jpg",
+          "character": "",
+          "credit_id": "6446f66405822458bc32bacd",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "6446f66a67e0f70561308302",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2434769,
+          "known_for_department": "Acting",
+          "name": "易智遠",
+          "original_name": "易智遠",
+          "popularity": 0.2988,
+          "profile_path": "/rDm0NmS5nc6pIFxSD0Vv2CoY5mr.jpg",
+          "character": "",
+          "credit_id": "6446f670a06efe5d3da52824",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3957264,
+          "known_for_department": "Acting",
+          "name": "孟希璘",
+          "original_name": "孟希璘",
+          "popularity": 0.2969,
+          "profile_path": "/bBaLjp12KJu9pjlvRUJXpndcN1B.jpg",
+          "character": "",
+          "credit_id": "6446f6766dc5070b69d4ba6c",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 69636,
+          "known_for_department": "Acting",
+          "name": "狄龍",
+          "original_name": "狄龍",
+          "popularity": 3.4774,
+          "profile_path": "/dxA5qEE0c6kKxoRJXttAwSooMSv.jpg",
+          "character": "",
+          "credit_id": "6446f6816dc507051fd4baa1",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Jade You Light Me Up",
+          "type": "PT"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "You Light Me Up",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "canonical_series_id": 1134,
+  "title": "美食新聞周報",
+  "english_title": "Gourmet Express Weekly",
+  "normalized_key": "美食新聞周報",
+  "md5": "9578c0db352c41858b65aa220af7b304",
+  "matched": true,
+  "query": "美食新聞周報",
+  "query_source": "title",
+  "tmdb_id": 285216,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ddtJyMbDh1zZCgoRgtmCNld5HoD.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 285216,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "美食新聞周報",
+        "overview": "香港匯聚環球美食！黃婉曼、倪嘉雯、黃嘉雯等美食主播、主持，緊貼最新美食潮流。從不同平台網羅超「人氣」餐廳消息，主持親自試食，帶來真實食評；相約「星級飯腳」到訪他們私心推介的「飯堂」開餐；深入了解食店滋味背後的不同故事。節目精選本周《美食新聞報道》多間「人氣」餐廳，力推當中招牌美食，讓觀眾細味重溫；並速遞本周美食優惠，讓觀眾即時掌握最滋味、抵食的飲食情報。",
+        "popularity": 1.27,
+        "poster_path": "/rFrnyicPwqFnbEBK7yriT43yhNR.jpg",
+        "first_air_date": "2025-01-18",
+        "softcore": false,
+        "name": "美食新聞周報",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ddtJyMbDh1zZCgoRgtmCNld5HoD.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-18",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/gourmetexpressweekly_142538/美食新聞周報",
+    "id": 285216,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-25",
+    "last_episode_to_air": {
+      "id": 8225168,
+      "name": "第 97 集",
+      "overview": "黃嘉雯帶波波到荃灣的商場，以抽盲盒方式「點選」餐廳，試吃花椒龍蝦汁蟹肉手工意粉及西京燒西班牙黑毛豬，充滿驚喜。大廚陳國強則帶波波品嚐靚燒味，包括肥瘦均勻的燶邊蜜汁叉燒及皮脆肉嫩的燒腩仔，令人食指大動。星廚莫燦霖推介融入本地元素的Fusion菜，細味酥皮法式大蒜薯仔湯及慢煮豉油雞胸，感受中西交融的創意滋味。蕭欣浩博士與行仔到酒店享用英式下午茶，品嚐鵝肝凍批、鬆餅等精緻鹹甜美點，並細說相關「嚐識」。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-06",
+      "episode_number": 97,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 285216,
+      "still_path": null
+    },
+    "name": "美食新聞周報",
+    "next_episode_to_air": {
+      "id": 8225199,
+      "name": "第 98 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 98,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 285216,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 93,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "美食新聞周報",
+    "overview": "香港匯聚環球美食！黃婉曼、倪嘉雯、黃嘉雯等美食主播、主持，緊貼最新美食潮流。從不同平台網羅超「人氣」餐廳消息，主持親自試食，帶來真實食評；相約「星級飯腳」到訪他們私心推介的「飯堂」開餐；深入了解食店滋味背後的不同故事。節目精選本周《美食新聞報道》多間「人氣」餐廳，力推當中招牌美食，讓觀眾細味重溫；並速遞本周美食優惠，讓觀眾即時掌握最滋味、抵食的飲食情報。",
+    "popularity": 1.27,
+    "poster_path": "/rFrnyicPwqFnbEBK7yriT43yhNR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-01-18",
+        "episode_count": 98,
+        "id": 444111,
+        "name": "第 1 季",
+        "overview": "香港匯聚環球美食！黃婉曼、倪嘉雯、黃嘉雯等美食主播、主持，緊貼最新美食潮流。從不同平台網羅超「人氣」餐廳消息，主持親自試食，帶來真實食評；相約「星級飯腳」到訪他們私心推介的「飯堂」開餐；深入了解食店滋味背後的不同故事。節目精選本周《美食新聞報道》多間「人氣」餐廳，力推當中招牌美食，讓觀眾細味重溫；並速遞本周美食優惠，讓觀眾即時掌握最滋味、抵食的飲食情報。",
+        "poster_path": "/rFrnyicPwqFnbEBK7yriT43yhNR.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3666795,
+          "known_for_department": "Acting",
+          "name": "黃嘉雯",
+          "original_name": "Carmaney Wong",
+          "popularity": 0.6746,
+          "profile_path": "/4eQUlgYtCC6plycyLm4ALQPCp3e.jpg",
+          "character": "",
+          "credit_id": "684069bf736b801985fcb3b4",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Gourmet Express Weekly",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

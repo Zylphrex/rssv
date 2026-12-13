@@ -1,0 +1,371 @@
+{
+  "canonical_series_id": 557,
+  "title": "廉政行動2019",
+  "english_title": "ICAC Investigators 2019",
+  "normalized_key": "廉政行動2019",
+  "md5": "a066dcfc81097376b0410a430baeda85",
+  "matched": true,
+  "query": "廉政行動2019",
+  "query_source": "title",
+  "tmdb_id": 93152,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5gS8wSehHMBdAIErIj2nP6Hdg6M.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 93152,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "廉政行動2019",
+        "overview": "廉政公署新丁歐陽智與沈泳君，在資深調查員張嘉汶及韓奕山帶領下，調查「教師向家長索取金錢」、「鬆手驗車」及「高級食肆非法回傭」等棘手案件，逐漸獨擋一面。及後山為自己前途計劃，決定離職另謀發展。廉署突然收到舉報前高官靳東堯免租入住豪宅的投訴信；執行處助理處長黃景新率同嘉汶、智、君深入調查，未料竟與任職律師的山對陣。此時，嘉汶因病被迫退下戰線，智與君遂肩負起反貪重任，誓要打下香港廉政行動其中最重要一仗！",
+        "popularity": 2.0325,
+        "poster_path": "/2b2ccndz6XwWhG6kpI5IZYpWGIN.jpg",
+        "first_air_date": "2019-03-23",
+        "softcore": false,
+        "name": "廉政行動 2019",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5gS8wSehHMBdAIErIj2nP6Hdg6M.jpg",
+    "created_by": [
+      {
+        "id": 81220,
+        "credit_id": "659760f30e64af0b958c19a0",
+        "name": "林超賢",
+        "original_name": "林超賢",
+        "gender": 2,
+        "profile_path": "/4xXjPWxN8AwUdh3yL0lp1XjTCLs.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2019-03-23",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/icacinvestigators20190001_120890/ICAC-Investigators-2019/",
+    "id": 93152,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-04-20",
+    "last_episode_to_air": {
+      "id": 1916871,
+      "name": "黃金枷鎖（下）",
+      "overview": "廉署多年調查後，懷疑靳東堯收受的利益，遠超於免費住屋，這場沒硝煙的對抗進入白熱化階段，調查員誓要奮勇對抗香港廉政反貪史上最重要的一仗！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-04-20",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 93152,
+      "still_path": null
+    },
+    "name": "廉政行動 2019",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "廉政行動2019",
+    "overview": "廉政公署新丁歐陽智與沈泳君，在資深調查員張嘉汶及韓奕山帶領下，調查「教師向家長索取金錢」、「鬆手驗車」及「高級食肆非法回傭」等棘手案件，逐漸獨擋一面。及後山為自己前途計劃，決定離職另謀發展。廉署突然收到舉報前高官靳東堯免租入住豪宅的投訴信；執行處助理處長黃景新率同嘉汶、智、君深入調查，未料竟與任職律師的山對陣。此時，嘉汶因病被迫退下戰線，智與君遂肩負起反貪重任，誓要打下香港廉政行動其中最重要一仗！",
+    "popularity": 2.0325,
+    "poster_path": "/2b2ccndz6XwWhG6kpI5IZYpWGIN.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-03-23",
+        "episode_count": 5,
+        "id": 131496,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/38EaSrJ2MwuKUWcnHtGxn9LHmUq.jpg",
+        "season_number": 1,
+        "vote_average": 9.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "",
+          "credit_id": "5d75ef8d2ea6b90011c0ba85",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "",
+          "credit_id": "5d75ef955294e70011f4ed86",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "",
+          "credit_id": "5d75efa05294e70010f4e998",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "",
+          "credit_id": "5d75efb02ea6b90014c0c77d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "5d75efc35294e7000df4e9ad",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "",
+          "credit_id": "5d75efd22ea6b90013c0c4ca",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "",
+          "credit_id": "62fe684a5be00e007d858387",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1639531,
+          "known_for_department": "Acting",
+          "name": "王海楱",
+          "original_name": "王海楱",
+          "popularity": 0.6307,
+          "profile_path": "/zaakRVAd5MCEpT6FzRAQ7LEhwJC.jpg",
+          "character": "Faan Siu Ho",
+          "credit_id": "67962caa013209f8918f1fda",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1571470,
+          "known_for_department": "Directing",
+          "name": "許學文",
+          "original_name": "許學文",
+          "popularity": 0.5616,
+          "profile_path": "/9foy76ybFh7t9L3b5jkgIwoYIRG.jpg",
+          "credit_id": "6457b9ec6aa8e000e4bc09a7",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130560,
+          "known_for_department": "Writing",
+          "name": "劉浩良",
+          "original_name": "劉浩良",
+          "popularity": 1.1027,
+          "profile_path": "/mCHfOdMSHY0yzXIdAKpscIjGNHO.jpg",
+          "credit_id": "6457b9ff6aa8e001564655d1",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178850,
+          "known_for_department": "Writing",
+          "name": "歐文傑",
+          "original_name": "歐文傑",
+          "popularity": 0.7002,
+          "profile_path": "/30nFAtrugq6keQy8ezijaDtvW2r.jpg",
+          "credit_id": "6457ba111b70ae00fd6a2f7d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144485,
+          "known_for_department": "Directing",
+          "name": "李光耀",
+          "original_name": "李光耀",
+          "popularity": 0.2342,
+          "profile_path": null,
+          "credit_id": "6457ba4c156cc700e39d2532",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 81220,
+          "known_for_department": "Directing",
+          "name": "林超賢",
+          "original_name": "林超賢",
+          "popularity": 1.0094,
+          "profile_path": "/4xXjPWxN8AwUdh3yL0lp1XjTCLs.jpg",
+          "credit_id": "6457ba596aa8e0011ca07981",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "6457ba6bfe077a017335d611",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130560,
+          "known_for_department": "Writing",
+          "name": "劉浩良",
+          "original_name": "劉浩良",
+          "popularity": 1.1027,
+          "profile_path": "/mCHfOdMSHY0yzXIdAKpscIjGNHO.jpg",
+          "credit_id": "6457ba846aa8e00139ba96fa",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 361712,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "ICAC Investigators 2019",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

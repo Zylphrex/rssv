@@ -1,0 +1,409 @@
+{
+  "canonical_series_id": 841,
+  "title": "執到寶",
+  "english_title": "Don't Look Now",
+  "normalized_key": "執到寶",
+  "md5": "0d4b4d219410d8456c6299a61770c9fb",
+  "matched": true,
+  "query": "執到寶",
+  "query_source": "title",
+  "tmdb_id": 109911,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8sFyRzwK5kHhTrH4HdNhOtUhF9r.jpg",
+        "genre_ids": [
+          9648,
+          35
+        ],
+        "id": 109911,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "執到寶",
+        "overview": "講述一個家庭遷入一所半年後就會面臨拆卸的舊式棲宇，期間發生一聯串詭異的離奇怪事，最後當眾人離開這間鬼屋的時候，他們先前的私慾偏情竟一掃而空，變得善良而踏實。",
+        "popularity": 4.098,
+        "poster_path": "/2VQi69b0UqUjTeUnhtvQWX6XTMk.jpg",
+        "first_air_date": "1980-09-29",
+        "softcore": false,
+        "name": "執到寶",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gnOvCMpd2NTl99zTF3rAndq9RY0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 292625,
+        "origin_country": [
+          "IN"
+        ],
+        "original_language": "hi",
+        "original_name": "सिंगल पापा",
+        "overview": "古拉夫在自己的車後座發現一個嬰兒，面對古怪的家人、收養機構、社會常俗，他必須克服萬難，才能成為單親爸爸。",
+        "popularity": 4.6335,
+        "poster_path": "/fBLQqtdYaPtg6ckkq2k9ErQoxsc.jpg",
+        "first_air_date": "2025-12-12",
+        "softcore": false,
+        "name": "單身爸爸執到寶",
+        "vote_average": 7.553,
+        "vote_count": 19
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8sFyRzwK5kHhTrH4HdNhOtUhF9r.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1980-09-29",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/dontlooknow_102603/Don%26apos%3Bt-Look-Now/",
+    "id": 109911,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1980-10-16",
+    "last_episode_to_air": {
+      "id": 4437776,
+      "name": "第 14 集",
+      "overview": "臨別在即，聰仔到來向餘可道別，餘可教聰仔要孝順祖母，時報紙婆上門找聰仔。報紙婆又託餘可將錢代還給姜太公。姜太公到餘家，餘可將錢還給他，又向他講出心內的擔憂，其實餘可最擔心阿仔照顧不了自己，希望阿哥或者麗可以多照顧阿仔。姜太公又關心鬼魂還有沒有生事，餘可道出鬼魂一家已離開，其實餘可都很惦記鬼魂一家。\n\n另一方面，阿哥、麗和阿仔都十分擔心餘可的將來，不知餘可要到那裏落腳，阿哥更為此打了阿仔一巴掌，餘可知子女為自己而不和，既感動又感慨，阿仔擁著餘可一同哭泣，麗情緖激動得作動起來，阿哥等急忙送麗入院。餘可順道去探望琴，又將麗誕下女嬰的消息告知琴，琴竟主動邀請餘可同住，餘可內心欣喜。一天，麗和超帶同女嬰前往餘家探餘可，原來麗沒有租下跑馬地的套房，反而在柴灣租了一間屋，麗希望與阿仔和餘可同住，餘可聞言滿懷安慰。時阿哥和琴亦到來，整間屋好不熱鬧，餘可見難得一家人聚首一堂都沒有爭吵，而且子女都爭相要與自己同住，不愁沒有地方落腳，餘可老懷安慰。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1980-10-16",
+      "episode_number": 14,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 36,
+      "season_number": 1,
+      "show_id": 109911,
+      "still_path": null
+    },
+    "name": "執到寶",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "執到寶",
+    "overview": "講述一個家庭遷入一所半年後就會面臨拆卸的舊式棲宇，期間發生一聯串詭異的離奇怪事，最後當眾人離開這間鬼屋的時候，他們先前的私慾偏情竟一掃而空，變得善良而踏實。",
+    "popularity": 4.098,
+    "poster_path": "/2VQi69b0UqUjTeUnhtvQWX6XTMk.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-09-29",
+        "episode_count": 14,
+        "id": 162864,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/l7MFjjazfKzKX7Q0ErmSb3x0urh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178942,
+          "known_for_department": "Acting",
+          "name": "劉克宣",
+          "original_name": "Lau Hak-Suen",
+          "popularity": 0.7657,
+          "profile_path": "/oF9aJ8cA0FUKnZ6d8tSZ9Lj5scS.jpg",
+          "character": "",
+          "credit_id": "6440f479b3f6f5055a9d46c9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 62419,
+          "known_for_department": "Acting",
+          "name": "馮淬帆",
+          "original_name": "馮淬帆",
+          "popularity": 2.4896,
+          "profile_path": "/sZ4TS9qoRReLKIMx0pprh0Basw0.jpg",
+          "character": "",
+          "credit_id": "6440f4b2651fcf04dc9bdf33",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 592328,
+          "known_for_department": "Acting",
+          "name": "黃韻詩",
+          "original_name": "黄韵诗",
+          "popularity": 0.9123,
+          "profile_path": "/swTSmlg30cGRwMWEdro8vpypkYK.jpg",
+          "character": "",
+          "credit_id": "6440f4bce2bca8050942b01a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1269909,
+          "known_for_department": "Acting",
+          "name": "歐陽佩珊",
+          "original_name": "歐陽佩珊",
+          "popularity": 1.808,
+          "profile_path": "/1bSFqm12hPwGOf5VfyroMXoBb5i.jpg",
+          "character": "",
+          "credit_id": "6440f4c5cee2f604c935441a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26744,
+          "known_for_department": "Acting",
+          "name": "林子祥",
+          "original_name": "林子祥",
+          "popularity": 1.6944,
+          "profile_path": "/z79xTcEYa7ECWem7TQTZNP3pXi6.jpg",
+          "character": "",
+          "credit_id": "6440f4cce2bca804b542ae21",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 931173,
+          "known_for_department": "Acting",
+          "name": "甘國亮",
+          "original_name": "甘國亮",
+          "popularity": 1.381,
+          "profile_path": "/1zt5v92DicmmMfs8qnVgDTjMXXa.jpg",
+          "character": "",
+          "credit_id": "6440f4d3e2bca8046142ad37",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "",
+          "credit_id": "6440f519b3f6f5049c9d48bd",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2018719,
+          "known_for_department": "Acting",
+          "name": "阮兆輝",
+          "original_name": "Franco Yuen",
+          "popularity": 0.2721,
+          "profile_path": "/sgI33gmwWXFx1U0Y8jM1WfnLPdQ.jpg",
+          "character": "",
+          "credit_id": "6440f541fcec2e02fcd8c8e0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 116351,
+          "known_for_department": "Acting",
+          "name": "沈澱霞",
+          "original_name": "沈澱霞",
+          "popularity": 1.673,
+          "profile_path": "/kBBSrBpD9NcrQJ6AR8gxAqZIvk9.jpg",
+          "character": "",
+          "credit_id": "6440f592fcec2e04bdd8c4d8",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6440f59bfcec2e04e9d8c35c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1914137,
+          "known_for_department": "Acting",
+          "name": "黎灼灼",
+          "original_name": "Cho-Cho Lai",
+          "popularity": 0.1229,
+          "profile_path": "/91EA2zX8OOY6Xo5APD3yxl860vu.jpg",
+          "character": "",
+          "credit_id": "6440f5ad651fcf05069bdfc4",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "6440f5b5d35dea02fcfa362d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148891,
+          "known_for_department": "Acting",
+          "name": "李香琴",
+          "original_name": "李香琴",
+          "popularity": 2.272,
+          "profile_path": "/op6w2CwSN7TcLXa9M1f8fs8j6Mf.jpg",
+          "character": "",
+          "credit_id": "6440f5bccee2f6047535418b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "6440f5c1b3f6f504f49d4659",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1133981,
+          "known_for_department": "Acting",
+          "name": "鄭少萍",
+          "original_name": "鄭少萍",
+          "popularity": 0.9333,
+          "profile_path": "/dEr03oisIuBsrjW7Amx7x8LWQ0r.jpg",
+          "character": "",
+          "credit_id": "6440f5c8cee2f6044b3542c5",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2147724,
+          "known_for_department": "Acting",
+          "name": "韋以茵",
+          "original_name": "韋以茵",
+          "popularity": 0.6869,
+          "profile_path": "/vUiWNiMooml0prg113rnzJ5smKO.jpg",
+          "character": "",
+          "credit_id": "6440f5cfe2bca804df42af4e",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "6440f5d5cee2f6044b3542d5",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Don't Look Now",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

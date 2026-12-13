@@ -1,0 +1,335 @@
+{
+  "canonical_series_id": 959,
+  "title": "玛嘉烈与大卫系列 - 绿豆",
+  "english_title": "Margaret and David - Green Bean",
+  "normalized_key": "玛嘉烈与大卫系列绿豆",
+  "md5": "e32f0f2401e9b53592d9570ac97cdc84",
+  "matched": true,
+  "query": "玛嘉烈与大卫系列 - 绿豆",
+  "query_source": "title",
+  "tmdb_id": 298761,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 298761,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "玛嘉烈与大卫系列 绿豆",
+        "overview": "",
+        "popularity": 5.1055,
+        "poster_path": "/6E1S78IgoH0ClUIqVSdnBDVB6sQ.jpg",
+        "first_air_date": "2016-04-11",
+        "softcore": false,
+        "name": "玛嘉烈与大卫系列 绿豆",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xaUkjJPY3RBm49nQKp36cBVgQ4Y.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 67687,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "瑪嘉烈與大衛系列 綠豆",
+        "overview": "瑪嘉烈與大衛開始展開同居生活，就算是芝麻綠豆的小事，都是伴隨糾結的人生大事。",
+        "popularity": 3.9814,
+        "poster_path": "/o8QqCR63ZkhalyQfF3NzGsEVoJv.jpg",
+        "first_air_date": "2016-04-11",
+        "softcore": false,
+        "name": "瑪嘉烈與大衛系列 綠豆",
+        "vote_average": 9.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2016-04-11",
+    "genres": [],
+    "homepage": "",
+    "id": 298761,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2016-10-03",
+    "last_episode_to_air": {
+      "id": 6468754,
+      "name": "第 26 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2016-10-03",
+      "episode_number": 26,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 298761,
+      "still_path": null
+    },
+    "name": "玛嘉烈与大卫系列 绿豆",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "玛嘉烈与大卫系列 绿豆",
+    "overview": "",
+    "popularity": 5.1055,
+    "poster_path": "/6E1S78IgoH0ClUIqVSdnBDVB6sQ.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2016-04-11",
+        "episode_count": 26,
+        "id": 470835,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "",
+          "credit_id": "68a52b4f9744050159d5499b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "",
+          "credit_id": "68a52b6b57fca28adffd23f8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "68a52b76ae930e3a45fd240a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "",
+          "credit_id": "68a52b7e1e2b527101fd22b6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "character": "",
+          "credit_id": "68a52b90f1263446448347b8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2225194,
+          "known_for_department": "Acting",
+          "name": "王文傑",
+          "original_name": "Wang Wenjie",
+          "popularity": 0.4943,
+          "profile_path": "/r3rsp8I6TLBqoodm5iG7T2zhm2c.jpg",
+          "character": "",
+          "credit_id": "68a52bb2835607b2a625eea4",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809911,
+          "known_for_department": "Acting",
+          "name": "游學修",
+          "original_name": "游學修",
+          "popularity": 1.0433,
+          "profile_path": "/uoyHHtSNdoxMxsb507OMniYKN8e.jpg",
+          "character": "",
+          "credit_id": "68a52bcae1d83167cea81461",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83556,
+          "known_for_department": "Acting",
+          "name": "孟海",
+          "original_name": "孟海",
+          "popularity": 1.6181,
+          "profile_path": "/kAZwOfO1jEWUAFNv872H3mnHba1.jpg",
+          "character": "",
+          "credit_id": "68a52bd78fc65228f025ee97",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132644,
+          "known_for_department": "Acting",
+          "name": "王宗堯",
+          "original_name": "王宗堯",
+          "popularity": 1.0645,
+          "profile_path": "/n4XDAqFOwdpQcOcIv0ZwkHzQcV8.jpg",
+          "character": "",
+          "credit_id": "68a52be0835607b2a625eeab",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 937493,
+          "known_for_department": "Acting",
+          "name": "林耀聲",
+          "original_name": "林耀聲",
+          "popularity": 0.7882,
+          "profile_path": "/oY5P89Ec6urfbNWHHfa6SIDxtkk.jpg",
+          "character": "",
+          "credit_id": "68a52beae1d83167cea81464",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 68561,
+          "known_for_department": "Acting",
+          "name": "葛民輝",
+          "original_name": "葛民輝",
+          "popularity": 1.3761,
+          "profile_path": "/1lnpAb3knAXGXauaXX2NiGqpNQz.jpg",
+          "character": "",
+          "credit_id": "68a52bf275e83bd088696f2b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1381143,
+          "known_for_department": "Acting",
+          "name": "趙學而",
+          "original_name": "趙學而",
+          "popularity": 0.9504,
+          "profile_path": "/o5VVtpww8nYUA0flxqqeJ2FCNZz.jpg",
+          "character": "",
+          "credit_id": "68a52bfa96a842d80825ee9a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "",
+          "credit_id": "68a52c04c297d5156b697016",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "",
+          "credit_id": "68a52c1ec297d5156b697019",
+          "order": 13
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "玛嘉烈与大卫-绿豆",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Margaret & David - Green Bean",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

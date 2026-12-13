@@ -1,0 +1,158 @@
+{
+  "canonical_series_id": 106,
+  "title": "新紮師兄續集",
+  "english_title": "Police Cadet '85",
+  "normalized_key": "新紮師兄續集",
+  "md5": "f1cc14445d3756799e4ad862bab88d6a",
+  "matched": true,
+  "query": "新紮師兄續集",
+  "query_source": "title",
+  "tmdb_id": 318351,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 318351,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新扎师兄续集 新紮師兄續集 (1985)",
+        "overview": "",
+        "popularity": 0.5885,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "新扎师兄续集 新紮師兄續集 (1985)",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [
+      {
+        "id": 1575555,
+        "credit_id": "69ce01e308e3ebb26f4b4e37",
+        "name": "招振強",
+        "original_name": "招振強",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 2407913,
+        "credit_id": "69ce01f5c3dab73e5a8fe6a7",
+        "name": "梁材遠",
+        "original_name": "梁材遠",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "",
+    "genres": [],
+    "homepage": "",
+    "id": 318351,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "1985-01-01",
+    "last_episode_to_air": {
+      "id": 7101656,
+      "name": "第 40 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1985-01-01",
+      "episode_number": 40,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 318351,
+      "still_path": null
+    },
+    "name": "新扎师兄续集 新紮師兄續集 (1985)",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "新扎师兄续集 新紮師兄續集 (1985)",
+    "overview": "",
+    "popularity": 0.5885,
+    "poster_path": null,
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": null,
+        "episode_count": 1,
+        "id": 508435,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "张伟杰",
+          "credit_id": "69ce023ec3dab73e5a8fe6b0",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0245659",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 303666,
+      "tvrage_id": null,
+      "wikidata_id": "Q11084111",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "canonical_series_id": 52,
+  "title": "愛有明天2",
+  "english_title": "Love Is Hope 2",
+  "normalized_key": "愛有明天2",
+  "md5": "6a747873e96ce573ca97c30d999dad94",
+  "matched": true,
+  "query": "愛有明天2",
+  "query_source": "title",
+  "tmdb_id": 277976,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dyzHr2J4PAgzFQlADyjJDtSP9lk.jpg",
+        "genre_ids": [],
+        "id": 277976,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛有明天2",
+        "overview": "《愛有明天 2》將現今社會人有機會遇上的家庭、戀愛、學業等問題，以「媽媽 I Love You」、「望子成龍」、「父母提款機」、「天生我才」、「偶像我地支持你」、「心思思，有件事」、「頭可斷，血可流，文化不可不追求」及「課室以外」等八個故事帶出，並將正面解決問題的方式帶給觀眾，整劇温馨平實，真摯感人。",
+        "popularity": 2.8215,
+        "poster_path": "/yU6BNh2cQ1Zr4HVndPw19AF3rDv.jpg",
+        "first_air_date": "1993-10-04",
+        "softcore": false,
+        "name": "愛有明天 2",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dyzHr2J4PAgzFQlADyjJDtSP9lk.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1993-10-04",
+    "genres": [],
+    "homepage": "",
+    "id": 277976,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-11-22",
+    "last_episode_to_air": {
+      "id": 5784101,
+      "name": "第 8 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-11-22",
+      "episode_number": 8,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 277976,
+      "still_path": null
+    },
+    "name": "愛有明天 2",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛有明天2",
+    "overview": "《愛有明天 2》將現今社會人有機會遇上的家庭、戀愛、學業等問題，以「媽媽 I Love You」、「望子成龍」、「父母提款機」、「天生我才」、「偶像我地支持你」、「心思思，有件事」、「頭可斷，血可流，文化不可不追求」及「課室以外」等八個故事帶出，並將正面解決問題的方式帶給觀眾，整劇温馨平實，真摯感人。",
+    "popularity": 2.8215,
+    "poster_path": "/yU6BNh2cQ1Zr4HVndPw19AF3rDv.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-10-04",
+        "episode_count": 8,
+        "id": 430144,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/s5LyhcQ2umYFBkEZJgl6QouaqZq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "",
+          "credit_id": "67433e551bcb2c093805c9b2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1183233,
+          "known_for_department": "Acting",
+          "name": "鍾漢良",
+          "original_name": "鍾漢良",
+          "popularity": 3.4139,
+          "profile_path": "/d8rFMif2kYGpsXmSM8irbp0CCsm.jpg",
+          "character": "",
+          "credit_id": "67433e5c4d50ccd7da48af59",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "67433e661bcb2c093805c9ca",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "67433e77cbe7b00e3b61083d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "67433e881bcb2c093805c9d9",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1416948,
+          "known_for_department": "Acting",
+          "name": "翁杏蘭",
+          "original_name": "翁杏蘭",
+          "popularity": 0.3891,
+          "profile_path": "/4fllpUeEA6MF9vlcWKP95BWAqpX.jpg",
+          "character": "",
+          "credit_id": "697a363d93cbf574202b2011",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

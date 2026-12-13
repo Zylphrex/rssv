@@ -1,0 +1,718 @@
+{
+  "canonical_series_id": 159,
+  "title": "陸小鳳之鳳舞九天",
+  "english_title": "The Return Of Luk Siu Fung",
+  "normalized_key": "陸小鳳之鳳舞九天",
+  "md5": "7d83833c159ec907c24433f5012a3789",
+  "matched": true,
+  "query": "陸小鳳之鳳舞九天",
+  "query_source": "title",
+  "tmdb_id": 8333,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/V7hibE0LhPMesx9StyjFrufxeA.jpg",
+        "genre_ids": [],
+        "id": 8333,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "陸小鳳之鳳舞九天",
+        "overview": "王府失寶，繡花大盜屢犯奇案，京城鬨動。陸小鳳（萬梓良）追查此案，卻捲入兩大教派的爭鬥中。西方神教暗派組織『紅鞋』侵奪中原，一個中原隱形組織便加以還擊，盜取神教之羅剎玉牌，進而控制神教。風塵三俠 – 鳳、西門吹雪（惠天賜）、花滿樓被捲入漩渦；鳳等抽絲剝繭，得悉真相，力圖化解卻不果。同時，鳳與晶晶（陳秀珠）及薛冰（景黛音）三人之感情錯綜複雜，哀怨動人，晶、鳳雖深深相愛，晶卻因歷盡蒼桑而遠走樓蘭，鳳只能無限唏噓……",
+        "popularity": 11.9226,
+        "poster_path": "/j6Ro2Dq3PKrZawavT8awhxSvL4Y.jpg",
+        "first_air_date": "1986-03-17",
+        "softcore": false,
+        "name": "陸小鳳之鳳舞九天",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/24jIWO9sv0RVM97vYjR2Tfd9nyq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 229977,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "陸小鳳之鳳舞九天",
+        "overview": "103 名鏢師和價值聯城的珠寶在一夜之間人間蒸發。陸小鳳受太平世子所託，在某島上找到珠寶的下落，並迷戀上島主的愛妾沙曼（林美貞飾）。島主宮九（於榮光飾）誓言要陸小鳳生不如死，陸小鳳四處躲避宮九的追殺，並找了西門吹雪幫忙。\n\n最終查出宮九便是太平世子，而他原來是扶桑國後人吳明（陳茂林飾）安置在宮中的一粒棋子，以密謀刺殺皇上，完成扶桑國統一中原的美夢。",
+        "popularity": 2.9204,
+        "poster_path": "/q14Xguq8vLaxvu5SPerqOrLpUuP.jpg",
+        "first_air_date": "2001-01-01",
+        "softcore": false,
+        "name": "陸小鳳之鳳舞九天",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fUKeH80KM1zlYlw1M3OGnf6Dl6I.jpg",
+        "genre_ids": [],
+        "id": 316400,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "陸小鳳之鳳舞九天 (數碼修復版)",
+        "overview": "",
+        "popularity": 5.0102,
+        "poster_path": "/k7EI5C9fsIDuHxFW4craLUhe6of.jpg",
+        "first_air_date": "1986-03-17",
+        "softcore": false,
+        "name": "陸小鳳之鳳舞九天 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/V7hibE0LhPMesx9StyjFrufxeA.jpg",
+    "created_by": [
+      {
+        "id": 83601,
+        "credit_id": "525790aa760ee36aaa6cf518",
+        "name": "古龍",
+        "original_name": "古龍",
+        "gender": 2,
+        "profile_path": "/zAzcOcuJKutdzOu5lXsxxMGxgRP.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1986-03-17",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thereturnofluksiufung_102561/The-Return-Of-Luk-Siu-Fung/",
+    "id": 8333,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1986-05-09",
+    "last_episode_to_air": {
+      "id": 1870718,
+      "name": "小鳳突然失蹤",
+      "overview": "晶晶不忍殺流雲，放他離去，飛雄跟蹤而至，欲殺流雲及晶晶，流雲負傷殺死飛雄，晶晶百感交集。\n\n白少棠要吹雪往殺流雲，吹雪見少棠不仁不義，先將他殺死，再往找流雲決鬥，得悉流雲毒傷未除，才罷休離去。\n\n小鳳在與流雲決戰前夕，悄然失蹤，使能冷靜專心應約比武。而流雲與薛冰亦難捨難離，流雲答應薛冰必定會平安歸來，與她隱居珍寶島。\n\n小鳳與流雲決戰，小鳳於最後關頭施出絕招「鳳舞九天」，將流雲打下懸崖。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1986-05-09",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 41,
+      "season_number": 1,
+      "show_id": 8333,
+      "still_path": null
+    },
+    "name": "陸小鳳之鳳舞九天",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "陸小鳳之鳳舞九天",
+    "overview": "王府失寶，繡花大盜屢犯奇案，京城鬨動。陸小鳳（萬梓良）追查此案，卻捲入兩大教派的爭鬥中。西方神教暗派組織『紅鞋』侵奪中原，一個中原隱形組織便加以還擊，盜取神教之羅剎玉牌，進而控制神教。風塵三俠 – 鳳、西門吹雪（惠天賜）、花滿樓被捲入漩渦；鳳等抽絲剝繭，得悉真相，力圖化解卻不果。同時，鳳與晶晶（陳秀珠）及薛冰（景黛音）三人之感情錯綜複雜，哀怨動人，晶、鳳雖深深相愛，晶卻因歷盡蒼桑而遠走樓蘭，鳳只能無限唏噓……",
+    "popularity": 11.9226,
+    "poster_path": "/j6Ro2Dq3PKrZawavT8awhxSvL4Y.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1986-03-17",
+        "episode_count": 40,
+        "id": 84427,
+        "name": "第 1 季",
+        "overview": "王府失寶，繡花大盜屢犯奇案，京城鬨動。陸小鳳（萬梓良）追查此案，卻捲入兩大教派的爭鬥中。西方神教暗派組織『紅鞋』侵奪中原，一個中原隱形組織便加以還擊，盜取神教之羅剎玉牌，進而控制神教。風塵三俠 – 鳳、西門吹雪（惠天賜）、花滿樓被捲入漩渦；鳳等抽絲剝繭，得悉真相，力圖化解卻不果。同時，鳳與晶晶（陳秀珠）及薛冰（景黛音）三人之感情錯綜複雜，哀怨動人，晶、鳳雖深深相愛，晶卻因歷盡蒼桑而遠走樓蘭，鳳只能無限唏噓……",
+        "poster_path": "/rZ5P5aaBJNWU0aAIm0JP04dapFw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148886,
+          "known_for_department": "Acting",
+          "name": "萬梓良",
+          "original_name": "萬梓良",
+          "popularity": 2.4022,
+          "profile_path": "/jY5DKV1oioxxhD2xZdjBJPqVa8.jpg",
+          "character": "",
+          "credit_id": "628f3aacd48cee6cb204a465",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "628f3ab6d48cee6cb448002b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "",
+          "credit_id": "628f3ad81a324871cdd38aaa",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2522661,
+          "known_for_department": "Acting",
+          "name": "景黛音",
+          "original_name": "Mitra King Toi-Yam",
+          "popularity": 0.641,
+          "profile_path": "/quknwNX5uI9dH5GAQlAvqg1juYN.jpg",
+          "character": "",
+          "credit_id": "628f3ae89a64350065b89112",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2495153,
+          "known_for_department": "Acting",
+          "name": "容惠雯",
+          "original_name": "Yung Wai-Man",
+          "popularity": 0.6117,
+          "profile_path": "/gAtdT15Hxyyxp1378Owh6Ki3Eh0.jpg",
+          "character": "",
+          "credit_id": "628f3b0dd48cee6cb3b84789",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "",
+          "credit_id": "628f3b18ed2ac216b9fe03db",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "628f3b34d48cee6cb204a4f2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173203,
+          "known_for_department": "Acting",
+          "name": "惠天賜",
+          "original_name": "惠天賜",
+          "popularity": 1.2306,
+          "profile_path": "/pO6CScPtDMQ8NMyjjxkjkdi6xwH.jpg",
+          "character": "",
+          "credit_id": "64358aa6ec8a43023ccd37cf",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "",
+          "credit_id": "64358ab906f98400b323160c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "64358b49e6357100b447e8ad",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109301,
+          "known_for_department": "Acting",
+          "name": "吳家麗",
+          "original_name": "吳家麗",
+          "popularity": 2.6136,
+          "profile_path": "/qLyGOZWhRCntGJDNYH9YErfPqec.jpg",
+          "character": "",
+          "credit_id": "64358b54af432400e02d4d92",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3971206,
+          "known_for_department": "Acting",
+          "name": "梁潔華",
+          "original_name": "Kit-wah Leung",
+          "popularity": 0.5598,
+          "profile_path": "/40FpOBZTXP8g0lhujARoZNZr4Iv.jpg",
+          "character": "",
+          "credit_id": "64358b5a92e55b01132fc1f9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1711713,
+          "known_for_department": "Directing",
+          "name": "梁鴻華",
+          "original_name": "梁鴻華",
+          "popularity": 1.5009,
+          "profile_path": "/nlPVD0iGDwXE9S27I6To3MsuAUx.jpg",
+          "character": "",
+          "credit_id": "64358b60e635710093afd6b1",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "64358b7fec8a43023ccd3827",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "64358b89e6357100f27a1beb",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 88495,
+          "known_for_department": "Acting",
+          "name": "吳君如",
+          "original_name": "吳君如",
+          "popularity": 3.3047,
+          "profile_path": "/4x5DKG7EFjYxOa9RfV0YkKyheEG.jpg",
+          "character": "",
+          "credit_id": "64358b8fec8a430219268537",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1675350,
+          "known_for_department": "Acting",
+          "name": "高妙思",
+          "original_name": "Ronna Ko",
+          "popularity": 0.8019,
+          "profile_path": "/6LlY3uf9XL3tfNzrtSh277KOKLs.jpg",
+          "character": "",
+          "credit_id": "64358b95af4324009aad2a7c",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "64358b9dec8a4301f63b4b3b",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1624693,
+          "known_for_department": "Acting",
+          "name": "司馬燕",
+          "original_name": "司馬燕",
+          "popularity": 1.3901,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64358ba4e6357100778bae8d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "64358baf06f9840076953be9",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2326860,
+          "known_for_department": "Acting",
+          "name": "何廣倫",
+          "original_name": "Hoh Gong-Lun",
+          "popularity": 0.2448,
+          "profile_path": "/u4ddfCiazhFHvqM75fIRLnxNHY5.jpg",
+          "character": "",
+          "credit_id": "64358bbeaf4324009aad2a9e",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404424,
+          "known_for_department": "Acting",
+          "name": "黃愷欣",
+          "original_name": "黃愷欣",
+          "popularity": 1.1738,
+          "profile_path": "/syadvZaxfRwwXYlrqEWY964yA5d.jpg",
+          "character": "",
+          "credit_id": "64358bc906f98401108b1b3d",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "64358bd0af432400e02d4dd4",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "64358bd806f98400d238b23a",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "64358be2e6357100d32d52e7",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "64358be892e55b00d5189f48",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "",
+          "credit_id": "64358bf2ec8a43025fb858f3",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "",
+          "credit_id": "64358bfae6357101110e785d",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240620,
+          "known_for_department": "Acting",
+          "name": "梁少狄",
+          "original_name": "梁少狄",
+          "popularity": 0.6572,
+          "profile_path": "/bPXUfRf3PR0zME8v5mxGmQS7NKZ.jpg",
+          "character": "",
+          "credit_id": "64358c0206f98400b32316f1",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "64358c11cca7de012642162a",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "64358c1992e55b01132fc26c",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "",
+          "credit_id": "64358c21e6357100778baeed",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "64358c28cca7de00bd214903",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "64358c2ecca7de010375d4b9",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "",
+          "credit_id": "64358c3aaf4324009aad2aed",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "64358c4506f98400f1f30711",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "64358c4ce6357100b447e945",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "64358c5bec8a4301f63b4bb8",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a386af5d713439a61e8d",
+          "order": 38
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1063349,
+          "known_for_department": "Directing",
+          "name": "鄧衍成",
+          "original_name": "鄧衍成",
+          "popularity": 1.1214,
+          "profile_path": "/vE5OZtMj3Tv2dmIrWJ38ThumrKv.jpg",
+          "credit_id": "63e46d9065686e0085a8b50b",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "",
+      "freebase_mid": "/m/04zw3bv",
+      "freebase_id": "/en/the_return_of_luk_siu_fung",
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

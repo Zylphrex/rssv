@@ -1,0 +1,344 @@
+{
+  "canonical_series_id": 300,
+  "title": "奸人堅",
+  "english_title": "Men Don't Cry",
+  "normalized_key": "奸人堅",
+  "md5": "fe53d468fb0de954715470f82d624a9a",
+  "matched": true,
+  "query": "奸人堅",
+  "query_source": "title",
+  "tmdb_id": 15397,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AdzrDpPAyoo707zaHqiYc4mLEBv.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 15397,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "奸人堅",
+        "overview": "民國初年，廣州「旗下街」第一惡人奸人堅無人不識。黃飛鴻為了令奸人堅改邪歸正，鋭意收他為徒，但堅拜到飛鴻門下的目的只為令他身敗名裂。一次，堅以為飛鴻會為一己之私利而屈服，但飛鴻以超人的意志，戰勝了堅的奸計，令他開始反思自己一切的所作所為。堅終於大徹大悟，立心改邪歸正。可惜眾人一時間無法接受，更立心對抗。此時旗下街發生多蹤人口失蹤案，堅意外地知道案件另有內情，決定在眾人面前做回無惡不作的奸人堅……",
+        "popularity": 6.7172,
+        "poster_path": "/noIK18JwJXwGRM6Hh0Qe35O4ACh.jpg",
+        "first_air_date": "2007-10-08",
+        "softcore": false,
+        "name": "奸人堅",
+        "vote_average": 10.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/AdzrDpPAyoo707zaHqiYc4mLEBv.jpg",
+    "created_by": [
+      {
+        "id": 2064059,
+        "credit_id": "6594d509a698cf352f4398c3",
+        "name": "林志華",
+        "original_name": "林志華",
+        "gender": 2,
+        "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2007-10-08",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/mendontcry_102301/%E5%A5%B8%E4%BA%BA%E5%A0%85",
+    "id": 15397,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-11-05",
+    "last_episode_to_air": {
+      "id": 4758449,
+      "name": "第 21 集",
+      "overview": "滕原揭穿德才的真面目後，要德才與奸人堅立即合作「交貨」，德才本欲提議暫時罷手，但奸人堅卻指可用德才所辦的「百老薈」，捉走所有老人來充數，德才本欲反對，但在滕原的堅持下，無奈下答應出手。「百老薈」舉辦回鄉探親團，眾老人家紛紛參與，卻不知這只是一個陰謀。到了探親團當日，奸人堅藉故讓玉翠得知，探親團是捉走老人家的陷阱，可是玉翠仍未趕得及通知飛鴻時，已被德才接往自己家中。玉翠在德才家中赫然發現，他的妻子被綁在房內，德才馬上反面，將玉翠綁起，幸得奸人堅早已跟蹤而至，令玉翠憑自己之力，逃出德才家向飛鴻告密。「百老薈」眾人被困，眾人來到約定地點，堅本想偷偷替老人鬆綁，但被德才發現，並要將奸人堅捉住。老人伺亂逃走，原來德才早有準備，在船上放有炸彈，飛鴻等人趕至，看著船隻爆炸，德才見事敗立即追殺堅。飛鴻追截兩人，兩人各執一詞，最後堅以死明志，德才認罪自殺。事後，飛鴻聲稱奸人堅已經「消失於世」，但十年後，香港卻出現一個慈善家「菅仁堅」。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-11-05",
+      "episode_number": 21,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15397,
+      "still_path": "/vMJaKjw99I49nokPi5wbIEUn5UY.jpg"
+    },
+    "name": "奸人堅",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 21,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "奸人堅",
+    "overview": "民國初年，廣州「旗下街」第一惡人奸人堅無人不識。黃飛鴻為了令奸人堅改邪歸正，鋭意收他為徒，但堅拜到飛鴻門下的目的只為令他身敗名裂。一次，堅以為飛鴻會為一己之私利而屈服，但飛鴻以超人的意志，戰勝了堅的奸計，令他開始反思自己一切的所作所為。堅終於大徹大悟，立心改邪歸正。可惜眾人一時間無法接受，更立心對抗。此時旗下街發生多蹤人口失蹤案，堅意外地知道案件另有內情，決定在眾人面前做回無惡不作的奸人堅……",
+    "popularity": 6.7172,
+    "poster_path": "/noIK18JwJXwGRM6Hh0Qe35O4ACh.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-10-08",
+        "episode_count": 21,
+        "id": 26941,
+        "name": "第 1 季",
+        "overview": "惡霸奸人堅（黃子華 飾）是廣州旗下街的一霸，他雖然不學無術，但仗著奸詐的腦袋，多年來聚集起一眾無賴，橫行旗下街。這日奸人堅打著“打敗廣東十虎黃麒英”的招牌招搖過市時，被初來廣州的黃飛鴻（林嘉華 飾）見到，為了幫父親出口氣，飛鴻教訓了奸人堅一頓，令奸人堅好不丟臉。隨後，奸人堅為了爭回一口氣，偷走了飛鴻父親黃麒英的神位，並在再次挑戰飛鴻時用它來作擋箭牌威脅他，終於打敗了飛鴻出了一口惡氣，而飛鴻則被眾人認為是懦夫。\n\n警察廳廳長認為旗下街的一間姑婆屋檔了他的官運，欲除之而後快，於是找來奸人堅幫他去收回姑婆屋。姑婆屋的主人是剛才南洋歸來的阿翠（葉童 飾），這是她買來供一班姑婆們養老用的。奸人堅用盡辦法和阿翠鬥氣都沒有拿到姑婆屋的屋契，於是，一條毒計又誕生了。",
+        "poster_path": "/rBKfq0SyTGKjN6D4SaTF24vvA5g.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110847,
+          "known_for_department": "Acting",
+          "name": "黃子華",
+          "original_name": "黃子華",
+          "popularity": 1.8783,
+          "profile_path": "/7mped66Uz3YHCNFzOiAJRGNK1bW.jpg",
+          "character": "Ho Kei-Kin 何其堅 / 奸人堅",
+          "credit_id": "5258397d760ee36aaa97b8f9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83696,
+          "known_for_department": "Acting",
+          "name": "葉童",
+          "original_name": "葉童",
+          "popularity": 2.7554,
+          "profile_path": "/10iQp4s5JUWG9ACpvHwOjFieV4Q.jpg",
+          "character": "Ling Yu-Cui 凌玉翠",
+          "credit_id": "61f635ce5aadc4006c03f5b4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "Wong Fei-Hung 黃飛鴻",
+          "credit_id": "61f635f2c392660049682c06",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240093,
+          "known_for_department": "Acting",
+          "name": "楊秀惠",
+          "original_name": "楊秀惠",
+          "popularity": 1.0035,
+          "profile_path": "/qLhex12qwHLJK1Fd0XVSrJP6Fne.jpg",
+          "character": "Ling Yu-Bi 凌玉碧",
+          "credit_id": "5258397d760ee36aaa97b8d9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240091,
+          "known_for_department": "Acting",
+          "name": "李思欣",
+          "original_name": "李思欣",
+          "popularity": 0.6204,
+          "profile_path": "/jSAD534Mg8ZZmuZB16e9LWJkCpo.jpg",
+          "character": "霍珍妮",
+          "credit_id": "62bc177c8b959e0093efb106",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "So 牙擦蘇 / 蘇飛 / 李小嬌",
+          "credit_id": "5258397d760ee36aaa97b8e9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "金錢豹",
+          "credit_id": "62bc1ce3e1faed1dc4be7210",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Huang Zhi-Mo 黃志摩",
+          "credit_id": "61f6366e37b3a90045a4fb37",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "鬼腳七 / 陳七",
+          "credit_id": "61f63658dfaae9009c4e3ed9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 109507,
+          "known_for_department": "Acting",
+          "name": "彭罡原",
+          "original_name": "Byron Pang",
+          "popularity": 0.4663,
+          "profile_path": "/mmjdbEDWg05SBdbEI24YtE8qzQF.jpg",
+          "character": "Ling Yun-Jie 凌雲階",
+          "credit_id": "61f6362857d378001cefbb4c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "62fb207b6e938a007a3be588",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3605535,
+          "known_for_department": "Directing",
+          "name": "林志華",
+          "original_name": "林志華",
+          "popularity": 0.0645,
+          "profile_path": null,
+          "credit_id": "62bc155d8b959e0062b40a42",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/03cc97_",
+      "freebase_id": "/en/men_dont_cry",
+      "tvdb_id": 257285,
+      "tvrage_id": null,
+      "wikidata_id": "Q1906007",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "奸人堅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "奸人堅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Men Don't Cry",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

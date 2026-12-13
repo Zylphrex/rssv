@@ -1,0 +1,329 @@
+{
+  "canonical_series_id": 450,
+  "title": "智能愛人",
+  "english_title": "AI Romantic",
+  "normalized_key": "智能愛人",
+  "md5": "5ebb59d4d0339e1e57ee358621ce7f5a",
+  "matched": true,
+  "query": "智能愛人",
+  "query_source": "title",
+  "tmdb_id": 125380,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A2zCgxBqo0gJKFhyARggT6Mhn0x.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10765
+        ],
+        "id": 125380,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "智能愛人",
+        "overview": "故事設定在人工智能已深度融入日常生活的未來世界，高端智能人被廣泛應用於服務生、保安、家庭管家等行業。奇點科技公司研發的ASI系列強智能人阿寶（李佳芯 飾）在出廠運送途中意外走失，被公司小職員古家廉（陸永 飾）撞倒後帶回家中藏匿。古家是一個住在出租屋裡的基層家庭，成員各懷怪癖：祖母余鳳釵（盧宛茵 飾）靠做法事騙錢，父親古學禮（蔣志光 飾）是商場保安，姐姐古家儀（麥美恩 飾）是十八線模特兼演員，一家人各有各的煩惱。阿寶為協助古家四名家族成員執行各項奇怪任務，啟動自我學習功能，漸漸在相處中學會了七情六慾，更對主人家廉萌生了愛意。\n\n與此同時，阿寶的走失引起了奇點公司高層的注意，嚴厲的女強人上司多姐（馮盈盈 飾）奉命追查。多姐對家廉窮追不捨，誓要毀掉走失的資產。面對重重危機，阿寶卻偵測到自己身中電腦病毒，時間正在快速流逝。在自我生命與愛情之間，阿寶將面臨抉擇。",
+        "popularity": 4.3951,
+        "poster_path": "/wE7Utzo4kyFlOdqkruZpVIA7Qya.jpg",
+        "first_air_date": "2021-04-23",
+        "softcore": false,
+        "name": "智能愛人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x2qrI0gQ1tK1NXuSALhZk6Eq4mG.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 96160,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "나 홀로 그대",
+        "overview": "難搞的發明家以自己的外貌為本打造了全像模型，而一名孤單的女子與此模型有了交情，戀情也因此意外萌芽。",
+        "popularity": 5.293,
+        "poster_path": "/AldimT3KWRlCDIxRuqdzzQvPKso.jpg",
+        "first_air_date": "2020-02-07",
+        "softcore": false,
+        "name": "我的智能情人",
+        "vote_average": 8.5,
+        "vote_count": 893
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/A2zCgxBqo0gJKFhyARggT6Mhn0x.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-04-23",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/airomantic_131625/AI-Romantic/",
+    "id": 125380,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-06-03",
+    "last_episode_to_air": {
+      "id": 2944546,
+      "name": "阿寶病毒指數終達上限",
+      "overview": "(大結局) 學禮勸服阿寶往見家廉最後一面，阿寶自知病毒指數已達上限，故要求家廉批準她自行毀滅，家廉萬般不捨……七年後，澳洲有人發現一封瓶中信，經解讀後，發現是阿寶與家廉的甜蜜回憶。在眾多用家要求下，奇點決定把阿寶量產化……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-06-03",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 125380,
+      "still_path": null
+    },
+    "name": "智能愛人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "智能愛人",
+    "overview": "故事設定在人工智能已深度融入日常生活的未來世界，高端智能人被廣泛應用於服務生、保安、家庭管家等行業。奇點科技公司研發的ASI系列強智能人阿寶（李佳芯 飾）在出廠運送途中意外走失，被公司小職員古家廉（陸永 飾）撞倒後帶回家中藏匿。古家是一個住在出租屋裡的基層家庭，成員各懷怪癖：祖母余鳳釵（盧宛茵 飾）靠做法事騙錢，父親古學禮（蔣志光 飾）是商場保安，姐姐古家儀（麥美恩 飾）是十八線模特兼演員，一家人各有各的煩惱。阿寶為協助古家四名家族成員執行各項奇怪任務，啟動自我學習功能，漸漸在相處中學會了七情六慾，更對主人家廉萌生了愛意。\n\n與此同時，阿寶的走失引起了奇點公司高層的注意，嚴厲的女強人上司多姐（馮盈盈 飾）奉命追查。多姐對家廉窮追不捨，誓要毀掉走失的資產。面對重重危機，阿寶卻偵測到自己身中電腦病毒，時間正在快速流逝。在自我生命與愛情之間，阿寶將面臨抉擇。",
+    "popularity": 4.3951,
+    "poster_path": "/wE7Utzo4kyFlOdqkruZpVIA7Qya.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-04-23",
+        "episode_count": 30,
+        "id": 194505,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wE7Utzo4kyFlOdqkruZpVIA7Qya.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "",
+          "credit_id": "609b111467203d007878bb30",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173596,
+          "known_for_department": "Acting",
+          "name": "陸永",
+          "original_name": "陸永",
+          "popularity": 1.276,
+          "profile_path": "/lLMSaX0ONn2rStJxb5V4VvbtHls.jpg",
+          "character": "",
+          "credit_id": "609b11205b2f47002949b94b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070449,
+          "known_for_department": "Acting",
+          "name": "馮盈盈",
+          "original_name": "馮盈盈",
+          "popularity": 1.2363,
+          "profile_path": "/gXuY9TOeS0CP7hrq2pzg3rTnkT4.jpg",
+          "character": "",
+          "credit_id": "609b117d8dbc33005858abd7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202563,
+          "known_for_department": "Acting",
+          "name": "關楚耀",
+          "original_name": "關楚耀",
+          "popularity": 0.6232,
+          "profile_path": "/pa44Xldmju81VBia4qQBuv8gbgc.jpg",
+          "character": "",
+          "credit_id": "609b53f32222f6002aff48bc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196016,
+          "known_for_department": "Acting",
+          "name": "麥美恩",
+          "original_name": "麥美恩",
+          "popularity": 0.9706,
+          "profile_path": "/zhx0RbFuAB3NpsShaNwDts9PcdW.jpg",
+          "character": "",
+          "credit_id": "611ce7c985c0a200463cbcd1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "611ce7d3514c4a007f5a0449",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "",
+          "credit_id": "611ce7db514c4a00299ed702",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2165679,
+          "known_for_department": "Acting",
+          "name": "簡淑兒",
+          "original_name": "簡淑兒",
+          "popularity": 0.6572,
+          "profile_path": "/hhpFepjAl8YDSojSZbOuCiOh0c1.jpg",
+          "character": "",
+          "credit_id": "611ce8123a4a120046dda41f",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2264543,
+          "known_for_department": "Writing",
+          "name": "Yiu-leung Tong",
+          "original_name": "Yiu-leung Tong",
+          "popularity": 0.0386,
+          "profile_path": null,
+          "credit_id": "611ce6e9cca7de007cf0da4b",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 401754,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "AI Romantic",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "智能愛(AI)人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "智能愛人",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

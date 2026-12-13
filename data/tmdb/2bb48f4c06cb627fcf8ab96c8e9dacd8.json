@@ -1,0 +1,458 @@
+{
+  "canonical_series_id": 888,
+  "title": "天地豪情",
+  "english_title": "Secret Of The Heart",
+  "normalized_key": "天地豪情",
+  "md5": "2bb48f4c06cb627fcf8ab96c8e9dacd8",
+  "matched": true,
+  "query": "天地豪情",
+  "query_source": "title",
+  "tmdb_id": 42161,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sE3eCrO4I1D9LiubHAAefwRcWJ4.jpg",
+        "genre_ids": [
+          18,
+          80,
+          10759
+        ],
+        "id": 42161,
+        "origin_country": [
+          "HK",
+          "CN"
+        ],
+        "original_language": "cn",
+        "original_name": "天地豪情",
+        "overview": "甘量宏（張家輝 飾）雖然是航空業龍頭老大甘樹培（秦沛 飾）的獨生子，然而性格開朗又平易近人，毫無架子。偶然與雄（陳錦鴻飾）相識便成為好友。與宏相比，雄的家世要普通得多，然而卻擁有一個幸福的家庭，有疼愛自己的母親媚（雪妮 飾），有省儉節約等待結婚的長姐鳴（郭藹明飾），有聰慧漂亮身為空姐的二姐慧（周海媚 飾），一家其樂融融。好賭的文（羅嘉良飾）與鳴是鬥氣冤家，連累鳴虧蝕多年積蓄，更害她被未婚夫拋棄。然而命運早有轉折。鳴進入甘樹培的弟弟生（黃日華飾）公司做秘書，更因緣分發展成為夫妻。卻不料妹妹慧一直暗戀生，更曾醉酒發生關係，然而為了維護姐姐的婚姻，慧選擇了逃離。雄愛上了空姐孫樺（蔡少芬飾），然而孫樺愛慕虛榮，雄的家世不能令她得到滿足。孫樺與宏熱戀。然而更大的命運轉折出現，原來雄才是甘樹培的親生兒子，當年媚將兩個嬰兒私自掉包以作報復。這個事實的揭開，令這些年輕兒女的生活從此天翻地覆，上一代的恩怨與孽障嫁接到下一代身上，繼續綿延。。",
+        "popularity": 14.5127,
+        "poster_path": "/mAo7Tq0RjvqRC2MQIZgR3jMM7Az.jpg",
+        "first_air_date": "1998-02-16",
+        "softcore": false,
+        "name": "天地豪情",
+        "vote_average": 7.8,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sE3eCrO4I1D9LiubHAAefwRcWJ4.jpg",
+    "created_by": [
+      {
+        "id": 1166325,
+        "credit_id": "5de5309b7646fd001594f0e3",
+        "name": "戚其義",
+        "original_name": "戚其義",
+        "gender": 2,
+        "profile_path": "/tqzySnsIP0xEdb97IUxUTBt64RG.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1998-02-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/secretoftheheart0002_113528/SECRET-OF-THE-HEART/",
+    "id": 42161,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1998-05-12",
+    "last_episode_to_air": {
+      "id": 2498229,
+      "name": "第 62 集",
+      "overview": "樹生截斷銀行出數，家雄唯有向尚文求助，尚文報警，量宏與警察糾纏間受重傷，家雄自此沒有孫樺下落，並埋怨尚文間接害死孫樺。尚文十分歉疚，決定退出三角戀，讓樹生與嘉鳴復合，獨自返回加拿大。幾年後，樹生在加拿大找尚文，勸尚文回港找嘉鳴。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1998-05-12",
+      "episode_number": 62,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 42161,
+      "still_path": "/hz5T1Zn5kD1GSYMXJNDTgrUIHZy.jpg"
+    },
+    "name": "天地豪情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 62,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK",
+      "CN"
+    ],
+    "original_language": "cn",
+    "original_name": "天地豪情",
+    "overview": "甘量宏（張家輝 飾）雖然是航空業龍頭老大甘樹培（秦沛 飾）的獨生子，然而性格開朗又平易近人，毫無架子。偶然與雄（陳錦鴻飾）相識便成為好友。與宏相比，雄的家世要普通得多，然而卻擁有一個幸福的家庭，有疼愛自己的母親媚（雪妮 飾），有省儉節約等待結婚的長姐鳴（郭藹明飾），有聰慧漂亮身為空姐的二姐慧（周海媚 飾），一家其樂融融。好賭的文（羅嘉良飾）與鳴是鬥氣冤家，連累鳴虧蝕多年積蓄，更害她被未婚夫拋棄。然而命運早有轉折。鳴進入甘樹培的弟弟生（黃日華飾）公司做秘書，更因緣分發展成為夫妻。卻不料妹妹慧一直暗戀生，更曾醉酒發生關係，然而為了維護姐姐的婚姻，慧選擇了逃離。雄愛上了空姐孫樺（蔡少芬飾），然而孫樺愛慕虛榮，雄的家世不能令她得到滿足。孫樺與宏熱戀。然而更大的命運轉折出現，原來雄才是甘樹培的親生兒子，當年媚將兩個嬰兒私自掉包以作報復。這個事實的揭開，令這些年輕兒女的生活從此天翻地覆，上一代的恩怨與孽障嫁接到下一代身上，繼續綿延。。",
+    "popularity": 14.5127,
+    "poster_path": "/mAo7Tq0RjvqRC2MQIZgR3jMM7Az.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1998-02-16",
+        "episode_count": 62,
+        "id": 52034,
+        "name": "第 1 季",
+        "overview": "《天地豪情》 (英文：Secret Of The Heart) 是一部由香港電視廣播有限公司於 1997 年（TVB）制作的時裝劇，於 1998 年 2 月 16 日至 1998 年 5 月 9 日晚上首播，及於 2003 年 2 月 7 日至 2003 年 5 月 23 日深夜在翡翠台重播，共 61 集。劇中人物關係十分復雜，講述了甘家，程家這些家族兒女之間的愛恨情仇。",
+        "poster_path": "/mAo7Tq0RjvqRC2MQIZgR3jMM7Az.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "Johnny Ching",
+          "credit_id": "52596049760ee3466195de29",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "Winson Cheuk",
+          "credit_id": "52596049760ee3466195de39",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Kelly Tung",
+          "credit_id": "52596049760ee3466195de49",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "Diana Suen",
+          "credit_id": "52596049760ee3466195de59",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "Michael Kam",
+          "credit_id": "52596049760ee3466195de69",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72731,
+          "known_for_department": "Acting",
+          "name": "張家輝",
+          "original_name": "張家輝",
+          "popularity": 2.5536,
+          "profile_path": "/yjjSMT1bCX7vlJMVt2BiPVwOATo.jpg",
+          "character": "Kelvin Kam",
+          "credit_id": "52596049760ee3466195de79",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 263591,
+          "known_for_department": "Acting",
+          "name": "郭藹明",
+          "original_name": "郭藹明",
+          "popularity": 1.3562,
+          "profile_path": "/qLvidMwwS5IrF48UQgBT2fy8lEi.jpg",
+          "character": "Abby Ching",
+          "credit_id": "5de534e1a7e36300196d9281",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Kam Shu-pui",
+          "credit_id": "52596049760ee3466195de89",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "Koo Yuk-mei",
+          "credit_id": "5de534d511386c0011512e5f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "Joe Kam",
+          "credit_id": "5de5348dcf4b8b0011249bc6",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553201,
+          "known_for_department": "Acting",
+          "name": "林曉峰",
+          "original_name": "林曉峰",
+          "popularity": 1.7305,
+          "profile_path": "/3WZd6N5SEYtk5sZdg4cm8qPJf4D.jpg",
+          "character": "Cheuk Seung-mo",
+          "credit_id": "5de534a1a7e36300196d9202",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Cheuk Yat-fu",
+          "credit_id": "5de534bc0cd44600193b5086",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130644,
+          "known_for_department": "Acting",
+          "name": "周海媚",
+          "original_name": "周海媚",
+          "popularity": 1.9863,
+          "profile_path": "/dnFezR991ruBRKO8Y4CohyNhBSa.jpg",
+          "character": "Mandy Ching",
+          "credit_id": "5de534f2a7e36300146df976",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "Apple Ko",
+          "credit_id": "5de5352611386c00165146e4",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "61dd5a54258823001de9a301",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "私家侦探",
+          "credit_id": "621af37fa885870042210bb4",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "",
+          "credit_id": "642a94cb01b1ca0113cc8bf2",
+          "order": 16
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166325,
+          "known_for_department": "Creator",
+          "name": "戚其義",
+          "original_name": "戚其義",
+          "popularity": 0.8959,
+          "profile_path": "/tqzySnsIP0xEdb97IUxUTBt64RG.jpg",
+          "credit_id": "5de530ac0cd44600123b805a",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6535652,
+          "known_for_department": "Writing",
+          "name": "麥志誠",
+          "original_name": "麥志誠",
+          "popularity": 0.0931,
+          "profile_path": null,
+          "credit_id": "6ac7dfe968be959dd358b0d6",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1634892,
+          "known_for_department": "Writing",
+          "name": "周旭明",
+          "original_name": "Chow Yuk-Ming",
+          "popularity": 0.2017,
+          "profile_path": null,
+          "credit_id": "6adcb42267f4dc36e9b668a1",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2295877,
+          "known_for_department": "Writing",
+          "name": "鮑偉聰",
+          "original_name": "鮑偉聰",
+          "popularity": 0.6626,
+          "profile_path": "/rs0eCeN0OrR7136fkdWoor3eKov.jpg",
+          "credit_id": "6adcb431b6baa82e2f2adf2e",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1790574",
+      "freebase_mid": "/m/04g0xqw",
+      "freebase_id": "/en/secret_of_the_heart",
+      "tvdb_id": 250347,
+      "tvrage_id": null,
+      "wikidata_id": "Q4739025",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "天地豪情",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

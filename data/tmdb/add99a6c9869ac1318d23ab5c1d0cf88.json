@@ -1,0 +1,539 @@
+{
+  "canonical_series_id": 605,
+  "title": "圆月弯刀",
+  "english_title": "Against the Blade of Honour",
+  "normalized_key": "圆月弯刀",
+  "md5": "add99a6c9869ac1318d23ab5c1d0cf88",
+  "matched": true,
+  "query": "圆月弯刀",
+  "query_source": "title",
+  "tmdb_id": 15580,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/to9R1cvZfPATYBxNTx88sDUVzo8.jpg",
+        "genre_ids": [
+          10759,
+          10765
+        ],
+        "id": 15580,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "圓月彎刀",
+        "overview": "丁鵬憑「天外流星」劍揚名江湖，怎知被初戀情人秦可情出賣，敗於可情丈夫柳若鬆手下。丁鵬被打下山崖，漂流到「忘憂島」，獲島主傳授彎刀刀法，並贏得島主女兒青青的芳心，後丁鵬與青青回中原報仇，大敗柳若松。丁鵬驚訝自己的彎刀刀法如此厲害，決定問鼎武林盟主之寶座。\n\n丁鵬後來獲悉忘憂島主及青青乃魔教中人，彎刀乃魔教武功，故遷怒於青青，青青因深愛丁鵬，情願消失於江湖以成全丁鵬成為武林盟主。及後丁鵬發現自己是「魔教之子」，為不欲失去眼前一切，唯有以亦正亦邪身份出現，但內心卻受盡正邪相沖的煎熬，究竟他最後能否戰勝心魔與青青重聚呢？",
+        "popularity": 8.8019,
+        "poster_path": "/qk5047uTDCV2Gsu7N64M2aS0DQY.jpg",
+        "first_air_date": "1997-09-08",
+        "softcore": false,
+        "name": "圓月彎刀",
+        "vote_average": 6.2,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qH8P2dXCH33CU9o82orI5PxA2Zz.jpg",
+        "genre_ids": [],
+        "id": 320588,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "圓月彎刀 (數碼修復版)",
+        "overview": "",
+        "popularity": 3.4028,
+        "poster_path": "/3ULfTL9JovDnYkWgKssMPw57Xon.jpg",
+        "first_air_date": "1997-09-08",
+        "softcore": false,
+        "name": "圓月彎刀 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/to9R1cvZfPATYBxNTx88sDUVzo8.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "1997-09-08",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/againstthebladeofhonour_103641/Against-The-Blade-Of-Honour/",
+    "id": 15580,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-10-03",
+    "last_episode_to_air": {
+      "id": 540265,
+      "name": "第 20 集",
+      "overview": "十年後，江湖出現了一間「無命客棧」，專門是用來收容一些身處險境的流浪人士，這店主人便是丁鵬，他帶同青青在這裏一住便十年了。今日命來到這客棧，看見他們，不欲打擾。但剛逢青頭痛，身為醫師的他便為青醫治。而行卻四出找丁，也來到這裏，二人一戰勢在所難免。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-10-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 15580,
+      "still_path": "/2Xj4ZduL1btj8BXEblusqPEBJd.jpg"
+    },
+    "name": "圓月彎刀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "圓月彎刀",
+    "overview": "丁鵬憑「天外流星」劍揚名江湖，怎知被初戀情人秦可情出賣，敗於可情丈夫柳若鬆手下。丁鵬被打下山崖，漂流到「忘憂島」，獲島主傳授彎刀刀法，並贏得島主女兒青青的芳心，後丁鵬與青青回中原報仇，大敗柳若松。丁鵬驚訝自己的彎刀刀法如此厲害，決定問鼎武林盟主之寶座。\n\n丁鵬後來獲悉忘憂島主及青青乃魔教中人，彎刀乃魔教武功，故遷怒於青青，青青因深愛丁鵬，情願消失於江湖以成全丁鵬成為武林盟主。及後丁鵬發現自己是「魔教之子」，為不欲失去眼前一切，唯有以亦正亦邪身份出現，但內心卻受盡正邪相沖的煎熬，究竟他最後能否戰勝心魔與青青重聚呢？",
+    "popularity": 8.8019,
+    "poster_path": "/qk5047uTDCV2Gsu7N64M2aS0DQY.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-09-08",
+        "episode_count": 20,
+        "id": 27122,
+        "name": "第 1 季",
+        "overview": "丁鵬（古天樂飾）憑“天外流星”劍揚名江湖，怎知被初戀情人秦可情（温碧霞飾）出賣，敗於柳若松（張兆輝飾）手下，丁鵬被打下山崖，漂流到“忘憂島”，獲島主傳授彎刀刀法，並贏得島主女兒青青（梁小冰飾）的芳心，後丁鵬與青青回中原報仇，大敗柳若松。丁鵬驚訝自己的彎刀刀法如此厲害，決定問鼎武林。丁鵬獲悉彎刀乃魔教武功，遷怒於青青，青青因深愛丁鵬，情願消失江湖以成全丁鵬成為武林盟主。及後丁鵬發現自己是“魔教之子”，為不欲失去眼前一切，唯有以亦正亦邪身份出現，但內心卻受盡正邪相衝的煎熬，他能否戰勝心魔，與青青又會否重聚呢。",
+        "poster_path": "/qk5047uTDCV2Gsu7N64M2aS0DQY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.2,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "丁鹏",
+          "credit_id": "5b93f1070e0a26197300b131",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227780,
+          "known_for_department": "Acting",
+          "name": "溫碧霞",
+          "original_name": "溫碧霞",
+          "popularity": 2.184,
+          "profile_path": "/txSDR7eyQT9YqaYShK084gooPbz.jpg",
+          "character": "秦可情",
+          "credit_id": "5d5f62ce69d280124dff6305",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "青青",
+          "credit_id": "5bb1ec8ec3a36814230136a0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "柳若松",
+          "credit_id": "5b93f172c3a368567c00bdac",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "",
+          "credit_id": "60c597c048333a002a3977f8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "60c597cd944a5700407e17ed",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 109093,
+          "known_for_department": "Acting",
+          "name": "鄭雷",
+          "original_name": "鄭雷",
+          "popularity": 1.5192,
+          "profile_path": "/ruaPVmKarpyD3Q9iviEDcpm5HZw.jpg",
+          "character": "",
+          "credit_id": "60c59946f5cb210078b21657",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1516594,
+          "known_for_department": "Acting",
+          "name": "朱健鈞",
+          "original_name": "朱健鈞",
+          "popularity": 0.7209,
+          "profile_path": "/4vm06xagPZZpVn8aLFSf0K8GrJQ.jpg",
+          "character": "",
+          "credit_id": "60c59955988afd00291b2d58",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3258130,
+          "known_for_department": "Acting",
+          "name": "李穎",
+          "original_name": "Ying Li",
+          "popularity": 0.5971,
+          "profile_path": "/abw8aTzN8e73PXWRnRlH7uaGKri.jpg",
+          "character": "谢小玉",
+          "credit_id": "64072567f8595800d3832e5b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1577825,
+          "known_for_department": "Acting",
+          "name": "梁婉靜",
+          "original_name": "梁婉靜",
+          "popularity": 0.8788,
+          "profile_path": "/nvaOr0aaiS60zaNSYklW0LpEunn.jpg",
+          "character": "",
+          "credit_id": "644a9641a39d0b0d8d248403",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "644a9648a39d0b0d4124848d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "644a9651f794ad02fb3d147b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "644a9656b1131f05711a94cc",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "644a9709f794ad04803d1363",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "644a9713a0be2802fcde9c31",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "644a971ce72fe804df7f1876",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "644a9723e72fe804b37f1b38",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "644a972af794ad04fe3d1316",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4898246,
+          "known_for_department": "Acting",
+          "name": "蔣克",
+          "original_name": "蔣克",
+          "popularity": 0.9967,
+          "profile_path": "/oZUsJsJOzPFYs0WfKbxUuMP6WY7.jpg",
+          "character": "",
+          "credit_id": "644a9737a0be280521de9f60",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "644a973df794ad04fe3d1321",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797906,
+          "known_for_department": "Acting",
+          "name": "郭卓樺",
+          "original_name": "郭卓樺",
+          "popularity": 0.6147,
+          "profile_path": "/i8Ot9cd5lWMZQdVEr1YiOV9Q4es.jpg",
+          "character": "",
+          "credit_id": "644a9744f794ad04aa3d1181",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "",
+          "credit_id": "644a974ae72fe804df7f188b",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "644a9752b1131f04be1a9498",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671097,
+          "known_for_department": "Acting",
+          "name": "黃成想",
+          "original_name": "黃成想",
+          "popularity": 0.6117,
+          "profile_path": "/tSLxGdqRsHBFErCJjZcF5JqDCCN.jpg",
+          "character": "",
+          "credit_id": "644a9759a76ac504c7b3cfc5",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "644a975fa39d0b0d8d248478",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2564009,
+          "known_for_department": "Creator",
+          "name": "蕭顯輝",
+          "original_name": "蕭顯輝",
+          "popularity": 0.5517,
+          "profile_path": null,
+          "credit_id": "60c597447a97ab005951d593",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83601,
+          "known_for_department": "Writing",
+          "name": "古龍",
+          "original_name": "古龍",
+          "popularity": 1.6803,
+          "profile_path": "/zAzcOcuJKutdzOu5lXsxxMGxgRP.jpg",
+          "credit_id": "67ce63c3f9a48698e2e2f651",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0clw3t",
+      "freebase_id": "/en/against_the_blade_of_honour",
+      "tvdb_id": 249458,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Against the Blade of Honour",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

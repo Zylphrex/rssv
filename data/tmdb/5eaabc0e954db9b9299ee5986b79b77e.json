@@ -1,0 +1,443 @@
+{
+  "canonical_series_id": 687,
+  "title": "上海灘龍虎鬥",
+  "english_title": "The Bund 3",
+  "normalized_key": "上海灘龍虎鬥",
+  "md5": "5eaabc0e954db9b9299ee5986b79b77e",
+  "matched": true,
+  "query": "上海灘龍虎鬥",
+  "query_source": "title",
+  "tmdb_id": 109489,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gQJHAMbQ7Qask04gjOmjgeKsdkc.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109489,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "上海灘龍虎鬥",
+        "overview": "反映上海大亨，為鞏固自已的勢力，彼此勾心鬥角的劇集．他們巧取豪奪，甚至要取對方的性命，在這種鬥爭中，犧牲了很多無辜者。\n\n才華出眾的紀先勇（黃元申）大學畢業後，欲投靠丁力，沒被接納．於是他投靠了另一大亨厲峻，頗為厲峻賞識，生意十分蓬勃．但厲峻為人陰險手辣，利用紀先勇擴張勢力．而紀先勇的女朋友葉秋盈（歐陽佩珊）畢業後，因家境不利，拋棄外出留學的機會，投靠了丁力，也成為丁力的暗戀對象．同時，葉秋盈也處於事業與愛情的矛盾中，她和紀先勇的愛情也因這場龍虎鬥中而充滿波折~~~",
+        "popularity": 7.5569,
+        "poster_path": "/A0X9f3kuxMz1R6sY9wZErdjgoe3.jpg",
+        "first_air_date": "1980-12-15",
+        "softcore": false,
+        "name": "上海灘龍虎鬥",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gQJHAMbQ7Qask04gjOmjgeKsdkc.jpg",
+    "created_by": [
+      {
+        "id": 1169116,
+        "credit_id": "659898777d550400f18111dc",
+        "name": "邱家雄",
+        "original_name": "Yau Kar-Hung",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1980-12-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bundtheiii_117479/THE-BUND-%28III%29/",
+    "id": 109489,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-02-06",
+    "last_episode_to_air": {
+      "id": 4449685,
+      "name": "第 40 集",
+      "overview": "力雖然有足夠的證明與殺峻無關，但外間壓力很大，力有意離開上海。\n\n力知道紀對盈痴心一片，千方百計要成全他們，盈最終亦被力勸服與紀離開上海。\n\n在另一方面，紀在船的甲板上，對著茫茫大海，滿以為盈對自己死心，誤會難再冰釋，惟有黯然離開上海。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-02-06",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 19,
+      "season_number": 1,
+      "show_id": 109489,
+      "still_path": null
+    },
+    "name": "上海灘龍虎鬥",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "上海灘龍虎鬥",
+    "overview": "反映上海大亨，為鞏固自已的勢力，彼此勾心鬥角的劇集．他們巧取豪奪，甚至要取對方的性命，在這種鬥爭中，犧牲了很多無辜者。\n\n才華出眾的紀先勇（黃元申）大學畢業後，欲投靠丁力，沒被接納．於是他投靠了另一大亨厲峻，頗為厲峻賞識，生意十分蓬勃．但厲峻為人陰險手辣，利用紀先勇擴張勢力．而紀先勇的女朋友葉秋盈（歐陽佩珊）畢業後，因家境不利，拋棄外出留學的機會，投靠了丁力，也成為丁力的暗戀對象．同時，葉秋盈也處於事業與愛情的矛盾中，她和紀先勇的愛情也因這場龍虎鬥中而充滿波折~~~",
+    "popularity": 7.5569,
+    "poster_path": "/A0X9f3kuxMz1R6sY9wZErdjgoe3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-12-15",
+        "episode_count": 40,
+        "id": 162285,
+        "name": "第 1 季",
+        "overview": "反映上海大亨，為鞏固自已的勢力，彼此勾心鬥角的劇集．他們巧取豪奪，甚至要取對方的性命，在這種鬥爭中，犧牲了很多無辜者。\n\n才華出眾的紀先勇（黃元申）大學畢業後，欲投靠丁力，沒被接納．於是他投靠了另一大亨厲峻，頗為厲峻賞識，生意十分蓬勃．但厲峻為人陰險手辣，利用紀先勇擴張勢力．而紀先勇的女朋友葉秋盈（歐陽佩珊）畢業後，因家境不利，拋棄外出留學的機會，投靠了丁力，也成為丁力的暗戀對象．同時，葉秋盈也處於事業與愛情的矛盾中，她和紀先勇的愛情也因這場龍虎鬥中而充滿波折~~~",
+        "poster_path": "/q0QtgibHHNMc3pAtDuO5fBJbUli.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794836,
+          "known_for_department": "Acting",
+          "name": "黃元申",
+          "original_name": "黃元申",
+          "popularity": 1.4197,
+          "profile_path": "/vCUSGwQE34AX44ha6wtsyMsADcq.jpg",
+          "character": "",
+          "credit_id": "5f71a960fbe36f003865fd9a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794837,
+          "known_for_department": "Acting",
+          "name": "甘國衞",
+          "original_name": "甘国卫",
+          "popularity": 0.6104,
+          "profile_path": "/8e5lDT9VlfG9z5qYgx8aBwzvZGT.jpg",
+          "character": "",
+          "credit_id": "5f71a966e4b5760039ed9f85",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "",
+          "credit_id": "5f71a9553dd12600376932d6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5f71a970d55e4d00378f03f2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "",
+          "credit_id": "5f71a9793dd1260038678c72",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1269909,
+          "known_for_department": "Acting",
+          "name": "歐陽佩珊",
+          "original_name": "歐陽佩珊",
+          "popularity": 1.808,
+          "profile_path": "/1bSFqm12hPwGOf5VfyroMXoBb5i.jpg",
+          "character": "",
+          "credit_id": "642bae79a3e4ba56060e34b9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "643bb9948ec4ab0446aed030",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1285082,
+          "known_for_department": "Acting",
+          "name": "南紅",
+          "original_name": "南紅",
+          "popularity": 1.423,
+          "profile_path": "/qhFqUwlupveSWi8KOpJqwQLiGZD.jpg",
+          "character": "",
+          "credit_id": "643bb99a46aed404f24f7ceb",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1275566,
+          "known_for_department": "Acting",
+          "name": "楊群",
+          "original_name": "杨群",
+          "popularity": 1.6956,
+          "profile_path": "/hCV7WHaFBilChWgiQhSGX8ugwZs.jpg",
+          "character": "",
+          "credit_id": "643bb9a42ea6b90517513b85",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1195439,
+          "known_for_department": "Acting",
+          "name": "周秀蘭",
+          "original_name": "周秀蘭",
+          "popularity": 1.2831,
+          "profile_path": "/gUqhk8swXk6qDTkv5sL9lP8vdfK.jpg",
+          "character": "",
+          "credit_id": "643bb9ab46aed404c84f7d20",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "643bb9b846aed404c84f7d28",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "643bb9be2ea6b904c7514416",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1711713,
+          "known_for_department": "Directing",
+          "name": "梁鴻華",
+          "original_name": "梁鴻華",
+          "popularity": 1.5009,
+          "profile_path": "/nlPVD0iGDwXE9S27I6To3MsuAUx.jpg",
+          "character": "",
+          "credit_id": "643bb9c9da10f01bd764a857",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1361024,
+          "known_for_department": "Acting",
+          "name": "黃志偉",
+          "original_name": "黃志偉",
+          "popularity": 0.7779,
+          "profile_path": "/5Pw6UBacQyRxc26ADK4Y6RrgpkL.jpg",
+          "character": "",
+          "credit_id": "643bb9d2378062046815e207",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57620,
+          "known_for_department": "Sound",
+          "name": "黃英華",
+          "original_name": "黃英華",
+          "popularity": 0.5778,
+          "profile_path": "/r6ZgVuZmyGVNhn4PX6lIIE5MNEC.jpg",
+          "character": "",
+          "credit_id": "643bb9fc37806204bc15dd3f",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416311,
+          "known_for_department": "Acting",
+          "name": "徐廣林",
+          "original_name": "徐廣林",
+          "popularity": 0.6935,
+          "profile_path": "/wDpRRbA5KzH507U7ZsklbLax3UK.jpg",
+          "character": "",
+          "credit_id": "643bba2b46aed404f24f7d41",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1964896,
+          "known_for_department": "Acting",
+          "name": "譚玉瑛",
+          "original_name": "譚玉瑛",
+          "popularity": 0.7326,
+          "profile_path": "/lIXgyNXQKoNoQ3dna74zccbD1lX.jpg",
+          "character": "",
+          "credit_id": "643bba32da10f01bd764a8c5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "643bba39da10f01b4464a771",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1416309,
+          "known_for_department": "Acting",
+          "name": "傅玉蘭",
+          "original_name": "Fu Yuk-Lan",
+          "popularity": 0.3365,
+          "profile_path": "/p8zYsSaYAoHoVsPewkjZHw4pYwp.jpg",
+          "character": "",
+          "credit_id": "643bba4c8ec4ab04eeaecfcc",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "643bba532ea6b90517513bef",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1025807,
+          "known_for_department": "Acting",
+          "name": "羅青浩",
+          "original_name": "羅青浩",
+          "popularity": 0.8618,
+          "profile_path": "/jQD2ekgyl1lral16L5HVkU7puLg.jpg",
+          "character": "",
+          "credit_id": "643bba5b37806204e615e220",
+          "order": 20
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Bund III",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

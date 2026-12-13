@@ -1,0 +1,387 @@
+{
+  "canonical_series_id": 531,
+  "title": "重返20歲",
+  "english_title": "Twenties Once Again",
+  "normalized_key": "重返20歲",
+  "md5": "09d31bf3c66b4465ea3c3dc5a1ba5fed",
+  "matched": true,
+  "query": "重返20歲",
+  "query_source": "title",
+  "tmdb_id": 80811,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jMp8m6tLnTSrIeNw80jXgvO9HXy.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10751
+        ],
+        "id": 80811,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "重返20岁",
+        "overview": "70 歲的沈夢君和項大海在遭遇親情和愛情的雙重打擊下，意外吃了一瓶“返老還童藥”後變身為 20 歲的孟麗君和牛文正，之後兩人在重返青春的旅途中追逐自我，救贖愛情並攜手幫助孫女實現音樂夢想的故事。",
+        "popularity": 4.2489,
+        "poster_path": "/fs9Z93xvZhHhGr9zd6n9KbFJJl3.jpg",
+        "first_air_date": "2018-07-05",
+        "softcore": false,
+        "name": "重返 20 歲",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jMp8m6tLnTSrIeNw80jXgvO9HXy.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2018-07-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "",
+    "id": 80811,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2018-07-05",
+    "last_episode_to_air": {
+      "id": 1523704,
+      "name": "第 1 集",
+      "overview": "70 歲的沈夢君為人刻薄古板，卻是家務的一把好手，唯一的愛好就是廣場舞。她揹著家人將拆遷款全部投給了“舞林盟主”羅小紅，不成想羅小紅是詐騙犯，一百萬打了水漂。沈夢君感到天昏地暗，兒子公司需要資金，女兒結婚需要買房。沈夢君不得已去找不對盤的老相識，在生物工程研究所的陳玉梅借錢。陳玉梅卻挖苦諷刺她，兩人撕扯起來，慌亂中沈夢君誤裝了陳玉梅的“安眠藥”。沈夢君回到家中，看到優柔寡斷的丈夫項大海不僅沒有把以往借給親戚的錢要回來，還要繼續借錢給窮親戚。她沒法説出拆遷款被騙走，又不能和丈夫溝通，急怒之下徑自吞下半瓶“安眠藥”。項大海揹著昏過去的沈夢君趕往醫院急救，卻發現穿著老伴衣服的是一位年輕姑娘，沈夢君卻不見了。沈夢君看著丈夫對自己胡言亂語，看到玻璃映射的身影，才發現自己居然回到了 20 歲的模樣。沈夢君偷偷回到家中，發現自己失蹤了而兒女們卻只關心拆遷款。沈夢君失望留言説自己去旅遊了，拆遷款誰都別想要。沈夢君找到羅小紅在的小區，想討回一百萬，卻被誤認為是譚子明的粉絲。譚子明覺得孟麗君行為怪異，對她印象深刻。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-07-05",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 80811,
+      "still_path": null
+    },
+    "name": "重返 20 歲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "重返20岁",
+    "overview": "70 歲的沈夢君和項大海在遭遇親情和愛情的雙重打擊下，意外吃了一瓶“返老還童藥”後變身為 20 歲的孟麗君和牛文正，之後兩人在重返青春的旅途中追逐自我，救贖愛情並攜手幫助孫女實現音樂夢想的故事。",
+    "popularity": 4.2489,
+    "poster_path": "/fs9Z93xvZhHhGr9zd6n9KbFJJl3.jpg",
+    "production_companies": [
+      {
+        "id": 148179,
+        "logo_path": "/qeKWr6JbTp3A8dZfmgu9ajoShWu.png",
+        "name": "Tangren Media",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-07-05",
+        "episode_count": 8,
+        "id": 106256,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-07-05",
+        "episode_count": 26,
+        "id": 106418,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1541647,
+          "known_for_department": "Acting",
+          "name": "韓東君",
+          "original_name": "韩东君",
+          "popularity": 2.0725,
+          "profile_path": "/r3b5X3gHqHStLnBcs51L7QqraKp.jpg",
+          "character": "Niu Wenzheng",
+          "credit_id": "5b48b0c892514168b5015bbb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1549582,
+          "known_for_department": "Acting",
+          "name": "胡冰卿",
+          "original_name": "胡冰卿",
+          "popularity": 1.4041,
+          "profile_path": "/32BVbSXdAnKAJ6QXKHW36fBLVEF.jpg",
+          "character": "Meng Lijun",
+          "credit_id": "5b48b0dd0e0a267aeb017826",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1390950,
+          "known_for_department": "Acting",
+          "name": "張超",
+          "original_name": "张超",
+          "popularity": 1.4071,
+          "profile_path": "/tbIuAfaU0MpBLC5UPFZu8U1IUcu.jpg",
+          "character": "Tan Ziming",
+          "credit_id": "5b48b1140e0a267ad30171e0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1971604,
+          "known_for_department": "Acting",
+          "name": "張雅欽",
+          "original_name": "张雅钦",
+          "popularity": 1.2542,
+          "profile_path": "/mBsq8Vch45vbJ78m6Hlf9ryoTnr.jpg",
+          "character": "Xiang Xinran",
+          "credit_id": "5b48b415c3a3684533007cbd",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1110519,
+          "known_for_department": "Acting",
+          "name": "姚星彤",
+          "original_name": "姚星彤",
+          "popularity": 1.4351,
+          "profile_path": "/Zf3X6eVZtKbhRXxuUMZratXWyC.jpg",
+          "character": "Jiang Xue",
+          "credit_id": "5b48b128c3a36845330079c8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2083564,
+          "known_for_department": "Acting",
+          "name": "王陽",
+          "original_name": "王阳",
+          "popularity": 2.0291,
+          "profile_path": "/arP8R7rth0Rb2RTa2mr0CQ4ojS2.jpg",
+          "character": "",
+          "credit_id": "5b48b4480e0a267acd0163d4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126083,
+          "known_for_department": "Acting",
+          "name": "蔣中偉",
+          "original_name": "蒋中伟",
+          "popularity": 0.5685,
+          "profile_path": "/jyKZzSCVT5R1J1Enqm3ePqWibeQ.jpg",
+          "character": "",
+          "credit_id": "5b4d89310e0a26454704ca99",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2570364,
+          "known_for_department": "Acting",
+          "name": "楊青",
+          "original_name": "杨青",
+          "popularity": 1.5481,
+          "profile_path": "/9aAnxrAEKsxOUCeazvJxszoAH4A.jpg",
+          "character": "",
+          "credit_id": "5ff7bec76c0b36003ca30a4c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1510988,
+          "known_for_department": "Acting",
+          "name": "衣雲鶴",
+          "original_name": "衣云鹤",
+          "popularity": 1.0081,
+          "profile_path": "/3KVADtPstXaDL2qZFIb6abFq8nY.jpg",
+          "character": "Cui Jing Li",
+          "credit_id": "69623eb0e95d30735f3648aa",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 41288,
+          "known_for_department": "Production",
+          "name": "李美敬",
+          "original_name": "이미경",
+          "popularity": 0.8291,
+          "profile_path": "/1KaAIoRs6KuW7rdHzbA5RLE1jto.jpg",
+          "credit_id": "64595d0f3fe16000fecf2a4e",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4051699,
+          "known_for_department": "Crew",
+          "name": "趙依芳",
+          "original_name": "Yifang Zhao",
+          "popularity": 0.4675,
+          "profile_path": "/uYmpiCawFKiaRu0GiGpze1cWgS2.jpg",
+          "credit_id": "64595d2f3fe1600155714767",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1382331,
+          "known_for_department": "Writing",
+          "name": "任鵬",
+          "original_name": "Ren Peng",
+          "popularity": 0.3819,
+          "profile_path": "/sgrB3me0gJtFQ7NKAmJhxPDsTXQ.jpg",
+          "credit_id": "64595ce96c84920162605024",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240283,
+          "known_for_department": "Directing",
+          "name": "陳正道",
+          "original_name": "Leste Chen",
+          "popularity": 0.5205,
+          "profile_path": "/7Iht1ytu0xiUN2hgjsdbiFPAwT9.jpg",
+          "credit_id": "64595cd46c849201818813a5",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2250468,
+          "known_for_department": "Production",
+          "name": "王鴻",
+          "original_name": "Wang Hong",
+          "popularity": 0.2883,
+          "profile_path": null,
+          "credit_id": "64595d1d6aa8e00156474536",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1294471,
+          "known_for_department": "Directing",
+          "name": "黃東赫",
+          "original_name": "황동혁",
+          "popularity": 1.9553,
+          "profile_path": "/xyr3b04ayyJtA5ZN3L0Af10WKIR.jpg",
+          "credit_id": "64595cfa77d23b0119e0f012",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "20.Once.Again",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Old Grandma Teen Heart",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Twenties Once Again",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

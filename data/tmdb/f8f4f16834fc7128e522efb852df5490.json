@@ -1,0 +1,391 @@
+{
+  "canonical_series_id": 874,
+  "title": "踩過界",
+  "english_title": "Legal Mavericks",
+  "normalized_key": "踩過界",
+  "md5": "f8f4f16834fc7128e522efb852df5490",
+  "matched": true,
+  "query": "踩過界",
+  "query_source": "title",
+  "tmdb_id": 73112,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tMo0iZI3ctXSkl2CpqpSVvmcBjF.jpg",
+        "genre_ids": [
+          18,
+          35,
+          80
+        ],
+        "id": 73112,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "踩過界",
+        "overview": "此劇講述一位視障訟務律師文申俠（王浩信 飾），用四感查案並守護法治的故事。\n\n失明大律師文申俠（王浩信飾），因失明而努力練就出超強四感；律師樓女師爺趙正妹（蔡思貝飾），擁有江湖背景；女法官王勵凡（李佳芯飾），勇於抗衡司法界的保守文化；私家偵探谷一夏（張振朗飾），以灰色手法搜證，四人為了公義，縱然踩界亦義無反顧。",
+        "popularity": 10.0916,
+        "poster_path": "/zW2mEGqyctqLyCgsGXsWKNyB8Y2.jpg",
+        "first_air_date": "2017-06-26",
+        "softcore": false,
+        "name": "踩過界",
+        "vote_average": 8.3,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xdTxhPsPk2ihySMZOzSstUEFHc5.jpg",
+        "genre_ids": [],
+        "id": 271847,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "踩過界II",
+        "overview": "大都會繁華璀璨，可是一班寄居在社會低層的弱勢羣體，不單止享受不到繁榮帶來的富足和温飽，反而遭到壓榨和剝削，幸而，在濁世之中，仍有人挺身而出，為這羣可憐人仗義執言，他就是盲俠大律師（王浩信飾）。\n\n文申俠聯同醜女師爺趙正妹（蔡思貝飾）、跛子私家偵探谷一夏（張振朗飾），結成鐵三角，以四感剖開人性，以心眼看清真相，繼續為弱勢平權，豈料一個叫邵美娜（張曦雯飾）的女盲俠突然出現，周旋在申俠和一夏之間，令鐵三角組合面臨瓦解，美娜更牽引出一段申俠不為人知的過往，而且在她背後，一直有人在幕後操控，就是盲俠的師父簡紹宏（秦沛飾）",
+        "popularity": 0.1406,
+        "poster_path": "/hk02b51MALG6TNHHtnI6eawBppy.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "踩過界 II",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tMo0iZI3ctXSkl2CpqpSVvmcBjF.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2017-06-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/legalmaverickshongkongversion_112108/Legal-Mavericks/",
+    "id": 73112,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-12-09",
+    "last_episode_to_air": {
+      "id": 2486782,
+      "name": "美娜突遭綁架",
+      "overview": "(大結局) 一夏鍥而不捨，在海底尋回失事汽車上的重要證物，申俠得以暫時扭轉劣勢。正妹為求勝訴，與家禮計劃偽做一份醫生報告；另一邊廂，美娜突然遭人綁架，申俠被迫答應家禮一方提出的條件。家禮在法庭胸有成竹，此時，庭上傳召一位新證人……玉女性侵案審結，一夏向美娜表白，美娜被一夏真誠感動，一吻定情。紹宏回港，約見美娜等三人。美娜勸申俠珍惜眼前人，申俠終於踏出重要一步，可是……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-12-09",
+      "episode_number": 28,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 2,
+      "show_id": 73112,
+      "still_path": "/p0jHZp8NYRzvHSQITY6mTZxzC10.jpg"
+    },
+    "name": "踩過界",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 84,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "踩過界",
+    "overview": "此劇講述一位視障訟務律師文申俠（王浩信 飾），用四感查案並守護法治的故事。\n\n失明大律師文申俠（王浩信飾），因失明而努力練就出超強四感；律師樓女師爺趙正妹（蔡思貝飾），擁有江湖背景；女法官王勵凡（李佳芯飾），勇於抗衡司法界的保守文化；私家偵探谷一夏（張振朗飾），以灰色手法搜證，四人為了公義，縱然踩界亦義無反顧。",
+    "popularity": 10.0916,
+    "poster_path": "/zW2mEGqyctqLyCgsGXsWKNyB8Y2.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-06-26",
+        "episode_count": 28,
+        "id": 91004,
+        "name": "第 1 季",
+        "overview": "失明大律師文申俠，因失明而努力練就出「超強四感」；律師樓「女師爺」趙正妹，擁有江湖背景；女法官王勵凡，勇於抗衡司法界的保守文化；私家偵探谷一夏，以灰色手法搜證，四人為了公義，縱然「踩界」亦義無反顧！",
+        "poster_path": "/IzpPYLjTjRys9g9KpNA6FDb4Er.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-11-02",
+        "episode_count": 28,
+        "id": 91005,
+        "name": "踩過界 II",
+        "overview": "大都會繁華璀璨，可是一班寄居在社會低層的弱勢群體，不單止享受不到繁榮帶來的富足和温飽，反而遭到壓榨和剝削，幸而，在濁世之中，仍有人挺身而出，為這群可憐人仗義執言，他就是盲俠大律師。承接上一季，綽號盲俠的瞎子律師文申俠，聯同醜女師爺趙正妹、跛子私家偵探谷一夏，結成鐵三角，以四感剖開人性，以心眼看清真相，繼續為弱勢平權，豈料一個叫邵美娜的女盲俠突然出現，周旋在申俠和一夏之間，令鐵三角組合面臨瓦解，美娜更牽引出一段申俠不為人知的過往，而且在她背後，一直有人在幕後操控，就是盲俠的師父簡紹宏…",
+        "poster_path": "/v7ZqG90Umdup2ZU4PamsoNPEPeo.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 28,
+        "id": 447501,
+        "name": "盲俠大律師 2020",
+        "overview": "盲俠大律師 2020》是由愛奇藝、TVB 聯合出品，戴瑩、曾勵珍任總制片人，林志華監制兼執導，王浩信、張振朗、蔡思貝、張曦雯、秦沛、簡淑兒、姜麗文主演的都市律政罪案劇。\n\n該劇講述了四位年輕人用不同的專業角色和處案手法，維護無辜者的法律權利，在情與法中伸張正義的故事。\n\n該劇於 2020 年 11 月 2 日在愛奇藝播出 ，同年 11 月 16 日在香港翡翠台播出",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.3,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Hope Man San Hap",
+          "credit_id": "5bf1ede6c3a368189f073b49",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Deanie \"Dino\" Chiu Ching Mui",
+          "credit_id": "5bf1ee0dc3a36818b6078a75",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Gogo Kuk Yat-ha",
+          "credit_id": "5bf1ee6c9251417c1d0019ad",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Eva Siu Mei Na",
+          "credit_id": "5f9e5c2c7e12f0003bca05d2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "Kong Bo Chai / \"Vivian\"",
+          "credit_id": "62fe69a1963864007e83fdb1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "Walter Wa Ye",
+          "credit_id": "643a2b0042f19f04f11e530a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Edward [Secretary of Justice]",
+          "credit_id": "643a2ba9e3294302ebf98fbf",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "Kwok Yat Fan",
+          "credit_id": "643a2bb0091e6204d35df533",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Kan Siu Wan / Kan Sir / Wang Dai Zhong / \"James\"",
+          "credit_id": "6808c0e6b2b722aedf89fc47",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 330818,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "盲侠大律师II",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "盲侠大律师2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Mang Xia Da Lv Shi",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "盲侠大律师2020",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Unlawful Justice Squad",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "踩過界II",
+          "type": "second series title"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Legal Mavericks 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "踩過界2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Legal Mavericks",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Legal Mavericks II",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "踩过界",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Legal Mavericks 2020",
+          "type": "second series title"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

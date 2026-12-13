@@ -1,0 +1,419 @@
+{
+  "canonical_series_id": 743,
+  "title": "东方华尔街",
+  "english_title": "The Trading Floor",
+  "normalized_key": "东方华尔街",
+  "md5": "8e7117e66c5f92bdfc2e1cc5b2edbdc5",
+  "matched": true,
+  "query": "东方华尔街",
+  "query_source": "title",
+  "tmdb_id": 80298,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hDnuz1uzaQ7HT7K0jF27RAhoXKt.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 80298,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "東方華爾街",
+        "overview": "金融白武士組織 CASH 對抗一名傳奇經濟學家，他們之間的經濟利益鬥爭和個人恩怨撼動了整個亞洲市場。",
+        "popularity": 4.4877,
+        "poster_path": "/ufDw0JsBPNh7Z7oYll2BEcF52mz.jpg",
+        "first_air_date": "2018-05-24",
+        "softcore": false,
+        "name": "東方華爾街",
+        "vote_average": 7.8,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hDnuz1uzaQ7HT7K0jF27RAhoXKt.jpg",
+    "created_by": [
+      {
+        "id": 2067479,
+        "credit_id": "5b27d3f9c3a36841ea01e96a",
+        "name": "嚴嘉念",
+        "original_name": "Cora Yim",
+        "gender": 1,
+        "profile_path": "/qBA08UZi1DlMbG6uPNzbxPSuxUW.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2018-05-24",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 80298,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-05-30",
+    "last_episode_to_air": {
+      "id": 1508782,
+      "name": "韋航出獄對抗葉抱一 金融風暴再次席捲",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-05-30",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 60,
+      "season_number": 1,
+      "show_id": 80298,
+      "still_path": "/2RqRGESgPpwuCMf6Xuu05TxytB1.jpg"
+    },
+    "name": "東方華爾街",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 791,
+        "logo_path": "/vdDLFYlbeQmrQpvxbIroRyYuIrJ.png",
+        "name": "STAR Chinese Channel",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "東方華爾街",
+    "overview": "金融白武士組織 CASH 對抗一名傳奇經濟學家，他們之間的經濟利益鬥爭和個人恩怨撼動了整個亞洲市場。",
+    "popularity": 4.4877,
+    "poster_path": "/ufDw0JsBPNh7Z7oYll2BEcF52mz.jpg",
+    "production_companies": [
+      {
+        "id": 105768,
+        "logo_path": null,
+        "name": "Focus Television Production",
+        "origin_country": ""
+      },
+      {
+        "id": 84946,
+        "logo_path": "/8wrAXwrNZ5zHImKb0SyVLQbXkaM.png",
+        "name": "Tencent Penguin Pictures",
+        "origin_country": "CN"
+      },
+      {
+        "id": 50011,
+        "logo_path": "/tU8VfJGsFqLdqXEZAiasSvK4E1p.png",
+        "name": "Fox International Channels",
+        "origin_country": "US"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      },
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-05-24",
+        "episode_count": 5,
+        "id": 105349,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tGEvLo219wsJXcLGoBHo899FRft.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.8,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "Anthony Yip",
+          "credit_id": "5b27d1de0e0a26671d01b33c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126717,
+          "known_for_department": "Acting",
+          "name": "張孝全",
+          "original_name": "張孝全",
+          "popularity": 1.6192,
+          "profile_path": "/jZY7c982XpzwUWmnLxDhP7QaypY.jpg",
+          "character": "Wai Hong",
+          "credit_id": "5b27d204c3a36841db01f264",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 27084,
+          "known_for_department": "Acting",
+          "name": "余男",
+          "original_name": "余男",
+          "popularity": 2.0696,
+          "profile_path": "/x6q87IFN9jdCFWd57YSy7fTSfr2.jpg",
+          "character": "Claudia Fang",
+          "credit_id": "5b27d220c3a36841fc0191d4",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132643,
+          "known_for_department": "Acting",
+          "name": "張建聲",
+          "original_name": "張建聲",
+          "popularity": 1.3009,
+          "profile_path": "/nDDYVeCVhCU1td2kqFtx6ZRUNuv.jpg",
+          "character": "Liang Jia",
+          "credit_id": "5dfcd92fd1a8930012850bcc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Sarah",
+          "credit_id": "5dfcd9109824c80013dd9ede",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 85962,
+          "known_for_department": "Acting",
+          "name": "桂綸鎂",
+          "original_name": "桂綸鎂",
+          "popularity": 1.9483,
+          "profile_path": "/tXnaRb95Mv3fR84xw0doJX8DWQt.jpg",
+          "character": "Anna",
+          "credit_id": "68a128175e895e21a602ce12",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "Master",
+          "credit_id": "5dfcd96465686e001890bd73",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "BJ",
+          "credit_id": "5dfcd8fc65686e001890bbdb",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "Law Kai-chung",
+          "credit_id": "5b27d2929251410d6c01cc39",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "Pamela Cheung",
+          "credit_id": "5dfcd91e26dac100175e0e59",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "Nick Cheuk",
+          "credit_id": "68a12a07fb7b4a1059744c4d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2067134,
+          "known_for_department": "Acting",
+          "name": "江奇霖",
+          "original_name": "江奇霖",
+          "popularity": 1.041,
+          "profile_path": "/omCNL16ymaxf6e15EIeLxyyUC0.jpg",
+          "character": "Dow",
+          "credit_id": "68a128ce8a8341483161bd78",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1458612,
+          "known_for_department": "Acting",
+          "name": "崔碧珈",
+          "original_name": "崔碧珈",
+          "popularity": 0.6848,
+          "profile_path": "/hRFCzBkHmju1aZkGYqzPSf87srS.jpg",
+          "character": "Gina",
+          "credit_id": "68a12848f8954b93b018c737",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1638505,
+          "known_for_department": "Acting",
+          "name": "廖子妤",
+          "original_name": "廖子妤",
+          "popularity": 1.7943,
+          "profile_path": "/5DdEQnAqSscHFbn3hlu0mna7Fwu.jpg",
+          "character": "Karen",
+          "credit_id": "68a12daf0864b4d7f686fc10",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "credit_id": "5b27d9cf0e0a26671401cd6f",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2157699,
+          "known_for_department": "Writing",
+          "name": "盧嘉誼",
+          "original_name": "Ka-yee Lo",
+          "popularity": 0.1014,
+          "profile_path": null,
+          "credit_id": "697247b6b0b9dc9ec28206c5",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3418588,
+          "known_for_department": "Camera",
+          "name": "黃瑋霖",
+          "original_name": "黃瑋霖",
+          "popularity": 0.3511,
+          "profile_path": "/pM2PWlAzNHO7CoDD5HyaNlVDCvY.jpg",
+          "credit_id": "6ade2ed3daf109f1c5577aee",
+          "department": "Camera",
+          "job": "Digital Imaging Technician"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt8591352",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 347844,
+      "tvrage_id": null,
+      "wikidata_id": "Q54312251",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "東方華爾街",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

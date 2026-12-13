@@ -1,0 +1,134 @@
+{
+  "canonical_series_id": 1146,
+  "title": "生活小貼士",
+  "english_title": "TOKUSON: Life Hacks!",
+  "normalized_key": "生活小貼士",
+  "md5": "194009013fbb47162a0823ea5eecf33b",
+  "matched": true,
+  "query": "生活小貼士",
+  "query_source": "title",
+  "tmdb_id": 81159,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 81159,
+        "origin_country": [],
+        "original_language": "ja",
+        "original_name": "得する人損する人 が見放題！",
+        "overview": "每個人在生活中都需要小小生活技倆！邀請嘉賓一起做實驗，這些小實驗為我們帶來驚喜，而且亦是改變我們生活的小貼士！在這個節目裡，會教導你許多關於烹飪、清潔、儲物、打掃收拾的生活技巧，讓你簡單又輕鬆地完成家庭事務，令生活更加幸福。看完這個節目後，你的家務將會變得完全不同。",
+        "popularity": 0.0274,
+        "poster_path": "/8FkABTCSecSKUQEpMvg4tYS8svr.jpg",
+        "first_air_date": "2013-10-10",
+        "softcore": false,
+        "name": "生活小貼士",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2013-10-10",
+    "genres": [],
+    "homepage": "",
+    "id": 81159,
+    "in_production": true,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2013-10-10",
+    "last_episode_to_air": {
+      "id": 1530954,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2013-10-10",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 81159,
+      "still_path": null
+    },
+    "name": "生活小貼士",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 4,
+    "number_of_seasons": 2,
+    "origin_country": [],
+    "original_language": "ja",
+    "original_name": "得する人損する人 が見放題！",
+    "overview": "每個人在生活中都需要小小生活技倆！邀請嘉賓一起做實驗，這些小實驗為我們帶來驚喜，而且亦是改變我們生活的小貼士！在這個節目裡，會教導你許多關於烹飪、清潔、儲物、打掃收拾的生活技巧，讓你簡單又輕鬆地完成家庭事務，令生活更加幸福。看完這個節目後，你的家務將會變得完全不同。",
+    "popularity": 0.0274,
+    "poster_path": "/8FkABTCSecSKUQEpMvg4tYS8svr.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2013-10-10",
+        "episode_count": 1,
+        "id": 106921,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 3,
+        "id": 517169,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 5,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

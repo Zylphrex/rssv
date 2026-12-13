@@ -1,0 +1,272 @@
+{
+  "canonical_series_id": 468,
+  "title": "非凡三侠",
+  "english_title": "The Impossible 3",
+  "normalized_key": "非凡三侠",
+  "md5": "17860921cf8b2b207778e78b28799dbf",
+  "matched": true,
+  "query": "非凡三侠",
+  "query_source": "title",
+  "tmdb_id": 113584,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iISGe3xtkP3zZ7CkWyBcmENpVTG.jpg",
+        "genre_ids": [
+          80,
+          10759,
+          9648
+        ],
+        "id": 113584,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "非凡三俠",
+        "overview": "以為路見不平，只是小事一椿。三個「人生失敗者」，卻因此惹來國際犯罪集團追殺，後悔難返。為求自保，三人百般不願聯手反擊，被逼走上英雄之路，卻活出了精彩的第二人生！",
+        "popularity": 3.4468,
+        "poster_path": "/1a4O8G6qo8pFHAeZVq7BDIH0egi.jpg",
+        "first_air_date": "2020-11-21",
+        "softcore": false,
+        "name": "非凡三俠",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iISGe3xtkP3zZ7CkWyBcmENpVTG.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-11-21",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "",
+    "id": 113584,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-11-21",
+    "last_episode_to_air": {
+      "id": 2526212,
+      "name": "第 6 集",
+      "overview": "陳燦、蘇芮為了救寶兒，為了全人類，二男再次「被迫上陣」。聯同寶兒的父親，與嘉明作終極一戰！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-11-21",
+      "episode_number": 6,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 113584,
+      "still_path": null
+    },
+    "name": "非凡三俠",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "非凡三俠",
+    "overview": "以為路見不平，只是小事一椿。三個「人生失敗者」，卻因此惹來國際犯罪集團追殺，後悔難返。為求自保，三人百般不願聯手反擊，被逼走上英雄之路，卻活出了精彩的第二人生！",
+    "popularity": 3.4468,
+    "poster_path": "/1a4O8G6qo8pFHAeZVq7BDIH0egi.jpg",
+    "production_companies": [
+      {
+        "id": 5798,
+        "logo_path": "/tmuI9BGXgpWLmokhlxpnG3IGNQB.png",
+        "name": "Shaw Brothers",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-11-21",
+        "episode_count": 6,
+        "id": 169800,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6GwWT8AFHsZHXo7UQgHky49Y3Ni.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "",
+          "credit_id": "5fbb2bb5e2bca80041fc1684",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "",
+          "credit_id": "5fbb2bbbca4f6700407584ca",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556829,
+          "known_for_department": "Acting",
+          "name": "周秀娜",
+          "original_name": "周秀娜",
+          "popularity": 1.7966,
+          "profile_path": "/8oPb6Ck8zEXRyMJKKQDlhP2YV1o.jpg",
+          "character": "",
+          "credit_id": "5fbb2bc1a2d2e9003c8e5265",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 111298,
+          "known_for_department": "Acting",
+          "name": "鄭丹瑞",
+          "original_name": "鄭丹瑞",
+          "popularity": 1.4694,
+          "profile_path": "/d9F8HbTfkofQFS5CkS1cKykxrqa.jpg",
+          "character": "",
+          "credit_id": "611d31a99a9e20007247ee8f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "",
+          "credit_id": "611d31b287f3f20045505808",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "",
+          "credit_id": "611d31bdd1a893005c28975a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "",
+          "credit_id": "64593047156cc7011e002c13",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 392236,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "非凡三俠",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

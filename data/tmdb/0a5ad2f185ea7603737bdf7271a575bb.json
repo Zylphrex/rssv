@@ -1,0 +1,891 @@
+{
+  "canonical_series_id": 924,
+  "title": "迷",
+  "english_title": "Destination Nowhere",
+  "normalized_key": "迷",
+  "md5": "0a5ad2f185ea7603737bdf7271a575bb",
+  "matched": true,
+  "query": "迷",
+  "query_source": "title",
+  "tmdb_id": 4620,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8MQeyFsWrp2ILjbumtxrinmk7t4.jpg",
+        "genre_ids": [
+          10765,
+          35,
+          18
+        ],
+        "id": 4620,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Eureka",
+        "overview": "故事是發生在俄勒岡州一個名為 Eureka 的小鎮，這裏的居民幾乎都是天才和科學家。他們幾乎都在 GD 研究所工作。2007 年，未來迷城獲得了艾美獎提名。",
+        "popularity": 88.1617,
+        "poster_path": "/4twJxponEgleV4WPUayhSBZ9Ia8.jpg",
+        "first_air_date": "2006-07-18",
+        "softcore": false,
+        "name": "未來迷城",
+        "vote_average": 7.728,
+        "vote_count": 763
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yUOFocKDW7MCC5isx4FK8A68QFp.jpg",
+        "genre_ids": [
+          9648,
+          10759,
+          18
+        ],
+        "id": 4607,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Lost",
+        "overview": "當大洋航空 815 號航班在太平洋一座小島上墜毀，生還者為了性命而抗爭。他們發現了小島的秘密、前人的蹤跡和神秘的地堡。生還者的身分非常多樣化，包括醫生、逃犯、南韓夫婦、肥胖的彩票中獎者，以及一個被小島治好截肢的人。如果他們想活下去，就必須合作。但隨著他們發現的東西越來越多，危機和秘密也無處不在，他們原以為可以信任的人也可能對付他們。聯英雄也有秘密。",
+        "popularity": 164.9475,
+        "poster_path": "/rH2gWQGx8dDTWdiZIjTLp0ESOEy.jpg",
+        "first_air_date": "2004-09-22",
+        "softcore": false,
+        "name": "迷",
+        "vote_average": 7.959,
+        "vote_count": 5529
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 1920,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Twin Peaks",
+        "overview": "講述 FBI 探員戴爾庫柏調查返校日皇后蘿拉帕爾瑪的謀殺案的故事。該劇名字來源於案件的發生地，華盛頓州的一個虛構的小鎮。",
+        "popularity": 98.6416,
+        "poster_path": "/f1miGMOYXNlDCy6330hyX42a9Ss.jpg",
+        "first_air_date": "1990-04-08",
+        "softcore": false,
+        "name": "迷離劫",
+        "vote_average": 8.336,
+        "vote_count": 2796
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fy9fhl09shpTLjw4IEqqmVMYM28.jpg",
+        "genre_ids": [
+          10765,
+          18,
+          9648
+        ],
+        "id": 1918,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Twilight Zone",
+        "overview": "",
+        "popularity": 50.7718,
+        "poster_path": "/5OYHoUEKE3RJMqiHcJ8XA5kB7bw.jpg",
+        "first_air_date": "1985-09-27",
+        "softcore": false,
+        "name": "迷離時空",
+        "vote_average": 7.7,
+        "vote_count": 275
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/upqfQF1LBPf7IRZao0sxt1BHZlx.jpg",
+        "genre_ids": [
+          10765,
+          35
+        ],
+        "id": 3051,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Lost in Space",
+        "overview": "",
+        "popularity": 55.0476,
+        "poster_path": "/f7xArCMZPBW7SoCsqsOXvc3X8Ry.jpg",
+        "first_air_date": "1965-09-15",
+        "softcore": false,
+        "name": "迷失太空",
+        "vote_average": 7.272,
+        "vote_count": 147
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7rsml8nSsAm5Wg1Tx7Uj9Wf7Fxd.jpg",
+        "genre_ids": [
+          10765
+        ],
+        "id": 21567,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Outer Limits",
+        "overview": "是一部美國電視連續劇，於 1963 年 9 月 16 日至 1965 年 1 月 16 日星期一東部時間晚上 7:30 在 ABC 播出。通常將其與《迷離境界》進行比較，但更多地強調科幻小説。這是一本獨立劇集的選集，有時在結尾處有情節曲折。\n\n1995 年恢復，直到 2002 年取消。",
+        "popularity": 31.7337,
+        "poster_path": "/1wFanr0UJsqBFrgYT2lTveAmGQF.jpg",
+        "first_air_date": "1963-09-16",
+        "softcore": false,
+        "name": "迷離檔案",
+        "vote_average": 7.803,
+        "vote_count": 170
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xC5GyeIzLsSRizJE5LedGShNgBa.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10759,
+          10765
+        ],
+        "id": 207784,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ダンジョン飯",
+        "overview": "迷宮、龍族. . . . . . 還有美味魔物濃湯！？幾位冒險家勇敢前往受到詛咒的地下王國拯救朋友，一路上大展廚藝。",
+        "popularity": 29.722,
+        "poster_path": "/xBQK95axIdaOmfsJE7PM5bnioym.jpg",
+        "first_air_date": "2024-01-04",
+        "softcore": false,
+        "name": "迷宮飯",
+        "vote_average": 8.366,
+        "vote_count": 383
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9jlwGGx9zTkEV5mnuyQXDTUMCw3.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 33852,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "Lost Girl",
+        "overview": "《妖女迷行》講述女淫妖 Bo 的冒險，她在發現自己是超自然生物——異種後，決定保持中立，既不害人也不對抗同類。忠實朋友警察 Dyson 和人類少女 Kenzi，以及與女醫生 Lauren 的特殊關係，都是她的支持。第三季新角色狼人 Tamsin 的加入，讓淫妖、狼人與人類的關係更加錯綜複雜。",
+        "popularity": 45.1171,
+        "poster_path": "/6eDCAW4jnyjtR0OwujK1JU2gu2u.jpg",
+        "first_air_date": "2010-09-12",
+        "softcore": false,
+        "name": "妖女迷行",
+        "vote_average": 7.719,
+        "vote_count": 466
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/w63L1IOedvSv19Oq61ohJlrPDTJ.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          18
+        ],
+        "id": 253649,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "雪迷宫",
+        "overview": "故事設定在 1990 年代的虛構東北老工業城市哈嵐，講述緝毒警察將盤踞該市的大型販毒組織一網打盡的故事。",
+        "popularity": 7.9858,
+        "poster_path": "/pcJQmbSk5xwXYTj4M9A8xa5vm9p.jpg",
+        "first_air_date": "2024-09-03",
+        "softcore": false,
+        "name": "雪迷宮",
+        "vote_average": 8.1,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gOfWSxgKXojTmdeqP6zbhP7Pn6q.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          10768
+        ],
+        "id": 258094,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "孤战迷城",
+        "overview": "1945 年抗戰接近尾聲，日軍將大批毒氣彈偷偷運抵中國。軍統王牌特工歐孝安，在冒死逃出毒氣研究所“810”的過程中受傷，意外被同是特工的覃墨卿所救 ，醒後卻發現自己缺失了近四年記憶。在揭露日軍陰謀的過程中，歐孝安與覃墨卿頻頻聯手，最終撕掉了日本特務的假面，並同時認定了自己地下黨的身份。然而更大危機也在等待著他們，“ 8 1 0 ”的研究資料以及藏匿毒氣彈的位置到底在哪？面對重重險阻，一群奮勇直前的孤勇者又該如何戰鬥。",
+        "popularity": 10.9683,
+        "poster_path": "/xaSEwXuU4NP2bbg4NILri1Ofa7A.jpg",
+        "first_air_date": "2024-06-29",
+        "softcore": false,
+        "name": "孤戰迷城",
+        "vote_average": 8.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tJAGIHi7tzyVwOhfuoLkJPubj3b.jpg",
+        "genre_ids": [
+          10765,
+          10759,
+          18
+        ],
+        "id": 75758,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Lost in Space",
+        "overview": "羅賓森一家人在一顆外星球迫降後，必須排除萬難，奮力活命和逃生，但四周卻隱藏著重重危險。",
+        "popularity": 29.3106,
+        "poster_path": "/91KQCasqrCp3wp7TX9lTcrV8vG1.jpg",
+        "first_air_date": "2018-04-13",
+        "softcore": false,
+        "name": "太空迷航",
+        "vote_average": 7.481,
+        "vote_count": 1978
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cna8tIbeTAwhzclYkMVxUWOvQ6z.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10759,
+          10765
+        ],
+        "id": 105476,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "迷宮ブラックカンパニー",
+        "overview": "二之宮錦司因為討厭當為公司做牛做馬的「社畜」，而靠著各種努力與投資，終於達成不工作也有大筆收入的理想目標！然而他因陰錯陽差掉進異世界，再度踏入「社畜」的深淵⋯⋯！不過頭腦過人的他，即便身處血汗企業，仍絞盡腦汁，拼命為自己打造一條成功之路！但異世界中，卻充滿了許多他意想不到的難關，稍一不慎甚至會惹上殺身之禍⋯⋯？究竟他能否擺脱「社畜」的悲慘命運呢？",
+        "popularity": 7.4119,
+        "poster_path": "/h9WmX3XophWZwcvcf3oVJOw8Mz0.jpg",
+        "first_air_date": "2021-07-09",
+        "softcore": false,
+        "name": "暗黑企業的迷宮",
+        "vote_average": 7.4,
+        "vote_count": 75
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6KQTkktt5Ku1skBlY81AodWBewL.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765
+        ],
+        "id": 114477,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "異世界迷宮でハーレムを",
+        "overview": "「我要得到這個女孩！」少年穿越到達的地方是什麼事情都可能發生的異世界？在詭異的網站設定遊戲角色的加賀道夫，再回神時就莫名其妙穿越來到了異世界。然而在明白這個世界的「奴隸」制度後，他決心使用設定遊戲時所獲得的技能，為夢幻的後宮生活展開冒險！",
+        "popularity": 20.554,
+        "poster_path": "/gwl6F8M2tyP2XE00Ck6ktVzAmsv.jpg",
+        "first_air_date": "2022-07-06",
+        "softcore": false,
+        "name": "異世界迷宮裏的後宮生活",
+        "vote_average": 7.447,
+        "vote_count": 190
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iqd8haK2P8lRF1ulvGxxDO9A9Np.jpg",
+        "genre_ids": [
+          16,
+          9648,
+          35,
+          18
+        ],
+        "id": 65951,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "迷家-マヨイガ-",
+        "overview": "因興趣而參加可疑的觀光巴士的 30 位男女，他們的目的的是連存在都不確定的迷幻村落「納鳴村」，在那裏不僅不受世俗所束縛且也是逃避現實、對世界感到絕望的避難所。來到這毫無人跡之地的 30 人各自帶著不同的心情，而在這聚落裏他們所面對的真實又是？",
+        "popularity": 8.2922,
+        "poster_path": "/w71zgfXoQp4LVQClvB8DAjjyDOw.jpg",
+        "first_air_date": "2016-04-01",
+        "softcore": false,
+        "name": "迷家",
+        "vote_average": 5.25,
+        "vote_count": 40
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nsAl43kqrrHsj8UDpysd0U4SOou.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 282497,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "迷墙",
+        "overview": "",
+        "popularity": 4.4454,
+        "poster_path": "/2pr8GOqHsY4w3gvBzviLeOxbZxa.jpg",
+        "first_air_date": "2026-06-07",
+        "softcore": false,
+        "name": "迷牆",
+        "vote_average": 5.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yPLWd31uUImEaeEA7qI28jGTjgR.jpg",
+        "genre_ids": [
+          16,
+          10762
+        ],
+        "id": 136915,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "캐치! 티니핑",
+        "overview": "有魔法的精靈們被放到地球上，開始影響大家的情緖，且看一位來自遙遠王國的公主設法阻止他們！",
+        "popularity": 23.4068,
+        "poster_path": "/gE6nGqnoHi7gaOXHKD7IWZhS7vy.jpg",
+        "first_air_date": "2020-03-19",
+        "softcore": false,
+        "name": "收服！迷你寶",
+        "vote_average": 7.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1j31W7dRoSmJzmbi98H0hHjY0bD.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 124054,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ぷちます!!-プチプチ・アイドルマスター-",
+        "overview": "迷你偶像動畫《迷你偶像（ぷちます！－PETIT IDOLM@STER－）》是根據日本漫畫家明音在《電擊魔王》上連載的同名四格漫畫改變的動畫作品。《偶像大師》的諸位偶像少女，在漫畫中成為了 2 頭身的奇妙生物“小偶像”（ぷちどる），作品講述的就是這些 2 頭身生物圍繞吃喝等主題的日常風格漫畫。",
+        "popularity": 29.1176,
+        "poster_path": "/p1PiN0kFFW7Fs0gn69PQKA5Gmfq.jpg",
+        "first_air_date": "2013-01-01",
+        "softcore": false,
+        "name": "迷你偶像大師",
+        "vote_average": 7.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ugSIMDmPW1HemkB2eCRtzrMjvJ0.jpg",
+        "genre_ids": [
+          10765,
+          9648,
+          18
+        ],
+        "id": 68315,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Mist",
+        "overview": "這部影集改編自史蒂芬金的短篇故事，描述緬因州一座村莊的居民被困在迷霧之中，繼而發現其中藏著可怕的生物。",
+        "popularity": 10.8603,
+        "poster_path": "/swYVvig5iN6gwxcS3AfyNwBxQKJ.jpg",
+        "first_air_date": "2017-06-22",
+        "softcore": false,
+        "name": "迷霧",
+        "vote_average": 6.185,
+        "vote_count": 880
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 287940,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "迷",
+        "overview": "重案組督察萬喬柏（鄭嘉穎飾）憑著僥倖兩個字在警隊裏扶搖直上，因為兄嫂車禍雙亡，擔起扶養侄女萬子瑜（賴慰玲飾）的責任，在任何行動中皆安全至上不容有失，誰料接手一宗離奇綁架案後，因為報館採訪主任計穎研（田蕊妮飾）的關係，一同牽扯在聯串官商黑勾結的事件，險象環生，期間曾勒索穎研的傻賊張克（金剛飾）與同鄉劉秋（阮兆祥飾）、關溪（泰臣飾）更成為殺人嫌疑犯，穎研本與報館徒弟仔林家榮（吳業坤飾）可公開事件真相卻突然叫停、本想進一步調查綁架案的喬柏又發現穎研隱瞞內情，二人繼而展開一場龍鳳鬥智的捉迷藏，曖昧之間疑雲密佈……",
+        "popularity": 2.9448,
+        "poster_path": "/n6GoTvUeSC9fiUNXewxZ7F4cWa.jpg",
+        "first_air_date": "2017-02-13",
+        "softcore": false,
+        "name": "迷",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8lA3hYEmfh6WCZ7rZAn97F78Xil.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 105766,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "迷網",
+        "overview": "科技罪案組高級督察司徒忠（楊明 飾）與督察蕭美婷（陳曉華 飾）在工作上亦師亦友，屢破各種電話、網絡、科技騙案。司徒忠在偵查一宗網上情緣案件的過程中，重遇前度女友張慧（高海寧 飾），碰巧她與丈夫沉子浩（黃祥興 飾）關係破裂，司徒忠與張慧愛火得以重燃。\n\n美婷及後誤令家人被騙財，情緒大受打擊，幸得司徒忠從旁扶持，重新站起。與此同時，倫敦金騙案鬧得滿城風雨，而子浩與張慧亦牽連其中，危機四伏。騙案其實由勢力龐大的集團控制，幕後主腦更是欺騙美婷家人的匪徒，司徒忠與美婷攜手並肩，誓要將騙徒繩之以法。",
+        "popularity": 3.8219,
+        "poster_path": "/wKasB6G4i27dasSgj3j8YGCaxbx.jpg",
+        "first_air_date": "2020-07-13",
+        "softcore": false,
+        "name": "迷網",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 24,
+    "total_results": 478
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8MQeyFsWrp2ILjbumtxrinmk7t4.jpg",
+    "created_by": [
+      {
+        "id": 1237645,
+        "credit_id": "5257772a760ee36aaa5391be",
+        "name": "Jaime Paglia",
+        "original_name": "Jaime Paglia",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 1237644,
+        "credit_id": "52577729760ee36aaa5391b5",
+        "name": "安德魯·考斯比",
+        "original_name": "Andrew Cosby",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "2006-07-18",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://www.syfy.com/eureka/",
+    "id": 4620,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2012-07-16",
+    "last_episode_to_air": {
+      "id": 335301,
+      "name": "第 13 集",
+      "overview": "",
+      "vote_average": 7.5,
+      "vote_count": 13,
+      "air_date": "2012-07-16",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "514",
+      "runtime": 43,
+      "season_number": 5,
+      "show_id": 4620,
+      "still_path": "/qpjEiKMv1X7Zrk60D98qcrWSNBf.jpg"
+    },
+    "name": "未來迷城",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 77,
+        "logo_path": "/iYfrkobwDhTOFJ4AXYPSLIEeaAT.png",
+        "name": "Syfy",
+        "origin_country": "US"
+      }
+    ],
+    "number_of_episodes": 77,
+    "number_of_seasons": 5,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Eureka",
+    "overview": "故事是發生在俄勒岡州一個名為 Eureka 的小鎮，這裏的居民幾乎都是天才和科學家。他們幾乎都在 GD 研究所工作。2007 年，未來迷城獲得了艾美獎提名。",
+    "popularity": 88.1617,
+    "poster_path": "/4twJxponEgleV4WPUayhSBZ9Ia8.jpg",
+    "production_companies": [
+      {
+        "id": 7938,
+        "logo_path": "/8I52qpy2Dp48gD9Jf6W1D6E7Imo.png",
+        "name": "UCP",
+        "origin_country": "US"
+      },
+      {
+        "id": 26727,
+        "logo_path": "/jeTxdjXhzgKZyLr3l9MllkTn3fy.png",
+        "name": "Universal Television",
+        "origin_country": "US"
+      },
+      {
+        "id": 8301,
+        "logo_path": "/zrcVDabl14MNfPwxL8DC2IyR12t.png",
+        "name": "Universal Media Studios",
+        "origin_country": "US"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2006-07-25",
+        "episode_count": 61,
+        "id": 14110,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/blISe1IXt6Sx4UsKiHLuiaE94TO.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2006-07-18",
+        "episode_count": 12,
+        "id": 14105,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/f9z6HORzmJHsX4Y71MZjBjMVyHi.jpg",
+        "season_number": 1,
+        "vote_average": 8.1
+      },
+      {
+        "air_date": "2007-07-10",
+        "episode_count": 13,
+        "id": 14106,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/aHLqY8e5NwfQfenaOl8WhVONpDN.jpg",
+        "season_number": 2,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2008-07-29",
+        "episode_count": 18,
+        "id": 14107,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/yr4D6KKtn0I3kPMzzXsKy9INRKP.jpg",
+        "season_number": 3,
+        "vote_average": 8.0
+      },
+      {
+        "air_date": "2010-07-09",
+        "episode_count": 21,
+        "id": 14108,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": "/1iHdTmltu4jQcKmc5TmZfnh5ta9.jpg",
+        "season_number": 4,
+        "vote_average": 8.3
+      },
+      {
+        "air_date": "2012-04-16",
+        "episode_count": 13,
+        "id": 14109,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": "/28oH9J6DdCRfD1KhJlpkgsKsjPN.jpg",
+        "season_number": 5,
+        "vote_average": 8.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.728,
+    "vote_count": 763,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25146,
+          "known_for_department": "Acting",
+          "name": "Colin Ferguson",
+          "original_name": "Colin Ferguson",
+          "popularity": 1.3677,
+          "profile_path": "/7SGIkq4AsacsqkrsRo95PJ9TiYI.jpg",
+          "character": "Jack Carter",
+          "credit_id": "5416bffec3a3684d060051de",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 53918,
+          "known_for_department": "Directing",
+          "name": "莎莉·理查德森",
+          "original_name": "Salli Richardson-Whitfield",
+          "popularity": 1.8275,
+          "profile_path": "/wMQaIzY5kyRQd8UwF1lphKK6oQm.jpg",
+          "character": "Allison Blake",
+          "credit_id": "52577727760ee36aaa538fda",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3977,
+          "known_for_department": "Acting",
+          "name": "喬·莫頓",
+          "original_name": "Joe Morton",
+          "popularity": 2.2687,
+          "profile_path": "/w7rGWWSGKWWukojLbZOQJ5yh9jv.jpg",
+          "character": "Henry Deacon",
+          "credit_id": "52577727760ee36aaa53904c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1218928,
+          "known_for_department": "Acting",
+          "name": "艾瑞卡·賽拉",
+          "original_name": "Erica Cerra",
+          "popularity": 1.9047,
+          "profile_path": "/rYhqwCRojp0B9YW4s6izAcOiOwt.jpg",
+          "character": "Jo Lupo",
+          "credit_id": "5416c05f0e0a261c2a0051a0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 168501,
+          "known_for_department": "Acting",
+          "name": "Neil Grayston",
+          "original_name": "Neil Grayston",
+          "popularity": 0.8237,
+          "profile_path": "/9YqhNcaU2VaijPAimGYXIkeIXDn.jpg",
+          "character": "Douglas Fargo",
+          "credit_id": "54a332df9251414d2700ab77",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1230713,
+          "known_for_department": "Acting",
+          "name": "尼歐·邁特",
+          "original_name": "Niall Matter",
+          "popularity": 1.6876,
+          "profile_path": "/9hlmypLILRkaEVOazFdg11nfsJm.jpg",
+          "character": "Zane Donovan",
+          "credit_id": "52577727760ee36aaa5390e4",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 227800,
+          "known_for_department": "Camera",
+          "name": "Rick Maguire",
+          "original_name": "Rick Maguire",
+          "popularity": 0.1026,
+          "profile_path": null,
+          "credit_id": "564e233cc3a36807080003cd",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 59811,
+          "known_for_department": "Sound",
+          "name": "Bear McCreary",
+          "original_name": "Bear McCreary",
+          "popularity": 1.1194,
+          "profile_path": "/t4Rr2p9Q5ewMgagChxK2JmrcvKx.jpg",
+          "credit_id": "564e24689251414b0a0004b0",
+          "department": "Sound",
+          "job": "Music"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0796264",
+      "freebase_mid": "/m/09gn4f",
+      "freebase_id": null,
+      "tvdb_id": 79334,
+      "tvrage_id": null,
+      "wikidata_id": "Q614574",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "A Town Called Eureka",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IL",
+          "title": "אאוריקה",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "یورکا",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "ユーリカ ～地図にない街～",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "ユーリカ 〜事件です!カーター保安官〜",
+          "type": "original title"
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "ユーリカ/EUREKA 〜地図にない街〜",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "ユーリカ 事件です!カーター保安官",
+          "type": "original title"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "M"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "NR"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "12+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IN",
+          "rating": "U"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "13+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "7"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "B"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "12"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "canonical_series_id": 154,
+  "title": "萬水千山總是情",
+  "english_title": "Love and Passion",
+  "normalized_key": "萬水千山總是情",
+  "md5": "fff7ca9d99a8833c423b5509439f36ea",
+  "matched": true,
+  "query": "萬水千山總是情",
+  "query_source": "title",
+  "tmdb_id": 109777,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hlLlPlvliuLxEdg2YujykRQRliW.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 109777,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "萬水千山總是情",
+        "overview": "故事發生在清末民初，時羣雄並起，外憂內患。父輩靠綠林起家的阮庭深（謝賢 飾）乘火車回家途中邂逅祖輩曾為前清大官的顯赫千金莊夢蝶（汪明荃 飾）。郎才女貌，二人一見傾心。然阮、莊兩家雖比鄰而居，卻因身份懸殊而勢不兩立。\n\n夢蝶之兄莊有為出於自身利益，替妹妹許下一樁婚事。得知詳情的夢蝶找到庭深，在阮家兄弟的幫助下，她和庭深雙雙出走北平。兩個青年男女的私奔激化了阮、莊兩家的矛盾，而另一方面，深愛夢蝶的天涯（呂良偉 飾）也痴心不死。庭深和夢蝶的愛情之路注定從一開始便崎嶇坎坷……\n\n1982 年拍攝的 TVB 電視劇，系該台十大受歡迎劇集之一",
+        "popularity": 7.9862,
+        "poster_path": "/xxoR3CX1PdXbtvoZp1lBHOyE9vJ.jpg",
+        "first_air_date": "1982-11-29",
+        "softcore": false,
+        "name": "萬水千山總是情",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/36mHe2MDGmbSzOxkL3xTZy7i02R.jpg",
+        "genre_ids": [],
+        "id": 324816,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "萬水千山總是情 (數碼修復版)",
+        "overview": "",
+        "popularity": 5.6019,
+        "poster_path": "/mxFmU1IhsofkBOGpGHJLZuigKW9.jpg",
+        "first_air_date": "1982-11-22",
+        "softcore": false,
+        "name": "萬水千山總是情 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hlLlPlvliuLxEdg2YujykRQRliW.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "1982-11-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/lovepassion_103366/Love-%26-Passion/",
+    "id": 109777,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1983-01-07",
+    "last_episode_to_air": {
+      "id": 2490894,
+      "name": "第 30 集",
+      "overview": "文瀚無法還債，迫於與思茗到離島暫避，財叔不見文瀚，將缺債之事告知有為，有為見事態非同小可，立即通知天涯與庭深，各人四出找尋文瀚與思茗下落，洪伯並再求蘇師父協助，卒在長洲找得兩人行蹤，夢蝶等人聯忙趕往。文瀚與思茗被財叔等人威脅，幸夢蝶等人趕到，天涯替文瀚還清債款，事件方告平息，但庭深怒不可遏，命文瀚立刻離去。阮家上下忙著籌備文瀚婚事，庭深無意理會，夢蝶為開解庭深，夫婦倆一同到郊外遊玩，但庭深仍聲言不出席婚禮，夢蝶費盡唇舌亦無法勸服。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1983-01-07",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 41,
+      "season_number": 1,
+      "show_id": 109777,
+      "still_path": null
+    },
+    "name": "萬水千山總是情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "萬水千山總是情",
+    "overview": "故事發生在清末民初，時羣雄並起，外憂內患。父輩靠綠林起家的阮庭深（謝賢 飾）乘火車回家途中邂逅祖輩曾為前清大官的顯赫千金莊夢蝶（汪明荃 飾）。郎才女貌，二人一見傾心。然阮、莊兩家雖比鄰而居，卻因身份懸殊而勢不兩立。\n\n夢蝶之兄莊有為出於自身利益，替妹妹許下一樁婚事。得知詳情的夢蝶找到庭深，在阮家兄弟的幫助下，她和庭深雙雙出走北平。兩個青年男女的私奔激化了阮、莊兩家的矛盾，而另一方面，深愛夢蝶的天涯（呂良偉 飾）也痴心不死。庭深和夢蝶的愛情之路注定從一開始便崎嶇坎坷……\n\n1982 年拍攝的 TVB 電視劇，系該台十大受歡迎劇集之一",
+    "popularity": 7.9862,
+    "poster_path": "/xxoR3CX1PdXbtvoZp1lBHOyE9vJ.jpg",
+    "production_companies": [
+      {
+        "id": 139995,
+        "logo_path": "/yljY1UI9F95Su9YLKNGqy0WIiyc.png",
+        "name": "gotv",
+        "origin_country": "HK"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-11-29",
+        "episode_count": 30,
+        "id": 162685,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/jt5iYVsSsXIXiILx67W57YdQs7X.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70439,
+          "known_for_department": "Acting",
+          "name": "謝賢",
+          "original_name": "謝賢",
+          "popularity": 2.2253,
+          "profile_path": "/noXRAPzDWtOfZW5rjqD5R60Scn0.jpg",
+          "character": "",
+          "credit_id": "615d527ad14443002c0e1190",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "",
+          "credit_id": "615d5299944a570089e324e7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "",
+          "credit_id": "615d5353eb14fa008c19dd3a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "阮涛",
+          "credit_id": "621b2e4efd6fa100624fe38c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "642cf31954a8ac007753f982",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "642cf3b20d2f53009737031b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148891,
+          "known_for_department": "Acting",
+          "name": "李香琴",
+          "original_name": "李香琴",
+          "popularity": 2.272,
+          "profile_path": "/op6w2CwSN7TcLXa9M1f8fs8j6Mf.jpg",
+          "character": "",
+          "credit_id": "642cf3c064765400b4df5e2c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "642cf3c8cca7de00bdd99d83",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "",
+          "credit_id": "642cf3cfcca7de0077843bfb",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "642cf3e12dffd800f3fb904d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "642cf3e958361b00f2f061b3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "642cf4762dc44e0104e2be9b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "642cf4802dc44e0104e2bea2",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "642cf48f58361b0077b825bf",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "642cf49758361b011153a911",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "",
+          "credit_id": "642cf49d158c8501031f4150",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "",
+          "credit_id": "642cf4a564765400d3c9ec08",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "642cf4accca7de009a8102e0",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "642cf4b32dffd800b5a5ea9e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3986068,
+          "known_for_department": "Acting",
+          "name": "李青山",
+          "original_name": "Carmen Lee Ching-Shan",
+          "popularity": 0.4943,
+          "profile_path": "/dH5BAHPspBjNM5RHPeabh6kLz2C.jpg",
+          "character": "",
+          "credit_id": "642cf4ba54a8ac007753fa35",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57620,
+          "known_for_department": "Sound",
+          "name": "黃英華",
+          "original_name": "黃英華",
+          "popularity": 0.5778,
+          "profile_path": "/r6ZgVuZmyGVNhn4PX6lIIE5MNEC.jpg",
+          "character": "",
+          "credit_id": "642cf4cecca7de00e0e120cf",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "642cf4d654a8ac00d525eb00",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1964896,
+          "known_for_department": "Acting",
+          "name": "譚玉瑛",
+          "original_name": "譚玉瑛",
+          "popularity": 0.7326,
+          "profile_path": "/lIXgyNXQKoNoQ3dna74zccbD1lX.jpg",
+          "character": "",
+          "credit_id": "642cf4dd2dc44e00e1ea5549",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "642cf4e5158c8501031f4179",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "",
+          "credit_id": "642cf4f20d2f5300973703a8",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "642cf502158c85007710941d",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1180159,
+          "known_for_department": "Acting",
+          "name": "曾楚霖",
+          "original_name": "曾楚霖",
+          "popularity": 1.1612,
+          "profile_path": "/ggVuG1PWbj2BioYODBocT90C4Pg.jpg",
+          "character": "",
+          "credit_id": "642cf50f0d2f5300f4f71855",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "",
+          "credit_id": "642cf51c0d2f5300f4f7185c",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642cf523158c8501031f419a",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3643608,
+          "known_for_department": "Acting",
+          "name": "麥景婷",
+          "original_name": "麦景婷",
+          "popularity": 0.8212,
+          "profile_path": "/yvopyF74KPf8dzI1XJwLqRTxBUk.jpg",
+          "character": "",
+          "credit_id": "642cf52e0d2f5300b6cb778d",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57607,
+          "known_for_department": "Acting",
+          "name": "周星馳",
+          "original_name": "周星馳",
+          "popularity": 4.5349,
+          "profile_path": "/vCCyAspvQDFmOB2SJj0X7Wr2gil.jpg",
+          "character": "",
+          "credit_id": "642cf535cca7de00bdd99e3a",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "642cf53dcca7de0126a88afe",
+          "order": 31
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt4762090",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q15914780",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Love and Passion",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "canonical_series_id": 1406,
+  "title": "Dance X Crew",
+  "english_title": "",
+  "normalized_key": "dancexcrew",
+  "md5": "00b8fa8f5c6f028d778c6987943d2a22",
+  "matched": true,
+  "query": "Dance X Crew",
+  "query_source": "title",
+  "tmdb_id": 295091,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eNdRbYL1DL9XHQ9B3Zrz8P5Uatm.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 295091,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "Dance X Crew",
+        "overview": "",
+        "popularity": 0.8361,
+        "poster_path": "/wksw1nIsuWQ6l7nrWDwL4YcJHGh.jpg",
+        "first_air_date": "2025-07-07",
+        "softcore": false,
+        "name": "Dance X Crew",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/eNdRbYL1DL9XHQ9B3Zrz8P5Uatm.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-07",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/dance-x-crew/",
+    "id": 295091,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-08-10",
+    "last_episode_to_air": {
+      "id": 6441909,
+      "name": "第 16 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-08-10",
+      "episode_number": 16,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 116,
+      "season_number": 1,
+      "show_id": 295091,
+      "still_path": "/4miPLTVMoNh6tJLR0p05GhQtR7Z.jpg"
+    },
+    "name": "Dance X Crew",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "Dance X Crew",
+    "overview": "",
+    "popularity": 0.8361,
+    "poster_path": "/wksw1nIsuWQ6l7nrWDwL4YcJHGh.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-07-07",
+        "episode_count": 16,
+        "id": 463483,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wksw1nIsuWQ6l7nrWDwL4YcJHGh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421215,
+          "known_for_department": "Acting",
+          "name": "梁業",
+          "original_name": "梁業",
+          "popularity": 1.1313,
+          "profile_path": "/3Tg9QiRYf9Ti9pN8rQORTwHzFBW.jpg",
+          "character": "",
+          "credit_id": "68639f148788e24d754d0c53",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4993684,
+          "known_for_department": "Acting",
+          "name": "沈貞巧",
+          "original_name": "沈貞巧",
+          "popularity": 0.6684,
+          "profile_path": "/gjhIE9YdydPkM6J0kT8ext0miRS.jpg",
+          "character": "",
+          "credit_id": "68639f2b21a43171f9e64947",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5389870,
+          "known_for_department": "Acting",
+          "name": "田曜誠",
+          "original_name": "田曜誠",
+          "popularity": 0.1966,
+          "profile_path": "/2nYY1lsZpccV4gbrU0TufN7C0PN.jpg",
+          "character": "",
+          "credit_id": "68639f44079d262b0f414663",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5528949,
+          "known_for_department": "Acting",
+          "name": "楊安妮",
+          "original_name": "楊安妮",
+          "popularity": 0.1795,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68639f4e8788e24d754d0c56",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

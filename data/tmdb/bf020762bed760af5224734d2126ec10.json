@@ -1,0 +1,149 @@
+{
+  "canonical_series_id": 1390,
+  "title": "新西蘭潮什麼",
+  "english_title": "Hipster Tour - New Zealand",
+  "normalized_key": "新西蘭潮什麼",
+  "md5": "bf020762bed760af5224734d2126ec10",
+  "matched": true,
+  "query": "新西蘭潮什麼",
+  "query_source": "title",
+  "tmdb_id": 302984,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vms012dE8lostlI67NEOiANOkFg.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 302984,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新西兰潮什么",
+        "overview": "《新西蘭潮什麼》（英文：Hipster Tour - New Zealand）係香港電視廣播有限公司嘅遊埠節目，由梁芷珮做主持，亦係佢嘅「潮什麼系列」第19輯作品，喺香港時間2025年9月1號到9月5號禮拜一到五22:30到23:00同9月7號禮拜日21:30-22:00喺翡翠台播。呢個節目會介紹新西蘭嘅新潮嘢。\n\n呢個節目繼《背遊南美的北邊》後係少數無喺無綫電視網站有專屬網頁嘅自製節目，而myTV SUPER就依然有重溫網頁。",
+        "popularity": 0.1282,
+        "poster_path": "/sdpDrznllNVPFdNXJROJzxl79Og.jpg",
+        "first_air_date": "2025-09-01",
+        "softcore": false,
+        "name": "新西蘭潮什麼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vms012dE8lostlI67NEOiANOkFg.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-01",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 302984,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-07",
+    "last_episode_to_air": {
+      "id": 6601028,
+      "name": "海豚相伴暢泳、馳名餐車歎龍蝦",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-07",
+      "episode_number": 6,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 302984,
+      "still_path": "/rhqt3gxQaVi4FHSEw7caDl38CUO.jpg"
+    },
+    "name": "新西蘭潮什麼",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "新西兰潮什么",
+    "overview": "《新西蘭潮什麼》（英文：Hipster Tour - New Zealand）係香港電視廣播有限公司嘅遊埠節目，由梁芷珮做主持，亦係佢嘅「潮什麼系列」第19輯作品，喺香港時間2025年9月1號到9月5號禮拜一到五22:30到23:00同9月7號禮拜日21:30-22:00喺翡翠台播。呢個節目會介紹新西蘭嘅新潮嘢。\n\n呢個節目繼《背遊南美的北邊》後係少數無喺無綫電視網站有專屬網頁嘅自製節目，而myTV SUPER就依然有重溫網頁。",
+    "popularity": 0.1282,
+    "poster_path": "/sdpDrznllNVPFdNXJROJzxl79Og.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-09-01",
+        "episode_count": 6,
+        "id": 479846,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/cndWoRVoR894YdwT9cjWkMUF5Wv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3195941,
+          "known_for_department": "Acting",
+          "name": "Christy Leung",
+          "original_name": "Christy Leung",
+          "popularity": 0.2765,
+          "profile_path": "/yPdePRbK1QgSSrLRiE3E1pHXkTl.jpg",
+          "character": "As self",
+          "credit_id": "68f03ea61096e1a0ec1e1e8a",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

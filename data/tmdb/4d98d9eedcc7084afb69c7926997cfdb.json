@@ -1,0 +1,464 @@
+{
+  "canonical_series_id": 1066,
+  "title": "警界線",
+  "english_title": "The Borderline",
+  "normalized_key": "警界線",
+  "md5": "4d98d9eedcc7084afb69c7926997cfdb",
+  "matched": true,
+  "query": "警界線",
+  "query_source": "title",
+  "tmdb_id": 96106,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A3QyFVehDdtJ2CtUnxvqPkmmD1K.jpg",
+        "genre_ids": [],
+        "id": 96106,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "警界線",
+        "overview": "《警界線》由廖啟智、林嘉華、唐寧、周俊偉、蔣祖曼及廖安麗等人擔綱演出，駱應鈞、林利客串參與，全劇共 21 集，包括 1 集電視電影，率先於本月中旬正式開拍，電視劇集則留待至 10 月中旬開拍。今天城市電訊主席王維基先生、行政總裁杜惠冰女士聯同創作總監朱鏡褀、編審劉小羣、總導演蘇萬聰 率領一眾全新班底的演員進行開鏡拜神儀式，為新劇《警界線》造勢，王維基先生更用真槍為劇集開出第一炮，寓意新劇將一鳴驚人，讓觀眾耳目一新。此劇於 2013 年 6 月 14 日晚上在網上播出第一集。",
+        "popularity": 3.8622,
+        "poster_path": "/sqZETbWXYco2r2xqEDm9HZ46OUI.jpg",
+        "first_air_date": "2014-11-19",
+        "softcore": false,
+        "name": "警界線",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/A3QyFVehDdtJ2CtUnxvqPkmmD1K.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2014-11-19",
+    "genres": [],
+    "homepage": "",
+    "id": 96106,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-03-11",
+    "last_episode_to_air": {
+      "id": 2498586,
+      "name": "第 17 集",
+      "overview": "",
+      "vote_average": 6.0,
+      "vote_count": 1,
+      "air_date": "2015-03-11",
+      "episode_number": 17,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 96106,
+      "still_path": null
+    },
+    "name": "警界線",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2657,
+        "logo_path": "/Ar1dX8uhWORSAV6vkKVQM1EoaLb.png",
+        "name": "HKSTV",
+        "origin_country": "HK"
+      },
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 17,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "警界線",
+    "overview": "《警界線》由廖啟智、林嘉華、唐寧、周俊偉、蔣祖曼及廖安麗等人擔綱演出，駱應鈞、林利客串參與，全劇共 21 集，包括 1 集電視電影，率先於本月中旬正式開拍，電視劇集則留待至 10 月中旬開拍。今天城市電訊主席王維基先生、行政總裁杜惠冰女士聯同創作總監朱鏡褀、編審劉小羣、總導演蘇萬聰 率領一眾全新班底的演員進行開鏡拜神儀式，為新劇《警界線》造勢，王維基先生更用真槍為劇集開出第一炮，寓意新劇將一鳴驚人，讓觀眾耳目一新。此劇於 2013 年 6 月 14 日晚上在網上播出第一集。",
+    "popularity": 3.8622,
+    "poster_path": "/sqZETbWXYco2r2xqEDm9HZ46OUI.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2014-11-19",
+        "episode_count": 17,
+        "id": 137318,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/jJWUj7GJiuwLZ8hRwOvUd0iHzWS.jpg",
+        "season_number": 1,
+        "vote_average": 6.2
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "",
+          "credit_id": "5fa6936e6e3deb003e4629e0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "5fa69378211ce5003d81755e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "",
+          "credit_id": "5fa693a921621d0040f680f8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65262,
+          "known_for_department": "Acting",
+          "name": "周俊偉",
+          "original_name": "周俊偉",
+          "popularity": 1.0157,
+          "profile_path": "/1bxzsTu6afz7F75yksrZZW9UigX.jpg",
+          "character": "",
+          "credit_id": "643b82fe501cf204bd389cea",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "",
+          "credit_id": "643b830646aed404f24f6257",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1415777,
+          "known_for_department": "Acting",
+          "name": "廖安麗",
+          "original_name": "Annie Liu On-Lai",
+          "popularity": 0.527,
+          "profile_path": "/aFDNxsOp4qJwt70FD4AmKkz3gIl.jpg",
+          "character": "",
+          "credit_id": "643b830c2ea6b9048d51299e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140478,
+          "known_for_department": "Acting",
+          "name": "姜皓文",
+          "original_name": "姜皓文",
+          "popularity": 3.1864,
+          "profile_path": "/sy07oaWguC4Q4c45dRkFuRTYld0.jpg",
+          "character": "",
+          "credit_id": "643b831346aed4049e4f6320",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "",
+          "credit_id": "643b83a9501cf202ed389c20",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "643b83af2ea6b9048d5129f6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551132,
+          "known_for_department": "Acting",
+          "name": "林利",
+          "original_name": "林利",
+          "popularity": 0.9388,
+          "profile_path": "/yZ2w9ulwYRuXTsnb5IXpec0wasx.jpg",
+          "character": "",
+          "credit_id": "643b83d8378062046815c7cb",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3289182,
+          "known_for_department": "Acting",
+          "name": "呂熙",
+          "original_name": "Lui Hei",
+          "popularity": 0.3053,
+          "profile_path": "/eJsxLtmCAJRE8bdXe5UN92Yo7J2.jpg",
+          "character": "",
+          "credit_id": "643b83e02ea6b904c751273a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "643b83e7501cf202ed389c54",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1926681,
+          "known_for_department": "Acting",
+          "name": "陳佩思",
+          "original_name": "陳佩思",
+          "popularity": 0.7916,
+          "profile_path": "/szr7MEMHk8UqD0eFiMspQXkFf8S.jpg",
+          "character": "",
+          "credit_id": "643b841046aed4049e4f63ba",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "",
+          "credit_id": "643b8423378062046815c7f4",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "643b8429378062046815c7f7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1939302,
+          "known_for_department": "Acting",
+          "name": "鮑康兒",
+          "original_name": "鮑康兒",
+          "popularity": 0.3992,
+          "profile_path": "/c5N9oI0Suj0iJCTwdIFMo9fo9nE.jpg",
+          "character": "",
+          "credit_id": "643b8433da10f004fda1d70f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643b84418ec4ab0446aeb628",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400132,
+          "known_for_department": "Acting",
+          "name": "楊天經",
+          "original_name": "楊天經",
+          "popularity": 0.4186,
+          "profile_path": "/xlvHzNuSE93xDwYoOURBEcGE2dW.jpg",
+          "character": "",
+          "credit_id": "643b844b719aeb04a1ebdbb5",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "",
+          "credit_id": "643b84534d679104c1d76839",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "643b845a8ec4ab049aaeb614",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "character": "",
+          "credit_id": "643b846cda10f004fda1d730",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643b847c46aed404744f633a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "",
+          "credit_id": "643b84832ea6b904ef51254a",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Police Boundaries",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Borderline",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

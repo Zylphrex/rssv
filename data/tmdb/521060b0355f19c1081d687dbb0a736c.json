@@ -1,0 +1,326 @@
+{
+  "canonical_series_id": 809,
+  "title": "波士早晨",
+  "english_title": "Watch Out Boss",
+  "normalized_key": "波士早晨",
+  "md5": "521060b0355f19c1081d687dbb0a736c",
+  "matched": true,
+  "query": "波士早晨",
+  "query_source": "title",
+  "tmdb_id": 109693,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3w59gBkigB0jjog5B2TYh8MBnnC.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 109693,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "波士早晨",
+        "overview": "電訊公司市場部秘書路在林深明辦公室生存之道，只求公事上做好本份。業界精英許立喬空降市場部，令市場部與銷售部的競爭更趨白熱化，在林亦因重遇前夫立喬而大受衝擊！在趙宇彤被捲入立喬與上司及公司其他高層的紛爭，同時還要應付秘書職級內的明爭暗鬥。在林偶然下得悉當日離婚的真相，終於原諒立喬。公司權力變動，立喬登上營運總監之位。在林卻發現立喬跟秘書姚洛施情感曖昧，二人關係再次陷於膠著……",
+        "popularity": 2.4781,
+        "poster_path": "/dp9UPMcYII8zekwmLksFyVe9phm.jpg",
+        "first_air_date": "2018-08-08",
+        "softcore": false,
+        "name": "波士早晨",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3w59gBkigB0jjog5B2TYh8MBnnC.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2018-08-08",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/watchoutboss0001_115080/Watch-Out%2C-Boss/",
+    "id": 109693,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-08-28",
+    "last_episode_to_air": {
+      "id": 3201003,
+      "name": "立喬承宇一同辭職",
+      "overview": "（大結局）在林看見立喬在美國的醫療報告和在精神病房的照片，才知道離婚對立喬造成極大傷害。艾菲爾自發生火警後股價下跌，有人趁低吸納大手掃貨，懷疑藍宇宙意圖收購艾菲爾。在林打算向奕瑾報告，怎知立喬和承宇一同辭職，承宇與洛施過檔，立喬亦勸在林跟離開。晉熙找福全搶救公司，福全反而贊成被收購。晉熙提出市價收購，日朗則代表藍宇宙以更高價收購艾菲爾股票。立喬勸在林勿作垂死掙紮，在林決定為她的波士晉熙撐下去……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-08-28",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 109693,
+      "still_path": null
+    },
+    "name": "波士早晨",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "波士早晨",
+    "overview": "電訊公司市場部秘書路在林深明辦公室生存之道，只求公事上做好本份。業界精英許立喬空降市場部，令市場部與銷售部的競爭更趨白熱化，在林亦因重遇前夫立喬而大受衝擊！在趙宇彤被捲入立喬與上司及公司其他高層的紛爭，同時還要應付秘書職級內的明爭暗鬥。在林偶然下得悉當日離婚的真相，終於原諒立喬。公司權力變動，立喬登上營運總監之位。在林卻發現立喬跟秘書姚洛施情感曖昧，二人關係再次陷於膠著……",
+    "popularity": 2.4781,
+    "poster_path": "/dp9UPMcYII8zekwmLksFyVe9phm.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-08-08",
+        "episode_count": 15,
+        "id": 162566,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/cE7nA6McBnq0cRLNCYWzlXbn3yB.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Xu li qiao",
+          "credit_id": "61397671e272600063431bc7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223045,
+          "known_for_department": "Acting",
+          "name": "陳慧珊",
+          "original_name": "陳慧珊",
+          "popularity": 1.1935,
+          "profile_path": "/oR3CF5xIbUZgci1BQfeHvAGqaYo.jpg",
+          "character": "Lu zai lin",
+          "credit_id": "6139768641429100874a8229",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Kang cheng yu",
+          "credit_id": "613976ac8f26bc006550b33a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25249,
+          "known_for_department": "Acting",
+          "name": "李子雄",
+          "original_name": "李子雄",
+          "popularity": 3.8731,
+          "profile_path": "/4ajNY6SMdCAbNh0kWCRAl4yrTJ.jpg",
+          "character": "Song li qin",
+          "credit_id": "613976be8c7b0f0042c34bd2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "",
+          "credit_id": "641b6a7a5907de007b123d2d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125106,
+          "known_for_department": "Acting",
+          "name": "張致恆",
+          "original_name": "張致恆",
+          "popularity": 0.7621,
+          "profile_path": "/9Fnu01KNoAhQBJLhZI6zlyLouni.jpg",
+          "character": "",
+          "credit_id": "641b6a9df9aa470085089702",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "641b6aa7a3e4ba00830b2f5e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "",
+          "credit_id": "641b6abc95c0af00a02104c5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3197912,
+          "known_for_department": "Acting",
+          "name": "李璧琦",
+          "original_name": "李璧琦",
+          "popularity": 0.4775,
+          "profile_path": "/iP32JCqpoX1uTyPz8sK8jSo4yE8.jpg",
+          "character": "",
+          "credit_id": "641b6aca5907de00bd0d0ffa",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "",
+          "credit_id": "641b6ad395c0af00c5aef018",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1836712,
+          "known_for_department": "Acting",
+          "name": "杜大偉",
+          "original_name": "杜大偉",
+          "popularity": 0.4553,
+          "profile_path": "/fIe7uoYBRRNwVDWqOy4repkYpUQ.jpg",
+          "character": "",
+          "credit_id": "641b6ada688cd0010c5fa9af",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1156272,
+          "known_for_department": "Acting",
+          "name": "胡渭康",
+          "original_name": "Woo Wai-Hong",
+          "popularity": 0.3701,
+          "profile_path": "/oyOQAQKzuU4YoFW01mOcTy3ZjUq.jpg",
+          "character": "",
+          "credit_id": "641b6b0a142ef100f8bf0204",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "641b6b145907de00bd0d1018",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

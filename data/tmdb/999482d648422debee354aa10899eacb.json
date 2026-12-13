@@ -1,0 +1,378 @@
+{
+  "canonical_series_id": 129,
+  "title": "賭霸天下",
+  "english_title": "Gambling on Life",
+  "normalized_key": "賭霸天下",
+  "md5": "999482d648422debee354aa10899eacb",
+  "matched": true,
+  "query": "賭霸天下",
+  "query_source": "title",
+  "tmdb_id": 109733,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e3bPPqlLZMKcSaHFZqwh1V9QPhS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109733,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "賭霸天下",
+        "overview": "賀飛沙（關禮傑）有乃賭王賀一（江漢）之子。沙生性不羈，遊手好閒，常被嚴父斥責。沙之兄賀飛揚（林偉）剛從國外學醫歸來，結識了父親對頭成堅（張翼）的女兒成沅沅（梁佩玲），二人共墜愛河。\n\n時一賭術高手龍驚天（駱應鈞）為了賭王之名挑戰賀一，並取得勝利，奪去賀家財產。揚決心報仇，並從賭場女工烏媚（關寶慧）身上學得賭術，成此同時，揚得悉自己身世秘密後，性格大變，不惜殺父害弟，令沅大失所望，遂仰藥自殺。\n\n沙慘被揚害至神經失常，被送入精神病院，期間遇上簡玲（梁佩玲分飾），在玲悉心照顧下，沙漸康復，二人漸生情素。另一方面，沙在醫院巧遇昔日叱吒一時的賭王任縱橫（劉兆銘），發現任實乃揚之生父，並得任傳授超感官賭術。\n\n由於玲與沅相貌酷似，揚竟將玲當作沅的替身，強要佔有玲。此時，沙與揚再起衝突，二人決定在賭台上以性命作賭注，到底最後勝負如何？",
+        "popularity": 4.6761,
+        "poster_path": "/yoWZ0NfSRiGiZyOT45H45fai5NT.jpg",
+        "first_air_date": "1993-07-19",
+        "softcore": false,
+        "name": "賭霸天下",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/e3bPPqlLZMKcSaHFZqwh1V9QPhS.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1993-07-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/gamblingonlife0001_114650/GAMBLING-ON-LIFE/",
+    "id": 109733,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-08-13",
+    "last_episode_to_air": {
+      "id": 3064699,
+      "name": "飛揚、飛沙作最後決鬥",
+      "overview": "任縱橫引得飛揚至，以迅速手法將揚雙手與其輪椅鎖在一起，欲引爆炸彈，揚裝出悔改之意，任軟化，放他走，揚即露出猙獰面目，任絕望，臨終前向沙説出必勝之術。\n\n飛揚為父設置靈堂，沙與華將任之屍體抬至，説出揚殺父之罪，揚強詞掩飾，一神秘人現身指證揚，原來媚當日墮崖後並未死去，媚欲殺揚，反被揚擊斃，揚亦乘此機會鏟除沙，幸沙及時逃脱。\n\n飛揚接受訪問，將與國際級賭王對賭，更表明歡迎接受任何人挑戰，信心十足，飛沙視此為大好良機。\n\n由於會場裝上精密儀器，以防出千，揚為加強雙手速度動作，考慮將更多份量之激素注入體內，忽見玲作沅沅之打扮，將她誤認作沅沅，玲暗地偷走激素。\n\n揚於出沙前再注入激素，輕易勝出，更避過儀器之監察，神氣十足，沙出現向揚下戰書，夏修女暗將激素交豫沙。\n\n揚從閉路電視見沙注射激素，大怒，毅然不顧一切後果，注入更多激素。\n\n飛揚一副必勝之態，而飛沙則沉著應戰，最後，揚提出以性命作賭注。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-08-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 109733,
+      "still_path": null
+    },
+    "name": "賭霸天下",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "賭霸天下",
+    "overview": "賀飛沙（關禮傑）有乃賭王賀一（江漢）之子。沙生性不羈，遊手好閒，常被嚴父斥責。沙之兄賀飛揚（林偉）剛從國外學醫歸來，結識了父親對頭成堅（張翼）的女兒成沅沅（梁佩玲），二人共墜愛河。\n\n時一賭術高手龍驚天（駱應鈞）為了賭王之名挑戰賀一，並取得勝利，奪去賀家財產。揚決心報仇，並從賭場女工烏媚（關寶慧）身上學得賭術，成此同時，揚得悉自己身世秘密後，性格大變，不惜殺父害弟，令沅大失所望，遂仰藥自殺。\n\n沙慘被揚害至神經失常，被送入精神病院，期間遇上簡玲（梁佩玲分飾），在玲悉心照顧下，沙漸康復，二人漸生情素。另一方面，沙在醫院巧遇昔日叱吒一時的賭王任縱橫（劉兆銘），發現任實乃揚之生父，並得任傳授超感官賭術。\n\n由於玲與沅相貌酷似，揚竟將玲當作沅的替身，強要佔有玲。此時，沙與揚再起衝突，二人決定在賭台上以性命作賭注，到底最後勝負如何？",
+    "popularity": 4.6761,
+    "poster_path": "/yoWZ0NfSRiGiZyOT45H45fai5NT.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-07-19",
+        "episode_count": 20,
+        "id": 162608,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5CH6qR2xjJed07YikmiUfwyK8VF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "621b3a36bbcae000422b25ba",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "",
+          "credit_id": "621b3a6f7776f00042f94c76",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "",
+          "credit_id": "621b3a79a61de1004221ce0f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "621b3a80f9a3fb001bf58a64",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "621b3a8de7c097001b783e23",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "",
+          "credit_id": "621b3a96d185720044ac1bc1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "",
+          "credit_id": "642e849a2dc44e0104e3685c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "",
+          "credit_id": "642e84cc158c8500bdcc13dd",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642e852454a8ac0b5758bce6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "",
+          "credit_id": "642e852d2dc44e00e1eb0988",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642e85360d2f5300d5daf4e9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "642e853e58361b009501c8a1",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "642e8551158c8500e0b861ea",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "642e85652dc44e00beb09940",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "642e856cc9dbf90097bb6772",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "642e8574158c8500e0b861f3",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "642e858058361b01115459ca",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

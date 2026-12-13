@@ -1,0 +1,486 @@
+{
+  "canonical_series_id": 675,
+  "title": "特技人",
+  "english_title": "The Stunt",
+  "normalized_key": "特技人",
+  "md5": "1dad718a9522642c774c5be8cd1a3bd2",
+  "matched": true,
+  "query": "特技人",
+  "query_source": "title",
+  "tmdb_id": 83667,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zKj9Pn3wh4a9ENYA6jDpl2DKkHI.jpg",
+        "genre_ids": [],
+        "id": 83667,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "特技人",
+        "overview": "“顛峯特技隊”曾是香港電影界享負盛名的飛車特技團隊，隨著電影業式微及萎縮，顛峯已過，兩年前更因隊員在參與拍攝特技過程時遇上意外，引致終身殘廢，齊大志內疚自責，遂將“顛峯”解散。此事令齊大志（譚俊彥飾）與小師妹常美姝（朱晨麗飾）的關係跌至冰點。常美姝為了繼承亡父遺志，用盡方法令齊大志重振“顛峯”。幾番擾攘，齊大志終於克服心理障礙，帶同一眾師弟回歸片場。齊大志發現對“師妹”常美姝有著另類感情……",
+        "popularity": 4.6072,
+        "poster_path": "/dq2wx9izf0U3n1J5Ow0Syqi2yhN.jpg",
+        "first_air_date": "2018-08-06",
+        "softcore": false,
+        "name": "特技人",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zKj9Pn3wh4a9ENYA6jDpl2DKkHI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2018-08-06",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thestunt_117620/The-Stunt/",
+    "id": 83667,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-09-07",
+    "last_episode_to_air": {
+      "id": 2302188,
+      "name": "《被遺忘的人》正式開拍",
+      "overview": "(大結局) 昊榮決定放手讓兒子追夢，而《被遺忘的人》終可以開拍，但美姝拒絕演女主角，電影意義盡失，知行與秦臻大感失望。秦臻稱拍電影是一大群人為同一目標奮鬥，令美姝有點心動，心亂的美姝到父母墓前求指引。大志準備了求婚戒指，悄悄放入杯裝蛋糕，怎料美姝把所有蛋糕放入外賣袋，大志氣急敗壞的從蛋糕中找尋戒指，並即時向美姝求婚！電影拍攝煞科飛車特技場口時，大志發現煞車系統有異，並快將衝向懸崖……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-09-07",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 83667,
+      "still_path": null
+    },
+    "name": "特技人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "特技人",
+    "overview": "“顛峯特技隊”曾是香港電影界享負盛名的飛車特技團隊，隨著電影業式微及萎縮，顛峯已過，兩年前更因隊員在參與拍攝特技過程時遇上意外，引致終身殘廢，齊大志內疚自責，遂將“顛峯”解散。此事令齊大志（譚俊彥飾）與小師妹常美姝（朱晨麗飾）的關係跌至冰點。常美姝為了繼承亡父遺志，用盡方法令齊大志重振“顛峯”。幾番擾攘，齊大志終於克服心理障礙，帶同一眾師弟回歸片場。齊大志發現對“師妹”常美姝有著另類感情……",
+    "popularity": 4.6072,
+    "poster_path": "/dq2wx9izf0U3n1J5Ow0Syqi2yhN.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-08-06",
+        "episode_count": 25,
+        "id": 111881,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tjJHi9CfEI0waxHOk1kCTbKpGUa.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Chai Dai Chi",
+          "credit_id": "6433d0cae92d8300b6e58cf2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "Sheung Mei Mui / \"May\"",
+          "credit_id": "68dabb3412e2c833aeb9a71c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202563,
+          "known_for_department": "Acting",
+          "name": "關楚耀",
+          "original_name": "關楚耀",
+          "popularity": 0.6232,
+          "profile_path": "/pa44Xldmju81VBia4qQBuv8gbgc.jpg",
+          "character": "Yiu Chi Hang / \"Duncan\"",
+          "credit_id": "68dabbf0b7f786f4f0b41ee2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "Chun Jun/ \"Jun Jun\"",
+          "credit_id": "6433d0e031032501036fd3bc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "Yue Wai Nam / \"Raymond\"",
+          "credit_id": "6433d0ee31032500e0ddab04",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3502196,
+          "known_for_department": "Acting",
+          "name": "沈卓盈",
+          "original_name": "沈卓盈",
+          "popularity": 0.566,
+          "profile_path": "/g7Ka5FW03y8iV8Y8G469WZPMfhP.jpg",
+          "character": "Fong Doi Yee / \"Daisy\"",
+          "credit_id": "6433d0f5391b9c11e14908b9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "Sum Wing / Ah Wing",
+          "credit_id": "6433e0e2e92d8300d59e0a45",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "Yiu Ho Wing",
+          "credit_id": "68dac0fe77ce5e008db41d4c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 551898,
+          "known_for_department": "Acting",
+          "name": "楊玉梅",
+          "original_name": "楊玉梅",
+          "popularity": 1.9802,
+          "profile_path": "/qYe4jZdOkHnNINlSNC7wXaD6m7V.jpg",
+          "character": "Yim Fo Bing / \"Elsa\"",
+          "credit_id": "6433d0fc391b9c11e14908c1",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Yim Cheng Yak / Bing Zhi Zi / \"Matthew\"",
+          "credit_id": "6433d103391b9c119b59610d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190513,
+          "known_for_department": "Acting",
+          "name": "歐陽巧瑩",
+          "original_name": "歐陽巧瑩",
+          "popularity": 0.215,
+          "profile_path": "/mnWq3xF7EVv13pYojkEAGLtV8bt.jpg",
+          "character": "Yan Sau Na / \"Fiona\"",
+          "credit_id": "6433e119e92d830077f90634",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "Yuen Yuen",
+          "credit_id": "68ddb67a5f31b5766bca426b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692794,
+          "known_for_department": "Acting",
+          "name": "阮兒",
+          "original_name": "阮兒",
+          "popularity": 0.7112,
+          "profile_path": "/8tgwwp6O2SV2k78K0Uq6Uch1AQ1.jpg",
+          "character": "Num",
+          "credit_id": "68dacfe9fed97aaddb2def1b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1621713,
+          "known_for_department": "Acting",
+          "name": "林師傑",
+          "original_name": "Auston Lam",
+          "popularity": 0.1979,
+          "profile_path": "/ywsBm5uklxIfoTRZArD9BoMM9zs.jpg",
+          "character": "Cheng Yuet Fei / Fei Bin",
+          "credit_id": "6433e0c531032500bd574c72",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616886,
+          "known_for_department": "Acting",
+          "name": "羅浩銘",
+          "original_name": "羅浩銘",
+          "popularity": 0.737,
+          "profile_path": "/cUxi5vvrNIfTe3ojaVeNfYkvqbf.jpg",
+          "character": "Yeung Siu Chung / Zao Chung",
+          "credit_id": "6433e0bf31032500bd574c6a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2448435,
+          "known_for_department": "Acting",
+          "name": "方紹聰",
+          "original_name": "方紹聰",
+          "popularity": 0.5977,
+          "profile_path": "/552iGNFbOAyYnSoc3NbE960bQ0K.jpg",
+          "character": "Law Mai Kit / Law Mai",
+          "credit_id": "6433e0cb3103250126982819",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "Yuan Ya Lin",
+          "credit_id": "6433e0dbec455200b5810b09",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "Brother Long [\"Stunt\" boss/bartender]",
+          "credit_id": "6433e12f6dea3a0096dd0a07",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "Ruan Jing Yong",
+          "credit_id": "68e161d0af06b97b32960e17",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "Li Jiong",
+          "credit_id": "68e45271f54a5487f9961cae",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "Inspector Zhan Guo Wei",
+          "credit_id": "6433e120ec455200d45d9ecf",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "Peter",
+          "credit_id": "6433e1361f98d101d37033e4",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "Mui Yau Hing [Jun Jun's mother]",
+          "credit_id": "6433e11131032500bd574c9d",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "Chun Chan Kwok [Jun Jun's father]",
+          "credit_id": "6433e10ae92d830097c66168",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "Wen [Part-time domestic worker]",
+          "credit_id": "6433e1273103250077294897",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5734607,
+          "known_for_department": "Acting",
+          "name": "白雲",
+          "original_name": "白雲",
+          "popularity": 0.3331,
+          "profile_path": "/cFmvXNNtNiiTXn3Ql3DVEHONALb.jpg",
+          "character": "Vicky",
+          "credit_id": "68e455b6266976838ec27995",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 351131,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

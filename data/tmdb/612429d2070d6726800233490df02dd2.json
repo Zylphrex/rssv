@@ -1,0 +1,460 @@
+{
+  "canonical_series_id": 197,
+  "title": "駁命老公追老婆",
+  "english_title": "Love And Again (2001)",
+  "normalized_key": "駁命老公追老婆",
+  "md5": "612429d2070d6726800233490df02dd2",
+  "matched": true,
+  "query": "駁命老公追老婆",
+  "query_source": "title",
+  "tmdb_id": 109135,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ArWKEBj0lJFI6lVifvABsMq8UCG.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 109135,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "駁命老公追老婆",
+        "overview": "著名唱片經理人梁德華﹝方中信﹞與兼職計程車司機劉福榮﹝謝天華﹞本風馬牛不相及。一晚，華上了榮的計程車，車子失事，二人昏迷不醒。勾魂使者牛一一﹝袁彩雲﹞糊裏糊塗地把氣數未盡的榮帶到陰間，把該死的華留在醫院裏。牛知道犯了大錯，答應助榮回到陽間。榮歡歡喜喜地返回陽間，卻發現身體已被火化！榮要留在人間，唯一的辦法便是借用華的身體。榮縱使萬二分不願意，卻也別無他法。\n\n榮不錯是留下來了，但由於軀殼屬華，所以聯妻子孫小玥﹝郭羨妮﹞也認不得他。榮無奈，但也只好靠華的身份，希望重新照顧玥，再續前緣。玥其後知道榮的死實由華所致，因而恨透了借用了華身體的榮。\n\n舞蹈名家刑浚﹝陳豪﹞追求玥，並介紹她到唱片公司工作，玥在那裏重遇榮。二人關係開始時並不好，一次玥女兒險遭車禍，榮不顧一切救女兒脱離險境，二人關係漸漸改善。榮開始接受華的身份之際，華的靈魂卻死心不息，要找回自己的軀殼. .",
+        "popularity": 4.7747,
+        "poster_path": "/dMJUapER5dTU88bS6X234LTgVP9.jpg",
+        "first_air_date": "2002-11-11",
+        "softcore": false,
+        "name": "駁命老公追老婆",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ArWKEBj0lJFI6lVifvABsMq8UCG.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "65954c6ea698cf5bc6439fd1",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2002-11-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/loveandagain0001_124601/LOVE-AND-AGAIN/",
+    "id": 109135,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2003-10-03",
+    "last_episode_to_air": {
+      "id": 2930329,
+      "name": "第 20 集",
+      "overview": "榮見玥與狼為伍卻無能為力。玥幾經考慮，向榮提出分手。華用盡方法激榮交回肉身，衝動間打傷榮。全對榮的關心，跟以往與華的截然不同，華不解，全細述原因。一制止榮喝全所煎的藥，全不明，榮只好將借屍還魂事相告。華知自己身分被全識穿，綁走全，並以傷害玥一家逼榮在其陽氣最弱時見面，一勸阻，但榮救玥心切，決不顧一切。華詭計騙得榮、玥同車，要將當晚車禍重演一次，取回肉身。榮、玥生命懸於一線，陸判著華要守遊戲規則，全寧願減陽壽，華終於覺悟，榮跟小玥再可一家團聚，剛好浚與女友回港一聚，小玥為榮再添雙胞胎，兩人感到驚訝是嬰兒各有一、華特性。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-10-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 109135,
+      "still_path": null
+    },
+    "name": "駁命老公追老婆",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "駁命老公追老婆",
+    "overview": "著名唱片經理人梁德華﹝方中信﹞與兼職計程車司機劉福榮﹝謝天華﹞本風馬牛不相及。一晚，華上了榮的計程車，車子失事，二人昏迷不醒。勾魂使者牛一一﹝袁彩雲﹞糊裏糊塗地把氣數未盡的榮帶到陰間，把該死的華留在醫院裏。牛知道犯了大錯，答應助榮回到陽間。榮歡歡喜喜地返回陽間，卻發現身體已被火化！榮要留在人間，唯一的辦法便是借用華的身體。榮縱使萬二分不願意，卻也別無他法。\n\n榮不錯是留下來了，但由於軀殼屬華，所以聯妻子孫小玥﹝郭羨妮﹞也認不得他。榮無奈，但也只好靠華的身份，希望重新照顧玥，再續前緣。玥其後知道榮的死實由華所致，因而恨透了借用了華身體的榮。\n\n舞蹈名家刑浚﹝陳豪﹞追求玥，並介紹她到唱片公司工作，玥在那裏重遇榮。二人關係開始時並不好，一次玥女兒險遭車禍，榮不顧一切救女兒脱離險境，二人關係漸漸改善。榮開始接受華的身份之際，華的靈魂卻死心不息，要找回自己的軀殼. .",
+    "popularity": 4.7747,
+    "poster_path": "/dMJUapER5dTU88bS6X234LTgVP9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2002-11-11",
+        "episode_count": 20,
+        "id": 161751,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6YOUs3gXyT33y8MgdPyUOvQTR1s.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "Liang de hua",
+          "credit_id": "60940e45fd4f8000401a1649",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223071,
+          "known_for_department": "Acting",
+          "name": "郭羨妮",
+          "original_name": "郭羨妮",
+          "popularity": 1.62,
+          "profile_path": "/UPKGvicMcTMLHZ0vuc49sV0BoG.jpg",
+          "character": "Sun xiao yue",
+          "credit_id": "60940e51168ea3002bd21ffe",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "Liu fu rong",
+          "credit_id": "6139938b5800c4002a5910d9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Xing jun",
+          "credit_id": "613993d48c7b0f0042c38eee",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541260,
+          "known_for_department": "Acting",
+          "name": "袁彩雲",
+          "original_name": "袁彩雲",
+          "popularity": 0.6898,
+          "profile_path": "/pOqKEcuFeXVxHWiUDI2KovBVqnC.jpg",
+          "character": "",
+          "credit_id": "6431cf918289a0007811c942",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "6431cf986dea3a0096dc2f37",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "",
+          "credit_id": "6431cf9f253fab0113160ae0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626046,
+          "known_for_department": "Acting",
+          "name": "余子明",
+          "original_name": "余子明",
+          "popularity": 1.0169,
+          "profile_path": "/zBUAccv2b7KLFUjU91NA8J7J7KD.jpg",
+          "character": "",
+          "credit_id": "6431cff331032500bd5669e5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2370814,
+          "known_for_department": "Acting",
+          "name": "方伊琪",
+          "original_name": "方伊琪",
+          "popularity": 0.5347,
+          "profile_path": "/ehPTvJeREnr2rEkddVZ9wHp70Wl.jpg",
+          "character": "",
+          "credit_id": "6431cffa9a6435065ead8b51",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "6431d00131032501036efc3a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "",
+          "credit_id": "6431d00a1b72940094eb5910",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134944,
+          "known_for_department": "Acting",
+          "name": "李家聲",
+          "original_name": "李家聲",
+          "popularity": 1.2363,
+          "profile_path": "/vqYmEyR72RyvkbOP14GeGCek4NU.jpg",
+          "character": "",
+          "credit_id": "6431d010924ce60077afd0bf",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2345614,
+          "known_for_department": "Acting",
+          "name": "岑寶兒",
+          "original_name": "岑寶兒",
+          "popularity": 0.4707,
+          "profile_path": "/jz507xk9usE4j7ORtU2HW7GxTzR.jpg",
+          "character": "",
+          "credit_id": "6431d0166dea3a0076bd0a47",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "",
+          "credit_id": "6431d01d253fab0113160af1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394647,
+          "known_for_department": "Acting",
+          "name": "尤程",
+          "original_name": "尤程",
+          "popularity": 0.3978,
+          "profile_path": "/sbRQnzloQtXysCRut2pYR8oGYZ.jpg",
+          "character": "",
+          "credit_id": "6431d028c14fee00778a7c19",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "",
+          "credit_id": "6431d0331b729400b326042a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "6431d03e253fab009794b768",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "6431d0469a643506ab78839e",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3236775,
+          "known_for_department": "Acting",
+          "name": "李泳豪",
+          "original_name": "李泳豪",
+          "popularity": 0.9729,
+          "profile_path": "/nPvf6kseFmxQaiM6pqkfT0dHg66.jpg",
+          "character": "",
+          "credit_id": "6431d04ec14fee00d5a5a6f5",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "",
+          "credit_id": "6431d0546dea3a00d4378053",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "",
+          "credit_id": "6431d06a6dea3a0112e46ba7",
+          "order": 20
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "再爱亦是老婆2",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Love and Again",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Nối Lại Tình Xưa",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "canonical_series_id": 620,
+  "title": "金石良緣",
+  "english_title": "A Journey Called Life",
+  "normalized_key": "金石良緣",
+  "md5": "df626609c2aa0e95144f3a9e9f62d710",
+  "matched": true,
+  "query": "金石良緣",
+  "query_source": "title",
+  "tmdb_id": 15630,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mh0zgN21f9z6ScisztwR0jgR5Ec.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 15630,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金石良緣",
+        "overview": "阿安（馬浚偉 飾）父親早逝，10 多歲就到街坊金老闆（鄭則仕 飾）的金石記去當學徒學石碑雕刻，養家餬口。一晃數年過去，安 boy 早已成為出色的石雕師傅，金老闆亦十分照顧他，當他親生兒子一樣看待。金老闆的兒子阿 Roy（曹永廉 飾）為人好高騖遠，大學畢業進入了大公司任職。阿 Roy 善於經營，炒股賺了大錢，一時意氣風發，但隨後股市低迷反而虧了很多。街坊嘉嘉（鍾嘉欣 飾）和男友 G - man 經營的手機店為了賺錢進了一批假電池，阿安不知情買回來後假電爆炸去找他們理論反而遭到惡言相向。\n\n隨後嘉嘉看清男友 G - man 本質，和他分手了，並在阿安的鼓勵重新開始自己的人生。而金老闆決定退休，面對方旺記的高價收購，金老闆思考再三決定還是將金石記便宜轉讓給阿安，為的就是要保住金石記這一塊金漆招牌。阿安接手金石記後，生意更加紅火，他的人生正在展開一段金石良緣",
+        "popularity": 5.6877,
+        "poster_path": "/1aZqYW3Hyec9kKIx3HOXoOWMJq1.jpg",
+        "first_air_date": "2008-03-31",
+        "softcore": false,
+        "name": "金石良緣",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mh0zgN21f9z6ScisztwR0jgR5Ec.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2008-03-31",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/ajourneycalledlife0001_120813/A-Journey-Called-Life/",
+    "id": 15630,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-04-25",
+    "last_episode_to_air": {
+      "id": 2590757,
+      "name": "美心自責意外喪命",
+      "overview": "因過分自責不肯回家的美心，在酒店中只得靠酒精與藥物助眠。神志不清的她更在深夜走到海灘獨飲；當潮漲時海水漸漸湧至她身上，爛醉如泥的她卻只懂致電給日安求救。可惜當日安趕到將她自海中救起時，她已氣弱如絲，只能向兄長道歉便溘然而逝。\n\n雖然寶玲努力開解，但日安仍將女兒與妹妹之死怪罪於自己的無能；永來對於美心的死去大感憤怒，更欲找家祥報仇。日安入錦田探望金石，説出自己已厭倦當個好人，正當金石努力開解他之際，卻發現永來鬼鬼崇崇的走進廢屋；原來永來綁架了家祥更勒索一億。當永來收到贖款後欲殺家祥時，卻被金石與日安阻止；猛性大發的永來為追殺家祥，除了打傷日安外，更用磚頭猛擊在金石頭上……事情終告結束，金石繼續鍜練日安跑步，但卻發覺他已完全失去鬥志；嘉嘉為了讓日安振作，更特意參加馬拉松比賽，欲與丈夫一起跑到終點。\n\n比賽當天，日安跑到一半時竟停下來，任憑嘉嘉怎樣勸説也不肯繼續；但嘉嘉相信丈夫會振作從後趕上，於是繼續上路。坐在路邊發呆中的日安，竟遇上了一個小小的奇蹟……眾人在終點等候時，初時只看見嘉嘉一人獨跑，可幸日安終迎頭趕上，夫婦一起走向終點。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-04-25",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15630,
+      "still_path": null
+    },
+    "name": "金石良緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金石良緣",
+    "overview": "阿安（馬浚偉 飾）父親早逝，10 多歲就到街坊金老闆（鄭則仕 飾）的金石記去當學徒學石碑雕刻，養家餬口。一晃數年過去，安 boy 早已成為出色的石雕師傅，金老闆亦十分照顧他，當他親生兒子一樣看待。金老闆的兒子阿 Roy（曹永廉 飾）為人好高騖遠，大學畢業進入了大公司任職。阿 Roy 善於經營，炒股賺了大錢，一時意氣風發，但隨後股市低迷反而虧了很多。街坊嘉嘉（鍾嘉欣 飾）和男友 G - man 經營的手機店為了賺錢進了一批假電池，阿安不知情買回來後假電爆炸去找他們理論反而遭到惡言相向。\n\n隨後嘉嘉看清男友 G - man 本質，和他分手了，並在阿安的鼓勵重新開始自己的人生。而金老闆決定退休，面對方旺記的高價收購，金老闆思考再三決定還是將金石記便宜轉讓給阿安，為的就是要保住金石記這一塊金漆招牌。阿安接手金石記後，生意更加紅火，他的人生正在展開一段金石良緣",
+    "popularity": 5.6877,
+    "poster_path": "/1aZqYW3Hyec9kKIx3HOXoOWMJq1.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-03-31",
+        "episode_count": 20,
+        "id": 27156,
+        "name": "第 1 季",
+        "overview": "該劇講述了童年失去親人以致失學的阿安（馬浚偉 飾）一直為了生活奔波不休，盡管生活艱辛，但並沒有誤入歧途，長大後更成為一個正直、刻苦、有情有義的人的故事。",
+        "poster_path": "/oZubUfQqBOPwrltl1aY5TGuH84F.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146654,
+          "known_for_department": "Acting",
+          "name": "鐘嘉欣",
+          "original_name": "鐘嘉欣",
+          "popularity": 1.7664,
+          "profile_path": "/ao0Hei6czNVCJq1m8n0lRFk9SqG.jpg",
+          "character": "Sze Ka-Ka",
+          "credit_id": "52583a99760ee36aaa98cd49",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "",
+          "credit_id": "52583a99760ee36aaa98cd59",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "",
+          "credit_id": "52583a99760ee36aaa98cd69",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "52583a99760ee36aaa98cd79",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123701,
+          "known_for_department": "Acting",
+          "name": "陳法拉",
+          "original_name": "陳法拉",
+          "popularity": 2.1083,
+          "profile_path": "/nsucfzPlPHeYVXhIS2b8ZtKr4wJ.jpg",
+          "character": "Shing Mei-Sam (Vicky)",
+          "credit_id": "5d2ac24abe4b3612f5a9273a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "",
+          "credit_id": "642d00810d2f5300973709c7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "642d008964765400b4df64b3",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "642d0092cca7de009a810924",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "642d01132dc44e00e1ea5bcd",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "642d011b58361b00950129ae",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "",
+          "credit_id": "642d0122cca7de009a81097f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1733672,
+          "known_for_department": "Acting",
+          "name": "李天翔",
+          "original_name": "李天翔",
+          "popularity": 0.6289,
+          "profile_path": "/nqMqZzPimjPq9e7oBg9VcUXZJWj.jpg",
+          "character": "",
+          "credit_id": "642d012a2dc44e009b10c5b0",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847717,
+          "known_for_department": "Acting",
+          "name": "鄭世豪",
+          "original_name": "鄭世豪",
+          "popularity": 0.5462,
+          "profile_path": "/sez2oMsfGGfJNUxlG1OghvIbqCY.jpg",
+          "character": "",
+          "credit_id": "642d013b0d2f5300b6cb7db3",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "642d014858361b00b4bfc3b4",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1576140,
+          "known_for_department": "Acting",
+          "name": "顏國樑",
+          "original_name": "顏國樑",
+          "popularity": 0.8685,
+          "profile_path": "/baMCXrJr1SLTjpuNC33ZDnZJHme.jpg",
+          "character": "",
+          "credit_id": "642d014f64765400d3c9f1c6",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "642d015758361b00f2f068d5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127433,
+          "known_for_department": "Acting",
+          "name": "朱慧敏",
+          "original_name": "朱慧敏",
+          "popularity": 1.0079,
+          "profile_path": "/HP66DdhdUFxiAz6DTJO2cN6uXB.jpg",
+          "character": "",
+          "credit_id": "642d01610d2f530113610657",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541450,
+          "known_for_department": "Acting",
+          "name": "張美妮",
+          "original_name": "張美妮",
+          "popularity": 0.4523,
+          "profile_path": "/y4KJoD5ShTwZKsr5Fe7u9E8GMh9.jpg",
+          "character": "",
+          "credit_id": "642d01692dc44e01271151d1",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222460,
+          "known_for_department": "Acting",
+          "name": "譚小環",
+          "original_name": "譚小環",
+          "popularity": 1.11,
+          "profile_path": "/epYssjPj02Q0hze2J29l4PjKnUc.jpg",
+          "character": "",
+          "credit_id": "642d01720d2f5300f4f71f08",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/03y1qxk",
+      "freebase_id": "/en/a_journey_called_life",
+      "tvdb_id": 258243,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "A Journey Called Life",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

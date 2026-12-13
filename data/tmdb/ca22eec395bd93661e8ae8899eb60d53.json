@@ -1,0 +1,139 @@
+{
+  "canonical_series_id": 1141,
+  "title": "星期日檔案",
+  "english_title": "Sunday Report",
+  "normalized_key": "星期日檔案",
+  "md5": "ca22eec395bd93661e8ae8899eb60d53",
+  "matched": true,
+  "query": "Sunday Report",
+  "query_source": "english_title",
+  "tmdb_id": 31318,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10763
+        ],
+        "id": 31318,
+        "origin_country": [
+          "PH"
+        ],
+        "original_language": "en",
+        "original_name": "GMA Saturday/Sunday Report",
+        "overview": "",
+        "popularity": 0.0477,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "GMA Saturday/Sunday Report",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 26186,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Ray Scherer's Sunday Report",
+        "overview": "",
+        "popularity": 0.01,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Ray Scherer's Sunday Report",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      30
+    ],
+    "first_air_date": "",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      }
+    ],
+    "homepage": "",
+    "id": 31318,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": null,
+    "last_episode_to_air": null,
+    "name": "GMA Saturday/Sunday Report",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 50,
+        "logo_path": "/ftB1h0NyMIeu1H1AtZ8BXtsYIiA.png",
+        "name": "GMA Network",
+        "origin_country": "PH"
+      }
+    ],
+    "number_of_episodes": 0,
+    "number_of_seasons": 0,
+    "origin_country": [
+      "PH"
+    ],
+    "original_language": "en",
+    "original_name": "GMA Saturday/Sunday Report",
+    "overview": "",
+    "popularity": 0.0477,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/05nzw22",
+      "freebase_id": "/en/gma_saturday_report",
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Sunday Report"
+}

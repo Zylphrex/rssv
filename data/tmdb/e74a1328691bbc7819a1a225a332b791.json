@@ -1,0 +1,296 @@
+{
+  "canonical_series_id": 497,
+  "title": "大醬園",
+  "english_title": "The Dripping Sauce",
+  "normalized_key": "大醬園",
+  "md5": "e74a1328691bbc7819a1a225a332b791",
+  "matched": true,
+  "query": "大醬園",
+  "query_source": "title",
+  "tmdb_id": 98252,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tpq8CDwDH1LTUkTbGBriXXPhQeS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 98252,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大醬園",
+        "overview": "　　佛山醬油業百年老字號萬冠園，由大當家萬啟山（吳岱融 飾）與夫人席德容（龔慈恩 飾）掌舵。萬家堅持「傳男不傳女，傳內不傳外」的祖訓。然而，一宗毒醬油事故，迫使萬啟山不得不打破陳規，破例讓夏小滿（朱晨麗 飾）與葉細幺（龔嘉欣 飾）兩名女子進入醬園，與其子萬卓楓（何廣沛 飾）成為同期學徒。\n\n　　三人與醬園小師傅華歌（吳業坤 飾）之間，衍生出複雜的四角關係。隨著他們的到來，萬家潛藏多年的秘密被逐一揭開。\n\n　　萬卓楓突然被擄走，令萬冠園上下人心惶惶。與此同時，醬園內，萬啟山的幾個弟弟——啟石（鄭子誠 飾）、啟川（陳嘉輝 飾）及啟江（徐榮 飾）正醞釀分家；醬園外，專員高兆榮（袁文傑 飾）亦對萬冠園的產業虎視眈眈。百年基業，內憂外患，隨時可能毀於一旦。",
+        "popularity": 3.9129,
+        "poster_path": "/eVIPl9gO6FhQZyTS4jnDPzes2bj.jpg",
+        "first_air_date": "2020-01-20",
+        "softcore": false,
+        "name": "大醬園",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tpq8CDwDH1LTUkTbGBriXXPhQeS.jpg",
+    "created_by": [
+      {
+        "id": 2407913,
+        "credit_id": "61181ef5cee481007222ab78",
+        "name": "梁材遠",
+        "original_name": "梁材遠",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2020-01-20",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thedrippingsauce_125226/The-Dripping-Sauce/",
+    "id": 98252,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-02-28",
+    "last_episode_to_air": {
+      "id": 2163595,
+      "name": "卓楓抉擇去或留",
+      "overview": "被埋地牢三日後，卓楓與小滿終被救起及送院。兩人都被回憶喚醒，醒來即託家瑤送信，家瑤隨後卻把信燒掉。家瑤稱要到南京執行新任務，還指卓楓不隨行及加入組織，或會有麻煩。卓楓未有即時下決定，翌日家瑤在渡頭等待……小滿為女兒辦百日宴，一直未見卓楓的蹤影，宴後才收到一個內藏陀螺的包裹。萬冠園正式重新開張，還新聘幾位女學徒負責製酢。敬業此時竟到來有事宣佈，同時新任專員抵達佛山上任，天娥即被無禮對待……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-02-28",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 98252,
+      "still_path": null
+    },
+    "name": "大醬園",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大醬園",
+    "overview": "　　佛山醬油業百年老字號萬冠園，由大當家萬啟山（吳岱融 飾）與夫人席德容（龔慈恩 飾）掌舵。萬家堅持「傳男不傳女，傳內不傳外」的祖訓。然而，一宗毒醬油事故，迫使萬啟山不得不打破陳規，破例讓夏小滿（朱晨麗 飾）與葉細幺（龔嘉欣 飾）兩名女子進入醬園，與其子萬卓楓（何廣沛 飾）成為同期學徒。\n\n　　三人與醬園小師傅華歌（吳業坤 飾）之間，衍生出複雜的四角關係。隨著他們的到來，萬家潛藏多年的秘密被逐一揭開。\n\n　　萬卓楓突然被擄走，令萬冠園上下人心惶惶。與此同時，醬園內，萬啟山的幾個弟弟——啟石（鄭子誠 飾）、啟川（陳嘉輝 飾）及啟江（徐榮 飾）正醞釀分家；醬園外，專員高兆榮（袁文傑 飾）亦對萬冠園的產業虎視眈眈。百年基業，內憂外患，隨時可能毀於一旦。",
+    "popularity": 3.9129,
+    "poster_path": "/eVIPl9gO6FhQZyTS4jnDPzes2bj.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-01-20",
+        "episode_count": 30,
+        "id": 141456,
+        "name": "第 1 季",
+        "overview": "以醬油作題材，講述一個民初三十年代大醬油家族的恩怨，以及年輕人為理想、事業奮鬥的故事",
+        "poster_path": "/eVIPl9gO6FhQZyTS4jnDPzes2bj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Ye Thin",
+          "credit_id": "5e53a06d35811d00175a4bfc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Gao Shuangshuang",
+          "credit_id": "5e53a0a5f48b3400197242ec",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "万玉莺",
+          "credit_id": "5e53a0bca76ac50015a61554",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Sidron",
+          "credit_id": "5e53a09af48b3400197242da",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Wan Qishan",
+          "credit_id": "5e53a08af48b340017728eee",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "Xia Xiaoman",
+          "credit_id": "5e53a052a93d25001a4c8647",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Huage",
+          "credit_id": "5e53a07fa76ac50015a614c6",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "Wan Zhuonan",
+          "credit_id": "5e53a0c8a76ac50015a61561",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Wan Zhuofeng",
+          "credit_id": "5e53a060a93d2500154c0ea9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "姜二更",
+          "credit_id": "621b02296840cc00456f63b4",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 375783,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

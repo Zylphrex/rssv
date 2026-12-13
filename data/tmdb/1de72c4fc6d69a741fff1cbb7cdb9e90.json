@@ -1,0 +1,811 @@
+{
+  "canonical_series_id": 543,
+  "title": "Reboot",
+  "english_title": "",
+  "normalized_key": "reboot",
+  "md5": "1de72c4fc6d69a741fff1cbb7cdb9e90",
+  "matched": true,
+  "query": "Reboot",
+  "query_source": "title",
+  "tmdb_id": 2121,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bO4BrAyqkIYSYOpC9z2aE3OGSZX.jpg",
+        "genre_ids": [
+          10765,
+          16,
+          10759,
+          10762
+        ],
+        "id": 2121,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "ReBoot",
+        "overview": "",
+        "popularity": 17.6951,
+        "poster_path": "/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg",
+        "first_air_date": "1994-09-10",
+        "softcore": false,
+        "name": "ReBoot",
+        "vote_average": 7.384,
+        "vote_count": 73
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/c168NfS0F7c24FYiKZTgZosKGCb.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 155427,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Reboot",
+        "overview": "Hulu 重新啟動 2000 年初所拍攝的一部家庭情景喜劇，原班人馬將再度聚首。身處當今快速變化的世界中，眾人必須面對種種不易應對的難題。",
+        "popularity": 7.6442,
+        "poster_path": "/iwmbIG0ffArVyWwsBIoaYrGRZ8C.jpg",
+        "first_air_date": "2022-09-20",
+        "softcore": false,
+        "name": "歡樂再聚首",
+        "vote_average": 6.525,
+        "vote_count": 100
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9Mt7WTJj9BFDQC3FLDsrJAwjHDF.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 84155,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "마음의 소리: Reboot",
+        "overview": "在這部集結全新卡司的續作中，網路漫畫家趙石繼續搞烏龍、出洋相，還在廁所做出許多蠢事。",
+        "popularity": 6.0716,
+        "poster_path": "/vy2LjUHXyxpFLFdqfIl0uzG5vkw.jpg",
+        "first_air_date": "2018-10-29",
+        "softcore": false,
+        "name": "心靈的聲音：Reboot",
+        "vote_average": 6.4,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zemISOKjrh5vVoXiEXI93GmAuex.jpg",
+        "genre_ids": [
+          10751,
+          10765,
+          10759,
+          35,
+          18
+        ],
+        "id": 78418,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "ReBoot: The Guardian Code",
+        "overview": "四位精通科技的青少年磨練技巧，並化身為網路超級英雄，執行一連串拯救世界的機密任務。",
+        "popularity": 4.4187,
+        "poster_path": "/sarHU6PGc7rXiXgY4Ijs2SCzcj3.jpg",
+        "first_air_date": "2018-06-04",
+        "softcore": false,
+        "name": "ReBoot：網絡戰士",
+        "vote_average": 5.9,
+        "vote_count": 34
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/n7maar1AHmN1TkFLDDodGJ9y73G.jpg",
+        "genre_ids": [
+          35,
+          10765
+        ],
+        "id": 64483,
+        "origin_country": [
+          "FR"
+        ],
+        "original_language": "fr",
+        "original_name": "Reboot",
+        "overview": "",
+        "popularity": 1.8162,
+        "poster_path": "/abKQ2WL5nb312fe9SDya1aorxe2.jpg",
+        "first_air_date": "2015-11-10",
+        "softcore": false,
+        "name": "Reboot",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/12cNEzjVlkqdJI9p2CK8XgrRJcj.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 201838,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Family Reboot",
+        "overview": "",
+        "popularity": 1.75,
+        "poster_path": "/iu6psqtxgi5aIV7xmH0ZFJ5PpuY.jpg",
+        "first_air_date": "2022-06-15",
+        "softcore": false,
+        "name": "Family Reboot",
+        "vote_average": 2.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fTGPazcq8syfMnFN9p2WptpeDCI.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 273510,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "ReBoot ReWind",
+        "overview": "",
+        "popularity": 1.6392,
+        "poster_path": "/2KE64sl3g5XoDiE1wFGSU0oLGWw.jpg",
+        "first_air_date": "2024-09-24",
+        "softcore": false,
+        "name": "ReBoot ReWind",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/i5lFW9e5PTfPtc4U8qxguRLx6KX.jpg",
+        "genre_ids": [
+          10765
+        ],
+        "id": 122424,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "Reboot重新啟動",
+        "overview": "意外獲得超能力的支援紅探員週末、深水埗古惑仔刀 boy、正經古板的神父來福及純朴善良的汪汪，察覺到深水埗一夜之間變得不尋常。四人組成特別調查隊，發現原來被洗腦邪教入侵，潛入生活體驗營，伺機揭破洗腦計劃，將居民營救。",
+        "popularity": 1.6823,
+        "poster_path": "/u3MkKnchfjy6iEqkmdElCqRz9FB.jpg",
+        "first_air_date": "2019-07-08",
+        "softcore": false,
+        "name": "Reboot 重新啟動",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yptV5jOgqu61kz7D2nzSbs10Akv.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 206526,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Road to Reboot",
+        "overview": "",
+        "popularity": 1.9365,
+        "poster_path": "/n9VwqyGdculp0ZOtOoqxpw04mjx.jpg",
+        "first_air_date": "2019-02-27",
+        "softcore": false,
+        "name": "Road to Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 272153,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Untitled Glee Reboot",
+        "overview": "",
+        "popularity": 1.2991,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Untitled Glee Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10765,
+          16,
+          10762
+        ],
+        "id": 204225,
+        "origin_country": [
+          "FR",
+          "JP"
+        ],
+        "original_language": "fr",
+        "original_name": "Astro Boy Reboot",
+        "overview": "",
+        "popularity": 1.0843,
+        "poster_path": "/7b0Eh4bd0qJIl5aHInLBGn3wszX.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Astro Boy Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16,
+          10759,
+          10762
+        ],
+        "id": 206242,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Powerpuff Girls Reboot",
+        "overview": "",
+        "popularity": 0.7861,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Powerpuff Girls Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 335898,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Tiddlytubbies reboot",
+        "overview": "",
+        "popularity": 0.0225,
+        "poster_path": "/jCi7dte1JMneQWwKVR9WU91D1Ts.jpg",
+        "first_air_date": "2025-07-28",
+        "softcore": false,
+        "name": "Tiddlytubbies reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mPhbPA12DXxJun8pvPUPM3G3g67.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10762,
+          10751
+        ],
+        "id": 94901,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Little Einsteins Reboot",
+        "overview": "",
+        "popularity": 0.4332,
+        "poster_path": "/1WwUIDj0TwaNivneZntGx8JPurg.jpg",
+        "first_air_date": "2019-09-08",
+        "softcore": false,
+        "name": "Little Einsteins Reboot",
+        "vote_average": 5.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 55552,
+        "origin_country": [],
+        "original_language": "en",
+        "original_name": "Reality Reboot",
+        "overview": "",
+        "popularity": 0.0091,
+        "poster_path": null,
+        "first_air_date": "2012-11-01",
+        "softcore": false,
+        "name": "Reality Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jvOyrS8zvc9F0RlnTmkzWsleNu7.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 75625,
+        "origin_country": [
+          "BR"
+        ],
+        "original_language": "pt",
+        "original_name": "Fudêncio (Reboot)",
+        "overview": "",
+        "popularity": 0.1705,
+        "poster_path": "/tQG4kfYvn4hs02HlSnjz6CzjTmv.jpg",
+        "first_air_date": "2022-10-24",
+        "softcore": false,
+        "name": "Fudêncio (Reboot)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 41884,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "ReBoot: Daemon Rising",
+        "overview": "",
+        "popularity": 0.1004,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "ReBoot: Daemon Rising",
+        "vote_average": 8.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 250632,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Ally McBeal: Reboot",
+        "overview": "",
+        "popularity": 0.0458,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Ally McBeal: Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 24664,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Property Virgins Reboot",
+        "overview": "",
+        "popularity": 0.0397,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Property Virgins Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 342615,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Ring My Bell: Reboot",
+        "overview": "",
+        "popularity": 0.0597,
+        "poster_path": null,
+        "first_air_date": "2026-11-17",
+        "softcore": false,
+        "name": "Ring My Bell: Reboot",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 3,
+    "total_results": 48
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bO4BrAyqkIYSYOpC9z2aE3OGSZX.jpg",
+    "created_by": [
+      {
+        "id": 1668119,
+        "credit_id": "62395fa6e19de9001b167133",
+        "name": "John Grace",
+        "original_name": "John Grace",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 1183874,
+        "credit_id": "62395fb8894ed600795ade53",
+        "name": "Philip Mitchell",
+        "original_name": "Philip Mitchell",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 1183873,
+        "credit_id": "62395f918ec4ab0044f068ce",
+        "name": "Gavin Blair",
+        "original_name": "Gavin Blair",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 1183875,
+        "credit_id": "62395fc1209f180045b445f8",
+        "name": "Ian Pearson",
+        "original_name": "Ian Pearson",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      30,
+      23
+    ],
+    "first_air_date": "1994-09-10",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10762,
+        "name": "儿童"
+      }
+    ],
+    "homepage": "http://www.reboot.com/",
+    "id": 2121,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2001-11-30",
+    "last_episode_to_air": {
+      "id": 147632,
+      "name": "第 8 集",
+      "overview": "",
+      "vote_average": 8.0,
+      "vote_count": 1,
+      "air_date": "2001-11-30",
+      "episode_number": 8,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 4,
+      "show_id": 2121,
+      "still_path": "/izxn3quSdpzZEmmMnAvZSaRN97x.jpg"
+    },
+    "name": "ReBoot",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2,
+        "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+        "name": "ABC",
+        "origin_country": "US"
+      },
+      {
+        "id": 46,
+        "logo_path": "/nXrfHqHOtLcrSKPz2do1duM3cwT.png",
+        "name": "YTV",
+        "origin_country": "CA"
+      }
+    ],
+    "number_of_episodes": 47,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "CA"
+    ],
+    "original_language": "en",
+    "original_name": "ReBoot",
+    "overview": "",
+    "popularity": 17.6951,
+    "poster_path": "/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg",
+    "production_companies": [
+      {
+        "id": 803,
+        "logo_path": "/jEMVaCuEjQ3lzkhakWDKNVjwd9Q.png",
+        "name": "Alliance Atlantis",
+        "origin_country": "CA"
+      },
+      {
+        "id": 4724,
+        "logo_path": null,
+        "name": "BLT Productions",
+        "origin_country": ""
+      },
+      {
+        "id": 5024,
+        "logo_path": "/9CkYR0swSEj5iVi9bzx9erLnmzm.png",
+        "name": "Mainframe Entertainment",
+        "origin_country": "CA"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CA",
+        "name": "Canada"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-02-27",
+        "episode_count": 27,
+        "id": 6442,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1994-09-10",
+        "episode_count": 13,
+        "id": 6438,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8xVjY9s3fAzk8x2Bljz0PD1U4ls.jpg",
+        "season_number": 1,
+        "vote_average": 7.4
+      },
+      {
+        "air_date": "1995-09-23",
+        "episode_count": 10,
+        "id": 6440,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/tiA7kx5iyLI9stnSndJVdOMP5qW.jpg",
+        "season_number": 2,
+        "vote_average": 8.8
+      },
+      {
+        "air_date": "1999-04-15",
+        "episode_count": 16,
+        "id": 6439,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/mB6Pwd3uadqlCNCy2LAKJUtITAZ.jpg",
+        "season_number": 3,
+        "vote_average": 8.2
+      },
+      {
+        "air_date": "2001-10-19",
+        "episode_count": 8,
+        "id": 6441,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": "/ldEECrQ8QvTVOYlygfFZYwW6BlH.jpg",
+        "season_number": 4,
+        "vote_average": 7.4
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.384,
+    "vote_count": 73,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 52283,
+          "known_for_department": "Acting",
+          "name": "Paul Dobson",
+          "original_name": "Paul Dobson",
+          "popularity": 1.3193,
+          "profile_path": "/huQqiIHgnswYR9x5V1e46FTYfSI.jpg",
+          "character": "Matrix (voice)",
+          "credit_id": "525722c7760ee3776a22908a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 90201,
+          "known_for_department": "Acting",
+          "name": "Sharon Alexander",
+          "original_name": "Sharon Alexander",
+          "popularity": 0.4448,
+          "profile_path": null,
+          "character": "AndrAIa (voice)",
+          "credit_id": "525722c7760ee3776a229062",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 45923,
+          "known_for_department": "Acting",
+          "name": "凱斯琳·巴爾",
+          "original_name": "Kathleen Barr",
+          "popularity": 1.4235,
+          "profile_path": "/8n8xGngPwrfNVMdWlEWSMzbK4qW.jpg",
+          "character": "Dot Matrix (voice)",
+          "credit_id": "58e5b5a79251412819034df0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 45924,
+          "known_for_department": "Acting",
+          "name": "伊恩·詹姆斯·柯萊特",
+          "original_name": "Ian James Corlett",
+          "popularity": 1.0005,
+          "profile_path": "/y0p99omSo8CgHWPjv7qXtAQVyzr.jpg",
+          "character": "Bob (voice)",
+          "credit_id": "62409cb8223a8b00941c1ca6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 33049,
+          "known_for_department": "Acting",
+          "name": "賈科莫·貝薩託",
+          "original_name": "Giacomo Baessato",
+          "popularity": 1.2638,
+          "profile_path": "/69YI4Lo5P6GR5zp1c8ynFqW4lrh.jpg",
+          "character": "Enzo Matrix (voice)",
+          "credit_id": "62409dc20f3655004a0ad2d7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1183877,
+          "known_for_department": "Acting",
+          "name": "Shirley Milliner",
+          "original_name": "Shirley Milliner",
+          "popularity": 0.3427,
+          "profile_path": null,
+          "character": "Hexadecimal (voice)",
+          "credit_id": "62409e37223a8b005fa16b85",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74363,
+          "known_for_department": "Acting",
+          "name": "史葛·麥克尼爾",
+          "original_name": "Scott McNeil",
+          "popularity": 1.2571,
+          "profile_path": "/rjiHH4krrSdipdSUdSUjvODKJM2.jpg",
+          "character": "Hack (voice)",
+          "credit_id": "62409d13c50ad200883bf5ea",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26089,
+          "known_for_department": "Acting",
+          "name": "加里·查克",
+          "original_name": "Garry Chalk",
+          "popularity": 1.4277,
+          "profile_path": "/jESGnBSP0OjFxJejN1OPsjXA9sJ.jpg",
+          "character": "Slash (voice)",
+          "credit_id": "628e68b1209f1812c640fbf3",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1212408,
+          "known_for_department": "Production",
+          "name": "Jay Firestone",
+          "original_name": "Jay Firestone",
+          "popularity": 0.2343,
+          "profile_path": null,
+          "credit_id": "525722c8760ee3776a22914e",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 18308,
+          "known_for_department": "Directing",
+          "name": "斯蒂夫·巴倫",
+          "original_name": "Steve Barron",
+          "popularity": 0.892,
+          "profile_path": "/2TVGLVJT6hKH4F85vFhHniI8Dkx.jpg",
+          "credit_id": "525722c9760ee3776a229192",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0108903",
+      "freebase_mid": "/m/01k3bp",
+      "freebase_id": "/en/reboot",
+      "tvdb_id": 73025,
+      "tvrage_id": null,
+      "wikidata_id": "Q2414772",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-Y7"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "C8"
+        }
+      ]
+    }
+  }
+}

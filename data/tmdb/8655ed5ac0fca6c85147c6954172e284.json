@@ -1,0 +1,365 @@
+{
+  "canonical_series_id": 17,
+  "title": "大昏迷",
+  "english_title": "Coma",
+  "normalized_key": "大昏迷",
+  "md5": "8655ed5ac0fca6c85147c6954172e284",
+  "matched": true,
+  "query": "大昏迷",
+  "query_source": "title",
+  "tmdb_id": 107982,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v2Yl6COHfSJElZbZrlHVSn613hS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107982,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大昏迷",
+        "overview": "李定康加入廣濟醫院不到半年，與醫院主席之女薛寶琪因誤會產生矛盾，後來二人冰釋前嫌，發展成情侶。二人眼見醫院病人，甚至是相熟的人先後離奇逝世，探查下竟得悉事件與院長湯志揚及外科主任郭偉成有莫大關聯……",
+        "popularity": 5.1544,
+        "poster_path": "/u60b1XresXJ1L0VvibcuPCdDLlV.jpg",
+        "first_air_date": "1981-04-27",
+        "softcore": false,
+        "name": "大昏迷",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/v2Yl6COHfSJElZbZrlHVSn613hS.jpg",
+    "created_by": [
+      {
+        "id": 1643639,
+        "credit_id": "64893baee375c00139c237ff",
+        "name": "劉家豪",
+        "original_name": "劉家豪",
+        "gender": 2,
+        "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1981-04-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/coma_109369/",
+    "id": 107982,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-05-29",
+    "last_episode_to_air": {
+      "id": 4520153,
+      "name": "第 25 集",
+      "overview": "（大結局）李定康向官員指控郭偉成各種罪行，卻被裁定證據不足。湯志揚自知命不久矣，將寫有偉成罪行的信交豫薛寶琪；寶琪不顧父親反對，決心告發偉成。偉成自知大禍臨頭，準備偷渡離港，卻被越押潛逃的田雞斬死……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-05-29",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 49,
+      "season_number": 1,
+      "show_id": 107982,
+      "still_path": null
+    },
+    "name": "大昏迷",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大昏迷",
+    "overview": "李定康加入廣濟醫院不到半年，與醫院主席之女薛寶琪因誤會產生矛盾，後來二人冰釋前嫌，發展成情侶。二人眼見醫院病人，甚至是相熟的人先後離奇逝世，探查下竟得悉事件與院長湯志揚及外科主任郭偉成有莫大關聯……",
+    "popularity": 5.1544,
+    "poster_path": "/u60b1XresXJ1L0VvibcuPCdDLlV.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1981-04-27",
+        "episode_count": 25,
+        "id": 160006,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/t1KuPVbV86wQqGMrqhipPlGNrlX.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "64893da3e2726000c93294bd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64384,
+          "known_for_department": "Acting",
+          "name": "米雪",
+          "original_name": "米雪",
+          "popularity": 2.6639,
+          "profile_path": "/l5uVP500buTFpF8bX3Gx8Bu2dK8.jpg",
+          "character": "",
+          "credit_id": "64893dab99259c00ff10d792",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "64893db2e2726001287bd3bb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3643638,
+          "known_for_department": "Acting",
+          "name": "熊德誠",
+          "original_name": "Hung Tak-shing",
+          "popularity": 0.2629,
+          "profile_path": "/gX4M8CoPNrq1plTF0JuslQDoh1h.jpg",
+          "character": "",
+          "credit_id": "64893db8e375c000c52a038a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "64893dc999259c01392d6640",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2826497,
+          "known_for_department": "Acting",
+          "name": "阮佩珍",
+          "original_name": "Pui-chun Yuen",
+          "popularity": 0.6454,
+          "profile_path": "/uIry2FXr1m1DnAzVFSowwgGeXcR.jpg",
+          "character": "",
+          "credit_id": "64893dd2e2726000e8c2ea3b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178936,
+          "known_for_department": "Acting",
+          "name": "黎小田",
+          "original_name": "黎小田",
+          "popularity": 1.1905,
+          "profile_path": "/8A3P7d97n2pcBZPcnTbY3QUZaeL.jpg",
+          "character": "",
+          "credit_id": "64893ddf6f8d9500c88badbb",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "64893defe375c0011c81d059",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 134684,
+          "known_for_department": "Acting",
+          "name": "蔣金",
+          "original_name": "蔣金",
+          "popularity": 1.2012,
+          "profile_path": "/cPtAtgjpIFnvVKhhuMEp4NvJwIT.jpg",
+          "character": "",
+          "credit_id": "64893e1c7ef38100af4a5161",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615004,
+          "known_for_department": "Acting",
+          "name": "張家偉",
+          "original_name": "Cheung Ka-Wai",
+          "popularity": 0.2556,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64893e6b6f8d9500c88bae11",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "64893e7199259c00ff10d7f3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1158860,
+          "known_for_department": "Directing",
+          "name": "吳回",
+          "original_name": "Ng Wui",
+          "popularity": 0.6606,
+          "profile_path": "/hQBfr8ls8F9svgF08ppWcX4ZVRd.jpg",
+          "character": "",
+          "credit_id": "64893e7ee375c000ff4a7dac",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2495153,
+          "known_for_department": "Acting",
+          "name": "容惠雯",
+          "original_name": "Yung Wai-Man",
+          "popularity": 0.6117,
+          "profile_path": "/gAtdT15Hxyyxp1378Owh6Ki3Eh0.jpg",
+          "character": "",
+          "credit_id": "64893e9dd2b20900ca21c57f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178940,
+          "known_for_department": "Acting",
+          "name": "許英秀",
+          "original_name": "Hui Ying-Sau",
+          "popularity": 0.6511,
+          "profile_path": "/9TDEMSLaqvotIccBdiMOd5UtpQP.jpg",
+          "character": "",
+          "credit_id": "64893eadbf31f250569d9e5e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2275048,
+          "known_for_department": "Acting",
+          "name": "吳永森",
+          "original_name": "吳永森",
+          "popularity": 0.6178,
+          "profile_path": "/38cfwZlEs5rGaUikQKYjaisfjW9.jpg",
+          "character": "",
+          "credit_id": "64893ed999259c01392d66bf",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Coma",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

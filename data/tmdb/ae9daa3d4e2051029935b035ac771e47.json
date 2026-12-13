@@ -1,0 +1,345 @@
+{
+  "canonical_series_id": 880,
+  "title": "瑪嘉烈與大衛系列: 前度",
+  "english_title": "Margaret and David - Ex",
+  "normalized_key": "瑪嘉烈與大衛系列前度",
+  "md5": "ae9daa3d4e2051029935b035ac771e47",
+  "matched": true,
+  "query": "瑪嘉烈與大衛系列: 前度",
+  "query_source": "title",
+  "tmdb_id": 85835,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bCMdxheZ3to0U1woV5vEUfHz2mi.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 85835,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "瑪嘉烈與大衛系列: 前度",
+        "overview": "回到瑪嘉烈遇上大衞之前，關於前度的每一個抉擇，依然影響現在的每一個決定。",
+        "popularity": 3.298,
+        "poster_path": "/cELJIiZC7EsoiVuUewJCjoNSDf6.jpg",
+        "first_air_date": "2017-07-17",
+        "softcore": false,
+        "name": "瑪嘉烈與大衛系列: 前度",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bCMdxheZ3to0U1woV5vEUfHz2mi.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      21
+    ],
+    "first_air_date": "2017-07-17",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/margaret-and-david-ex",
+    "id": 85835,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-08-25",
+    "last_episode_to_air": {
+      "id": 1672353,
+      "name": "下個你",
+      "overview": "瑪嘉烈與大衞系列: 前度",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-08-25",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 27,
+      "season_number": 1,
+      "show_id": 85835,
+      "still_path": "/uTnTKVDgAWMtxsf8xvvmEufCI8P.jpg"
+    },
+    "name": "瑪嘉烈與大衛系列: 前度",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "瑪嘉烈與大衛系列: 前度",
+    "overview": "回到瑪嘉烈遇上大衞之前，關於前度的每一個抉擇，依然影響現在的每一個決定。",
+    "popularity": 3.298,
+    "poster_path": "/cELJIiZC7EsoiVuUewJCjoNSDf6.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-09-09",
+        "episode_count": 2,
+        "id": 116651,
+        "name": "特別篇",
+        "overview": "每個人都可以是瑪嘉烈與大衞，正如每個人提起前度，都會有一獨一無二的前塵往事。",
+        "poster_path": "/hRwyFwtXqwoVA6umCdEcadAwIsl.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-07-17",
+        "episode_count": 30,
+        "id": 116642,
+        "name": "第 1 季",
+        "overview": "回到瑪嘉烈遇上大衞之前，關於前度的每一個抉擇，依然影響現在的每一個決定。",
+        "poster_path": "/cELJIiZC7EsoiVuUewJCjoNSDf6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125100,
+          "known_for_department": "Acting",
+          "name": "許志安",
+          "original_name": "許志安",
+          "popularity": 1.5998,
+          "profile_path": "/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg",
+          "character": "Lok Qi",
+          "credit_id": "5c3ceaca0e0a2654c18dd623",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "Virginia",
+          "credit_id": "5dcb1b1a1d78f200122293a3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217482,
+          "known_for_department": "Acting",
+          "name": "馬志威",
+          "original_name": "Edward Ma",
+          "popularity": 0.1204,
+          "profile_path": null,
+          "character": "Dahui",
+          "credit_id": "5c3ceb07c3a368694e3d73d7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217481,
+          "known_for_department": "Acting",
+          "name": "劉俊謙",
+          "original_name": "劉俊謙",
+          "popularity": 1.133,
+          "profile_path": "/3ZWjXWNGz7OVc02qZskFiUt0qVk.jpg",
+          "character": "David",
+          "credit_id": "5c3cea79c3a36811b43cf019",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1813253,
+          "known_for_department": "Acting",
+          "name": "袁澧林",
+          "original_name": "袁澧林",
+          "popularity": 1.2034,
+          "profile_path": "/4o51gDx9AG8TFhCmw3RwlCGJlE8.jpg",
+          "character": "Margaret",
+          "credit_id": "5c3cea8d0e0a2676538dcb44",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1884171,
+          "known_for_department": "Acting",
+          "name": "杜小喬",
+          "original_name": "杜小喬",
+          "popularity": 0.6096,
+          "profile_path": "/nd36BcdRr5mDYf6PHRdZsqtWHA1.jpg",
+          "character": "Meiyu",
+          "credit_id": "5c3ceb2e0e0a2643d38dd2db",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3708574,
+          "known_for_department": "Acting",
+          "name": "陳凱詠",
+          "original_name": "Jace Chan",
+          "popularity": 0.1244,
+          "profile_path": null,
+          "character": "Jace / Siu Fun",
+          "credit_id": "691a9f1f1d8911ca60c7cd20",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5855713,
+          "known_for_department": "Directing",
+          "name": "麥家威",
+          "original_name": "Mak Ka Wai",
+          "popularity": 0.1528,
+          "profile_path": null,
+          "credit_id": "6930f6d8ed9871ed5ff5b88d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5855638,
+          "known_for_department": "Directing",
+          "name": "賴永昌",
+          "original_name": "Lai Wing Cheong",
+          "popularity": 0.0797,
+          "profile_path": null,
+          "credit_id": "6930f71af9c185cfe3336fe6",
+          "department": "Directing",
+          "job": "Assistant Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5882541,
+          "known_for_department": "Crew",
+          "name": "吳肇麟",
+          "original_name": "Ng Siu Lun",
+          "popularity": 0.0895,
+          "profile_path": null,
+          "credit_id": "694282f7036a19d2a34e3f1f",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6050591,
+          "known_for_department": "Writing",
+          "name": "蘇莎朗",
+          "original_name": "So Sha-long",
+          "popularity": 0.1563,
+          "profile_path": null,
+          "credit_id": "69a8fb628d885455975be411",
+          "department": "Directing",
+          "job": "Assistant Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6107517,
+          "known_for_department": "Writing",
+          "name": "黃安培",
+          "original_name": "Anson Wong On-Pui",
+          "popularity": 0.1318,
+          "profile_path": null,
+          "credit_id": "69cb606ed6f2e75238ac4ad9",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 335398,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "玛嘉烈与大卫:前度",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Margaret and David",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Margaret & David - Ex",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Margaret and David Ex",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "canonical_series_id": 74,
+  "title": "精武五虎",
+  "english_title": "Five Knights from Shanghai (1992)",
+  "normalized_key": "精武五虎",
+  "md5": "2a4fa5f0585aff98c99004abb92c6e1b",
+  "matched": true,
+  "query": "精武五虎",
+  "query_source": "title",
+  "tmdb_id": 228998,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10759
+        ],
+        "id": 228998,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "精武五虎",
+        "overview": "《精武五虎》是 1993 年由香港電視廣播有限公司發行的武打片，由林文龍、歐瑞偉、胡越山等主演",
+        "popularity": 2.8733,
+        "poster_path": "/yJ2YKCx8Zw2jyKE22Q9gt22vaP3.jpg",
+        "first_air_date": "1993-03-08",
+        "softcore": false,
+        "name": "精武五虎",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1993-03-08",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "",
+    "id": 228998,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "1993-04-02",
+    "last_episode_to_air": {
+      "id": 4533514,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-04-02",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 228998,
+      "still_path": null
+    },
+    "name": "精武五虎",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "精武五虎",
+    "overview": "《精武五虎》是 1993 年由香港電視廣播有限公司發行的武打片，由林文龍、歐瑞偉、胡越山等主演",
+    "popularity": 2.8733,
+    "poster_path": "/yJ2YKCx8Zw2jyKE22Q9gt22vaP3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "1993-03-08",
+        "episode_count": 20,
+        "id": 345731,
+        "name": "第 1 季",
+        "overview": "精武會自霍元甲、陳真死後，由霍之徒弟劉鎮山（劉家輝）繼任聲望漸隆，卻 遭日本武道人士陷害招致滅門，山帶師弟郭大路（林文龍）、宗致豪（歐瑞偉）、霍東揚（胡越山）、馬鐵虎（黃振寧）等人輾轉逃亡，終於至香江決心重建精武會，人稱「 精武五虎」。\n\n雄鷹會館館主李朗奚（王偉）橫行香江，收買武林高手踢館，五虎不敵，精武牌匾被毀，悲憤之餘，使五虎勤苦練功。路天資聰穎更集四虎武功精髓，進步神速，卻與華人買辦之女方劍瑛（江欣燕）產生刻骨銘心的愛情。路面對愛恨交纏與五虎瀕臨決裂的困境，他該如何處理？",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "郭大路",
+          "credit_id": "648f015fc2ff3d011cb9f214",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "宗致豪",
+          "credit_id": "648f0170c2ff3d00c59a7c8d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "刘镇山",
+          "credit_id": "648f018726346200eb769f14",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "李朗奚",
+          "credit_id": "648f019ac2ff3d00c59a7ca3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "宫本进",
+          "credit_id": "648f01ae263462014e587042",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "方剑瑛",
+          "credit_id": "648f01bfc3c89100cadac754",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "方永平",
+          "credit_id": "648f01ce2f8d0900c6663835",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "canonical_series_id": 271,
+  "title": "奪命提示",
+  "english_title": "Anonymous Signal",
+  "normalized_key": "奪命提示",
+  "md5": "6bbe95da189dcbca166f3a94ff691a5c",
+  "matched": true,
+  "query": "奪命提示",
+  "query_source": "title",
+  "tmdb_id": 276634,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u17zbcBWMiZQMI4WSSQlPOIXiKp.jpg",
+        "genre_ids": [
+          80,
+          10759,
+          18
+        ],
+        "id": 276634,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "奪命提示",
+        "overview": "郭柏飛、姜曦文、劉力投身警隊後師從羅友邦，四師徒感情深厚。三年前的追捕行動，友邦殉職、劉力重傷，曦文歸咎於柏飛急功近利引致悲劇，友情破裂。一宗聯環謀殺案再將柏飛、曦文聯繫起來，卧底温嘉莉奉命混入犯罪集團，卻重遇前男友招俊朗，關係糾纏不清。柏飛、曦文接二聯三收到神秘訊息提示，上級遂將兩組探員合併成神秘訊息情報科，偵查多宗撲朔迷離的命案。由手機助理發出的提示為何每每能引領團隊超前破案，「她」是敵是友？",
+        "popularity": 8.5602,
+        "poster_path": "/46K1p5dGdbbW7k7jFHpQBo6bxVP.jpg",
+        "first_air_date": "2025-03-17",
+        "softcore": false,
+        "name": "奪命提示",
+        "vote_average": 6.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/u17zbcBWMiZQMI4WSSQlPOIXiKp.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-03-17",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/anonymoussignal_140489/%E5%A5%AA%E5%91%BD%E6%8F%90%E7%A4%BA",
+    "id": 276634,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-04-25",
+    "last_episode_to_air": {
+      "id": 6030488,
+      "name": "ASIB 設法營救人質",
+      "overview": "(大結局) 疑犯將於十二小時後直播處決人質，ASIB 眾人設法要營救人質。子超滿腔怒火，衝動下險鑄成大錯……ASIB 眾人被迫成為被獵殺目標，要與罪犯鬥快拯救人質。ASIB 眾人身受重傷；俊朗與宿敵淩烈交鋒，要替已死的人報仇。子超找到人質們，但人質身上綁有炸彈；炸彈一觸即發……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-04-25",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 276634,
+      "still_path": "/3U9Muk8Z9bHz4Y9rsytVD4CxXvk.jpg"
+    },
+    "name": "奪命提示",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "奪命提示",
+    "overview": "郭柏飛、姜曦文、劉力投身警隊後師從羅友邦，四師徒感情深厚。三年前的追捕行動，友邦殉職、劉力重傷，曦文歸咎於柏飛急功近利引致悲劇，友情破裂。一宗聯環謀殺案再將柏飛、曦文聯繫起來，卧底温嘉莉奉命混入犯罪集團，卻重遇前男友招俊朗，關係糾纏不清。柏飛、曦文接二聯三收到神秘訊息提示，上級遂將兩組探員合併成神秘訊息情報科，偵查多宗撲朔迷離的命案。由手機助理發出的提示為何每每能引領團隊超前破案，「她」是敵是友？",
+    "popularity": 8.5602,
+    "poster_path": "/46K1p5dGdbbW7k7jFHpQBo6bxVP.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-03-17",
+        "episode_count": 30,
+        "id": 427835,
+        "name": "第 1 季",
+        "overview": "郭柏飛、姜曦文、劉力投身警隊後師從羅友邦，四師徒感情深厚。三年前的追捕行動，友邦殉職、劉力重傷，曦文歸咎於柏飛急功近利引致悲劇，友情破裂。一宗聯環謀殺案再將柏飛、曦文聯系起來，卧底温嘉莉奉命混入犯罪集團，卻重遇前男友招俊朗，關係糾纏不清。柏飛、曦文接二聯三收到神秘訊息提示，上級遂將兩組探員合並成神秘訊息情報科，偵查多宗撲朔迷離的命案。由手機助理發出的提示為何每每能引領團隊超前破案，「她」是敵是友？",
+        "poster_path": "/nIY91Ua9vgdWNjw8y8eGflEVHDV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Kwok Pak-fei",
+          "credit_id": "6733f01eac5dde7eb2ddb8a3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "Wan Ka-lei",
+          "credit_id": "6733f02dac5dde7eb2ddb8ac",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Chiu Chun-long",
+          "credit_id": "6733f0b479280b32169f071d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Keung Hei-man",
+          "credit_id": "6733f0c579280b32169f0729",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "Lau Lik",
+          "credit_id": "6733f0d62d237511a019ea3e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Fong Chi-chiu",
+          "credit_id": "67c8872f821c19b5ebe7082c",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "Seung Seung",
+          "credit_id": "67c88737f067bcfd6d6e4096",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Kwan Chun-yu",
+          "credit_id": "6815d8653425af5ca584c8fa",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "Szeto Pat",
+          "credit_id": "6815d654b4e65f43c9907f8f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4027222,
+          "known_for_department": "Acting",
+          "name": "梁凱晴",
+          "original_name": "梁凱晴",
+          "popularity": 0.3738,
+          "profile_path": "/kwWuAIPLVgcPyq8zQkWl72viZ5m.jpg",
+          "character": "Lam Chi-mei",
+          "credit_id": "6815d66c001cddc700030f72",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "Lee Kin-wo",
+          "credit_id": "6815d68859fc8a4b57030ff5",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553881,
+          "known_for_department": "Acting",
+          "name": "黃柏文",
+          "original_name": "黃柏文",
+          "popularity": 1.4965,
+          "profile_path": "/tYgmuuA4iNK1eecRgMGGcVGub9Y.jpg",
+          "character": "Law Yau-bong",
+          "credit_id": "6815d893200060f4d1912f68",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "Sheung Sin",
+          "credit_id": "6815dc8d713fc79ecf95944c",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "Sheung Dong",
+          "credit_id": "6815dca2200060f4d1912f72",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "Keung Chin-kiu",
+          "credit_id": "6815dce33425af5ca584c936",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "Fong Bing-kuen",
+          "credit_id": "6815dcf96ea216a5e984c9fb",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "Chiu Sheung-ngor",
+          "credit_id": "6815dd173965a99a30959347",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4946608,
+          "known_for_department": "Acting",
+          "name": "區明妙",
+          "original_name": "區明妙",
+          "popularity": 0.1572,
+          "profile_path": "/7zfJzbJU0Dec52OqIqIxJIn4DrV.jpg",
+          "character": "Law Yui-yui",
+          "credit_id": "6815df36d0c1c5586d912f26",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "Wong Kwok-kei",
+          "credit_id": "68162925b58050ea368b5f9d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5425064,
+          "known_for_department": "Acting",
+          "name": "湯之欣",
+          "original_name": "湯之欣",
+          "popularity": 0.0999,
+          "profile_path": "/qCjLuN1bdk5GWEJ3ksO4nnYHtLm.jpg",
+          "character": "Lam",
+          "credit_id": "681ca3dc17ad996a4863b91f",
+          "order": 19
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1680238,
+          "known_for_department": "Directing",
+          "name": "文偉鴻",
+          "original_name": "文偉鴻",
+          "popularity": 0.6741,
+          "profile_path": "/1sg3ACbMe8G9R3FS8qtJP0h11TT.jpg",
+          "credit_id": "6733ef9f916a0c1700964719",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1928311,
+          "known_for_department": "Writing",
+          "name": "梁恩東",
+          "original_name": "梁恩東",
+          "popularity": 0.4264,
+          "profile_path": "/1QMaIAzk1yx2SSk3yLaSjbexP6u.jpg",
+          "credit_id": "67c885e090355c64576e6210",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2071809,
+          "known_for_department": "Writing",
+          "name": "湯健萍",
+          "original_name": "湯健萍",
+          "popularity": 0.2452,
+          "profile_path": null,
+          "credit_id": "67c88602d7419cdfd86e42b4",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3949188,
+          "known_for_department": "Writing",
+          "name": "劉芷恆",
+          "original_name": "劉芷恆",
+          "popularity": 0.1104,
+          "profile_path": null,
+          "credit_id": "67c88636d7419cdfd86e42ee",
+          "department": "Writing",
+          "job": "Screenplay"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt36264595",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 461068,
+      "tvrage_id": null,
+      "wikidata_id": "Q133283863",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "夺命提示",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Death Hint",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "canonical_series_id": 1155,
+  "title": "飛常好聲音",
+  "english_title": "Airport Voice Music Competition",
+  "normalized_key": "飛常好聲音",
+  "md5": "9706991e2792a8fc3eed11afdeaab10a",
+  "matched": true,
+  "query": "飛常好聲音",
+  "query_source": "title",
+  "tmdb_id": 342896,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sDEnUfni1Z1FNVICEO6wIATGh6C.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 342896,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "飛常好聲音",
+        "overview": "全新TVB出品的音樂節目，由張敬軒、林奕匡、海兒、馮夏賢、周國豐擔任評委。節目首播於2026年11月28日，星期六晚間8點(UTC+8)，翡翠台。\n\n旨在尋找「飛常好聲音」的「航班」即將起飛，先有張與辰、張馳豪、朱敏瀚、吳偉豪以準備啟航。八位在機場範圍擔任不同崗位的員工，簡介工作日常和職責之餘，也分別帶來一首自選歌。有選手湊巧地選擇星級評審張敬軒的<櫻花樹下>，卻被軒公點評聲音似陳奕迅？周國豐難得稱讚某參賽者唱歌能力最強，但似乎揀錯歌？只有三位選手能登上第二回合的「班機」，要藉必殺歌盡情表現自己，並力爭最高名次！",
+        "popularity": 1.4113,
+        "poster_path": "/zobvJi57vKXZrcXIEBv8Mif2Kxp.jpg",
+        "first_air_date": "2026-11-28",
+        "softcore": false,
+        "name": "飛常好聲音",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sDEnUfni1Z1FNVICEO6wIATGh6C.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-28",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 342896,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-28",
+    "last_episode_to_air": {
+      "id": 8156883,
+      "name": "第１集",
+      "overview": "首播於2026年11月28日 20:00 (UTC+8)。\n\n旨在尋找「飛常好聲音」的「航班」即將起飛，先有張與辰、張馳豪、朱敏瀚、吳偉豪以準備啟航。八位在機場範圍擔任不同崗位的員工，簡介工作日常和職責之餘，也分別帶來一首自選歌。有選手湊巧地選擇星級評審張敬軒的<櫻花樹下>，卻被軒公點評聲音似陳奕迅？周國豐難得稱讚某參賽者唱歌能力最強，但似乎揀錯歌？只有三位選手能登上第二回合的「班機」，要藉必殺歌盡情表現自己，並力爭最高名次！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-28",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 70,
+      "season_number": 1,
+      "show_id": 342896,
+      "still_path": "/qBi7mSVKlnuFZJRsu40kycKCiLh.jpg"
+    },
+    "name": "飛常好聲音",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "飛常好聲音",
+    "overview": "全新TVB出品的音樂節目，由張敬軒、林奕匡、海兒、馮夏賢、周國豐擔任評委。節目首播於2026年11月28日，星期六晚間8點(UTC+8)，翡翠台。\n\n旨在尋找「飛常好聲音」的「航班」即將起飛，先有張與辰、張馳豪、朱敏瀚、吳偉豪以準備啟航。八位在機場範圍擔任不同崗位的員工，簡介工作日常和職責之餘，也分別帶來一首自選歌。有選手湊巧地選擇星級評審張敬軒的<櫻花樹下>，卻被軒公點評聲音似陳奕迅？周國豐難得稱讚某參賽者唱歌能力最強，但似乎揀錯歌？只有三位選手能登上第二回合的「班機」，要藉必殺歌盡情表現自己，並力爭最高名次！",
+    "popularity": 1.4113,
+    "poster_path": "/zobvJi57vKXZrcXIEBv8Mif2Kxp.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-11-28",
+        "episode_count": 1,
+        "id": 559332,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/zobvJi57vKXZrcXIEBv8Mif2Kxp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130601,
+          "known_for_department": "Acting",
+          "name": "張敬軒",
+          "original_name": "張敬軒",
+          "popularity": 1.3287,
+          "profile_path": "/n7ukivXbu9KKvNqiUpMFmYAGsxr.jpg",
+          "character": "",
+          "credit_id": "6b01b258aa1e7ba725142f93",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3989581,
+          "known_for_department": "Acting",
+          "name": "林奕匡",
+          "original_name": "林奕匡",
+          "popularity": 0.3378,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6b01b26a22da08e3e08f9482",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6280906,
+          "known_for_department": "Acting",
+          "name": "陳海兒",
+          "original_name": "陳海兒",
+          "popularity": 0.2975,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6b01b2b6288255be21593bbf",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6688559,
+          "known_for_department": "Acting",
+          "name": "馮夏賢",
+          "original_name": "馮夏賢",
+          "popularity": 0.0817,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6b01b2ced652c32417143355",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5758238,
+          "known_for_department": "Acting",
+          "name": "周國豐",
+          "original_name": "周國豐",
+          "popularity": 0.5205,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6b01b2da2893b51fea593930",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3902398,
+          "known_for_department": "Acting",
+          "name": "鄭衍峰",
+          "original_name": "鄭衍峰",
+          "popularity": 0.5059,
+          "profile_path": "/z3sBWz1gTnwIc1VXh3rXWs14ai8.jpg",
+          "character": "",
+          "credit_id": "6b0ac58374d949a7c2d11d68",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "",
+          "credit_id": "6b0ac59d44b801d1f3d11d51",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Airport Voice Music Competition",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

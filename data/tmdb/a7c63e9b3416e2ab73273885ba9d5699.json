@@ -1,0 +1,323 @@
+{
+  "canonical_series_id": 260,
+  "title": "我愛玫瑰園",
+  "english_title": "Be My Guest",
+  "normalized_key": "我愛玫瑰園",
+  "md5": "a7c63e9b3416e2ab73273885ba9d5699",
+  "matched": true,
+  "query": "我愛玫瑰園",
+  "query_source": "title",
+  "tmdb_id": 222588,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r46miugAvMtfwGQ4gtK5cu9Ixai.jpg",
+        "genre_ids": [],
+        "id": 222588,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我愛玫瑰園",
+        "overview": "謝迪文 (張兆輝飾) 與方安兒 (袁詠儀飾) 因多次誤會而相識, 後更共事於同一投資公司, 彼此工作方式有異而互相鬥氣, 但經共事多次接觸, 兩人相互瞭解, 聯番波折衷墜入愛河。迪文與弟迪明 (陳國邦飾) 的父母早年移居海外, 兩人由爺爺翰雍 (張英才飾) 及姨婆 (朱承彩飾) 照料, 迪文叔逸松 (白彪飾) 開 PIZZA 店。松好女色, 常借文過橋追女仔, 累文不淺, 而明則喜以當歌星為職業, 疎忽學業, 與松常招雍責怪。安兒有妹樂兒 (楊羚飾) 兩人姊妹情深, 但因安兒姐代. . . .",
+        "popularity": 23.6237,
+        "poster_path": "/xeQ2HOBZd59J3LWyQ9PnCRdPbEu.jpg",
+        "first_air_date": "1991-04-02",
+        "softcore": false,
+        "name": "我愛玫瑰園",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/r46miugAvMtfwGQ4gtK5cu9Ixai.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1991-04-02",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/bemyguest291_121166/BE-MY-GUEST-2%2F91/",
+    "id": 222588,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1991-11-14",
+    "last_episode_to_air": {
+      "id": 4305826,
+      "name": "我愛玫瑰園",
+      "overview": "迪文與安兒互相表白心聲後，決延遲結婚，剛巧此時發生交通意外，二人同告受傷，需在醫院留醫。迪文經逸松鼓勵下，終衝破心理障礙，重新向安兒提出婚事，安兒本仍猶豫不決，但終被迪文打動，答允結婚。婚禮再次舉行，迪文與安兒往教堂途中，汽車拋錨，二人要在街上搶截計程車，當二人及時趕至教堂時，才發現主禮神父仍未到。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1991-11-14",
+      "episode_number": 132,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 26,
+      "season_number": 1,
+      "show_id": 222588,
+      "still_path": null
+    },
+    "name": "我愛玫瑰園",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 132,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我愛玫瑰園",
+    "overview": "謝迪文 (張兆輝飾) 與方安兒 (袁詠儀飾) 因多次誤會而相識, 後更共事於同一投資公司, 彼此工作方式有異而互相鬥氣, 但經共事多次接觸, 兩人相互瞭解, 聯番波折衷墜入愛河。迪文與弟迪明 (陳國邦飾) 的父母早年移居海外, 兩人由爺爺翰雍 (張英才飾) 及姨婆 (朱承彩飾) 照料, 迪文叔逸松 (白彪飾) 開 PIZZA 店。松好女色, 常借文過橋追女仔, 累文不淺, 而明則喜以當歌星為職業, 疎忽學業, 與松常招雍責怪。安兒有妹樂兒 (楊羚飾) 兩人姊妹情深, 但因安兒姐代. . . .",
+    "popularity": 23.6237,
+    "poster_path": "/xeQ2HOBZd59J3LWyQ9PnCRdPbEu.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1991-04-02",
+        "episode_count": 132,
+        "id": 333163,
+        "name": "第 1 季",
+        "overview": "城市式小品《我愛玫瑰園》是一部由袁詠儀、張兆輝等主演的反映香港九十年代中產階層生活的處境喜劇。本劇的一班主角均抱著積極信心，熱情投入生活當中，從而道出人際間應該關懷互愛，對未來要抱著堅定信心，不斷奮鬥的生活哲學。",
+        "poster_path": "/tegenr1OZi9PutEflIrn53LXK7k.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64895,
+          "known_for_department": "Acting",
+          "name": "袁詠儀",
+          "original_name": "袁詠儀",
+          "popularity": 2.2617,
+          "profile_path": "/xRywJ1OYahh1xD7Keuslx6aWVKw.jpg",
+          "character": "",
+          "credit_id": "6416a5006a2227010c4bc46f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "6416a50fe9c0dc0081cdeaaa",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 944021,
+          "known_for_department": "Acting",
+          "name": "雷宇揚",
+          "original_name": "雷宇揚",
+          "popularity": 2.6429,
+          "profile_path": "/AesaEnqIpO9e5buL5uCHhl33Iuq.jpg",
+          "character": "",
+          "credit_id": "6416a5246a22270085f0065e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "",
+          "credit_id": "6416a5346a222700c6b3e5c0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "",
+          "credit_id": "69aa8f4c639c328e688784fa",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "6416a5fb5690b501016252de",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "6416a641e9c0dc00c3bddebb",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2080207,
+          "known_for_department": "Acting",
+          "name": "楊羚",
+          "original_name": "楊羚",
+          "popularity": 1.3744,
+          "profile_path": "/qMx3sI2bxdaTTcp4VSwVXQDHYf0.jpg",
+          "character": "",
+          "credit_id": "69aa8f888e2d009bcf316601",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135394,
+          "known_for_department": "Acting",
+          "name": "黃光亮",
+          "original_name": "黃光亮",
+          "popularity": 1.5854,
+          "profile_path": "/4vcp6AtQpaW5LrAwkDudVy6ibUt.jpg",
+          "character": "",
+          "credit_id": "69a7d45de5be870b7c080660",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "",
+          "credit_id": "6416a5430d5d8500f2d6def7",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "642fce2595c0af00b6218904",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240622,
+          "known_for_department": "Acting",
+          "name": "陳明君",
+          "original_name": "陳明君",
+          "popularity": 1.2682,
+          "profile_path": "/9mpD7kORoKPTqthEVbmYs62DC3t.jpg",
+          "character": "",
+          "credit_id": "69a7d439a25ba7c1e3b6d369",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "69a7d3727907c3d6b5097875",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Be My Guest",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

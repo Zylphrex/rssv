@@ -1,0 +1,477 @@
+{
+  "canonical_series_id": 414,
+  "title": "水餃皇后",
+  "english_title": "To Love With Love",
+  "normalized_key": "水餃皇后",
+  "md5": "2149093a5d3a3eb3bf21abc58ab36cde",
+  "matched": true,
+  "query": "水餃皇后",
+  "query_source": "title",
+  "tmdb_id": 91375,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rXmqrHgQ3xiItr4YIvNvfwJpDkq.jpg",
+        "genre_ids": [
+          10751
+        ],
+        "id": 91375,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "水餃皇后",
+        "overview": "《水餃皇后》是由張乾文執導，陳松伶、何寶生、黎耀祥等人主演的香港時裝勵志電視劇。\n\n該劇講述朱恩平（陳松伶飾演）一生奮鬥不懈的故事。她性格活潑開朗、堅毅不屈，雖然遭遇波折重重，但仍能積極面對，事業上更創出非凡成就。\n\n該劇於 1995 年首播。",
+        "popularity": 4.868,
+        "poster_path": "/eqgCQJgevUMydquHRvZcE6mb47c.jpg",
+        "first_air_date": "1995-06-01",
+        "softcore": false,
+        "name": "水餃皇后",
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rXmqrHgQ3xiItr4YIvNvfwJpDkq.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1995-06-01",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tolovewithlove_103499/To-Love-With-Love/",
+    "id": 91375,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1995-06-28",
+    "last_episode_to_air": {
+      "id": 2379118,
+      "name": "思雅報復",
+      "overview": "子峯決定往英國曼徹斯特，而思雅則回倫敦，思雅更以言語刺激阿扁，阿扁默默忍受，阿扁擔起一頭家的責任，而子峯則為了逃避現實而離開。子峯眼見阿扁身負重責，亦於心不忍，在離港當日，子峯在街頭的電視機見阿扁在節目進行的時候，突然暈倒，子峯趕到醫院，子峯至此突然悔悟，決定留下，阿扁大為欣慰。\n\n思雅功敗垂成，決意報復，因當日思雅將圍村水餃的商標用自己的名字註冊，竟控告阿扁侵犯版權，思雅更説出當日的火災及子峯送貨弄爛水餃，都是自己有心靠害，子峯至此才恍然大悟。\n\n阿扁與子峯商量之下，決定不再相爭，將辛辛苦苦創下之基業拱手相讓。一年後，乃強死去，但臨死前仍可看著兒子出世，阿扁經營食肆「餘太子廚」，子峯亦事業有成，更育有一子一女，三個孩子就有如當日三人青梅竹馬的樣子。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1995-06-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 91375,
+      "still_path": null
+    },
+    "name": "水餃皇后",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "水餃皇后",
+    "overview": "《水餃皇后》是由張乾文執導，陳松伶、何寶生、黎耀祥等人主演的香港時裝勵志電視劇。\n\n該劇講述朱恩平（陳松伶飾演）一生奮鬥不懈的故事。她性格活潑開朗、堅毅不屈，雖然遭遇波折重重，但仍能積極面對，事業上更創出非凡成就。\n\n該劇於 1995 年首播。",
+    "popularity": 4.868,
+    "poster_path": "/eqgCQJgevUMydquHRvZcE6mb47c.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-06-01",
+        "episode_count": 20,
+        "id": 128119,
+        "name": "第 1 季",
+        "overview": "描述女主角朱恩平（陳松伶）一生奮鬥不懈的故事。她性格活潑開朗、堅毅不屈，雖然遭遇波折重重，但仍能積極面對，事業上更創出非凡成就。\n\n平、餘子峯（何寶生）及鄧乃強（黎耀祥）三人在圍村長大，青梅竹馬，感情深厚。峯遭遇失戀打擊，失意之時得平加以安慰，平更協助峯打理酒家生意，為其解脱困難，因此二人擦出感情火花，但卻遭雙方家長反對，平、峯排除萬難始能結成夫婦。\n\n餘家家道中落，經濟出現危機，峯挺而走險，向銀行行騙，被捕入獄。餘家宣佈破產，平面對危困，決自力更生，以包水餃作小販謀生。因她所做的水餃美味，街知巷聞，顧客聞風而至。強更將積蓄投資助平發展水餃工場，平事業一日千裏。\n\n峯出獄後，見平事業有成，自卑心作祟，另外又發現強原來一直暗戀平，酢意大發，竟捨平隨舊情人離去！",
+        "poster_path": "/A9mY8ouCAwgjOUJYFhnLHpmvXq5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "朱恩平",
+          "credit_id": "601a401da06645003e3e2907",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "余子峰",
+          "credit_id": "601a4038b97442003d24ec84",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "邓乃强",
+          "credit_id": "601a405c87a27a0040e8accc",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "杨焕兴",
+          "credit_id": "601a40b566a0d300407c4900",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "朱永祥",
+          "credit_id": "601a4110fb3f61003fcab62d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1072191,
+          "known_for_department": "Acting",
+          "name": "陳彥行",
+          "original_name": "陳彥行",
+          "popularity": 0.7969,
+          "profile_path": "/r1d9CdOVdr7esIGVljdCfQqGy6u.jpg",
+          "character": "余玉和",
+          "credit_id": "601a4130470ead0041731ef9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "",
+          "credit_id": "6442db31cee2f602fb362a79",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "6442db81d35dea02fcfb1487",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "6442db8ce2bca80509437fe6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2320455,
+          "known_for_department": "Acting",
+          "name": "陳寶儀",
+          "original_name": "Chan Bo-Yee",
+          "popularity": 0.4252,
+          "profile_path": "/tAJtQiYg8YmshM9caK1kRnz1qpS.jpg",
+          "character": "",
+          "credit_id": "6442db92ad87f70321cc7d95",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "6442db9acee2f604f3362fa7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "6442dba1b3f6f502fc9e181a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "6442dba7b3f6f5049c9e1b27",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "",
+          "credit_id": "6442dbfbcee2f602fb362ab4",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1909517,
+          "known_for_department": "Acting",
+          "name": "區嶽",
+          "original_name": "區嶽",
+          "popularity": 0.2379,
+          "profile_path": "/j8BF2v3JvgGfoMmFnqxyGda96Hu.jpg",
+          "character": "",
+          "credit_id": "6442dc01e2bca804b5437fc7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394646,
+          "known_for_department": "Acting",
+          "name": "鄧汝超",
+          "original_name": "鄧汝超",
+          "popularity": 0.6569,
+          "profile_path": "/3XH2YXyRnbUzevyeAEPOwK158ru.jpg",
+          "character": "",
+          "credit_id": "6442dc09fcec2e02fcd9bf5e",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "6442dc10e2bca8048b43809a",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1314500,
+          "known_for_department": "Acting",
+          "name": "胡櫻汶",
+          "original_name": "胡櫻汶",
+          "popularity": 0.3289,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6442dc16fcec2e0491d9ad37",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "6442dc1bb3f6f5055a9e188e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "6442dc21ad87f70321cc7da9",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "6442dc27ad87f702fccc7dd6",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "6442dc2dfcec2e0465d9aec6",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797286,
+          "known_for_department": "Acting",
+          "name": "李子奇",
+          "original_name": "李子奇",
+          "popularity": 0.9783,
+          "profile_path": "/xnVOx0WUyoBKg2PC1Nn7S0QoO2r.jpg",
+          "character": "",
+          "credit_id": "6442dc33cee2f602fb362ac2",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "水饺皇后",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "水餃皇后",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "To Love With Love",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "To Love with Love",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

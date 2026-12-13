@@ -1,0 +1,164 @@
+{
+  "canonical_series_id": 519,
+  "title": "不再让你孤单",
+  "english_title": "A Beautiful Life",
+  "normalized_key": "不再让你孤单",
+  "md5": "2241f835ae320ac24dc6964d20f5ce0f",
+  "matched": true,
+  "query": "A Beautiful Life",
+  "query_source": "english_title",
+  "tmdb_id": 217623,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 217623,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "チバジン what a beautiful life",
+        "overview": "",
+        "popularity": 0.0672,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "チバジン what a beautiful life",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/37NZmqZXBqf5bITAve0IEkNpKu5.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 100595,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "화양연화 - 삶이 꽃이 되는 순간",
+        "overview": "一對男女曾在 20 幾歲時相戀，年屆 40 後再度相遇，發現這幾年彼此都有偌大的轉變。",
+        "popularity": 5.4311,
+        "poster_path": "/4Hn84N8c2cnyAcDhW4x0diE32vO.jpg",
+        "first_air_date": "2020-04-25",
+        "softcore": false,
+        "name": "花樣年華：生如夏花",
+        "vote_average": 7.8,
+        "vote_count": 24
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "",
+    "genres": [],
+    "homepage": "https://www.chiba-tv.com/info/detail/73661",
+    "id": 217623,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": null,
+    "last_episode_to_air": null,
+    "name": "チバジン what a beautiful life",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 0,
+    "number_of_seasons": 0,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "チバジン what a beautiful life",
+    "overview": "",
+    "popularity": 0.0672,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2023-01-01",
+        "episode_count": 1,
+        "id": 322769,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1419900,
+          "known_for_department": "Acting",
+          "name": "高山一實",
+          "original_name": "高山一実",
+          "popularity": 1.0691,
+          "profile_path": "/sB08pleJ0DuDYoTFODGluOy37QG.jpg",
+          "character": "",
+          "credit_id": "63b4e3cd875d1a00bddfa669",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619985,
+          "known_for_department": "Acting",
+          "name": "山里亮太",
+          "original_name": "山里亮太",
+          "popularity": 1.3659,
+          "profile_path": "/c8T22sD4mkwjtPM4ue0nSXu3DtJ.jpg",
+          "character": "",
+          "credit_id": "63b4e4cb7d5db500a09ef1e9",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "A Beautiful Life"
+}

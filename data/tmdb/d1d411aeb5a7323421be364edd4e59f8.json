@@ -1,0 +1,173 @@
+{
+  "canonical_series_id": 1417,
+  "title": "努力得嚟志在食",
+  "english_title": "Calories Journey",
+  "normalized_key": "努力得嚟志在食",
+  "md5": "d1d411aeb5a7323421be364edd4e59f8",
+  "matched": true,
+  "query": "努力得嚟志在食",
+  "query_source": "title",
+  "tmdb_id": 337364,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 337364,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "努力得嚟志在食",
+        "overview": "",
+        "popularity": 0.4692,
+        "poster_path": null,
+        "first_air_date": "2025-03-30",
+        "softcore": false,
+        "name": "努力得嚟志在食",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-03-30",
+    "genres": [],
+    "homepage": "",
+    "id": 337364,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2025-03-30",
+    "last_episode_to_air": {
+      "id": 7907198,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-03-30",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 337364,
+      "still_path": null
+    },
+    "name": "努力得嚟志在食",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "努力得嚟志在食",
+    "overview": "",
+    "popularity": 0.4692,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-03-30",
+        "episode_count": 1,
+        "id": 548131,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3476859,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.7194,
+          "profile_path": "/cQtmn7bR9McODPlKIoQvQsMfHY2.jpg",
+          "character": "娟姐",
+          "credit_id": "6ac293b6713d811b7ce3008c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1536913,
+          "known_for_department": "Acting",
+          "name": "吳肇軒",
+          "original_name": "吳肇軒",
+          "popularity": 1.2872,
+          "profile_path": "/dGPwdI898uzQ2d4sM8lz6t2axDk.jpg",
+          "character": "",
+          "credit_id": "6ac293c30462e9e54d09dff6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413746,
+          "known_for_department": "Acting",
+          "name": "麥子樂",
+          "original_name": "麥子樂",
+          "popularity": 0.6416,
+          "profile_path": "/lIzA1lZvUlUUJwh34GCUFXUzzaZ.jpg",
+          "character": "",
+          "credit_id": "6ac293d05455fba290de77e1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4517427,
+          "known_for_department": "Acting",
+          "name": "黃奕晨",
+          "original_name": "黃奕晨",
+          "popularity": 0.3274,
+          "profile_path": "/8lgdEpLzQRvkJRd7Kg8fBDytvcR.jpg",
+          "character": "",
+          "credit_id": "6ac293d7713d811b7ce3008f",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

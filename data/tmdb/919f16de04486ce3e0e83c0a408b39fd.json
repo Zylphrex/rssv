@@ -1,0 +1,252 @@
+{
+  "canonical_series_id": 1052,
+  "title": "四年B班",
+  "english_title": "P.4B",
+  "normalized_key": "四年b班",
+  "md5": "919f16de04486ce3e0e83c0a408b39fd",
+  "matched": true,
+  "query": "四年B班",
+  "query_source": "title",
+  "tmdb_id": 107925,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y5fAyon7c22kNdQ1CPmZkcZi8pG.jpg",
+        "genre_ids": [],
+        "id": 107925,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "四年B班",
+        "overview": "在大人眼中的無聊小事，在小孩心中卻是最重要的。本劇透過小孩的目光去看看世界有多遼闊，他們如何以既單純又堅決的一顆心去實現這些最重要的小事，讓大人明白到不應用自己的一套來框著他們，任他們純真的夢想飛翔！\n\n內容描寫一班就讀津貼小學的四年級生，他們剛剛自覺邁進了高年級，但又未能真正獨立思考。在他們身上很容易會發生一些令人啼笑皆非的事，但往往又令人為他們的純真而感動。",
+        "popularity": 2.4372,
+        "poster_path": "/hZFXRoHOqw9t3VyN3CnskbmBUVD.jpg",
+        "first_air_date": "2015-07-20",
+        "softcore": false,
+        "name": "四年 B 班",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/y5fAyon7c22kNdQ1CPmZkcZi8pG.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2015-07-20",
+    "genres": [],
+    "homepage": "",
+    "id": 107925,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-08-10",
+    "last_episode_to_air": {
+      "id": 3188540,
+      "name": "第 4 集",
+      "overview": "校長突然決定提早進行班際音樂比賽。\n\n張君豪和張育然兩人一向對比賽這種爭名奪利的事情不感興趣，但這次兩人卻熱心得令人奇怪。原來二人被校長委派秘密任務，只要成功説服蒲 sir 帶領 4B 班出賽，就會得到神秘禮物。二人遂召集李紫澄、陳家軒和馬志威加入。不料他們的對話竟被孫彬禮偷聽到，硬要加入完成任務！\n\n育然的歌聲令全班驚嘆不已，一致推舉張育然為主音。但張育然因為幼稚園唱歌表演時，在台上放屁出醜的陰影，根本不想當主音！可是在張君豪及其他同學的熱情及支持下，難以開口拒絕。\n\n另一邊，鄭思韻因不能當上主音而極為不憤！其母親大鬧教員室，最後校長為公平起見，決定讓張育然、鄭思韻進行一次選拔賽。\n\n選拔賽當日，張育然竟扮病逃避，張君豪知道後大為生氣，決定與育然絕交。4B 班更因為不滿鄭思韻當上主音，四分五裂，蒲 sir 決定 4B 退出比賽…\n\n張育然看在眼裏深感內疚，遂決定向眾人坦白一切，希望還來得及令 4B 班重新團結！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-08-10",
+      "episode_number": 4,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 107925,
+      "still_path": null
+    },
+    "name": "四年 B 班",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "四年B班",
+    "overview": "在大人眼中的無聊小事，在小孩心中卻是最重要的。本劇透過小孩的目光去看看世界有多遼闊，他們如何以既單純又堅決的一顆心去實現這些最重要的小事，讓大人明白到不應用自己的一套來框著他們，任他們純真的夢想飛翔！\n\n內容描寫一班就讀津貼小學的四年級生，他們剛剛自覺邁進了高年級，但又未能真正獨立思考。在他們身上很容易會發生一些令人啼笑皆非的事，但往往又令人為他們的純真而感動。",
+    "popularity": 2.4372,
+    "poster_path": "/hZFXRoHOqw9t3VyN3CnskbmBUVD.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-07-20",
+        "episode_count": 4,
+        "id": 159929,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vzs9o5Z83fhqqCQINcORGgQHwLk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370811,
+          "known_for_department": "Acting",
+          "name": "陳宇琛",
+          "original_name": "陳宇琛",
+          "popularity": 0.7107,
+          "profile_path": "/AkTqzBL33GHXE0aGvvyAjQGHnuP.jpg",
+          "character": "",
+          "credit_id": "643a9124b6c26404ea39d31e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "",
+          "credit_id": "643a912c091e62047b5e2334",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "643a9134091e6204d35e22d7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3289182,
+          "known_for_department": "Acting",
+          "name": "呂熙",
+          "original_name": "Lui Hei",
+          "popularity": 0.3053,
+          "profile_path": "/eJsxLtmCAJRE8bdXe5UN92Yo7J2.jpg",
+          "character": "",
+          "credit_id": "643a915a312345049ad84c9f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "",
+          "credit_id": "643a9419091e6204a55e24ef",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "",
+          "credit_id": "643a942ce8d0b41047cd90b8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "643a944d091e6205335e2352",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643a9456091e6205335e2356",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

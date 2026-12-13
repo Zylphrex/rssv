@@ -1,0 +1,401 @@
+{
+  "canonical_series_id": 189,
+  "title": "正義女神",
+  "english_title": "Themis (2026)",
+  "normalized_key": "正義女神",
+  "md5": "8b90235cfc340b1907198e431e9843f9",
+  "matched": true,
+  "query": "正義女神",
+  "query_source": "title",
+  "tmdb_id": 277412,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ncIwHwyt3GLyftN45y0CWdSbjJU.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 277412,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "正義女神",
+        "overview": "一宗六歲男童墮樓身亡案，十四歲少年高成彬被控謀殺。成彬辯稱當時是想救人而非推人，陪審團最終裁定這是一宗不幸意外，成彬無罪釋放。高等法院法官言惠知翻閲成彬的過往記錄時發現，他此前已多次因輕微罪行被帶起少年法庭，皆因未滿十三歲而獲撤銷控罪，沒有留下案底。\n\n看着這份「清白」的記錄，言惠知陷入深思——如果早有人在他第一次犯錯時及時糾正，是否就能阻止今日的悲劇？她做了一個出人意表的決定：主動申請降職，擔任少年法庭的裁判官。\n\n正值事業高峯的言惠知，此舉不僅令法律界譁然，更導致她與在律政司工作的丈夫邱光正婚姻破裂。她堅信，只有從源頭拯救這些脱軌少年，助他們培養正確的價值觀，才能阻止下一個「惡魔少年」的出現。\n\n在少年法庭，言惠知的審判作風令主任裁判官洪思義亦敬畏三分，更與以「最年輕高院法官」為目標的裁判官鄭邵文形成微妙角力。面對一連串嚴重的少年案件——校園欺淩、家庭暴力、青少年犯罪——言惠知擇善固執，堅持正義，不容有罪者脱身，也不讓無辜者受屈，誓要救贖每一位迷途少年的人生。",
+        "popularity": 14.4232,
+        "poster_path": "/bjSX1SXQlDdQCskKefVJouWlcBU.jpg",
+        "first_air_date": "2026-03-16",
+        "softcore": false,
+        "name": "正義女神",
+        "vote_average": 7.6,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ncIwHwyt3GLyftN45y0CWdSbjJU.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2026-03-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.youku.com/v_show/id_XNjQ0NjEzMjM4OA==.html",
+    "id": 277412,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-04-02",
+    "last_episode_to_air": {
+      "id": 7045845,
+      "name": "言惠知拿到決定性證據",
+      "overview": "案件開審，邱光正率先傳召何偉迪上庭，但高淑樺直指何偉迪心存偏見。鄭邵文為了測試何偉迪口供的真實性，他回到案發現場，偶遇了言惠知。鄭邵文漸漸被言惠知影響，開始追求真相。案件陷入僵局，邱光正傳召言惠知出庭，原來言惠知收到一個神秘的包裹，裏面竟有指證真兇的關鍵證據。案件結束後，眾人回歸原本的生活，言惠知復職回到少年法庭，這次她不再單打獨鬥，身邊擁有了更多的同伴。",
+      "vote_average": 10.0,
+      "vote_count": 1,
+      "air_date": "2026-04-02",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 277412,
+      "still_path": "/eNoNaU9gC9crrJWIJk4ZQmE1QqF.jpg"
+    },
+    "name": "正義女神",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "正義女神",
+    "overview": "一宗六歲男童墮樓身亡案，十四歲少年高成彬被控謀殺。成彬辯稱當時是想救人而非推人，陪審團最終裁定這是一宗不幸意外，成彬無罪釋放。高等法院法官言惠知翻閲成彬的過往記錄時發現，他此前已多次因輕微罪行被帶起少年法庭，皆因未滿十三歲而獲撤銷控罪，沒有留下案底。\n\n看着這份「清白」的記錄，言惠知陷入深思——如果早有人在他第一次犯錯時及時糾正，是否就能阻止今日的悲劇？她做了一個出人意表的決定：主動申請降職，擔任少年法庭的裁判官。\n\n正值事業高峯的言惠知，此舉不僅令法律界譁然，更導致她與在律政司工作的丈夫邱光正婚姻破裂。她堅信，只有從源頭拯救這些脱軌少年，助他們培養正確的價值觀，才能阻止下一個「惡魔少年」的出現。\n\n在少年法庭，言惠知的審判作風令主任裁判官洪思義亦敬畏三分，更與以「最年輕高院法官」為目標的裁判官鄭邵文形成微妙角力。面對一連串嚴重的少年案件——校園欺淩、家庭暴力、青少年犯罪——言惠知擇善固執，堅持正義，不容有罪者脱身，也不讓無辜者受屈，誓要救贖每一位迷途少年的人生。",
+    "popularity": 14.4232,
+    "poster_path": "/bjSX1SXQlDdQCskKefVJouWlcBU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-04-23",
+        "episode_count": 8,
+        "id": 512725,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-03-16",
+        "episode_count": 25,
+        "id": 428962,
+        "name": "第 1 季",
+        "overview": "高等法院暫委法官言惠知正值事業高峯，竟因一宗由高淑樺大狀負責辯護的案件，主動降職擔任少年法庭的裁判官，更為此與在律政司工作的邱光正離婚。惠知的審判作風令裁判法院上下，甚至主任裁判官洪思義亦對她心懷敬畏。另邊廂，裁判官鄭邵文以當上歷來最年輕高院法官為目標，惠知的到來，其升職之路卻遇波折。面對一連串嚴重的少年案件，惠知擇善固執，堅持正義，不許有罪者脱身，也不容無辜之人受罪，誓要救贖一眾脱軌少年的人生！",
+        "poster_path": "/ueuFQumoj6YDePVSCqErrDxsC9Y.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 7,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Yin Wai-chi",
+          "credit_id": "673abe002c0b7fd2034ab368",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "Yau Kwong-ching",
+          "credit_id": "673abf1e5859f981eedfe3f3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Ko Suk-wa",
+          "credit_id": "673abf342c0b7fd2034ab3b8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Cheng Siu-man",
+          "credit_id": "673abf4cc6412b3669653201",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Hung Sze-yi",
+          "credit_id": "673abf5dd28043e976e3cb79",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "Ching Yui-san",
+          "credit_id": "67c8895d830570d1fdc2b350",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "Cheng Siu-ling",
+          "credit_id": "67c8896273b7f95da9c2ac25",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Lam Nga-ching",
+          "credit_id": "67c88969395b736565e70e6d",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "673ac0b06a02a24d7b21a02f",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143715,
+          "known_for_department": "Writing",
+          "name": "譚廣源",
+          "original_name": "谭广源",
+          "popularity": 0.7021,
+          "profile_path": null,
+          "credit_id": "67414a19d7bee5585c55bf84",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "67414a3e8b4e4c2ef6f7a92d",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5076292,
+          "known_for_department": "Production",
+          "name": "权香兰",
+          "original_name": "权香兰",
+          "popularity": 0.121,
+          "profile_path": null,
+          "credit_id": "67414a63dae2e6a93825798b",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4851443,
+          "known_for_department": "Production",
+          "name": "孟鈞",
+          "original_name": "孟钧",
+          "popularity": 0.9037,
+          "profile_path": "/uG0nghm8rWv821H4gqyelDHjN0.jpg",
+          "credit_id": "69cd31187a8d317d7dce0744",
+          "department": "Crew",
+          "job": "Presenter"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5089109,
+          "known_for_department": "Production",
+          "name": "黃東花",
+          "original_name": "黃東花",
+          "popularity": 0.3471,
+          "profile_path": null,
+          "credit_id": "69cd315d89c25d10c1c9d6b1",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3359539,
+          "known_for_department": "Acting",
+          "name": "谷婭溦",
+          "original_name": "谷娅溦",
+          "popularity": 0.4562,
+          "profile_path": "/ohVhmtEEHGbfrmgfxd0R1Z2xvjU.jpg",
+          "credit_id": "69cd33fc0bbc87f8fe5511af",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt37139007",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 456794,
+      "tvrage_id": null,
+      "wikidata_id": "Q135030155",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "正义女神Themis",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "正義女神Themis",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Themis",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

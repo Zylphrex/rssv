@@ -1,0 +1,739 @@
+{
+  "canonical_series_id": 207,
+  "title": "非常檢控觀",
+  "english_title": "The Unusual Prosecutor",
+  "normalized_key": "非常檢控觀",
+  "md5": "08a5433719e9b3fc193580a232a0ec93",
+  "matched": true,
+  "query": "非常檢控觀",
+  "query_source": "title",
+  "tmdb_id": 275631,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uFgnJzuffcZhkQAbAhzMGTFQif4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 275631,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "非常檢控觀",
+        "overview": "律政司高級助理刑事檢控專員包希仁患有罕見的「鏡反射觸覺症」，具有極致同理心。他以還原案件 100%真相為目標，致力讓被告認罪，減少受害者面對冗長聆訊的痛苦。希仁與律政書記公孫珀、志同道合的高級督察展熊飛、曾是受害者的秦湘言、實習檢控官趙子幀等人通力合作，伸張正義。眾人遇到不少阻力，希仁甚至要與身為財團長女的母親為敵、跟身為大律師的舊情人王頌星對壘……然而，希仁堅守信念，誓要還受害人一個真相和公道！",
+        "popularity": 8.2502,
+        "poster_path": "/fyGJCOSSS2ELB5MWus01Y4DNtRr.jpg",
+        "first_air_date": "2026-01-19",
+        "softcore": false,
+        "name": "非常檢控觀",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uFgnJzuffcZhkQAbAhzMGTFQif4.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2026-01-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/theunusualprosecutor_142118/%E9%9D%9E%E5%B8%B8%E6%AA%A2%E6%8E%A7%E8%A7%80",
+    "id": 275631,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-02-20",
+    "last_episode_to_air": {
+      "id": 6848118,
+      "name": "希仁承認殺人",
+      "overview": "(大結局) 趙舟涉嫌買兇縱火被捕。熊飛翻查子禮出事地點，發現不妥……善昱公開子幀身世，欲奪慶曆主席之位。國揆約希仁到教堂見面，泰巨挾持善昱到來，希仁鏡反射泰巨的毒癮，不能自控……希仁自認殺害國揆，善昱亦指證他。善昱召開董事會，要求取消主席由嫡長子優先繼承的制度……頌星等人設法要説服希仁拋棄認罪；眾人於教堂發現新線索……泰巨挾持善昱逃亡，熊飛展開追捕，險象環生！法庭上，頌星為希仁辯護……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-02-20",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 275631,
+      "still_path": "/jmcyHHNV7VHee7RrrhvKm7ROTwu.jpg"
+    },
+    "name": "非常檢控觀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "非常檢控觀",
+    "overview": "律政司高級助理刑事檢控專員包希仁患有罕見的「鏡反射觸覺症」，具有極致同理心。他以還原案件 100%真相為目標，致力讓被告認罪，減少受害者面對冗長聆訊的痛苦。希仁與律政書記公孫珀、志同道合的高級督察展熊飛、曾是受害者的秦湘言、實習檢控官趙子幀等人通力合作，伸張正義。眾人遇到不少阻力，希仁甚至要與身為財團長女的母親為敵、跟身為大律師的舊情人王頌星對壘……然而，希仁堅守信念，誓要還受害人一個真相和公道！",
+    "popularity": 8.2502,
+    "poster_path": "/fyGJCOSSS2ELB5MWus01Y4DNtRr.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-01-19",
+        "episode_count": 25,
+        "id": 426042,
+        "name": "第 1 季",
+        "overview": "講述非常檢控觀帶領團隊，透過非一般手法為受害者尋求公義，帶出嶄新的檢控觀念。",
+        "poster_path": "/HuHV0JPaBbE1iaBQyLyc1lLpCH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Pau Hey-yan",
+          "credit_id": "67239e07eeb0c5ef3b9bdd8e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "Chin Hung-fei",
+          "credit_id": "67239e69974a676c6df37e95",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "Kung Suen Pak",
+          "credit_id": "67239e711df70f7920ff0153",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Wong Chung-sing",
+          "credit_id": "67239e78974a676c6df37eb7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Chun Sheung-yin",
+          "credit_id": "696adc4ff2653b9f616891d3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Pang Sin-juk",
+          "credit_id": "696adc6f17cda064c67f95ec",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "Baak Yat-tong",
+          "credit_id": "696adc89def51f090f7f95cf",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "Pang Zit",
+          "credit_id": "696adc95e446c582d16891c4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3316074,
+          "known_for_department": "Acting",
+          "name": "張馳豪",
+          "original_name": "Aska Cheung",
+          "popularity": 0.5405,
+          "profile_path": null,
+          "character": "Chiu Zhi-ching",
+          "credit_id": "696adccedef51f090f7f95d5",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "Chiu Chau",
+          "credit_id": "696adcdb95675b1e028fc169",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "Chiu Duk-yin",
+          "credit_id": "696adcea492275b2d48fc14f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Chiu Duk-ging",
+          "credit_id": "696adcf9847f8c7d53f113e8",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "character": "Yiu Hing-yi",
+          "credit_id": "6a957388e1bfefa3248e6ee5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Tang Che-bo",
+          "credit_id": "6a95739deed2f3f958b1305a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Fan Siu-yu",
+          "credit_id": "6a9573d731f217606a8e6d62",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Chan San-nei",
+          "credit_id": "6aa7e7cad3ed3a382760ad96",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4631555,
+          "known_for_department": "Acting",
+          "name": "丘梓謙",
+          "original_name": "丘梓謙",
+          "popularity": 0.3607,
+          "profile_path": "/lKRuWZEaCTVmnRVfYEnKPzrLpMF.jpg",
+          "character": "Pau Ka-min",
+          "credit_id": "6aa7e7ee8d32f37ce1baf341",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5258343,
+          "known_for_department": "Acting",
+          "name": "林智樂",
+          "original_name": "林智乐",
+          "popularity": 0.5302,
+          "profile_path": null,
+          "character": "Chiang Ping-kong",
+          "credit_id": "6aa7e80db46ec36e5460abe0",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847110,
+          "known_for_department": "Acting",
+          "name": "翟威廉",
+          "original_name": "翟威廉",
+          "popularity": 0.6397,
+          "profile_path": "/lpMobnKe3ANN3yv8QHDHEONj4sq.jpg",
+          "character": "Lau Tze-hin",
+          "credit_id": "6aaa80ea5cb5cfa9a114666e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "Yiu Ying-but",
+          "credit_id": "6aaa811051e1255e42aa5bcc",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "Cheung Ching-long",
+          "credit_id": "6aaa813010d4e697065037f1",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5415473,
+          "known_for_department": "Acting",
+          "name": "何晉樂",
+          "original_name": "何晉樂",
+          "popularity": 0.3246,
+          "profile_path": "/d2rQKymkyRosPAEoWvGFEKt242Y.jpg",
+          "character": "Chiu Pak-fu",
+          "credit_id": "6ac3ae918581382e49455c33",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "Yiu Zing-kong",
+          "credit_id": "6aaa815e533e709571c649a3",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Yuen Tin-chung",
+          "credit_id": "6aaa817172b7031300c649df",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5422644,
+          "known_for_department": "Acting",
+          "name": "莊易羚",
+          "original_name": "莊易羚",
+          "popularity": 0.2857,
+          "profile_path": "/tGUrnI7skaJQUYyVnQhuqdzqGR.jpg",
+          "character": "Ying Man-but",
+          "credit_id": "6aaa81b1e85872350ae954ed",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "Ding-po",
+          "credit_id": "6aaa81c2d1f883fd2e31da28",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448352,
+          "known_for_department": "Acting",
+          "name": "吳嘉儀",
+          "original_name": "吳嘉儀",
+          "popularity": 0.5199,
+          "profile_path": "/EjAuMZrFO7xzAUXD0JKvYjOBJI.jpg",
+          "character": "Sita Cheung Sze-nga",
+          "credit_id": "6aad30110aa64a307271fcf9",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "Pau Hey-yan [Young]",
+          "credit_id": "6ab755a21ebc2481221a9897",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "Kwok Fung-hau",
+          "credit_id": "6ab755c799cea79b55eaaf90",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2330094,
+          "known_for_department": "Acting",
+          "name": "梁證嘉",
+          "original_name": "梁證嘉",
+          "popularity": 0.6249,
+          "profile_path": "/3dEBSJWbPkQchujQ72FaU0X6Hbw.jpg",
+          "character": "Ho Yuen-ching",
+          "credit_id": "6ab756147954464ba5383e2a",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "Ngann Ying-chu",
+          "credit_id": "6ad2034a7fd314ac38a75611",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5483525,
+          "known_for_department": "Acting",
+          "name": "關嘉敏",
+          "original_name": "关嘉敏",
+          "popularity": 0.3911,
+          "profile_path": "/23Cwh2PoCIU0dxSCaGgxAX7XqA6.jpg",
+          "character": "Yiu Syu-kam",
+          "credit_id": "6ad2037b488701d85cf8061c",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "Li Fei-san",
+          "credit_id": "6ad20391e8f093baacf805dd",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617303,
+          "known_for_department": "Acting",
+          "name": "利穎怡",
+          "original_name": "利穎怡",
+          "popularity": 0.5741,
+          "profile_path": "/vwtHYFAp9vwCOTFHRsQq7AGy9qu.jpg",
+          "character": "Wife Tang Che-bo",
+          "credit_id": "6ad203b12178de8de6b3ea87",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "",
+          "credit_id": "6ad5c16c78acebe9b33dbc41",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "",
+          "credit_id": "6ad5c175e1235242700da0a6",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "",
+          "credit_id": "6ad5c17dfc4a6f53f520e096",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "6ad5c1874b94ed0c9c367883",
+          "order": 37
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064059,
+          "known_for_department": "Creator",
+          "name": "林志華",
+          "original_name": "林志華",
+          "popularity": 0.7167,
+          "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg",
+          "credit_id": "67239c621d0b571b8a5c5130",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2812652,
+          "known_for_department": "Writing",
+          "name": "黎倩儀",
+          "original_name": "Steffie Lai",
+          "popularity": 0.2063,
+          "profile_path": "/s3TSQLyqh5YGf23Gc3DWT3XTUzv.jpg",
+          "credit_id": "67239c841d0b571b8a5c5138",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5033313,
+          "known_for_department": "Writing",
+          "name": "張宗齊",
+          "original_name": "張宗齊",
+          "popularity": 0.0981,
+          "profile_path": null,
+          "credit_id": "67239d111d0b571b8a5c5187",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5033315,
+          "known_for_department": "Directing",
+          "name": "譚穗銘",
+          "original_name": "譚穗銘",
+          "popularity": 0.0946,
+          "profile_path": null,
+          "credit_id": "67239d1cd9a8a77b5da4814e",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5033317,
+          "known_for_department": "Directing",
+          "name": "黎芷齊",
+          "original_name": "黎芷齊",
+          "popularity": 0.1949,
+          "profile_path": null,
+          "credit_id": "67239d2b0cd8a2a503ad1a02",
+          "department": "Directing",
+          "job": "Assistant Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt40057947",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 472811,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "非常检控观",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Fei Chang Jian Kong Guan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Unusual Prosecutor",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

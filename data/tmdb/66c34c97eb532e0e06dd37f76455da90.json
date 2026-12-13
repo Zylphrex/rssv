@@ -1,0 +1,541 @@
+{
+  "canonical_series_id": 1254,
+  "title": "傾家‧入宅 (Sr. 2)",
+  "english_title": "ChatHOME",
+  "normalized_key": "傾家入宅sr2",
+  "md5": "66c34c97eb532e0e06dd37f76455da90",
+  "matched": true,
+  "query": "ChatHOME",
+  "query_source": "english_title",
+  "tmdb_id": 34186,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qoyXFH9SQY7Td2sRojTkHM6Aczn.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10762
+        ],
+        "id": 34186,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "チーズスイートホーム",
+        "overview": "",
+        "popularity": 42.9105,
+        "poster_path": "/40xyNQjjoQEIKKrIDfg4XmZcgsg.jpg",
+        "first_air_date": "2008-03-31",
+        "softcore": false,
+        "name": "甜甜私房貓",
+        "vote_average": 6.792,
+        "vote_count": 24
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qoyXFH9SQY7Td2sRojTkHM6Aczn.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      3
+    ],
+    "first_air_date": "2008-03-31",
+    "genres": [
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10762,
+        "name": "儿童"
+      }
+    ],
+    "homepage": "",
+    "id": 34186,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2009-09-24",
+    "last_episode_to_air": {
+      "id": 785191,
+      "name": "起，大家在一起",
+      "overview": "小奇終於回來了。山田家叫來一起幫忙找小奇的公寓住戶們，舉辦了燒烤派對。小玉、藤先生以及貓集會的夥伴們也來了，大家一起慶祝小奇的歸來，熱鬧非凡。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-09-24",
+      "episode_number": 104,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 3,
+      "season_number": 2,
+      "show_id": 34186,
+      "still_path": null
+    },
+    "name": "甜甜私房貓",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 98,
+        "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+        "name": "TV Tokyo",
+        "origin_country": "JP"
+      },
+      {
+        "id": 252,
+        "logo_path": "/zFZ5KCuvx7K0vP9XgGcidfXjuUd.png",
+        "name": "TV Aichi",
+        "origin_country": "JP"
+      },
+      {
+        "id": 822,
+        "logo_path": "/gOlBe3BMo5WJHeUlWBBfKawgdiO.png",
+        "name": "TVQ",
+        "origin_country": "JP"
+      },
+      {
+        "id": 824,
+        "logo_path": "/6foQmoPac7WCDnDuDbuCZklmDuA.png",
+        "name": "TV Osaka",
+        "origin_country": "JP"
+      },
+      {
+        "id": 938,
+        "logo_path": "/f12LLqBVFnDVIY8HidhWEitI77c.png",
+        "name": "TVh",
+        "origin_country": "JP"
+      },
+      {
+        "id": 2064,
+        "logo_path": "/qi4L1ffRabF5LJqVimCaaUYpeSj.png",
+        "name": "TSC",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 208,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "チーズスイートホーム",
+    "overview": "",
+    "popularity": 42.9105,
+    "poster_path": "/40xyNQjjoQEIKKrIDfg4XmZcgsg.jpg",
+    "production_companies": [
+      {
+        "id": 3464,
+        "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
+        "name": "Madhouse",
+        "origin_country": "JP"
+      },
+      {
+        "id": 77884,
+        "logo_path": "/dP2lxVNctD5Cried0IWVqgrO2o9.png",
+        "name": "Marza Animation Planet",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "JP",
+        "name": "Japan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2010-04-23",
+        "episode_count": 1,
+        "id": 45051,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/c3Y4uaNVzsIwUZ29B3IqQILvFm5.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2008-03-31",
+        "episode_count": 104,
+        "id": 45050,
+        "name": "甜甜私房貓",
+        "overview": "",
+        "poster_path": "/hJwch8URCiZyHoiEzUY3FkFAOv8.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2009-03-30",
+        "episode_count": 104,
+        "id": 45052,
+        "name": "甜甜私房貓 新家",
+        "overview": "描述一只黑灰斑紋的小貓跟丟母親又找不到回家的路，在筋疲力盡累癱之際巧遇一個跌倒的小男孩，從此由男孩一家暫時照顧。\n\n因男孩家為禁止飼養寵物的公寓，一家人還得費盡心機不讓鄰居發現小貓的存在，只是偏偏一直找不到飼主又和小貓日久生情。\n\n在經歷某些事情後，一家人終於搬到新公寓展開全新的生活。",
+        "poster_path": "/39f7q3mpiwbjs89dvASja8PSkOQ.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.792,
+    "vote_count": 24,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 217924,
+          "known_for_department": "Acting",
+          "name": "興梠里美",
+          "original_name": "こおろぎさとみ",
+          "popularity": 2.9789,
+          "profile_path": "/zNJyGVOJQULuyO0isN8sTVwPaX0.jpg",
+          "character": "Chi (voice)",
+          "credit_id": "5258ac62760ee34661705d53",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112140,
+          "known_for_department": "Acting",
+          "name": "小櫻悦子",
+          "original_name": "小桜エツコ",
+          "popularity": 2.1779,
+          "profile_path": "/20KNVseVr2Y8Y4jziEaMcm06umL.jpg",
+          "character": "Yohei Yamada (voice)",
+          "credit_id": "5258ac62760ee34661705d37",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 225655,
+          "known_for_department": "Acting",
+          "name": "木內秀信",
+          "original_name": "木内秀信",
+          "popularity": 1.8146,
+          "profile_path": "/d7MW4HQjMsZnX3cy2dF8QJETCbf.jpg",
+          "character": "Dad (voice)",
+          "credit_id": "5258ac62760ee34661705d6f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 55662,
+          "known_for_department": "Acting",
+          "name": "日高範子",
+          "original_name": "日髙のり子",
+          "popularity": 2.041,
+          "profile_path": "/43OuwsjqGf7JxpFpUvB75OdDDXQ.jpg",
+          "character": "Mom (voice)",
+          "credit_id": "5258ac62760ee34661705d1b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 216454,
+          "known_for_department": "Acting",
+          "name": "梁田清之",
+          "original_name": "梁田清之",
+          "popularity": 2.3058,
+          "profile_path": "/rczC3GZJDzfMyilcnKPG9OD1F0R.jpg",
+          "character": "Kuroino (voice)",
+          "credit_id": "5258ac62760ee34661705d8b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1247768,
+          "known_for_department": "Acting",
+          "name": "洞內愛",
+          "original_name": "洞内愛",
+          "popularity": 0.8099,
+          "profile_path": "/gMGGzok0X5mED5LPVajNa68qAXR.jpg",
+          "character": "Pet Store Employee (voice)",
+          "credit_id": "5258ac62760ee34661705da7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1252724,
+          "known_for_department": "Acting",
+          "name": "里鬱美",
+          "original_name": "里郁美",
+          "popularity": 0.2294,
+          "profile_path": null,
+          "character": "Juri (voice)",
+          "credit_id": "5258ac64760ee34661705e39",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 65424,
+          "known_for_department": "Acting",
+          "name": "松本梨香",
+          "original_name": "松本梨香",
+          "popularity": 2.5897,
+          "profile_path": "/8kGjV2Ke6MVaR2UGtO9YpFkvuTu.jpg",
+          "credit_id": "63eea3297cffda00dcf6a126",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2984215,
+          "known_for_department": "Visual Effects",
+          "name": "小林明美",
+          "original_name": "小林明美",
+          "popularity": 0.6192,
+          "profile_path": null,
+          "credit_id": "60303337559d22003e50ddd0",
+          "department": "Visual Effects",
+          "job": "Character Designer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1496001,
+          "known_for_department": "Visual Effects",
+          "name": "大野春惠",
+          "original_name": "大野春恵",
+          "popularity": 1.2369,
+          "profile_path": null,
+          "credit_id": "63eea3c27cffda0086d88e0a",
+          "department": "Visual Effects",
+          "job": "Color Designer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2034366,
+          "known_for_department": "Art",
+          "name": "勝井和子",
+          "original_name": "勝井和子",
+          "popularity": 0.4161,
+          "profile_path": null,
+          "credit_id": "63eea4057cffda008ec153ed",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 137703,
+          "known_for_department": "Directing",
+          "name": "淺香守生",
+          "original_name": "浅香守生",
+          "popularity": 1.2434,
+          "profile_path": "/rJ0bls6YNx4ZPW8MtX8gUtkiXUv.jpg",
+          "credit_id": "63eea2a61d314307a940a6dc",
+          "department": "Visual Effects",
+          "job": "Character Designer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 117616,
+          "known_for_department": "Writing",
+          "name": "金春智子",
+          "original_name": "金春智子",
+          "popularity": 1.3234,
+          "profile_path": null,
+          "credit_id": "63eea2587cffda0086d88d90",
+          "department": "Writing",
+          "job": "Series Composition"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1381251,
+          "known_for_department": "Sound",
+          "name": "藤山房伸",
+          "original_name": "藤山房伸",
+          "popularity": 1.5617,
+          "profile_path": null,
+          "credit_id": "63eea3a36aa8e00084804ffa",
+          "department": "Sound",
+          "job": "Sound Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1252772,
+          "known_for_department": "Directing",
+          "name": "增原光幸",
+          "original_name": "増原光幸",
+          "popularity": 0.6962,
+          "profile_path": "/oxvXahJeYBhrGEtwGrqxonebKmS.jpg",
+          "credit_id": "68d62de2aeb606ecbb095bba",
+          "department": "Directing",
+          "job": "Series Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1513235,
+          "known_for_department": "Camera",
+          "name": "石塚惠子",
+          "original_name": "石塚恵子",
+          "popularity": 0.4571,
+          "profile_path": null,
+          "credit_id": "68d62e7a1a1de4ff0090abd3",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1352117,
+          "known_for_department": "Editing",
+          "name": "木村佳史子",
+          "original_name": "木村佳史子",
+          "popularity": 0.9462,
+          "profile_path": null,
+          "credit_id": "68d62e9ee9171a933a69725f",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3924207,
+          "known_for_department": "Writing",
+          "name": "こなみかなた",
+          "original_name": "こなみかなた",
+          "popularity": 0.1031,
+          "profile_path": null,
+          "credit_id": "63eea1751d314307a940a68e",
+          "department": "Writing",
+          "job": "Comic Book"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1276525",
+      "freebase_mid": "/m/02z0p8h",
+      "freebase_id": "/en/chis_sweet_home",
+      "tvdb_id": 81844,
+      "tvrage_id": 19582,
+      "wikidata_id": "Q1075127",
+      "facebook_id": "chissweethomeofficial",
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "チーズスイートホーム",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Koneko no Chi: Ponponra Daibōken",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Chiizu",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Chīzu Suīto Hōmu",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "치즈 스위트홈",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Милый дом Чи",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "chīzu suīto hōmu",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Chi's Sweet Home",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Ngôi nhà ngọt ngào của Chi",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "L"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "G"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "Genel İzleyici"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "7"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "6"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  },
+  "fallback_query": "ChatHOME"
+}

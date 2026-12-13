@@ -1,0 +1,488 @@
+{
+  "canonical_series_id": 1045,
+  "title": "開腦儆探",
+  "english_title": "Paranormal Mind",
+  "normalized_key": "開腦儆探",
+  "md5": "f635ea2af00ffb8ca9b9ccf36df65a0d",
+  "matched": true,
+  "query": "開腦儆探",
+  "query_source": "title",
+  "tmdb_id": 107921,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u5lou8ktEvxnDRhkDXCSuusk84D.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 107921,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "開腦儆探",
+        "overview": "故事以主角辛紀元（黃日華飾）為主幹，原是重案組督察，在經歷兒子離奇猝死的打擊後，觸發了他能閲讀及捕捉他人意識的潛能，過程中他出現了雙重性格的徵象，妻子及旁人都以為他患了精神病，其實他深信兒子是在“意識空間”被人殺死！元從此著力鑽研“閲讀人意識”的潛能，以私家偵探身份協助警方調查超自然案件，希望有一日查出在意識空間殺死兒子的真兇……而劇中一班主角都有異於常人的能力，他們把別人眼中“不正常”的特質，轉化為不可思議的潛能，一起合作 屢破奇案。",
+        "popularity": 3.8364,
+        "poster_path": "/kOXbUoQNhgp2mXWpv4NlkFVKTcm.jpg",
+        "first_air_date": "2015-09-03",
+        "softcore": false,
+        "name": "開腦儆探",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/u5lou8ktEvxnDRhkDXCSuusk84D.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2015-09-03",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "",
+    "id": 107921,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-09-24",
+    "last_episode_to_air": {
+      "id": 2495307,
+      "name": "第 16 集",
+      "overview": "辛紀元，剛正不阿的偵探，高志摩的摯友，擁有潛能。高志摩，剛正不阿的警探，辛紀元的摯友，擁有潛能。當年的一個選擇，令警探淪為殺人犯，令偵探痛失愛兒，令兄弟今天以鎗口相對。第一次也是最後一次的潛能者之戰，展開。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-09-24",
+      "episode_number": 16,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 107921,
+      "still_path": null
+    },
+    "name": "開腦儆探",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "開腦儆探",
+    "overview": "故事以主角辛紀元（黃日華飾）為主幹，原是重案組督察，在經歷兒子離奇猝死的打擊後，觸發了他能閲讀及捕捉他人意識的潛能，過程中他出現了雙重性格的徵象，妻子及旁人都以為他患了精神病，其實他深信兒子是在“意識空間”被人殺死！元從此著力鑽研“閲讀人意識”的潛能，以私家偵探身份協助警方調查超自然案件，希望有一日查出在意識空間殺死兒子的真兇……而劇中一班主角都有異於常人的能力，他們把別人眼中“不正常”的特質，轉化為不可思議的潛能，一起合作 屢破奇案。",
+    "popularity": 3.8364,
+    "poster_path": "/kOXbUoQNhgp2mXWpv4NlkFVKTcm.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-09-03",
+        "episode_count": 16,
+        "id": 159925,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2rGOvhttiwvODMRQ0qxfqEtq4mb.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5fa41d786c1e04003ebc3b0f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74193,
+          "known_for_department": "Acting",
+          "name": "李燦森",
+          "original_name": "李燦森",
+          "popularity": 1.8904,
+          "profile_path": "/8bPqONKhCJkYKGPL0wKhdjR1Shv.jpg",
+          "character": "",
+          "credit_id": "5fa41d86323eba0041213a4f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "",
+          "credit_id": "5fa41d93e93e95003f34aa95",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "",
+          "credit_id": "6060222c53866e00282e0af6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 931264,
+          "known_for_department": "Acting",
+          "name": "黃芝琪",
+          "original_name": "Grace Huang",
+          "popularity": 0.6599,
+          "profile_path": "/6qDId3YY68TveyyiEDTz74wn71z.jpg",
+          "character": "",
+          "credit_id": "60602237b7b69d003dcdc7cf",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1360142,
+          "known_for_department": "Acting",
+          "name": "陳穎妍",
+          "original_name": "陳穎妍",
+          "popularity": 0.6486,
+          "profile_path": "/rvmD2D4jAHqiBOtT64rE3axHGpy.jpg",
+          "character": "赵明芳 (Maggie)",
+          "credit_id": "643aad49091e6204d35e2e35",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "character": "",
+          "credit_id": "643aad8242f19f04f11e8bea",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551132,
+          "known_for_department": "Acting",
+          "name": "林利",
+          "original_name": "林利",
+          "popularity": 0.9388,
+          "profile_path": "/yZ2w9ulwYRuXTsnb5IXpec0wasx.jpg",
+          "character": "",
+          "credit_id": "643aad8de8d0b41099cd9942",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1612518,
+          "known_for_department": "Acting",
+          "name": "高俊文",
+          "original_name": "高俊文",
+          "popularity": 0.4507,
+          "profile_path": "/poxQLAvB9K1voYz0P1G2KhvabDt.jpg",
+          "character": "",
+          "credit_id": "643aae17312345049ad858cc",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413746,
+          "known_for_department": "Acting",
+          "name": "麥子樂",
+          "original_name": "麥子樂",
+          "popularity": 0.6416,
+          "profile_path": "/lIzA1lZvUlUUJwh34GCUFXUzzaZ.jpg",
+          "character": "",
+          "credit_id": "643aae1e312345049ad858d3",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3957277,
+          "known_for_department": "Acting",
+          "name": "丁樂鍶",
+          "original_name": "Janice Ting",
+          "popularity": 0.3247,
+          "profile_path": "/tp2DGbx1NMP73Mniw575VGGrTln.jpg",
+          "character": "",
+          "credit_id": "643aae25e8d0b41075cd9e24",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1939302,
+          "known_for_department": "Acting",
+          "name": "鮑康兒",
+          "original_name": "鮑康兒",
+          "popularity": 0.3992,
+          "profile_path": "/c5N9oI0Suj0iJCTwdIFMo9fo9nE.jpg",
+          "character": "",
+          "credit_id": "643aae2d42f19f04f11e8c34",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4960200,
+          "known_for_department": "Acting",
+          "name": "盧希萊",
+          "original_name": "盧希萊",
+          "popularity": 0.4929,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643aae33091e62047b5e2f82",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "",
+          "credit_id": "643aae3ab6c264049639dca9",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1613666,
+          "known_for_department": "Acting",
+          "name": "李美慧",
+          "original_name": "Vivi Lee",
+          "popularity": 0.5367,
+          "profile_path": "/ybi01se54BzbJ4K5fzy2PozlkCm.jpg",
+          "character": "",
+          "credit_id": "643aae4542f19f054a1e8c9c",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2111260,
+          "known_for_department": "Acting",
+          "name": "傅楚惠",
+          "original_name": "傅楚惠",
+          "popularity": 0.4192,
+          "profile_path": "/dcbwvcu2ALXYIYgCSjMntHtkkqp.jpg",
+          "character": "",
+          "credit_id": "643aae54091e6204d35e2e8c",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "",
+          "credit_id": "643aae5a42f19f04f11e8c47",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1175760,
+          "known_for_department": "Acting",
+          "name": "張雪芹",
+          "original_name": "張雪芹",
+          "popularity": 0.5461,
+          "profile_path": "/cqc2O3uRhvrcatHTwIUm7tleyy.jpg",
+          "character": "",
+          "credit_id": "643aae72b6c264044239df9e",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "",
+          "credit_id": "643aae78e8d0b41099cd9991",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "643aae7e091e6204d35e2e9e",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1926681,
+          "known_for_department": "Acting",
+          "name": "陳佩思",
+          "original_name": "陳佩思",
+          "popularity": 0.7916,
+          "profile_path": "/szr7MEMHk8UqD0eFiMspQXkFf8S.jpg",
+          "character": "",
+          "credit_id": "643aae85312345049ad858fd",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643aae9042f19f054a1e8cb2",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "",
+          "credit_id": "643aaeaab6c264049639dccc",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1396933,
+          "known_for_department": "Acting",
+          "name": "古天祥",
+          "original_name": "古天祥",
+          "popularity": 0.5738,
+          "profile_path": "/gP7A0B3EO5JXK2H6f5ILr6fehJT.jpg",
+          "character": "",
+          "credit_id": "643aaeb8e329430552f9c821",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349374,
+          "known_for_department": "Acting",
+          "name": "林遠迎",
+          "original_name": "林遠迎",
+          "popularity": 0.2939,
+          "profile_path": "/9uwT5T9sE0jR5ktPde8eDmgP1GI.jpg",
+          "character": "",
+          "credit_id": "64424365e2bca804b543446a",
+          "order": 24
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt13864710",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Paranormal Mind",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

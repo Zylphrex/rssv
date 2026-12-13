@@ -1,0 +1,389 @@
+{
+  "canonical_series_id": 475,
+  "title": "過街英雄",
+  "english_title": "Ratman To The Rescue",
+  "normalized_key": "過街英雄",
+  "md5": "c87472a160a0f71a8e26d9bd8b5cf58d",
+  "matched": true,
+  "query": "過街英雄",
+  "query_source": "title",
+  "tmdb_id": 96607,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/suEjBoxPgqLRA2LeI8TGMOOGdM9.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 96607,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "過街英雄",
+        "overview": "八卦雜志記者唐亮星（森美飾）因交通意外痛失左耳，接受移植手術後獲得老鼠超能力。亮星為功利造假新聞，與滿腔正義的女警宋凱甄（黃翠如飾）發生衝突而雙雙失業。凱甄得舅父明君毅（張國強飾）鼓勵，轉當私家偵探。亮星用超能力偷窺女神明卓淇（譚凱琪飾），被凱甄抓住，被迫助她查案。拜金女唐美芬（江嘉敏飾）與富家子隋俊偉（周志康飾）結怨，慘被百般戲弄。俊偉落難，美芬不計前嫌施援手……亮星利用超能力破案，漸漸自大起來！此時凱甄驚悉君毅真實一面，亮星相助卻陷入超能力耗盡，變成老鼠的危機！",
+        "popularity": 4.7887,
+        "poster_path": "/1kpv4Acf4wQmDcxcCY5Z9ArGcCP.jpg",
+        "first_air_date": "2019-12-16",
+        "softcore": false,
+        "name": "過街英雄",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/suEjBoxPgqLRA2LeI8TGMOOGdM9.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2019-12-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/ratmantotherescue0001_128356/Ratman-To-The-Rescue/",
+    "id": 96607,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-01-10",
+    "last_episode_to_air": {
+      "id": 2030336,
+      "name": "亮星為救凱甄中槍墮海",
+      "overview": "(大結局) 偵探社眾人被困火海，亮星冒險使用超能力救大家脱險。麗藝得悉俊賢惡行，勸亮星不要與他相鬥，亮星堅決守護正義。偵探社使計混入慈善拍賣會對付俊賢，美芬隨俊偉出席卻發現亮星等人，只好偷偷擊暈俊偉，以免計劃敗露。亮星偷錄俊賢與華清密談惜事敗，凱甄持槍衝入，挾俊賢、定邦上車後從中離間，定邦中計。翠花從後追趕，將眾人逼向崖邊，亮星人急智生，再用能力解危。混亂間，亮星為救凱甄中槍墮海，生死未卜……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-01-10",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 96607,
+      "still_path": null
+    },
+    "name": "過街英雄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "過街英雄",
+    "overview": "八卦雜志記者唐亮星（森美飾）因交通意外痛失左耳，接受移植手術後獲得老鼠超能力。亮星為功利造假新聞，與滿腔正義的女警宋凱甄（黃翠如飾）發生衝突而雙雙失業。凱甄得舅父明君毅（張國強飾）鼓勵，轉當私家偵探。亮星用超能力偷窺女神明卓淇（譚凱琪飾），被凱甄抓住，被迫助她查案。拜金女唐美芬（江嘉敏飾）與富家子隋俊偉（周志康飾）結怨，慘被百般戲弄。俊偉落難，美芬不計前嫌施援手……亮星利用超能力破案，漸漸自大起來！此時凱甄驚悉君毅真實一面，亮星相助卻陷入超能力耗盡，變成老鼠的危機！",
+    "popularity": 4.7887,
+    "poster_path": "/1kpv4Acf4wQmDcxcCY5Z9ArGcCP.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-12-16",
+        "episode_count": 20,
+        "id": 138546,
+        "name": "第 1 季",
+        "overview": "八卦雜志記者唐亮星（森美飾）因交通意外痛失左耳，接受移植手術後獲得老鼠超能力。亮星為功利造假新聞，與滿腔正義的女警宋凱甄（黃翠如飾）發生衝突而雙雙失業。凱甄得舅父明君毅（張國強飾）鼓勵，轉當私家偵探。亮星用超能力偷窺女神明卓淇（譚凱琪飾），被凱甄抓住，被迫助她查案。拜金女唐美芬（江嘉敏飾）與富家子隋俊偉（周志康飾）結怨，慘被百般戲弄。俊偉落難，美芬不計前嫌施援手……亮星利用超能力破案，漸漸自大起來！此時凱甄驚悉君毅真實一面，亮星相助卻陷入超能力耗盡，變成老鼠的危機！",
+        "poster_path": "/1jd7q88HGQtTY580gHAPbbCqAQw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "",
+          "credit_id": "5f5ffb074c1d9a00387613f9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1022020,
+          "known_for_department": "Acting",
+          "name": "森美",
+          "original_name": "森美",
+          "popularity": 1.5636,
+          "profile_path": "/nNEMLu1IX04ytXkYGs2NTfP2Dfe.jpg",
+          "character": "",
+          "credit_id": "5f5ffae9069f0e00369cd9cc",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "",
+          "credit_id": "5f5ffa86d8cc4a0038eef346",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "642b91b98de0ae011350cf53",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "",
+          "credit_id": "643a5a9ee8d0b41018cd7869",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "643a5aa58d22fc04e4deb0d8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824850,
+          "known_for_department": "Acting",
+          "name": "周志康",
+          "original_name": "周志康",
+          "popularity": 0.9053,
+          "profile_path": "/vn2krqtTBqFPIWElJ4yfUD1wtVg.jpg",
+          "character": "",
+          "credit_id": "643a5aacb6c264049639b987",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "643a5ab642f19f051b1e67b8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "643a5abd8d22fc0466deae6f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "",
+          "credit_id": "643a5ac5e3294304c8f9a6d7",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "643a5acce329430580f9a568",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "",
+          "credit_id": "643a5ad58d22fc043cdeaf24",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "",
+          "credit_id": "643a5b1642f19f054a1e6884",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "",
+          "credit_id": "643a5b1ee3294302ebf9a595",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448352,
+          "known_for_department": "Acting",
+          "name": "吳嘉儀",
+          "original_name": "吳嘉儀",
+          "popularity": 0.5199,
+          "profile_path": "/EjAuMZrFO7xzAUXD0JKvYjOBJI.jpg",
+          "character": "",
+          "credit_id": "643a5b2a8d22fc02ebdeb1af",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "",
+          "credit_id": "643a5b3142f19f051b1e67f7",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1369272,
+          "known_for_department": "Acting",
+          "name": "曾航生",
+          "original_name": "曾航生",
+          "popularity": 0.8795,
+          "profile_path": "/kmhu8JIJ9FWY2C84ZkcjMxFZBb2.jpg",
+          "character": "",
+          "credit_id": "643a5b37b6c26404ea39bb64",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "过街英雄",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

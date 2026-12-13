@@ -1,0 +1,324 @@
+{
+  "canonical_series_id": 491,
+  "title": "獨孤皇后",
+  "english_title": "Queen Dugu",
+  "normalized_key": "獨孤皇后",
+  "md5": "e985820ce7563ffb66b35bca2af2203e",
+  "matched": true,
+  "query": "獨孤皇后",
+  "query_source": "title",
+  "tmdb_id": 86755,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3StYlEgW7KMf4Ti7ZRmzfP7JVCG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 86755,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "独孤皇后",
+        "overview": "本劇講述隋朝開國皇帝隋文帝之皇后獨孤伽羅的傳奇人生。當獨孤伽羅嫁入楊家時，沒有人意料到她居然會帶來一個全新的時代。她才情卓絕，勤儉樸實，賢德仁孝，輔佐夫君楊堅建功立業，一步步登上皇位，建立隋朝。其夫君楊堅文韜武略，擁有蓋世之才，開創大隋，致力發展文化經濟。國家實力空前強盛。獨孤伽羅盡心輔政，協助隋文帝成就「開皇之治」，宮中尊稱帝後二人為「二聖」。獨孤伽羅自小就心有百姓，胸懷天下。作為人妻，她為愛竭盡精力與思慮，助丈夫得天下。貴為皇后，她立下不世功勳，助皇帝守大業。隋文帝和皇后攜手走過近五十年的人生風雨，始終夫妻恩愛，伉儷情深。他們「誓無異生之子」，是封建歷史上少有的將「一夫一妻制」貫徹到底的帝王夫妻。",
+        "popularity": 5.1408,
+        "poster_path": "/4Em0HKn2U8G6Yt82MQHaQydoTVg.jpg",
+        "first_air_date": "2019-02-11",
+        "softcore": false,
+        "name": "獨孤皇后",
+        "vote_average": 7.0,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3StYlEgW7KMf4Ti7ZRmzfP7JVCG.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-02-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 86755,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2019-03-25",
+    "last_episode_to_air": {
+      "id": 1953743,
+      "name": "第 50 集",
+      "overview": "楊堅將楊勇貶為庶人，改立楊廣為太子。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-03-25",
+      "episode_number": 50,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 86755,
+      "still_path": null
+    },
+    "name": "獨孤皇后",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1330,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQiyi",
+        "origin_country": "CN"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 50,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "独孤皇后",
+    "overview": "本劇講述隋朝開國皇帝隋文帝之皇后獨孤伽羅的傳奇人生。當獨孤伽羅嫁入楊家時，沒有人意料到她居然會帶來一個全新的時代。她才情卓絕，勤儉樸實，賢德仁孝，輔佐夫君楊堅建功立業，一步步登上皇位，建立隋朝。其夫君楊堅文韜武略，擁有蓋世之才，開創大隋，致力發展文化經濟。國家實力空前強盛。獨孤伽羅盡心輔政，協助隋文帝成就「開皇之治」，宮中尊稱帝後二人為「二聖」。獨孤伽羅自小就心有百姓，胸懷天下。作為人妻，她為愛竭盡精力與思慮，助丈夫得天下。貴為皇后，她立下不世功勳，助皇帝守大業。隋文帝和皇后攜手走過近五十年的人生風雨，始終夫妻恩愛，伉儷情深。他們「誓無異生之子」，是封建歷史上少有的將「一夫一妻制」貫徹到底的帝王夫妻。",
+    "popularity": 5.1408,
+    "poster_path": "/4Em0HKn2U8G6Yt82MQHaQydoTVg.jpg",
+    "production_companies": [
+      {
+        "id": 85047,
+        "logo_path": null,
+        "name": "Huace Pictures",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-02-11",
+        "episode_count": 50,
+        "id": 118727,
+        "name": "第 1 季",
+        "overview": "本劇講述隋文帝之皇后獨孤伽羅的傳奇人生。",
+        "poster_path": "/4Em0HKn2U8G6Yt82MQHaQydoTVg.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1239952,
+          "known_for_department": "Acting",
+          "name": "陳喬恩",
+          "original_name": "陳喬恩",
+          "popularity": 1.7052,
+          "profile_path": "/jxHFNPThEpt7jqsAVV1n1RND9ic.jpg",
+          "character": "Dugu Jialuo, Empress Dugu",
+          "credit_id": "5c61e8dc0e0a267df496e91a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192909,
+          "known_for_department": "Acting",
+          "name": "陳曉",
+          "original_name": "陈晓",
+          "popularity": 2.0054,
+          "profile_path": "/6D4YFXfukHzD03IlHtUN67yTwHF.jpg",
+          "character": "Yang Jian, Emperor Wen",
+          "credit_id": "5c61e8d1c3a3684fa4d6efd8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545280,
+          "known_for_department": "Acting",
+          "name": "戚跡",
+          "original_name": "戚迹",
+          "popularity": 1.0904,
+          "profile_path": null,
+          "character": "Yuwen Yong",
+          "credit_id": "6948ce76c1eaf926bafb1454",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1260865,
+          "known_for_department": "Acting",
+          "name": "海陸",
+          "original_name": "海陆",
+          "popularity": 1.0629,
+          "profile_path": "/vpTJRDYxeb22vEcYaBCKIo0thom.jpg",
+          "character": "Empress Ashina",
+          "credit_id": "5c61e8a29251412fbcfb4974",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2240374,
+          "known_for_department": "Acting",
+          "name": "瑛子",
+          "original_name": "瑛子",
+          "popularity": 0.8528,
+          "profile_path": "/skmkGkThulejF8s8Le1gUTdaQhf.jpg",
+          "character": "Yuchi Rong",
+          "credit_id": "5c61e87d9251412fb8fb590a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2309098,
+          "known_for_department": "Acting",
+          "name": "蔣愷",
+          "original_name": "Jiang Kai",
+          "popularity": 1.3084,
+          "profile_path": "/2afhFUkvyhzH3rbpvPqLUHSTsKU.jpg",
+          "character": "Yuwen Hu",
+          "credit_id": "67e943dfaf752a3b24f6ecc5",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 932488,
+          "known_for_department": "Acting",
+          "name": "張陸",
+          "original_name": "张陆",
+          "popularity": 2.2913,
+          "profile_path": "/aFomPOSEfyVMRoDG98pTBMiSjm2.jpg",
+          "character": "Gao Jiong",
+          "credit_id": "6948cec986c6d003b67ac21e",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1926420,
+          "known_for_department": "Writing",
+          "name": "楊基",
+          "original_name": "楊基",
+          "popularity": 0.2372,
+          "profile_path": null,
+          "credit_id": "5c61e9390e0a2650ad969477",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3164797,
+          "known_for_department": "Directing",
+          "name": "張孝正",
+          "original_name": "张孝正",
+          "popularity": 0.3348,
+          "profile_path": "/aaAWY4vlPzLaRKuptrlHVKjnAuB.jpg",
+          "credit_id": "60f68af0af58cb00750265e4",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 359478,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "KR",
+          "title": "독고황후",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Empress Dugu",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Empress Du Gu",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Unique China Queen",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Dugu Huang Hou",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Queen Dugu",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

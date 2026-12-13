@@ -1,0 +1,217 @@
+{
+  "canonical_series_id": 1272,
+  "title": "攻你上大學",
+  "english_title": "Game of Scholars",
+  "normalized_key": "攻你上大學",
+  "md5": "36936a4d8c0d808dc93e873d59e0955a",
+  "matched": true,
+  "query": "攻你上大學",
+  "query_source": "title",
+  "tmdb_id": 315762,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ovfcXqcgeYrZS7k577D171CtuIw.jpg",
+        "genre_ids": [
+          10751,
+          10764
+        ],
+        "id": 315762,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "攻你上大學",
+        "overview": "台慶綜藝《攻你上大學》，由林盛斌率領2025年港姐亞軍施宇琪、季軍袁文靜主持。這是一個以校園為主題的知識問答節目，學術與娛樂性兼備，帶給觀眾新穎的觀賞體驗。問答題目涵蓋小學至大學程度，藝員們會穿上校服參與。眾星從小學問題開始作答，角逐升學席位；如能善用「讀書錦囊」，可望令升學更順利。過程緊張刺激，全面考驗藝員的知識水平與臨場反應。每輪勝出者除了袋走獎金外，並會晉身台慶夜的終極比拼，爭奪更豐厚大獎！",
+        "popularity": 1.1355,
+        "poster_path": "/4GcJdPLESYPGR5ztK1FXaB6ikkT.jpg",
+        "first_air_date": "2025-10-27",
+        "softcore": false,
+        "name": "攻你上大學",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ovfcXqcgeYrZS7k577D171CtuIw.jpg",
+    "created_by": [
+      {
+        "id": 1292117,
+        "credit_id": "69aa5f3defdfc7ed4277c5a1",
+        "name": "林盛斌",
+        "original_name": "林盛斌",
+        "gender": 2,
+        "profile_path": "/1WQkGJ2hAkMc9Cn2ztpAbMDZ5Mx.jpg"
+      },
+      {
+        "id": 6050714,
+        "credit_id": "69aa5f457dffc5e62fb449ca",
+        "name": "施宇琪",
+        "original_name": "施宇琪",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-10-27",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/gameofscholars_144600/%E6%94%BB%E4%BD%A0%E4%B8%8A%E5%A4%A7%E5%AD%B8",
+    "id": 315762,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-03-13",
+    "last_episode_to_air": {
+      "id": 7047814,
+      "name": "《中年好聲音》(下)",
+      "overview": "中三題開正「中音」眾人的「音樂專業」，周Sir豪言答錯即退出DJ界！「褶曲作用」地貌考起大家，文靜老師更畀山埃貼士？中五公民與社會發展題，添Sir趣談「軟硬理論」，令Bob教授都難以招架！\n\n大學領域難度升級，婉婉二話不說將滴定管題目送給對手。模仿有助解讀接吻魚行為？海兒、嚳儀以物理學「重力奇異點」知識對決，被「欽點」答題者卻分析得似層層，可望轉危為機。\n\n音樂巨作成贏「獎學金」關卡，哼得出都未必識答……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 315762,
+      "still_path": null
+    },
+    "name": "攻你上大學",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "攻你上大學",
+    "overview": "台慶綜藝《攻你上大學》，由林盛斌率領2025年港姐亞軍施宇琪、季軍袁文靜主持。這是一個以校園為主題的知識問答節目，學術與娛樂性兼備，帶給觀眾新穎的觀賞體驗。問答題目涵蓋小學至大學程度，藝員們會穿上校服參與。眾星從小學問題開始作答，角逐升學席位；如能善用「讀書錦囊」，可望令升學更順利。過程緊張刺激，全面考驗藝員的知識水平與臨場反應。每輪勝出者除了袋走獎金外，並會晉身台慶夜的終極比拼，爭奪更豐厚大獎！",
+    "popularity": 1.1355,
+    "poster_path": "/4GcJdPLESYPGR5ztK1FXaB6ikkT.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-10-27",
+        "episode_count": 20,
+        "id": 503712,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/4GcJdPLESYPGR5ztK1FXaB6ikkT.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1292117,
+          "known_for_department": "Acting",
+          "name": "林盛斌",
+          "original_name": "林盛斌",
+          "popularity": 1.5228,
+          "profile_path": "/1WQkGJ2hAkMc9Cn2ztpAbMDZ5Mx.jpg",
+          "character": "",
+          "credit_id": "69a920b287eb2ae024ec5f2c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6050714,
+          "known_for_department": "Acting",
+          "name": "施宇琪",
+          "original_name": "施宇琪",
+          "popularity": 0.229,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "69a920bbda1f7db005ec5f8d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6050715,
+          "known_for_department": "Acting",
+          "name": "袁文靜",
+          "original_name": "袁文靜",
+          "popularity": 0.0212,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "69a920c4c4080b08b76741d9",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Game of Scholars",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

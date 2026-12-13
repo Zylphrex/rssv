@@ -1,0 +1,183 @@
+{
+  "canonical_series_id": 1228,
+  "title": "我們的戲劇大師 鍾景輝",
+  "english_title": "Chung King Fai - All the World's a Stage",
+  "normalized_key": "我們的戲劇大師鍾景輝",
+  "md5": "2e0614cf566b8e44c0342bb3a93b27ab",
+  "matched": true,
+  "query": "我們的戲劇大師 鍾景輝",
+  "query_source": "title",
+  "tmdb_id": 327690,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5MMrIajyqS2EHBngIeoN62Gzgrr.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 327690,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我们的戏剧大师-钟景辉",
+        "overview": "",
+        "popularity": 0.6454,
+        "poster_path": "/nRLYQ12uXa1g357qYdnMbUZUai6.jpg",
+        "first_air_date": "2026-06-27",
+        "softcore": false,
+        "name": "我们的戏剧大师-钟景辉",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5MMrIajyqS2EHBngIeoN62Gzgrr.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2026-06-27",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "",
+    "id": 327690,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-27",
+    "last_episode_to_air": {
+      "id": 7477748,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-27",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 327690,
+      "still_path": "/niltCunkkWiynTgQRxtaXuA9AhQ.jpg"
+    },
+    "name": "我们的戏剧大师-钟景辉",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我们的戏剧大师-钟景辉",
+    "overview": "",
+    "popularity": 0.6454,
+    "poster_path": "/nRLYQ12uXa1g357qYdnMbUZUai6.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-06-27",
+        "episode_count": 1,
+        "id": 527653,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/nRLYQ12uXa1g357qYdnMbUZUai6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "",
+          "credit_id": "6a4cefb60fb931f714e74a70",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126807,
+          "known_for_department": "Acting",
+          "name": "王祖藍",
+          "original_name": "王祖藍",
+          "popularity": 2.335,
+          "profile_path": "/OtRzs4VUqcLlIJncm6SZ3UeI2d.jpg",
+          "character": "旁白",
+          "credit_id": "6a4cefc8684aa876ab131742",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

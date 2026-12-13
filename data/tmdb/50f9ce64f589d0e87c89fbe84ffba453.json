@@ -1,0 +1,288 @@
+{
+  "canonical_series_id": 821,
+  "title": "平安谷之詭谷傳說",
+  "english_title": "The Forgotten Valley",
+  "normalized_key": "平安谷之詭谷傳說",
+  "md5": "50f9ce64f589d0e87c89fbe84ffba453",
+  "matched": true,
+  "query": "平安谷之詭谷傳說",
+  "query_source": "title",
+  "tmdb_id": 76646,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6Xl4amDwssSjJGge53jsLHjJRo5.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 76646,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "平安谷之詭谷傳說",
+        "overview": "民國初年，地處一隅的平安谷仍由男權主導，女人地位卑微。村長陸金谷（劉江 飾）思想守舊，與海外歸來的兒子陸水豐（黃浩然 飾）及自小受西方教育的媳婦羅桂思（陳凱琳 飾）產生諸多矛盾。\n\n金谷有一妻三妾，二奶奶宋鳴鳳（蘇玉華 飾）、三奶奶顧曼儀（朱晨麗 飾）、四奶奶田初一（龔嘉欣 飾）背後各有辛酸遭遇。陸家表面風平浪靜，實則神秘事件接連發生。桂思對村中男女不平等感到失望，決要幫助受欺壓的婦女。此時，有一股勢力暗中策劃各項反男權行動，令村中的男女角力一發不可收拾。\n\n與此同時，水豐與桂思先後捲入神秘的幽靈新娘殺人事件、綁架及兇殺案中。一班被壓迫欺凌的女子暗中結盟，進行復仇行動。管家伍尚舜（阮兆祥 飾）等惡男為一己私利引入山賊，令女子聯盟身份暴露，更導致水豐和桂思感情大受考驗，一場強弱男女之爭愈演愈烈。",
+        "popularity": 4.8058,
+        "poster_path": "/dVYmLd6sRror7QPxw73m4Xv1VcA.jpg",
+        "first_air_date": "2018-01-15",
+        "softcore": false,
+        "name": "平安谷之詭谷傳説",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6Xl4amDwssSjJGge53jsLHjJRo5.jpg",
+    "created_by": [
+      {
+        "id": 2462519,
+        "credit_id": "5dd512f6b39e3500138e0ca7",
+        "name": "陳耀全",
+        "original_name": "Andy Yiu-Chuen Chan",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2018-01-15",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theforgottenvalley_114591/The-Forgotten-Valley/",
+    "id": 76646,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-02-09",
+    "last_episode_to_air": {
+      "id": 2881265,
+      "name": "水豐被水雄槍殺",
+      "overview": "（大結局）大虎盡情飲酒，桂思率領婦女跳舞，學文趁機帶淼淼乘滑翔機飛走。大虎槍傷水豐，天佑帶他找東陽治傷。曼儀告訴鳴鳳尚舜在廟裏等她，是報仇好時機。東陽替水豐拔出子彈，但懷疑水豐感染鼠疫。水雄代大虎槍殺水豐，並命人將屍首抬離平安谷火化。鳴鳳趁尚舜動彈不得時放下炸藥，尚舜捉著鳴鳳想同歸於盡。大虎命男村民換上山賊的衣服到村口作人肉盾牌；探子報告新政府軍將殺到，大虎查問曼儀私墊方向，曼儀推測大虎欲撤退……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-02-09",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 76646,
+      "still_path": null
+    },
+    "name": "平安谷之詭谷傳説",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "平安谷之詭谷傳說",
+    "overview": "民國初年，地處一隅的平安谷仍由男權主導，女人地位卑微。村長陸金谷（劉江 飾）思想守舊，與海外歸來的兒子陸水豐（黃浩然 飾）及自小受西方教育的媳婦羅桂思（陳凱琳 飾）產生諸多矛盾。\n\n金谷有一妻三妾，二奶奶宋鳴鳳（蘇玉華 飾）、三奶奶顧曼儀（朱晨麗 飾）、四奶奶田初一（龔嘉欣 飾）背後各有辛酸遭遇。陸家表面風平浪靜，實則神秘事件接連發生。桂思對村中男女不平等感到失望，決要幫助受欺壓的婦女。此時，有一股勢力暗中策劃各項反男權行動，令村中的男女角力一發不可收拾。\n\n與此同時，水豐與桂思先後捲入神秘的幽靈新娘殺人事件、綁架及兇殺案中。一班被壓迫欺凌的女子暗中結盟，進行復仇行動。管家伍尚舜（阮兆祥 飾）等惡男為一己私利引入山賊，令女子聯盟身份暴露，更導致水豐和桂思感情大受考驗，一場強弱男女之爭愈演愈烈。",
+    "popularity": 4.8058,
+    "poster_path": "/dVYmLd6sRror7QPxw73m4Xv1VcA.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-01-15",
+        "episode_count": 20,
+        "id": 98438,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8VNKUcMe2c6PAyDyXfyMpWcUrPV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "Luk Shui Fung",
+          "credit_id": "5dd50d2c2634620016b739c0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2167972,
+          "known_for_department": "Acting",
+          "name": "陳凱琳",
+          "original_name": "陳凱琳",
+          "popularity": 0.9511,
+          "profile_path": "/tahksYydlyLQGPUDYzcQ9M6wAdv.jpg",
+          "character": "Law Gwai Sze",
+          "credit_id": "5dd50f953faba00013f4640b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222763,
+          "known_for_department": "Acting",
+          "name": "蘇玉華",
+          "original_name": "蘇玉華",
+          "popularity": 1.4575,
+          "profile_path": "/AvNFl6AxHBSnKZ5zJnxn2P5AU4b.jpg",
+          "character": "Sung Ming Fung",
+          "credit_id": "5dd50d602634620012b72cc7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Luk Kam Kuk",
+          "credit_id": "5dd50fc5b39e3574dd8c4143",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "Ng Sin Tze",
+          "credit_id": "5dd50fce3faba00013f46451",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "Koo Man Yee",
+          "credit_id": "5dd50fda2634620012b730ef",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Tin Chor Yat",
+          "credit_id": "5dd50fe53faba00013f46465",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462519,
+          "known_for_department": "Creator",
+          "name": "陳耀全",
+          "original_name": "Andy Yiu-Chuen Chan",
+          "popularity": 0.339,
+          "profile_path": null,
+          "credit_id": "5dd85fa4ef8b3200128c06aa",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 342185,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "平安谷之诡谷传说",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

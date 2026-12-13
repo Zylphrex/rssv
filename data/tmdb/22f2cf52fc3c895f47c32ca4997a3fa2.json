@@ -1,0 +1,363 @@
+{
+  "canonical_series_id": 332,
+  "title": "法與情",
+  "english_title": "Legal Affair",
+  "normalized_key": "法與情",
+  "md5": "22f2cf52fc3c895f47c32ca4997a3fa2",
+  "matched": true,
+  "query": "法與情",
+  "query_source": "title",
+  "tmdb_id": 241387,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/PpIN2tRphDqP5pbyv3fyTi33d4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 241387,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "法與情",
+        "overview": "專替富商打官司的 ANGEL，為爭奪兒子的撫養權，決定要接一宗法律援助案來提高自己的品德聲望，沒想到最後她接到的竟是一宗誤殺案：單親媽媽 LISA 在商場跟一名男子爭執時，男子被意外跌倒死亡。但更令她感到頭痛的是，這次的撿控官竟是她的師傅石大狀。其實 6 年前的 ANGEL 是一位熱血律師，曾獨自指控某大藥廠的抗腦退化藥有問題，可惜她最後失敗了，大受打擊的她，性格也自此變得冷漠無情。幸好經過與 LISA 一家人的相處才讓她重拾初心，最後更找到關鍵證據成功幫 LISA 洗脱罪名。接著她決定重新調查當年藥廠一案，但期間又遇上了一宗桃色詐騙案：公屋富婆 DORA 邀她替投資導師男友 HUGO 辯護。本不願接理此案的 ANGEL，卻意外發現兩位當事人竟與藥廠案有關！於是 ANGEL 決定調查到底，但她萬萬沒料到石琪竟會再次從中作梗⋯⋯",
+        "popularity": 4.3225,
+        "poster_path": "/2buMtLKzBhWda1csbp0UoBLWLYv.jpg",
+        "first_air_date": "2023-12-18",
+        "softcore": false,
+        "name": "法與情",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/PpIN2tRphDqP5pbyv3fyTi33d4.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-12-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/legal-affair",
+    "id": 241387,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-01-13",
+    "last_episode_to_air": {
+      "id": 5067471,
+      "name": "最好的結局",
+      "overview": "燕姐被 ANGEL 打動，同意上庭作供，讓集體訴訟得以成立。\n\nANGEL 也把底牌逐張打出，逼得 ROGER 不得不承認 LILIAN 是他的情婦 ，可他仍矢口否認他倆之間有不法勾當。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-01-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 241387,
+      "still_path": "/c8eppVmJLhZFH1kD2jrT5Gr9NMq.jpg"
+    },
+    "name": "法與情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "法與情",
+    "overview": "專替富商打官司的 ANGEL，為爭奪兒子的撫養權，決定要接一宗法律援助案來提高自己的品德聲望，沒想到最後她接到的竟是一宗誤殺案：單親媽媽 LISA 在商場跟一名男子爭執時，男子被意外跌倒死亡。但更令她感到頭痛的是，這次的撿控官竟是她的師傅石大狀。其實 6 年前的 ANGEL 是一位熱血律師，曾獨自指控某大藥廠的抗腦退化藥有問題，可惜她最後失敗了，大受打擊的她，性格也自此變得冷漠無情。幸好經過與 LISA 一家人的相處才讓她重拾初心，最後更找到關鍵證據成功幫 LISA 洗脱罪名。接著她決定重新調查當年藥廠一案，但期間又遇上了一宗桃色詐騙案：公屋富婆 DORA 邀她替投資導師男友 HUGO 辯護。本不願接理此案的 ANGEL，卻意外發現兩位當事人竟與藥廠案有關！於是 ANGEL 決定調查到底，但她萬萬沒料到石琪竟會再次從中作梗⋯⋯",
+    "popularity": 4.3225,
+    "poster_path": "/2buMtLKzBhWda1csbp0UoBLWLYv.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      },
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      },
+      {
+        "id": 7689,
+        "logo_path": null,
+        "name": "Local Production",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-12-18",
+        "episode_count": 20,
+        "id": 369490,
+        "name": "第 1 季",
+        "overview": "專替富商打官司的 ANGEL，為爭奪兒子的撫養權，決定要接一宗法律援助案來提高自己的品德聲望，沒想到最後她接到的竟是一宗誤殺案：單親媽媽 LISA 在商場跟一名男子爭執時，男子被意外跌倒死亡。但更令她感到頭痛的是，這次的撿控官竟是她的師傅石大狀。其實 6 年前的 ANGEL 是一位熱血律師，曾獨自指控某大藥廠的抗腦退化藥有問題，可惜她最後失敗了，大受打擊的她，性格也自此變得冷漠無情。幸好經過與 LISA 一家人的相處才讓她重拾初心，最後更找到關鍵證據成功幫 LISA 洗脱罪名。接著她決定重新調查當年藥廠一案，但期間又遇上了一宗桃色詐騙案：公屋富婆 DORA 邀她替投資導師男友 HUGO 辯護。本不願接理此案的 ANGEL，卻意外發現兩位當事人竟與藥廠案有關！於是 ANGEL 決定調查到底，但她萬萬沒料到石琪竟會再次從中作梗⋯⋯",
+        "poster_path": "/i8vCyY13V07tG4IYcDyvZip59lw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 231723,
+          "known_for_department": "Acting",
+          "name": "謝安琪",
+          "original_name": "謝安琪",
+          "popularity": 1.3847,
+          "profile_path": "/2uCVFCgpe4lwv8KRgTyZkvdUn6I.jpg",
+          "character": "Guo En Qi / \"Angel\"",
+          "credit_id": "6577f61baf58cb0141fef063",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127410,
+          "known_for_department": "Acting",
+          "name": "余安安",
+          "original_name": "余安安",
+          "popularity": 1.659,
+          "profile_path": "/3k3q31QUY7uvvY28end5Pl1jBF5.jpg",
+          "character": "Shi Qi",
+          "credit_id": "6577f6299451e70ff39a54b0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3834503,
+          "known_for_department": "Acting",
+          "name": "李芯駖",
+          "original_name": "李芯駖",
+          "popularity": 0.7633,
+          "profile_path": "/tbmyX4mphVfCliqyGKSOn9AwuR8.jpg",
+          "character": "Xu Shu Qiao / \"Suki\"",
+          "credit_id": "670a1a2737d86d520bb055aa",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1098628,
+          "known_for_department": "Acting",
+          "name": "陳靜",
+          "original_name": "陳靜",
+          "popularity": 1.9312,
+          "profile_path": "/tLEkaSwU1ymBimiOy6mf0MjSGro.jpg",
+          "character": "Yan Li Shan / \"Lisa\"",
+          "credit_id": "6577f635af58cb0141fef06c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 93990,
+          "known_for_department": "Acting",
+          "name": "葉璇",
+          "original_name": "叶璇",
+          "popularity": 1.8642,
+          "profile_path": "/9mUtU7rYbYYEBytDv98tXHTGVrN.jpg",
+          "character": "Fan Xue Na / \"Dora\"",
+          "credit_id": "6577f640bbe1dd00e15ed316",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78254,
+          "known_for_department": "Acting",
+          "name": "賈曉晨",
+          "original_name": "賈曉晨",
+          "popularity": 1.1578,
+          "profile_path": "/dBN4UMzMubRZjqQ78efKwtdMrVr.jpg",
+          "character": "Qian Li Li / \"Lilian\"",
+          "credit_id": "6577f6487a3c52012d00eb2d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130606,
+          "known_for_department": "Acting",
+          "name": "關智斌",
+          "original_name": "關智斌",
+          "popularity": 1.4065,
+          "profile_path": "/pKTpNYdL37MBwESmvAnVrHjBMc6.jpg",
+          "character": "Chen Zhi Gao / \"Hugo\"",
+          "credit_id": "6577f64f35a61e00ad877a63",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "Gao Wen Zhuo / \"Manson\"",
+          "credit_id": "6577f656e93e952192cc843c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "6577f65daf58cb00e926560c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "6577f66a35a61e00c63477b9",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "",
+          "credit_id": "657a76e6a1d33200c4c8b5f9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395293,
+          "known_for_department": "Acting",
+          "name": "劉美娟",
+          "original_name": "Eugina Lau Mei-Guen",
+          "popularity": 0.8578,
+          "profile_path": "/2aUqB9pJp7jQZDlnSXG1cR4Yikp.jpg",
+          "character": "",
+          "credit_id": "657a76fbec8a4300fd7ef94a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65197,
+          "known_for_department": "Acting",
+          "name": "鄭浩南",
+          "original_name": "鄭浩南",
+          "popularity": 2.2524,
+          "profile_path": "/bBL0SIcLDoytkoLCoMAUH2aBEf.jpg",
+          "character": "",
+          "credit_id": "657a77054d23dd00ad5e4d02",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3447341,
+          "known_for_department": "Directing",
+          "name": "吳家偉",
+          "original_name": "吳家偉",
+          "popularity": 1.0648,
+          "profile_path": "/xK8IClvfv5dpCC7jWuCQqlFIfK5.jpg",
+          "credit_id": "657a764e564ec700acd5e8ec",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118739,
+          "known_for_department": "Production",
+          "name": "伍健雄",
+          "original_name": "Ng Kin-Hung",
+          "popularity": 0.2105,
+          "profile_path": null,
+          "credit_id": "657a77d5a1d3320138ebfc54",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt35508203",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 444379,
+      "tvrage_id": null,
+      "wikidata_id": "Q118464747",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

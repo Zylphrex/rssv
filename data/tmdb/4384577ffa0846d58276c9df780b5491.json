@@ -1,0 +1,570 @@
+{
+  "canonical_series_id": 19,
+  "title": "大帥哥",
+  "english_title": "The Learning Curve of a Warlord",
+  "normalized_key": "大帥哥",
+  "md5": "4384577ffa0846d58276c9df780b5491",
+  "matched": true,
+  "query": "大帥哥",
+  "query_source": "title",
+  "tmdb_id": 85737,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lpEeeRWZeOcDpa1Iv6CDQM06vQV.jpg",
+        "genre_ids": [
+          35,
+          10768,
+          18
+        ],
+        "id": 85737,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大帥哥",
+        "overview": "故事發生在二十世紀初滿清滅亡後軍閥割據的動蕩時局下，小小伍長狄奇因一次拯救大元帥蒙大同，被聯升七級成為旅長，從此負責管理升威鎮。其他三位盤踞升威鎮外圍的軍閥，氣得眼裏噴火，出盡暗招對付他，狄奇幸得三位出生入死的軍隊隊員馬炭、羅義、冬來兄弟同心抗敵，還威迫利誘敵對的武器專才顧落蘆加盟，五人於升威鎮才能站穩陣腳。可是，狄奇三位太太葉天嬌、艾妞及章沅婉在家中爭寵，沅婉更是革命黨員，狄奇明知其身份仍把她留在身邊，再加上軍營中有人野心勃勃，使升威鎮危機四伏……",
+        "popularity": 5.4493,
+        "poster_path": "/2aeJwvnVDF0p4GCQE3y5aZGJ3ZW.jpg",
+        "first_air_date": "2018-12-03",
+        "softcore": false,
+        "name": "大帥哥",
+        "vote_average": 6.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lpEeeRWZeOcDpa1Iv6CDQM06vQV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2018-12-03",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thelearningcurveofawarlord_119269/The-Learning-Curve-Of-A-Warlord/",
+    "id": 85737,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-01-11",
+    "last_episode_to_air": {
+      "id": 1666589,
+      "name": "狄奇高調回歸公審馬炭",
+      "overview": "(大結局) 狄奇揚言只要做一日大元帥，就是要公開審訊，調查清楚昇威鎮為何會搞得亂七八糟，但沒人夠膽發言，艾妞願意成為第一申訴人，控訴馬炭槍殺羅義。狄奇卻轉移話題，審訊政清殺大同一事，質疑被囚的政清為何有槍，繼而公審馬炭，並拿出有力證據。\n\n公審會後，馬炭願意接受任何懲罰，卻仍然怨恨狄奇一直隱瞞事實而令他做錯，狄奇拿出手槍，再次以俄羅斯輪盤方式判決二人生死，並由沅婉發問……\n\n大同思前想後，懷疑狄奇的可信性，認定他與馬炭及革命黨是同一夥，於是帶兵到昇威鎮大肆捉拿革命黨羽，鎮民驚惶失措，全鎮陷入混亂。狄奇無可奈何地狙擊大同，保護鎮民，最終……\n\n一切歸於平靜，狄奇再次成為昇威鎮的大帥，沅婉表示馬炭所缺她的已全部償還，對未來路向心有所決定……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-01-11",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 85737,
+      "still_path": null
+    },
+    "name": "大帥哥",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大帥哥",
+    "overview": "故事發生在二十世紀初滿清滅亡後軍閥割據的動蕩時局下，小小伍長狄奇因一次拯救大元帥蒙大同，被聯升七級成為旅長，從此負責管理升威鎮。其他三位盤踞升威鎮外圍的軍閥，氣得眼裏噴火，出盡暗招對付他，狄奇幸得三位出生入死的軍隊隊員馬炭、羅義、冬來兄弟同心抗敵，還威迫利誘敵對的武器專才顧落蘆加盟，五人於升威鎮才能站穩陣腳。可是，狄奇三位太太葉天嬌、艾妞及章沅婉在家中爭寵，沅婉更是革命黨員，狄奇明知其身份仍把她留在身邊，再加上軍營中有人野心勃勃，使升威鎮危機四伏……",
+    "popularity": 5.4493,
+    "poster_path": "/2aeJwvnVDF0p4GCQE3y5aZGJ3ZW.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-12-03",
+        "episode_count": 30,
+        "id": 116049,
+        "name": "大帥哥",
+        "overview": "",
+        "poster_path": "/vZf56S4g378q7BBmvkyUGhYOu1R.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "Dik Kei",
+          "credit_id": "5c38d4120e0a26443dffc57e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Cheung Yuen-Yuen",
+          "credit_id": "5c38d441c3a3680858453092",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Ma Taan",
+          "credit_id": "5c38d48d0e0a264434ffc6e7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "Yip Tin-Giu",
+          "credit_id": "5c38d4e09251414dce72759f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240093,
+          "known_for_department": "Acting",
+          "name": "楊秀惠",
+          "original_name": "楊秀惠",
+          "popularity": 1.0035,
+          "profile_path": "/qLhex12qwHLJK1Fd0XVSrJP6Fne.jpg",
+          "character": "Nga Nau",
+          "credit_id": "5ddb5295a80673001410a00d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Law Yee",
+          "credit_id": "5c38d4c5c3a3680853452f42",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1888226,
+          "known_for_department": "Acting",
+          "name": "李嘉",
+          "original_name": "Oscar Ka Li",
+          "popularity": 0.3463,
+          "profile_path": "/oxeMzpds4h0rS58kAmxQ5FtqNiw.jpg",
+          "character": "Tung Loi",
+          "credit_id": "679a5c0c0400ec6f45c0eaaf",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Koo Lok-Lo",
+          "credit_id": "5c38d4a79251414dd07272ba",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2165679,
+          "known_for_department": "Acting",
+          "name": "簡淑兒",
+          "original_name": "簡淑兒",
+          "popularity": 0.6572,
+          "profile_path": "/hhpFepjAl8YDSojSZbOuCiOh0c1.jpg",
+          "character": "Kau Kei Kei",
+          "credit_id": "677eb073601acfe7bd4e7081",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853519,
+          "known_for_department": "Production",
+          "name": "李綺雯",
+          "original_name": "李綺雯",
+          "popularity": 0.4053,
+          "profile_path": "/5R3ve8C07JDSZ8LqtPq27qMLJ1e.jpg",
+          "character": "Ah Tsan",
+          "credit_id": "64385a8987f3f20112006bbb",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "Lee Sai Kwai",
+          "credit_id": "643859a737b3a900949d7e4b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "Sieh Nam",
+          "credit_id": "643859af87f3f200960844bd",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "643859b61d538600d567a3c3",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "",
+          "credit_id": "64385a611d538600d567a41c",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3842976,
+          "known_for_department": "Acting",
+          "name": "楊瑞麟",
+          "original_name": "楊瑞麟",
+          "popularity": 0.7786,
+          "profile_path": "/5wPNL0IzgB7UROWEp76tYMbsn8E.jpg",
+          "character": "",
+          "credit_id": "64385a8087f3f2009608453e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "",
+          "credit_id": "64385a7987f3f2007649b7ee",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "64385a5b87f3f2009608452f",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "64385a6c87f3f2007649b7df",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64385a971d53860077a472a2",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "64385a9e81a7fc0104e7c826",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "",
+          "credit_id": "64385aa6ab6849012619b72a",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1836712,
+          "known_for_department": "Acting",
+          "name": "杜大偉",
+          "original_name": "杜大偉",
+          "popularity": 0.4553,
+          "profile_path": "/fIe7uoYBRRNwVDWqOy4repkYpUQ.jpg",
+          "character": "",
+          "credit_id": "64385aad1d53860077a472b4",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2434769,
+          "known_for_department": "Acting",
+          "name": "易智遠",
+          "original_name": "易智遠",
+          "popularity": 0.2988,
+          "profile_path": "/rDm0NmS5nc6pIFxSD0Vv2CoY5mr.jpg",
+          "character": "",
+          "credit_id": "64385ab4ab684900bd00ef19",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "64385ac14a52f801138ca186",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "64385acd81a7fc00e1fdd7fe",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1748411,
+          "known_for_department": "Acting",
+          "name": "Lau Choi Wan",
+          "original_name": "Lau Choi Wan",
+          "popularity": 0.1407,
+          "profile_path": null,
+          "credit_id": "5c38d32a9251414dd7727126",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2214352,
+          "known_for_department": "Directing",
+          "name": "Cheng-kang Tse",
+          "original_name": "Cheng-kang Tse",
+          "popularity": 0.0455,
+          "profile_path": null,
+          "credit_id": "5c38d2ff0e0a264434ffc54a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2214353,
+          "known_for_department": "Writing",
+          "name": "Kei Chan",
+          "original_name": "Kei Chan",
+          "popularity": 0.0929,
+          "profile_path": null,
+          "credit_id": "5c38d3490e0a264442ffc477",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2214354,
+          "known_for_department": "Writing",
+          "name": "Ruby Law",
+          "original_name": "Ruby Law",
+          "popularity": 0.0319,
+          "profile_path": null,
+          "credit_id": "5c38d35d0e0a264427ffc5f2",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6597550,
+          "known_for_department": "Art",
+          "name": "張濟仁",
+          "original_name": "張濟仁",
+          "popularity": 0.1185,
+          "profile_path": "/4inSeCmpklecfKqHCj7r40HdvDe.jpg",
+          "credit_id": "6b04948be75ce8e3339913fd",
+          "department": "Art",
+          "job": "Title Designer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10570132",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 356330,
+      "tvrage_id": null,
+      "wikidata_id": "Q30945716",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "The Learning Curve of A Warlord",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

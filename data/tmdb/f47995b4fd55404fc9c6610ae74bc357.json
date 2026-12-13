@@ -1,0 +1,167 @@
+{
+  "canonical_series_id": 245,
+  "title": "郭Sir!學警A班到齊!",
+  "english_title": "Kwok Sir! Squad A Reporting for Duty!",
+  "normalized_key": "郭sir學警a班到齊",
+  "md5": "f47995b4fd55404fc9c6610ae74bc357",
+  "matched": true,
+  "query": "郭Sir!學警A班到齊!",
+  "query_source": "title",
+  "tmdb_id": 299558,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 299558,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "郭Sir！學警A班到齊！",
+        "overview": "",
+        "popularity": 2.3265,
+        "poster_path": "/wicTWhXV4r81HieKA91lHTGTFQd.jpg",
+        "first_air_date": "2025-08-29",
+        "softcore": false,
+        "name": "郭Sir！學警A班到齊！",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-08-29",
+    "genres": [],
+    "homepage": "https://www.police.gov.hk/ppp_tc/03_police_message/mini-series.html",
+    "id": 299558,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-12",
+    "last_episode_to_air": {
+      "id": 6491848,
+      "name": "第 25 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-12",
+      "episode_number": 25,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 3,
+      "season_number": 1,
+      "show_id": 299558,
+      "still_path": null
+    },
+    "name": "郭Sir！學警A班到齊！",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 5189,
+        "logo_path": "/r5vd7eKV5IgzZs5pnjHzclqiEoN.png",
+        "name": "Douyin",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "郭Sir！學警A班到齊！",
+    "overview": "",
+    "popularity": 2.3265,
+    "poster_path": "/wicTWhXV4r81HieKA91lHTGTFQd.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-08-29",
+        "episode_count": 25,
+        "id": 472686,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/sYVbT0xN81oRR1g4ZmZaac4SskC.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Kwok Ho",
+          "credit_id": "68b3051f28f491ab513ef721",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "Shek Wai-hung",
+          "credit_id": "68b3053d140789fd593cc9f4",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

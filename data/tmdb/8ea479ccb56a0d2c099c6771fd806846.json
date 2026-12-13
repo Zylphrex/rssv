@@ -1,0 +1,368 @@
+{
+  "canonical_series_id": 329,
+  "title": "狀王之王",
+  "english_title": "Justice Sung Begins (2024)",
+  "normalized_key": "狀王之王",
+  "md5": "8ea479ccb56a0d2c099c6771fd806846",
+  "matched": true,
+  "query": "狀王之王",
+  "query_source": "title",
+  "tmdb_id": 244474,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p8XlJe4lw48Ci5ZhqGfsFNUaJF1.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 244474,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "狀王之王",
+        "overview": "滿清年間，聰敏機靈的宋世傑因父親宋安是名獄吏，從小就遊走於牢房內，見盡世間不平之事，令他不相信法律有公義。世傑長大後亦不願進官場，縱有真才實學，也只暗中相助同試考生何守信中舉，他則偕兄弟宋阿九浪遊天下。世傑及後卻被捲進「蜘蛛精殺人案」中，他為尋真兇展示狀師才華，期間更結識了武功高強的青樓護衞玲瓏……案件了結，世傑和玲瓏結為夫妻，他亦正式踏上狀師之路，還接聯遇到一宗宗錯綜複雜的大案……",
+        "popularity": 3.8642,
+        "poster_path": "/8gFE6N2g42rINvnKaAKDjH6rTiW.jpg",
+        "first_air_date": "2024-01-29",
+        "softcore": false,
+        "name": "狀王之王",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/p8XlJe4lw48Ci5ZhqGfsFNUaJF1.jpg",
+    "created_by": [
+      {
+        "id": 545277,
+        "credit_id": "65b20a402866fa0162e38448",
+        "name": "林子聰",
+        "original_name": "林子聰",
+        "gender": 2,
+        "profile_path": "/4lA8TnRYSZBysNvZLMdNe1UoIK9.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-01-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/justicesungbegins_140304",
+    "id": 244474,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-02-22",
+    "last_episode_to_air": {
+      "id": 5099193,
+      "name": "世傑與陳夢吉打對台",
+      "overview": "(大結局) 夢吉出任使節的訟師，世傑則代表青青等受害者一方。當日被世傑強詞奪理説成是非禮珊珊之人，竟是此案主審！公堂上，夢吉使計令世傑的證人供詞變得不可信，夢吉反指控世傑性侵，世傑頓成被告。世傑請來珊珊擔任專家證人檢驗使節，揭出重大發現……世傑再指控使節與談觀勾結販賣鴉片，怎料世傑反被控誣告朝廷命官……案件告一段落，世傑和玲瓏深情一吻。世傑跟玲瓏再次成親，宋安現身恭賀，他更有一個秘密要告訴世傑……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-02-22",
+      "episode_number": 18,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 244474,
+      "still_path": "/ot81IpADjtscAii5gxwgEv9MXhg.jpg"
+    },
+    "name": "狀王之王",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "狀王之王",
+    "overview": "滿清年間，聰敏機靈的宋世傑因父親宋安是名獄吏，從小就遊走於牢房內，見盡世間不平之事，令他不相信法律有公義。世傑長大後亦不願進官場，縱有真才實學，也只暗中相助同試考生何守信中舉，他則偕兄弟宋阿九浪遊天下。世傑及後卻被捲進「蜘蛛精殺人案」中，他為尋真兇展示狀師才華，期間更結識了武功高強的青樓護衞玲瓏……案件了結，世傑和玲瓏結為夫妻，他亦正式踏上狀師之路，還接聯遇到一宗宗錯綜複雜的大案……",
+    "popularity": 3.8642,
+    "poster_path": "/8gFE6N2g42rINvnKaAKDjH6rTiW.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-01-29",
+        "episode_count": 18,
+        "id": 375756,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wFvO8kSsVNkyQhyUrioGgDBngVK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Sung Sai-kit",
+          "credit_id": "65b20a73e267de01630816bb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Ling Lung",
+          "credit_id": "65b20a7b6eecee017b347d9d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615350,
+          "known_for_department": "Acting",
+          "name": "金剛",
+          "original_name": "金剛",
+          "popularity": 1.2774,
+          "profile_path": "/ztkxQLf7dc6yaGjoQT3hCIZW47C.jpg",
+          "character": "Sung Ah-kau",
+          "credit_id": "65b20a872866fa0148e34a65",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1639531,
+          "known_for_department": "Acting",
+          "name": "王海楱",
+          "original_name": "王海楱",
+          "popularity": 0.6307,
+          "profile_path": "/zaakRVAd5MCEpT6FzRAQ7LEhwJC.jpg",
+          "character": "Siu Fung",
+          "credit_id": "65b20a9b6eecee0162344a84",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3999927,
+          "known_for_department": "Acting",
+          "name": "陳楨怡",
+          "original_name": "陳楨怡",
+          "popularity": 1.3146,
+          "profile_path": "/grFxwxeSuIsiOSsjbVodwiP8zQQ.jpg",
+          "character": "",
+          "credit_id": "65b20aeeab1bc70164a8904a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545277,
+          "known_for_department": "Acting",
+          "name": "林子聰",
+          "original_name": "林子聰",
+          "popularity": 1.7354,
+          "profile_path": "/4lA8TnRYSZBysNvZLMdNe1UoIK9.jpg",
+          "character": "Ho Sau-shun",
+          "credit_id": "65b20af6a802360186aeb857",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118350,
+          "known_for_department": "Acting",
+          "name": "張達明",
+          "original_name": "張達明",
+          "popularity": 1.5322,
+          "profile_path": "/mL2pnPlGiXmL2taknHcszkXi85C.jpg",
+          "character": "Sung On",
+          "credit_id": "65b20b01ab1bc70164a8905f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1314817,
+          "known_for_department": "Acting",
+          "name": "陳浩民",
+          "original_name": "陳浩民",
+          "popularity": 1.8959,
+          "profile_path": "/cGNOprzxJntHcg6db0HZOdyCZX8.jpg",
+          "character": "",
+          "credit_id": "65b20b7ffd140b0185a0d276",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 108831,
+          "known_for_department": "Acting",
+          "name": "海俊傑",
+          "original_name": "海俊傑",
+          "popularity": 1.075,
+          "profile_path": "/tdmYExDYvgtSnHVChV6NXYqmEwQ.jpg",
+          "character": "",
+          "credit_id": "65b20fe0a802360186aebd2f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3853527,
+          "known_for_department": "Acting",
+          "name": "莫家淦",
+          "original_name": "莫家淦",
+          "popularity": 0.4751,
+          "profile_path": "/i2Ie6DNQ1aK5cTWFAhxfh0DYPTM.jpg",
+          "character": "",
+          "credit_id": "65b20fecb1f68d0163d4f7b1",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "",
+          "credit_id": "65b21007fd140b0185a0d745",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "",
+          "credit_id": "65b2101578570e016367c60b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "65b2101ba802360186aebd73",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556835,
+          "known_for_department": "Acting",
+          "name": "莊鍶敏",
+          "original_name": "莊鍶敏",
+          "popularity": 1.2859,
+          "profile_path": "/6t2DvN0IqdXwhG6d1iV5KZyzi1N.jpg",
+          "character": "",
+          "credit_id": "65b2102a78570e016367c62e",
+          "order": 13
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 445421,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Justice Sung Begins",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "狀王之王",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

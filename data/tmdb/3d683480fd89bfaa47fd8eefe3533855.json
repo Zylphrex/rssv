@@ -1,0 +1,241 @@
+{
+  "canonical_series_id": 987,
+  "title": "飛星尋龍",
+  "english_title": "The Predicton's Game",
+  "normalized_key": "飛星尋龍",
+  "md5": "3d683480fd89bfaa47fd8eefe3533855",
+  "matched": true,
+  "query": "飛星尋龍",
+  "query_source": "title",
+  "tmdb_id": 109754,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wRzKguk108jzIKm7zzX4gc0NjGO.jpg",
+        "genre_ids": [],
+        "id": 109754,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "飛星尋龍",
+        "overview": "著名名相風水大師遊天定在港發展如意，自從其師兄遊天鑑自美來港，遵從其師遺願要揭賴布衣在港種下之地杉秘密，二人處處頂撞，形同水火。天鑑獨女夢生算出姻緣將至，巧遇天定養子冬至，認定為終生之人，主動接近，終成愛侶。冬至發現與鉅富熊柄焱為失散多年的親兄弟，從此相認。柄焱發覺遇上冬至後生意一落千丈，後遵從江湖術士金大師之説，佈下陰謀，以圖東山再起，此舉改變了冬至的一生。",
+        "popularity": 3.4164,
+        "poster_path": "/9lXzCnkg7kle3sA5M1w61lj8F6I.jpg",
+        "first_air_date": "1993-02-01",
+        "softcore": false,
+        "name": "飛星尋龍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wRzKguk108jzIKm7zzX4gc0NjGO.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "1993-02-01",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thepredictonsgame_103318/The-Predicton%26apos%3Bs-Game/",
+    "id": 109754,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-02-26",
+    "last_episode_to_air": {
+      "id": 3074964,
+      "name": "天定、天鑑爭奪奇穴",
+      "overview": "炳焱發現易穀子立心不良，以其父之骨灰威脅，迫他找出真穴，為他消災解難，易穀子無奈就範。\n\n熊震受夢生所託，醫治冬至，發覺他患上稀有之疾，只有外國一種特效藥才可醫治，而康復率只得六成，但只有嘗試。\n\n定、鑑終放下彼此成見，共拒外敵，但未能悟得天機，後輾轉聽到賴聰的歌謠，悟得原委，原來龍穴所在地在新機場內，二人慾捷足先登爭奪奇穴。\n\n易穀子本已知悉地杉原文，與定、鑑展開一場關乎香港命脈之風水，究竟誰勝誰負？冬至能否康復？其兄弟情如何了結？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-02-26",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 109754,
+      "still_path": null
+    },
+    "name": "飛星尋龍",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "飛星尋龍",
+    "overview": "著名名相風水大師遊天定在港發展如意，自從其師兄遊天鑑自美來港，遵從其師遺願要揭賴布衣在港種下之地杉秘密，二人處處頂撞，形同水火。天鑑獨女夢生算出姻緣將至，巧遇天定養子冬至，認定為終生之人，主動接近，終成愛侶。冬至發現與鉅富熊柄焱為失散多年的親兄弟，從此相認。柄焱發覺遇上冬至後生意一落千丈，後遵從江湖術士金大師之説，佈下陰謀，以圖東山再起，此舉改變了冬至的一生。",
+    "popularity": 3.4164,
+    "poster_path": "/9lXzCnkg7kle3sA5M1w61lj8F6I.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-02-01",
+        "episode_count": 20,
+        "id": 162629,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/n8SveiWPWOuh4EyUgBNafmDEPGV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "",
+          "credit_id": "642a8deb8de0ae00d5f40042",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 998678,
+          "known_for_department": "Acting",
+          "name": "廖偉雄",
+          "original_name": "廖偉雄",
+          "popularity": 1.7992,
+          "profile_path": "/ardsrPTdd2qQsm0tW5WqEDu0hNl.jpg",
+          "character": "",
+          "credit_id": "642a8df6ac8e6b00d32b05af",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "642a8e00b39e3500f25dcb4c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "",
+          "credit_id": "642a8e2fa3e4ba3d3e12c1c2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "",
+          "credit_id": "642a8e619cc67b05e20210f8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "女歌手",
+          "credit_id": "621b0429308131004235d5ce",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "",
+          "credit_id": "642a8e90a3e4ba2bb04f5afc",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

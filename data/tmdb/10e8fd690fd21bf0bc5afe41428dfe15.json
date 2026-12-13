@@ -1,0 +1,334 @@
+{
+  "canonical_series_id": 657,
+  "title": "西遊記2 (1998)",
+  "english_title": "Journey To The West 2",
+  "normalized_key": "西遊記21998",
+  "md5": "10e8fd690fd21bf0bc5afe41428dfe15",
+  "matched": true,
+  "query": "Journey To The West 2",
+  "query_source": "english_title",
+  "tmdb_id": 13923,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wrjHvure9UtVFwkDuIlq0ZkP6tY.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 13923,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "西游记",
+        "overview": "東勝神州的傲來國花果山的一塊巨石孕育出了一隻明靈石猴（六小齡童飾），石猴後來拜須菩提為師後習得了七十二變，具有了通天本領，於是佔山為王，自稱齊天大聖。玉帝派太上老君下凡招安大聖上了天庭，後來大聖因為嫌玉帝賜封的官職太低，大鬧天宮，被太白金星困於煉丹爐內四十九天後，大聖踢翻煉丹爐，煉成了金睛火眼。如來佛祖見局勢不可收拾，於是將大聖鎮壓於五指山下。一晃眼五百年過去了，唐僧被觀世音菩薩選為西去取經普渡眾生的人，大聖受觀音指引，拜唐僧為師，師徒二人踏上了取經的路途。",
+        "popularity": 16.2057,
+        "poster_path": "/bAl4rX85qVbGeVslvQqFRDHsQ6X.jpg",
+        "first_air_date": "1986-02-09",
+        "softcore": false,
+        "name": "西遊記",
+        "vote_average": 8.5,
+        "vote_count": 72
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wrjHvure9UtVFwkDuIlq0ZkP6tY.jpg",
+    "created_by": [
+      {
+        "id": 1244740,
+        "credit_id": "644915a76a222702fcd17662",
+        "name": "楊潔",
+        "original_name": "Jie Yang",
+        "gender": 1,
+        "profile_path": "/hMR2QbOpZgbAPgVwo5ZLYVNsd0m.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1986-02-09",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://tv.cctv.com/2012/12/03/VIDA1354534828865268.shtml",
+    "id": 13923,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2000-02-23",
+    "last_episode_to_air": {
+      "id": 1301865,
+      "name": "觀燈金平府",
+      "overview": "一陣黑風中，妖怪攝走了唐僧。悟空尋師至山中，得功曹報信，知唐僧困陷青龍山玄英洞。洞中三個犀牛怪，喜得唐僧，正待享用之際，悟空找上門來。打鬥幾番，悟空寡不敵眾。於是隱身潛入洞中，正要救出唐僧，不想被妖怪發覺，悟空只身逃出。悟空為救師父，與妖怪鬥法，不敵妖怪，反被妖怪將八戒、沙僧捉去。悟空無奈，上天請來四木星君下界，降了妖怪。妖怪負傷逃到西海，得公主保護，但又對公主起了歹心。正好悟空殺回，妖怪欲逃不及，被四木星君帶迴天庭。\n\n唐王聽完唐僧等的敘述，不勝讚嘆。次日，唐僧於雁塔寺講經。唐僧四人手捧幾卷經書登上講台，方慾念誦，半空中有觀音顯身呼喚，唐僧和悟空等平地飛升，騰空而去。唐王等望空拜送。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2000-02-23",
+      "episode_number": 16,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": 45,
+      "season_number": 2,
+      "show_id": 13923,
+      "still_path": "/eBHClogu5csxPf9iPeVuXew6dXj.jpg"
+    },
+    "name": "西遊記",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1363,
+        "logo_path": "/x0f4gH2NOQpE77XF4E8IrrwfoKU.png",
+        "name": "CCTV-1",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 41,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "西游记",
+    "overview": "東勝神州的傲來國花果山的一塊巨石孕育出了一隻明靈石猴（六小齡童飾），石猴後來拜須菩提為師後習得了七十二變，具有了通天本領，於是佔山為王，自稱齊天大聖。玉帝派太上老君下凡招安大聖上了天庭，後來大聖因為嫌玉帝賜封的官職太低，大鬧天宮，被太白金星困於煉丹爐內四十九天後，大聖踢翻煉丹爐，煉成了金睛火眼。如來佛祖見局勢不可收拾，於是將大聖鎮壓於五指山下。一晃眼五百年過去了，唐僧被觀世音菩薩選為西去取經普渡眾生的人，大聖受觀音指引，拜唐僧為師，師徒二人踏上了取經的路途。",
+    "popularity": 16.2057,
+    "poster_path": "/bAl4rX85qVbGeVslvQqFRDHsQ6X.jpg",
+    "production_companies": [
+      {
+        "id": 91974,
+        "logo_path": "/paJ1JqfQ9S7xWX2KwWpm8eh6yX6.png",
+        "name": "China Television Production Center 中国电视剧制作中心 (CTPC)",
+        "origin_country": "CN"
+      },
+      {
+        "id": 83696,
+        "logo_path": "/yzM5qWpO6dtcfGlPceGTPORFPoe.png",
+        "name": "CCTV",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1986-02-09",
+        "episode_count": 25,
+        "id": 86986,
+        "name": "西遊記",
+        "overview": "東勝神州的傲來國花果山的一塊巨石孕育出了一只明靈石猴，石猴後來拜須菩提為師後習得了七十二變，具有了通天本領，於是佔山為王，自稱齊天大聖。玉帝派太白金星下凡招安大聖上了天庭，後來大聖因為嫌玉帝賜封的官職太低，大鬧天宮，被太上老君困於煉丹爐內四十九天後，大聖踢翻煉丹爐，煉成了金睛火眼。如來佛祖見局勢不可收拾，於是將大聖鎮壓於五指山下。一晃眼五百年過去了，唐僧被觀世音菩薩選為西去取經普渡眾生的人，大聖受觀音指引，拜唐僧為師，師徒踏上了取經的路途。",
+        "poster_path": "/bAl4rX85qVbGeVslvQqFRDHsQ6X.jpg",
+        "season_number": 1,
+        "vote_average": 9.7
+      },
+      {
+        "air_date": "2000-02-08",
+        "episode_count": 16,
+        "id": 87245,
+        "name": "西遊記續集",
+        "overview": "經過九九八十一難，唐僧師徒四人終於到達靈山，求取真經。修得正果，師徒一行駕雲回到都城長安，見到唐王李世民，並向其講述了取經的經過。話説這一路真可謂艱難險阻，困難重重。通天河有靈感大王阻斷行程，傷害性命；獅駝嶺又有來自靈山的三神獸為妖作怪；期間 更有師徒心生嫌隙，導致六耳獼猴趁虛而入，上演真假美猴王的好戲；更有金平府犀牛怪假冒佛祖，欺世盜名，引來天兵天將除妖。這萬里艱辛，一言難盡……",
+        "poster_path": "/xxtAW4E6kxDPAVfwAHZSYVH4iCz.jpg",
+        "season_number": 2,
+        "vote_average": 9.5
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 72,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1244732,
+          "known_for_department": "Acting",
+          "name": "六小齡童",
+          "original_name": "Zhang Jinlai",
+          "popularity": 0.6993,
+          "profile_path": "/wMDc3Z3IkCiZunfdTfFUAsUjuKB.jpg",
+          "character": "孙悟空",
+          "credit_id": "599edcaec3a36859b7012cdb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2291089,
+          "known_for_department": "Acting",
+          "name": "崔景富",
+          "original_name": "Cui Jingfu",
+          "popularity": 0.2758,
+          "profile_path": "/iVxr0QSmaFKMINWhA4laYZu0DZI.jpg",
+          "character": "猪八戒",
+          "credit_id": "5f604d2e8b959e0032b1c294",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1244739,
+          "known_for_department": "Acting",
+          "name": "劉大剛",
+          "original_name": "Liu Dagang",
+          "popularity": 0.4542,
+          "profile_path": "/y4GTA4rMTPHxiE8wAlEXZ11pGsf.jpg",
+          "character": "沙僧",
+          "credit_id": "5f604d413123450037681430",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1244734,
+          "known_for_department": "Acting",
+          "name": "遲重瑞",
+          "original_name": "迟重瑞",
+          "popularity": 0.8384,
+          "profile_path": "/i4wvTJ7kIMEiRR7ZP5nCFGAoOvf.jpg",
+          "character": "唐僧/井龙王",
+          "credit_id": "69b64786b7450a1fb601f5a7",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 563604,
+          "known_for_department": "Writing",
+          "name": "吳承恩",
+          "original_name": "吳承恩",
+          "popularity": 1.3343,
+          "profile_path": "/mB2oqH38bLS1eR4zYQQ4QuCdJtF.jpg",
+          "credit_id": "62a344967f6c8d146c5121a7",
+          "department": "Writing",
+          "job": "Original Story"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1244740,
+          "known_for_department": "Creator",
+          "name": "楊潔",
+          "original_name": "Jie Yang",
+          "popularity": 0.1996,
+          "profile_path": "/hMR2QbOpZgbAPgVwo5ZLYVNsd0m.jpg",
+          "credit_id": "62c0516c22e4800fa5c233da",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3872402,
+          "known_for_department": "Camera",
+          "name": "王崇秋",
+          "original_name": "Wang ChongQiu",
+          "popularity": 0.0872,
+          "profile_path": "/vXAAZIrYU7uPugifZWhJ4yKgiVs.jpg",
+          "credit_id": "63c26fd9df857c008928091d",
+          "department": "Camera",
+          "job": "Camera Supervisor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1163129",
+      "freebase_mid": "/m/05p_m8",
+      "freebase_id": null,
+      "tvdb_id": 85086,
+      "tvrage_id": null,
+      "wikidata_id": "Q2353327",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记续集",
+          "type": "season 2 title"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Xi you ji",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Journey to the West :  Season 2",
+          "type": "season 2 title"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Xi you ji xuji",
+          "type": "season 2 title"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Journey to the West",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Journey.to.the.West",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "TW",
+          "rating": "6+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "7"
+        },
+        {
+          "descriptors": [
+            "D"
+          ],
+          "iso_3166_1": "US",
+          "rating": "TV-Y"
+        }
+      ]
+    }
+  },
+  "fallback_query": "Journey To The West 2"
+}

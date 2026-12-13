@@ -1,0 +1,196 @@
+{
+  "canonical_series_id": 409,
+  "title": "百萬同居計劃",
+  "english_title": "Million Dollar Family",
+  "normalized_key": "百萬同居計劃",
+  "md5": "10a18bffa72c7a412bd9f2abd4210520",
+  "matched": true,
+  "query": "百萬同居計劃",
+  "query_source": "title",
+  "tmdb_id": 216036,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p26RiJxiGqIbrQvgdbZcqUZ0Q6e.jpg",
+        "genre_ids": [],
+        "id": 216036,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "百萬同居計劃",
+        "overview": "香港人辛苦，全世界都知，甚至有時一個人兩份工，為的就是一個「家」！無父無母的燈仔並無遠大的目標，他只想及時行樂，慢活而隨性，因而做了一個斜槓族，外賣仔、跟車送貨乜都做。可是，他率性而為的慢活性格，令他惹上不少麻煩。一次，他遇上了城中知名女強人「黑寡婦」霍姐，被霍姐邀請加入一個名為「百萬同居」的計劃，與另外幾名由霍姐挑選的參加者一同搬進她的豪宅，展開同居生活半年。同居期間，必需遵從霍姐訂下的所有規則，例如每日準時回家晚飯、分享環節等等。而相應的回報就是，只要安全度過同居半年期限，就可以人人獲取一百萬獎金！",
+        "popularity": 2.5193,
+        "poster_path": "/apZjt2My0UwIoPtr3GoDEElBcq3.jpg",
+        "first_air_date": "2022-12-05",
+        "softcore": false,
+        "name": "百萬同居計劃",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/p26RiJxiGqIbrQvgdbZcqUZ0Q6e.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-12-05",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/million-dollar-family",
+    "id": 216036,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-12-24",
+    "last_episode_to_air": {
+      "id": 4106725,
+      "name": "齊人開飯",
+      "overview": "雖然失去了大宅，但大家還是到霍姐現在暫住的單位，做回在大宅時的家庭活動，感歎半年未過已得到甚多，飛機亦終得知當日的救命恩人是誰。霍姐返公司辭職，原來她打算旅居一段時間。當霍姐收拾好行李時，蘇老爺忽然出現。眾人趕往醫院，發現霍姐又再暈倒，蘇 B 直斥蘇老爺，但蘇老爺卻説出另一個真相。眾人回到大宅，在扭蛋機中扭出了一些不可能的任務，但燈仔堅持要用自己的方法完成奇跡。一年之後，眾人過著不一樣的生活，但他們都一一趕著回去大宅，要 8 點正齊人開飯。（大結局）",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-12-24",
+      "episode_number": 15,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 216036,
+      "still_path": null
+    },
+    "name": "百萬同居計劃",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "百萬同居計劃",
+    "overview": "香港人辛苦，全世界都知，甚至有時一個人兩份工，為的就是一個「家」！無父無母的燈仔並無遠大的目標，他只想及時行樂，慢活而隨性，因而做了一個斜槓族，外賣仔、跟車送貨乜都做。可是，他率性而為的慢活性格，令他惹上不少麻煩。一次，他遇上了城中知名女強人「黑寡婦」霍姐，被霍姐邀請加入一個名為「百萬同居」的計劃，與另外幾名由霍姐挑選的參加者一同搬進她的豪宅，展開同居生活半年。同居期間，必需遵從霍姐訂下的所有規則，例如每日準時回家晚飯、分享環節等等。而相應的回報就是，只要安全度過同居半年期限，就可以人人獲取一百萬獎金！",
+    "popularity": 2.5193,
+    "poster_path": "/apZjt2My0UwIoPtr3GoDEElBcq3.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2022-12-05",
+        "episode_count": 15,
+        "id": 319459,
+        "name": "第 1 季",
+        "overview": "香港人辛苦，全世界都知，甚至有時一個人兩份工，為的就是一個「家」！無父無母的燈仔 (盧瀚霆 飾) 並無遠大的目標，他只想及時行樂，慢活而隨性，因而做了一個斜槓族，外賣仔、跟車送貨乜都做。可是，他率性而為的慢活性格，令他惹上不少麻煩。一次，他遇上了城中知名女強人「黑寡婦」霍姐 (簡慕華 飾)，被霍姐邀請加入一個名為「百萬同居」的計劃，與另外幾名由霍姐挑選的參加者一同搬進她的豪宅，展開同居生活半年。同居期間，必需遵從霍姐訂下的所有規則，例如每日準時回家晚飯、分享環節等等。而相應的回報就是，只要安全度過同居半年期限，就可以人人獲取一百萬獎金！",
+        "poster_path": "/apZjt2My0UwIoPtr3GoDEElBcq3.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "6392b552f04d01008430cab6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2062684,
+          "known_for_department": "Acting",
+          "name": "簡慕華",
+          "original_name": "簡慕華",
+          "popularity": 1.0218,
+          "profile_path": "/wIGOeKIKHl4OWEWsngzKO4Uwl3a.jpg",
+          "character": "",
+          "credit_id": "6392b5666e0d72007f7f582f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3438780,
+          "known_for_department": "Acting",
+          "name": "柳應廷",
+          "original_name": "柳應廷",
+          "popularity": 0.7019,
+          "profile_path": "/wTF1J6boXkmLerjdmp5T3DrGKuU.jpg",
+          "character": "",
+          "credit_id": "6392b5749e458600ce4640e0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3630519,
+          "known_for_department": "Acting",
+          "name": "魏浚笙",
+          "original_name": "魏浚笙",
+          "popularity": 0.7208,
+          "profile_path": "/grk6LRFpGoQ4pO6psukuuKdjgWB.jpg",
+          "character": "",
+          "credit_id": "6392b60b9e4586007d681fee",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3140190,
+          "known_for_department": "Acting",
+          "name": "盧瀚霆",
+          "original_name": "Anson Lo",
+          "popularity": 0.5028,
+          "profile_path": "/1NetWmlGN10kyflZnAn1uonfKQF.jpg",
+          "character": "",
+          "credit_id": "63aba78c699fb700a0caaa7b",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

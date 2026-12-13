@@ -1,0 +1,413 @@
+{
+  "canonical_series_id": 542,
+  "title": "導火新聞線",
+  "english_title": "The Menu",
+  "normalized_key": "導火新聞線",
+  "md5": "afcbb35126024b4ec10e544ddbcfccc1",
+  "matched": true,
+  "query": "導火新聞線",
+  "query_source": "title",
+  "tmdb_id": 107919,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lAX7jKFXf2iKyr9DnarcTa9wREs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107919,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "導火新聞線",
+        "overview": "監察社會一直是傳媒應有的責任，但暴力、色情、血腥卻是現今傳媒的代名詞。故事講述三位理念不同的女主角在一份免費報紙《囧報》內，每天為 了新聞而起衝突。總編輯利字當頭，不惜作出嘩眾取寵的報導，背棄道德責任。採訪主任和記者滿懷熱血，誓要為弱勢發聲，揭發社會的不公！面對商 業社會的現實，記者究竟如何彰顯公義，以一枝筆守護理想？",
+        "popularity": 4.2563,
+        "poster_path": "/e4NTuU4fLepUNRemgRRaDdWDgWH.jpg",
+        "first_air_date": "2015-03-10",
+        "softcore": false,
+        "name": "導火新聞線",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lAX7jKFXf2iKyr9DnarcTa9wREs.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      69
+    ],
+    "first_air_date": "2015-03-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 107919,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-04-10",
+    "last_episode_to_air": {
+      "id": 2498554,
+      "name": "第 24 集",
+      "overview": "浴血過、失去過、痛哭過，然而身為百萬人眼睛的責任卻不曾忘過。她們不是軍人，卻每天戰鬥；害怕死亡，卻置生死於度外，求的，只是一個真相。今天，她們如常的帶著紙筆和照相機，走向巨大石牆，發起絕望卻壯烈的最後一戰。",
+      "vote_average": 8.0,
+      "vote_count": 1,
+      "air_date": "2015-04-10",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 107919,
+      "still_path": null
+    },
+    "name": "導火新聞線",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "導火新聞線",
+    "overview": "監察社會一直是傳媒應有的責任，但暴力、色情、血腥卻是現今傳媒的代名詞。故事講述三位理念不同的女主角在一份免費報紙《囧報》內，每天為 了新聞而起衝突。總編輯利字當頭，不惜作出嘩眾取寵的報導，背棄道德責任。採訪主任和記者滿懷熱血，誓要為弱勢發聲，揭發社會的不公！面對商 業社會的現實，記者究竟如何彰顯公義，以一枝筆守護理想？",
+    "popularity": 4.2563,
+    "poster_path": "/e4NTuU4fLepUNRemgRRaDdWDgWH.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 243781,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2015-03-10",
+        "episode_count": 24,
+        "id": 159923,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/eOHV5TVOtb9iBOKl26KdvAg4qV3.jpg",
+        "season_number": 1,
+        "vote_average": 7.1
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "汪海蓝 Alma Wong",
+          "credit_id": "60601650b7b69d0028c47a3b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "方凝 Fong Ying",
+          "credit_id": "6060165ab7b69d003dcdb5c6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 115495,
+          "known_for_department": "Acting",
+          "name": "楊淇",
+          "original_name": "楊淇",
+          "popularity": 1.3451,
+          "profile_path": "/dFhENeLfmDd3dmAnQmBe5t3lQFo.jpg",
+          "character": "麦晓欣 Mallory Mak",
+          "credit_id": "6060166523be4600539bf35e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132644,
+          "known_for_department": "Acting",
+          "name": "王宗堯",
+          "original_name": "王宗堯",
+          "popularity": 1.0645,
+          "profile_path": "/n4XDAqFOwdpQcOcIv0ZwkHzQcV8.jpg",
+          "character": "乐嘉辉 Lok Ka-fai",
+          "credit_id": "6060166e1b7c59005400f365",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "张一鸣 Eric Cheung",
+          "credit_id": "627fa65fcee481009e8bd315",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824853,
+          "known_for_department": "Acting",
+          "name": "姜文傑",
+          "original_name": "Chiang Man Kit",
+          "popularity": 0.284,
+          "profile_path": "/y4KHh7nhWDa4XY3P5Tga7gFMvwV.jpg",
+          "character": "王子健 Kenny Wong",
+          "credit_id": "627fa6b4873f000050f81688",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "关志伟 Kwan Chi-wai",
+          "credit_id": "627fa7e720e6a555ad6605e9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "丁骏生 Simon Ting",
+          "credit_id": "627fa7ffc92c5d009d40c456",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1360142,
+          "known_for_department": "Acting",
+          "name": "陳穎妍",
+          "original_name": "陳穎妍",
+          "popularity": 0.6486,
+          "profile_path": "/rvmD2D4jAHqiBOtT64rE3axHGpy.jpg",
+          "character": "袁美仪 (Emily)",
+          "credit_id": "627fa8446d000c0051a4f23b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400132,
+          "known_for_department": "Acting",
+          "name": "楊天經",
+          "original_name": "楊天經",
+          "popularity": 0.4186,
+          "profile_path": "/xlvHzNuSE93xDwYoOURBEcGE2dW.jpg",
+          "character": "莫允财 Mok Wun-choi",
+          "credit_id": "627fa8d720e6a555ac445ed2",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "何丽云 Ho Lai-wan",
+          "credit_id": "627fa9da20e6a555ad660e0c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "苏文康 Sou Man-hong",
+          "credit_id": "627fab27dcf875334dc64427",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1939302,
+          "known_for_department": "Acting",
+          "name": "鮑康兒",
+          "original_name": "鮑康兒",
+          "popularity": 0.3992,
+          "profile_path": "/c5N9oI0Suj0iJCTwdIFMo9fo9nE.jpg",
+          "character": "周咏薇 Winnie Chow",
+          "credit_id": "627fab70cee481009e8be4a6",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631334,
+          "known_for_department": "Acting",
+          "name": "林熹瞳",
+          "original_name": "林熹瞳",
+          "popularity": 0.771,
+          "profile_path": "/qbX4MhP9Wb6AMEtqtolBMxx0BqP.jpg",
+          "character": "李璐 Noel Lee",
+          "credit_id": "627fab9e6d1bb25925f1c3e5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "曹国英 KY",
+          "credit_id": "627fac20caa50813ce8b2b8d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1624725,
+          "known_for_department": "Acting",
+          "name": "黃美棋",
+          "original_name": "黃美棋",
+          "popularity": 1.0688,
+          "profile_path": "/cncfhkAjX49VLwAdSrWXZjF8RYR.jpg",
+          "character": "张燊蕊 Venus Cheung",
+          "credit_id": "627fad1c6d000c0067ed9cd5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "傅永恒 Fu Wing-hang",
+          "credit_id": "627fad95caa50813cfaa0bd3",
+          "order": 16
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6107517,
+          "known_for_department": "Writing",
+          "name": "黃安培",
+          "original_name": "Anson Wong On-Pui",
+          "popularity": 0.1318,
+          "profile_path": null,
+          "credit_id": "69cb60b2f4cdeed5fcca3c6c",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Menu Hit Rate",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Menu",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

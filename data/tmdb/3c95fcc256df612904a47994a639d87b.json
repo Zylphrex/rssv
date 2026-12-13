@@ -1,0 +1,328 @@
+{
+  "canonical_series_id": 824,
+  "title": "我的如意狼君",
+  "english_title": "Bottled Passion",
+  "normalized_key": "我的如意狼君",
+  "md5": "3c95fcc256df612904a47994a639d87b",
+  "matched": true,
+  "query": "我的如意狼君",
+  "query_source": "title",
+  "tmdb_id": 42271,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e6WqwDRvH2r2VVJAbUx6c5N1ay7.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 42271,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我的如意狼君",
+        "overview": "民國初年，豉油老字號“家福醬園”的次女徐芯（周麗淇飾）把醬油廠的生意搭理得井井有條，然而好景不長，一次豉油意外事故讓醬油廠深陷困境。正當徐芯束手無策時，邂逅青年才俊佟本善（黃浩然飾）。本善的入股令醬油廠的錢債危機得以解除，加上本善的深情，都深深吸引著單純善良的徐芯，可她卻怎知本善另有目的。當年本善被高夫人董幗馨（陳秀珠飾）收養，並捏造他就是高兆堂（郭峯飾）尋找多年的私生子。然而當他即將作為繼承人時，卻被高夫人設計逐出家門。為報高家此仇，本善展開了一場機關算盡的愛情騙局。\n\n香港電視廣播有限公司制作的 21 集民初電視劇《我的如意狼君》，由香港無線金牌監制李添勝執導，黃浩然、周麗淇領銜主演，為觀眾傾情奉上一齣周旋在良心道德與親情愛情間的年度壓軸大戲。",
+        "popularity": 5.5516,
+        "poster_path": "/45RHxMioiZcA0oovkzCFRkRUjZ3.jpg",
+        "first_air_date": "2011-12-06",
+        "softcore": false,
+        "name": "我的如意狼君",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/e6WqwDRvH2r2VVJAbUx6c5N1ay7.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "5dec76bedaf57c0013eb3629",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2011-12-06",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bottledpassion0001_115538/Bottled-Passion/",
+    "id": 42271,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2012-01-03",
+    "last_episode_to_air": {
+      "id": 879153,
+      "name": "爾喬自殺 本善失蹤",
+      "overview": "(大結局) 徐平答應本善的提親，本善於徐家吃過晚飯後載徐芯外出；本善為徐芯尋找結婚戒指時，遇上為二人準備結婚禮物的佑軒。徐芯於醬園為本善炮製招牌大餐，本善則返回辦公室取奇跡戒指，這時爾喬竟突然到訪。徐芯等候多時未見本善的蹤影，羅一齣現指本善失蹤；爾雅於上海的報章看到爾喬服藥後殺人，以及本善重傷失蹤的新聞後，憶起與他之間的回憶。六年後，徐芯手術成功於南京佟家與羅一的龍鳳胎耍樂，羅一提醒徐芯應該回家探望家人。徐芯與佑軒帶徐歡到孤兒院教小朋友唱歌時，驚悉佑軒曾與本善見面……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2012-01-03",
+      "episode_number": 21,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 42271,
+      "still_path": null
+    },
+    "name": "我的如意狼君",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 21,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我的如意狼君",
+    "overview": "民國初年，豉油老字號“家福醬園”的次女徐芯（周麗淇飾）把醬油廠的生意搭理得井井有條，然而好景不長，一次豉油意外事故讓醬油廠深陷困境。正當徐芯束手無策時，邂逅青年才俊佟本善（黃浩然飾）。本善的入股令醬油廠的錢債危機得以解除，加上本善的深情，都深深吸引著單純善良的徐芯，可她卻怎知本善另有目的。當年本善被高夫人董幗馨（陳秀珠飾）收養，並捏造他就是高兆堂（郭峯飾）尋找多年的私生子。然而當他即將作為繼承人時，卻被高夫人設計逐出家門。為報高家此仇，本善展開了一場機關算盡的愛情騙局。\n\n香港電視廣播有限公司制作的 21 集民初電視劇《我的如意狼君》，由香港無線金牌監制李添勝執導，黃浩然、周麗淇領銜主演，為觀眾傾情奉上一齣周旋在良心道德與親情愛情間的年度壓軸大戲。",
+    "popularity": 5.5516,
+    "poster_path": "/45RHxMioiZcA0oovkzCFRkRUjZ3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2011-12-06",
+        "episode_count": 21,
+        "id": 52082,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/68hwebPoIBIfW1uskQO0QrCo73m.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "Ko Yee-ho / Tung Bun-sin",
+          "credit_id": "525960bd760ee34661962ca8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 944553,
+          "known_for_department": "Acting",
+          "name": "周勵淇",
+          "original_name": "周勵淇",
+          "popularity": 1.6389,
+          "profile_path": "/5ob370nwmfNJQYMft7yl9VruNzZ.jpg",
+          "character": "Tsui Sum",
+          "credit_id": "525960bd760ee34661962cd8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "Mr. Ko Siu-tong",
+          "credit_id": "5dec779a85da120017483a71",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Ko Yee-tai",
+          "credit_id": "525960bd760ee34661962cf8",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Tsui Ping",
+          "credit_id": "525960bd760ee34661962cc8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "Yuen Yau-hin",
+          "credit_id": "525960bd760ee34661962ce8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Ko Yee-kiu",
+          "credit_id": "525960bd760ee34661962cb8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Ko Yee-nga",
+          "credit_id": "5dec77f0eee18600148c278f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240064,
+          "known_for_department": "Acting",
+          "name": "蔡淇俊",
+          "original_name": "蔡淇俊",
+          "popularity": 0.5243,
+          "profile_path": "/11EzYYTM7DAsUZFzBfFjhKZg929.jpg",
+          "character": "Tsui On",
+          "credit_id": "525960bd760ee34661962d08",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "Wun You",
+          "credit_id": "525960bd760ee34661962d18",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "Mrs. Ko (Tung Kwok-hing)",
+          "credit_id": "61ca1ffbc7c224006255900b",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "5dec770b0d9f5a00182603b7",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0hq_5qz",
+      "freebase_id": null,
+      "tvdb_id": 254134,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

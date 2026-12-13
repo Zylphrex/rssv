@@ -1,0 +1,229 @@
+{
+  "canonical_series_id": 218,
+  "title": "新闻女王2",
+  "english_title": "The Queen of News 2",
+  "normalized_key": "新闻女王2",
+  "md5": "07e76f92abb0e5868de001a62b847b8d",
+  "matched": true,
+  "query": "新闻女王2",
+  "query_source": "title",
+  "tmdb_id": 309232,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wCSJnMIGy7V5KhFNSZ32RiFxuqr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 309232,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "新闻女王2",
+        "overview": "",
+        "popularity": 3.2708,
+        "poster_path": "/arFTwEo6N56uYTyvDeGIeelpGkM.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "新闻女王2",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/VHiGsZVvdwoTY4QUozztsVsLVJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 226197,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新聞女王",
+        "overview": "文慧心於多年之前憑報道賊王案聲名大噪，奠定「新聞女王」地位。另一黃金時段必然主播梁景仁與慧心各立派系，勢成水火！聯番明爭暗鬥，慧心終攀上管理層，騰出其主播寶座；只想做好新聞遠離權力爭鬥的張家妍、利用身材美貌爭上位的許詩晴、作為慧心左右手的徐曉薇，都是熱門接棒人選……慧心有意推行改革，卻被笑裏藏刀的電視部總監餘英飛牽制，加上新聞集團老闆娘方羅麗嫦一直暗中操控，不想一方獨大，令慧心行事困難重重……",
+        "popularity": 14.0442,
+        "poster_path": "/1YBr6kmVt9hnl57gblYZ0MpsNok.jpg",
+        "first_air_date": "2023-11-17",
+        "softcore": false,
+        "name": "新聞女王",
+        "vote_average": 7.9,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wCSJnMIGy7V5KhFNSZ32RiFxuqr.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 309232,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2025-11-05",
+    "last_episode_to_air": {
+      "id": 6788959,
+      "name": "第 25 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-11-05",
+      "episode_number": 25,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 2,
+      "show_id": 309232,
+      "still_path": null
+    },
+    "name": "新闻女王2",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "新闻女王2",
+    "overview": "",
+    "popularity": 3.2708,
+    "poster_path": "/arFTwEo6N56uYTyvDeGIeelpGkM.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-11-05",
+        "episode_count": 25,
+        "id": 491260,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "文慧心",
+          "credit_id": "694ea370728568dbaa81377f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "古肇华",
+          "credit_id": "694ea381cb833cc3ac8cdf14",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "张家妍",
+          "credit_id": "694ea39125898baa998cde4d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "许诗晴",
+          "credit_id": "694ea3a1cb833cc3ac8cdf18",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "刘艳",
+          "credit_id": "694ea3afa9d1a407a2072e6e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "唐自瑶",
+          "credit_id": "6a86f5e523dcf4434bd15633",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "canonical_series_id": 652,
+  "title": "迎妻接福",
+  "english_title": "Best Bet",
+  "normalized_key": "迎妻接福",
+  "md5": "23a7e927c07f861883600d2a221dc1d7",
+  "matched": true,
+  "query": "迎妻接福",
+  "query_source": "title",
+  "tmdb_id": 109402,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8RZAgOfefovJucSab9i7SZaCFow.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 109402,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "迎妻接福",
+        "overview": "賀義（謝天華 飾）是銜著金湯匙出生的富家大少爺，從小就過著養尊處優的富貴生活。賀義沒有別的什麼興趣愛好，唯一的愛好就是賭，不管怎樣的賭局，都能激發他狂熱的興趣。某天，賀義狂賭了三天三夜，最終因為體力不支而暈倒在了路邊，此時，一位名叫杜麗瑩（鍾嘉欣 飾）的姑娘恰巧從旁邊路過，救起了賀義，兩人 就此相識，而賀義更是不可自拔的愛上了杜麗瑩。\n\n在誤打誤撞之中，杜麗瑩成為了賀義的妻子，可是，杜麗瑩生平最恨的事情就是賭博。為了討太太的歡心，賀義發誓戒賭，可是現實哪裏有這麼容易，一次又一次的，賀義出爾反爾，並且最終聯太太都給輸了出去。",
+        "popularity": 4.6015,
+        "poster_path": "/bhkBTUnpBQyPpJaoIP7nIq6jMFl.jpg",
+        "first_air_date": "2007-07-09",
+        "softcore": false,
+        "name": "迎妻接福",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8RZAgOfefovJucSab9i7SZaCFow.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "659978a87d5504026179aff2",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2007-07-09",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bestbet0001_119352/Best-Bet/",
+    "id": 109402,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-08-03",
+    "last_episode_to_air": {
+      "id": 3236173,
+      "name": "大結局東窗事發德勝落網",
+      "overview": "德勝成功捉回兩人，意氣風發之際，更欲將二人賣往婆羅洲當苦工。另一邊廂，正因落第之事傷心不已的德健，卻發現原來一切都是大哥與官員勾結所為，正欲大義滅親之際，兩廣總督卻親來緝拿眾人。賀義等剛被救出，便發現自己竟是主犯之人，原來德勝等人一口咬定賀義也是同謀，而人證口供也對他極為不利。麗瑩得白鳳之助四出奔走，最後發現原來是林嬌為報恩，特意將密函交到兩廣總督府，麗瑩懇求林嬌到衙門作證，但林嬌説出此舉等於要自己送死而拒絕。瑪莉與德勝見面，德勝大為感動，更説出自己埋金之處，要她掘出後過新生活，但瑪莉得到這筆錢後卻別有所圖。因為知道兩人將被問斬，瑪莉用該筆金錢買通獄卒，更偕同麗瑩一起夜探死囚牢。瑪莉本欲趁機替德勝留一點血脈，可惜陰差陽錯兩人被錯帶入牢，最後德勝更要替作動的麗瑩接生。經此一事，德勝賀義兩人反而盡釋前嫌，一起面對死神的來臨。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-08-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109402,
+      "still_path": null
+    },
+    "name": "迎妻接福",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "迎妻接福",
+    "overview": "賀義（謝天華 飾）是銜著金湯匙出生的富家大少爺，從小就過著養尊處優的富貴生活。賀義沒有別的什麼興趣愛好，唯一的愛好就是賭，不管怎樣的賭局，都能激發他狂熱的興趣。某天，賀義狂賭了三天三夜，最終因為體力不支而暈倒在了路邊，此時，一位名叫杜麗瑩（鍾嘉欣 飾）的姑娘恰巧從旁邊路過，救起了賀義，兩人 就此相識，而賀義更是不可自拔的愛上了杜麗瑩。\n\n在誤打誤撞之中，杜麗瑩成為了賀義的妻子，可是，杜麗瑩生平最恨的事情就是賭博。為了討太太的歡心，賀義發誓戒賭，可是現實哪裏有這麼容易，一次又一次的，賀義出爾反爾，並且最終聯太太都給輸了出去。",
+    "popularity": 4.6015,
+    "poster_path": "/bhkBTUnpBQyPpJaoIP7nIq6jMFl.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-07-09",
+        "episode_count": 20,
+        "id": 162174,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5VtotQL92LNUh0ao6g5WAsul2da.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "",
+          "credit_id": "62bc74b5a1a9ba0051bfb28e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "",
+          "credit_id": "62bc74be7304b5238603e970",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146654,
+          "known_for_department": "Acting",
+          "name": "鐘嘉欣",
+          "original_name": "鐘嘉欣",
+          "popularity": 1.7664,
+          "profile_path": "/ao0Hei6czNVCJq1m8n0lRFk9SqG.jpg",
+          "character": "",
+          "credit_id": "62bc74ca097c490051490ef9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "62bc74d4229ae2228f782686",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "642e9e280d2f5300778dcc82",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "642e9e302dc44e00789c374b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240871,
+          "known_for_department": "Acting",
+          "name": "敖嘉年",
+          "original_name": "敖嘉年",
+          "popularity": 1.1382,
+          "profile_path": "/cvFz4MA8jN7GXbfaIgjho1XYPCJ.jpg",
+          "character": "",
+          "credit_id": "642e9f520d2f5300d5db0287",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "642e9e392dc44e00beb0a4f3",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "",
+          "credit_id": "642e9e45c9dbf90097bb72fe",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "642e9e4cc9dbf90113de840a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185960,
+          "known_for_department": "Acting",
+          "name": "陳思齊",
+          "original_name": "陳思齊",
+          "popularity": 0.5673,
+          "profile_path": "/r1GTV8PF5sbH2ZAW37057soRfjl.jpg",
+          "character": "",
+          "credit_id": "642e9e6a0d2f5300d5db01fd",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "642e9e71c9dbf9007709ae46",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "642e9e7b2dc44e012711ff4c",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "642e9e8d54a8ac0b114e8512",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1384854,
+          "known_for_department": "Acting",
+          "name": "喬寶寶",
+          "original_name": "喬寶寶",
+          "popularity": 0.8287,
+          "profile_path": "/cZoMrOKuATutJJ5RuKbrmbDugv9.jpg",
+          "character": "",
+          "credit_id": "642e9e94158c85009ad7bfcd",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "642e9ea454a8ac0ac23dbb0a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377746,
+          "known_for_department": "Acting",
+          "name": "安德尊",
+          "original_name": "安德尊",
+          "popularity": 0.7379,
+          "profile_path": "/u0kO6tQR8ytweUk4Z37jKesZx6I.jpg",
+          "character": "",
+          "credit_id": "642e9ead54a8ac0b114e852d",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "642e9ed058361b009501d372",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "642e9ee158361b0077b8e438",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "",
+          "credit_id": "642e9efa158c8501263ac27d",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "",
+          "credit_id": "642e9f0c2dc44e009b118741",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "642e9f162dc44e0104e374de",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "642e9f1fc9dbf9007709ae9c",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1138519,
+          "known_for_department": "Acting",
+          "name": "黃泆潼",
+          "original_name": "黃泆潼",
+          "popularity": 0.9235,
+          "profile_path": "/k9mvF87wyJHw7Cqp6KA0uGznD8z.jpg",
+          "character": "",
+          "credit_id": "642e9f27c9dbf90113de8459",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394864,
+          "known_for_department": "Acting",
+          "name": "夏竹欣",
+          "original_name": "夏竹欣",
+          "popularity": 0.4838,
+          "profile_path": "/3gi6upufJywNDPr9igIyW6t1oT.jpg",
+          "character": "",
+          "credit_id": "642e9f3254a8ac0ac23dbb5b",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2062684,
+          "known_for_department": "Acting",
+          "name": "簡慕華",
+          "original_name": "簡慕華",
+          "popularity": 1.0218,
+          "profile_path": "/wIGOeKIKHl4OWEWsngzKO4Uwl3a.jpg",
+          "character": "",
+          "credit_id": "642e9f3b0d2f5300f4f7d6b2",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0989597",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 274225,
+      "tvrage_id": null,
+      "wikidata_id": "Q868761",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "烂赌义当老婆",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Best Bet",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "canonical_series_id": 724,
+  "title": "劍魔-獨孤求敗",
+  "english_title": "The Legend Of The Invincible",
+  "normalized_key": "劍魔獨孤求敗",
+  "md5": "1491e6786ae4e6944a93bda103b36f86",
+  "matched": true,
+  "query": "劍魔-獨孤求敗",
+  "query_source": "title",
+  "tmdb_id": 109257,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/58ggxVHvjej7gV5pZ6sp5HQ2z4y.jpg",
+        "genre_ids": [],
+        "id": 109257,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "劍魔獨孤求敗",
+        "overview": "天峯（羅樂林 飾）和嚴曉青（李麗麗 飾）是一對江湖夫妻，因為作惡多端而遭到了名門正派的追殺，最終，兩人不敵對手落敗，天峯遭到了囚禁，而嚴曉青則隱姓埋名流落民間。林康（黃日華 飾）是兩人的孩子，父母落難之時他尚且年幼，被一農夫收養，一晃眼幾十年過去，林康成長為了鏗鏘男兒，繼承了父親卓絕的武功。\n\n那邊廂，天峯好不容易逃脱了囹圄，和嚴曉青重逢，兩人組建了天聖教，開始了他們的復仇。面對這支異軍突起，正義滿滿的林康自然要帶領著武林志士們奮勇反擊，殊不知，他視為死敵的天峯和嚴曉青，正是他的親生父母。",
+        "popularity": 5.8638,
+        "poster_path": "/blhZkqQTo17eFoYIDUD0D9CteRc.jpg",
+        "first_air_date": "1990-09-10",
+        "softcore": false,
+        "name": "劍魔獨孤求敗",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/58ggxVHvjej7gV5pZ6sp5HQ2z4y.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "633affc287f3f20082877031",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1990-09-10",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/legendoftheinvinciblethekimmotukkukaupai_117288/LEGEND-OF-THE-INVINCIBLE%2CTHE/",
+    "id": 109257,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1991-01-27",
+    "last_episode_to_air": {
+      "id": 4253232,
+      "name": "第 21 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1991-01-27",
+      "episode_number": 21,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109257,
+      "still_path": null
+    },
+    "name": "劍魔獨孤求敗",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 21,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "劍魔獨孤求敗",
+    "overview": "天峯（羅樂林 飾）和嚴曉青（李麗麗 飾）是一對江湖夫妻，因為作惡多端而遭到了名門正派的追殺，最終，兩人不敵對手落敗，天峯遭到了囚禁，而嚴曉青則隱姓埋名流落民間。林康（黃日華 飾）是兩人的孩子，父母落難之時他尚且年幼，被一農夫收養，一晃眼幾十年過去，林康成長為了鏗鏘男兒，繼承了父親卓絕的武功。\n\n那邊廂，天峯好不容易逃脱了囹圄，和嚴曉青重逢，兩人組建了天聖教，開始了他們的復仇。面對這支異軍突起，正義滿滿的林康自然要帶領著武林志士們奮勇反擊，殊不知，他視為死敵的天峯和嚴曉青，正是他的親生父母。",
+    "popularity": 5.8638,
+    "poster_path": "/blhZkqQTo17eFoYIDUD0D9CteRc.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1990-09-10",
+        "episode_count": 21,
+        "id": 161943,
+        "name": "第 1 季",
+        "overview": "獨孤天峯（羅樂林）、嚴曉青（李麗麗）夫婦與江湖正道人士起衝突而被追殺，天峯被捉，囚於天山，曉青流落江湖，二人之初生子則被一農家收養，改名林康 。\n\n十數年後，林康（黃日華）長大成人，在聯番奇遇之後，武功蓋世，而獨孤天峯好不容易逃脱了囹圄，和嚴曉青重逢，兩人組建了天聖教，開始了他們的復仇。面對這支異軍突起，正義滿滿的林康自然要帶領著武林志士們奮勇反擊，殊不知，他視為死敵的天峯和嚴曉青，正是他的親生父母。林康率眾對抗，父子見面不相認，拚個你死我活。\n\n另一方面，林康與白承忠（吳岱融）之恩怨關係亦引出另一段曲折情節，承忠本乃世家之子，受林康所累，全家慘死，承忠急於報仇， 誤入魔道，冒認是天峯之子，投靠天峯，陷害林康。此外，林康、承忠與柳傲霜 （文雪兒）、柳傲雪（蔡嘉利）紫嫣（邵美琪）及江震雄（劉家輝）之一段糾纏不清多角戀愛關係，糾纏不清，結果出人意表，令人深思 。",
+        "poster_path": "/2gtMWnBXUxFSgefntXT9nLq0hDh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "林康",
+          "credit_id": "6093f6d2c669ad00299a536c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "柳傲霜",
+          "credit_id": "6093f6da3fe797002902bfcb",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "冷紫嫣",
+          "credit_id": "633afe2938469a007fb514b9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "白承忠",
+          "credit_id": "633afea12b113d007ae84afe",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240169,
+          "known_for_department": "Acting",
+          "name": "李麗麗",
+          "original_name": "李麗麗",
+          "popularity": 1.9013,
+          "profile_path": "/85kJkwgqnzsY9n5bpBAKp3C3MRf.jpg",
+          "character": "严晓青",
+          "credit_id": "633afeca4cbe1200906fbcd6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "独孤天峰",
+          "credit_id": "633afedecfe48f0092db2e46",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2820894,
+          "known_for_department": "Acting",
+          "name": "蔡嘉利",
+          "original_name": "Carrie Choi",
+          "popularity": 0.5254,
+          "profile_path": "/wswxKivvljvlcTLTEwpa0zzQftu.jpg",
+          "character": "",
+          "credit_id": "643037d56dea3a00b54e928d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "643037df310325007727ec47",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148750,
+          "known_for_department": "Acting",
+          "name": "柳影虹",
+          "original_name": "Katherine Lau Ying-Hung",
+          "popularity": 0.855,
+          "profile_path": "/wKmiAlnuDjAmnwe9FVGLoLBPCsj.jpg",
+          "character": "",
+          "credit_id": "643037ee1f98d1022220c03e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "643038ad310325007727ec7e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1918366,
+          "known_for_department": "Acting",
+          "name": "麥天恩",
+          "original_name": "麥天恩",
+          "popularity": 0.8179,
+          "profile_path": "/lRWikoQthhazOh7onTOM00MF3Bv.jpg",
+          "character": "",
+          "credit_id": "643038b531032501036e70e6",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1425770,
+          "known_for_department": "Acting",
+          "name": "謝月美",
+          "original_name": "謝月美",
+          "popularity": 0.7488,
+          "profile_path": "/8lCkIWAU4NMtyoCzPHq7cOYkAPY.jpg",
+          "character": "",
+          "credit_id": "643038bc1b729400d2b4988f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3998786,
+          "known_for_department": "Acting",
+          "name": "鄭豔鳳",
+          "original_name": "Cheng Yim-Fung",
+          "popularity": 0.3032,
+          "profile_path": "/tWFzOyarmsDaB3D3uafLakri2HV.jpg",
+          "character": "",
+          "credit_id": "643039051f98d101f6455be5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1275567,
+          "known_for_department": "Acting",
+          "name": "林聰",
+          "original_name": "林聰",
+          "popularity": 1.1163,
+          "profile_path": "/hWWbQrzZLxdrWvAv1XbhxfvAkgk.jpg",
+          "character": "",
+          "credit_id": "643039171dbc8800d5b07383",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "6430391f95c0af00f4c5006e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "6430392695c0af00d5cb49ce",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123218,
+          "known_for_department": "Directing",
+          "name": "葉天行",
+          "original_name": "葉天行",
+          "popularity": 0.8628,
+          "profile_path": "/g0fPTWl1k4sw8iE1aecfZKKIvaw.jpg",
+          "character": "",
+          "credit_id": "643039351dbc8800f4966ed0",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "",
+          "credit_id": "64303963e92d8300b6e439b6",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "6430396b31032501036e7116",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "",
+          "credit_id": "6430397231032500bd55de87",
+          "order": 19
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Kim Mo Tuk Ku Kau Pai",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Legend of the Invincible",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

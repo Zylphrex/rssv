@@ -1,0 +1,411 @@
+{
+  "canonical_series_id": 773,
+  "title": "烽火飛花",
+  "english_title": "In Love and War",
+  "normalized_key": "烽火飛花",
+  "md5": "d6945b3698b2a2277e1cb08a6036b6a5",
+  "matched": true,
+  "query": "烽火飛花",
+  "query_source": "title",
+  "tmdb_id": 109798,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jB38w7YBhbxim7hD5zQYekCorNv.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 109798,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "烽火飛花",
+        "overview": "在淪陷區，日軍成立了偽政府。日憲兵長犬養光雄 (藍天飾) 為粉飾太平，命師範學校復課，並派翻譯官汪東原 (鄭少秋飾) 任教日文，女兒犬養櫻子 (趙雅芝飾) 則做插班生。\n\n東原和櫻子在校內受盡排斥，唯女生穆莉 (曾慶瑜飾) 對東原甚仰慕。學生詩人田牧青 (程思俊飾) 則暗戀櫻子，但櫻子卻被東原之風度所吸引。\n\n老師楊尚恕 (馮淬帆飾) 以教師身份掩飾地下工作，他和學生領袖吳漢聲 (呂良偉飾) 為了營救遊擊隊員，決綁架櫻子來威脅犬養。不料，櫻子同情遊擊隊處境，毅然主動割下辮子及寫信給犬養。漢聲等因此對櫻子改觀，成為好友。\n\n漢聲在校內派發傳單，被犬養發現，領兵搜查學校。尚恕身份敗露而自殺成仁，眾認定是受東原所害，櫻子更和他決裂，投向漢聲懷抱。\n\n其實，被眾視為漢奸的東原，真正身份是大後方派來的特工，為了國家，黯然犧牲愛情，將身份繼續隱瞞下去。",
+        "popularity": 3.9834,
+        "poster_path": "/9DhViJUeKOKOTka8oWYmwRsqFNL.jpg",
+        "first_air_date": "1981-05-11",
+        "softcore": false,
+        "name": "烽火飛花",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jB38w7YBhbxim7hD5zQYekCorNv.jpg",
+    "created_by": [
+      {
+        "id": 62419,
+        "credit_id": "659880f2bd588b014dea3f49",
+        "name": "馮淬帆",
+        "original_name": "馮淬帆",
+        "gender": 2,
+        "profile_path": "/sZ4TS9qoRReLKIMx0pprh0Basw0.jpg"
+      }
+    ],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1981-05-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/inloveandwar0001_116673/IN-LOVE-AND-WAR/",
+    "id": 109798,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-06-05",
+    "last_episode_to_air": {
+      "id": 2496519,
+      "name": "第 20 集",
+      "overview": "洛平市光復，給全市百姓帶來極大的鼓舞，他們紛紛回歸，重建家園。櫻子也收拾悲傷的情緖，齊為洛平的重光而歡欣。\n\n日本憲兵全面退出洛平後，昔日的警司令廳長隨即重登舊位，他代表政府，在廣播中號召人民友愛團結，為維持社會安寧，必須肅清漢奸。此事引起了吳漢聲反應，他聯同師範學院的同學，組織了「漢奸懲治委員會」，聲言一定要鏟除汪東原這個頭號的大漢奸。\n\n櫻子與穆莉聞訊，擔心不已，力勸汪東原立刻離開此地，但汪東原卻安之若素，後經不起穆莉苦苦追問，才坦言自己的真正身份，同時著她保密，因為「長江九號」的特務工作尚未結束，他的身份仍要保持極度機密。\n\n汪東原準備離開洛平，當要起程之際，吳漢聲持手槍來到汪家，將東原殺死。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-06-05",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109798,
+      "still_path": null
+    },
+    "name": "烽火飛花",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "烽火飛花",
+    "overview": "在淪陷區，日軍成立了偽政府。日憲兵長犬養光雄 (藍天飾) 為粉飾太平，命師範學校復課，並派翻譯官汪東原 (鄭少秋飾) 任教日文，女兒犬養櫻子 (趙雅芝飾) 則做插班生。\n\n東原和櫻子在校內受盡排斥，唯女生穆莉 (曾慶瑜飾) 對東原甚仰慕。學生詩人田牧青 (程思俊飾) 則暗戀櫻子，但櫻子卻被東原之風度所吸引。\n\n老師楊尚恕 (馮淬帆飾) 以教師身份掩飾地下工作，他和學生領袖吳漢聲 (呂良偉飾) 為了營救遊擊隊員，決綁架櫻子來威脅犬養。不料，櫻子同情遊擊隊處境，毅然主動割下辮子及寫信給犬養。漢聲等因此對櫻子改觀，成為好友。\n\n漢聲在校內派發傳單，被犬養發現，領兵搜查學校。尚恕身份敗露而自殺成仁，眾認定是受東原所害，櫻子更和他決裂，投向漢聲懷抱。\n\n其實，被眾視為漢奸的東原，真正身份是大後方派來的特工，為了國家，黯然犧牲愛情，將身份繼續隱瞞下去。",
+    "popularity": 3.9834,
+    "poster_path": "/9DhViJUeKOKOTka8oWYmwRsqFNL.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1981-05-11",
+        "episode_count": 20,
+        "id": 162725,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/aTn3R1hnZrISiwg1YQkHSBinNji.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 327585,
+          "known_for_department": "Acting",
+          "name": "趙雅芝",
+          "original_name": "趙雅芝",
+          "popularity": 1.9024,
+          "profile_path": "/tCaMjfyoDronfODreMxusKfQyj.jpg",
+          "character": "",
+          "credit_id": "5fa51890e93e95003c36de74",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "",
+          "credit_id": "5fa5189e90fca3004187cf7a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "",
+          "credit_id": "5fa518ac3a340b0042beb5e9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1015038,
+          "known_for_department": "Acting",
+          "name": "曾慶瑜",
+          "original_name": "曾慶瑜",
+          "popularity": 0.8228,
+          "profile_path": "/aKhsQPDCs9M4beiT6XeKzXJamOd.jpg",
+          "character": "",
+          "credit_id": "642beceb8de0ae00b6563923",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 62419,
+          "known_for_department": "Acting",
+          "name": "馮淬帆",
+          "original_name": "馮淬帆",
+          "popularity": 2.4896,
+          "profile_path": "/sZ4TS9qoRReLKIMx0pprh0Basw0.jpg",
+          "character": "",
+          "credit_id": "642bed1101b1ca00b62b7272",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 576413,
+          "known_for_department": "Acting",
+          "name": "楊盼盼",
+          "original_name": "楊盼盼",
+          "popularity": 1.4639,
+          "profile_path": "/85NmVCvbyWMPgn6UrKyVJzklXNc.jpg",
+          "character": "",
+          "credit_id": "64419808cee2f6047535881f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "6441980efcec2e04bdd90c25",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "",
+          "credit_id": "64419814fcec2e04e9d90b92",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794837,
+          "known_for_department": "Acting",
+          "name": "甘國衞",
+          "original_name": "甘国卫",
+          "popularity": 0.6104,
+          "profile_path": "/8e5lDT9VlfG9z5qYgx8aBwzvZGT.jpg",
+          "character": "",
+          "credit_id": "6441981a651fcf05069c2258",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1710517,
+          "known_for_department": "Acting",
+          "name": "藍天",
+          "original_name": "Lam Tin",
+          "popularity": 0.6716,
+          "profile_path": "/aQ52lthSjPWo47qHBteLp3vLTBd.jpg",
+          "character": "",
+          "credit_id": "64419832fcec2e0491d90d55",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "64419838bf31f2047fa8cbba",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "6441983fb3f6f502fc9d8830",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1163365,
+          "known_for_department": "Acting",
+          "name": "周吉",
+          "original_name": "Chow Gat",
+          "popularity": 0.4502,
+          "profile_path": "/xcZ3u7PI9DdrEvviQLZGOeGffyZ.jpg",
+          "character": "",
+          "credit_id": "64419847b3f6f5049c9d88f6",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1180159,
+          "known_for_department": "Acting",
+          "name": "曾楚霖",
+          "original_name": "曾楚霖",
+          "popularity": 1.1612,
+          "profile_path": "/ggVuG1PWbj2BioYODBocT90C4Pg.jpg",
+          "character": "",
+          "credit_id": "6441984de2bca804b542f074",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "6441985a651fcf05069c2265",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "64419865e2bca804df42efb1",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3821617,
+          "known_for_department": "Acting",
+          "name": "曹濟",
+          "original_name": "曹濟",
+          "popularity": 0.7534,
+          "profile_path": "/4wLkPpKa0XLLQUNahmZEcuYYltE.jpg",
+          "character": "",
+          "credit_id": "6441986ce2bca8046142ee0e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228586,
+          "known_for_department": "Acting",
+          "name": "劉國誠",
+          "original_name": "劉國誠",
+          "popularity": 0.7478,
+          "profile_path": "/4fPzOjsgKNBoLkrpEP6UJ8NZ7Gk.jpg",
+          "character": "",
+          "credit_id": "64419873bf31f202fba8cbf4",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0827830",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q6009894",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "In Love and War",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

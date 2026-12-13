@@ -1,0 +1,347 @@
+{
+  "canonical_series_id": 87,
+  "title": "十二傳說",
+  "english_title": "Our Unwinding Ethos",
+  "normalized_key": "十二傳說",
+  "md5": "ed322383babe2eac896a07e3de7e0487",
+  "matched": true,
+  "query": "十二傳說",
+  "query_source": "title",
+  "tmdb_id": 91218,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vr6XzmZPYEAh5YxKE0kc8dnNBKP.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 91218,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十二傳說",
+        "overview": "TVB 開拍 12 集單元劇《十二傳説》，此劇是為翡翠台週日周播劇檔期而專門拍攝的第一部新劇，每集兩小時，以狐仙、新娘潭、七姐妹等香港著名的都市傳説為藍本，由蕭正楠、張穎康、林夏薇、劉佩玥領銜主演，四人在劇中合力破解懸疑奇案。",
+        "popularity": 5.529,
+        "poster_path": "/xyhNr69cJt80KHJjjJhMavHNeiW.jpg",
+        "first_air_date": "2019-07-15",
+        "softcore": false,
+        "name": "十二傳説",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vr6XzmZPYEAh5YxKE0kc8dnNBKP.jpg",
+    "created_by": [
+      {
+        "id": 1258381,
+        "credit_id": "5ddb3f544284ea0017f7529b",
+        "name": "黃偉聲",
+        "original_name": "黃偉聲",
+        "gender": 2,
+        "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-07-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/ourunwindingethos_117739/Our-Unwinding-Ethos/",
+    "id": 91218,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-08-16",
+    "last_episode_to_air": {
+      "id": 1882413,
+      "name": "易家失嬰另有其人",
+      "overview": "(大結局) 朵拉在展覽場地揭開易家當年的恩怨，重組錦賢於周歲宴當晚消失的來龍去脈，並解開通明被禁錮七年的謎團，真正的易家失嬰竟是……玄光內疚當年因迷信而改寫易家的命運，子博、朵拉、通明唏噓不已。玄光、媳婦霍雅君終可一家團聚，銘賢鼓勵爺爺放下心結。通明恢復民俗學系系主任一職，著子博勇敢追求朵拉。此時，黃玉亦向子博再次表白，子博心裏想著的是……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-08-16",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 91218,
+      "still_path": null
+    },
+    "name": "十二傳説",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十二傳說",
+    "overview": "TVB 開拍 12 集單元劇《十二傳説》，此劇是為翡翠台週日周播劇檔期而專門拍攝的第一部新劇，每集兩小時，以狐仙、新娘潭、七姐妹等香港著名的都市傳説為藍本，由蕭正楠、張穎康、林夏薇、劉佩玥領銜主演，四人在劇中合力破解懸疑奇案。",
+    "popularity": 5.529,
+    "poster_path": "/xyhNr69cJt80KHJjjJhMavHNeiW.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-07-15",
+        "episode_count": 25,
+        "id": 127887,
+        "name": "第 1 季",
+        "overview": "TVB 開拍 12 集單元劇《十二傳説》，此劇是為翡翠台週日周播劇檔期而專門拍攝的第一部新劇，每集兩小時，以狐仙、新娘潭、七姐妹等香港著名的都市傳説為藍本，由蕭正楠、張穎康、林夏薇、劉佩玥領銜主演，四人在劇中合力破解懸疑奇案。",
+        "poster_path": "/rCryKUSC1IZ4WU6BYG9Ek0syw0Z.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Poon Doh Lai (Lala)",
+          "credit_id": "5d2e292466e469246f80cc66",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Fu Chi Pok",
+          "credit_id": "5d2e28f2a294f042db378df9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Wong Yuk (Topaz)",
+          "credit_id": "5d2e290b839d930011f01347",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "Yik Ming Yin",
+          "credit_id": "5d2e29e2caab6d0b2997de81",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "Pan Da Li (Dali)",
+          "credit_id": "5de282be4f580100120130fa",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "Chan Fuk Ji",
+          "credit_id": "610f78fa4a52f8007e1a1115",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007594,
+          "known_for_department": "Acting",
+          "name": "林秀怡",
+          "original_name": "林秀怡",
+          "popularity": 0.8658,
+          "profile_path": "/szcaHjlB62vP5OmCjbD3ag5A5AG.jpg",
+          "character": "Poon Do Mei (Mimi)",
+          "credit_id": "610f77fc168935004617a5e5",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "Koo Joi Yung (Dr. Koo)",
+          "credit_id": "610f78c5426ae8004603bf13",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Koo Fan Ching  (Emily)",
+          "credit_id": "5ddb5bc94284ea0011f77d34",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Yik Sun Guong",
+          "credit_id": "610f78dbe635710048e7baeb",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190513,
+          "known_for_department": "Acting",
+          "name": "歐陽巧瑩",
+          "original_name": "歐陽巧瑩",
+          "popularity": 0.215,
+          "profile_path": "/mnWq3xF7EVv13pYojkEAGLtV8bt.jpg",
+          "character": "Lee Sik Lok (Bala)",
+          "credit_id": "610f77295c5cc8005ec3a1b0",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "Chan Yin Ha",
+          "credit_id": "5ddb5c373faba00013ffa095",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258381,
+          "known_for_department": "Production",
+          "name": "黃偉聲",
+          "original_name": "黃偉聲",
+          "popularity": 1.0613,
+          "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg",
+          "credit_id": "5ddb3f620cd44600192b369d",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 366814,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "VN",
+          "title": "Mười Hai Truyền Thuyết",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

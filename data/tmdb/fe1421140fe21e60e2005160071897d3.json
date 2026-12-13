@@ -1,0 +1,248 @@
+{
+  "canonical_series_id": 1293,
+  "title": "骰界",
+  "english_title": "The Dicers",
+  "normalized_key": "骰界",
+  "md5": "fe1421140fe21e60e2005160071897d3",
+  "matched": true,
+  "query": "骰界",
+  "query_source": "title",
+  "tmdb_id": 309390,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1r930LdkFJmE6vU5GfWfEpRbRfu.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 309390,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "骰界",
+        "overview": "骰界將六位Dicers聚集於骰界競技場，透過一連串充滿策略、推理與心理戰的遊戲挑戰，爭奪節目關鍵道具——骰子。骰子不單是貨幣與勝負象徵，更牽繫每位參賽者於中後段遊戲的資源、優勢與最終獎勵。",
+        "popularity": 1.3028,
+        "poster_path": "/5keh1JnRuOgLJnQHBcwsJ2YuO2T.jpg",
+        "first_air_date": "2026-01-26",
+        "softcore": false,
+        "name": "骰界",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10764
+        ],
+        "id": 339999,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "骰界",
+        "overview": "",
+        "popularity": 0.4234,
+        "poster_path": "/5keh1JnRuOgLJnQHBcwsJ2YuO2T.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "骰界",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1r930LdkFJmE6vU5GfWfEpRbRfu.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-01-26",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/the-dicers",
+    "id": 309390,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-02-13",
+    "last_episode_to_air": {
+      "id": 6907460,
+      "name": "骰界最終回",
+      "overview": "究竟Dicers最終能否擊敗「骰神」，實現「神骰之願」，哪一位能改寫命運？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-02-13",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 309390,
+      "still_path": "/tbsSbwjbg7Jls2KILeTNvNjvBce.jpg"
+    },
+    "name": "骰界",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "骰界",
+    "overview": "骰界將六位Dicers聚集於骰界競技場，透過一連串充滿策略、推理與心理戰的遊戲挑戰，爭奪節目關鍵道具——骰子。骰子不單是貨幣與勝負象徵，更牽繫每位參賽者於中後段遊戲的資源、優勢與最終獎勵。",
+    "popularity": 1.3028,
+    "poster_path": "/5keh1JnRuOgLJnQHBcwsJ2YuO2T.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-01-26",
+        "episode_count": 15,
+        "id": 491553,
+        "name": "第 1 季",
+        "overview": "The Dicers將六位玩家聚集於同一競技場域，透過一連串充滿策略、推理與心理戰的遊戲挑戰，爭奪節目關鍵道具——骰子。骰子不單是貨幣與勝負象徵，更牽繫每位參賽者於中後段遊戲的資源、優勢與最終獎勵。",
+        "poster_path": "/5keh1JnRuOgLJnQHBcwsJ2YuO2T.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059059,
+          "known_for_department": "Acting",
+          "name": "郭嘉駿",
+          "original_name": "郭嘉駿",
+          "popularity": 0.7351,
+          "profile_path": "/lBO0FlWdxdTTGPaUzju26sAPgUT.jpg",
+          "character": "",
+          "credit_id": "6951617b99adc44330c377f2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4014011,
+          "known_for_department": "Acting",
+          "name": "蘇雅琳",
+          "original_name": "蘇雅琳",
+          "popularity": 0.3987,
+          "profile_path": "/1hnErdh7UQGocqBwqaGurOBtKKV.jpg",
+          "character": "",
+          "credit_id": "6951618c7601a5318388dc61",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4863734,
+          "known_for_department": "Acting",
+          "name": "雷濠權",
+          "original_name": "Jason Loi",
+          "popularity": 0.2044,
+          "profile_path": "/eyDHkaP3UBI24LL0OJwAO5P6IvN.jpg",
+          "character": "",
+          "credit_id": "695161959c2f848f39d79623",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1536913,
+          "known_for_department": "Acting",
+          "name": "吳肇軒",
+          "original_name": "吳肇軒",
+          "popularity": 1.2872,
+          "profile_path": "/dGPwdI898uzQ2d4sM8lz6t2axDk.jpg",
+          "character": "",
+          "credit_id": "6951619c1c3300effcc37727",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3862833,
+          "known_for_department": "Acting",
+          "name": "吳冰",
+          "original_name": "吳冰",
+          "popularity": 0.3472,
+          "profile_path": "/rdlZGUGQ9p3qnyNZD4BFfmSkde2.jpg",
+          "character": "",
+          "credit_id": "695161a699adc44330c37804",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789214,
+          "known_for_department": "Acting",
+          "name": "李駿傑",
+          "original_name": "李駿傑",
+          "popularity": 0.4541,
+          "profile_path": "/85MMJYIE1RAKhAYcrOXL74jbcIK.jpg",
+          "character": "",
+          "credit_id": "6a03ef0f0cc3ea70c291ab86",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Tou Jie",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

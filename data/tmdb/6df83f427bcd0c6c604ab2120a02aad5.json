@@ -1,0 +1,569 @@
+{
+  "canonical_series_id": 361,
+  "title": "我和殭屍有個約會",
+  "english_title": "My Date with a Vampire",
+  "normalized_key": "我和殭屍有個約會",
+  "md5": "6df83f427bcd0c6c604ab2120a02aad5",
+  "matched": true,
+  "query": "我和殭屍有個約會",
+  "query_source": "title",
+  "tmdb_id": 19389,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hmNnPkaAfWWcHMUnQVzYsswZysI.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 19389,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我和殭屍有個約會",
+        "overview": "殭屍不屬於天地人三界，眾生六道以外的異物。\n\n1938 年，日本侵華時遊擊隊隊長況國華與日軍少佐山本一夫兩敗俱傷，「殭屍王」將臣把二人及況復生吸血變成了不老不死以血為生的殭屍。此時驅魔族當代傳人馬丹娜趕至，雖把將臣擊退，卻失去了況國華及況復生的蹤影，馬丹娜深知被將臣所咬變成殭屍，預言後世從此多事。\n\n1998 年的香港，況國華改名以況天佑的身份出現，自被將臣所咬，和況復生變成了不老不死，以血為生的殭屍，且有奇異的力量，二人自此相依為命，情同父子，而況天佑的夢想正是找辦法令況復生變回常人，過回擁有生老病死的常人生活。\n\n在此時遇上驅魔少女馬小玲和好友王珍珍，原來馬小玲為驅魔龍族馬丹娜的後人，因受日本大百貨公司之聘為其捉鬼，和好友王珍珍同到日本，三人陷入三角關係之中。再次出現的山本一夫，欲找況天佑合作不成，計劃要將香港變成殭屍之地，但最後被馬丹娜和馬小玲殺死。在一九九九年七月，預言中世界末日來臨之時，山本一夫復活，讓世界變成般若地獄……",
+        "popularity": 27.3177,
+        "poster_path": "/pPncoNdyEFrAvs0F80BJzehGRfn.jpg",
+        "first_air_date": "1998-11-30",
+        "softcore": false,
+        "name": "我和殭屍有個約會",
+        "vote_average": 8.7,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5cYvuNeyGPEh8l2OlEW5ca0uUXu.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 291141,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我和殭屍有個約會3：永恆國度",
+        "overview": "自公元 2001 年，況天佑（尹天照飾）、馬小玲（萬綺雯飾）和他們的一班好友成功阻止女媧滅世危機後，世人度過了三年和平的日子。然而世上最後一個女神瑤池聖母（陳煒飾）為了重投人王伏羲（鄭浩南飾) 的懷抱，竟以紅雪病毒將整個盤古滅族。天佑更是身受病毒之苦，小玲因而回到宋朝，尋找天佑前世。為了拯救生死未卜的天佑，小玲孤注一擲地踏上了徵程。當天佑出現與小玲重逢時，命運卻再次捉弄世人。聖母、人王二人因為命運與憎恨決定開戰，馬小玲、況天佑又再次肩負起救世的重任。\n\n由香港亞洲電視推出的自制劇集《我和僵屍有個約會》共三部，自 1998 年推出第一輯，以新鮮的題材深受年輕人愛戴，掀翻“僵屍”熱潮。本系列劇集融合驚悚、激情、浪漫、靈異、特技等元素，一改以往僵屍片中的形象，開拓出港劇未曾踏足的領域，深受各地觀眾的歡迎。",
+        "popularity": 2.5654,
+        "poster_path": "/nbMMQ39kvdNCsCl0938iLOMpg40.jpg",
+        "first_air_date": "2004-10-25",
+        "softcore": false,
+        "name": "我和殭屍有個約會3：永恆國度",
+        "vote_average": 7.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hmNnPkaAfWWcHMUnQVzYsswZysI.jpg",
+    "created_by": [
+      {
+        "id": 1163180,
+        "credit_id": "5dec59316d000c001255104e",
+        "name": "梁天",
+        "original_name": "梁天",
+        "gender": 2,
+        "profile_path": "/Ag0NhBeUpxp0XQerRqWfhOxZHgJ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1998-11-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://web.archive.org/web/20110424230959/http://www.hkatv.com/drama/vampire/",
+    "id": 19389,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-11-08",
+    "last_episode_to_air": {
+      "id": 2067296,
+      "name": "第 11 集",
+      "overview": "突然電視台有人致電求救，叫 SDU 出動，小玲不肯。SDU 被迫出動到酒店，追入客房，見到工作人員互殺。馬斯為執行陳 Sir 的命令，最後在房中找到音樂盒。期間馬斯不小心開槍把木村打死。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-11-08",
+      "episode_number": 11,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 3,
+      "show_id": 19389,
+      "still_path": "/q2086XwpbJ0aYc8RpFfjJ5jtmvl.jpg"
+    },
+    "name": "我和殭屍有個約會",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 116,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我和殭屍有個約會",
+    "overview": "殭屍不屬於天地人三界，眾生六道以外的異物。\n\n1938 年，日本侵華時遊擊隊隊長況國華與日軍少佐山本一夫兩敗俱傷，「殭屍王」將臣把二人及況復生吸血變成了不老不死以血為生的殭屍。此時驅魔族當代傳人馬丹娜趕至，雖把將臣擊退，卻失去了況國華及況復生的蹤影，馬丹娜深知被將臣所咬變成殭屍，預言後世從此多事。\n\n1998 年的香港，況國華改名以況天佑的身份出現，自被將臣所咬，和況復生變成了不老不死，以血為生的殭屍，且有奇異的力量，二人自此相依為命，情同父子，而況天佑的夢想正是找辦法令況復生變回常人，過回擁有生老病死的常人生活。\n\n在此時遇上驅魔少女馬小玲和好友王珍珍，原來馬小玲為驅魔龍族馬丹娜的後人，因受日本大百貨公司之聘為其捉鬼，和好友王珍珍同到日本，三人陷入三角關係之中。再次出現的山本一夫，欲找況天佑合作不成，計劃要將香港變成殭屍之地，但最後被馬丹娜和馬小玲殺死。在一九九九年七月，預言中世界末日來臨之時，山本一夫復活，讓世界變成般若地獄……",
+    "popularity": 27.3177,
+    "poster_path": "/pPncoNdyEFrAvs0F80BJzehGRfn.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1998-11-30",
+        "episode_count": 35,
+        "id": 29749,
+        "name": "我和殭屍有個約會",
+        "overview": "一九三八年，日寇侵華，遊擊隊隊長況國華與日軍大佐山本龍一激戰，國華負傷逃並救出一受傷小孩——復生。龍一追至，與國華展開最\n\n後對決。此時一個神秘黑影撲出，張起獠牙向三人頸項噬去……",
+        "poster_path": "/6cc9Y3rYHTQiA5kJonHavKRuWkq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2000-03-06",
+        "episode_count": 43,
+        "id": 97296,
+        "name": "我和殭屍有個約會II",
+        "overview": "一九三八年，日寇侵華，遊擊隊隊長況國華與日軍大佐山本龍一激戰，國華負傷逃並救出一受傷小孩——復生。龍一追至，與國華展開最\n\n後對決。此時一個神秘黑影撲出，張起獠牙向三人頸項噬去……",
+        "poster_path": "/yzfTlB6U2QCLD5ZNPZMGU3Mtm7q.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2004-10-25",
+        "episode_count": 38,
+        "id": 142485,
+        "name": "我和殭屍有個約會III之永恆國度",
+        "overview": "一九三八年，日寇侵華，遊擊隊隊長況國華與日軍大佐山本龍一激戰，國華負傷逃並救出一受傷小孩——復生。龍一追至，與國華展開最\n\n後對決。此時一個神秘黑影撲出，張起獠牙向三人頸項噬去……",
+        "poster_path": "/dVALQcYHdXEI20DqM1LCYptCAKV.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.7,
+    "vote_count": 9,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1191930,
+          "known_for_department": "Acting",
+          "name": "萬綺雯",
+          "original_name": "萬綺雯",
+          "popularity": 1.9404,
+          "profile_path": "/psgy9zBVkitGqsUWxU3HDXVs8LL.jpg",
+          "character": "馬小玲/ 馬丹娜/馬玲兒",
+          "credit_id": "52585af0760ee346610f80d2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247371,
+          "known_for_department": "Acting",
+          "name": "尹天照",
+          "original_name": "尹天照",
+          "popularity": 1.4941,
+          "profile_path": "/eAygXJjiT3icxWdqyArHkkINsRr.jpg",
+          "character": "況天佑/況國華",
+          "credit_id": "52585af8760ee346610f81b8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "司徒奮仁",
+          "credit_id": "52585af0760ee346610f80c2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "瑤池聖母",
+          "credit_id": "6604dc4cc5840d0184c4611b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "完顏無淚",
+          "credit_id": "6604ddbcecaef50161af44e8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228462,
+          "known_for_department": "Acting",
+          "name": "黃樹棠",
+          "original_name": "黃樹棠",
+          "popularity": 1.576,
+          "profile_path": "/fGmTiDvp1sCsQiuqSUmXItONQB5.jpg",
+          "character": "何應求",
+          "credit_id": "62e5dd7846e75f005cdc7ebe",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4603685,
+          "known_for_department": "Acting",
+          "name": "張國權",
+          "original_name": "張國權",
+          "popularity": 0.6303,
+          "profile_path": "/ouTMHSPrEZOZx1ThyLCvidCM10X.jpg",
+          "character": "況復生",
+          "credit_id": "6604d34715dea00185277115",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "老鬼",
+          "credit_id": "6604de54fcec2e0163c4241d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224059,
+          "known_for_department": "Acting",
+          "name": "樋口明日嘉",
+          "original_name": "樋口明日嘉",
+          "popularity": 1.1373,
+          "profile_path": "/kbHRtPBkwzqTmI3TO3goAc14Mzd.jpg",
+          "character": "嫦娥",
+          "credit_id": "6604e1fa95665801847e3749",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1176155,
+          "known_for_department": "Acting",
+          "name": "陳保元",
+          "original_name": "陳保元",
+          "popularity": 0.6817,
+          "profile_path": "/h1eJXyiJPG2DAQWGhbrW2V2tHSd.jpg",
+          "character": "馬小虎",
+          "credit_id": "6604e338fcec2e0186c4661c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "何有求/命運",
+          "credit_id": "6604e731fcec2e0186c46f67",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "在劫",
+          "credit_id": "6604e750ecaef5017aaf94bd",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1018709,
+          "known_for_department": "Acting",
+          "name": "秦嵐",
+          "original_name": "秦嵐",
+          "popularity": 2.4318,
+          "profile_path": "/yYylpCfEYYrXtEjf82ItvCWXSPh.jpg",
+          "character": "岳銀瓶",
+          "credit_id": "6604e77efcec2e00e7c3f0bb",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70674,
+          "known_for_department": "Acting",
+          "name": "徐少強",
+          "original_name": "徐少強",
+          "popularity": 4.0598,
+          "profile_path": "/xRczTORdFubrnaGdK4vJSP6RyXp.jpg",
+          "character": "岳飛",
+          "credit_id": "6604e78ed7f4650130db2484",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1245651,
+          "known_for_department": "Acting",
+          "name": "金沛晟",
+          "original_name": "Remus Kam",
+          "popularity": 0.4199,
+          "profile_path": null,
+          "character": "流星（Nick)",
+          "credit_id": "6604e7b5f90b19017ca7fa3a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118352,
+          "known_for_department": "Acting",
+          "name": "劉以達",
+          "original_name": "劉以達",
+          "popularity": 1.374,
+          "profile_path": "/mhuULSAWeZO45rjZnFVltvmJfzg.jpg",
+          "character": "馬大龍",
+          "credit_id": "6604e87795665801487dc8c8",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "神龍",
+          "credit_id": "6604e8ea95665801487dc945",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1196098,
+          "known_for_department": "Acting",
+          "name": "王秀琳",
+          "original_name": "Mango Wong",
+          "popularity": 0.2826,
+          "profile_path": "/kzST0jvTLwhF7YU5eQDbDM6SuyX.jpg",
+          "character": "湯金寶",
+          "credit_id": "6604e90bc5840d0184c477cb",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 268708,
+          "known_for_department": "Acting",
+          "name": "麥家琪",
+          "original_name": "麥家琪",
+          "popularity": 1.3997,
+          "profile_path": "/boaZQMXiDglUuREaChNV05lBuGq.jpg",
+          "character": "毛憂",
+          "credit_id": "6604e9e6d400f3017d8fedde",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "Mars",
+          "credit_id": "6604e9fcecaef5017aaf9999",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4619259,
+          "known_for_department": "Acting",
+          "name": "周子濠",
+          "original_name": "周子濠",
+          "popularity": 0.1116,
+          "profile_path": "/lYSP9z2cq0uieyNWbmsY8blzco3.jpg",
+          "character": "Sky",
+          "credit_id": "6604ea98c5840d0184c47a68",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4619261,
+          "known_for_department": "Acting",
+          "name": "郭家頤",
+          "original_name": "郭家颐",
+          "popularity": 0.2587,
+          "profile_path": "/fRMIaOj5b9UJ913zAmTaMPau1qE.jpg",
+          "character": "況天涯",
+          "credit_id": "6604eb4b39549a017d955f41",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1427604,
+          "known_for_department": "Acting",
+          "name": "卓慧敏",
+          "original_name": "Cheuk Wai-Man",
+          "popularity": 0.2966,
+          "profile_path": "/csM2HhkUQxWqT89yxOhhmKbDDns.jpg",
+          "character": "Kary",
+          "credit_id": "6604ec1915dea001622747c8",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4619266,
+          "known_for_department": "Acting",
+          "name": "杜秋霞",
+          "original_name": "杜秋霞",
+          "popularity": 0.134,
+          "profile_path": "/xQfDei3dbPK9udpQm4b2TcByeoQ.jpg",
+          "character": "六月",
+          "credit_id": "6604ecc715dea001852795fa",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "老徐",
+          "credit_id": "6604ecfbecaef5017aaf9dd9",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4231844,
+          "known_for_department": "Writing",
+          "name": "Thirteen Chan Sap-Sam",
+          "original_name": "Thirteen Chan Sap-Sam",
+          "popularity": 0.0568,
+          "profile_path": null,
+          "credit_id": "64e760fc1feac100fe5c04fb",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0874636",
+      "freebase_mid": "/m/06_5dz",
+      "freebase_id": "/en/my_date_with_a_vampire",
+      "tvdb_id": 224881,
+      "tvrage_id": null,
+      "wikidata_id": "Q6945226",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "我和僵尸有个约会",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "나랑 좀비 약속이 있어서",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "PG13"
+        }
+      ]
+    }
+  }
+}

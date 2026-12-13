@@ -1,0 +1,500 @@
+{
+  "canonical_series_id": 405,
+  "title": "有種好男人",
+  "english_title": "A Perfect Man",
+  "normalized_key": "有種好男人",
+  "md5": "f2e59452de1cc9d522d65cb2625d4d9f",
+  "matched": true,
+  "query": "有種好男人",
+  "query_source": "title",
+  "tmdb_id": 214327,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nK1oYTf6GQ9TRQQQalGY2ExNlQV.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 214327,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "有種好男人",
+        "overview": "楊日正在保鑣界享負盛名，獲好友夏中秋邀請，加盟負責保護富豪蔣定天的保安公司。日正新上任，面對不少人事問題。另一方面，因為不快的童年，令日正不相信婚姻，卻在此時邂逅遊子澄，子澄後來更入職保安公司，日正對她漸生情愫，兩人的感情卻面臨重重考驗……此外，定天之子卓霆與好友苗成林秘密返港，惹出不少麻煩，成林更處處與日正作對。正當日正與子澄關係漸入佳境，卻發現她的秘密，懷疑她別有用心，二人關係瀕臨破裂……",
+        "popularity": 4.1417,
+        "poster_path": "/3Nv4w3DK12rvHubr0yoNBcMwADq.jpg",
+        "first_air_date": "2022-12-26",
+        "softcore": false,
+        "name": "有種好男人",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/nK1oYTf6GQ9TRQQQalGY2ExNlQV.jpg",
+    "created_by": [
+      {
+        "id": 3599385,
+        "credit_id": "636f984b1684f70077367a2f",
+        "name": "梁景堯",
+        "original_name": "Terrence Leung King-yiu",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2022-12-26",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/aperfectman_137352/A-Perfect-Man/",
+    "id": 214327,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-01-20",
+    "last_episode_to_air": {
+      "id": 4117447,
+      "name": "- 子澄決定返回英國",
+      "overview": "(大結局) 成林傷勢惡化，子澄同意醫生為成林截肢，但日正堅守承諾捍衞成林的個人意願，説服子澄給成林最後一個機會抵抗細菌，讓成林奮戰至最後一刻……飛雲跟直男舉辦婚禮酒會，席間日正未能接受母親美姿的親近，中秋叫日正嘗試改變，子澄卻不願逼日正改變，亦不想介入日正和成林的父子關係中，決定返回英國。成林知子澄不捨，鼓勵日正要以實際行動挽留子澄……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-01-20",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 214327,
+      "still_path": null
+    },
+    "name": "有種好男人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "有種好男人",
+    "overview": "楊日正在保鑣界享負盛名，獲好友夏中秋邀請，加盟負責保護富豪蔣定天的保安公司。日正新上任，面對不少人事問題。另一方面，因為不快的童年，令日正不相信婚姻，卻在此時邂逅遊子澄，子澄後來更入職保安公司，日正對她漸生情愫，兩人的感情卻面臨重重考驗……此外，定天之子卓霆與好友苗成林秘密返港，惹出不少麻煩，成林更處處與日正作對。正當日正與子澄關係漸入佳境，卻發現她的秘密，懷疑她別有用心，二人關係瀕臨破裂……",
+    "popularity": 4.1417,
+    "poster_path": "/3Nv4w3DK12rvHubr0yoNBcMwADq.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-12-26",
+        "episode_count": 20,
+        "id": 316099,
+        "name": "第 1 季",
+        "overview": "楊日正（馬德鍾飾）在保鏢界享負盛名，獲好友夏中秋（徐榮飾）邀請，加盟負責保護富豪蔣定天（張國強飾）的保安公司。日正新上任，面對不少人事問題。另一方面，因為不快的童年，令日正不相信婚姻，卻在此時邂逅遊子澄（李佳芯飾），子澄後來更入職保安公司，日正對她漸生情愫，兩人的感情卻面臨重重考驗。\n\n此外，定天之子卓霆與好友苗成林（吳偉豪飾）秘密返港，惹出不少麻煩，成林更處處與日正作對。正當日正與子澄關係漸入佳境，卻發現她的秘密，懷疑她別有用心，二人關係瀕臨破裂",
+        "poster_path": "/b6kSRPqfuHS9wRk7Wpm77BVc8aJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Yeung Yat-cheng",
+          "credit_id": "636f9898172d7f007a5cbd83",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "Yau Chi-ching",
+          "credit_id": "636f98a6172d7f0080bfd0d4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Fu Zhun",
+          "credit_id": "636f98c22495ab00dc0bd273",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Yeung Fei-wan",
+          "credit_id": "636f98dad7fbda007bef8252",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "Miu Shing-lam",
+          "credit_id": "63a6375e8a84d200b4ce88fe",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Ha Chung-chau",
+          "credit_id": "63a649dbeb0932009373e293",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "",
+          "credit_id": "64311b956dea3a00d4374343",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "64311ba11f98d10268b1dd43",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "",
+          "credit_id": "64311ba99a643506cebcaf36",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "64311bb03103250126970e6f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "64311bb89a643506ab7847b2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "",
+          "credit_id": "64311c256dea3a00f3976393",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "64311c2e31032500e0dca8e9",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "64311c4e1b729400b325c6e0",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386075,
+          "known_for_department": "Acting",
+          "name": "林正峰",
+          "original_name": "林正峰",
+          "popularity": 0.6537,
+          "profile_path": "/4kSuZ4Qly2BDMVKdB3iqi27GyKj.jpg",
+          "character": "",
+          "credit_id": "64311c559a643506cebcaf96",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847710,
+          "known_for_department": "Acting",
+          "name": "陳國峰",
+          "original_name": "Chan Kwok-Fung",
+          "popularity": 0.2995,
+          "profile_path": "/4nRfkNc6IUnjQPjURU1T9GZDJ6I.jpg",
+          "character": "",
+          "credit_id": "64311c68310325007728380d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853495,
+          "known_for_department": "Acting",
+          "name": "尹詩沛",
+          "original_name": "尹詩沛",
+          "popularity": 0.6213,
+          "profile_path": "/7SIepYUyvsQCLALOXSqWsPz4lYr.jpg",
+          "character": "",
+          "credit_id": "64311c759a6435068947ffef",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394601,
+          "known_for_department": "Acting",
+          "name": "李啟傑",
+          "original_name": "李啟傑",
+          "popularity": 0.7566,
+          "profile_path": "/zKkUnFx6tW3ymTMirOxuDNHRZ3z.jpg",
+          "character": "",
+          "credit_id": "64311c7d1f98d101cba61ac3",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1396933,
+          "known_for_department": "Acting",
+          "name": "古天祥",
+          "original_name": "古天祥",
+          "popularity": 0.5738,
+          "profile_path": "/gP7A0B3EO5JXK2H6f5ILr6fehJT.jpg",
+          "character": "",
+          "credit_id": "64311c8b6dea3a00b54ede8f",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130502,
+          "known_for_department": "Acting",
+          "name": "周麗欣",
+          "original_name": "周麗欣",
+          "popularity": 0.7023,
+          "profile_path": "/kaClvkbeG36mhK39B49sKz0B1U0.jpg",
+          "character": "",
+          "credit_id": "64311c931f98d101f645ad1b",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3308611,
+          "known_for_department": "Acting",
+          "name": "張詩欣",
+          "original_name": "張詩欣",
+          "popularity": 0.6862,
+          "profile_path": "/rwfzOFlHZwsflhrXPs4CvcqQ5mF.jpg",
+          "character": "",
+          "credit_id": "64311c9a1f98d101cba61ad1",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "",
+          "credit_id": "64311ca131032500bd562dba",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67046,
+          "known_for_department": "Acting",
+          "name": "葉蒨文",
+          "original_name": "葉蒨文",
+          "popularity": 2.1843,
+          "profile_path": "/4v85VbkXJZsRBrDwEM4yZENGkBY.jpg",
+          "character": "",
+          "credit_id": "64311cad9a6435065ead55e7",
+          "order": 22
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3599385,
+          "known_for_department": "Acting",
+          "name": "梁景堯",
+          "original_name": "Terrence Leung King-yiu",
+          "popularity": 0.2579,
+          "profile_path": null,
+          "credit_id": "636f996cd7fbda00e7b7f27b",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 428753,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "有種好男人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Perfect Man",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "canonical_series_id": 608,
+  "title": "十三太保",
+  "english_title": "The Wild Bunch",
+  "normalized_key": "十三太保",
+  "md5": "b51b4a3f61035899297e512188a925f2",
+  "matched": true,
+  "query": "十三太保",
+  "query_source": "title",
+  "tmdb_id": 109799,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6fjwaJcBKYaGAVFgiXPFaLzzCD6.jpg",
+        "genre_ids": [],
+        "id": 109799,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十三太保",
+        "overview": "唐末僖宗年間，中國四分五裂，群雄並起，其中以李克用（秦沛）及朱温（劉兆銘）勢力最大，個據一方，互相抗衡。\n\n李為人功於心計，立心滅朱統一天下。李利用女兒雲羅公主（陳玉蓮）之美貌糾集屬下十三名來自各派的武林高手。\n\n此十三名高手能徵慣戰，江湖中人稱之為十三太保。十三太保中以李存孝（黃日華）武功最高，為用之得利殺手，亦最為雲所愛。\n\n但孝淡薄權勢，他之所以納入用門下，目的只為殺温為父報仇。但另一方面，十三太保之一的康君利（湯鎮業），為人供於心計，為得用之寵愛，處處設計陷害孝。\n\n李克用在十三太保幫助下，本可處極好優勢，但在內憂外患下，能否滅朱而統天下呢？而孝又是否能為父報仇呢？\n\n投訴",
+        "popularity": 3.0804,
+        "poster_path": "/bgCPpctouSXEcU4E85ohUMb1v3c.jpg",
+        "first_air_date": "1982-08-30",
+        "softcore": false,
+        "name": "十三太保",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/of7JCUTpdeqmSyyqK6wsOTyohPM.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 291712,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "江苏省城市足球联赛",
+        "overview": "",
+        "popularity": 2.5769,
+        "poster_path": "/fSWZlZ7nwenAL0eMMhLlsiBS2lr.jpg",
+        "first_air_date": "2025-05-10",
+        "softcore": false,
+        "name": "江苏省城市足球联赛",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6fjwaJcBKYaGAVFgiXPFaLzzCD6.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1982-08-30",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thewildbunch_102837/The-Wild-Bunch/",
+    "id": 109799,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1982-09-24",
+    "last_episode_to_air": {
+      "id": 2491442,
+      "name": "存孝誓要報仇",
+      "overview": "存孝被龍、虎、君利重重圍困，脱身不得，一度陷入苦戰，此時存直到來，二人聯手，卒將君利殺死。\n\n存孝返回王府，請求克用準他與雲蘿離開王府，到山林隱居，重過平民生活，克用聞言，詐作應承，並大排筵席以示送行，卻在眾太保酒中下毒，倖存受突發放飛刀，眾人頓感愕然，並未喝下毒酒，存受並引存孝出外，向存孝表明身份，原來存受是當今太子，受命於皇上，剷除克用，並説出當日存孝的義父及玲瓏乃克用設計所殺，存孝聞言，怒從心生，誓要報仇，回到王府大殿向眾人供出克用罪狀，但邪真先發制人，挾持公主，克用即命侍衞上前斬殺，存孝為保雲蘿性命，唯有退走。\n\n存孝為與雲蘿逃走，發信約她到白馬寺相會，此事為邪發覺，將雲蘿帶到塔頂，與存孝對峙。最後克用死在邪真暗箭之下。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1982-09-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 41,
+      "season_number": 1,
+      "show_id": 109799,
+      "still_path": null
+    },
+    "name": "十三太保",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十三太保",
+    "overview": "唐末僖宗年間，中國四分五裂，群雄並起，其中以李克用（秦沛）及朱温（劉兆銘）勢力最大，個據一方，互相抗衡。\n\n李為人功於心計，立心滅朱統一天下。李利用女兒雲羅公主（陳玉蓮）之美貌糾集屬下十三名來自各派的武林高手。\n\n此十三名高手能徵慣戰，江湖中人稱之為十三太保。十三太保中以李存孝（黃日華）武功最高，為用之得利殺手，亦最為雲所愛。\n\n但孝淡薄權勢，他之所以納入用門下，目的只為殺温為父報仇。但另一方面，十三太保之一的康君利（湯鎮業），為人供於心計，為得用之寵愛，處處設計陷害孝。\n\n李克用在十三太保幫助下，本可處極好優勢，但在內憂外患下，能否滅朱而統天下呢？而孝又是否能為父報仇呢？\n\n投訴",
+    "popularity": 3.0804,
+    "poster_path": "/bgCPpctouSXEcU4E85ohUMb1v3c.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-08-30",
+        "episode_count": 20,
+        "id": 162726,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/uaWJhSKEwh8ysqpwqca48HlYEic.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "李存孝",
+          "credit_id": "63e86ce112777800931da96c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 113797,
+          "known_for_department": "Acting",
+          "name": "陳玉蓮",
+          "original_name": "陳玉蓮",
+          "popularity": 1.5715,
+          "profile_path": "/liZlwiw6EmeKgpcElQDE6cGRcnK.jpg",
+          "character": "云萝公主",
+          "credit_id": "63e86cff12777800931da979",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "康君利",
+          "credit_id": "63e86d31d388ae008061e283",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173203,
+          "known_for_department": "Acting",
+          "name": "惠天賜",
+          "original_name": "惠天賜",
+          "popularity": 1.2306,
+          "profile_path": "/pO6CScPtDMQ8NMyjjxkjkdi6xwH.jpg",
+          "character": "史敬思",
+          "credit_id": "63e86d636c849200c772d97f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65931,
+          "known_for_department": "Acting",
+          "name": "董瑋",
+          "original_name": "董瑋",
+          "popularity": 2.0106,
+          "profile_path": "/qXcaPPa4or5bVTR299IZ7anp3m4.jpg",
+          "character": "李存直",
+          "credit_id": "63e86d7e9512e10079406734",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Lee Hak Yung",
+          "credit_id": "63e86d8f6c8492008dc3c8ce",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "朱温",
+          "credit_id": "63e86da66c8492008dc3c8dd",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt4723994",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q16258791",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

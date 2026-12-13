@@ -1,0 +1,350 @@
+{
+  "canonical_series_id": 379,
+  "title": "一舞傾城",
+  "english_title": "Night Beauties",
+  "normalized_key": "一舞傾城",
+  "md5": "f754000bf81ceb77b41455704c5a1521",
+  "matched": true,
+  "query": "一舞傾城",
+  "query_source": "title",
+  "tmdb_id": 225738,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/51Xk0lGLHaSuYG1JybSu43LzRcn.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 225738,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "一舞傾城",
+        "overview": "萬國城夜總會「媽媽生」沙靜霞和旗下的石慧瓊、文雅倫、江潔兒、餘巧巧感情要好。五女化身午夜麗人各有原因，但都在情路經歷跌碰。雅倫為男友胡志文犧牲一切方知被騙，社團打手志飛冀助她脱離深淵，卻因慧瓊出現令關係變得複雜。潔兒要於花花公子許家華與前同學王俊駒之間做抉擇；巧巧因軟飯王弄得焦頭爛額。靜霞苦候丈夫李青龍出獄，詎料……歡場中勾心鬥角，有人為壓倒對方陰招盡出，加上黑勢力橫行，讓紫醉金迷之地危機四伏。",
+        "popularity": 4.267,
+        "poster_path": "/zGVwCXL8GgNsZRysStlgInFaxYL.jpg",
+        "first_air_date": "2023-05-15",
+        "softcore": false,
+        "name": "一舞傾城",
+        "vote_average": 5.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eeIgapccnWOhOkI5gU7WZJfSmFz.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10768,
+          18,
+          10765
+        ],
+        "id": 45279,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "秦时明月",
+        "overview": "故事發生在戰國末年，荊軻將兒子荊天明託付給了天下第一劍客蓋聶，希望後者能夠保護自己的兒子不遭殘暴的秦始皇的毒手。蓋聶帶著荊天明一路逃亡，途中竟然將秦始皇派出的三百鐵騎打得落花流水，於是，丞相李斯出馬，謠言蠱惑了蓋聶的同門衞莊，希望藉衞莊之手，除掉蓋聶。\n\n一路上，蓋聶和荊天明結識了項少羽和高月等反秦能人誌士，一行人最終來到了墨家機關城，這是他們最後的堡壘。很快，衞莊就帶著大批此刻殺了過來，他甚至找到了墨家的死敵公輸仇，想要一舉拿下機關城。面對敵人猛烈的襲擊，蓋聶等人能夠獲得最終的勝利嗎？",
+        "popularity": 21.1016,
+        "poster_path": "/x48e2npV0eFTwDQhpt8qF7HUsLI.jpg",
+        "first_air_date": "2007-02-14",
+        "softcore": false,
+        "name": "秦時明月",
+        "vote_average": 8.579,
+        "vote_count": 19
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/51Xk0lGLHaSuYG1JybSu43LzRcn.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-05-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/nightbeauties_138488/episodes/",
+    "id": 225738,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-06-13",
+    "last_episode_to_air": {
+      "id": 4412749,
+      "name": "姊妹們各散東西情不變",
+      "overview": "(大結局) 廖英離世不久，屠伯全即要珮如接手販毒，珮如擔憂會成為下個替死鬼。青龍、靜霞婚宴事故後，靜霞等設局令屠伯全在洪泰叔父們面前，承認親手殺害廖英。屠伯全拔槍反撲之際被志飛制服，此時槍聲響起……半年後，珮如、素波涉嫌販毒被捕。志飛向雅倫求婚，決定開拳館。巧巧也轉行，幫母親打理魚旦檔口。俊駒、潔兒的電影幾經波折終可上映，俊駒獲頒最佳導演，還到座席向潔兒求婚。時代巨輪下，姊妹們各散東西卻情不變。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-06-13",
+      "episode_number": 22,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 225738,
+      "still_path": null
+    },
+    "name": "一舞傾城",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 22,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "一舞傾城",
+    "overview": "萬國城夜總會「媽媽生」沙靜霞和旗下的石慧瓊、文雅倫、江潔兒、餘巧巧感情要好。五女化身午夜麗人各有原因，但都在情路經歷跌碰。雅倫為男友胡志文犧牲一切方知被騙，社團打手志飛冀助她脱離深淵，卻因慧瓊出現令關係變得複雜。潔兒要於花花公子許家華與前同學王俊駒之間做抉擇；巧巧因軟飯王弄得焦頭爛額。靜霞苦候丈夫李青龍出獄，詎料……歡場中勾心鬥角，有人為壓倒對方陰招盡出，加上黑勢力橫行，讓紫醉金迷之地危機四伏。",
+    "popularity": 4.267,
+    "poster_path": "/zGVwCXL8GgNsZRysStlgInFaxYL.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-05-15",
+        "episode_count": 22,
+        "id": 339441,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/zGVwCXL8GgNsZRysStlgInFaxYL.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224929,
+          "known_for_department": "Acting",
+          "name": "陳法蓉",
+          "original_name": "陳法蓉",
+          "popularity": 1.8588,
+          "profile_path": "/9NGVBuA4TlTiKMRedMnUN4Kp9tW.jpg",
+          "character": "Sa Ching-ha",
+          "credit_id": "64522238c044290101610e88",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Man Nga-lun",
+          "credit_id": "6452224587a27a00e38ec39b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Shek Wai-king",
+          "credit_id": "645222a8c044290164ea7dd6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1362280,
+          "known_for_department": "Acting",
+          "name": "文凱玲",
+          "original_name": "Connie Man",
+          "popularity": 0.7678,
+          "profile_path": "/5QZ08rPqKkfb2zXrKPydqF1EXGi.jpg",
+          "character": "Yue Hau-hau",
+          "credit_id": "6453245887a27a01723c7095",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3189902,
+          "known_for_department": "Acting",
+          "name": "鄺潔楹",
+          "original_name": "鄺潔楹",
+          "popularity": 1.088,
+          "profile_path": "/b2jV64vAqbFAv8LWLh2HS4Pw7Wi.jpg",
+          "character": "",
+          "credit_id": "645324b3d8f44e0dae95d057",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "Cheuk Chi-fei",
+          "credit_id": "645324bcd48cee0153ed0739",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240854,
+          "known_for_department": "Acting",
+          "name": "高鈞賢",
+          "original_name": "高鈞賢",
+          "popularity": 0.817,
+          "profile_path": "/ve3Aa62QmWrEuTAIwdNJ0h6OZZt.jpg",
+          "character": "Wong Tsun-kui",
+          "credit_id": "645324c133ad8f011b3f5823",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202563,
+          "known_for_department": "Acting",
+          "name": "關楚耀",
+          "original_name": "關楚耀",
+          "popularity": 0.6232,
+          "profile_path": "/pa44Xldmju81VBia4qQBuv8gbgc.jpg",
+          "character": "Marco Hui",
+          "credit_id": "645324c7c044290185717a21",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254990,
+          "known_for_department": "Acting",
+          "name": "唐文龍",
+          "original_name": "唐文龍",
+          "popularity": 1.4638,
+          "profile_path": "/1oPPOKKrsrSlAIF3nddfeKnQFSs.jpg",
+          "character": "Lee Ching-lung",
+          "credit_id": "645324d887a27a01723c70c9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "",
+          "credit_id": "64639016e3fa2f0145edb653",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976694,
+          "known_for_department": "Acting",
+          "name": "陳星妤",
+          "original_name": "陳星妤",
+          "popularity": 1.0414,
+          "profile_path": "/2ldzDgXjuXBnoHKtudTtd9Mh9UZ.jpg",
+          "character": "",
+          "credit_id": "6b02e265cb34231acb14611b",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548474,
+          "known_for_department": "Writing",
+          "name": "王晶",
+          "original_name": "王晶",
+          "popularity": 5.6017,
+          "profile_path": "/gMmaDRst3OwnY1wClKt541AmslD.jpg",
+          "credit_id": "645221ab33ad8f00e3c7f3f0",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt29103069",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 434931,
+      "tvrage_id": null,
+      "wikidata_id": "Q118414982",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "一舞傾城",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Night Beauties",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

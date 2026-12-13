@@ -1,0 +1,303 @@
+{
+  "canonical_series_id": 257,
+  "title": "麻雀樂團",
+  "english_title": "Heavenly Hand",
+  "normalized_key": "麻雀樂團",
+  "md5": "f2f2bcb3b2fc283d8f466b96b9aabd38",
+  "matched": true,
+  "query": "麻雀樂團",
+  "query_source": "title",
+  "tmdb_id": 296342,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rcODjkxMcG00OAIoT0qCuPqrAYt.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 296342,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "麻雀樂團",
+        "overview": "大龍鳳麻雀館第二代傳人司徒久（譚俊彥 飾）年少繼承家業，雀館見證灣仔區變遷，「碰」、「槓」聲中滿載人情味！一成不變的司徒久竟肯斥資收購瀕臨解散的港灣樂團，得力助手張鐵（李佳芯 飾）原本強烈反對，當知悉其收購樂團是為了失散多年的女兒兼樂手沈家明（郭柏妍 飾），終願意出任副團長，從中協助二人相認……\n\n德旺集團主席歐陽宗（姜大衞 飾）當年於麻雀大戰中敗給司徒久的父親，承諾德旺不會踏足灣仔。這位麻雀梟雄多年後捲土重來，要使計對付司徒久，最終司徒久能否守住大龍鳳？",
+        "popularity": 3.5811,
+        "poster_path": "/fHgzGEuGnNfSHSqZiJ2x0bDYu3E.jpg",
+        "first_air_date": "2025-07-28",
+        "softcore": false,
+        "name": "麻雀樂團",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rcODjkxMcG00OAIoT0qCuPqrAYt.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-07-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/heavenlyhand_143818/%E9%BA%BB%E9%9B%80%E6%A8%82%E5%9C%98",
+    "id": 296342,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-08-29",
+    "last_episode_to_air": {
+      "id": 6395551,
+      "name": "麻雀大戰定業界命運 8 小時",
+      "overview": "(大結局) 一場決定麻雀業界命運的牌局展開，司徒久、歐陽宗兩方要鬥快糊出五種指定牌型，但這場牌局鬥的不是技術，而是運。麻雀公會主席之爭結束，司徒久邀歐陽宗到家中，共聚一頓「司徒家」晚飯……家明、孝成為港灣樂團完成公演後，離開了司徒家，程晴也隨孝成前赴美國。如今陪伴司徒久的只有程朗，全因張鐵也決心離開。兩年後，張鐵於灣仔被一段大提琴聲所吸引，而在她面前的是一場港灣樂團街頭快閃演奏……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-08-29",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 296342,
+      "still_path": null
+    },
+    "name": "麻雀樂團",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "麻雀樂團",
+    "overview": "大龍鳳麻雀館第二代傳人司徒久（譚俊彥 飾）年少繼承家業，雀館見證灣仔區變遷，「碰」、「槓」聲中滿載人情味！一成不變的司徒久竟肯斥資收購瀕臨解散的港灣樂團，得力助手張鐵（李佳芯 飾）原本強烈反對，當知悉其收購樂團是為了失散多年的女兒兼樂手沈家明（郭柏妍 飾），終願意出任副團長，從中協助二人相認……\n\n德旺集團主席歐陽宗（姜大衞 飾）當年於麻雀大戰中敗給司徒久的父親，承諾德旺不會踏足灣仔。這位麻雀梟雄多年後捲土重來，要使計對付司徒久，最終司徒久能否守住大龍鳳？",
+    "popularity": 3.5811,
+    "poster_path": "/fHgzGEuGnNfSHSqZiJ2x0bDYu3E.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-07-28",
+        "episode_count": 25,
+        "id": 466084,
+        "name": "第 1 季",
+        "overview": "大龍鳳麻雀館第二代傳人司徒久年少繼承家業，雀館見證灣仔區變遷，「碰」、「槓」聲中滿載人情味！一成不變的司徒久竟肯斥資收購瀕臨解散的港灣樂團，得力助手張鐵原本強烈反對，當知悉其收購樂團是為了失散多年的女兒兼樂手沉家明，終願意出任副團長，從中協助二人相認……德旺集團主席歐陽宗當年於麻雀大戰中敗給司徒久的父親，承諾德旺不會踏足灣仔；這位麻雀梟雄多年後捲土重來，要使計對付司徒久，最終司徒久能否守住大龍鳳？",
+        "poster_path": "/tY8dDpwlFfXDQ9dLbNrPUd7xQu7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Szeto Kau",
+          "credit_id": "687c1855274b091f765287b0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "Cheung Tet",
+          "credit_id": "687c18623cf100600b52888b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "Shum Ka-ming",
+          "credit_id": "687c188dc628188ef1f7632b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Au Yeung Chung",
+          "credit_id": "687c18a0317a5cfe9cf76423",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "Cheung Wai",
+          "credit_id": "687c18b3e517610e93f76477",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "Ng Chun-keung",
+          "credit_id": "687c18c4fbcc2b691738d26f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539732,
+          "known_for_department": "Acting",
+          "name": "黃庭鋒",
+          "original_name": "黃庭鋒",
+          "popularity": 0.8591,
+          "profile_path": "/wPWe00yzkYvwPwnIfNAyKKTLZW.jpg",
+          "character": "Ching Long",
+          "credit_id": "687c18d51bc0fd1b57d9898f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3928405,
+          "known_for_department": "Acting",
+          "name": "胡敏芝",
+          "original_name": "胡敏芝",
+          "popularity": 0.3402,
+          "profile_path": "/2gm6oZO9pNw0tLxoTB5ST3t43wg.jpg",
+          "character": "Ching Ching",
+          "credit_id": "687c1903ee63f2da11169b7f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "Kam Hao-cheng",
+          "credit_id": "6885a7e30e4818a99952ade2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99cbf2f4863209fde32e3",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 466267,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "麻雀乐团",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "麻雀樂團",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Hevenly Hand",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

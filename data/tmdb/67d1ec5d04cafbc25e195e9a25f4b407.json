@@ -1,0 +1,361 @@
+{
+  "canonical_series_id": 660,
+  "title": "蝕日风暴",
+  "english_title": "Shadow of Justice",
+  "normalized_key": "蝕日风暴",
+  "md5": "67d1ec5d04cafbc25e195e9a25f4b407",
+  "matched": true,
+  "query": "蝕日风暴",
+  "query_source": "title",
+  "tmdb_id": 104259,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7yCbK7wu9DoeEo4VFCA6jMKFY0V.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 104259,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "蝕日風暴",
+        "overview": "淩風和好友樊毅同為緝毒警察，兩人是共同出生入死的好兄弟。然而某一日，傳來了樊毅死亡的消息，淩風則成為了最大的嫌疑人，還背負上了勾結毒販的汙名。淩風知道，能夠證明他清白的只有他自己，於是決定踏上逃亡的旅途。而堅信淩風有罪的簡文珊在其身後窮追不捨。在潛逃的過程裏，淩風結識了名為林音的女子，後者處處給他提供便利，可即便如此，淩風能證明自己清白的機會也十分的渺茫。就在走投無路之際，樊毅竟然現身了，淩風的罪名就此煙消雲散，但故事卻並沒有就此結束，一個更大的圈套在等待著他們。",
+        "popularity": 4.8993,
+        "poster_path": "/p6wQxr1iX1eIkj83xKfBkDuNydO.jpg",
+        "first_air_date": "2018-09-19",
+        "softcore": false,
+        "name": "蝕日風暴",
+        "vote_average": 7.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7yCbK7wu9DoeEo4VFCA6jMKFY0V.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2018-09-19",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "",
+    "id": 104259,
+    "in_production": false,
+    "languages": [
+      "cn",
+      "zh"
+    ],
+    "last_air_date": "2018-09-19",
+    "last_episode_to_air": {
+      "id": 5207928,
+      "name": "警察樊毅慘遭毒販綁架",
+      "overview": "毒品調查科督查淩風率領下屬樊毅等人，在飛虎隊的協助下生擒毒梟坦克。在同事的生日聚會上，樊毅向女友簡文珊求婚。癮君子當街挾持淩風的妹妹淩雪，簡文珊巧妙救出人質。淩風和樊毅奉命將坦克押往別的國家，毒販中途襲擊試圖救出坦克，計劃失敗後擄走樊毅。淩風為救樊毅聲稱願幫坦克販毒，他為了尋找毒販的線索，假裝購買毒品卻被異國警方當場逮捕。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-09-19",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 104259,
+      "still_path": null
+    },
+    "name": "蝕日風暴",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 37,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "蝕日風暴",
+    "overview": "淩風和好友樊毅同為緝毒警察，兩人是共同出生入死的好兄弟。然而某一日，傳來了樊毅死亡的消息，淩風則成為了最大的嫌疑人，還背負上了勾結毒販的汙名。淩風知道，能夠證明他清白的只有他自己，於是決定踏上逃亡的旅途。而堅信淩風有罪的簡文珊在其身後窮追不捨。在潛逃的過程裏，淩風結識了名為林音的女子，後者處處給他提供便利，可即便如此，淩風能證明自己清白的機會也十分的渺茫。就在走投無路之際，樊毅竟然現身了，淩風的罪名就此煙消雲散，但故事卻並沒有就此結束，一個更大的圈套在等待著他們。",
+    "popularity": 4.8993,
+    "poster_path": "/p6wQxr1iX1eIkj83xKfBkDuNydO.jpg",
+    "production_companies": [
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 134922,
+        "logo_path": "/cIYitZ5Gyr3hPcfxYk60kgEfec6.png",
+        "name": "Media Asia",
+        "origin_country": "HK"
+      },
+      {
+        "id": 156921,
+        "logo_path": "/m5Q6N68lxCGegurXeApitSxmgnO.png",
+        "name": "NoWhere to Stop",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-09-19",
+        "episode_count": 37,
+        "id": 152467,
+        "name": "第 1 季",
+        "overview": "講述的香港警察淩風被控勾結毒販，殺死拍欄兼好友樊毅。為求清白，淩風潛逃。督察簡文珊是樊毅未婚妻，親自追捕。淩風得神秘女子林音相助，尋找真相不果，絕望之際，樊毅竟死而復生，為他洗脱嫌疑。一切仿似重回正軌，其實暗著大陰謀。為正義，淩風和簡文珊合力追查幕後黑手，一場黑與白的惡鬥，隨即展開. . . . . .",
+        "poster_path": "/okYbw6v8NFV5qrY5mjZIzLJIRKK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      },
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "凌风",
+          "credit_id": "5ed5178d5c071b001c2f47c1",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1255138,
+          "known_for_department": "Acting",
+          "name": "王陽明",
+          "original_name": "王陽明",
+          "popularity": 1.2012,
+          "profile_path": "/nQOR7SgqYD4JcdEcTWEERsQcgnm.jpg",
+          "character": "樊毅",
+          "credit_id": "64dfe6f5b77d4b114348bf94",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 137132,
+          "known_for_department": "Acting",
+          "name": "薛凱琪",
+          "original_name": "薛凱琪",
+          "popularity": 1.7886,
+          "profile_path": "/r6ITPNCDr2kbVgqVZgirpqoqrpD.jpg",
+          "character": "简文珊",
+          "credit_id": "64dfe7aae19de900adfc88fe",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2043247,
+          "known_for_department": "Acting",
+          "name": "陳瑾如",
+          "original_name": "Chen Jinru",
+          "popularity": 0.4277,
+          "profile_path": "/2aAFfWXtH53nZJgg8tRU7xK8Eiq.jpg",
+          "character": "唐可如",
+          "credit_id": "64dfe70ab77d4b11425fc4e7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4109064,
+          "known_for_department": "Acting",
+          "name": "李思函",
+          "original_name": "Chae Ri-eun",
+          "popularity": 0.2968,
+          "profile_path": "/fstQtpy5CLfQh5hwslhHWvThE2d.jpg",
+          "character": "凌雪",
+          "credit_id": "64dfe722aaec7103fbeae309",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1232672,
+          "known_for_department": "Acting",
+          "name": "梁靖琪",
+          "original_name": "梁靖琪",
+          "popularity": 1.2608,
+          "profile_path": "/tSIye8OaBmCzAr2xA2TaFItWuNT.jpg",
+          "character": "林音",
+          "credit_id": "5ed4f68cc4f552001dbd8093",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110846,
+          "known_for_department": "Acting",
+          "name": "梁漢文",
+          "original_name": "Edmond Leung",
+          "popularity": 1.0287,
+          "profile_path": "/kjbq0Xs1qlazEJ700t1VLEH2G0O.jpg",
+          "character": "裴天成",
+          "credit_id": "64dfe73c3710970139486d0e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1260505,
+          "known_for_department": "Acting",
+          "name": "特里查達·佩查拉",
+          "original_name": "ตรีชฎา เพชรรัตน์",
+          "popularity": 1.3009,
+          "profile_path": "/jvVcvfrNRlg3Wfzt5p8CdirFNuz.jpg",
+          "character": "DaDa",
+          "credit_id": "64dfe780e19de9011d5df1ca",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "简卓廷",
+          "credit_id": "64dfe807a3b5e6011c40fb7c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "达叔",
+          "credit_id": "64dfe81a5ab81a011c2ead45",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "翁振中",
+          "credit_id": "64dfe82fb77d4b11425fc528",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87944,
+          "known_for_department": "Acting",
+          "name": "羅家英",
+          "original_name": "羅家英",
+          "popularity": 2.2963,
+          "profile_path": "/7iyYjMjSzMSp5OMGVbbmIszpF9m.jpg",
+          "character": "翁振中",
+          "credit_id": "64dfe845aaec7103f7e39606",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 354515,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Shadow of Justice",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Diurnal Storm",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Storm Eclipse",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "蚀日风暴",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "蝕日風暴",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "canonical_series_id": 18,
+  "title": "君臨天下",
+  "english_title": "Secret Battle Of The Majesty",
+  "normalized_key": "君臨天下",
+  "md5": "1bf1c37486d277640012a981a4e05a8f",
+  "matched": true,
+  "query": "君臨天下",
+  "query_source": "title",
+  "tmdb_id": 85609,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3HXsd5FjRSb0NF9hNnNFniVXXh4.jpg",
+        "genre_ids": [
+          18,
+          10768,
+          9648
+        ],
+        "id": 85609,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "君臨天下",
+        "overview": "這是一部以康熙末年, 其九個兒子為皇位而明爭暗鬥為背景的清朝古裝戲，康熙九子權欲薰心，為奪皇位，不擇手段，骨肉互相殘害撕殺，展開了中國歷史上一段最腥風血雨的宮庭鬥爭。其間穿插武林爭鬥, 外族叛亂, 邊疆爭戰, 戰場殺敵等, 氣勢宏偉. 能兼顧文戲和武戲, 精妙的宮廷爭鬥和大氣的沙場爭戰的電視劇只怕很難再出其右了. 全劇的服飾均由專人設計，更遠赴中國陽春取景，戰爭場面浩蕩，將滿清皇朝國盛兵強的氣派盡現，逼真悦目。一部劇力萬鈞的重頭鉅制，劇情峯迴路轉，觀眾絕對不容錯過。",
+        "popularity": 7.1673,
+        "poster_path": "/lbd376Nn98o6jyNdF3h4BUwxL4j.jpg",
+        "first_air_date": "1994-07-01",
+        "softcore": false,
+        "name": "九王奪位",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eeIgapccnWOhOkI5gU7WZJfSmFz.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10768,
+          18,
+          10765
+        ],
+        "id": 45279,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "秦时明月",
+        "overview": "故事發生在戰國末年，荊軻將兒子荊天明託付給了天下第一劍客蓋聶，希望後者能夠保護自己的兒子不遭殘暴的秦始皇的毒手。蓋聶帶著荊天明一路逃亡，途中竟然將秦始皇派出的三百鐵騎打得落花流水，於是，丞相李斯出馬，謠言蠱惑了蓋聶的同門衞莊，希望藉衞莊之手，除掉蓋聶。\n\n一路上，蓋聶和荊天明結識了項少羽和高月等反秦能人誌士，一行人最終來到了墨家機關城，這是他們最後的堡壘。很快，衞莊就帶著大批此刻殺了過來，他甚至找到了墨家的死敵公輸仇，想要一舉拿下機關城。面對敵人猛烈的襲擊，蓋聶等人能夠獲得最終的勝利嗎？",
+        "popularity": 21.1016,
+        "poster_path": "/x48e2npV0eFTwDQhpt8qF7HUsLI.jpg",
+        "first_air_date": "2007-02-14",
+        "softcore": false,
+        "name": "秦時明月",
+        "vote_average": 8.579,
+        "vote_count": 19
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3HXsd5FjRSb0NF9hNnNFniVXXh4.jpg",
+    "created_by": [
+      {
+        "id": 1186247,
+        "credit_id": "6593d3f3fc31d371ac46d51d",
+        "name": "蕭笙",
+        "original_name": "蕭笙",
+        "gender": 2,
+        "profile_path": "/sdE7CnZq9BVIwrPBqMgVWgHY7uB.jpg"
+      }
+    ],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1994-07-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/secretbattleofthemajesty_111004/Secret-Battle-of-the-Majesty/",
+    "id": 85609,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-07-28",
+    "last_episode_to_air": {
+      "id": 1987016,
+      "name": "（大結局）性音醒覺後與文覺聯手刺殺雍正，惟事敗而亡。雍正十三年，苗欣奇蹟甦醒，雍正一償心願與弘曆、苗欣共聚天倫。雍正早料到苗欣會來報仇，終死在苗欣之手。雍正死後，苗欣削髮為尼；弘曆繼任皇位，改元乾隆。",
+      "overview": "（大結局）性音醒覺後與文覺聯手刺殺雍正，惟事敗而亡。雍正十三年，苗欣奇蹟甦醒，雍正一償心願與弘曆、苗欣共聚天倫。雍正早料到苗欣會來報仇，終死在苗欣之手。雍正死後，苗欣削髮為尼；弘曆繼任皇位，改元乾隆。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-07-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 2,
+      "show_id": 85609,
+      "still_path": null
+    },
+    "name": "九王奪位",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "君臨天下",
+    "overview": "這是一部以康熙末年, 其九個兒子為皇位而明爭暗鬥為背景的清朝古裝戲，康熙九子權欲薰心，為奪皇位，不擇手段，骨肉互相殘害撕殺，展開了中國歷史上一段最腥風血雨的宮庭鬥爭。其間穿插武林爭鬥, 外族叛亂, 邊疆爭戰, 戰場殺敵等, 氣勢宏偉. 能兼顧文戲和武戲, 精妙的宮廷爭鬥和大氣的沙場爭戰的電視劇只怕很難再出其右了. 全劇的服飾均由專人設計，更遠赴中國陽春取景，戰爭場面浩蕩，將滿清皇朝國盛兵強的氣派盡現，逼真悦目。一部劇力萬鈞的重頭鉅制，劇情峯迴路轉，觀眾絕對不容錯過。",
+    "popularity": 7.1673,
+    "poster_path": "/lbd376Nn98o6jyNdF3h4BUwxL4j.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-07-01",
+        "episode_count": 20,
+        "id": 115719,
+        "name": "君臨天下",
+        "overview": "這是一部以康熙末年, 其九個兒子為皇位而明爭暗鬥為背景的清朝古裝戲，康熙九子權欲薰心，為奪皇位，不擇手段，骨肉互相殘害撕殺，展開了中國歷史上一段最腥風血雨的宮庭鬥爭。其間穿插武林爭鬥, 外族叛亂, 邊疆爭戰, 戰場殺敵等, 氣勢宏偉. 能兼顧文戲和武戲, 精妙的宮廷爭鬥和大氣的沙場爭戰的電視劇只怕很難再出其右了。",
+        "poster_path": "/lbd376Nn98o6jyNdF3h4BUwxL4j.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1994-07-01",
+        "episode_count": 20,
+        "id": 115720,
+        "name": "君臨天下之血濺太和殿",
+        "overview": "“君臨天下”好評如潮，亞視成盛追擊，推出“君臨天下”之延續篇“血濺太和殿”，故事將雍正竄改遺詔得帝位、殺戮功臣的歷史搬上熒幕，劇情緊湊刺激、氣氛悲壯感人。一部萬眾矚目的歷史武俠劇鉅獻，觀眾不容錯過。",
+        "poster_path": "/5veLInCmHNpzXxAmO9zUWsqEGKo.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Video",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83631,
+          "known_for_department": "Acting",
+          "name": "徐錦江",
+          "original_name": "徐錦江",
+          "popularity": 4.4257,
+          "profile_path": "/cMz6Cnd16AQRSnYwVAW5KH6SKxb.jpg",
+          "character": "年羹尧",
+          "credit_id": "5c34bc2b0e0a2654b8d8a5da",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "爱新觉罗·胤禛",
+          "credit_id": "5fe2cc2e31644b003ff4ae89",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "文觉",
+          "credit_id": "5fe2cc50b2e0740040731f66",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "爱新觉罗·玄烨",
+          "credit_id": "5fe2cc5e160e73003ea74850",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2699762,
+          "known_for_department": "Acting",
+          "name": "甄志強",
+          "original_name": "甄志強",
+          "popularity": 1.0415,
+          "profile_path": "/rcmxqqAcmbTQ32Kw65NrVYIDoSq.jpg",
+          "character": "爱新觉罗·胤祯",
+          "credit_id": "6593d45da58902717f972e1c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125103,
+          "known_for_department": "Acting",
+          "name": "文頌嫻",
+          "original_name": "文頌嫻",
+          "popularity": 2.092,
+          "profile_path": "/hCSVR85GSucnwUvsuq6M0jmTwMY.jpg",
+          "character": "恭蕙格格",
+          "credit_id": "6593d466028f147694c6fe98",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139045,
+          "known_for_department": "Acting",
+          "name": "吳廷燁",
+          "original_name": "吳廷燁",
+          "popularity": 1.516,
+          "profile_path": "/m5xPhFT6li4ZasJzVAZAgBWnPw3.jpg",
+          "character": "爱新觉罗·胤禩",
+          "credit_id": "6593d46fce4ddc6cd37f3ed4",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395296,
+          "known_for_department": "Acting",
+          "name": "蔡曉儀",
+          "original_name": "蔡曉儀",
+          "popularity": 1.343,
+          "profile_path": "/wgHfHiRsFBxawFAYuZuwN6GzvCH.jpg",
+          "character": "苗欣",
+          "credit_id": "6593d477e004a66cec1897d9",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "爱新觉罗·胤禔",
+          "credit_id": "6593d489028f147823c5bc90",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1361023,
+          "known_for_department": "Acting",
+          "name": "金山",
+          "original_name": "金山",
+          "popularity": 0.8173,
+          "profile_path": null,
+          "character": "戴铎",
+          "credit_id": "6593d4911cac8c65850c2cd1",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2547328,
+          "known_for_department": "Acting",
+          "name": "馬宗德",
+          "original_name": "馬宗德",
+          "popularity": 0.9671,
+          "profile_path": "/3racvCC0BoyP5eRZwvYbsRs2gkH.jpg",
+          "character": "性音",
+          "credit_id": "6593d498ebb99d5f1a9e94fc",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1071544,
+          "known_for_department": "Acting",
+          "name": "區淑貞",
+          "original_name": "區淑貞",
+          "popularity": 0.4296,
+          "profile_path": "/3ReQpppsQkKtXMVjosw7WC31R5Q.jpg",
+          "character": "佟舒兰",
+          "credit_id": "6593d4a151a64e02e2f53743",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 271830,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "君临天下之九龙夺嫡",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "九王夺位",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "君临天下之九龙夺位",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Secret Battle of the Majesty",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

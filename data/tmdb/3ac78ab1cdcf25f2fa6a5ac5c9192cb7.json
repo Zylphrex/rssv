@@ -1,0 +1,233 @@
+{
+  "canonical_series_id": 1198,
+  "title": "唱錢",
+  "english_title": "Music Money Monster",
+  "normalized_key": "唱錢",
+  "md5": "3ac78ab1cdcf25f2fa6a5ac5c9192cb7",
+  "matched": true,
+  "query": "唱錢",
+  "query_source": "title",
+  "tmdb_id": 312358,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tftJBf8fqeBm05yzlxBZ4JUIfuy.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 312358,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "唱錢",
+        "overview": "挑戰音域的極限、拍子的精準，全新互動音樂遊戲節目《唱錢》由森美、Eric Kwok、李茵彤任主持，以專業音準分析系統考驗參賽者。\n\n九宮格代表九個難度等級，參賽者每當連成一線「過三關」，可選擇提款離場、繼續挑戰，甚至是最難的Monster關卡。一旦過關失敗，獎金即歸零！\n\n素人版獨自闖關，力爭最高十萬元獎金。明星版為觀眾謀福利，而觀眾參與直播間互動，狂撳Emoji為參賽歌手打氣，同時有機會贏取獎金、禮品。",
+        "popularity": 2.8422,
+        "poster_path": "/4OVe66zjGdcwLihD3EHj1rxkAHF.jpg",
+        "first_air_date": "2026-01-24",
+        "softcore": false,
+        "name": "唱錢",
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tftJBf8fqeBm05yzlxBZ4JUIfuy.jpg",
+    "created_by": [
+      {
+        "id": 1467341,
+        "credit_id": "6976af0a018f5cfc31eaf544",
+        "name": "郭偉亮",
+        "original_name": "郭偉亮",
+        "gender": 2,
+        "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg"
+      },
+      {
+        "id": 1022020,
+        "credit_id": "6976af130f150cbbc8088cb9",
+        "name": "森美",
+        "original_name": "森美",
+        "gender": 2,
+        "profile_path": "/nNEMLu1IX04ytXkYGs2NTfP2Dfe.jpg"
+      },
+      {
+        "id": 5962315,
+        "credit_id": "6976af21bf73de6874a3869b",
+        "name": "李茵彤",
+        "original_name": "李茵彤",
+        "gender": 0,
+        "profile_path": "/tUg6cJwsGqeCXeMyN32GHVzr1Pf.jpg"
+      }
+    ],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "2026-01-24",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/musicmoneymonster_145287/%E5%94%B1%E9%8C%A2/",
+    "id": 312358,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-05",
+    "last_episode_to_air": {
+      "id": 7662905,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-05",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 312358,
+      "still_path": "/a8kDgvif6jfWRQcRIAlljionqhr.jpg"
+    },
+    "name": "唱錢",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "唱錢",
+    "overview": "挑戰音域的極限、拍子的精準，全新互動音樂遊戲節目《唱錢》由森美、Eric Kwok、李茵彤任主持，以專業音準分析系統考驗參賽者。\n\n九宮格代表九個難度等級，參賽者每當連成一線「過三關」，可選擇提款離場、繼續挑戰，甚至是最難的Monster關卡。一旦過關失敗，獎金即歸零！\n\n素人版獨自闖關，力爭最高十萬元獎金。明星版為觀眾謀福利，而觀眾參與直播間互動，狂撳Emoji為參賽歌手打氣，同時有機會贏取獎金、禮品。",
+    "popularity": 2.8422,
+    "poster_path": "/4OVe66zjGdcwLihD3EHj1rxkAHF.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-01-24",
+        "episode_count": 30,
+        "id": 497110,
+        "name": "第一季",
+        "overview": "挑戰音域的極限、拍子的精準，全新互動音樂遊戲節目《唱錢》由森美、Eric Kwok、李茵彤任主持，以專業音準分析系統考驗參賽者。九宮格代表九個難度等級，參賽者每當連成一線「過三關」，可選擇提款離場、繼續挑戰，甚至是最難的Monster關卡。一旦過關失敗，獎金即歸零！素人版獨自闖關，力爭最高十萬元獎金。明星版為觀眾謀福利，而觀眾參與直播間互動，狂撳Emoji為參賽歌手打氣，同時有機會贏取獎金、禮品。",
+        "poster_path": "/4OVe66zjGdcwLihD3EHj1rxkAHF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Video",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1022020,
+          "known_for_department": "Acting",
+          "name": "森美",
+          "original_name": "森美",
+          "popularity": 1.5636,
+          "profile_path": "/nNEMLu1IX04ytXkYGs2NTfP2Dfe.jpg",
+          "character": "主持",
+          "credit_id": "69767e0d860fce5007106900",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1467341,
+          "known_for_department": "Acting",
+          "name": "郭偉亮",
+          "original_name": "郭偉亮",
+          "popularity": 0.9425,
+          "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg",
+          "character": "主持",
+          "credit_id": "69767e268cfdc03f67088c5b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5962315,
+          "known_for_department": "Acting",
+          "name": "李茵彤",
+          "original_name": "李茵彤",
+          "popularity": 0.3103,
+          "profile_path": "/tUg6cJwsGqeCXeMyN32GHVzr1Pf.jpg",
+          "character": "主持",
+          "credit_id": "69767e30db19064cd0eaf470",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6597366,
+          "known_for_department": "Acting",
+          "name": "侯雋熙",
+          "original_name": "侯雋熙",
+          "popularity": 0.1736,
+          "profile_path": "/gXDoDYrcd1GhqLrZIfZUH5CuFK4.jpg",
+          "character": "",
+          "credit_id": "6aedc3d7684645c3863d1273",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "唱钱",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Music Money Monster",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

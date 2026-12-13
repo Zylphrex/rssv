@@ -1,0 +1,833 @@
+{
+  "canonical_series_id": 512,
+  "title": "齊木楠雄的災難",
+  "english_title": "Psychic Kusuo",
+  "normalized_key": "齊木楠雄的災難",
+  "md5": "361fefec789b4ea2247fc2d80348938f",
+  "matched": true,
+  "query": "齊木楠雄的災難",
+  "query_source": "title",
+  "tmdb_id": 67676,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hI76O9slOz3vPkhQWWQoN36WyhG.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10765
+        ],
+        "id": 67676,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "斉木楠雄のΨ難",
+        "overview": "高二生齊木楠雄從小就發誓絕對不告訴任何人自己擁有心靈超能力，但這項才能還是處處對他的生活造成麻煩。",
+        "popularity": 29.6571,
+        "poster_path": "/atG4B4SgUUC1VQENQV4Y1TwiNE2.jpg",
+        "first_air_date": "2016-07-11",
+        "softcore": false,
+        "name": "齊木楠雄的災難",
+        "vote_average": 8.261,
+        "vote_count": 406
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/A4e4LG9kOXaQ8SYKoORGACKajSR.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 97009,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "斉木楠雄のΨ難 Ψ始動編",
+        "overview": "齊木和他那羣自稱是朋友的傢伙回來了，而且帶來更多的超能力不幸事件。他之前遇到的麻煩已經夠多了，現在卻又有更多麻煩要纏上他。",
+        "popularity": 9.1863,
+        "poster_path": "/vzTn8KKiuEhf9HyXXbPbbTySZve.jpg",
+        "first_air_date": "2019-12-30",
+        "softcore": false,
+        "name": "齊木楠雄的災難：再始動",
+        "vote_average": 7.475,
+        "vote_count": 80
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hI76O9slOz3vPkhQWWQoN36WyhG.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2016-07-11",
+    "genres": [
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "http://www.saikikusuo.com",
+    "id": 67676,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2018-06-27",
+    "last_episode_to_air": {
+      "id": 1513109,
+      "name": "看穿差異！完美美少女的試煉",
+      "overview": "照橋為維持自己的完美美少女形象一直在努力，為了在同學們面前展現自己温柔的一面，她竟然把全校同學的名字都背了下來。某天她無意間誇了一個男生換了新發型，這件事傳出去後很多男生都換了發型希望照橋能贊美自己。照橋為了不破壞自己的形象開始不眠不休的記錄同學們的各種信息，不料最後體力不支竟然在眾人面前暈倒了。",
+      "vote_average": 7.667,
+      "vote_count": 3,
+      "air_date": "2018-06-27",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 2,
+      "show_id": 67676,
+      "still_path": "/nodUoDBuYM5H0mM9EKKPSy4U2Y4.jpg"
+    },
+    "name": "齊木楠雄的災難",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 98,
+        "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+        "name": "TV Tokyo",
+        "origin_country": "JP"
+      },
+      {
+        "id": 252,
+        "logo_path": "/zFZ5KCuvx7K0vP9XgGcidfXjuUd.png",
+        "name": "TV Aichi",
+        "origin_country": "JP"
+      },
+      {
+        "id": 822,
+        "logo_path": "/gOlBe3BMo5WJHeUlWBBfKawgdiO.png",
+        "name": "TVQ",
+        "origin_country": "JP"
+      },
+      {
+        "id": 824,
+        "logo_path": "/6foQmoPac7WCDnDuDbuCZklmDuA.png",
+        "name": "TV Osaka",
+        "origin_country": "JP"
+      },
+      {
+        "id": 938,
+        "logo_path": "/f12LLqBVFnDVIY8HidhWEitI77c.png",
+        "name": "TVh",
+        "origin_country": "JP"
+      },
+      {
+        "id": 2064,
+        "logo_path": "/qi4L1ffRabF5LJqVimCaaUYpeSj.png",
+        "name": "TSC",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 48,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "斉木楠雄のΨ難",
+    "overview": "高二生齊木楠雄從小就發誓絕對不告訴任何人自己擁有心靈超能力，但這項才能還是處處對他的生活造成麻煩。",
+    "popularity": 29.6571,
+    "poster_path": "/atG4B4SgUUC1VQENQV4Y1TwiNE2.jpg",
+    "production_companies": [
+      {
+        "id": 11884,
+        "logo_path": "/tHzHPSKdmLT5zCdqFbcmHzZvRIc.png",
+        "name": "J.C.STAFF",
+        "origin_country": "JP"
+      },
+      {
+        "id": 12655,
+        "logo_path": "/dfGqf2NoMVPrDywDL90D5HAhBlW.png",
+        "name": "Shogakukan-Shueisha Productions",
+        "origin_country": "JP"
+      },
+      {
+        "id": 95809,
+        "logo_path": "/5ac8LhghlxYKbPSwbXJkgrNfjGF.png",
+        "name": "EGG FIRM",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "JP",
+        "name": "Japan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-12-28",
+        "episode_count": 2,
+        "id": 115145,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/znuKwFkeMijtw9CCR14eWIkRI7u.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-07-11",
+        "episode_count": 24,
+        "id": 79808,
+        "name": "齊木楠雄的災難",
+        "overview": "齊木楠雄為了擁有正常的高中生活，決定隱藏自己強大的超能力，但身邊古怪的同學就是不讓他好過。",
+        "poster_path": "/atG4B4SgUUC1VQENQV4Y1TwiNE2.jpg",
+        "season_number": 1,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2018-01-17",
+        "episode_count": 24,
+        "id": 97609,
+        "name": "齊木楠雄的災難 第二季",
+        "overview": "楠雄繼續嘗試過平穩正常的生活，但身邊的怪咖同學又讓他難以隱藏各種超能力了。",
+        "poster_path": "/eBpQGVBLIHauba1MzYzfn7ea9jV.jpg",
+        "season_number": 2,
+        "vote_average": 7.7
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.261,
+    "vote_count": 406,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 93801,
+          "known_for_department": "Acting",
+          "name": "神谷浩史",
+          "original_name": "神谷浩史",
+          "popularity": 5.2728,
+          "profile_path": "/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg",
+          "character": "Saiki Kusuo (voice)",
+          "credit_id": "5f1ef9870e597b003441a8bc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254671,
+          "known_for_department": "Acting",
+          "name": "茅野愛衣",
+          "original_name": "茅野愛衣",
+          "popularity": 5.2932,
+          "profile_path": "/l8ywp387rfdAS7mOExe3cEZnsk0.jpg",
+          "character": "Teruhashi Kokomi (voice)",
+          "credit_id": "5f1ef9b7eb79c20035f450f8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1296667,
+          "known_for_department": "Acting",
+          "name": "內田真禮",
+          "original_name": "内田真礼",
+          "popularity": 5.056,
+          "profile_path": "/lrcxZXkIgHU55dMs8C4DKkUohqJ.jpg",
+          "character": "Mera Chisato (voice)",
+          "credit_id": "5f1efa89511d09003676a938",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253008,
+          "known_for_department": "Acting",
+          "name": "細谷佳正",
+          "original_name": "細谷佳正",
+          "popularity": 5.1258,
+          "profile_path": "/lUR5oN1LrqGgp25IOcI1qOH1Ud5.jpg",
+          "character": "Kuboyasu Aren (voice)",
+          "credit_id": "5f1efaa40bb0760033f44646",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1210634,
+          "known_for_department": "Acting",
+          "name": "島崎信長",
+          "original_name": "島﨑信長",
+          "popularity": 5.175,
+          "profile_path": "/qke5rZusHsjSlvB0NKlJ5dQF5D.jpg",
+          "character": "Kaidou Shun (voice)",
+          "credit_id": "5f1efa260bb0760035fb458a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 149894,
+          "known_for_department": "Acting",
+          "name": "梶裕貴",
+          "original_name": "梶裕貴",
+          "popularity": 7.0054,
+          "profile_path": "/8wKdPV11IwowfwoqGqMMNt9hmp6.jpg",
+          "character": "Akechi Touma (voice)",
+          "credit_id": "5f1efaf01cc4ff003213c3cc",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 934841,
+          "known_for_department": "Acting",
+          "name": "松風雅也",
+          "original_name": "松風雅也",
+          "popularity": 1.7641,
+          "profile_path": "/tUd3ybETFz4hBGLnaqt3VreGeDJ.jpg",
+          "character": "Saiko Metori (voice)",
+          "credit_id": "5f1efab707a8080034848da5",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1241498,
+          "known_for_department": "Acting",
+          "name": "小野大輔",
+          "original_name": "小野大輔",
+          "popularity": 5.1161,
+          "profile_path": "/5rjl28lx84JjRS0hzq3Ajvx2dhp.jpg",
+          "character": "Nendou Riki (voice)",
+          "credit_id": "5f1ef9fd0bb0760034fe33f2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 203268,
+          "known_for_department": "Acting",
+          "name": "田村由香里",
+          "original_name": "田村ゆかり",
+          "popularity": 4.0325,
+          "profile_path": "/AigHQPetpcKee62ekHsYFSpQeWE.jpg",
+          "character": "Yumehara Chiyo (voice)",
+          "credit_id": "5f1efa5707a808003686188c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1248340,
+          "known_for_department": "Acting",
+          "name": "戶松遙",
+          "original_name": "戸松遥",
+          "popularity": 4.3741,
+          "profile_path": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg",
+          "character": "Kusuko (voice)",
+          "credit_id": "5f1ef9a10e597b003441a8d8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1256603,
+          "known_for_department": "Acting",
+          "name": "花江夏樹",
+          "original_name": "花江夏樹",
+          "popularity": 5.862,
+          "profile_path": "/alTb0DlcPIbcwM08WSmxFai58sd.jpg",
+          "character": "Toritsuka Reita (voice)",
+          "credit_id": "5f1efa7a66a7c3003606ba6c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1161472,
+          "known_for_department": "Acting",
+          "name": "市道真央",
+          "original_name": "市道真央",
+          "popularity": 5.597,
+          "profile_path": "/a3cflYtrlFK0LXfWODgLDO7E7CP.jpg",
+          "character": "Rifuta Imu (voice)",
+          "credit_id": "5f1efac50e597b003441ab96",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224413,
+          "known_for_department": "Acting",
+          "name": "日野聰",
+          "original_name": "日野聡",
+          "popularity": 4.7436,
+          "profile_path": "/8ZJIiwIVF2zDyyFr7oXewj0eEuu.jpg",
+          "character": "Hairo Kineshi (voice)",
+          "credit_id": "5f1efa440bb0760033f44642",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 225999,
+          "known_for_department": "Acting",
+          "name": "喜多村英梨",
+          "original_name": "喜多村英梨",
+          "popularity": 5.1206,
+          "profile_path": "/6aclsUgkBYm0868ZDyqegGHKTZt.jpg",
+          "character": "Aiura Mikoto (voice)",
+          "credit_id": "5f1efad80e597b00334633b4",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1907461,
+          "known_for_department": "Editing",
+          "name": "新見元希",
+          "original_name": "新見元希",
+          "popularity": 0.4712,
+          "profile_path": null,
+          "credit_id": "6a6e0cb7958a79021d966f8d",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1935822,
+          "known_for_department": "Camera",
+          "name": "大河內喜夫",
+          "original_name": "大河内喜夫",
+          "popularity": 0.3473,
+          "profile_path": null,
+          "credit_id": "6a6e0c9f833f38edca9b19c1",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3762755,
+          "known_for_department": "Production",
+          "name": "荻原麻衣",
+          "original_name": "荻原麻衣",
+          "popularity": 0.2503,
+          "profile_path": null,
+          "credit_id": "6a6e0b751543862ab5220ff2",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2400954,
+          "known_for_department": "Sound",
+          "name": "穴井健太郎",
+          "original_name": "穴井健太郎",
+          "popularity": 0.3841,
+          "profile_path": null,
+          "credit_id": "6a6e0b6cabd85e2bbf543cd4",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2393581,
+          "known_for_department": "Production",
+          "name": "清田創也",
+          "original_name": "清田創也",
+          "popularity": 0.4582,
+          "profile_path": null,
+          "credit_id": "6a6e0b612d0b966fc3246bd6",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2814128,
+          "known_for_department": "Production",
+          "name": "宮城惣次",
+          "original_name": "宮城惣次",
+          "popularity": 0.6729,
+          "profile_path": null,
+          "credit_id": "6a6e0b572276e83afb66b642",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6085057,
+          "known_for_department": "Production",
+          "name": "內田康史",
+          "original_name": "内田康史",
+          "popularity": 0.093,
+          "profile_path": null,
+          "credit_id": "6a6e0b251f9025c5b39b1b6e",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3017958,
+          "known_for_department": "Production",
+          "name": "伊藤香織",
+          "original_name": "伊藤香織",
+          "popularity": 0.4044,
+          "profile_path": null,
+          "credit_id": "6a6e0b14496e0e5867966e06",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4164832,
+          "known_for_department": "Production",
+          "name": "藤井貴大",
+          "original_name": "藤井貴大",
+          "popularity": 0.6515,
+          "profile_path": "/sCT0T5t6c1UnOdd7Pe4z5NJw5bh.jpg",
+          "credit_id": "6a6e0b0a0f4158ba0566b4df",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2400955,
+          "known_for_department": "Sound",
+          "name": "大隅啟良",
+          "original_name": "大隅啓良",
+          "popularity": 0.5681,
+          "profile_path": null,
+          "credit_id": "6a6e08c3833f38edca9b1959",
+          "department": "Sound",
+          "job": "Music Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2400954,
+          "known_for_department": "Sound",
+          "name": "穴井健太郎",
+          "original_name": "穴井健太郎",
+          "popularity": 0.3841,
+          "profile_path": null,
+          "credit_id": "6a6e08bbfe76e92dfa220f24",
+          "department": "Sound",
+          "job": "Music Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 570486,
+          "known_for_department": "Sound",
+          "name": "明田川仁",
+          "original_name": "明田川仁",
+          "popularity": 1.7519,
+          "profile_path": null,
+          "credit_id": "6a6e08a974bd1e9d239b1abe",
+          "department": "Sound",
+          "job": "Sound Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3915766,
+          "known_for_department": "Visual Effects",
+          "name": "舩橋美香",
+          "original_name": "舩橋美香",
+          "popularity": 0.4796,
+          "profile_path": null,
+          "credit_id": "6a6e089574bd1e9d239b1a97",
+          "department": "Visual Effects",
+          "job": "Color Designer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2012173,
+          "known_for_department": "Art",
+          "name": "明石聖子",
+          "original_name": "明石聖子",
+          "popularity": 0.434,
+          "profile_path": null,
+          "credit_id": "6a6e088e2feef709fb966d32",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3389905,
+          "known_for_department": "Production",
+          "name": "村松紗也子",
+          "original_name": "村松紗也子",
+          "popularity": 0.3376,
+          "profile_path": null,
+          "credit_id": "695c5253f6df9d7d3edc2aec",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1888024,
+          "known_for_department": "Sound",
+          "name": "和田義之",
+          "original_name": "YOFFY",
+          "popularity": 0.2219,
+          "profile_path": null,
+          "credit_id": "6647aeb0a17f2bc5d62e0857",
+          "department": "Sound",
+          "job": "Music"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1067790,
+          "known_for_department": "Directing",
+          "name": "櫻井弘明",
+          "original_name": "桜井弘明",
+          "popularity": 0.5497,
+          "profile_path": null,
+          "credit_id": "6647af29a18e8a40c6630505",
+          "department": "Directing",
+          "job": "Series Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1889814,
+          "known_for_department": "Sound",
+          "name": "今城龍寬",
+          "original_name": "IMAJO",
+          "popularity": 0.2536,
+          "profile_path": null,
+          "credit_id": "6647aeb8e6c96615f3a5db28",
+          "department": "Sound",
+          "job": "Music"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1673834,
+          "known_for_department": "Writing",
+          "name": "麻生週一",
+          "original_name": "麻生周一",
+          "popularity": 0.3742,
+          "profile_path": null,
+          "credit_id": "58c9b8e3c3a36818d100027c",
+          "department": "Writing",
+          "job": "Comic Book"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt6354518",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 313435,
+      "tvrage_id": null,
+      "wikidata_id": "Q55229501",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": "saikikusuo_PR"
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CH",
+          "title": "The Disastrous Life of Saiki K.",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IL",
+          "title": "חייו הרי האסון של סאיקי ק",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IL",
+          "title": "חייו הרי האסון של סאיקי ק.",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Saiki Kusuo no Ψ-nan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Saiki Kusuo no Psi Nan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Saiki Kusuo no Sainan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Saiki Kusuo no Psi-nan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "UA",
+          "title": "Злощасне життя псионіка Сайкі Кусуо",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "IN",
+          "rating": "U/A 13+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "6"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "10"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "15+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TH",
+          "rating": "น 13+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IT",
+          "rating": "T"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MY",
+          "rating": "P13"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NZ",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "7"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "13+"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "canonical_series_id": 668,
+  "title": "秀才愛上兵2",
+  "english_title": "The Gentle Crackdown 2",
+  "normalized_key": "秀才愛上兵2",
+  "md5": "21d0bf61a78cbb9677df7184eecbc40d",
+  "matched": true,
+  "query": "秀才愛上兵2",
+  "query_source": "title",
+  "tmdb_id": 15916,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o4UvmSd3DO2XhAxlQphbRzCsaDh.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 15916,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "秀才愛上兵",
+        "overview": "明朝洪武年間，良材縣農官陳忠之女陳細妹 繼承了亡父的遺志，從小便有鋤強扶弱之心，義字當頭，成為良材縣人見人愛的女護農。大利米店老闆謝蒼天 為感激聖上禦賜九龍白玉碗，而將其子取名為謝皇上 。謝皇上文採風流，自恃聰明絕頂，勢要成為良材縣為民請命的好官。謝蒼天雖唯利是圖，但為圓其子心願，不惜重金捐官，讓謝皇上當上了農官，還聘請了發誓不説話的師爺戴從文 和幾名惡衙差給他。戴從文才高八鬥，料事如神。在他的幫助下，謝皇上屢破奇案，兩人惺惺相惜，合作默契，關係更為密切。此後，謝皇上接受戴從文的建議消解了與陳細妹的誤會，並聘請她作為女護農。",
+        "popularity": 6.8018,
+        "poster_path": "/4V7UFL3TMeY7LnDc44nrtpv5iH9.jpg",
+        "first_air_date": "2008-01-21",
+        "softcore": false,
+        "name": "秀才愛上兵",
+        "vote_average": 6.5,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/o4UvmSd3DO2XhAxlQphbRzCsaDh.jpg",
+    "created_by": [
+      {
+        "id": 1643639,
+        "credit_id": "5dd74e04b5bc210016c29a98",
+        "name": "劉家豪",
+        "original_name": "劉家豪",
+        "gender": 2,
+        "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2008-01-21",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thegentlecrackdownii0001_118258/The-Gentle-Crackdown-II/",
+    "id": 15916,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-02-15",
+    "last_episode_to_air": {
+      "id": 1991515,
+      "name": "昔日恩仇構成殺機大結局",
+      "overview": "謝皇上憑蛛絲馬跡成功破案，真兇原來是大海表弟麥秋生與其兒子，因當年大海恩將仇報見死不救，令麥家四人活活餓死。清庭雖沒殺人，但亦因禁錮他人而被杖打五十板。細妺終告甦醒，但卻失去了在謝家生活的記憶，更説出不曾喜歡過謝皇上。謝皇上從蒼天口中得知，原來「報夢」之事出自從文相助，更明白他早前是刻意疎遠大家以防對頭官員為難眾人。想不到此時鎮南竟帶一位不速之客重回良材縣，蒼天正不客氣與該人交談後，始發覺他原來就是當今聖上朱元璋。聖上到訪謝家，更説出已用聖旨召從文到此地相聚，謝皇上欲派細妹阻止從文卻不果。聖上向從文提問，從文知大勢已去，向聖上説出一切皆自己所為，不欲牽聯其他人。謝皇上挺身而出為好友辯護，但被鎮南一一駁斥，當鎮南沾沾自喜之際，想不到聖上卻説出已知他的一眾惡行，下旨將他拿下。從文在獄中回想種種之時，細妺提醒他時辰已到。刑場上，謝皇上見死囚已到，即下令處決。從文發現自己到了郊外，原來得聖上默許，謝皇上安排從文遠走他鄉。事件一一解決，良材縣眾人又將注意力轉回到謝皇上與細妹身上。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-02-15",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15916,
+      "still_path": null
+    },
+    "name": "秀才愛上兵",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "秀才愛上兵",
+    "overview": "明朝洪武年間，良材縣農官陳忠之女陳細妹 繼承了亡父的遺志，從小便有鋤強扶弱之心，義字當頭，成為良材縣人見人愛的女護農。大利米店老闆謝蒼天 為感激聖上禦賜九龍白玉碗，而將其子取名為謝皇上 。謝皇上文採風流，自恃聰明絕頂，勢要成為良材縣為民請命的好官。謝蒼天雖唯利是圖，但為圓其子心願，不惜重金捐官，讓謝皇上當上了農官，還聘請了發誓不説話的師爺戴從文 和幾名惡衙差給他。戴從文才高八鬥，料事如神。在他的幫助下，謝皇上屢破奇案，兩人惺惺相惜，合作默契，關係更為密切。此後，謝皇上接受戴從文的建議消解了與陳細妹的誤會，並聘請她作為女護農。",
+    "popularity": 6.8018,
+    "poster_path": "/4V7UFL3TMeY7LnDc44nrtpv5iH9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-01-21",
+        "episode_count": 20,
+        "id": 27349,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vjhde9slAbi2FMQDlyeR42Nu7qm.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "谢皇上 Tse Wong-Sheung",
+          "credit_id": "52583bb5760ee36aaa9a0e32",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174030,
+          "known_for_department": "Acting",
+          "name": "鄭希怡",
+          "original_name": "鄭希怡",
+          "popularity": 1.8549,
+          "profile_path": "/k3jvVW2KvtXXLOUTiRPjO65aLDC.jpg",
+          "character": "陈细妹 Chan Sai-Mui",
+          "credit_id": "5dd74e6112aabc00138d4e94",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "戴从文 Dai Tsung-Man",
+          "credit_id": "5dd74e7228723c0012528bef",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "谢苍天 Tse Chong-Tin",
+          "credit_id": "5dd74e7a12aabc00118d5332",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334856,
+          "known_for_department": "Acting",
+          "name": "羅冠蘭",
+          "original_name": "羅冠蘭",
+          "popularity": 1.5474,
+          "profile_path": "/ed9wfTluBR4ZgMj8HpvHeqHiGU0.jpg",
+          "character": "游玉兰 Yau Yuk-Lan",
+          "credit_id": "5dd74e9a8566d200151ed9b3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "苏镇东 So Chun Tung",
+          "credit_id": "627e2fb5873f0000a9e11cf6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "苏镇南 So Chun Tung",
+          "credit_id": "627e2fc5006eee3428a3f135",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "祝清庭 Chuk Ching-Tung",
+          "credit_id": "5dd74eab7a3c520015f167f0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "唐水 Tong Shui",
+          "credit_id": "5dd74ebeb5bc210016c29c14",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "唐大海 Tong Dahai",
+          "credit_id": "627e43a5fd140b00acc27aad",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "唐依 Tong Yi",
+          "credit_id": "5dd74ed33faba00013f81e58",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "麦帅 Mak Sui",
+          "credit_id": "627e30d0ad59b5133e8ad1c1",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "何粉 Ho Fun",
+          "credit_id": "627e3312dcf87500a2f6552e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394601,
+          "known_for_department": "Acting",
+          "name": "李啟傑",
+          "original_name": "李啟傑",
+          "popularity": 0.7566,
+          "profile_path": "/zKkUnFx6tW3ymTMirOxuDNHRZ3z.jpg",
+          "character": "伊面 Yee Mein",
+          "credit_id": "627e3390caa50800ac6364d0",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3547534,
+          "known_for_department": "Acting",
+          "name": "伍文生",
+          "original_name": "伍文生",
+          "popularity": 0.4698,
+          "profile_path": "/tL7Ls5uwqnJplzaEmTm2tIeAZMH.jpg",
+          "character": "范一 Fan Yat",
+          "credit_id": "627e359e5aadc41362e6e79b",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3547602,
+          "known_for_department": "Acting",
+          "name": "沈穎婷",
+          "original_name": "沈穎婷",
+          "popularity": 0.3641,
+          "profile_path": "/ppTT6satklwoWCMXLKJkUPWQWKU.jpg",
+          "character": "香水 Xiang Shui",
+          "credit_id": "627e442d873f000050f31d80",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "徐耀成 Xiu Yaocheng",
+          "credit_id": "5dd74ecb28723c18ad520516",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118355,
+          "known_for_department": "Directing",
+          "name": "李力持",
+          "original_name": "李力持",
+          "popularity": 1.5242,
+          "profile_path": "/cm7st03PT5oFzyM89616OQF8yBg.jpg",
+          "character": "雷飞龙",
+          "credit_id": "627e7176ad59b5133cd967a8",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "雷老虎",
+          "credit_id": "627e7186fd140b0069d855af",
+          "order": 18
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "5dd74e1028723c0014539cd4",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/02wbbz8",
+      "freebase_id": "/en/the_gentle_crackdown_ii",
+      "tvdb_id": 102131,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

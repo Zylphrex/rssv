@@ -1,0 +1,249 @@
+{
+  "canonical_series_id": 1135,
+  "title": "Chill Club",
+  "english_title": "",
+  "normalized_key": "chillclub",
+  "md5": "d4313b88f92f44866528ee5f4b922f7f",
+  "matched": true,
+  "query": "Chill Club",
+  "query_source": "title",
+  "tmdb_id": 254247,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o3yCG9SJIJAsUmcBhnJPOBeMp0j.jpg",
+        "genre_ids": [],
+        "id": 254247,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "Chill Club",
+        "overview": "不同年代也會誕生著不同的流行曲。開心時，你會聽著某些流行曲；悲傷時，你會聽著某些流行曲，這些流行曲總伴隨著你我長成。《Chill Club》透過主持駱振偉，聯同每集不同嘉賓，唱出不同年代的流行曲，重塑各個觀眾對那些流行曲的情懷及回憶。而且，每一集都會有「新歌推介」，令觀眾也可得知現時最新的流行曲。",
+        "popularity": 5.229,
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "first_air_date": "2019-10-27",
+        "softcore": false,
+        "name": "Chill Club",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q4Z7mSe0uFRSg7NaZy3tVWa5eAx.jpg",
+        "genre_ids": [],
+        "id": 322649,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "CHILL CLUB 推介",
+        "overview": "Chill Club 為你帶來本地流行音樂，細聽港的歌聲。",
+        "popularity": 8.5334,
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "first_air_date": "2020-05-25",
+        "softcore": false,
+        "name": "CHILL CLUB 推介",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/o3yCG9SJIJAsUmcBhnJPOBeMp0j.jpg",
+    "created_by": [
+      {
+        "id": 4271890,
+        "credit_id": "6640e429626c01693eff60cc",
+        "name": "邱彥筒",
+        "original_name": "邱彥筒",
+        "gender": 1,
+        "profile_path": "/hh2jEFHTy4iEDtBNAkKf8OmxWLx.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2019-10-27",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/chill-club",
+    "id": 254247,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-05-12",
+    "last_episode_to_air": {
+      "id": 7286940,
+      "name": "張崇基 張崇德 黃劍文",
+      "overview": "提子粵語流行曲，不得不提及黃霑先生。今集《Chill Club》的主題就是「向黃霑致敬」。今集邀請到張崇基、張崇德唱出黃霑先生的作品，包括︰《當年情》、《明星》等等作品。今集新歌推介，由黃劍文唱出他的歌曲《缺氧》唱給各位觀眾聽。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-05-12",
+      "episode_number": 5,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 254247,
+      "still_path": "/v7MJHXezXbomWPd05928y53mJSU.jpg"
+    },
+    "name": "Chill Club",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 307,
+    "number_of_seasons": 9,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "Chill Club",
+    "overview": "不同年代也會誕生著不同的流行曲。開心時，你會聽著某些流行曲；悲傷時，你會聽著某些流行曲，這些流行曲總伴隨著你我長成。《Chill Club》透過主持駱振偉，聯同每集不同嘉賓，唱出不同年代的流行曲，重塑各個觀眾對那些流行曲的情懷及回憶。而且，每一集都會有「新歌推介」，令觀眾也可得知現時最新的流行曲。",
+    "popularity": 5.229,
+    "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      },
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2019-10-27",
+        "episode_count": 15,
+        "id": 393422,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 15,
+        "id": 393424,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 15,
+        "id": 393425,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 15,
+        "id": 393426,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 52,
+        "id": 516990,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 48,
+        "id": 516992,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 48,
+        "id": 516994,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 7,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 44,
+        "id": 517002,
+        "name": "第 8 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 8,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 55,
+        "id": 517003,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 9,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

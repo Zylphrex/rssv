@@ -1,0 +1,175 @@
+{
+  "canonical_series_id": 1185,
+  "title": "同鄉同味",
+  "english_title": "The Hometown Taste",
+  "normalized_key": "同鄉同味",
+  "md5": "6325437a71e4403e241a5ccfaa11fcf5",
+  "matched": true,
+  "query": "同鄉同味",
+  "query_source": "title",
+  "tmdb_id": 330523,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ilJJ6SsF41Rp4Dnvfec74JGoOwY.jpg",
+        "genre_ids": [],
+        "id": 330523,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "同鄉同味",
+        "overview": "香港是一個多元社會，匯聚了來自世界各地、不同種族的人在此定居；當中，更有不少來自中國各省各市的同胞，在香港寫下屬於自己的故事，建立自己的小社群。而香港有不同的同鄉會或商會，定期舉辦各種家鄉活動，不僅讓同鄉得以維繫感情，更在香港傳承了傳統文化，推廣地道家鄉美食。本節目每集將走訪不同的同鄉會或商會，透過會長的介紹，從中了解他們的故事和文化。而要了解一個地區，美食是其中一個最直接的方法，《同鄉同味》一起認識文化，品嘗最原汁原味的家鄉菜！",
+        "popularity": 0.7177,
+        "poster_path": "/2wcDmOlIoA4jY68xu4Cup5RQw0s.jpg",
+        "first_air_date": "2026-08-01",
+        "softcore": false,
+        "name": "同鄉同味",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ilJJ6SsF41Rp4Dnvfec74JGoOwY.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-08-01",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/the-hometown-taste",
+    "id": 330523,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-26",
+    "last_episode_to_air": {
+      "id": 7906553,
+      "name": "第 9 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-26",
+      "episode_number": 9,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 330523,
+      "still_path": null
+    },
+    "name": "同鄉同味",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "同鄉同味",
+    "overview": "香港是一個多元社會，匯聚了來自世界各地、不同種族的人在此定居；當中，更有不少來自中國各省各市的同胞，在香港寫下屬於自己的故事，建立自己的小社群。而香港有不同的同鄉會或商會，定期舉辦各種家鄉活動，不僅讓同鄉得以維繫感情，更在香港傳承了傳統文化，推廣地道家鄉美食。本節目每集將走訪不同的同鄉會或商會，透過會長的介紹，從中了解他們的故事和文化。而要了解一個地區，美食是其中一個最直接的方法，《同鄉同味》一起認識文化，品嘗最原汁原味的家鄉菜！",
+    "popularity": 0.7177,
+    "poster_path": "/2wcDmOlIoA4jY68xu4Cup5RQw0s.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-08-01",
+        "episode_count": 9,
+        "id": 533942,
+        "name": "Season 1",
+        "overview": "香港是一個多元社會，匯聚了來自世界各地、不同種族的人在此定居；當中，更有不少來自中國各省各市的同胞，在香港寫下屬於自己的故事，建立自己的小社群。而香港有不同的同鄉會或商會，定期舉辦各種家鄉活動，不僅讓同鄉得以維繫感情，更在香港傳承了傳統文化，推廣地道家鄉美食。本節目每集將走訪不同的同鄉會或商會，透過會長的介紹，從中了解他們的故事和文化。而要了解一個地區，美食是其中一個最直接的方法，《同鄉同味》一起認識文化，品嘗最原汁原味的家鄉菜！",
+        "poster_path": "/gIp66MQqXpHPyKYtUu9h2k0rFSY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "",
+          "credit_id": "6ac25c611bebe5aec746aec6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5275075,
+          "known_for_department": "Acting",
+          "name": "梁雅琳",
+          "original_name": "梁雅琳",
+          "popularity": 0.0423,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6ac25c74841fd3e4512e7264",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "",
+          "credit_id": "6ac25c7e2193c67d7d6523aa",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

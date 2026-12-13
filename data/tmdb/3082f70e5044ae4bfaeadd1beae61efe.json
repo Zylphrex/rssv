@@ -1,0 +1,128 @@
+{
+  "canonical_series_id": 248,
+  "title": "A.I.靈接觸",
+  "english_title": "AI You Are Not Alone",
+  "normalized_key": "ai靈接觸",
+  "md5": "3082f70e5044ae4bfaeadd1beae61efe",
+  "matched": true,
+  "query": "A.I.靈接觸",
+  "query_source": "title",
+  "tmdb_id": 303427,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 303427,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "A.I.靈接觸",
+        "overview": "家欣每晚總被噩夢糾纏，夢中彷彿不斷穿梭於不同人生。她曾是穿著校服的中學生、孤身旅居的酒店住客、或是盡忠職守的夜班保安員，經歷不同夢境和身份各異的人生記憶，如斷裂的時空碎片拼貼成難以分辨真假的詭異日記。",
+        "popularity": 0.0406,
+        "poster_path": null,
+        "first_air_date": "2025-10-13",
+        "softcore": false,
+        "name": "A.I.靈接觸",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-10-13",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/tc/programme/aiyouarenotalone_144613/A-I-%E9%9D%88%E6%8E%A5%E8%A7%B8/",
+    "id": 303427,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-10-27",
+    "last_episode_to_air": {
+      "id": 6616201,
+      "name": "第 11 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-10-27",
+      "episode_number": 11,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 1,
+      "season_number": 1,
+      "show_id": 303427,
+      "still_path": null
+    },
+    "name": "A.I.靈接觸",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 11,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "A.I.靈接觸",
+    "overview": "家欣每晚總被噩夢糾纏，夢中彷彿不斷穿梭於不同人生。她曾是穿著校服的中學生、孤身旅居的酒店住客、或是盡忠職守的夜班保安員，經歷不同夢境和身份各異的人生記憶，如斷裂的時空碎片拼貼成難以分辨真假的詭異日記。",
+    "popularity": 0.0406,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-10-13",
+        "episode_count": 11,
+        "id": 480716,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tYyzpB5Jga3J9l4M5efsdoeqtRk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

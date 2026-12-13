@@ -1,0 +1,331 @@
+{
+  "canonical_series_id": 373,
+  "title": "靈戲逼人",
+  "english_title": "Unchained Medley",
+  "normalized_key": "靈戲逼人",
+  "md5": "5d8e492db652c70c62ee7aa54bdb7860",
+  "matched": true,
+  "query": "靈戲逼人",
+  "query_source": "title",
+  "tmdb_id": 229343,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3roI6bxdFaTwk3nEx5uoAqVNPwQ.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 229343,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "靈戲逼人",
+        "overview": "流行曲音樂人丁一駿不時被惡夢纏擾，及後捲入抄襲醜聞，遂搬到小村暫住兼散心。一駿無意間打開村屋內的大戲舊衣箱，放出花旦女鬼雲柳芳。柳芳本為九十年代的粵劇花旦，卻因意外離世。柳芳失去了生前的大部份記憶，一心只想尋回昔日意中人曲行雲。一駿為助柳芳了結心願，答應幫忙，一人一鬼於相處過程中互相扶持，漸生情愫……怎料有人得悉柳芳鬼魂之事，惟恐她當年的死亡真相曝光，決定不擇手段亦要掩飾一切……",
+        "popularity": 3.9067,
+        "poster_path": "/2gyFUqN4iPsntm5wNjq46Typ1iK.jpg",
+        "first_air_date": "2023-07-03",
+        "softcore": false,
+        "name": "靈戲逼人",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3roI6bxdFaTwk3nEx5uoAqVNPwQ.jpg",
+    "created_by": [
+      {
+        "id": 3104914,
+        "credit_id": "6497bec9eb79c200c56db24a",
+        "name": "王偉仁",
+        "original_name": "Simon Wong",
+        "gender": 2,
+        "profile_path": "/9oSdqtPUhl0T1HYN7f5OcN8Tegh.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-07-03",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/unchainedmedley_138829",
+    "id": 229343,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-07-28",
+    "last_episode_to_air": {
+      "id": 4548243,
+      "name": "柳芳終於找到行雲",
+      "overview": "(大結局) 柳芳在眾人幫助下，終於踏上台板唱戲，期望可令行雲出現。另邊廂，智傑發現了某人的意圖，趕往阻止。柳芳等候行雲的出現，最終得償所願，彼此恍如隔世；此時柳芳卻突然現身，引起騷動，觀眾爭相走避……及後，一駿與人糾纏間意外昏迷。一駿一直昏迷不醒，柳芳入夢查看，發現原來一駿在夢中生活愉快，不願醒來。柳芳幾經辛苦才喚醒一駿，但她亦到了將要消失的時候，一人一鬼終於要作生離死別……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-07-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 229343,
+      "still_path": "/vBHF0RAahkoozX60Gt3UvMyO1cK.jpg"
+    },
+    "name": "靈戲逼人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "靈戲逼人",
+    "overview": "流行曲音樂人丁一駿不時被惡夢纏擾，及後捲入抄襲醜聞，遂搬到小村暫住兼散心。一駿無意間打開村屋內的大戲舊衣箱，放出花旦女鬼雲柳芳。柳芳本為九十年代的粵劇花旦，卻因意外離世。柳芳失去了生前的大部份記憶，一心只想尋回昔日意中人曲行雲。一駿為助柳芳了結心願，答應幫忙，一人一鬼於相處過程中互相扶持，漸生情愫……怎料有人得悉柳芳鬼魂之事，惟恐她當年的死亡真相曝光，決定不擇手段亦要掩飾一切……",
+    "popularity": 3.9067,
+    "poster_path": "/2gyFUqN4iPsntm5wNjq46Typ1iK.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-07-03",
+        "episode_count": 20,
+        "id": 346439,
+        "name": "第 1 季",
+        "overview": "流行曲音樂人丁一駿不時被惡夢纏擾，及後捲入抄襲醜聞，遂搬到小村暫住兼散心。一駿無意間打開村屋內的大戲舊衣箱，放出花旦女鬼雲柳芳。柳芳本為九十年代的粵劇花旦，卻因意外離世。柳芳失去了生前的大部份記憶，一心只想尋回昔日意中人曲行雲。一駿為助柳芳了結心願，答應幫忙，一人一鬼於相處過程中互相扶持，漸生情愫……怎料有人得悉柳芳鬼魂之事，惟恐她當年的死亡真相曝光，決定不擇手段亦要掩飾一切……",
+        "poster_path": "/2gyFUqN4iPsntm5wNjq46Typ1iK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Ding Yat-chun",
+          "credit_id": "6497a16b6f43ec011c6235be",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Wan Lau-fong",
+          "credit_id": "6497a17dbbd0b001252ad5db",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "",
+          "credit_id": "6497a19ebbd0b00144f3c531",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1328200,
+          "known_for_department": "Acting",
+          "name": "蔚雨芯",
+          "original_name": "Rainky Wai",
+          "popularity": 0.4069,
+          "profile_path": "/ApJIDuhy9IKnIqSHynTgqvwpIPa.jpg",
+          "character": "",
+          "credit_id": "6497a2286f43ec00e27db6fe",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "",
+          "credit_id": "6497a24e6f43ec00e27db719",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "6497a27862f3350108185264",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6497a284eb79c20139e94534",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1274608,
+          "known_for_department": "Acting",
+          "name": "謝雪心",
+          "original_name": "謝雪心",
+          "popularity": 1.2867,
+          "profile_path": "/4K66G20ntTiQX3hPD9tHIaTHLE2.jpg",
+          "character": "",
+          "credit_id": "6497a2a2955c6501444d9ff2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "",
+          "credit_id": "6497a62a6f43ec011c623a17",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218825,
+          "known_for_department": "Acting",
+          "name": "李逸朗",
+          "original_name": "李逸朗",
+          "popularity": 0.806,
+          "profile_path": "/tljJUjxjcUazc6IuM1WadhProWY.jpg",
+          "character": "",
+          "credit_id": "6497a721b3440900ad5293cb",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3671019,
+          "known_for_department": "Writing",
+          "name": "譚翠珊",
+          "original_name": "Chui-shan Tam",
+          "popularity": 0.0638,
+          "profile_path": null,
+          "credit_id": "6497a102bbd0b000c8a2fc06",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 436589,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "灵戏逼人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "靈戲逼人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Unchained Medley",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

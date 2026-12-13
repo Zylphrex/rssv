@@ -1,0 +1,670 @@
+{
+  "canonical_series_id": 167,
+  "title": "獵鷹",
+  "english_title": "The Emissary",
+  "normalized_key": "獵鷹",
+  "md5": "c48fdeaa05fbc83853e28a1807ed0ce9",
+  "matched": true,
+  "query": "獵鷹",
+  "query_source": "title",
+  "tmdb_id": 16412,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8iMjEgXBX3Sb6sob2dAVQn1XFOB.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 16412,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "獵鷹",
+        "overview": "充滿理想的大學生江大偉（劉德華 飾）投身警界，在教官劉Sir（秦沛 飾）的嚴格訓練下取得優異成績。鑑於販毒活動日益猖獗，劉Sir遂委派江大偉執行臥底任務。警方佈局令他遭人陷害而被革職，以便他混入夜總會工作，接近並成為販毒頭子陸一帆（劉兆銘 飾）的得力助手，暗中搜集犯罪證據。\n\n成為臥底後，江大偉表面上性情大變，其母親江霞（葉德嫻 飾）、父親戚干（劉江 飾）和女友王嘉琦（陳敏兒 飾）不明苦衷，誤以為他自甘墮落。江大偉一面忍受家人的壓力，一面埋首搜集罪證，在黑白兩道之間掙扎求存。幾經辛苦，他最終成功搜集到大量犯罪證據，將販毒集團一網打盡，圓滿完成了「獵鷹」行動。",
+        "popularity": 8.1917,
+        "poster_path": "/C7cKqTJlT5EQSFUXGPf14P8My1.jpg",
+        "first_air_date": "1982-12-27",
+        "softcore": false,
+        "name": "獵鷹",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yGq0cawKci9MuVTI6rjXj66dWc1.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765
+        ],
+        "id": 25408,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "F-ZERO ファルコン伝説",
+        "overview": "",
+        "popularity": 15.3013,
+        "poster_path": "/cnbvWgnw1YTJkDGVVQgHvOBVfAs.jpg",
+        "first_air_date": "2003-10-07",
+        "softcore": false,
+        "name": "零式賽車 獵鷹傳説",
+        "vote_average": 6.3,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kiLe9ggghs03U7RubdqQAnI7VcL.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          9648
+        ],
+        "id": 81992,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天坑鹰猎",
+        "overview": "根據天下霸唱同名小説改編，講述了 20 世紀 80 年代末，北京少年張保慶為給恩師尋藥，只身前往東北鷹屯，卻因偶得一張古老的地圖，與地質少年團開啟了共同探秘天坑的故事。探險途中，少年不懼危險，勇挫貪婪勢力，深刻領悟到人類的過度貪婪終將破壞大自然的平衡，逐漸從懵懂的毛頭小子成長為有責任感的英雄少年的故事。",
+        "popularity": 7.4515,
+        "poster_path": "/tJvdFuAeDdDs7Ntapz8qDefCqHA.jpg",
+        "first_air_date": "2018-08-30",
+        "softcore": false,
+        "name": "天坑鷹獵",
+        "vote_average": 6.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1Te41y6hritspRvXA4lcLO4zyuU.jpg",
+        "genre_ids": [],
+        "id": 324839,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "獵鷹 (數碼修復版)",
+        "overview": "",
+        "popularity": 4.6736,
+        "poster_path": "/qhCknN9yH2zHC5UFjnQSpVxBpwR.jpg",
+        "first_air_date": "1982-12-27",
+        "softcore": false,
+        "name": "獵鷹 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oaG6oOiy6Dk5d03FgYYGZ77d1gA.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          9648
+        ],
+        "id": 136334,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "猎鹰1949",
+        "overview": "1949 年 10 月 1 日，黎明的曙光照向久被陰霾籠罩的中華大地，而當華北歡慶新中國成立之際，我國西南邊陲正進行著一場驚心動魄的生死之戰。人民解放軍揮師南下，攻克重鎮貴陽，並直指川南。國民黨方面不甘心退出歷史舞台，於是派出特務潛入大西南，由代號“老闆”的特務頭子嚴森（梁冠華 飾）發起了名為“獵鷹計劃”的秘密行動。中共特縱特務營營長燕雙鷹（張子健 飾）在執行任務時偶然得知“獵鷹計劃”，為了保住革命的勝利果實，他化裝為軍同少將。經過聯番嚴酷的考驗，燕逐漸取得嚴森的信任，但是身份偶然敗露又將他推向死亡的邊緣。\n\n驚心動魄的角力接聯展開，這是屬於燕雙鷹一個人的戰鬥……",
+        "popularity": 3.821,
+        "poster_path": "/obSokLXVEuUxWed7Fr2d9IZst85.jpg",
+        "first_air_date": "2009-09-04",
+        "softcore": false,
+        "name": "獵鷹 1949",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aTjbqMONy77fHJrIYu14g1F0d5h.jpg",
+        "genre_ids": [
+          10759,
+          10765,
+          18
+        ],
+        "id": 88396,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Falcon and the Winter Soldier",
+        "overview": "Marvel Studios 出品的《飛隼與寒冬戰士》由安東尼麥奇（Anthony Mackie）飾演外號「飛隼」的琛偉遜、由施巴斯坦史丹（Sebastian Stan）飾演「寒冬戰士」巴奇巴恩斯。他們在《復仇者聯盟 4：終局之戰》結束時成為拍檔，如今攜手展開一場全球大冒險，考驗兩人的能力…和耐性。本劇共有 6 集，由卡莉史考格蘭德（Kari Skogland）執導，並由梅金思博文（Malcolm Spellman）擔任首席編劇，演員陣容還有飾演澤莫男爵的丹尼布爾（Daniel Brühl）、飾演莎朗卡達的艾蜜莉芬凱普（Emily VanCamp）以及飾演約翰獲加的懷特羅素（Wyatt Russell）。",
+        "popularity": 30.6988,
+        "poster_path": "/iLR8HFNeCJC3IeOgywt3666Q4fk.jpg",
+        "first_air_date": "2021-03-19",
+        "softcore": false,
+        "name": "飛隼與寒冬戰士",
+        "vote_average": 7.578,
+        "vote_count": 9120
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8iMjEgXBX3Sb6sob2dAVQn1XFOB.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1982-12-27",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/emissary_103368/EMISSARY/",
+    "id": 16412,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1983-01-21",
+    "last_episode_to_air": {
+      "id": 1285887,
+      "name": "第 20 集",
+      "overview": "（大結局）戚幹中槍入院，大偉不顧劉 Sir 阻止，千方百計到醫院探病，但見父親昏迷不醒，不禁悽然。劉 Sir 用計挑撥陳水與一帆感情，使陳水出庭指證一帆；一方面又用心理壓力使傑與警方合作，指證崔福。一帆窮途末路，詐病入院，欲藉機逃走，但在醫院逃至碼頭，久候船未見，於是與錦一起藏身郊區，但卒被劉 Sir 之「射鷹」行動的最後階段 － 被警方拘捕。戚幹奮勇救子之行為，令同事欽佩，而大偉因努力於職務，亦同獲上級讚賞，被賜豫獎狀，大偉深感父親捨身救己，遂將奬狀轉贈父親，以表心意。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1983-01-21",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 16412,
+      "still_path": null
+    },
+    "name": "獵鷹",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "獵鷹",
+    "overview": "充滿理想的大學生江大偉（劉德華 飾）投身警界，在教官劉Sir（秦沛 飾）的嚴格訓練下取得優異成績。鑑於販毒活動日益猖獗，劉Sir遂委派江大偉執行臥底任務。警方佈局令他遭人陷害而被革職，以便他混入夜總會工作，接近並成為販毒頭子陸一帆（劉兆銘 飾）的得力助手，暗中搜集犯罪證據。\n\n成為臥底後，江大偉表面上性情大變，其母親江霞（葉德嫻 飾）、父親戚干（劉江 飾）和女友王嘉琦（陳敏兒 飾）不明苦衷，誤以為他自甘墮落。江大偉一面忍受家人的壓力，一面埋首搜集罪證，在黑白兩道之間掙扎求存。幾經辛苦，他最終成功搜集到大量犯罪證據，將販毒集團一網打盡，圓滿完成了「獵鷹」行動。",
+    "popularity": 8.1917,
+    "poster_path": "/C7cKqTJlT5EQSFUXGPf14P8My1.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-12-27",
+        "episode_count": 20,
+        "id": 70420,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tCadOXx38XudixvGtUJz2mG9y0H.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "character": "Kong Tai-wai",
+          "credit_id": "52584e3e760ee34661022b7a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Lau Chun-tong",
+          "credit_id": "55ef012b9251413e2f0197be",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Chik Kon",
+          "credit_id": "55ef00ecc3a3686f17009039",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87840,
+          "known_for_department": "Acting",
+          "name": "葉德嫻",
+          "original_name": "葉德嫻",
+          "popularity": 1.7073,
+          "profile_path": "/cbLmEQf2bzjEB4tOcoCPOVTZLeb.jpg",
+          "character": "Kong Ha",
+          "credit_id": "58c3e03ac3a3681ad0002573",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3564219,
+          "known_for_department": "Acting",
+          "name": "陳敏兒",
+          "original_name": "陳敏兒",
+          "popularity": 1.4575,
+          "profile_path": "/wGaqMU3xnTqab3Oa7h7L5jb6uIf.jpg",
+          "character": "",
+          "credit_id": "6433e3b81f98d102222216dc",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "",
+          "credit_id": "6433e3cf6dea3a00f3987d65",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "6433e3d6391b9c1178c66358",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "6433e44f391b9c11e14915c5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2063704,
+          "known_for_department": "Acting",
+          "name": "關菊英",
+          "original_name": "關菊英",
+          "popularity": 1.2255,
+          "profile_path": "/9wWnSJbRtMDaSjnlq6nxBHAz33O.jpg",
+          "character": "",
+          "credit_id": "6433e456391b9c11be6a352e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "6433e45c391b9c11558b2b63",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "",
+          "credit_id": "6433e490ec45520078d2d7b3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "6433e4a8e92d830097c663b1",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "6433e4b01f98d101d37035ce",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "6433e4b8ec455200b5810d5e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "6433e4bf391b9c119b596e55",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "6433e4c5ec45520078d2d7d7",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "6433e4cc1f98d102a62bd2de",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1711713,
+          "known_for_department": "Directing",
+          "name": "梁鴻華",
+          "original_name": "梁鴻華",
+          "popularity": 1.5009,
+          "profile_path": "/nlPVD0iGDwXE9S27I6To3MsuAUx.jpg",
+          "character": "",
+          "credit_id": "6433e4d831032500e0ddb801",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "",
+          "credit_id": "6433e4de391b9c114dbbce60",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "6433e4e5391b9c1178c663fe",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "6433e4fe1f98d101cba742bb",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6433e506e92d8301130869c7",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1180159,
+          "known_for_department": "Acting",
+          "name": "曾楚霖",
+          "original_name": "曾楚霖",
+          "popularity": 1.1612,
+          "profile_path": "/ggVuG1PWbj2BioYODBocT90C4Pg.jpg",
+          "character": "",
+          "credit_id": "6433e50c31032500bd574ea6",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237332,
+          "known_for_department": "Acting",
+          "name": "陳國權",
+          "original_name": "陳國權",
+          "popularity": 0.9144,
+          "profile_path": "/ooDWu254WWuFQxvHVDtRLQnBOU2.jpg",
+          "character": "",
+          "credit_id": "6433e51c1f98d10268b2f2d4",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6433e522391b9c119b596e9e",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1358803,
+          "known_for_department": "Acting",
+          "name": "徐曼華",
+          "original_name": "徐曼華",
+          "popularity": 1.0997,
+          "profile_path": "/p4CxEnkXZI6cnELEZpXQTKkVCtJ.jpg",
+          "character": "",
+          "credit_id": "6433e52de92d8300d59e0ccc",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2099890,
+          "known_for_department": "Acting",
+          "name": "石中玉",
+          "original_name": "石中玉",
+          "popularity": 0.2135,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6433e543391b9c114dbbce88",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135396,
+          "known_for_department": "Acting",
+          "name": "黃家駒",
+          "original_name": "黃家駒",
+          "popularity": 1.28,
+          "profile_path": "/s8GI3g3WzMpbxpHHhYiyJ7Xml3J.jpg",
+          "character": "",
+          "credit_id": "6433e553e92d830077f9086f",
+          "order": 27
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "58c3e22892514134520029d4",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57724,
+          "known_for_department": "Sound",
+          "name": "顧嘉煇",
+          "original_name": "顧嘉煇",
+          "popularity": 0.7925,
+          "profile_path": "/odqAY9p9P3VI45xvo48rnTEYexa.jpg",
+          "credit_id": "58c3e08c9251413458002c05",
+          "department": "Sound",
+          "job": "Original Music Composer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/05b4zbf",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Liè Yīng",
+          "type": "romanization"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Lip6 Jing1",
+          "type": "romanization"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "canonical_series_id": 1140,
+  "title": "弊傢伙!有嘢唔見咗!",
+  "english_title": "Something's Missing",
+  "normalized_key": "弊傢伙有嘢唔見咗",
+  "md5": "357b025c55d69a5960773500af35da5c",
+  "matched": true,
+  "query": "弊傢伙!有嘢唔見咗!",
+  "query_source": "title",
+  "tmdb_id": 341476,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10764
+        ],
+        "id": 341476,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "弊傢伙！有嘢唔見咗﹗",
+        "overview": "AI功能越來越強大，如果畫面中的關鍵細節被AI悄然抹走，大家是可憑記憶找回缺失的部分，還是集體陷入「腦霧」狀態？陳展鵬率領甄敏芳、林智樂，一起主持問答遊戲節目《弊傢伙！有嘢唔見咗！》，每集邀請兩隊星級藝人鬥智較量，爭奪獎金。節目中，AI化身「記憶擦膠」，篡改大眾熟悉的神劇、經典音樂、地標場景等，隊員要憑記憶尋回被抹走的真相。經過四個回合的腦力激戰，累積分數較高的隊伍將可挑戰贏取Jackpot大獎！",
+        "popularity": 1.6743,
+        "poster_path": "/AlAluppg9Kbo8EBoVX7YrgDAwIe.jpg",
+        "first_air_date": "2026-11-15",
+        "softcore": false,
+        "name": "弊傢伙！有嘢唔見咗﹗",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-15",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/somethingsmissing_147679/%E5%BC%8A%E5%82%A2%E4%BC%99-%E6%9C%89%E5%98%A2%E5%94%94%E8%A6%8B%E5%92%97%EF%B9%97",
+    "id": 341476,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-15",
+    "last_episode_to_air": {
+      "id": 8100312,
+      "name": "第 4 集",
+      "overview": "米雪帶領沈震軒、湯怡、何佩霞，對壘「青春無敵DJ」李志剛、超B、阮頌陽、林泳怡。政府某廣告對白耳熟能詳，震軒思考十秒才有答案，獎金就此流走！對手頌陽選擇「冰封時間」，卻迅速答中，浪費了錦囊！第二回合，照片中有顏色消失了，由於很容易連環說出多種顏色，展鵬要待佩霞、超B確認答案，方能公佈對錯。應對中國名勝題，對家稱讚米雪姐強勁，但DJ泳怡也不弱！圍繞名畫缺失的決勝回合，湯怡、志剛要夠心思細密才搶答到！",
+      "vote_average": 4.0,
+      "vote_count": 1,
+      "air_date": "2026-12-06",
+      "episode_number": 4,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 341476,
+      "still_path": null
+    },
+    "name": "弊傢伙！有嘢唔見咗﹗",
+    "next_episode_to_air": {
+      "id": 8224810,
+      "name": "第 5 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 5,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 341476,
+      "still_path": null
+    },
+    "networks": [],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "弊傢伙！有嘢唔見咗﹗",
+    "overview": "AI功能越來越強大，如果畫面中的關鍵細節被AI悄然抹走，大家是可憑記憶找回缺失的部分，還是集體陷入「腦霧」狀態？陳展鵬率領甄敏芳、林智樂，一起主持問答遊戲節目《弊傢伙！有嘢唔見咗！》，每集邀請兩隊星級藝人鬥智較量，爭奪獎金。節目中，AI化身「記憶擦膠」，篡改大眾熟悉的神劇、經典音樂、地標場景等，隊員要憑記憶尋回被抹走的真相。經過四個回合的腦力激戰，累積分數較高的隊伍將可挑戰贏取Jackpot大獎！",
+    "popularity": 1.6743,
+    "poster_path": "/AlAluppg9Kbo8EBoVX7YrgDAwIe.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-11-15",
+        "episode_count": 5,
+        "id": 556209,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 2.8
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "6af06e0c4a5ebfe54ceb4487",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6481394,
+          "known_for_department": "Acting",
+          "name": "甄敏芳",
+          "original_name": "甄敏芳",
+          "popularity": 0.2692,
+          "profile_path": "/1LK9d3bz7O4xxF2Tnu4lLmpkZ.jpg",
+          "character": "",
+          "credit_id": "6af06e2dae8bfc4baead8380",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5258343,
+          "known_for_department": "Acting",
+          "name": "林智樂",
+          "original_name": "林智乐",
+          "popularity": 0.5302,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6af06e4e1da55df58657f06f",
+          "order": 2
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6597550,
+          "known_for_department": "Art",
+          "name": "張濟仁",
+          "original_name": "張濟仁",
+          "popularity": 0.1185,
+          "profile_path": "/4inSeCmpklecfKqHCj7r40HdvDe.jpg",
+          "credit_id": "6af9da5ac6df832ed7645d9f",
+          "department": "Art",
+          "job": "Graphic Designer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6288391,
+          "known_for_department": "Creator",
+          "name": "劉美琪",
+          "original_name": "劉美琪",
+          "popularity": 0.2531,
+          "profile_path": null,
+          "credit_id": "6af9db242203e5988d32c4f0",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Something's Missing",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "canonical_series_id": 1112,
+  "title": "晚間新聞",
+  "english_title": "NEWS ROUNDUP",
+  "normalized_key": "晚間新聞",
+  "md5": "ea43255cb7f58c6c8bc6690ad5dcc8e3",
+  "matched": true,
+  "query": "晚間新聞",
+  "query_source": "title",
+  "tmdb_id": 261397,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fmrhDRxAU12mvNSYj1bj6fH8JRT.jpg",
+        "genre_ids": [],
+        "id": 261397,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "TVB晚間新聞",
+        "overview": "",
+        "popularity": 4.7084,
+        "poster_path": "/nIVGkP2u8a78s2uiIwvHsFoSmxC.jpg",
+        "first_air_date": "2015-01-01",
+        "softcore": false,
+        "name": "TVB晚間新聞",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fmrhDRxAU12mvNSYj1bj6fH8JRT.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2015-01-01",
+    "genres": [],
+    "homepage": "",
+    "id": 261397,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2021-01-02",
+    "last_episode_to_air": {
+      "id": 7042138,
+      "name": "第 2 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-01-02",
+      "episode_number": 2,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 7,
+      "show_id": 261397,
+      "still_path": null
+    },
+    "name": "TVB晚間新聞",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1223,
+    "number_of_seasons": 7,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "TVB晚間新聞",
+    "overview": "",
+    "popularity": 4.7084,
+    "poster_path": "/nIVGkP2u8a78s2uiIwvHsFoSmxC.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2015-01-01",
+        "episode_count": 365,
+        "id": 406117,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-01-01",
+        "episode_count": 366,
+        "id": 421063,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-01-01",
+        "episode_count": 365,
+        "id": 433650,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-01-01",
+        "episode_count": 42,
+        "id": 457862,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-01-01",
+        "episode_count": 79,
+        "id": 457863,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-01-01",
+        "episode_count": 3,
+        "id": 488491,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-01-01",
+        "episode_count": 2,
+        "id": 505247,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 7,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

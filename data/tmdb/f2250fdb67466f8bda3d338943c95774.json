@@ -1,0 +1,299 @@
+{
+  "canonical_series_id": 313,
+  "title": "神耆小子",
+  "english_title": "Broken Trust",
+  "normalized_key": "神耆小子",
+  "md5": "f2250fdb67466f8bda3d338943c95774",
+  "matched": true,
+  "query": "神耆小子",
+  "query_source": "title",
+  "tmdb_id": 253322,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jQgiaAq0xHGwY6VMjY2L9GQhTzA.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 253322,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "神耆小子",
+        "overview": "商人錢大海在公司與家裏，都是一言堂！大海認定兒子錢繼來能力不足，一直用高壓手段逼他進步。情人洪玫瑰多年來明示暗示，大海亦未答允給她名份。女兒錢有方背著父親創業，大海覺得有方叛逆，使計侵吞其心血。大海遭綁架，獲公司職員趙一鳴相助脱困。大海有感身邊人都有嫌疑，遂住進一鳴家，要他暗中調查；怎料一鳴之父趙子勇竟是有方前男友，當年被大海棒打鴛鴦。大海向來視金錢比親情重要，想法卻隨著與一鳴的相處，有所改變……",
+        "popularity": 3.7564,
+        "poster_path": "/wN1EXfr1CJHQR3LzDmwF9qm8kMU.jpg",
+        "first_air_date": "2024-05-06",
+        "softcore": false,
+        "name": "神耆小子",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jQgiaAq0xHGwY6VMjY2L9GQhTzA.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-05-06",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/brokentrust_140843",
+    "id": 253322,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-05-31",
+    "last_episode_to_air": {
+      "id": 5317441,
+      "name": "大海為玫瑰不惜犯險",
+      "overview": "(大結局) 大海得知玫瑰、正傑之間的秘密。大海知悉錯怪繼來，欲補救父子關係，卻未敢行動。大海從危機中救回金叵羅，贏回玫瑰芳心。繼來不忍大海生活潦倒，規勸多多。大海向繼來道歉，二人和好。計謀得逞，多多在眾人面前述説一切，眾人驚愕……子勇相約有方打算求婚，途中卻生意外，到來的有方赫然在地上發現一顆戒指……大海向玫瑰求婚，玫瑰多年來的願望終於實現。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-05-31",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 253322,
+      "still_path": "/l2zp7G4o33Odl1xTwSpp0yaLlPi.jpg"
+    },
+    "name": "神耆小子",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "神耆小子",
+    "overview": "商人錢大海在公司與家裏，都是一言堂！大海認定兒子錢繼來能力不足，一直用高壓手段逼他進步。情人洪玫瑰多年來明示暗示，大海亦未答允給她名份。女兒錢有方背著父親創業，大海覺得有方叛逆，使計侵吞其心血。大海遭綁架，獲公司職員趙一鳴相助脱困。大海有感身邊人都有嫌疑，遂住進一鳴家，要他暗中調查；怎料一鳴之父趙子勇竟是有方前男友，當年被大海棒打鴛鴦。大海向來視金錢比親情重要，想法卻隨著與一鳴的相處，有所改變……",
+    "popularity": 3.7564,
+    "poster_path": "/wN1EXfr1CJHQR3LzDmwF9qm8kMU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-05-06",
+        "episode_count": 20,
+        "id": 391857,
+        "name": "Season 1",
+        "overview": "商人錢大海在公司與家裏，都是一言堂！大海認定兒子錢繼來能力不足，一直用高壓手段逼他進步。情人洪玫瑰多年來明示暗示，大海亦未答允給她名份。女兒錢有方背著父親創業，大海覺得有方叛逆，使計侵吞其心血。大海遭綁架，獲公司職員趙一鳴相助脱困。大海有感身邊人都有嫌疑，遂住進一鳴家，要他暗中調查；怎料一鳴之父趙子勇竟是有方前男友，當年被大海棒打鴛鴦。大海向來視金錢比親情重要，想法卻隨著與一鳴的相處，有所改變……",
+        "poster_path": "/yzI1hCysIbW1YEXf2J8wYqcgMZU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "Chin Tai-hoi",
+          "credit_id": "663286c4d18572012233df71",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Chiu Chi-yung",
+          "credit_id": "663286d8d18572012533dc5d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "Hung Mui-kwai",
+          "credit_id": "663286ec41465c0128caa447",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4687562,
+          "known_for_department": "Acting",
+          "name": "冼靖峰",
+          "original_name": "Archie Sin",
+          "popularity": 0.3775,
+          "profile_path": "/5bLZ2w3mqOvFzK8u2DC29MRgD5K.jpg",
+          "character": "Chiu Yat-ming",
+          "credit_id": "66328733c3926601296d247f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Chin Kai-loy",
+          "credit_id": "663287c699d5c3012c563bec",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956973,
+          "known_for_department": "Acting",
+          "name": "吳子冲",
+          "original_name": "吳子冲",
+          "popularity": 0.4638,
+          "profile_path": "/fIxMXLbN8aW3LFJT0se2hs9jFSs.jpg",
+          "character": "",
+          "credit_id": "663287d566565a01261352eb",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "Chin Yau-fong",
+          "credit_id": "66359418a1c59d012ce78a62",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "character": "Kam Dor-dor",
+          "credit_id": "66359447358da7012755894e",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4687562,
+          "known_for_department": "Acting",
+          "name": "冼靖峰",
+          "original_name": "Archie Sin",
+          "popularity": 0.3775,
+          "profile_path": "/5bLZ2w3mqOvFzK8u2DC29MRgD5K.jpg",
+          "credit_id": "68ab154c913bc2bd421e5058",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "credit_id": "68ab156022347146a8781dcd",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt32261064",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 449798,
+      "tvrage_id": null,
+      "wikidata_id": "Q125965755",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Broken Trust",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

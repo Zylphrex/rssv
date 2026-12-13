@@ -1,0 +1,291 @@
+{
+  "canonical_series_id": 263,
+  "title": "時來運到",
+  "english_title": "The Making Of A Gentleman",
+  "normalized_key": "時來運到",
+  "md5": "d0aface0d70b10f51aa40320041d98f2",
+  "matched": true,
+  "query": "時來運到",
+  "query_source": "title",
+  "tmdb_id": 108093,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i2ZwUCFI51aI6E4bW6MzNcYOXNQ.jpg",
+        "genre_ids": [],
+        "id": 108093,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "時來運到",
+        "overview": "程萬里自小孤苦無依，幸好王大富及小富兩兄弟願擔負起父母之職，將他撫養長大。萬里年青有為，才智出眾，加上大富與小富的悉心栽培，萬里很快便當上高級行政人員，前程似錦。萬里的事業如日中天之際，大富與小富卻討論環境對人的影響。兩人在這個問題上爭論不休，始終未能達成共識，為求印證誰對誰錯，兩人忽發奇想，決意拿萬里來作試驗。兩人將萬里的身份與一個不務正業的小人物柯二斤對調，萬里隨即由高級行政人員，淪為市井流氓，落差之大令萬里無法承受。當萬里與二斤得悉原委後，決意要進行大報復，聯串意想不到的事情跟著發生……",
+        "popularity": 3.8545,
+        "poster_path": "/oJWxym2U01IqVfw0Q7Ryi92thiR.jpg",
+        "first_air_date": "1987-12-21",
+        "softcore": false,
+        "name": "時來運到",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/i2ZwUCFI51aI6E4bW6MzNcYOXNQ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1987-12-21",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/makingofagentlemanthe_124626/THE-MAKING-OF-A-GENTLEMAN/",
+    "id": 108093,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1988-01-15",
+    "last_episode_to_air": {
+      "id": 4433973,
+      "name": "第 20 集",
+      "overview": "比得與李生向王氏兄弟迫簽受收購合同，王氏兄弟堅決不會賣集團，李氏即向比得反面而走，正當比得向王氏求饒，亦被他們趕走。王氏集團由於未能清還債項，終於宣佈破產，又收到封樓令，大富不堪一激，變得痴痴呆呆。二斤傷感見王氏招牌被拆走，但又無能為力，心感無奈。小富因生意失敗及雪香未能迴心轉意，欲跳樓自殺，二斤聞訊立趕往現場，坦言直認小富是他的父親，把真相説出。父子相認與眾人共同生活，一次中了六環彩。眾人即重開新集團，王大富、小富回復身份，萬里與二斤兩對情侶同時共諧聯理。至於比得下場是已送石油氣為生了。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1988-01-15",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 108093,
+      "still_path": null
+    },
+    "name": "時來運到",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "時來運到",
+    "overview": "程萬里自小孤苦無依，幸好王大富及小富兩兄弟願擔負起父母之職，將他撫養長大。萬里年青有為，才智出眾，加上大富與小富的悉心栽培，萬里很快便當上高級行政人員，前程似錦。萬里的事業如日中天之際，大富與小富卻討論環境對人的影響。兩人在這個問題上爭論不休，始終未能達成共識，為求印證誰對誰錯，兩人忽發奇想，決意拿萬里來作試驗。兩人將萬里的身份與一個不務正業的小人物柯二斤對調，萬里隨即由高級行政人員，淪為市井流氓，落差之大令萬里無法承受。當萬里與二斤得悉原委後，決意要進行大報復，聯串意想不到的事情跟著發生……",
+    "popularity": 3.8545,
+    "poster_path": "/oJWxym2U01IqVfw0Q7Ryi92thiR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1987-12-21",
+        "episode_count": 20,
+        "id": 160119,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/zNTe5Lzlw3unevpRUeVV4ZkXydB.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "6432874f31032501036f4853",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 998678,
+          "known_for_department": "Acting",
+          "name": "廖偉雄",
+          "original_name": "廖偉雄",
+          "popularity": 1.7992,
+          "profile_path": "/ardsrPTdd2qQsm0tW5WqEDu0hNl.jpg",
+          "character": "",
+          "credit_id": "643287551f98d101f646355e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "6432875e9a6435065eadce4a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "",
+          "credit_id": "643287681f98d102222188dc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "",
+          "credit_id": "643287706dea3a0076bd4f95",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "",
+          "credit_id": "6432879c9a643506cebd2e45",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "643287ab310325007728b8c9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "643287b86dea3a00d437cc2d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "643287c19a643506f1b0b0e7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1624693,
+          "known_for_department": "Acting",
+          "name": "司馬燕",
+          "original_name": "司馬燕",
+          "popularity": 1.3901,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643287cb6dea3a00f397e769",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415248,
+          "known_for_department": "Acting",
+          "name": "上官玉",
+          "original_name": "上官玉",
+          "popularity": 0.8853,
+          "profile_path": "/qkEC5JoYGQDrKjIa66Q2qMz9xRl.jpg",
+          "character": "",
+          "credit_id": "643287dc9a643506f1b0b0f6",
+          "order": 10
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

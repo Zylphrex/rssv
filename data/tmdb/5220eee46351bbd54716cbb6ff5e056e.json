@@ -1,0 +1,601 @@
+{
+  "canonical_series_id": 306,
+  "title": "BB來了",
+  "english_title": "Who Wants A Baby?",
+  "normalized_key": "bb來了",
+  "md5": "5220eee46351bbd54716cbb6ff5e056e",
+  "matched": true,
+  "query": "BB來了",
+  "query_source": "title",
+  "tmdb_id": 80783,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i8fLUB1Tp6NmsHRsypdWymMRn3y.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 80783,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "BB來了",
+        "overview": "高級時裝買手唐恬兒（李佳芯 飾）與高級餐廳經理丈夫葉致廷（黎諾懿 飾）新婚燕爾，享受二人世界。面對母親梁月嬋（陳秀珠 飾）與婆婆葉康麗貞（盧宛茵 飾）的催生壓力，恬兒堅持暫不生育。然而，一次意外懷孕打亂了所有計劃。夫婦倆為求自主，決定隱瞞消息並共同報讀陪月課程，學習成為新手爸媽。\n\n孩子的到來引發了雙方家庭在育兒觀念上的激烈碰撞，為平息風波，致廷兄長葉致遠（徐榮 飾）請來陪月達人王佳妙（楊卓娜 飾）相助。為此，恬兒毅然告別光鮮的時尚事業，致廷也收斂玩心。恬兒更接手經營陪月中介公司，在事業轉型中重新理解「母親」的角色。正當事業漸有起色，夫妻關係卻因忙碌與猜忌出現裂痕，恬兒更懷疑致廷與酒吧同事許晴（高海寧 飾）關係曖昧。\n\n然而，致廷一次意外勇救兒童的視頻在網絡瘋傳，令他瞬間成為備受讚譽的「絕世好爸」。這場突如其來的名聲，給他們的生活、事業與婚姻帶來了前所未有的考驗與轉折。劇集透過這對夫妻的育兒歷險，幽默而深刻地探討了現代家庭的矛盾、夫妻之間的信任與扶持，以及為人父母在愛與責任中的共同成長。",
+        "popularity": 4.8546,
+        "poster_path": "/5AxJjnVjycg8MZIFtgf3L0J9cY3.jpg",
+        "first_air_date": "2018-07-09",
+        "softcore": false,
+        "name": "BB 來了",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/z55vHqkfBXtmJwxvuAbiAwpj33o.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 127242,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "寶寶大過天",
+        "overview": "全職媽媽康雅悠跟丈夫遊在山育有兩歲女兒遊日童，一家跟雅悠父母康樂與方楚翹同住，備受壓力。在山密謀脱離楚翹操控，但父母遊大浪與金美歡不停製造麻煩，令在山每每理虧。雅悠、在山就親職分工問題，磨擦不斷，雅悠更堅決出外工作……同時，「四大長老」之間的新仇舊恨此起彼落，而在山的弟弟遊在風跟其妻張碧姿、雅悠的表姐葉帆與其夫關志淙，也面對種種育兒生活上的矛盾與難關，箇中都突顯孩子原是父母終身學習、成長的契機。",
+        "popularity": 5.6838,
+        "poster_path": "/jf96FBejwbxRYqnSYSkmaaAvTZg.jpg",
+        "first_air_date": "2021-06-14",
+        "softcore": false,
+        "name": "寶寶大過天",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/i8fLUB1Tp6NmsHRsypdWymMRn3y.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2018-07-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/whowantsababy_117395/Who-Wants-A-Baby%3F/",
+    "id": 80783,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-08-03",
+    "last_episode_to_air": {
+      "id": 1518915,
+      "name": "Perfectly Imperfect",
+      "overview": "（大結局）恬兒約見張生，希望助他們克服張太流產後帶來的傷痛。月嬋反對恬兒帶允豬搬回孃家，此時唐秋無意中聽到月嬋的肺腑之言。麗貞為兩個兒子的事而憂心，坦言他們的婚姻問題都是自己一手做成；恬兒不同意，兩婆媳互吐心底話。許晴患上腕管綜合症，許朗請來長青為她對症下藥，但長青發現許朗有意避開他。冠中與長青、唐秋要幫致廷及恬兒復合，但致廷明白沒有其他人可以幫忙解決……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-08-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 80783,
+      "still_path": null
+    },
+    "name": "BB 來了",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "BB來了",
+    "overview": "高級時裝買手唐恬兒（李佳芯 飾）與高級餐廳經理丈夫葉致廷（黎諾懿 飾）新婚燕爾，享受二人世界。面對母親梁月嬋（陳秀珠 飾）與婆婆葉康麗貞（盧宛茵 飾）的催生壓力，恬兒堅持暫不生育。然而，一次意外懷孕打亂了所有計劃。夫婦倆為求自主，決定隱瞞消息並共同報讀陪月課程，學習成為新手爸媽。\n\n孩子的到來引發了雙方家庭在育兒觀念上的激烈碰撞，為平息風波，致廷兄長葉致遠（徐榮 飾）請來陪月達人王佳妙（楊卓娜 飾）相助。為此，恬兒毅然告別光鮮的時尚事業，致廷也收斂玩心。恬兒更接手經營陪月中介公司，在事業轉型中重新理解「母親」的角色。正當事業漸有起色，夫妻關係卻因忙碌與猜忌出現裂痕，恬兒更懷疑致廷與酒吧同事許晴（高海寧 飾）關係曖昧。\n\n然而，致廷一次意外勇救兒童的視頻在網絡瘋傳，令他瞬間成為備受讚譽的「絕世好爸」。這場突如其來的名聲，給他們的生活、事業與婚姻帶來了前所未有的考驗與轉折。劇集透過這對夫妻的育兒歷險，幽默而深刻地探討了現代家庭的矛盾、夫妻之間的信任與扶持，以及為人父母在愛與責任中的共同成長。",
+    "popularity": 4.8546,
+    "poster_path": "/5AxJjnVjycg8MZIFtgf3L0J9cY3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-07-09",
+        "episode_count": 20,
+        "id": 106210,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5eXLCuAh6UBlIA6aKT5xFxtLKLV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Yip Chi Ting / \"Elvis\"",
+          "credit_id": "62701eac903c521883624cb4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "Tong Tim Yee / \"Ellen\"",
+          "credit_id": "62701eb5245dbe337f49b4a2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Hui Ching / Ching Ching/\"Katrina\" [Frankie's girlfriend and Elvis's old girlfriend]",
+          "credit_id": "62701ebe7cffda731794aa4d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Yip Chi Yuen / Uncle Ben/\"Ben\" [Elvis's older brother and Joyce's son]",
+          "credit_id": "62701ec3245dbe337f49b523",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "62701ecb037264009f989600",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "",
+          "credit_id": "62701ed284f24900a98844de",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "644ceaec53f83302fb194de6",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "644ceaf351a64e3feddd5e77",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "644ceaf9f794ad08b42759a6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "644ceb0051a64e394ddd5daf",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "644ceb0953f8330556192d13",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394601,
+          "known_for_department": "Acting",
+          "name": "李啟傑",
+          "original_name": "李啟傑",
+          "popularity": 0.7566,
+          "profile_path": "/zKkUnFx6tW3ymTMirOxuDNHRZ3z.jpg",
+          "character": "",
+          "credit_id": "644cec4751a64e086fdd5d25",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853495,
+          "known_for_department": "Acting",
+          "name": "尹詩沛",
+          "original_name": "尹詩沛",
+          "popularity": 0.6213,
+          "profile_path": "/7SIepYUyvsQCLALOXSqWsPz4lYr.jpg",
+          "character": "",
+          "credit_id": "644cec52726fb139ed06ba82",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "",
+          "credit_id": "644cec5bf794ad0841275b8a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "644cec6253f8330c48194e88",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1380235,
+          "known_for_department": "Acting",
+          "name": "潘芳芳",
+          "original_name": "潘芳芳",
+          "popularity": 0.7877,
+          "profile_path": "/433fu3KCKLLnaiOhwGw91ZN9KQ1.jpg",
+          "character": "",
+          "credit_id": "644cec70726fb127a206b987",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4034945,
+          "known_for_department": "Acting",
+          "name": "陳念君",
+          "original_name": "陳念君",
+          "popularity": 0.2893,
+          "profile_path": "/aSIH90HFRNWTyMml7eF14c0huq3.jpg",
+          "character": "",
+          "credit_id": "644cecb453f83304ae192d7c",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692794,
+          "known_for_department": "Acting",
+          "name": "阮兒",
+          "original_name": "阮兒",
+          "popularity": 0.7112,
+          "profile_path": "/8tgwwp6O2SV2k78K0Uq6Uch1AQ1.jpg",
+          "character": "",
+          "credit_id": "644cecf42d372117bb00f3c9",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614089,
+          "known_for_department": "Acting",
+          "name": "衛志豪",
+          "original_name": "衛志豪",
+          "popularity": 0.5863,
+          "profile_path": "/jgigDEmGAJFjxDuN4Z6aIDyMb49.jpg",
+          "character": "",
+          "credit_id": "644ced012d3721176f00f4b5",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "644ced082d3721176f00f4b8",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1636586,
+          "known_for_department": "Acting",
+          "name": "張惠儀",
+          "original_name": "Cheung Wai-Yee",
+          "popularity": 0.2246,
+          "profile_path": "/uTM5uKxqX8av3C1FIVGVbOsWsDq.jpg",
+          "character": "",
+          "credit_id": "644ced3e53f83304ae192da8",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394567,
+          "known_for_department": "Acting",
+          "name": "丁主惠",
+          "original_name": "丁主惠",
+          "popularity": 0.5674,
+          "profile_path": "/6E8Wu6Z1w4M8YCbwIoJoAIHhFGE.jpg",
+          "character": "",
+          "credit_id": "644ced7c51a64e3feddd5fd1",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "644ced8951a64e3feddd5fd8",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "",
+          "credit_id": "644ced90726fb1416c05b1cd",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2803672,
+          "known_for_department": "Acting",
+          "name": "蓋世寶",
+          "original_name": "蓋世寶",
+          "popularity": 0.4251,
+          "profile_path": "/s8dC7gELWWNPfNCzDZPkB6GTqF5.jpg",
+          "character": "",
+          "credit_id": "644ced9785c0a2035a5e839d",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3849755,
+          "known_for_department": "Acting",
+          "name": "周寶霖",
+          "original_name": "周寶霖",
+          "popularity": 0.4219,
+          "profile_path": "/rYWfUCr32SKpmaPYCpcHBbaZKRL.jpg",
+          "character": "",
+          "credit_id": "644ced9e336e01424373106c",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "644ceda485c0a203715e83bf",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "",
+          "credit_id": "644cedabf794ad0e12275af5",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3073110,
+          "known_for_department": "Acting",
+          "name": "林淑敏",
+          "original_name": "林淑敏",
+          "popularity": 0.814,
+          "profile_path": "/tDfYW3uqy4P94JOCvgbXvmGmTje.jpg",
+          "character": "",
+          "credit_id": "644cedbc336e014401731029",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853519,
+          "known_for_department": "Production",
+          "name": "李綺雯",
+          "original_name": "李綺雯",
+          "popularity": 0.4053,
+          "profile_path": "/5R3ve8C07JDSZ8LqtPq27qMLJ1e.jpg",
+          "character": "",
+          "credit_id": "644cedc251a64e3feddd5ff9",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4021860,
+          "known_for_department": "Acting",
+          "name": "黃梓瑋",
+          "original_name": "黃梓瑋",
+          "popularity": 0.51,
+          "profile_path": "/wiKTUtMieE6MXWtdJuvsSvoCWCx.jpg",
+          "character": "",
+          "credit_id": "644cede7726fb1400706ba23",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5408245,
+          "known_for_department": "Acting",
+          "name": "徐玟晴",
+          "original_name": "徐玟晴",
+          "popularity": 0.4247,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "681332de7f122ed65847460c",
+          "order": 31
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt33007874",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 350074,
+      "tvrage_id": null,
+      "wikidata_id": "Q48913653",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Who Wants A Baby?",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

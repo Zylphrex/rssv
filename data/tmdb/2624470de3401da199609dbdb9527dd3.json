@@ -1,0 +1,442 @@
+{
+  "canonical_series_id": 504,
+  "title": "神鎗手",
+  "english_title": "The Sniper",
+  "normalized_key": "神鎗手",
+  "md5": "2624470de3401da199609dbdb9527dd3",
+  "matched": true,
+  "query": "The Sniper",
+  "query_source": "english_title",
+  "tmdb_id": 324289,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 324289,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "American Sniper: The Last Round",
+        "overview": "",
+        "popularity": 0.8432,
+        "poster_path": null,
+        "first_air_date": "2025-12-07",
+        "softcore": false,
+        "name": "American Sniper: The Last Round",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 204796,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "i, Sniper The Washington Killers",
+        "overview": "",
+        "popularity": 0.688,
+        "poster_path": "/zBzu06DgCNsXU5sx6daNVfUwtk4.jpg",
+        "first_air_date": "2022-01-24",
+        "softcore": false,
+        "name": "i, Sniper The Washington Killers",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 204423,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Sniper: The Unseen Warrior",
+        "overview": "",
+        "popularity": 0.1124,
+        "poster_path": "/spWdwVxq3DKCiNkMduJfhymGDV.jpg",
+        "first_air_date": "2008-12-31",
+        "softcore": false,
+        "name": "Sniper: The Unseen Warrior",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/d7Oc6hmXBt89JewBO4nOugvnkP9.jpg",
+        "genre_ids": [
+          10768
+        ],
+        "id": 95750,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "二炮手",
+        "overview": "故事發生在 20 世紀 30 年代，日本帝國主義悍然發動侵華戰爭，貪婪的鐵蹄無情踐踏這個古老的國度和苦難的人民。亂世之中，兩個背景全然不同的小人物命運不僅發生改變，還由此衍生出一段奇妙的姻緣。自幼父母雙亡的賊骨頭張三所在的城寨被日本人剿滅，他逃難之際淪為日本的勞工，之後憑借神槍手的絕活陰差陽錯加入了八路軍。排行老四的李嫻淑出身財迷的鄉紳家庭，她喝過洋墨水，美麗的外表下是火爆倔強的性格，為避免日本人的糾纏曾當過國軍團長郭聞志的未婚妻，但在家國大義下終於和對方分道揚鑣，繼而邂逅張三，一段軍旅愛情傳奇由此上演……",
+        "popularity": 7.0783,
+        "poster_path": "/qFXKtuygDbNzc0hGVbyUi4qRIWw.jpg",
+        "first_air_date": "2014-12-24",
+        "softcore": false,
+        "name": "二炮手",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2aejXoJmWajJfYdT3vsovLDK9rN.jpg",
+        "genre_ids": [
+          10759,
+          10768,
+          18
+        ],
+        "id": 94939,
+        "origin_country": [
+          "BY",
+          "RU"
+        ],
+        "original_language": "ru",
+        "original_name": "Снайпер: Оружие возмездия",
+        "overview": "",
+        "popularity": 1.7978,
+        "poster_path": "/8KUKuh6KoYrAgOMHfzuLyMGWm56.jpg",
+        "first_air_date": "2010-02-23",
+        "softcore": false,
+        "name": "Снайпер: Оружие возмездия",
+        "vote_average": 6.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pzPimN1FaPNZrJ09KznWcKl2XAd.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 124744,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "I, Sniper",
+        "overview": "2002 年的華盛頓狙擊手襲擊，正如倖存的槍手本人所説。",
+        "popularity": 2.1626,
+        "poster_path": "/3I2zJkHQpu8t9c44u8UBSLDum4O.jpg",
+        "first_air_date": "2021-05-10",
+        "softcore": false,
+        "name": "我是狙擊手",
+        "vote_average": 7.375,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10768,
+          18
+        ],
+        "id": 130359,
+        "origin_country": [
+          "BY",
+          "RU"
+        ],
+        "original_language": "ru",
+        "original_name": "Снайпер. Офицер СМЕРШ",
+        "overview": "",
+        "popularity": 0.7698,
+        "poster_path": "/47t6d4C5S3mBfq3UdxN4Iqr98vK.jpg",
+        "first_air_date": "2020-04-19",
+        "softcore": false,
+        "name": "Снайпер. Офицер СМЕРШ",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5FMi4p0lXeEddFwpbUJLayPMdNr.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 108502,
+        "origin_country": [
+          "RU"
+        ],
+        "original_language": "ru",
+        "original_name": "Снайперы: Любовь под прицелом",
+        "overview": "",
+        "popularity": 1.9194,
+        "poster_path": "/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+        "first_air_date": "2012-12-17",
+        "softcore": false,
+        "name": "Снайперы: Любовь под прицелом",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-07",
+    "genres": [],
+    "homepage": "",
+    "id": 324289,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "2025-12-07",
+    "last_episode_to_air": {
+      "id": 7341173,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-12-07",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 324289,
+      "still_path": null
+    },
+    "name": "American Sniper: The Last Round",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "American Sniper: The Last Round",
+    "overview": "",
+    "popularity": 0.8432,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-12-07",
+        "episode_count": 1,
+        "id": 519999,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6255307,
+          "known_for_department": "Acting",
+          "name": "Mark McClafferty",
+          "original_name": "Mark McClafferty",
+          "popularity": 0.2269,
+          "profile_path": "/8DCVfpLJR6vzCF5JwBID09wbWg9.jpg",
+          "character": "Benny Burton",
+          "credit_id": "6a1e0e55db06be25b80599ae",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2010792,
+          "known_for_department": "Acting",
+          "name": "Marc Herrmann",
+          "original_name": "Marc Herrmann",
+          "popularity": 0.8694,
+          "profile_path": "/8T5cLtTUWJbnBcP77FaH6h7heQG.jpg",
+          "character": "Carl Oliver",
+          "credit_id": "6a1e0e7117163d0438085fce",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196738,
+          "known_for_department": "Acting",
+          "name": "Addison Bowman",
+          "original_name": "Addison Bowman",
+          "popularity": 0.5058,
+          "profile_path": "/3fL4vJ4tSBjmgKnM8FvyA4CQWBs.jpg",
+          "character": "Jane Valentine",
+          "credit_id": "6a1e0ea37925ebdc6905991c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1226775,
+          "known_for_department": "Acting",
+          "name": "Gabriel Romero",
+          "original_name": "Gabriel Romero",
+          "popularity": 0.3151,
+          "profile_path": "/cvmbOXrkxP06xvpp0CMGiKAxYXn.jpg",
+          "character": "Sergei Smith",
+          "credit_id": "6a1e0f23c36f0bd94e8a411c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6257275,
+          "known_for_department": "Acting",
+          "name": "Cameron Somers",
+          "original_name": "Cameron Somers",
+          "popularity": 0.4353,
+          "profile_path": "/bSyuuzBr6P7h0Q0h3dobgzQV2Nk.jpg",
+          "character": "Hank Smith",
+          "credit_id": "6a1e0fb108c533b0660598b3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2003385,
+          "known_for_department": "Acting",
+          "name": "Jesse Morales",
+          "original_name": "Jesse Morales",
+          "popularity": 0.4279,
+          "profile_path": "/nn6Xp6JxJ80YQ1Ks5WqzfFDhsv4.jpg",
+          "character": "Chris Redford",
+          "credit_id": "6a1e0fca5b2908a8afbef162",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6257092,
+          "known_for_department": "Acting",
+          "name": "Jared Staub",
+          "original_name": "Jared Staub",
+          "popularity": 0.2558,
+          "profile_path": null,
+          "character": "Jeffrey Miller",
+          "credit_id": "6a1e102dc36f0bd94e8a412e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6257285,
+          "known_for_department": "Acting",
+          "name": "Morgan Ewing",
+          "original_name": "Morgan Ewing",
+          "popularity": 0.0882,
+          "profile_path": null,
+          "character": "Esther Ellis",
+          "credit_id": "6a1e1051809ca81b4cca5b61",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1628352,
+          "known_for_department": "Acting",
+          "name": "Sarah Jayne Rothkopf",
+          "original_name": "Sarah Jayne Rothkopf",
+          "popularity": 0.1245,
+          "profile_path": "/dKPxJW1BAe4XoGXx1fvUIp23HIt.jpg",
+          "character": "Rachel Fisher",
+          "credit_id": "6a1e106c18bde426ca1ada14",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6257294,
+          "known_for_department": "Acting",
+          "name": "Aaron Russell",
+          "original_name": "Aaron Russell",
+          "popularity": 0.0416,
+          "profile_path": null,
+          "character": "Nate Foster",
+          "credit_id": "6a1e10db070697913b8a411a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6257306,
+          "known_for_department": "Acting",
+          "name": "Robbie Ikegami",
+          "original_name": "Robbie Ikegami",
+          "popularity": 0.0367,
+          "profile_path": null,
+          "character": "Andy",
+          "credit_id": "6a1e127b87dccc83b1cabaf9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6072679,
+          "known_for_department": "Acting",
+          "name": "Piper Jean Jones",
+          "original_name": "Piper Jean Jones",
+          "popularity": 0.1583,
+          "profile_path": "/5TvmL4RFQEXHOUHj1zPa2WD4yLO.jpg",
+          "character": "Rebecca Valentine",
+          "credit_id": "6a1e133bdf6e717cec1adacc",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1861157,
+          "known_for_department": "Acting",
+          "name": "Robert King",
+          "original_name": "Robert King",
+          "popularity": 0.4382,
+          "profile_path": "/qStai8EFshgUC9tBp9pE51K8OZC.jpg",
+          "character": "Alex Westin",
+          "credit_id": "6a1e14b6ba0e017f559f1f3a",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt39125315",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "The Sniper"
+}

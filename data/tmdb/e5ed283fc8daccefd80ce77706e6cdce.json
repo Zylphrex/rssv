@@ -1,0 +1,447 @@
+{
+  "canonical_series_id": 179,
+  "title": "愛在暴風的日子",
+  "english_title": "Before Dawn",
+  "normalized_key": "愛在暴風的日子",
+  "md5": "e5ed283fc8daccefd80ce77706e6cdce",
+  "matched": true,
+  "query": "愛在暴風的日子",
+  "query_source": "title",
+  "tmdb_id": 107038,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cBnTyHo3aSObvsrCpS7YjcHPikV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107038,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛在暴風的日子",
+        "overview": "孤女兒（黎美嫻）為救落難父親，受盡警官與黑幫頭子蹂躝，幸得好友文（林文龍）冒死相救。二人偷渡至港，文不幸被警方逮捕，兒承諾等他出獄，怎知噩秏傳來，文在服刑期間死去。\n\n兒悲痛，惟有獨自面對將來，卻邂逅了探長俊（方中信）。因俊及下屬柱（魏駿傑）與過江探長坤發生衝突，坤將兒擄去作威脅，俊獨闖虎穴把兒救回，二人由此種下情緣。後俊接手調查聯串殺人事件，竟發現殺手原來是文！\n\n文、俊、兒相遇，三人六目交投，兒思潮激蕩，究竟她如何面對昔日承諾的愛，及今日眼前的愛人呢？",
+        "popularity": 4.5615,
+        "poster_path": "/6Lbp8HvaZOHEtgVbFOUMneZsTQ5.jpg",
+        "first_air_date": "1995-01-02",
+        "softcore": false,
+        "name": "愛在暴風的日子",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cBnTyHo3aSObvsrCpS7YjcHPikV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1995-01-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/beforedawn0001_120284/BEFORE-DAWN/",
+    "id": 107038,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1995-01-27",
+    "last_episode_to_air": {
+      "id": 3811778,
+      "name": "駱俊槍殺洪坤被判死刑",
+      "overview": "鐵柱想不出辦法救駱俊，月娥叫他毀滅俊的犯罪證據，鐵柱做不出。\n\n駱俊知青兒離別在即，把握時間相處，二人共晉晚餐，又浪漫共舞。\n\n青兒前往自首，為駱俊頂罪，卻被洪坤拆穿她根本不懂開槍；駱俊旋即自首，表示人是他所殺。\n\n警務署長成立反貪汙小組對付洪坤，並以鐵柱為組長，但洪坤買通其他警員對抗，鐵柱無計可施。\n\n駱俊得人協助逃獄，並知洪坤欲殺死鐵柱及署長，他與洪坤惡鬥，最後殺死洪坤。\n\n駱俊被判死刑，死前與青兒在獄中舉行婚禮；最後青兒在駱俊行刑的時候，穿著婚紗跳海自殺。\n\n之後廉政公署成立，鐵柱成為正直無私的警長。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1995-01-27",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 107038,
+      "still_path": null
+    },
+    "name": "愛在暴風的日子",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛在暴風的日子",
+    "overview": "孤女兒（黎美嫻）為救落難父親，受盡警官與黑幫頭子蹂躝，幸得好友文（林文龍）冒死相救。二人偷渡至港，文不幸被警方逮捕，兒承諾等他出獄，怎知噩秏傳來，文在服刑期間死去。\n\n兒悲痛，惟有獨自面對將來，卻邂逅了探長俊（方中信）。因俊及下屬柱（魏駿傑）與過江探長坤發生衝突，坤將兒擄去作威脅，俊獨闖虎穴把兒救回，二人由此種下情緣。後俊接手調查聯串殺人事件，竟發現殺手原來是文！\n\n文、俊、兒相遇，三人六目交投，兒思潮激蕩，究竟她如何面對昔日承諾的愛，及今日眼前的愛人呢？",
+    "popularity": 4.5615,
+    "poster_path": "/6Lbp8HvaZOHEtgVbFOUMneZsTQ5.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-01-02",
+        "episode_count": 20,
+        "id": 158257,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6Lbp8HvaZOHEtgVbFOUMneZsTQ5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414203,
+          "known_for_department": "Acting",
+          "name": "黎美嫻",
+          "original_name": "黎美嫻",
+          "popularity": 1.3585,
+          "profile_path": "/iEakUavfU0fgQceRL2bUYF3Zz5s.jpg",
+          "character": "",
+          "credit_id": "621b34f321621d001b852fe8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "",
+          "credit_id": "621b34faf9a3fb0069601499",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "",
+          "credit_id": "621b35061dbc88001cbea1ad",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "",
+          "credit_id": "621b350e9824c80070f62165",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "骆俊",
+          "credit_id": "621b351ea5743d0045e5d910",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2080207,
+          "known_for_department": "Acting",
+          "name": "楊羚",
+          "original_name": "楊羚",
+          "popularity": 1.3744,
+          "profile_path": "/qMx3sI2bxdaTTcp4VSwVXQDHYf0.jpg",
+          "character": "",
+          "credit_id": "642e5ea7c9dbf900f42a9101",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1063337,
+          "known_for_department": "Acting",
+          "name": "夏韶聲",
+          "original_name": "夏韶聲",
+          "popularity": 1.0995,
+          "profile_path": "/25mCV4wYdvtH97qGqK1WtZKsTGR.jpg",
+          "character": "",
+          "credit_id": "642e5eae158c8500e0b84ddc",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548370,
+          "known_for_department": "Acting",
+          "name": "沈威",
+          "original_name": "沈威",
+          "popularity": 1.5055,
+          "profile_path": "/ycggDHsRARScXQR0PwBUJyEoayr.jpg",
+          "character": "",
+          "credit_id": "642e5ef054a8ac0ac23d9c15",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "642e5ef60d2f53009737a2d0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "642e5efd158c8500e0b84dff",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "642e5f07158c8500bdcc0077",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 554183,
+          "known_for_department": "Acting",
+          "name": "譚倩紅",
+          "original_name": "譚倩紅",
+          "popularity": 0.9647,
+          "profile_path": "/AbZz0BeRTdFMbR0sdpkpk7drwCD.jpg",
+          "character": "",
+          "credit_id": "642e5f0e58361b00f2f1014a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "642e5f16c9dbf90113de67cf",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "642e5f1e54a8ac0aba602730",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "642e5f25158c8500771121b4",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238907,
+          "known_for_department": "Acting",
+          "name": "河國榮",
+          "original_name": "Gregory Charles Rivers",
+          "popularity": 0.6558,
+          "profile_path": "/vjDNeYDXJaEPAHQzLDHM2wmao4n.jpg",
+          "character": "",
+          "credit_id": "642e5f2c0d2f530113619a0b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "642e5f3258361b01115446d3",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "",
+          "credit_id": "642e5f41a6a4c10097712edb",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4049742,
+          "known_for_department": "Directing",
+          "name": "曾麗珍",
+          "original_name": "Lai Chun Tsang",
+          "popularity": 0.2002,
+          "profile_path": "/1OaFt6WqqyLQ9ei17I4Am3QIq7K.jpg",
+          "credit_id": "6457c270fe077a011c259d86",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "6457c2836c849200e35d0581",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357898,
+          "known_for_department": "Writing",
+          "name": "關頌玲",
+          "original_name": "關頌玲",
+          "popularity": 0.2724,
+          "profile_path": null,
+          "credit_id": "6457c29c77d23b00e2f4c099",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q11073701",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Before Dawn",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Before Dawn",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Khoảng Đời Bão Táp",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "canonical_series_id": 790,
+  "title": "幻海奇情精選",
+  "english_title": "The Best Of Mystery Beyond",
+  "normalized_key": "幻海奇情精選",
+  "md5": "8e61bf8c5de5c77b6427cca4574dd4d9",
+  "matched": true,
+  "query": "幻海奇情精選",
+  "query_source": "title",
+  "tmdb_id": 114768,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Xhc2YS5LatwX1sfB8CFn13q08M.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 114768,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "幻海奇情精選",
+        "overview": "一部香港 TVB 在二十世紀七八十年代拍攝的奇幻劇集，每個故事為 10 分鐘左右，共有 54 個獨立的故事。由呂良偉，吳孟達，周潤發，劉嘉玲，羅蘭等人出演。",
+        "popularity": 8.692,
+        "poster_path": "/aVZMTe4LwB0KGNv6NHhQJJxpGxI.jpg",
+        "first_air_date": "1976-07-15",
+        "softcore": false,
+        "name": "幻海奇情精選",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5Xhc2YS5LatwX1sfB8CFn13q08M.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1976-07-15",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/bestofmysterybeyondthe_115984/%E5%B9%BB%E6%B5%B7%E5%A5%87%E6%83%85%E7%B2%BE%E9%81%B8(II)/",
+    "id": 114768,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1977-07-21",
+    "last_episode_to_air": {
+      "id": 3689394,
+      "name": "影",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1977-07-21",
+      "episode_number": 54,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 114768,
+      "still_path": null
+    },
+    "name": "幻海奇情精選",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 54,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "幻海奇情精選",
+    "overview": "一部香港 TVB 在二十世紀七八十年代拍攝的奇幻劇集，每個故事為 10 分鐘左右，共有 54 個獨立的故事。由呂良偉，吳孟達，周潤發，劉嘉玲，羅蘭等人出演。",
+    "popularity": 8.692,
+    "poster_path": "/aVZMTe4LwB0KGNv6NHhQJJxpGxI.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1976-07-15",
+        "episode_count": 54,
+        "id": 172489,
+        "name": "第 1 季",
+        "overview": "一部香港 TVB 在二十世紀七八十年代拍攝的奇幻劇集，每個故事為 10 分鐘左右，共有 54 個獨立的故事。由呂良偉，吳孟達，周潤發，劉嘉玲，羅蘭等人出演。",
+        "poster_path": "/tXPmmVWHVb5QZAn7NKry5y3DLUq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619,
+          "known_for_department": "Acting",
+          "name": "周潤發",
+          "original_name": "周潤發",
+          "popularity": 4.7745,
+          "profile_path": "/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg",
+          "character": "",
+          "credit_id": "5fdb3bdb55c1f40045282916",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "",
+          "credit_id": "5fdb3be30d5d8500402fb3c7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "",
+          "credit_id": "5fdb3bea858678003df5fbb3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "",
+          "credit_id": "5fdb3bf8798e06003d328e7d",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "幻海奇情",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "幻海奇情",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Mystery Beyond",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

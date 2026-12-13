@@ -1,0 +1,43 @@
+{
+  "name": "rssv",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n pages,vite -c blue,green \"pnpm dev:pages\" \"vite\"",
+    "dev:app": "vite",
+    "embed": "node scripts/embed-function-assets.mjs",
+    "build": "pnpm embed && tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "dev:pages": "pnpm embed && vite build && wrangler pages dev dist --ip 0.0.0.0 --port 8787"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.170.18",
+    "@tanstack/react-virtual": "^3.14.9",
+    "@tanstack/router-devtools": "^1.167.0",
+    "fast-xml-parser": "^5.10.1",
+    "hls.js": "^1.6.16",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@cloudflare/workers-types": "^5.20260804.1",
+    "@rolldown/plugin-babel": "^0.2.3",
+    "@tanstack/router-plugin": "^1.168.23",
+    "@types/babel__core": "^7.20.5",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@types/sql.js": "^1.4.11",
+    "@vitejs/plugin-react": "^6.0.3",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "concurrently": "^10.0.4",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1",
+    "wrangler": "^4.118.0"
+  }
+}

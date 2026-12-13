@@ -1,0 +1,401 @@
+{
+  "canonical_series_id": 345,
+  "title": "破毒强人",
+  "english_title": "Narcotics Heroes",
+  "normalized_key": "破毒强人",
+  "md5": "804269203f65c3cd79939011f90c558e",
+  "matched": true,
+  "query": "破毒强人",
+  "query_source": "title",
+  "tmdb_id": 226199,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rv7WqMZiAhZpx2SHHIUul0RWQTk.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 226199,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "破毒強人",
+        "overview": "霓虹燈下的香港，藏著不為人知的黑暗面，四面八方的毒品都以本港為中轉站。十年前，警方毒品調查科成功緝捕「毒王」文華，卻犧牲了卧底葉浩天，浩天被注射大量毒品，從此喪失情感。十年後，文華患癌獲特赦出獄，看似經營樓上書店度過餘生，其實暗中找來舊情人章琳、啞巴徐安樂於網上販毒，更利用章琳的金融界地位，在股票市場洗黑錢。一宗警察失蹤案轟動全港，浩天被調回毒品調查科跟前女友丁若寧合作，「警毒大戰」再次爆發……",
+        "popularity": 6.5862,
+        "poster_path": "/iZ9UT8DNjPHtvfZn6bXxOoPUZg0.jpg",
+        "first_air_date": "2023-07-26",
+        "softcore": false,
+        "name": "破毒強人",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rv7WqMZiAhZpx2SHHIUul0RWQTk.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "64b62f2e37806200ad161871",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-07-26",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/narcoticsheroeshongkongversion_139123",
+    "id": 226199,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-08-24",
+    "last_episode_to_air": {
+      "id": 4587849,
+      "name": "文華、浩天最後博弈",
+      "overview": "(大結局) 文華吐血昏倒後醒來，發現章琳整晚在身邊守候，有感人生最後時光也不算太黑暗。手下見文華大勢已去，想偷走毒品，被文華狠狠勒死。章琳將股票套現，約安樂一起勸文華收手，安樂暗中通知浩天；神秘人也致電浩天給豫逮捕文華情報。章琳和安樂先到達製毒工場，惟費盡唇舌也勸不動文華；安樂仍關心文華，忍不住公開自己的卧底身分，著文華和章琳趕快逃跑。警方已抵達門外，文華只讓浩天一人進來，卻點起火苗觸發粉塵爆炸……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-08-24",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 226199,
+      "still_path": "/1Ml0igGLBmjtIlH3WAkuQvOnWhb.jpg"
+    },
+    "name": "破毒強人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "破毒強人",
+    "overview": "霓虹燈下的香港，藏著不為人知的黑暗面，四面八方的毒品都以本港為中轉站。十年前，警方毒品調查科成功緝捕「毒王」文華，卻犧牲了卧底葉浩天，浩天被注射大量毒品，從此喪失情感。十年後，文華患癌獲特赦出獄，看似經營樓上書店度過餘生，其實暗中找來舊情人章琳、啞巴徐安樂於網上販毒，更利用章琳的金融界地位，在股票市場洗黑錢。一宗警察失蹤案轟動全港，浩天被調回毒品調查科跟前女友丁若寧合作，「警毒大戰」再次爆發……",
+    "popularity": 6.5862,
+    "poster_path": "/iZ9UT8DNjPHtvfZn6bXxOoPUZg0.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-07-26",
+        "episode_count": 30,
+        "id": 340314,
+        "name": "第 1 季",
+        "overview": "該劇講述了卧底警察葉浩天，不顧生命安危，與大毒梟文華鬥智鬥勇的故事。",
+        "poster_path": "/iZ9UT8DNjPHtvfZn6bXxOoPUZg0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "文华",
+          "credit_id": "64b60e4fac416100c532f145",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "Cheung Lam",
+          "credit_id": "64b60e620bb07600ae3d3956",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Yip Ho-tin",
+          "credit_id": "64b60e76e0ca7f00e77343d3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "",
+          "credit_id": "64b60e880e4fc8519c1fc058",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Tsui On-lok",
+          "credit_id": "64b60f0678570e00e33c6b7c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196089,
+          "known_for_department": "Acting",
+          "name": "張寶兒",
+          "original_name": "張寶兒",
+          "popularity": 0.903,
+          "profile_path": "/qZ9L2x0bcN6qQuV3sltsKnAz5sv.jpg",
+          "character": "",
+          "credit_id": "64b60f620e4fc8519ebafec1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "64b60f7cac416100ad9df404",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "郑福田",
+          "credit_id": "64b60f8478570e011daa8dff",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3883716,
+          "known_for_department": "Acting",
+          "name": "朱智賢",
+          "original_name": "朱智賢",
+          "popularity": 0.4088,
+          "profile_path": "/r6PPzxDW7fl9sA2be4NIyWvVAPQ.jpg",
+          "character": "",
+          "credit_id": "64b60f9aa6ddcb00e4f72006",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2101011,
+          "known_for_department": "Acting",
+          "name": "張秀文",
+          "original_name": "張秀文",
+          "popularity": 0.7789,
+          "profile_path": "/v0hI4LQADrEQtp01p3sxEk35IPf.jpg",
+          "character": "",
+          "credit_id": "64b60fb5a6ddcb011ced11c8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "区子颖 (Wing)",
+          "credit_id": "64b60fc50e4fc8519dd29df3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847710,
+          "known_for_department": "Acting",
+          "name": "陳國峰",
+          "original_name": "Chan Kwok-Fung",
+          "popularity": 0.2995,
+          "profile_path": "/4nRfkNc6IUnjQPjURU1T9GZDJ6I.jpg",
+          "character": "",
+          "credit_id": "64b60fd2378062013908328d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "杜飞",
+          "credit_id": "64b60ff1ac416101391ce4b0",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "64b6101bac416100ad9df481",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "64b62f6f78570e00ad4cfd72",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt28498616",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 437546,
+      "tvrage_id": null,
+      "wikidata_id": "Q121300472",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "破毒强人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Narcotics Heroes",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "破毒強人",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

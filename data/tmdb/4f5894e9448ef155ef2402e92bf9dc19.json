@@ -1,0 +1,299 @@
+{
+  "canonical_series_id": 187,
+  "title": "全院滿座",
+  "english_title": "A Loving Spirit",
+  "normalized_key": "全院滿座",
+  "md5": "4f5894e9448ef155ef2402e92bf9dc19",
+  "matched": true,
+  "query": "全院滿座",
+  "query_source": "title",
+  "tmdb_id": 109422,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ihjiDBFEJeITAVkuEOyTzsZHx1f.jpg",
+        "genre_ids": [],
+        "id": 109422,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "全院滿座",
+        "overview": "七十年代初香港，生活困難，剛失業的英 (關詠荷) 得好友淑 (湯盈盈) 介紹，入了東升戲院任售票員。英工作勤奮盡責，深得太子爺然 (吳啟華) 賞識，欲加提攜。不料，英因常認為戲院內有鬼，致令然大感不滿。後英與然輾轉發現女鬼仙 (苑瓊丹)，始揭發原來然後母梅 (韓瑪利) 和戲院的司理禮 (駱應鈞) 有姦情，且欲謀奪然的家產。然得英、仙的協助，將梅、禮正法。時然不經不覺間愛上了英，無奈英的心卻只有其青梅竹馬的男友國 (鄭子誠) 究竟然最終能否感動英? 東升戲院又會否繼續鬧鬼",
+        "popularity": 3.9672,
+        "poster_path": "/xB9qUatexDXDIY95oDiOzzdFCNn.jpg",
+        "first_air_date": "1999-09-09",
+        "softcore": false,
+        "name": "全院滿座",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ihjiDBFEJeITAVkuEOyTzsZHx1f.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1999-09-09",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/alovingspirit_103274/A-Loving-Spirit/",
+    "id": 109422,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-10-06",
+    "last_episode_to_air": {
+      "id": 3191661,
+      "name": "第 20 集",
+      "overview": "然明白不能為英抯誤時間，決到新加坡工作，Margaret 勸英珍惜然，英終醒覺對然動感情。國深信是然命仙將他一切盡毀，要然填命。國發狂地將然擊斃，被判終身監禁。梅所有財物均被禮騙掉。然的死令英傷心透，求仙幫忙使她可向然親口吐露從未説過的心底愛意。然鬼魂臨終前卻失憶，幸英心願最後終能達成。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-10-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109422,
+      "still_path": null
+    },
+    "name": "全院滿座",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "全院滿座",
+    "overview": "七十年代初香港，生活困難，剛失業的英 (關詠荷) 得好友淑 (湯盈盈) 介紹，入了東升戲院任售票員。英工作勤奮盡責，深得太子爺然 (吳啟華) 賞識，欲加提攜。不料，英因常認為戲院內有鬼，致令然大感不滿。後英與然輾轉發現女鬼仙 (苑瓊丹)，始揭發原來然後母梅 (韓瑪利) 和戲院的司理禮 (駱應鈞) 有姦情，且欲謀奪然的家產。然得英、仙的協助，將梅、禮正法。時然不經不覺間愛上了英，無奈英的心卻只有其青梅竹馬的男友國 (鄭子誠) 究竟然最終能否感動英? 東升戲院又會否繼續鬧鬼",
+    "popularity": 3.9672,
+    "poster_path": "/xB9qUatexDXDIY95oDiOzzdFCNn.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-09-09",
+        "episode_count": 20,
+        "id": 162196,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/xB9qUatexDXDIY95oDiOzzdFCNn.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 979045,
+          "known_for_department": "Acting",
+          "name": "關詠荷",
+          "original_name": "關詠荷",
+          "popularity": 1.4553,
+          "profile_path": "/43nk9kqjGHOD0itdrYsNY67ee08.jpg",
+          "character": "",
+          "credit_id": "621afcb319ab590065d1ccbb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "",
+          "credit_id": "621afcc4c9054f0042b0f313",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "621afcbbdd926a0069194d2c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "634d5e8381a7fc0079fd2796",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "621afccb19ab59001c7569d0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "621afcd82a210c00438e8802",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "621afcfa3a48c50043152667",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "郭小章",
+          "credit_id": "621afd0b308131001bd035a2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "",
+          "credit_id": "634d5eadc175b2007a5ace27",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 96546,
+          "known_for_department": "Directing",
+          "name": "楚原",
+          "original_name": "楚原",
+          "popularity": 2.0925,
+          "profile_path": "/bmIprwCgrGQPU07oBpBu5Yt9emw.jpg",
+          "character": "",
+          "credit_id": "634d6017ef9d72009164ba69",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "",
+          "credit_id": "634d60351089ba007ab3b1a0",
+          "order": 10
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "全院滿座",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

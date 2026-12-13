@@ -1,0 +1,192 @@
+{
+  "canonical_series_id": 594,
+  "title": "愛情來的時候",
+  "english_title": "A Time of Love",
+  "normalized_key": "愛情來的時候",
+  "md5": "49e1bfc0ff6fb040a87b638ef2c3da65",
+  "matched": true,
+  "query": "愛情來的時候",
+  "query_source": "title",
+  "tmdb_id": 80120,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2a5vPRLP2nvI6vHCcfRMJFvKCSD.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 80120,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛情來的時候",
+        "overview": "首次聯同馬來西亞、新加坡、韓國及日本四個國家的製作單位，跨國合作，炮製四齣以「A Time Of Love 愛情來的時候」為主題的音樂電影，分別由徐子珊、馬國明、佘詩曼、鍾嘉欣及王祖藍領銜主演，遠赴當地實景拍攝，更特別請來日本、韓國、台灣等人氣歌手、藝人參與演出，為觀眾帶來一個又一個甜蜜動人的愛情故事，共度温馨佳節！\n\n四個地方引發四段不平凡的愛情故事。",
+        "popularity": 4.3203,
+        "poster_path": "/5xFTopNyXEVUkb7N1vgh6gzIzKV.jpg",
+        "first_air_date": "2014-01-26",
+        "softcore": false,
+        "name": "愛情來的時候",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2a5vPRLP2nvI6vHCcfRMJFvKCSD.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2014-01-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/atimeoflovemalaysia_106657/A-Time-Of-Love---Malaysia/",
+    "id": 80120,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-08-05",
+    "last_episode_to_air": {
+      "id": 4458714,
+      "name": "愛情沒有來的時候",
+      "overview": "工作至上的書豪 (洪永城飾)，帶著女友 Amy (譚凱琪飾) 到台灣簽合約順帶旅遊，他還精心安排一場求婚，Amy 卻在當下表明要結束這段關係並自行回港。心煩意亂的書豪繼續行程，卻因火車過站而走到鳥不生蛋的地方，遇到自稱導遊的阿傑 (林師傑飾) 熱情幫助。書豪沒想到這是倒楣的開始！簽約不成還遭解僱的書豪身無分文，在奉天宮遇到賣飲料的嬌嬌 (戴祖儀飾)，並瞬間愛上了她，就在書豪決定告白時，更大的災難隨之降臨……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-08-05",
+      "episode_number": 1,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 120,
+      "season_number": 3,
+      "show_id": 80120,
+      "still_path": "/wQ2g8ev6PTrL8SbtjrW3maPYX56.jpg"
+    },
+    "name": "愛情來的時候",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 7,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛情來的時候",
+    "overview": "首次聯同馬來西亞、新加坡、韓國及日本四個國家的製作單位，跨國合作，炮製四齣以「A Time Of Love 愛情來的時候」為主題的音樂電影，分別由徐子珊、馬國明、佘詩曼、鍾嘉欣及王祖藍領銜主演，遠赴當地實景拍攝，更特別請來日本、韓國、台灣等人氣歌手、藝人參與演出，為觀眾帶來一個又一個甜蜜動人的愛情故事，共度温馨佳節！\n\n四個地方引發四段不平凡的愛情故事。",
+    "popularity": 4.3203,
+    "poster_path": "/5xFTopNyXEVUkb7N1vgh6gzIzKV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2014-01-26",
+        "episode_count": 4,
+        "id": 105019,
+        "name": "第 1 季",
+        "overview": "首次聯同馬來西亞、新加坡、韓國及日本四個國家的製作單位，跨國合作，炮製四齣以「A Time Of Love 愛情來的時候」為主題的音樂電影，分別由徐子珊、馬國明、佘詩曼、鍾嘉欣及王祖藍領銜主演，遠赴當地實景拍攝，更特別請來日本、韓國、台灣等人氣歌手、藝人參與演出，為觀眾帶來一個又一個甜蜜動人的愛情故事，共度温馨佳節！\n\n四個地方引發四段不平凡的愛情故事。",
+        "poster_path": "/5xFTopNyXEVUkb7N1vgh6gzIzKV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-05-28",
+        "episode_count": 2,
+        "id": 309924,
+        "name": "第 2 季",
+        "overview": "《愛情來的時候 2》，是由香港電視廣播有限公司製作的時裝愛情音樂微電影，共有兩個獨立單元（分別為德國篇及台灣篇）",
+        "poster_path": "/sbS30qAUFhxxAt5qIGMRokFpl5a.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-08-05",
+        "episode_count": 1,
+        "id": 341689,
+        "name": "愛情沒有來的時候",
+        "overview": "工作至上的書豪 (洪永城飾)，帶著女友 Amy (譚凱琪飾) 到台灣簽合約順帶旅遊，他還精心安排一場求婚，Amy 卻在當下表明要結束這段關係並自行回港。心煩意亂的書豪繼續行程，卻因火車過站而走到鳥不生蛋的地方，遇到自稱導遊的阿傑 (林師傑飾) 熱情幫助。書豪沒想到這是倒楣的開始！簽約不成還遭解僱的書豪身無分文，在奉天宮遇到賣飲料的嬌嬌 (戴祖儀飾)，並瞬間愛上了她，就在書豪決定告白時，更大的災難隨之降臨……",
+        "poster_path": "/9CLmmvwUCLkXO1zK4lSaUlNbtwm.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 277862,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "爱情没有来的时候",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "愛情沒有來的時候",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "No Love Left In… Tainan",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

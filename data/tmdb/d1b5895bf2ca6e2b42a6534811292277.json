@@ -1,0 +1,441 @@
+{
+  "canonical_series_id": 516,
+  "title": "不能說的‧秘密",
+  "english_title": "Secret",
+  "normalized_key": "不能說的秘密",
+  "md5": "d1b5895bf2ca6e2b42a6534811292277",
+  "matched": true,
+  "query": "不能說的‧秘密",
+  "query_source": "title",
+  "tmdb_id": 279120,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hqYwmjCnzXwLlEk0O2psygJQYsi.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 279120,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "「１分間だけ触れてもいいよ…」シェアハウスの秘密ルール。",
+        "overview": "在同一個屋簷下，僅限一分鐘，夢幻般的時間——\n\n以升入大學為契機住進合租房的遼太。\n\n在那裏住著超絕美人的合租室友桃香和奏。\n\n男女三人在生活中定下了「秘密的規則」\n\n那就是“僅限一分鐘，觸碰哪里都會被允許的接觸點數\"\n\n撲通撲通心跳不停，甜美的合租生活開始了——",
+        "popularity": 7.396,
+        "poster_path": "/pJ8ls5yuBPPYdS7kbZd3yzJdxKx.jpg",
+        "first_air_date": "2025-01-06",
+        "softcore": false,
+        "name": "「只摸 1 分鐘也可以哦…」共享房屋的秘密規則。",
+        "vote_average": 6.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10766
+        ],
+        "id": 248192,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "爱你·不能说的秘密",
+        "overview": "",
+        "popularity": 0.8813,
+        "poster_path": "/22rr0AD7XTOzeXjKOBw7YflW9PS.jpg",
+        "first_air_date": "2023-04-10",
+        "softcore": false,
+        "name": "爱你·不能说的秘密",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hqYwmjCnzXwLlEk0O2psygJQYsi.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      6
+    ],
+    "first_air_date": "2025-01-06",
+    "genres": [
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://ipufure.af-original.com",
+    "id": 279120,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2025-02-24",
+    "last_episode_to_air": {
+      "id": 5899192,
+      "name": "一分鐘的話…停不下來",
+      "overview": "遼太目擊了桃香和奏在秘密交談。\n\n他們各自的肉體關係被揭露了嗎？\n\n雖然擔心，但兩人出於某種原因在客廳招待了遼太。\n\n那天晚上，他們告訴遼太：“只請求你一件事，無論什麼都可以。”\n\n臉頰泛紅，身體靠近的兩人，遼太將面臨最大的選擇……\n\n“我……一分鐘也停不下來。”",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-02-24",
+      "episode_number": 8,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 6,
+      "season_number": 1,
+      "show_id": 279120,
+      "still_path": "/kwX0jEebshw2V7ssWicsYSyKKmk.jpg"
+    },
+    "name": "「只摸 1 分鐘也可以哦…」共享房屋的秘密規則。",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 614,
+        "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+        "name": "TOKYO MX",
+        "origin_country": "JP"
+      },
+      {
+        "id": 861,
+        "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+        "name": "BS11",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "「１分間だけ触れてもいいよ…」シェアハウスの秘密ルール。",
+    "overview": "在同一個屋簷下，僅限一分鐘，夢幻般的時間——\n\n以升入大學為契機住進合租房的遼太。\n\n在那裏住著超絕美人的合租室友桃香和奏。\n\n男女三人在生活中定下了「秘密的規則」\n\n那就是“僅限一分鐘，觸碰哪里都會被允許的接觸點數\"\n\n撲通撲通心跳不停，甜美的合租生活開始了——",
+    "popularity": 7.396,
+    "poster_path": "/pJ8ls5yuBPPYdS7kbZd3yzJdxKx.jpg",
+    "production_companies": [
+      {
+        "id": 149421,
+        "logo_path": "/6UqbB0NLRWEIaCKsd5YkOigJgXb.png",
+        "name": "Suiseisha",
+        "origin_country": "JP"
+      },
+      {
+        "id": 251191,
+        "logo_path": null,
+        "name": "studio LEO",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-01-06",
+        "episode_count": 8,
+        "id": 432449,
+        "name": "1 分鐘也很厲害了",
+        "overview": "「只摸一分鐘也好哦…」合租的秘密規則，改編自同名漫畫，由彗星社製作，於 2025 年 1 月播出。故事講述了男主與 2 位女主在合租房發生的各種趣事！",
+        "poster_path": "/pJ8ls5yuBPPYdS7kbZd3yzJdxKx.jpg",
+        "season_number": 1,
+        "vote_average": 7.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 6.0,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5199114,
+          "known_for_department": "Acting",
+          "name": "豆坊主",
+          "original_name": "豆坊主",
+          "popularity": 0.0999,
+          "profile_path": null,
+          "character": "Ryota Ochi (voice)",
+          "credit_id": "67929e2e17d3defab89cd328",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3913756,
+          "known_for_department": "Acting",
+          "name": "三浦さとみ",
+          "original_name": "三浦さとみ",
+          "popularity": 0.2579,
+          "profile_path": null,
+          "character": "Momoka Hanaoka (voice)",
+          "credit_id": "67929e4217d3defab89cd334",
+          "order": 1
+        },
+        {
+          "adult": true,
+          "gender": 1,
+          "id": 1165393,
+          "known_for_department": "Acting",
+          "name": "田中涼子",
+          "original_name": "田中涼子",
+          "popularity": 0.0,
+          "profile_path": "/pWiXWblS8sBmxt3lKJvvxtzbST.jpg",
+          "character": "Kanade Ayase (voice)",
+          "credit_id": "67929e6c74980231704c8e2b",
+          "order": 2
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5188922,
+          "known_for_department": "Sound",
+          "name": "司馬明德",
+          "original_name": "司馬明徳",
+          "popularity": 0.2928,
+          "profile_path": null,
+          "credit_id": "67cacef154783caaa3afdde4",
+          "department": "Sound",
+          "job": "Sound Director"
+        },
+        {
+          "adult": true,
+          "gender": 2,
+          "id": 1778160,
+          "known_for_department": "Editing",
+          "name": "新海弘毅",
+          "original_name": "新海コウキ",
+          "popularity": 0.0,
+          "profile_path": null,
+          "credit_id": "67cacf8f30f4444c6b2b55c2",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5288538,
+          "known_for_department": "Camera",
+          "name": "有馬總一郎",
+          "original_name": "有馬総一郎",
+          "popularity": 0.1466,
+          "profile_path": null,
+          "credit_id": "67cad03354783caaa3afde97",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5009421,
+          "known_for_department": "Art",
+          "name": "Tran Do Kim Hoan",
+          "original_name": "Tran Do Kim Hoan",
+          "popularity": 0.2268,
+          "profile_path": null,
+          "credit_id": "67cad073dba14916062b523f",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5009421,
+          "known_for_department": "Art",
+          "name": "Tran Do Kim Hoan",
+          "original_name": "Tran Do Kim Hoan",
+          "popularity": 0.2268,
+          "profile_path": null,
+          "credit_id": "67cad08954783caaa3afdebe",
+          "department": "Art",
+          "job": "Art Designer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5288545,
+          "known_for_department": "Visual Effects",
+          "name": "サイトウ",
+          "original_name": "サイトウ",
+          "popularity": 0.0987,
+          "profile_path": null,
+          "credit_id": "67cad12e81fbb12539cb5894",
+          "department": "Visual Effects",
+          "job": "Color Designer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5288552,
+          "known_for_department": "Visual Effects",
+          "name": "ハリマス",
+          "original_name": "ハリマス",
+          "popularity": 0.0566,
+          "profile_path": null,
+          "credit_id": "67cad196f708440336cb608d",
+          "department": "Visual Effects",
+          "job": "Supervising Animation Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5288552,
+          "known_for_department": "Visual Effects",
+          "name": "ハリマス",
+          "original_name": "ハリマス",
+          "popularity": 0.0566,
+          "profile_path": null,
+          "credit_id": "67cad1c6aa523c748a2b5424",
+          "department": "Visual Effects",
+          "job": "Character Designer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5199096,
+          "known_for_department": "Writing",
+          "name": "イルカ隊長",
+          "original_name": "イルカ隊長",
+          "popularity": 0.1271,
+          "profile_path": null,
+          "credit_id": "67cad24bf708440336cb60e3",
+          "department": "Writing",
+          "job": "Series Composition"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1481734,
+          "known_for_department": "Directing",
+          "name": "佐佐木純人",
+          "original_name": "佐々木純人",
+          "popularity": 0.8189,
+          "profile_path": "/yUGyAR0TEqU1Yn1FxSTozocIZ5A.jpg",
+          "credit_id": "67cad38d54783caaa3afdf9b",
+          "department": "Directing",
+          "job": "Series Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5199115,
+          "known_for_department": "Writing",
+          "name": "逢魔",
+          "original_name": "OUMA",
+          "popularity": 0.0305,
+          "profile_path": null,
+          "credit_id": "67cad3dc7479d8c8492b4d61",
+          "department": "Writing",
+          "job": "Comic Book"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5370513,
+          "known_for_department": "Directing",
+          "name": "Sasaki Sumito",
+          "original_name": "Sasaki Sumito",
+          "popularity": 0.0235,
+          "profile_path": null,
+          "credit_id": "67fc1d3ba04f530b5c99a2a3",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5931112,
+          "known_for_department": "Production",
+          "name": "後藤禮雅",
+          "original_name": "後藤礼雅",
+          "popularity": 0.3186,
+          "profile_path": null,
+          "credit_id": "6a6ac1daa77dc2a5564af5da",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt39381614",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 462340,
+      "tvrage_id": null,
+      "wikidata_id": "Q134716264",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": ""
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BR",
+          "title": "As Regras Secretas da Casa Compartilhada",
+          "type": "Português"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "「只能触摸一分钟哦...」合租房的秘密规则。",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "\"1-punkan dake Irete mo Iiyo...\" Share House no Himitsu Rule.",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "1 Funkan dake Furete mo Ii... Share House no Himitsu Rule",
+          "type": "Romaji"
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "\"1-punkan dake Furete mo Ii yo...\" Share House no Himitsu Rule.",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Share House's Secret Rule",
+          "type": "English"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "18"
+        }
+      ]
+    }
+  }
+}

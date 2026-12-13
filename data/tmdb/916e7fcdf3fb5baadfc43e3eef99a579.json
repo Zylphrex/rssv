@@ -1,0 +1,153 @@
+{
+  "canonical_series_id": 1119,
+  "title": "六點半新聞報道",
+  "english_title": "News At 6:30",
+  "normalized_key": "六點半新聞報道",
+  "md5": "916e7fcdf3fb5baadfc43e3eef99a579",
+  "matched": true,
+  "query": "News At 6:30",
+  "query_source": "english_title",
+  "tmdb_id": 7046,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10763
+        ],
+        "id": 7046,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "en",
+        "original_name": "News at 6:30",
+        "overview": "",
+        "popularity": 0.0554,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "News at 6:30",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 46718,
+        "origin_country": [],
+        "original_language": "en",
+        "original_name": "CBC News Ottawa at 5, 5:30, 6:00 - School Explosion",
+        "overview": "",
+        "popularity": 0.01,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "CBC News Ottawa at 5, 5:30, 6:00 - School Explosion",
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/udAuy33J4RtH6o2eDffcvhGRavs.jpg",
+        "genre_ids": [
+          10763
+        ],
+        "id": 6133,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "ITV Evening News",
+        "overview": "",
+        "popularity": 0.3244,
+        "poster_path": "/eoFFCxBWoKhMvH6LrDIf45URRFW.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "ITV Evening News",
+        "vote_average": 5.25,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      21,
+      30,
+      25
+    ],
+    "first_air_date": "",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      }
+    ],
+    "homepage": "http://mytv.tvb.com/news/",
+    "id": 7046,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": null,
+    "last_episode_to_air": null,
+    "name": "News at 6:30",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 0,
+    "number_of_seasons": 0,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "en",
+    "original_name": "News at 6:30",
+    "overview": "",
+    "popularity": 0.0554,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/03m86w1",
+      "freebase_id": "/en/news_at_6_30",
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "News At 6:30"
+}

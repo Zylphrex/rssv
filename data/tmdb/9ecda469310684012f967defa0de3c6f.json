@@ -1,0 +1,609 @@
+{
+  "canonical_series_id": 749,
+  "title": "畢打自己人",
+  "english_title": "Off Pedder",
+  "normalized_key": "畢打自己人",
+  "md5": "9ecda469310684012f967defa0de3c6f",
+  "matched": true,
+  "query": "畢打自己人",
+  "query_source": "title",
+  "tmdb_id": 125561,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6m1dr1HkTunJ6uHEbfEGUhlQNnI.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 125561,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "畢打自己人",
+        "overview": "資深傳媒人殷賞在成為《潮》雜誌總編前與該雜誌社營業部主管賈素珊因誤會結怨，賈素珊遂經常針對殷賞。殷賞前夫，亦即金波集團太子爺閆汝大浪遊回《潮》後，為免被其妹王麗薇奸計得逞，決定擠身董事局。\n\n另一方面，餘家昇因為在麗薇的官司過程中發生特殊的失憶事件，被麗薇「賞識」並邀請他加入金波集團旗下的《潮》雜誌擔任社長。汝大與麗薇的明爭暗鬥將更為劇烈。\n\n汝大與殷賞的感情似斷還聯，而與閆汝大本是多年釣友的餘家昇與賞相處久了對她亦漸覺欣賞，加上與殷賞青梅竹馬並一直暗戀著賞的包國仁，一場四角關係勢將上演。",
+        "popularity": 59.3156,
+        "poster_path": "/3jjVBzeGjkHA0qhRXNQGN2nooqS.jpg",
+        "first_air_date": "2008-10-20",
+        "softcore": false,
+        "name": "畢打自己人",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6m1dr1HkTunJ6uHEbfEGUhlQNnI.jpg",
+    "created_by": [
+      {
+        "id": 3370365,
+        "credit_id": "659496c8680be873eadc5bdb",
+        "name": "曾勵珍",
+        "original_name": "曾勵珍",
+        "gender": 1,
+        "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg"
+      },
+      {
+        "id": 3370367,
+        "credit_id": "659496d6aafebd7abefe36dc",
+        "name": "羅鎮岳",
+        "original_name": "羅鎮岳",
+        "gender": 2,
+        "profile_path": "/wWnJhwzseSJ509PoYWZlNeIHLH1.jpg"
+      }
+    ],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2008-10-20",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/offpedderupconvertedversion_105129/OFF-PEDDER/",
+    "id": 125561,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2010-02-03",
+    "last_episode_to_air": {
+      "id": 4514629,
+      "name": "一個為你甘去蹈火海的人 - 下集 (大結局)",
+      "overview": "昇為了救眾人及賞，只好當街表演「鴨仔跳」、唱歌、跳舞，更引來街上旁人圍觀；而躲在一旁的賞亦看個不亦樂乎。之後昇被要求用榴槤毆打自己，而當昇準備出手之際，竟當街高聲説出自己是很喜歡賞；這時賞出現阻止昇，更説出一切均是作弄他的騙局，最後兩人更鬧至不歡而散……三年過去了，在年三十晚的傍晚的雜誌社，賞為了聘請新的高級者而煩惱不已，堅為她帶來最後一位的面試對象；賞發現她竟是學成歸來的拉！賞二話不説決定請她，更帶她到公司飯堂與一眾闊別已久的同事們共享團年飯……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-02-03",
+      "episode_number": 338,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 125561,
+      "still_path": null
+    },
+    "name": "畢打自己人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 338,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "畢打自己人",
+    "overview": "資深傳媒人殷賞在成為《潮》雜誌總編前與該雜誌社營業部主管賈素珊因誤會結怨，賈素珊遂經常針對殷賞。殷賞前夫，亦即金波集團太子爺閆汝大浪遊回《潮》後，為免被其妹王麗薇奸計得逞，決定擠身董事局。\n\n另一方面，餘家昇因為在麗薇的官司過程中發生特殊的失憶事件，被麗薇「賞識」並邀請他加入金波集團旗下的《潮》雜誌擔任社長。汝大與麗薇的明爭暗鬥將更為劇烈。\n\n汝大與殷賞的感情似斷還聯，而與閆汝大本是多年釣友的餘家昇與賞相處久了對她亦漸覺欣賞，加上與殷賞青梅竹馬並一直暗戀著賞的包國仁，一場四角關係勢將上演。",
+    "popularity": 59.3156,
+    "poster_path": "/3jjVBzeGjkHA0qhRXNQGN2nooqS.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-10-20",
+        "episode_count": 338,
+        "id": 195181,
+        "name": "第 1 季",
+        "overview": "殷賞曾經和雜志社的主管賈素珊有過一段並不愉快的過去，如今，殷賞成為了雜志社的主編，這讓兩人的關係產生了巨大的轉變。閆汝大是殷賞的前夫，兩人盡管在感情上有緣無分，卻在事業上藕斷絲聯。與此同時，閆汝大亦要同詭計多端的妹妹王麗薇鬥智鬥勇。一場意外中，閆汝大的好友餘家升不幸失憶，王麗薇得知此事，將失憶的餘家升收入了麾下，這讓她同閆汝大之間的鬥爭變得更加激烈起來，亦將閆汝大置於了兩難的境地之中。隨著時間的推移，餘家升竟然對殷賞漸生情愫，而殷賞和閆汝大之間的故事卻還並沒有結束。",
+        "poster_path": "/tvdVMsGryw4n3yDCXpbmYbb1gSl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 70590,
+          "known_for_department": "Acting",
+          "name": "毛舜筠",
+          "original_name": "毛舜筠",
+          "popularity": 2.264,
+          "profile_path": "/21iZ6Fa2TIj1zgqCujvyfoTH2qD.jpg",
+          "character": "Yan Seung (Ivy)",
+          "credit_id": "609eb2dfe18e3f006fa33b9f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "Yu Ka Sing",
+          "credit_id": "609eb303a2750200296421a4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "Wong Lai Mei (Tina)",
+          "credit_id": "609eb33a2fccee0040c87fa4",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1566076,
+          "known_for_department": "Acting",
+          "name": "陳茵媺",
+          "original_name": "陳茵媺",
+          "popularity": 0.942,
+          "profile_path": "/gyPt1TdOTOb6EPlhyL0APZ6U6yG.jpg",
+          "character": "Chan Bo Lai (Paula)",
+          "credit_id": "61d56c4e1b722c004132bbdd",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1147122,
+          "known_for_department": "Acting",
+          "name": "鄭欣宜",
+          "original_name": "鄭欣宜",
+          "popularity": 0.9044,
+          "profile_path": "/gPDtm9N54T9sEYgiNsQEJum2oro.jpg",
+          "character": "Yu Lok Yee (Joyce)",
+          "credit_id": "61d56d22c15f89009ffa9bd4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126807,
+          "known_for_department": "Acting",
+          "name": "王祖藍",
+          "original_name": "王祖藍",
+          "popularity": 2.335,
+          "profile_path": "/OtRzs4VUqcLlIJncm6SZ3UeI2d.jpg",
+          "character": "Tang Lai Kwan",
+          "credit_id": "61d56d32bb2602001c75cd85",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "Gam Yiu Kin",
+          "credit_id": "61d56d4249756000422813e2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809912,
+          "known_for_department": "Acting",
+          "name": "趙永洪",
+          "original_name": "趙永洪",
+          "popularity": 1.002,
+          "profile_path": "/vXd17TvJ1sPm45y0AErI9CFo5b3.jpg",
+          "character": "Mok Dik Ko (Marco)",
+          "credit_id": "61d56d5212197e00416e9410",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1641315,
+          "known_for_department": "Acting",
+          "name": "何芷姍",
+          "original_name": "何芷姍",
+          "popularity": 0.7441,
+          "profile_path": "/4IdY9zX1YsASqcPTpdHr4nwlfzn.jpg",
+          "character": "Mak Chau Kuen (June)",
+          "credit_id": "61d56e6ce10f460067763419",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Bao Kwok Yan",
+          "credit_id": "61d56d5e497560001c11aa20",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3370379,
+          "known_for_department": "Acting",
+          "name": "鄧永健",
+          "original_name": "鄧永健",
+          "popularity": 0.4871,
+          "profile_path": "/gOXqztHZxc4hVUdzdodWuKSJnNO.jpg",
+          "character": "So Tung Wo (Gary)",
+          "credit_id": "61d56cbae10f46001cf20e9c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "Lee Yee Kam",
+          "credit_id": "61d56d68e194b000649a4943",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1801822,
+          "known_for_department": "Acting",
+          "name": "羅天池",
+          "original_name": "羅天池",
+          "popularity": 0.5906,
+          "profile_path": "/mrRrbFqQIquBBm5CnG7vrpQmFQK.jpg",
+          "character": "Lu So Oak",
+          "credit_id": "61d56d7c31644b001c047b08",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "Yim Hei (Joe)",
+          "credit_id": "61d56d8ebb2602001c75cdca",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "Yim Yu Tai",
+          "credit_id": "61d56d9877c01f0067c022df",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 103598,
+          "known_for_department": "Acting",
+          "name": "金燕玲",
+          "original_name": "金燕玲",
+          "popularity": 1.9869,
+          "profile_path": "/i5CCFBhgntuaDSjbMdDYyzbO5jK.jpg",
+          "character": "Ka So San (Susan)",
+          "credit_id": "61d56da6e10f46008e75b1a5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Luk Wan Ting",
+          "credit_id": "61d56db252dc7f00417a45f5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3273807,
+          "known_for_department": "Acting",
+          "name": "李綺雯",
+          "original_name": "Yee-Man Lee",
+          "popularity": 0.2063,
+          "profile_path": null,
+          "character": "Luk Bing Bing (Icy)",
+          "credit_id": "61d56ddd52dc7f0019d66192",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626046,
+          "known_for_department": "Acting",
+          "name": "余子明",
+          "original_name": "余子明",
+          "popularity": 1.0169,
+          "profile_path": "/zBUAccv2b7KLFUjU91NA8J7J7KD.jpg",
+          "character": "Yip Sing Kuen",
+          "credit_id": "61d56efc9defda00428ec8c8",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "Yip Bun (Ben)",
+          "credit_id": "61d56f07a22d3e0067b7acaa",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240183,
+          "known_for_department": "Acting",
+          "name": "何莉莉",
+          "original_name": "Lily Ho",
+          "popularity": 0.7884,
+          "profile_path": "/eH8T3Un5Ii5iPjaUkmLInG9u1uT.jpg",
+          "character": "Yip Chee Yeou (Suki)",
+          "credit_id": "61d56f2377c01f001dd100ec",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1319466,
+          "known_for_department": "Acting",
+          "name": "何守信",
+          "original_name": "何守信",
+          "popularity": 0.9333,
+          "profile_path": "/4YC23gkWJiUPNPaUOCMdVs1HZek.jpg",
+          "character": "Yan Dai Dak (George)",
+          "credit_id": "61d56f3a31644b0066326588",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3236775,
+          "known_for_department": "Acting",
+          "name": "李泳豪",
+          "original_name": "李泳豪",
+          "popularity": 0.9729,
+          "profile_path": "/nPvf6kseFmxQaiM6pqkfT0dHg66.jpg",
+          "character": "Alex",
+          "credit_id": "61d56f4cd48cee001cee39f7",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "",
+          "credit_id": "6a943706d52561e4ddfab9fd",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "6a943710e65a801011fab91f",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109300,
+          "known_for_department": "Writing",
+          "name": "邵麗瓊",
+          "original_name": "邵麗瓊",
+          "popularity": 0.8287,
+          "profile_path": "/kPnuc5TWKxqPYWxRrAN7gG1u9Ks.jpg",
+          "credit_id": "61d56ae377c01f001dd0fd24",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "61d569c3c15f890040c3b22b",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3370367,
+          "known_for_department": "Directing",
+          "name": "羅鎮岳",
+          "original_name": "羅鎮岳",
+          "popularity": 0.3393,
+          "profile_path": "/wWnJhwzseSJ509PoYWZlNeIHLH1.jpg",
+          "credit_id": "61d56a631b722c008bfa49d9",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4049742,
+          "known_for_department": "Directing",
+          "name": "曾麗珍",
+          "original_name": "Lai Chun Tsang",
+          "popularity": 0.2002,
+          "profile_path": "/1OaFt6WqqyLQ9ei17I4Am3QIq7K.jpg",
+          "credit_id": "6457b95c77d23b0170369a21",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "6457b9426c8492018187277a",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2852798,
+          "known_for_department": "Writing",
+          "name": "黃偉強",
+          "original_name": "黃偉強",
+          "popularity": 0.2673,
+          "profile_path": "/mrULrqVS6dYvcLJiBoX2jv9CoaP.jpg",
+          "credit_id": "6a129df3cd7012b804ce4b4e",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Off Pedder",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "毕打自己人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "畢打自己人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tình Đồng Nghiệp",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

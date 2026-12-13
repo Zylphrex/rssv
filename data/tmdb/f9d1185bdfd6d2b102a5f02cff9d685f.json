@@ -1,0 +1,703 @@
+{
+  "canonical_series_id": 564,
+  "title": "福爾摩師奶",
+  "english_title": "The Ghetto-Fabulous Lady",
+  "normalized_key": "福爾摩師奶",
+  "md5": "f9d1185bdfd6d2b102a5f02cff9d685f",
+  "matched": true,
+  "query": "福爾摩師奶",
+  "query_source": "title",
+  "tmdb_id": 87222,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oqGUV2Oq6Tbwca1E5qImxL30u3W.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 87222,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "福爾摩師奶",
+        "overview": "香港開埠初期，首位華人爵士夫人祖迪費查，因丈夫失勢兼失蹤，落難到品流複雜的油麻地。有妓女被殺，犯案手法與英國聯環殺手極相似，練目狄德英直指祖迪是疑兇！祖迪淪為階下囚，幸得曾是祖迪得力管家關一夫為她洗脱嫌疑。祖迪又重遇反目多年的親妹鮑妹娣、收養孤女丁曉堯，與魏素嘉、遊池等街坊過著貼地市井生活。兇手再現，祖迪發揮「女福爾摩斯」頭腦徹查，發現謀殺案並不單純，丈夫與一夫均有可疑！兇手發出挑釁信，下個目標……",
+        "popularity": 7.8509,
+        "poster_path": "/oK4QnAkwjLoJTGOVpd5fAKgAsDr.jpg",
+        "first_air_date": "2019-02-25",
+        "softcore": false,
+        "name": "福爾摩師奶",
+        "vote_average": 0.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oqGUV2Oq6Tbwca1E5qImxL30u3W.jpg",
+    "created_by": [
+      {
+        "id": 2463792,
+        "credit_id": "5dec7cb6158c850013816206",
+        "name": "方駿釗",
+        "original_name": "方駿釗",
+        "gender": 2,
+        "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2019-02-25",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theghettofabulouslady_120463/The-Ghetto-fabulous-Lady/",
+    "id": 87222,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-03-29",
+    "last_episode_to_air": {
+      "id": 1727808,
+      "name": "祖迪留守危城共存亡",
+      "overview": "(大結局) 鼠疫肆虐，疫苗短缺，世傑、遊池證實受感染，曉堯隔空鼓勵遊池振作。政府下令封城，菲臘勸祖迪及曉堯離開，更承認丁月被殺前二人曾發生爭執……熊財散播鼠疫病毒，並自製假藥發配給街坊。一夫發現高明留下之信件，有驚人發現。一夫在滿街屍體前懺悔，一切皆被祖迪聽見，承諾與他留守危城共存亡。大批街坊湧至「香廬」搶奪疫苗，妹娣帶走疫苗，一夫趕往營救。祖迪命熊財交出真正疫苗；逃獄的素嘉帶走熊財，匿藏貨倉內……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-03-29",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 87222,
+      "still_path": null
+    },
+    "name": "福爾摩師奶",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "福爾摩師奶",
+    "overview": "香港開埠初期，首位華人爵士夫人祖迪費查，因丈夫失勢兼失蹤，落難到品流複雜的油麻地。有妓女被殺，犯案手法與英國聯環殺手極相似，練目狄德英直指祖迪是疑兇！祖迪淪為階下囚，幸得曾是祖迪得力管家關一夫為她洗脱嫌疑。祖迪又重遇反目多年的親妹鮑妹娣、收養孤女丁曉堯，與魏素嘉、遊池等街坊過著貼地市井生活。兇手再現，祖迪發揮「女福爾摩斯」頭腦徹查，發現謀殺案並不單純，丈夫與一夫均有可疑！兇手發出挑釁信，下個目標……",
+    "popularity": 7.8509,
+    "poster_path": "/oK4QnAkwjLoJTGOVpd5fAKgAsDr.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-02-25",
+        "episode_count": 25,
+        "id": 119670,
+        "name": "第 1 季",
+        "overview": "香港開埠初期，首位華人爵士夫人祖迪費查，因丈夫失勢兼失蹤，落難到品流複雜的油麻地。有妓女被殺，犯案手法與英國聯環殺手極相似，練目狄德英直指祖迪是疑兇！祖迪淪為階下囚，幸得曾是祖迪得力管家關一夫為她洗脱嫌疑。祖迪又重遇反目多年的親妹鮑妹娣、收養孤女丁曉堯，與魏素嘉、遊池等街坊過著貼地市井生活。兇手再現，祖迪發揮「女福爾摩斯」頭腦徹查，發現謀殺案並不單純，丈夫與一夫均有可疑！兇手發出挑釁信，下個目標…. . .",
+        "poster_path": "/oK4QnAkwjLoJTGOVpd5fAKgAsDr.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "Dai Jat Fu Yan / \"Judy Fletcher\" / \"Mr Holmes\"",
+          "credit_id": "5c8a0e470e0a260420c3cf0a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Bau Mui-Dai",
+          "credit_id": "5c8a0eda925141058ebfdb6c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Dik Dak-Ying",
+          "credit_id": "5c8a0f220e0a267d05c2d0ec",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Kwan Yut-Fu",
+          "credit_id": "5c8a0e700e0a264badc0c751",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Ding Hiu-Jiu",
+          "credit_id": "5dec7de7daf57c0013eb3ea1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Ngai Sou-Ga / \"Sugar Ngai\"",
+          "credit_id": "5dec7e3d32489b0014c0ec99",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3234049,
+          "known_for_department": "Acting",
+          "name": "余德丞",
+          "original_name": "Dickson Yu",
+          "popularity": 0.2895,
+          "profile_path": "/8fTu2SzR4W4CmFAMLZKIvKLS8O5.jpg",
+          "character": "Jau Ci / Dou Fun Shui",
+          "credit_id": "643a33bc42f19f051b1e566d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007623,
+          "known_for_department": "Acting",
+          "name": "莊思明",
+          "original_name": "莊思明",
+          "popularity": 0.6327,
+          "profile_path": "/ldODvQNy2DO3oRk6iXKidwJJiNr.jpg",
+          "character": "Bai Mu Dan",
+          "credit_id": "6529045781383100fe3e457f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "Zhuo Fan Nan Qian/ \"Nancy\"",
+          "credit_id": "643a33ec091e6205335df8a7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1836712,
+          "known_for_department": "Acting",
+          "name": "杜大偉",
+          "original_name": "杜大偉",
+          "popularity": 0.4553,
+          "profile_path": "/fIe7uoYBRRNwVDWqOy4repkYpUQ.jpg",
+          "character": "Robert White",
+          "credit_id": "643a352042f19f054a1e5716",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "Cui Dai Gum / Dou Fan Ma",
+          "credit_id": "643a33d6e329430580f99373",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "Kiu Baak Cyun",
+          "credit_id": "643a33d0e8d0b402ec9e0518",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1429212,
+          "known_for_department": "Acting",
+          "name": "布偉傑",
+          "original_name": "Brian Thomas Burrell",
+          "popularity": 0.3589,
+          "profile_path": "/ykkt1Y7pCB8pNgzTQwGPOSZHZYh.jpg",
+          "character": "Philip Fletcher",
+          "credit_id": "693d898f4535bb5b20619fc8",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191926,
+          "known_for_department": "Acting",
+          "name": "鄭敬基",
+          "original_name": "鄭敬基",
+          "popularity": 1.0239,
+          "profile_path": "/zJNn1jh1T9Xy7DJvvgNCyvssZ6j.jpg",
+          "character": "Hung Choi / Yum See Choi",
+          "credit_id": "643a33f642f19f04c71e56d5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "Lie Ye",
+          "credit_id": "643a356b091e6204d35df9cf",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "Gao Ming",
+          "credit_id": "643a3559091e62047b5dfa02",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "Gu Qi",
+          "credit_id": "643a35973123450470d8237a",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2673398,
+          "known_for_department": "Acting",
+          "name": "楊依依",
+          "original_name": "楊依依",
+          "popularity": 0.5818,
+          "profile_path": "/4ZXM8vNfawD5jJuwl9EjyplMj1L.jpg",
+          "character": "Lian Po",
+          "credit_id": "6940bd6c4486eaaa113c51f4",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631739,
+          "known_for_department": "Acting",
+          "name": "王綺琴",
+          "original_name": "王綺琴",
+          "popularity": 1.0593,
+          "profile_path": "/6JmCeA7w2WslWVbo0pnnxBVaRSz.jpg",
+          "character": "Ding Yue",
+          "credit_id": "643a359142f19f051b1e5768",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5737652,
+          "known_for_department": "Acting",
+          "name": "曾琬莎",
+          "original_name": "曾琬莎",
+          "popularity": 0.2214,
+          "profile_path": "/2hPCzLSjsxrOQVXUZluzFPcEPyS.jpg",
+          "character": "Xu An Na",
+          "credit_id": "6948905139bcb5bff8b1c8c8",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "Chao Feng",
+          "credit_id": "643a358a651fcf04b86edf8c",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "Li Tie",
+          "credit_id": "643a34e331234504c4d8235c",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3359548,
+          "known_for_department": "Acting",
+          "name": "吳珮如",
+          "original_name": "吳珮如",
+          "popularity": 0.2192,
+          "profile_path": "/k5k2pZpoRxVpppFVhre1I0zSGqY.jpg",
+          "character": "Li Sa",
+          "credit_id": "6940feee215ace6b90467d93",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063444,
+          "known_for_department": "Acting",
+          "name": "譚永浩",
+          "original_name": "譚永浩",
+          "popularity": 0.3409,
+          "profile_path": "/gBLz8HRC6jEjycY0n5W8zalk5iW.jpg",
+          "character": "Cheung Sze Man",
+          "credit_id": "6940ffeaa8c70fb35c596099",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "Zhang Shi San",
+          "credit_id": "643a34d7e3294304f2f9940a",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "He You Li",
+          "credit_id": "643a34ed42f19f049d1e5780",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2434768,
+          "known_for_department": "Acting",
+          "name": "黃穎君",
+          "original_name": "黃穎君",
+          "popularity": 0.2536,
+          "profile_path": "/iSRGjUeHuY5IpcGIyVtKg7EEEED.jpg",
+          "character": "Yao Yi Xin",
+          "credit_id": "643a34f3651fcf05416edf99",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "Su Fai",
+          "credit_id": "643a34fab6c26404ea39a9e1",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "Deng Fang",
+          "credit_id": "643a3500651fcf04e56ede47",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "Ma You",
+          "credit_id": "643a34c9b6c264044239a9b1",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5408245,
+          "known_for_department": "Acting",
+          "name": "徐玟晴",
+          "original_name": "徐玟晴",
+          "popularity": 0.4247,
+          "profile_path": null,
+          "character": "Lin Shu Zhen",
+          "credit_id": "68133313f3ae73b7cb29b9c8",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "643a3514e8d0b402ec9e05e3",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2434769,
+          "known_for_department": "Acting",
+          "name": "易智遠",
+          "original_name": "易智遠",
+          "popularity": 0.2988,
+          "profile_path": "/rDm0NmS5nc6pIFxSD0Vv2CoY5mr.jpg",
+          "character": "",
+          "credit_id": "643a350fb6c264044239a9df",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "643a35358d22fc04bade9ff0",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3849694,
+          "known_for_department": "Acting",
+          "name": "趙樂賢",
+          "original_name": "趙樂賢",
+          "popularity": 0.3683,
+          "profile_path": "/sbuVVTnQcvq5hRLgFGCmxNJFLPL.jpg",
+          "character": "",
+          "credit_id": "643a352742f19f054a1e571e",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "643a3508b6c26404c039a9ae",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "643a35a5b6c26404ea39aa4c",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "643a359f651fcf05416edfeb",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "643a35abe329430552f993db",
+          "order": 38
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2463792,
+          "known_for_department": "Creator",
+          "name": "方駿釗",
+          "original_name": "方駿釗",
+          "popularity": 0.5128,
+          "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg",
+          "credit_id": "5dec7cc8eee18600128c1ade",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 359953,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "危城First Lady",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Ghetto-Fabulous Lady",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

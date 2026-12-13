@@ -1,0 +1,288 @@
+{
+  "canonical_series_id": 291,
+  "title": "廉政行動2024",
+  "english_title": "ICAC Investigators 2024",
+  "normalized_key": "廉政行動2024",
+  "md5": "a02f9d35572a16d336adbbd19e41306c",
+  "matched": true,
+  "query": "廉政行動2024",
+  "query_source": "title",
+  "tmdb_id": 272361,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/17aSH5WSt4JSKO47lvW4lYDovm.jpg",
+        "genre_ids": [
+          80,
+          10759
+        ],
+        "id": 272361,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "廉政行動2024",
+        "overview": "廉署首席調查主任江見秋，在上市公司貪汙案以準母親身份接近關鍵人物，找到破案缺口。總調查主任司徒啟文，在調查維修招標案中帶著助理調查主任丁芯假裝成父女買樓，並在槍隊成員徐浩南與助理調查主任鍾巧玲幫助下，成功遊説關鍵人物蒐集涉事建築公司的罪證。高級調查主任伍學賓，透過 IT 知識找出獄中是誰與外界溝通的痕跡，成功偵破懲教人員貪汙案。即使巧玲與丁芯對中學工程貪汙案涉案人物的判斷不同，二人甚至在保險行賄案因認識涉案人物而被停止接觸案件，強烈正義感與使命感無阻二人向著找出真相的目標進發。",
+        "popularity": 2.8529,
+        "poster_path": "/bYVWBjuEtQUynw6LertxNgWvzrI.jpg",
+        "first_air_date": "2024-10-21",
+        "softcore": false,
+        "name": "廉政行動 2024",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/17aSH5WSt4JSKO47lvW4lYDovm.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-10-21",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.icac.org.hk/icac/drama/2024/index.html",
+    "id": 272361,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-10-25",
+    "last_episode_to_air": {
+      "id": 5622366,
+      "name": "偽謊者",
+      "overview": "廉政公署接獲匿名信，內容涉及一宗與保險有關的貪汙投訴。投訴人指一班經紀有組織地以不當手法賺取公司傭金，而主腦正是樂琦。\n\n經調查，廉署發現樂琦與一名女客人黃鳳瑛關係密切。黃鳳瑛的丈夫潘德成早前在外地行山時不幸墮山身亡，而意外發生前不久，他才為自己購買了一筆鉅額人壽保險，受益人正是黃鳳瑛。經深入調查後，廉署決定找樂琦和黃鳳瑛接受調查。在問話期間，樂琦堅持是黃鳳瑛主動給他 30%的賠償金作為加速申請賠償的報酬。而另一邊廂，黃鳳瑛卻表示是對方向她索取 30%的賠償金。正當調查陷入僵局之際，廉署竟發現潘德成在香港出現，讓整個案件變得更加撲朔迷離。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-10-25",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 272361,
+      "still_path": "/akOZmOyeLuy60c33AjvfsI0LlaZ.jpg"
+    },
+    "name": "廉政行動 2024",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "廉政行動2024",
+    "overview": "廉署首席調查主任江見秋，在上市公司貪汙案以準母親身份接近關鍵人物，找到破案缺口。總調查主任司徒啟文，在調查維修招標案中帶著助理調查主任丁芯假裝成父女買樓，並在槍隊成員徐浩南與助理調查主任鍾巧玲幫助下，成功遊説關鍵人物蒐集涉事建築公司的罪證。高級調查主任伍學賓，透過 IT 知識找出獄中是誰與外界溝通的痕跡，成功偵破懲教人員貪汙案。即使巧玲與丁芯對中學工程貪汙案涉案人物的判斷不同，二人甚至在保險行賄案因認識涉案人物而被停止接觸案件，強烈正義感與使命感無阻二人向著找出真相的目標進發。",
+    "popularity": 2.8529,
+    "poster_path": "/bYVWBjuEtQUynw6LertxNgWvzrI.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-10-19",
+        "episode_count": 1,
+        "id": 424250,
+        "name": "特別篇",
+        "overview": "TVB 與廉政公署聯合制作的台慶劇《廉政行動 2024》，將於 10 月 21 日首播。適逢廉政公署成立 50 週年，系列新一輯由曾勵珍、羅香蘭擔任劇集監制之外，還邀得電影導演高子彬、麥浩邦、吳品儒加入拍攝團隊，加上陳山聰、張曦雯、鄭則士、羅子溢、羅天宇、蔡潔等星級陣容參演，合力打造五個改編自真實個案的故事。制作特輯中，山聰和曦雯專程走訪廉政專員，導演與個案演員也會亮相分享，讓觀眾於觀劇前可先了解每集的內容梗概。",
+        "poster_path": "/clAxRiNCAwN4VrY8DiC0diuRY8K.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-10-21",
+        "episode_count": 5,
+        "id": 420068,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/bYVWBjuEtQUynw6LertxNgWvzrI.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "反貪·不停步",
+    "type": "Miniseries",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Kong Kin-chau",
+          "credit_id": "66f22bc00315b91f463b47f1",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Szeto Kai-man",
+          "credit_id": "66f22bc7fc009839148d5d4a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "Chung Hau-ling",
+          "credit_id": "66f22bd0a82b00570326bfa2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976694,
+          "known_for_department": "Acting",
+          "name": "陳星妤",
+          "original_name": "陳星妤",
+          "popularity": 1.0414,
+          "profile_path": "/2ldzDgXjuXBnoHKtudTtd9Mh9UZ.jpg",
+          "character": "Ting Sum",
+          "credit_id": "66f22bd6583c56cdb12645d7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "Ng Hok-bun",
+          "credit_id": "66f22bdc2d98d59ce13b37ae",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4959531,
+          "known_for_department": "Acting",
+          "name": "容天佑",
+          "original_name": "容天佑",
+          "popularity": 0.5563,
+          "profile_path": "/7a1nlDpswrMIfv2sXs2vMQ10h8u.jpg",
+          "character": "Chui Ho-nam",
+          "credit_id": "66f22be52d98d59ce13b37b6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3359543,
+          "known_for_department": "Acting",
+          "name": "許俊豪",
+          "original_name": "許俊豪",
+          "popularity": 0.5048,
+          "profile_path": "/beUkzNpAi1BVjpbD7KnXN7Rc59e.jpg",
+          "character": "",
+          "credit_id": "66f22bea2d98d59ce13b37be",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "66f22b77de2d52dfbd8d6323",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1704168,
+          "known_for_department": "Directing",
+          "name": "高子彬",
+          "original_name": "高子彬",
+          "popularity": 0.478,
+          "profile_path": "/z18It4aEZoQrOt9SEOtCIRdpxIM.jpg",
+          "credit_id": "66fc26c2f17b887599d64841",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

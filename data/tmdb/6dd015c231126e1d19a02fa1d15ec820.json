@@ -1,0 +1,327 @@
+{
+  "canonical_series_id": 427,
+  "title": "冥冥之中",
+  "english_title": "Inevitable",
+  "normalized_key": "冥冥之中",
+  "md5": "6dd015c231126e1d19a02fa1d15ec820",
+  "matched": true,
+  "query": "冥冥之中",
+  "query_source": "title",
+  "tmdb_id": 203211,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/87xlLVV7tDio8w20VACNnDy66ix.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10765
+        ],
+        "id": 203211,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "冥冥之中",
+        "overview": "一間沒有名字的公司，一班貌似普通的上班族，表面上與一般的商業機構無異，但原來，公司執行的任務，是產生連鎖效應的死亡事件，從而平衡人口。三名經理彭森 (栢天男 飾)、心兒 (劉心悠 飾)、寶玲 (袁綺雯 飾)，自從香港分公司的主理人蘇麗珍 (郭羡妮 飾) 揚言要退休後，辦公室內一場明爭暗鬥展開，三人都為了各自的理由，希望能坐上蘇麗珍的位置。上層的經理們上演權力遊戲，手下的任務執行員也有自己的想法... 新任執行員李琪 (岑樂怡 飾)、志武 (林善 飾)、健邦 (陳偉洪 飾)，三人各懷鬼胎，苦苦尋找摧毀死亡任務的辦法，最終發現唯一的辦法就是殺死死神！終於，麗珍死於三人設下的連環計！隨著麗珍死去，現世界銷毀，換來的是異世界……於異世界中，彭森多了一個兒子家明 (吳啟洋 飾)，自己則在一家玩具公司工作，過著平凡的生活。而家明就是新世界中，“公司”的執行員，主理人明總 (王維 飾) 對家明愛護有加。因緣際會，彭森跟明總也熟絡起來...",
+        "popularity": 4.3947,
+        "poster_path": "/vakFttEaM5uGI1K0h1bPLPwWqEv.jpg",
+        "first_air_date": "2022-05-30",
+        "softcore": false,
+        "name": "冥冥之中",
+        "vote_average": 1.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 341407,
+        "origin_country": [
+          "VN"
+        ],
+        "original_language": "vi",
+        "original_name": "冥冥之中掰弯了你",
+        "overview": "",
+        "popularity": 0.1101,
+        "poster_path": null,
+        "first_air_date": "2026-11-08",
+        "softcore": false,
+        "name": "冥冥之中掰弯了你",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/87xlLVV7tDio8w20VACNnDy66ix.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-05-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/inevitable",
+    "id": 203211,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-07-08",
+    "last_episode_to_air": {
+      "id": 3756016,
+      "name": "終極對決",
+      "overview": "家明、秋男、彭正的葬禮上，彭森、石東、明總與大長老展開終極對決，大長老不斷誘惑彭森殺了自己，成為下一任長老，但彭森卻選擇了寬恕。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-07-08",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 203211,
+      "still_path": null
+    },
+    "name": "冥冥之中",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "冥冥之中",
+    "overview": "一間沒有名字的公司，一班貌似普通的上班族，表面上與一般的商業機構無異，但原來，公司執行的任務，是產生連鎖效應的死亡事件，從而平衡人口。三名經理彭森 (栢天男 飾)、心兒 (劉心悠 飾)、寶玲 (袁綺雯 飾)，自從香港分公司的主理人蘇麗珍 (郭羡妮 飾) 揚言要退休後，辦公室內一場明爭暗鬥展開，三人都為了各自的理由，希望能坐上蘇麗珍的位置。上層的經理們上演權力遊戲，手下的任務執行員也有自己的想法... 新任執行員李琪 (岑樂怡 飾)、志武 (林善 飾)、健邦 (陳偉洪 飾)，三人各懷鬼胎，苦苦尋找摧毀死亡任務的辦法，最終發現唯一的辦法就是殺死死神！終於，麗珍死於三人設下的連環計！隨著麗珍死去，現世界銷毀，換來的是異世界……於異世界中，彭森多了一個兒子家明 (吳啟洋 飾)，自己則在一家玩具公司工作，過著平凡的生活。而家明就是新世界中，“公司”的執行員，主理人明總 (王維 飾) 對家明愛護有加。因緣際會，彭森跟明總也熟絡起來...",
+    "popularity": 4.3947,
+    "poster_path": "/vakFttEaM5uGI1K0h1bPLPwWqEv.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-05-30",
+        "episode_count": 30,
+        "id": 295772,
+        "name": "第 1 季",
+        "overview": "一間沒有名字的公司，一班貌似普通的上班族，表面上與一般的商業機構無異，但原來，公司執行的任務，是產生連鎖效應的死亡事件，從而平衡人口。三名經理彭森 (栢天男 飾)、心兒 (劉心悠 飾)、寶玲 (袁綺雯 飾)，自從香港分公司的主理人蘇麗珍 (郭羡妮 飾) 揚言要退休後，辦公室內一場明爭暗鬥展開，三人都為了各自的理由，希望能坐上蘇麗珍的位置。上層的經理們上演權力遊戲，手下的任務執行員也有自己的想法... 新任執行員李琪 (岑樂怡 飾)、志武 (林善 飾)、健邦 (陳偉洪 飾)，三人各懷鬼胎，苦苦尋找摧毀死亡任務的辦法，最終發現唯一的辦法就是殺死死神！終於，麗珍死於三人設下的連環計！隨著麗珍死去，現世界銷毀，換來的是異世界……於異世界中，彭森多了一個兒子家明 (吳啟洋 飾)，自己則在一家玩具公司工作，過著平凡的生活。而家明就是新世界中，“公司”的執行員，主理人明總 (王維 飾) 對家明愛護有加。因緣際會，彭森跟明總也熟絡起來...",
+        "poster_path": "/hSy3aZdXQxk5F9YhqUEadtikoDu.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 1.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2182993,
+          "known_for_department": "Acting",
+          "name": "栢天男",
+          "original_name": "栢天男",
+          "popularity": 1.0299,
+          "profile_path": "/l4ECrPBAFqfGK4TSQJTmggbdtUI.jpg",
+          "character": "彭森",
+          "credit_id": "6296c86aa44d090067be4a58",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223071,
+          "known_for_department": "Acting",
+          "name": "郭羨妮",
+          "original_name": "郭羨妮",
+          "popularity": 1.62,
+          "profile_path": "/UPKGvicMcTMLHZ0vuc49sV0BoG.jpg",
+          "character": "蘇麗珍",
+          "credit_id": "6296c89f7e403d005025a9c2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 104752,
+          "known_for_department": "Acting",
+          "name": "劉心悠",
+          "original_name": "劉心悠",
+          "popularity": 1.6901,
+          "profile_path": "/ogzlGNWSVUVs6DJPWF6YFwkHE08.jpg",
+          "character": "李心兒",
+          "credit_id": "6296c88d3faba0006637e1a5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139041,
+          "known_for_department": "Acting",
+          "name": "蘇志威",
+          "original_name": "蘇志威",
+          "popularity": 0.8827,
+          "profile_path": "/t4E8bPDbaVNiC16v8g0ZoW5RX7j.jpg",
+          "character": "石東",
+          "credit_id": "6296c90e09ed8f125558c90c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3571622,
+          "known_for_department": "Acting",
+          "name": "Yem Yuen",
+          "original_name": "Yem Yuen",
+          "popularity": 0.1946,
+          "profile_path": null,
+          "character": "寶玲",
+          "credit_id": "6296c8c47e12f0006536761d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3571625,
+          "known_for_department": "Acting",
+          "name": "吳啟洋",
+          "original_name": "吳啟洋",
+          "popularity": 0.6162,
+          "profile_path": null,
+          "character": "彭家明",
+          "credit_id": "6296c9945507e914925d98da",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "大長老",
+          "credit_id": "6296c87e7e12f000653674ca",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1733672,
+          "known_for_department": "Acting",
+          "name": "李天翔",
+          "original_name": "李天翔",
+          "popularity": 0.6289,
+          "profile_path": "/nqMqZzPimjPq9e7oBg9VcUXZJWj.jpg",
+          "character": "志強",
+          "credit_id": "6296c8f59defda0050a8ba21",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1260986,
+          "known_for_department": "Acting",
+          "name": "王識賢",
+          "original_name": "王識賢",
+          "popularity": 1.3723,
+          "profile_path": "/hZMiRV1xZ5xJU6toqzWhknSReW3.jpg",
+          "character": "明總",
+          "credit_id": "6296c9311e9225004f7c0b48",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2241688,
+          "known_for_department": "Production",
+          "name": "Katherine S. Chang",
+          "original_name": "Katherine S. Chang",
+          "popularity": 0.0954,
+          "profile_path": null,
+          "character": "黎秋男",
+          "credit_id": "6296c97cd48cee0d7073e971",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2456453,
+          "known_for_department": "Acting",
+          "name": "岑樂怡",
+          "original_name": "Bonde Sham",
+          "popularity": 0.4554,
+          "profile_path": "/izMft6ifyKajKjA9kpAQU0e2woB.jpg",
+          "character": "李琪",
+          "credit_id": "6296c9c3a44d090067be5157",
+          "order": 10
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 424442,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

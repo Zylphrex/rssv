@@ -1,0 +1,287 @@
+{
+  "canonical_series_id": 432,
+  "title": "十八年後的終極告白2.0",
+  "english_title": "Brutally Young 2.0",
+  "normalized_key": "十八年後的終極告白20",
+  "md5": "f1b7256c3030e37101c252a53478b980",
+  "matched": true,
+  "query": "十八年後的終極告白2.0",
+  "query_source": "title",
+  "tmdb_id": 202803,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jT5fXok5BaRCxi1R9fEr1P0iTGI.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 202803,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十八年後的終極告白2.0",
+        "overview": "畫家姚尚謙出道十數載依然寂寂無名，直至畫廊老闆方誌浩與太太宋慧琪發現尚謙十八年前的一幅舊作，決定幫他成名，但尚謙根本開心不起來。一時虛榮，令尚謙拋棄一直堅守的原則，亦因為名利，讓尚謙跌進萬劫不復之地。昔日的愛徒沈越，再次因利益與尚謙走在一起，及後卻發生一宗離奇命案，死者竟是尚謙的太太莊鋭婷。一場又一場的爾虞我詐，一波未平一波又起……",
+        "popularity": 3.3579,
+        "poster_path": "/kppP6qkP130cD3A6CSEu2zdX0qG.jpg",
+        "first_air_date": "2022-05-30",
+        "softcore": false,
+        "name": "十八年後的終極告白 2.0",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jT5fXok5BaRCxi1R9fEr1P0iTGI.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-05-30",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/brutallyyoung20",
+    "id": 202803,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-06-24",
+    "last_episode_to_air": {
+      "id": 3742921,
+      "name": "沈越對尚謙揭露隱情",
+      "overview": "尚謙獲得著名藝評家邀請前赴海外發展，但尚謙需要得到沈越的幫助才可完成目標。志浩因事急著籌錢離開，只得求助尚謙，但志浩獅子開大口。兄弟最終利字當頭，反目成仇，沈越於危急關頭將隱藏心底的秘密告訴尚謙，尚謙錯愕不已，惟事情卻可能已發展至無法挽回的局面……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-06-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 202803,
+      "still_path": "/lNnDJy1ZSXT1RQYmYR0voIcRrR6.jpg"
+    },
+    "name": "十八年後的終極告白 2.0",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十八年後的終極告白2.0",
+    "overview": "畫家姚尚謙出道十數載依然寂寂無名，直至畫廊老闆方誌浩與太太宋慧琪發現尚謙十八年前的一幅舊作，決定幫他成名，但尚謙根本開心不起來。一時虛榮，令尚謙拋棄一直堅守的原則，亦因為名利，讓尚謙跌進萬劫不復之地。昔日的愛徒沈越，再次因利益與尚謙走在一起，及後卻發生一宗離奇命案，死者竟是尚謙的太太莊鋭婷。一場又一場的爾虞我詐，一波未平一波又起……",
+    "popularity": 3.3579,
+    "poster_path": "/kppP6qkP130cD3A6CSEu2zdX0qG.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-05-30",
+        "episode_count": 20,
+        "id": 295034,
+        "name": "第 1 季",
+        "overview": "畫家姚尚謙出道十數載依然寂寂無名，直至畫廊老闆方誌浩與太太宋慧琪發現尚謙十八年前的一幅舊作，決定幫他成名，但尚謙根本開心不起來。一時虛榮，令尚謙拋棄一直堅守的原則，亦因為名利，讓尚謙跌進萬劫不復之地。昔日的愛徒沈越，再次因利益與尚謙走在一起，及後卻發生一宗離奇命案，死者竟是尚謙的太太莊鋭婷。一場又一場的爾虞我詐，一波未平一波又起……",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Yiu Sheung-him",
+          "credit_id": "62947da076eecf75b1ec6295",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Fong Chi-ho",
+          "credit_id": "62947dd976eecf75af126894",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "Sung Wai-kei",
+          "credit_id": "62947dfecddbbc130cba8387",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Shum Yuet",
+          "credit_id": "62947e17cddbbc130d12c603",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "Chong Yui-ting",
+          "credit_id": "62947e2acddbbc130d12c626",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "62947f67f2cf25004f537c22",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "62947f7dd48cee6d660a5938",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "62947f9176eecf75af126b4a",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 420554,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "十八年后的终极告白2.0",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "十八年後的終極告白2.0",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Brutally Young 2.0",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Brutally Young 2.0",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

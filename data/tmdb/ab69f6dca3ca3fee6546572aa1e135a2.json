@@ -1,0 +1,162 @@
+{
+  "canonical_series_id": 1253,
+  "title": "兩條友。族暴走",
+  "english_title": "Vibing with the Tribes",
+  "normalized_key": "兩條友族暴走",
+  "md5": "ab69f6dca3ca3fee6546572aa1e135a2",
+  "matched": true,
+  "query": "兩條友。族暴走",
+  "query_source": "title",
+  "tmdb_id": 321196,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tuoYKTR6n8Y7WLcbHgWYbZMfOrO.jpg",
+        "genre_ids": [],
+        "id": 321196,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "兩條友。族暴走",
+        "overview": "亞洲赤道過萬個島嶼，潛藏了過千個民族，他們隱居叢林，靜居高山，浪蕩大海，各自有著自己的一套生活方式。來自大城市的我們，遊走於赤道的奇獸異卉之間，在四個原住民族借住三日兩夜，體驗諗都冇諗過的四種生活。",
+        "popularity": 0.3105,
+        "poster_path": "/89hv4cmakRWz35Dzb6gYzDFqRlF.jpg",
+        "first_air_date": "2026-04-06",
+        "softcore": false,
+        "name": "兩條友。族暴走",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tuoYKTR6n8Y7WLcbHgWYbZMfOrO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-04-06",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/vibing-with-the-tribes",
+    "id": 321196,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-04-24",
+    "last_episode_to_air": {
+      "id": 7211990,
+      "name": "尋找海巴瑤人",
+      "overview": "世界級潛點詩巴丹，到底是否名副其實？Chris跳進這個享譽盛名的海域，連續兩潛被魚圍！Alton雖然沒法深潛，但浮潛看到的畫面仍帶給他很大驚喜。歇息時他們登上度假小島馬布島，把握機會窺探陸巴瑤的小島生活。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-04-24",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 321196,
+      "still_path": "/fE805Sj6bXfIGnrBZp8XNUrw5Lz.jpg"
+    },
+    "name": "兩條友。族暴走",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "兩條友。族暴走",
+    "overview": "亞洲赤道過萬個島嶼，潛藏了過千個民族，他們隱居叢林，靜居高山，浪蕩大海，各自有著自己的一套生活方式。來自大城市的我們，遊走於赤道的奇獸異卉之間，在四個原住民族借住三日兩夜，體驗諗都冇諗過的四種生活。",
+    "popularity": 0.3105,
+    "poster_path": "/89hv4cmakRWz35Dzb6gYzDFqRlF.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-04-06",
+        "episode_count": 15,
+        "id": 513959,
+        "name": "第 1 季",
+        "overview": "亞洲赤道過萬個島嶼，潛藏了過千個民族，他們隱居叢林，靜居高山，浪蕩大海，各自有著自己的一套生活方式。來自大城市的我們，遊走於赤道的奇獸異卉之間，在四個原住民族借住三日兩夜，體驗諗都冇諗過的四種生活。",
+        "poster_path": "/89hv4cmakRWz35Dzb6gYzDFqRlF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4211938,
+          "known_for_department": "Acting",
+          "name": "王智德",
+          "original_name": "王智德",
+          "popularity": 0.5736,
+          "profile_path": "/smon73YFMUjUGxzQuzRnLd2kQXw.jpg",
+          "character": "",
+          "credit_id": "69ff30ce5e1140315b57229f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3663068,
+          "known_for_department": "Acting",
+          "name": "梁彥宗",
+          "original_name": "Chris Leung Yin Chung",
+          "popularity": 0.0991,
+          "profile_path": "/h5ImM40CwuubgjpqWQwnyOcN8aQ.jpg",
+          "character": "",
+          "credit_id": "69ff30d61daba29bf5ae8e3f",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q139592894",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

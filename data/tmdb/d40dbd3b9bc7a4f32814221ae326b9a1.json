@@ -1,0 +1,128 @@
+{
+  "canonical_series_id": 1246,
+  "title": "鬥煮對對碰",
+  "english_title": "Clash of Cooks",
+  "normalized_key": "鬥煮對對碰",
+  "md5": "d40dbd3b9bc7a4f32814221ae326b9a1",
+  "matched": true,
+  "query": "鬥煮對對碰",
+  "query_source": "title",
+  "tmdb_id": 322235,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wmqEdVysnhGmzjDnipnqL64gKEH.jpg",
+        "genre_ids": [],
+        "id": 322235,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "鬥煮對對碰",
+        "overview": "《鬥煮對對碰》係一個煮食對決節目！每集將會有兩位廚師接受隨機挑戰：「限時速煮」、「抽食材大戰」同「清雪櫃任務」，仲有「一煲到底」等廚具考驗！喺限時壓力下，廚師要憑創意將有限食材變成美味菜式。佢哋會一邊煮一邊搞笑互窒，爭奪「鬥煮達人」寶座！夠鐘！上菜！",
+        "popularity": 0.0999,
+        "poster_path": "/clVCUrm10Vd6mmp6oBGuAyFvQms.jpg",
+        "first_air_date": "2026-03-09",
+        "softcore": false,
+        "name": "鬥煮對對碰",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wmqEdVysnhGmzjDnipnqL64gKEH.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-03-09",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/clash-of-cooks",
+    "id": 322235,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-05-13",
+    "last_episode_to_air": {
+      "id": 7270704,
+      "name": "牛脷柳薯蓉 / 冰火雙重牛",
+      "overview": "「抽中牛肉，還是兩個不同的部位，可以如何配搭？」泰山煮出「牛脷柳薯蓉」，牛柳軟腍，牛脷爽口，薯蓉滑溜，簡單經典，牛味濃郁！Will 則玩出「冰火雙重牛」！一個部位凍食清爽，一個部位熱食香口，一碟菜有齊冰火兩重天，過癮到爆！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-05-13",
+      "episode_number": 48,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 322235,
+      "still_path": "/7NjSSeFt7n5dhNSgeDcJTRr9gKm.jpg"
+    },
+    "name": "鬥煮對對碰",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 48,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "鬥煮對對碰",
+    "overview": "《鬥煮對對碰》係一個煮食對決節目！每集將會有兩位廚師接受隨機挑戰：「限時速煮」、「抽食材大戰」同「清雪櫃任務」，仲有「一煲到底」等廚具考驗！喺限時壓力下，廚師要憑創意將有限食材變成美味菜式。佢哋會一邊煮一邊搞笑互窒，爭奪「鬥煮達人」寶座！夠鐘！上菜！",
+    "popularity": 0.0999,
+    "poster_path": "/clVCUrm10Vd6mmp6oBGuAyFvQms.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-03-09",
+        "episode_count": 48,
+        "id": 515923,
+        "name": "第 1 季",
+        "overview": "《鬥煮對對碰》係一個煮食對決節目！每集將會有兩位廚師接受隨機挑戰：「限時速煮」、「抽食材大戰」同「清雪櫃任務」，仲有「一煲到底」等廚具考驗！喺限時壓力下，廚師要憑創意將有限食材變成美味菜式。佢哋會一邊煮一邊搞笑互窒，爭奪「鬥煮達人」寶座！夠鐘！上菜！",
+        "poster_path": "/clVCUrm10Vd6mmp6oBGuAyFvQms.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

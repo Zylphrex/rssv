@@ -1,0 +1,284 @@
+{
+  "canonical_series_id": 667,
+  "title": "身後事務所",
+  "english_title": "Afterlife Firm",
+  "normalized_key": "身後事務所",
+  "md5": "d94ad0ecd5ccb593d72148aa827e238e",
+  "matched": true,
+  "query": "身後事務所",
+  "query_source": "title",
+  "tmdb_id": 126762,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uZFhhSy69rZsx0P0XazV4x9tVZI.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 126762,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "身後事務所",
+        "overview": "女友失蹤後，爾仔守住二人的書店希望等對方歸來。但書店生意每況癒下，於是聽從好友拖羅意見，合夥開設「身後事務所」以增加收入，專責代處理逝者遺物，卻因此遇上亡魂，為死者解開心結。",
+        "popularity": 2.695,
+        "poster_path": "/A97nO2FHKOQ1cOGu1rE7wMmZdls.jpg",
+        "first_air_date": "2018-08-13",
+        "softcore": false,
+        "name": "身後事務所",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uZFhhSy69rZsx0P0XazV4x9tVZI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2018-08-13",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "",
+    "id": 126762,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-09-21",
+    "last_episode_to_air": {
+      "id": 3020556,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-09-21",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 126762,
+      "still_path": null
+    },
+    "name": "身後事務所",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "身後事務所",
+    "overview": "女友失蹤後，爾仔守住二人的書店希望等對方歸來。但書店生意每況癒下，於是聽從好友拖羅意見，合夥開設「身後事務所」以增加收入，專責代處理逝者遺物，卻因此遇上亡魂，為死者解開心結。",
+    "popularity": 2.695,
+    "poster_path": "/A97nO2FHKOQ1cOGu1rE7wMmZdls.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-08-13",
+        "episode_count": 30,
+        "id": 197687,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/A97nO2FHKOQ1cOGu1rE7wMmZdls.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1536913,
+          "known_for_department": "Acting",
+          "name": "吳肇軒",
+          "original_name": "吳肇軒",
+          "popularity": 1.2872,
+          "profile_path": "/dGPwdI898uzQ2d4sM8lz6t2axDk.jpg",
+          "character": "",
+          "credit_id": "64546c16c044290185722239",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4045502,
+          "known_for_department": "Acting",
+          "name": "繆浩昌",
+          "original_name": "Mau Hou Cheong",
+          "popularity": 0.0594,
+          "profile_path": "/6BCb1usC8xFNVY4yoznSJrpdWUF.jpg",
+          "character": "",
+          "credit_id": "64546c39d8f44e0db1a010d9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2595841,
+          "known_for_department": "Acting",
+          "name": "楊偲泳",
+          "original_name": "楊偲泳",
+          "popularity": 0.8404,
+          "profile_path": "/7dZLxDa7aeHfAOVpImsPRWjvMkv.jpg",
+          "character": "",
+          "credit_id": "60c4b84ed04d1a003f074324",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3059058,
+          "known_for_department": "Acting",
+          "name": "盧慧敏",
+          "original_name": "盧慧敏",
+          "popularity": 0.9091,
+          "profile_path": "/oE3bFvCBQcdN4JgWl0AW7zMHCnv.jpg",
+          "character": "",
+          "credit_id": "60c4b85c5b4fed004259c321",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "60c4b8655b4fed00791ec0c0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1879409,
+          "known_for_department": "Acting",
+          "name": "陳漢娜",
+          "original_name": "陳漢娜",
+          "popularity": 1.145,
+          "profile_path": "/2YnnhzrciSjNSjPXf2KbKv3fPyu.jpg",
+          "character": "",
+          "credit_id": "60c4b8ac48333a0057550dee",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3504117,
+          "known_for_department": "Editing",
+          "name": "鄭偉麟",
+          "original_name": "鄭偉麟",
+          "popularity": 0.3676,
+          "profile_path": "/3j3SEMjb2ABYE2TN6tmjlEcF7KI.jpg",
+          "credit_id": "6255dc821f3e600065b4e69d",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3504233,
+          "known_for_department": "Directing",
+          "name": "Jiawei Mai",
+          "original_name": "Jiawei Mai",
+          "popularity": 0.0154,
+          "profile_path": null,
+          "credit_id": "6255dcac6082eb004fe1b4ea",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6107517,
+          "known_for_department": "Writing",
+          "name": "黃安培",
+          "original_name": "Anson Wong On-Pui",
+          "popularity": 0.1318,
+          "profile_path": null,
+          "credit_id": "69cb60437b2f66de2dca3bca",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Afterlife Firm",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

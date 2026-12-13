@@ -1,0 +1,518 @@
+{
+  "canonical_series_id": 203,
+  "title": "凶城計中計",
+  "english_title": "The Slicing of The Demon",
+  "normalized_key": "凶城計中計",
+  "md5": "06c0cf0bb239a71df0fa198b1ee60f0f",
+  "matched": true,
+  "query": "凶城計中計",
+  "query_source": "title",
+  "tmdb_id": 110148,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4g1OpuQgKpAwANFv56pnxFMRH2F.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 110148,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "凶城計中計",
+        "overview": "劊子手屠四海和義兄江湖郎中水如塵誤闖昌隆鎮。遇上首富霍天命其女倩瑤。海與瑤結為夫妻，但昌隆鎮突然發生數樁神秘命案，海與塵一起捲入漩渦中。但原來一切皆有幕後黑手操控。",
+        "popularity": 5.1471,
+        "poster_path": "/6XMcvEWglY47l95vCca6j5a0Bba.jpg",
+        "first_air_date": "2009-12-07",
+        "softcore": false,
+        "name": "凶城計中計",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/4g1OpuQgKpAwANFv56pnxFMRH2F.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "65976a38a6c1041002fabe43",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2009-12-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theslicingofthedemon0001_109078/The-Slicing-Of-The-Demon/",
+    "id": 110148,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2010-01-01",
+    "last_episode_to_air": {
+      "id": 3029402,
+      "name": "第 20 集",
+      "overview": "(大結局) 海欲殺命為父報仇，瑤趕至救父。海向瑤道歉，瑤坦言對父親的罪行亦看不過眼，但卻要顧念父女情。另一方面，塵被救起，霽月卻中毒太深而死。原來塵一早便知霽月欲殺自己，飲下毒酒後用針將毒吐出。瑤求命放過海，命卻要塵找尋海的下落。祈欲運走海，卻被塵發現，塵顧兄弟情放他走，海卻表示不會離去。命趕至，並想殺死海。塵製造機會讓海殺死命，瑤趕至目睹海用刀插死命。塵向命道出自己並非其兒子，而是書的兒子，又指海親手殺死親父命。海欲殺塵報仇，嫣突然趕至，嫣道出驚人秘密，原來兩人是親兄弟。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-01-01",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 110148,
+      "still_path": null
+    },
+    "name": "凶城計中計",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "凶城計中計",
+    "overview": "劊子手屠四海和義兄江湖郎中水如塵誤闖昌隆鎮。遇上首富霍天命其女倩瑤。海與瑤結為夫妻，但昌隆鎮突然發生數樁神秘命案，海與塵一起捲入漩渦中。但原來一切皆有幕後黑手操控。",
+    "popularity": 5.1471,
+    "poster_path": "/6XMcvEWglY47l95vCca6j5a0Bba.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2009-12-07",
+        "episode_count": 20,
+        "id": 163182,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/47CekDlvizZKYN2TfIWHlb6OpVU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "",
+          "credit_id": "60cac3aab0040a003f17664d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "",
+          "credit_id": "60cac3d3c5ada500781052e2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "60cac454c5ada50057ec3795",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "60cac48d05a533002a246bda",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 94972,
+          "known_for_department": "Acting",
+          "name": "岳華",
+          "original_name": "岳華",
+          "popularity": 2.8878,
+          "profile_path": "/5yOPmbZfqQ3uHtQsLY5fgksz5I7.jpg",
+          "character": "",
+          "credit_id": "643c2ade37806204e6161c6e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240091,
+          "known_for_department": "Acting",
+          "name": "李思欣",
+          "original_name": "李思欣",
+          "popularity": 0.6204,
+          "profile_path": "/jSAD534Mg8ZZmuZB16e9LWJkCpo.jpg",
+          "character": "",
+          "credit_id": "643c2ae5da10f01baf64e33e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "643c2aec8ec4ab0470af0e29",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1065055,
+          "known_for_department": "Acting",
+          "name": "姚樂怡",
+          "original_name": "姚樂怡",
+          "popularity": 1.1669,
+          "profile_path": "/tlu1iN0KXYr9YoxuKUdwHUn7lmy.jpg",
+          "character": "",
+          "credit_id": "643c2af546aed404f24fb773",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "643c2b9eda10f01bd764e52a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "643c2ba546aed4051c4fb893",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "",
+          "credit_id": "643c2babd7a70a02eb168aee",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "643c2bb6d7a70a0451168b32",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "643c2bc13780620510161afc",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417177,
+          "known_for_department": "Acting",
+          "name": "冼灝英",
+          "original_name": "冼灝英",
+          "popularity": 1.0686,
+          "profile_path": "/315tjFVzp7pobs2ggepjlXiZH9G.jpg",
+          "character": "",
+          "credit_id": "643c2bc83780620510161b03",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "643c2bcea0f1a204bbd62285",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "",
+          "credit_id": "643c2bd4d7a70a047b168b39",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "643c2bdb4d679104c1d7bc49",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "643c2be2d7a70a047b168b41",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "643c2be9a0f1a204bbd62298",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643c2befda10f01baf64e3d6",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "",
+          "credit_id": "643c2bf63780620492161d7c",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1175760,
+          "known_for_department": "Acting",
+          "name": "張雪芹",
+          "original_name": "張雪芹",
+          "popularity": 0.5461,
+          "profile_path": "/cqc2O3uRhvrcatHTwIUm7tleyy.jpg",
+          "character": "",
+          "credit_id": "643c2bfc3780620492161d85",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "643c2c022ea6b90546517dc3",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "643c2c0846aed404c84fb860",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "643c2c102ea6b9048d517ffe",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "643c2c168ec4ab049aaf0ac3",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 264149,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "凶城计",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Slicing Of The Demon",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "canonical_series_id": 269,
+  "title": "虛擬情人",
+  "english_title": "Love Virtually (2025)",
+  "normalized_key": "虛擬情人",
+  "md5": "af9676216396a2a75cd359d0f5e5fb79",
+  "matched": true,
+  "query": "虛擬情人",
+  "query_source": "title",
+  "tmdb_id": 289211,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3kTql1ZDK4wSjNAnG4mg44KA4hA.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 289211,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "虛擬情人",
+        "overview": "電腦奇才程晴有著一顆少女心，她以心目中伴侶的理想條件，在大學時期創造了完美的人工智能男伴 Adam。十年過去，程晴歷盡感情創傷，對愛情失去憧憬，與虛擬情人平台夥伴兼現任男友井俊二只是互惠互利，各取所需。其後，Adam 因程式漏洞來到現實世界，初次接觸人類的複雜情感，卻執著於純潔的愛情，也讓程晴重拾戀愛的簡單。俊二意外發現 Adam 真實存在，要設法對付 Adam……究竟程晴和 Adam 的愛情，會否重回虛無？",
+        "popularity": 2.8837,
+        "poster_path": "/9sgrGYBzLCa7c3ypo1DEJ6gm6N6.jpg",
+        "first_air_date": "2025-04-28",
+        "softcore": false,
+        "name": "虛擬情人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3kTql1ZDK4wSjNAnG4mg44KA4hA.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-04-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/lovevirtually0001_143174/%E8%99%9B%E6%93%AC%E6%83%85%E4%BA%BA",
+    "id": 289211,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-05-16",
+    "last_episode_to_air": {
+      "id": 6189907,
+      "name": "Adam 為程晴與俊二肉搏",
+      "overview": "(大結局) 程晴收到大明轉發小雨的訊息後，聯同 Adam、大明找回情緖激動的小雨，小雨險生意外，幸得眾人及時拯救。程晴和 Adam 計劃重演當日 Adam 離開虛擬世界的參數，希望將他送回去，期間 Adam 卻發現一事……俊二驚悉 Adam 存在，趁 Adam 不備把其困住，要與程晴將舊帳算清。關鍵時刻 Adam 成功掙脱，為保護程晴與俊二肉搏……俊二其後竟大肆破壞虛擬空間，令 Adam 隨時消失……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-05-16",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 289211,
+      "still_path": null
+    },
+    "name": "虛擬情人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "虛擬情人",
+    "overview": "電腦奇才程晴有著一顆少女心，她以心目中伴侶的理想條件，在大學時期創造了完美的人工智能男伴 Adam。十年過去，程晴歷盡感情創傷，對愛情失去憧憬，與虛擬情人平台夥伴兼現任男友井俊二只是互惠互利，各取所需。其後，Adam 因程式漏洞來到現實世界，初次接觸人類的複雜情感，卻執著於純潔的愛情，也讓程晴重拾戀愛的簡單。俊二意外發現 Adam 真實存在，要設法對付 Adam……究竟程晴和 Adam 的愛情，會否重回虛無？",
+    "popularity": 2.8837,
+    "poster_path": "/9sgrGYBzLCa7c3ypo1DEJ6gm6N6.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-04-28",
+        "episode_count": 15,
+        "id": 452200,
+        "name": "第 1 季",
+        "overview": "電腦奇才程晴有著一顆少女心，她以心目中伴侶的理想條件，在大學時期創造了完美的人工智能男伴 Adam。十年過去，程晴歷盡感情創傷，對愛情失去憧景，與虛擬情人平台夥伴兼現任男友井俊二只是互惠互利，各取所需。其後，Adam 因程式漏洞來到現實世界，初次接觸人類的複雜情感，卻執著於純潔的愛情，也讓程晴重拾戀愛的間單。俊二意外發現 Adam 真實存在，要設法對付 Adam……究竟程晴和 Adam 的愛情，會否重回虛無？",
+        "poster_path": "/9sgrGYBzLCa7c3ypo1DEJ6gm6N6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Ching Ching",
+          "credit_id": "6801e60291d3f65c5facf8d9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Adam",
+          "credit_id": "6801e61e2e8958f0f9996b60",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "Tseng Chun-yee",
+          "credit_id": "6801e63e61b1c4bb329a1477",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4717823,
+          "known_for_department": "Acting",
+          "name": "譚嘉儀",
+          "original_name": "Kayee Tam",
+          "popularity": 0.1837,
+          "profile_path": null,
+          "character": "Ha Siu-yu",
+          "credit_id": "6801e66c91d3f65c5facf911",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4715328,
+          "known_for_department": "Acting",
+          "name": "鄧智堅",
+          "original_name": "鄧智堅",
+          "popularity": 0.5214,
+          "profile_path": "/5jF2a6aCH90kfLGDzaMw9zs8AaA.jpg",
+          "character": "",
+          "credit_id": "6801e67cd317be5e5c991f16",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "6801e68ef39c730125d98250",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405641,
+          "known_for_department": "Acting",
+          "name": "胡蓓蔚",
+          "original_name": "胡蓓蔚",
+          "popularity": 0.2226,
+          "profile_path": "/2XGUaGgKApJAWgn7czf4RtPB6EG.jpg",
+          "character": "",
+          "credit_id": "6801e69f2e8958f0f9996b90",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "",
+          "credit_id": "6aad3fcafc9b8d6c940c1a72",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2277993,
+          "known_for_department": "Directing",
+          "name": "徐正康",
+          "original_name": "徐正康",
+          "popularity": 0.5015,
+          "profile_path": "/w4783j9dq5gQLcQeik0RzSS6cLM.jpg",
+          "credit_id": "6801e4fd61b1c4bb329a1455",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 463107,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

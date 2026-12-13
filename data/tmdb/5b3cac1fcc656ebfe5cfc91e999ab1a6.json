@@ -1,0 +1,330 @@
+{
+  "canonical_series_id": 238,
+  "title": "巨塔之后",
+  "english_title": "The Queen of Castle",
+  "normalized_key": "巨塔之后",
+  "md5": "5b3cac1fcc656ebfe5cfc91e999ab1a6",
+  "matched": true,
+  "query": "巨塔之后",
+  "query_source": "title",
+  "tmdb_id": 275844,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/49TH5rMjMiwYISyrSd6juVnH1DN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 275844,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "巨塔之后",
+        "overview": "明塱集團主席王進濤與著名心臟外科醫生董一妍在歐洲舉行了一場豪華婚禮。婚禮過後，進濤與他的兩個兒子及孫兒在意外中喪生。這場悲劇讓王家及集團陷入混亂，各方勢力覬覦，進濤的宿敵柯永成更是狼子野心，企圖伺機奪取明塱的核心項目。一妍不僅要應對王家成員的猜忌與權力鬥爭，還要與外界的陰謀較量。她試圖穩固自己在明塱的地位，並拉攏進濤的兩位兒媳文以珈和陳麗雪來維持大局。然而，新加入的董事方欣，也對明塱虎視眈眈。在這場權力與利益的爭奪戰中，參與者還有一個帶著神秘身份、與以珈有過感情的戴德橋。最終誰能掌控明塱，實現醫療城的宏大願景？而王家剩下的成員可否團結一致，守護這座醫療帝國？",
+        "popularity": 7.9495,
+        "poster_path": "/fqVwAoyUWBUPeEDzsNPPeqGcV0w.jpg",
+        "first_air_date": "2025-08-27",
+        "softcore": false,
+        "name": "巨塔之后",
+        "vote_average": 7.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/49TH5rMjMiwYISyrSd6juVnH1DN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-08-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.youku.com/v_show/id_XNjQ4Mzg2Mzk2NA==.html",
+    "id": 275844,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-17",
+    "last_episode_to_air": {
+      "id": 6485052,
+      "name": "一妍率醫護搶救生命",
+      "overview": "(大結局) 暴雨下釀成嚴重車禍，傷者眾多。一妍、建邦等醫護人員全力救治，甚至在現場的艱難環境中做手術急救……過程被記者鏡頭捕捉，大家見證明塱醫護團隊的專業和光輝，對明塱似乎有所改觀。另一邊廂，以珈在車禍中受傷，被困車中。德橋透過新聞直播見狀，立即趕赴現場。德橋不顧安危救出以珈，自己卻被鐵支擊中後腦……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-17",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 275844,
+      "still_path": "/2OcXA7k53FDCOcFnMp5l5VjXIYo.jpg"
+    },
+    "name": "巨塔之后",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "巨塔之后",
+    "overview": "明塱集團主席王進濤與著名心臟外科醫生董一妍在歐洲舉行了一場豪華婚禮。婚禮過後，進濤與他的兩個兒子及孫兒在意外中喪生。這場悲劇讓王家及集團陷入混亂，各方勢力覬覦，進濤的宿敵柯永成更是狼子野心，企圖伺機奪取明塱的核心項目。一妍不僅要應對王家成員的猜忌與權力鬥爭，還要與外界的陰謀較量。她試圖穩固自己在明塱的地位，並拉攏進濤的兩位兒媳文以珈和陳麗雪來維持大局。然而，新加入的董事方欣，也對明塱虎視眈眈。在這場權力與利益的爭奪戰中，參與者還有一個帶著神秘身份、與以珈有過感情的戴德橋。最終誰能掌控明塱，實現醫療城的宏大願景？而王家剩下的成員可否團結一致，守護這座醫療帝國？",
+    "popularity": 7.9495,
+    "poster_path": "/fqVwAoyUWBUPeEDzsNPPeqGcV0w.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-08-27",
+        "episode_count": 25,
+        "id": 426424,
+        "name": "第 1 季",
+        "overview": "明塱集團主席王進濤與著名心髒外科醫生董一妍在歐洲舉行了一場豪華婚禮。婚禮過後，進濤與他的兩個兒子及孫兒在意外中喪生。這場悲劇讓王家及集團陷入混亂，各方勢力覬覦，進濤的宿敵柯永成更是狼子野心，企圖伺機奪取明塱的核心項目。一妍不僅要應對王家成員的猜忌與權力鬥爭，還要與外界的陰謀較量。她試圖穩固自己在明塱的地位，並拉攏進濤的兩位兒媳文以珈和陳麗雪來維持大局。然而，新加入的董事方欣，也對明塱虎視眈眈。在這場權力與利益的爭奪戰中，參與者還有一個帶著神秘身份、與以珈有過感情的戴德橋。最終誰能掌控明塱，實現醫療城的宏大願景？而王家剩下的成員可否團結一致，守護這座醫療帝國？",
+        "poster_path": "/1IwIadazYViMjp9N9xsePdnnsbb.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Tung Yat-yin",
+          "credit_id": "67270897e64e360884a8c544",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Tai Tak-ko",
+          "credit_id": "672708ab5af29e88553af3c3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Fong Yan",
+          "credit_id": "672708d45af29e88553af3d1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Man Yi-ka",
+          "credit_id": "672708e55af29e88553af3d6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1263928,
+          "known_for_department": "Acting",
+          "name": "吳若希",
+          "original_name": "吳若希",
+          "popularity": 1.2315,
+          "profile_path": "/tTmNIuXf4DP2yxv4ZPeDUPtMWGa.jpg",
+          "character": "Chan Lai-shuet",
+          "credit_id": "68af197c29e1379be10f8b96",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Wong Kai-ching",
+          "credit_id": "68af198ec2431cc7c456b8c1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "Pang Kin-pong",
+          "credit_id": "68af1985aad6432296624a31",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3999927,
+          "known_for_department": "Acting",
+          "name": "陳楨怡",
+          "original_name": "陳楨怡",
+          "popularity": 1.3146,
+          "profile_path": "/grFxwxeSuIsiOSsjbVodwiP8zQQ.jpg",
+          "character": "Wong Kai-shum",
+          "credit_id": "68af1999a6ce6d074db3719f",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3546816,
+          "known_for_department": "Production",
+          "name": "謝穎",
+          "original_name": "谢颖",
+          "popularity": 0.8124,
+          "profile_path": "/jLcXoZpNoWnKHaLkVtsc5PRTybB.jpg",
+          "credit_id": "6729b96f433c82ea267e57da",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "6729b999424cc6a3be2e3043",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2428236,
+          "known_for_department": "Writing",
+          "name": "梁敏華",
+          "original_name": "梁敏華",
+          "popularity": 0.3716,
+          "profile_path": null,
+          "credit_id": "68af1388a1fdb37c170f8c3d",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4492084,
+          "known_for_department": "Writing",
+          "name": "阮美鳳",
+          "original_name": "阮美鳳",
+          "popularity": 0.2563,
+          "profile_path": null,
+          "credit_id": "68af13c914a1b55e653d8ab0",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt33057229",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 456604,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

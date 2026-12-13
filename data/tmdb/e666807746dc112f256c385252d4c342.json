@@ -1,0 +1,382 @@
+{
+  "canonical_series_id": 968,
+  "title": "馬場大亨",
+  "english_title": "Racing Peak",
+  "normalized_key": "馬場大亨",
+  "md5": "e666807746dc112f256c385252d4c342",
+  "matched": true,
+  "query": "馬場大亨",
+  "query_source": "title",
+  "tmdb_id": 109623,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zpjaAYcXyFuucHkStoxXCUCkITx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109623,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "馬場大亨",
+        "overview": "「馬場大亨」故事圍繞兩個核心人物——李大有 (黃日華飾) 和鄭繼鳳 (尹揚明飾) 而展開，李大有本著「大人做大事」的原則，常有驚世駭俗之意念，心中每有創意，便鍥而不捨地實現。鄭繼鳳資質平庸，內向沈默，為人剛直執，是一個有仇必報，有恩不忘的人。\n\n這兩個極端的人，偶然走在一起，不但成為馬圈叱一時的風雲人物，並且掀起一場不可收拾的馬場風暴。\n\n黃日華繼「義不容情」後，捲土重來，飾演劇中男主角李大有。",
+        "popularity": 6.8027,
+        "poster_path": "/bCyarWgN5vGNCXY31LIG4V3cosy.jpg",
+        "first_air_date": "1993-10-11",
+        "softcore": false,
+        "name": "馬場大亨",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zpjaAYcXyFuucHkStoxXCUCkITx.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1993-10-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/racingpeak_102441/RACING-PEAK/",
+    "id": 109623,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-12-03",
+    "last_episode_to_air": {
+      "id": 2445178,
+      "name": "大有事業現障礙",
+      "overview": "世界關注全球首個社會主義國家會否批出賭牌，直接影響香港金融經濟動蕩。\n\n誠跑典禮前夕，啟邦接到新華社密電，獲悉中央政府抨擊賽馬賭博化，對社會主義造成嚴重損害，終不容許大陸賽馬賭博化。令眾如遭雷擊。\n\n大有靈機一觸，將賽馬改作遊戲化，贏了可得電視、手錶等獎品，以圖改變命運，可惜未如人願！\n\n開、邦眼看有、鳳已陷瘋狂狀態，已不能支助、終無奈作出一個永遠制止他們的決定，究竟有、鳳命運如何？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-12-03",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109623,
+      "still_path": null
+    },
+    "name": "馬場大亨",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "馬場大亨",
+    "overview": "「馬場大亨」故事圍繞兩個核心人物——李大有 (黃日華飾) 和鄭繼鳳 (尹揚明飾) 而展開，李大有本著「大人做大事」的原則，常有驚世駭俗之意念，心中每有創意，便鍥而不捨地實現。鄭繼鳳資質平庸，內向沈默，為人剛直執，是一個有仇必報，有恩不忘的人。\n\n這兩個極端的人，偶然走在一起，不但成為馬圈叱一時的風雲人物，並且掀起一場不可收拾的馬場風暴。\n\n黃日華繼「義不容情」後，捲土重來，飾演劇中男主角李大有。",
+    "popularity": 6.8027,
+    "poster_path": "/bCyarWgN5vGNCXY31LIG4V3cosy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-10-11",
+        "episode_count": 40,
+        "id": 162489,
+        "name": "第 1 季",
+        "overview": "李大有（黃日華）和李奇（曾江）父子，數名黑幫頭子合作討債公司，由於大有的方式以兇狠出名故為缺債人聞風喪膽。\n\n鄭繼鳳（尹揚名）因一次交通意外，為救四子而使妻慘死，因而四年來不斷自責，但其自小便不得其父鄭森喜愛，國小畢后便被父安排於馬房任馬夫。錢淺（陳秀雯），鐘愛玲（蔡少芬）合開一家小公司，因投資失敗而負債累累，在有有的討債公司不斷恐嚇下，二人幾乎走投無路。\n\n錢、玲賽馬日入場一搏，可惜血本無歸，玲以為窮途末路時，卻見淺又再拿出大筆金錢投注，始知她一直暗藏私己而繼鳳聽信哥繼龍的話，輸光身上所有金錢，始知龍是戲弄他。淺、玲和有相處后，發覺並非想像中的殘暴后更合作發展卡拉 OK 的生意。有發覺賽馬生意必定發財，遂與黑道頭子合作，果然賺了大錢。有決定親自參與賽事，自當馬主，而拜訪潦倒練馬師林登（李家鼎），但當有有邀鳳參與時卻引起其之惡感。\n\n淺與有相處后，不自覺對他用了真情而玲亦同樣愛慕有，同時有亦對淺產生好感。有購進之馬匹“發夢王”悍難馴，幸得馬師一鳴耐心訓練，終於跑出不錯成績。另一方面大亨保羅對鳳很欣賞，鳳因感知遇之恩，遂對保羅賣命。小藍至馬場參觀與鳳相識，藍更終情於鳳，鳳因郊鬻 C 微而不敢領情。\n\n有和淺感情漸進穩定，而論結婚，於結婚前夕有發現淺吞公款，淺以為婚事告吹而捲款潛逃，此時大因經營遇上危機，而宣告破產，其後忽覺有負玲的愛，而和玲結婚有準備重振旗鼓，向冠鶴挑戰，而冷落愛玲，終於有大獲全勝，隨即要與玲完婚，但內心對淺無法忘情。友有集結各富豪資金，準備於大陸興建馬場，但因政府抨擊賽馬賭博化，而導致有和鳳雙雙身亡.",
+        "poster_path": "/xmvZl7QsDBf5EwqisFJbaCNGmIY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "李大有",
+          "credit_id": "5f71a469350398003692b25d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "钱浅",
+          "credit_id": "5f71a4c8196757003890d0ef",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92833,
+          "known_for_department": "Acting",
+          "name": "尹揚明",
+          "original_name": "尹揚明",
+          "popularity": 1.089,
+          "profile_path": "/8agLdueNkpvOvwXVthDbuaO0bEW.jpg",
+          "character": "郑继凤",
+          "credit_id": "5f71a4a9435abd0037045936",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "钟爱玲",
+          "credit_id": "5f71a4bb1d78f20034692f46",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "李奇",
+          "credit_id": "5f71a48cfbe36f003865ee2c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "林登",
+          "credit_id": "5f71a4ec35039800358de6ba",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "马评家",
+          "credit_id": "621b04c33a48c5001cb756fc",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "",
+          "credit_id": "642eecd74544af00e09c1b77",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "642eece0d036b60077764e9e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "642eecea4544af01269efb57",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "642eed04724de10077e71d07",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "642eed0bce4ddc00f4ea6311",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "642eed1fce4ddc009768f1f3",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "",
+          "credit_id": "642eed8dce4ddc00b6912379",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "642eed979661fc01131b45c6",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 58052,
+          "known_for_department": "Writing",
+          "name": "韋家輝",
+          "original_name": "韋家輝",
+          "popularity": 1.17,
+          "profile_path": "/8A97ii7mGZcVtId5nUx7QoXc4hb.jpg",
+          "credit_id": "5f71a535d55e4d00378eee15",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11859102",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 260008,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "马场大亨",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Racing Peak",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "馬場大亨",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

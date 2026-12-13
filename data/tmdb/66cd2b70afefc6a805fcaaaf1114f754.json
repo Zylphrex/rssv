@@ -1,0 +1,485 @@
+{
+  "canonical_series_id": 645,
+  "title": "龍兄鼠弟",
+  "english_title": "The Edge Of Righteousness",
+  "normalized_key": "龍兄鼠弟",
+  "md5": "66cd2b70afefc6a805fcaaaf1114f754",
+  "matched": true,
+  "query": "龍兄鼠弟",
+  "query_source": "title",
+  "tmdb_id": 69992,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8rIGAZ7ouEePkBKH42FHgpX5PMK.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10765
+        ],
+        "id": 69992,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "龍兄鼠弟",
+        "overview": "在美國當醫生的偏執狂雷文鳳（萬梓良飾），做事向來不按常理，又憤世嫉俗，使妻子葉敏（宣萱飾）甚為不滿。雷文鳳在一次手術中因故意違反醫院守則辦事，跟醫院鬧翻，遂只好離開醫院，偕妻子回到香港。經好友陸亞彩（張衞健飾）引薦，雷文鳳進入了一家藥品集團工作。該藥品集團屬鄭登（鄭則士飾）擁有，但鄭登常神出鬼沒的，甚少公開露面。雷文鳳知道了鄭登多年前曾殺害了陸亞彩父親。鄭登常為此而懊悔。陸亞彩知道此事後雖感憤怒，但只見鄭登一直受良心責備，欲就此原諒鄭登。但雷文鳳認為殺人始終是殺人，不可饒恕，結果雷文鳳與鄭登之間乃展開了惡鬥. . . . . .",
+        "popularity": 6.6024,
+        "poster_path": "/n2Qs7mkeTQjBZD9UvBcQW81iupJ.jpg",
+        "first_air_date": "1993-12-06",
+        "softcore": false,
+        "name": "龍兄鼠弟",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8rIGAZ7ouEePkBKH42FHgpX5PMK.jpg",
+    "created_by": [
+      {
+        "id": 1643639,
+        "credit_id": "6597f238726fb13c5fab28a8",
+        "name": "劉家豪",
+        "original_name": "劉家豪",
+        "gender": 2,
+        "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1993-12-06",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theedgeofrighteousness_103187/THE-EDGE-OF-RIGHTEOUSNESS-%28TVB-ON-AIR%29/",
+    "id": 69992,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-01-14",
+    "last_episode_to_air": {
+      "id": 1262947,
+      "name": "文鳳以性命換取正義",
+      "overview": "皓皓與凱棉在大嶼山一偏僻小路，巧遇文鳳，二人慾逃，終被文鳳捉住。\n\n文鳳回到別墅，向亞彩聲言已殺死皓皓與凱棉，亞彩痛心，狂呼皓皓之名字，但原來是文鳳之佈局，藉此試探出亞彩心中最愛是誰，皓皓與凱棉睹狀，心中各有滋味，文鳳則要皓皓與凱棉留下，作為他大審判的目擊證人。\n\n文鳳再將鄭文擄走，鄭登卻沒法查出文鳳之下落，到教堂向神父求助，文鳳假扮神父，將他綁走。\n\n文鳳將鄭登帶至別墅，當著彩、棉、皓面前審判鄭登，並謂鄭文已死及鋸斷了展鵬的雙腳，鄭登大怒，文鳳要鄭登吞鎗自殺謝罪，鄭登卻開鎗重創文鳳，文鳳臨危才表明一切是他之佈局，逼鄭登殺他，由彩、皓、棉做證，控告他謀殺，鄭登愕然，亞彩見文鳳竟以自己之性命來換取正義，心裏難過內疚。\n\n到底文鳳會否死去？鄭登又會否被繩之於法？彩、皓、棉之三角關係又如何解決？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-01-14",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 69992,
+      "still_path": null
+    },
+    "name": "龍兄鼠弟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "龍兄鼠弟",
+    "overview": "在美國當醫生的偏執狂雷文鳳（萬梓良飾），做事向來不按常理，又憤世嫉俗，使妻子葉敏（宣萱飾）甚為不滿。雷文鳳在一次手術中因故意違反醫院守則辦事，跟醫院鬧翻，遂只好離開醫院，偕妻子回到香港。經好友陸亞彩（張衞健飾）引薦，雷文鳳進入了一家藥品集團工作。該藥品集團屬鄭登（鄭則士飾）擁有，但鄭登常神出鬼沒的，甚少公開露面。雷文鳳知道了鄭登多年前曾殺害了陸亞彩父親。鄭登常為此而懊悔。陸亞彩知道此事後雖感憤怒，但只見鄭登一直受良心責備，欲就此原諒鄭登。但雷文鳳認為殺人始終是殺人，不可饒恕，結果雷文鳳與鄭登之間乃展開了惡鬥. . . . . .",
+    "popularity": 6.6024,
+    "poster_path": "/n2Qs7mkeTQjBZD9UvBcQW81iupJ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-12-06",
+        "episode_count": 30,
+        "id": 84511,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2JWtbRdS9dIdNkNK83HhanYOqYh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148886,
+          "known_for_department": "Acting",
+          "name": "萬梓良",
+          "original_name": "萬梓良",
+          "popularity": 2.4022,
+          "profile_path": "/jY5DKV1oioxxhD2xZdjBJPqVa8.jpg",
+          "character": "雷文鳳",
+          "credit_id": "589181219251412dc8003b7b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "陸亞彩",
+          "credit_id": "589181559251412dd1003c9c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87942,
+          "known_for_department": "Acting",
+          "name": "朱茵",
+          "original_name": "朱茵",
+          "popularity": 3.9648,
+          "profile_path": "/g0CvpJUxQ1ROr6sDWt4gsFGMars.jpg",
+          "character": "孫皓皓",
+          "credit_id": "58918171c3a3680970003b64",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224929,
+          "known_for_department": "Acting",
+          "name": "陳法蓉",
+          "original_name": "陳法蓉",
+          "popularity": 1.8588,
+          "profile_path": "/9NGVBuA4TlTiKMRedMnUN4Kp9tW.jpg",
+          "character": "林凱棉",
+          "credit_id": "589181909251412dcb003ccc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "鄭登",
+          "credit_id": "589181b7c3a368096c003e87",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "葉敏",
+          "credit_id": "589181ecc3a368096a003bd2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "62fb266e2441820093782387",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "642ef4bf4544af01269efdd3",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "642ef4c7d036b6012691f64d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "642ef51c0e597b0077a1e131",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "642ef5319661fc00b61a8570",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "642ef538d036b600e01a0f23",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "642ef5404544af01039847c9",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642ef549d036b600bd292d68",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642ef559d036b60098b0f4d7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "642ef5604544af007778f2e3",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1165413,
+          "known_for_department": "Acting",
+          "name": "鄭柏林",
+          "original_name": "Cheng Pak-Lam",
+          "popularity": 0.4832,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "642ef56b724de100b4141d89",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26742,
+          "known_for_department": "Acting",
+          "name": "曹達華",
+          "original_name": "曹達華",
+          "popularity": 2.0608,
+          "profile_path": "/4gzcAQywNFgidUJ9DXcuelMIAo.jpg",
+          "character": "",
+          "credit_id": "642ef574ce4ddc01131d764e",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "642ef57b0e597b00e2e5d9df",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "642ef58a0e597b00e2e5d9e2",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3538657,
+          "known_for_department": "Acting",
+          "name": "蔣文端",
+          "original_name": "蒋文端",
+          "popularity": 0.9211,
+          "profile_path": "/tRGSbAgDlw86AKqcR4cw9CM9BOR.jpg",
+          "character": "",
+          "credit_id": "642ef59e0e597b00e2e5d9ec",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "642ef5ebce4ddc009768f4d5",
+          "order": 21
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "589182589251412dcd003b8b",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 294356,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "TW",
+          "title": "追日者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Edge of Righteousness",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

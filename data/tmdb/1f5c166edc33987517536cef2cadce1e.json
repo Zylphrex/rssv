@@ -1,0 +1,324 @@
+{
+  "canonical_series_id": 231,
+  "title": "綻放的許開心",
+  "english_title": "Double Happiness",
+  "normalized_key": "綻放的許開心",
+  "md5": "1f5c166edc33987517536cef2cadce1e",
+  "matched": true,
+  "query": "綻放的許開心",
+  "query_source": "title",
+  "tmdb_id": 273118,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hnT4wt5LHP7ITU0aVxsB8Jm0GOe.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 273118,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "绽放的许开心",
+        "overview": "這部劇聚焦“後二胎時代”，講述了一對單身二胎寶媽、寶爸相遇相知，聯手開啟“2+2＞4”的暖心生活的故事。",
+        "popularity": 4.3172,
+        "poster_path": "/jtsfQ6elMHUjor1FDiejMC8REqs.jpg",
+        "first_air_date": "2025-06-05",
+        "softcore": false,
+        "name": "綻放的許開心",
+        "vote_average": 7.8,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hnT4wt5LHP7ITU0aVxsB8Jm0GOe.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-06-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc00200ttwfcbk.html",
+    "id": 273118,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2025-06-18",
+    "last_episode_to_air": {
+      "id": 6269485,
+      "name": "許開心錢浩奪子大戰！",
+      "overview": "錢浩突襲式索要小米撫養權遭許開心強硬拒絕，當即啟動秘密出國計劃。胡小嬌交付錢浩出軌鐵證，許開心反露悵然之色。李總賄賂梅程奕離職未果，反被邀請加盟新公司。錢浩辦理離婚時謊稱花費 30 萬\"消除\"不實視頻，經胡小嬌指認方知受騙。梅程奕策劃燭光晚餐時，胡小嬌發現錢浩機票信息緊急預警。機場對峙中小米機智向巡警報警，致使錢浩計劃敗露。許開心最終獲得完整房產所有權，錢浩從此消失。梅程奕攜李總成功跳槽，詐騙團夥落網。兩家子女通過夏令營消除隔閡，許開心與梅程奕正式結婚，開啟融合家庭的新生活。所有矛盾線收束：職業危機化解、詐騙案偵破、子女關係改善、婚姻重組完成。（大結局）",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-06-18",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 273118,
+      "still_path": "/4GLzXYij8mVdM6F9K9X48weWj6q.jpg"
+    },
+    "name": "綻放的許開心",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1055,
+        "logo_path": "/7CFi6rsVElIVRgYKKO8zol0jxhB.png",
+        "name": "Jiangsu Television",
+        "origin_country": "CN"
+      },
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "绽放的许开心",
+    "overview": "這部劇聚焦“後二胎時代”，講述了一對單身二胎寶媽、寶爸相遇相知，聯手開啟“2+2＞4”的暖心生活的故事。",
+    "popularity": 4.3172,
+    "poster_path": "/jtsfQ6elMHUjor1FDiejMC8REqs.jpg",
+    "production_companies": [
+      {
+        "id": 74457,
+        "logo_path": "/mPsCbXC5k20bpKErrbOQd1fG0L7.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-06-05",
+        "episode_count": 30,
+        "id": 421249,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/l4gdMvqbwFW89HfLj1NT6yi4c0U.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 74947,
+          "known_for_department": "Acting",
+          "name": "張雨綺",
+          "original_name": "张雨绮",
+          "popularity": 2.9617,
+          "profile_path": "/8hB76EhyawwiNCzjPp2IfmONG3l.jpg",
+          "character": "Xu Kaixin",
+          "credit_id": "66fabb983a0f5a08c8f19234",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 937809,
+          "known_for_department": "Acting",
+          "name": "韓庚",
+          "original_name": "韩庚",
+          "popularity": 1.7547,
+          "profile_path": "/66ioMuJ1Y9xL43Im4dnIpHKmB15.jpg",
+          "character": "Mei Chengyi",
+          "credit_id": "66fabb9e9c686a4602133a20",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2613633,
+          "known_for_department": "Acting",
+          "name": "章濤",
+          "original_name": "章涛",
+          "popularity": 1.0269,
+          "profile_path": "/A2aWSvFriLZyXzAgCEp9S258bC6.jpg",
+          "character": "Qian Hao",
+          "credit_id": "6780de602b29a918d04e7177",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2434381,
+          "known_for_department": "Acting",
+          "name": "王西",
+          "original_name": "王西",
+          "popularity": 0.7459,
+          "profile_path": "/aE0ZsV5ryYHhxUAoeb81HxiHWnr.jpg",
+          "character": "Hu Xiaojiao",
+          "credit_id": "6780de6eababbba040baf28c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2275813,
+          "known_for_department": "Acting",
+          "name": "於欣禾",
+          "original_name": "于欣禾",
+          "popularity": 0.6326,
+          "profile_path": "/7EebfhDf8lIr2q62oH3kO41Hulk.jpg",
+          "character": "Li Xiaoxiao",
+          "credit_id": "6780de9dababbba040baf2a8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3242640,
+          "known_for_department": "Acting",
+          "name": "江易軒",
+          "original_name": "江易轩",
+          "popularity": 0.8353,
+          "profile_path": "/y4u4yInhAmQK77oRxNiT3gWQxMx.jpg",
+          "character": "You You",
+          "credit_id": "6780debb2b29a918d04e71f6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2476678,
+          "known_for_department": "Acting",
+          "name": "李峻賢",
+          "original_name": "Li Junxian",
+          "popularity": 0.3963,
+          "profile_path": "/2QkAgay5rvqrshBza5S4u2STItI.jpg",
+          "character": "Zhen Ke Yi",
+          "credit_id": "686ce6f0445f5aad1c703323",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1646158,
+          "known_for_department": "Directing",
+          "name": "陳銘章",
+          "original_name": "陳銘章",
+          "popularity": 0.4527,
+          "profile_path": "/15p8th20ukiKsRDjYc9rMDkoxzq.jpg",
+          "credit_id": "6780dd76601acfe7bd4eb67a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2996038,
+          "known_for_department": "Directing",
+          "name": "陳嘉鴻",
+          "original_name": "陳嘉鴻",
+          "popularity": 0.2109,
+          "profile_path": null,
+          "credit_id": "6780ddb7601acfe7bd4eb69a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5170300,
+          "known_for_department": "Writing",
+          "name": "羅松",
+          "original_name": "罗松",
+          "popularity": 0.0977,
+          "profile_path": null,
+          "credit_id": "6780ddfe2b29a918d04e710d",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5458238,
+          "known_for_department": "Production",
+          "name": "張娜",
+          "original_name": "張娜",
+          "popularity": 0.331,
+          "profile_path": "/5G40W8agqDPV5sGoH6MINQigyNC.jpg",
+          "credit_id": "69e0d4f80bf377e2af3afb24",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt37189275",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 464129,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "许开心的妙趣生活",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [
+            "FV"
+          ],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "canonical_series_id": 852,
+  "title": "洛神",
+  "english_title": "Where The Legend Begins",
+  "normalized_key": "洛神",
+  "md5": "1eb3a8103f4f2670981c196ef41f74fc",
+  "matched": true,
+  "query": "洛神",
+  "query_source": "title",
+  "tmdb_id": 6054,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t6nYbfIDj96sXvS0INEQmqhAk0r.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 6054,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "洛神",
+        "overview": "「亂世桃花逐水流」，甄宓（蔡少芬 飾）原配婚予袁熙，未及成親袁熙已戰死沙場。她與曹植（馬浚偉 飾）在鄴城邂逅，彼此傾心。鄴城被曹軍攻陷後，甄宓險遭曹丕（陳豪 飾）殺害，曹丕卻也被她的美貌所傾倒，曹操（劉丹 飾）亦垂涎其美色，以故人之後名義將其接入府中。\n\n甄宓聰慧機智，以「英雄長輩」相稱婉拒曹操，得以自保。曹丕與曹植兄弟二人原本情同手足，卻因同時愛慕甄宓而漸生嫌隙。郭嬛（郭羨妮 飾）被甄宓收留後引為知己，卻在對曹植暗生情愫不成後逐漸黑化，最終投向曹丕懷抱並設計陷害甄宓。在曹操的政治安排下，甄宓最終被迫嫁與曹丕，與曹植的有情人難成眷屬。曹丕登基後，仍視曹植為心腹大患，命其「七步成詩」——這便是千古名篇《煮豆詩》的由來。最終，甄宓被郭嬛陷害，曹丕不辨真偽賜死甄宓，一代佳人香消玉殞。",
+        "popularity": 8.8185,
+        "poster_path": "/qIwt8NC6LLBxIIoNDINFlMB5Gqf.jpg",
+        "first_air_date": "2002-06-24",
+        "softcore": false,
+        "name": "洛神",
+        "vote_average": 7.9,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9wtR6hoLAXsbY4fuLl562WuOjuY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 133837,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新洛神",
+        "overview": "故事發生在公元 204 年，曹操（李進榮 飾）父子四人與許禇（李澤曉 飾）起兵攻打鄴城，眼看後宮不保，袁母讓年輕的嬪妃逃跑，自己則要保節尋死。袁紹（於子寬 飾）兵敗後，曹操入城，曹丕（張迪 飾）對被迫獻舞的甄宓（李依曉 飾）一見傾心，面對兒子驕奢淫逸，曹操甚是惱怒，將其子發配邊關。",
+        "popularity": 5.0116,
+        "poster_path": "/9jjNRs4C5aLOqJmorPUzo0PJFFx.jpg",
+        "first_air_date": "2013-07-23",
+        "softcore": false,
+        "name": "新洛神",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jKVJA0EDQMMYJsHlsa0ZL0sgWeJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107928,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "洛神",
+        "overview": "絕色美人甄宓（苗金鳳）投靠曹操（陳有後），與文武雙全的三公子曹植（鄭少秋）相遇，兩人一見傾心，交換玉佩及詩詞作定情信物。豈料二公子曹丕（梁天）亦對宓有意。\n\n操為丕、植安排婚事，崔琰（周吉）從中作梗，令宓被許配豫丕，植則娶琰侄女為妻。宓雖已下嫁丕，惟她與植情根難斷，經常偷偷相會。丕發現二人仍有來往，妒火中燒，從此懷恨在心。\n\n時操有意選立世子，丕不惜一切籠絡操身邊的文武百官，以換取支持。操死後，丕繼任為魏王，大權在握，不但仇殺異己，更欲加害植與宓……",
+        "popularity": 4.3817,
+        "poster_path": "/nqA15Kyq0Me7FFhxr4HwIWK7FvF.jpg",
+        "first_air_date": "1974-12-30",
+        "softcore": false,
+        "name": "洛神",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 153991,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "洛神",
+        "overview": "《新洛神》又名《三國春秋》緣起於東漢末年，曹操挾天子以令諸侯稱霸天下。膝下有兩子，分別以文武見長，子桓雖驍勇神武，但子建的天縱英才卻深得父親喜愛。曹操大敗袁紹奪下鄴城，虜得大美女甄宓。曹操垂涎宓美色，而留在身邊。子桓、子建兄弟也同時愛甄宓，而甄宓卻獨獨對子建傾心。\n\n子桓為的美人與世子之位，不顧手足之情多次設計陷子建，分離與甄宓的感情得奸人之助害死曹操得力大臣陳琳、崔琰、楊修等人，如願取得甄宓與立為世子。\n\n曹操病重欲重立世子，卻因二子子孝來遲而讓曹操報撼而終。子桓即位後簒漢立魏，並封甄宓為後，但甄宓對子建的念念不忘，惹惱了子桓下旨賜死甄宓。在甄宓自盡後。決意誅殺子建以除心頭之患。子桓於殿上百般習難子建，他要子建七步成詩。相起一生的起伏，子建吟出流傳千古的絕句，聽得曹母悲痛不已，而子桓也心生慚愧，母子三人遂相擁悲泣。子桓終對子建盡釋前嫌，子建來到洛神廟，將滿腹的思念之情化為千古不的【洛神賦】。",
+        "popularity": 1.4889,
+        "poster_path": "/t1MSy6rULSrjrkWcYnRnH68nvZJ.jpg",
+        "first_air_date": "1994-01-10",
+        "softcore": false,
+        "name": "新洛神",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uZf1hJBTwcOVX0GSAm7BRuWEuEm.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 246461,
+        "origin_country": [
+          "GB",
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Sherlock & Daughter",
+        "overview": "夏洛克·福爾摩斯捲入了一場涉及宿敵莫里亞蒂教授的邪惡陰謀，最終與一位母親最近被謀殺的年輕美國土著婦女阿米莉亞·羅哈斯聯手。在他們合作破案的過程中，阿米莉亞也開始證明這位大偵探就是她失散多年的父親。",
+        "popularity": 12.6779,
+        "poster_path": "/ifh5NNMzUEqErsHmeKjjGblbOav.jpg",
+        "first_air_date": "2025-04-16",
+        "softcore": false,
+        "name": "神探夏洛克與女兒",
+        "vote_average": 6.87,
+        "vote_count": 73
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/u7CVU4T7oOkUMSZTY39vUoGFl4s.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 153644,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "神都洛阳",
+        "overview": "將精緻文化細節作為每集的“觀察入口”；從真實歷史故事展開東方文化審美之路；與《風起洛陽》影視劇有關聯的歷史解讀與文化復原，是輔助影視劇故事價值的另一場文化盛宴。",
+        "popularity": 0.7932,
+        "poster_path": "/g3jhzzRt53N7adA7DkKcTMGDkOc.jpg",
+        "first_air_date": "2021-12-09",
+        "softcore": false,
+        "name": "神都洛陽",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 124174,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "洛神",
+        "overview": "",
+        "popularity": 0.4085,
+        "poster_path": "/plTFjzHyQZTdDHRiIq1DtUlgUsC.jpg",
+        "first_air_date": "1983-01-01",
+        "softcore": false,
+        "name": "洛神",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bN4GX0Z7wksqMJAiC7J9uI71eqY.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765,
+          18
+        ],
+        "id": 153641,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "风起洛阳之神机少年",
+        "overview": "武周時期，武則天推行科舉制嚴厲妨礙了傳統世家貴族的利益，他們準備阻止武則天登基，而故事便發生在這個大背景下，主人公裴坤來到了神都洛陽捲入了春秋道的陰謀之中最終陰差陽錯下破除了這個大陰謀",
+        "popularity": 3.7468,
+        "poster_path": "/6dRFQCVtmQCxRkXSKU123ordJyD.jpg",
+        "first_air_date": "2021-12-15",
+        "softcore": false,
+        "name": "風起洛陽之神機少年",
+        "vote_average": 8.2,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jL83NiuYAAvmsZTGTHxUtyBkqnI.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          18
+        ],
+        "id": 79347,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ミス・シャーロック",
+        "overview": "",
+        "popularity": 6.6221,
+        "poster_path": "/zmgEKL4VU51w5ISBQ30G7Jv2NTL.jpg",
+        "first_air_date": "2018-04-27",
+        "softcore": false,
+        "name": "神探夏洛克小姐",
+        "vote_average": 6.9,
+        "vote_count": 43
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jB3CQHS4zBzD00yZG936WmsH6P4.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 790,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Agatha Christie's Poirot",
+        "overview": "《白羅神探》（英語：Agatha Christie's Poirot），英國探案電視劇，改編自阿加莎·姬絲蒂的小説，講述了偵探赫丘勒·波羅的探案故事，由大衞·蘇歇飾演波羅。\n\n本劇 13 季在 1989 年到 2013 年間在獨立電視台播出。改編自最後一部小説的最後一集在原著者姬絲蒂的家拍攝，已於 2013 年 10 月 30 日播出。",
+        "popularity": 87.589,
+        "poster_path": "/SsZqoAFVgY8aw7bHfhXWvjM6Mq.jpg",
+        "first_air_date": "1989-01-08",
+        "softcore": false,
+        "name": "白羅神探",
+        "vote_average": 8.194,
+        "vote_count": 609
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 19885,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Sherlock",
+        "overview": "本劇改編自阿瑟·柯南·道爾爵士家喻戶曉的推理小説，一位脾氣古怪的大偵探在現代倫敦的街頭悄悄巡行，四處搜尋線索。",
+        "popularity": 49.3437,
+        "poster_path": "/qb77352yrXWMnTx5zSPAoqRHHha.jpg",
+        "first_air_date": "2010-07-25",
+        "softcore": false,
+        "name": "新世紀福爾摩斯",
+        "vote_average": 8.506,
+        "vote_count": 6947
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 213306,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Cross",
+        "overview": "《法醫心理學家克洛斯》改編自《紐約時報》暢銷作家詹姆斯派特森筆下的犯罪故事。華府大都會警探艾利克斯克洛斯是位洞察人心的法醫心理學家，要與他的麻吉搭檔約翰桑普森警探聯手潛入全美最陰險的殺手的內心世界，同時還要保護家人免受犯罪世界的波及。",
+        "popularity": 24.919,
+        "poster_path": "/awckxvsQt5NbIR67gnv0aAaN2iN.jpg",
+        "first_air_date": "2024-11-14",
+        "softcore": false,
+        "name": "法醫心理學家克洛斯",
+        "vote_average": 7.039,
+        "vote_count": 357
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kYah45kL53Gqw6aOehRTUqcSoQf.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 129127,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "风起洛阳",
+        "overview": "混跡於洛陽底層的不良副帥高秉燭（黃軒飾）陰差陽錯捲入案件，成為嫌疑人，在想方設法自證清白時，與為查清父親被毒殺真相的百裏弘毅（王一博飾）相遇，二人合作並展開調查。世家出身的內衞思月（宋茜飾）為任務調查並接近武藝超群、頗有市井智慧的高秉燭，想要尋取與案件有關的告密信，完全不同階級的兩個人互相看不順眼，卻不得不捆綁在一起。隨著他們對案件的不斷深入，找尋真相，進而發現了一個足以毀滅神都、血染洛水的驚天陰謀 。",
+        "popularity": 7.1427,
+        "poster_path": "/cToAtaIXpi4cDRihGkqG1m10v0N.jpg",
+        "first_air_date": "2021-12-01",
+        "softcore": false,
+        "name": "風起洛陽",
+        "vote_average": 6.6,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 13
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/t6nYbfIDj96sXvS0INEQmqhAk0r.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2002-06-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/wherethelegendbegins0004_126987/WHERE-THE-LEGEND-BEGINS/",
+    "id": 6054,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2002-07-30",
+    "last_episode_to_air": {
+      "id": 1968721,
+      "name": "曹丕要將甄宓賜死",
+      "overview": "卞夫人為曹彰縫壽衣，並跪地求曹丕放曹植一條生路。曹丕收得暗喻甄宓與曹植有私情的民間童謠，妒恨沖天，更懷疑睿兒並非其親子，遂賜甄宓飲毒酒。曹丕得悉錯怪甄宓趕往阻止，剛好曹植也聞訊趕來。曹丕聽司馬懿之言還曹植金柳玉帶枕作紀念，欲令曹植活在悲痛中而不復鬥志。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2002-07-30",
+      "episode_number": 27,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 6054,
+      "still_path": "/dxiOlWkS6h8j4e6Eu3rNciToMzW.jpg"
+    },
+    "name": "洛神",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 27,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "洛神",
+    "overview": "「亂世桃花逐水流」，甄宓（蔡少芬 飾）原配婚予袁熙，未及成親袁熙已戰死沙場。她與曹植（馬浚偉 飾）在鄴城邂逅，彼此傾心。鄴城被曹軍攻陷後，甄宓險遭曹丕（陳豪 飾）殺害，曹丕卻也被她的美貌所傾倒，曹操（劉丹 飾）亦垂涎其美色，以故人之後名義將其接入府中。\n\n甄宓聰慧機智，以「英雄長輩」相稱婉拒曹操，得以自保。曹丕與曹植兄弟二人原本情同手足，卻因同時愛慕甄宓而漸生嫌隙。郭嬛（郭羨妮 飾）被甄宓收留後引為知己，卻在對曹植暗生情愫不成後逐漸黑化，最終投向曹丕懷抱並設計陷害甄宓。在曹操的政治安排下，甄宓最終被迫嫁與曹丕，與曹植的有情人難成眷屬。曹丕登基後，仍視曹植為心腹大患，命其「七步成詩」——這便是千古名篇《煮豆詩》的由來。最終，甄宓被郭嬛陷害，曹丕不辨真偽賜死甄宓，一代佳人香消玉殞。",
+    "popularity": 8.8185,
+    "poster_path": "/qIwt8NC6LLBxIIoNDINFlMB5Gqf.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2002-06-24",
+        "episode_count": 27,
+        "id": 132791,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vUfEkxsi6fHWVkNjaOv9yBPisse.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.9,
+    "vote_count": 7,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "Cho Chik",
+          "credit_id": "5d84e1168e2e000224eeaf2d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "Yan Fuk",
+          "credit_id": "5d84e1098e2e000224eeaf10",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Cho Pei",
+          "credit_id": "5d84e124109dec0220cdfcb7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223071,
+          "known_for_department": "Acting",
+          "name": "郭羨妮",
+          "original_name": "郭羨妮",
+          "popularity": 1.62,
+          "profile_path": "/UPKGvicMcTMLHZ0vuc49sV0BoG.jpg",
+          "character": "Kwok Yun",
+          "credit_id": "5d84e1538e2e000224eeafc5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "Cho Cho",
+          "credit_id": "5d84e1471f748b023c8a8d59",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "",
+          "credit_id": "6442deb6fcec2e0465d9af68",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3539382,
+          "known_for_department": "Acting",
+          "name": "汪琳",
+          "original_name": "汪琳",
+          "popularity": 0.9585,
+          "profile_path": "/o67hPHEgcmlTNr3hufE0r6Nt3db.jpg",
+          "character": "",
+          "credit_id": "6442debdd35dea04adfb25b2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "6442dec3cee2f6044b36323e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1789307,
+          "known_for_department": "Acting",
+          "name": "顧紀筠",
+          "original_name": "Priscilla Ku",
+          "popularity": 0.2875,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6442deca651fcf04dc9cb9e4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "6442df1ed35dea0481fb1dba",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2040656,
+          "known_for_department": "Acting",
+          "name": "馮曉文",
+          "original_name": "馮曉文",
+          "popularity": 0.8992,
+          "profile_path": "/sXr0bsBhsTlXaVwAKdNVXfqNuOu.jpg",
+          "character": "",
+          "credit_id": "6442df30d35dea02fcfb159d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "",
+          "credit_id": "6442df37e2bca80461437c63",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175961,
+          "known_for_department": "Acting",
+          "name": "鄧一君",
+          "original_name": "鄧一君",
+          "popularity": 1.0655,
+          "profile_path": "/pPbWHlkZhjofhuH3I0BgjdVGBzA.jpg",
+          "character": "",
+          "credit_id": "6442df3dad87f702fccc7e94",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6442df4d651fcf04b29cbf78",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "6442df54cee2f6044b363263",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "6442df5dd35dea0481fb1dd8",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "",
+          "credit_id": "6442df63d35dea0505fb1a17",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "6442df6d651fcf04b29cbf80",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671101,
+          "known_for_department": "Acting",
+          "name": "華忠男",
+          "original_name": "華忠男",
+          "popularity": 0.2641,
+          "profile_path": "/9hgjnjpTbQRtTE53wGHCudXndwX.jpg",
+          "character": "",
+          "credit_id": "6442df74651fcf05069cb827",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "6442df7afcec2e0439d9a65b",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1614092,
+          "known_for_department": "Acting",
+          "name": "鄺文洵",
+          "original_name": "鄺文洵",
+          "popularity": 0.9487,
+          "profile_path": "/AmRPGtd3QDCAPZ4m4eeUQtnRLo3.jpg",
+          "character": "",
+          "credit_id": "6442df80651fcf045e9cbce1",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "6442df86d35dea04adfb25eb",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176775,
+          "known_for_department": "Acting",
+          "name": "陳琪",
+          "original_name": "陳琪",
+          "popularity": 0.8385,
+          "profile_path": "/PTgOuKLLIIPNqbemqZGXWmGDwR.jpg",
+          "character": "",
+          "credit_id": "6442df92d35dea04adfb25f4",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "6442df99651fcf02fb9cb5ea",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240169,
+          "known_for_department": "Acting",
+          "name": "李麗麗",
+          "original_name": "李麗麗",
+          "popularity": 1.9013,
+          "profile_path": "/85kJkwgqnzsY9n5bpBAKp3C3MRf.jpg",
+          "character": "",
+          "credit_id": "6442dfa2651fcf04889cb95b",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "",
+          "credit_id": "6442dfa8fcec2e0465d9afb4",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "6442dfaee2bca804df4380c9",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "6442dfb4cee2f602fb362bc0",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809912,
+          "known_for_department": "Acting",
+          "name": "趙永洪",
+          "original_name": "趙永洪",
+          "popularity": 1.002,
+          "profile_path": "/vXd17TvJ1sPm45y0AErI9CFo5b3.jpg",
+          "character": "",
+          "credit_id": "6442dfbafcec2e0465d9afbe",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1832364,
+          "known_for_department": "Acting",
+          "name": "蕭亮",
+          "original_name": "蕭亮",
+          "popularity": 0.5912,
+          "profile_path": "/h8yfcBIbCdpmY0ADtG5ZA4WqQTI.jpg",
+          "character": "",
+          "credit_id": "6442dfc0d35dea0481fb1df8",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394711,
+          "known_for_department": "Acting",
+          "name": "李鴻傑",
+          "original_name": "李鴻傑",
+          "popularity": 0.8274,
+          "profile_path": "/v8gA3Sf9gsoLJlmXukWj8UZdZAu.jpg",
+          "character": "",
+          "credit_id": "6442dfc6e2bca804b54380d9",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "6442dfccd35dea0481fb1dff",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "6442dfd2cee2f6049f3624b5",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767367,
+          "known_for_department": "Acting",
+          "name": "虞天偉",
+          "original_name": "虞天偉",
+          "popularity": 0.6715,
+          "profile_path": "/bfVAnsee50IRuT5D8mvQwbsCyRd.jpg",
+          "character": "",
+          "credit_id": "6442dfd9b3f6f5055a9e1982",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "",
+          "credit_id": "6442dfdf651fcf02fb9cb5fe",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "",
+          "credit_id": "6442dfe5e2bca80461437c86",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3551986,
+          "known_for_department": "Acting",
+          "name": "招石文",
+          "original_name": "招石文",
+          "popularity": 0.4249,
+          "profile_path": "/uSV2UJIphpAy3nnTlCKcbgMWVuY.jpg",
+          "character": "",
+          "credit_id": "6442dfecd35dea02fcfb15d8",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6442dff2651fcf05069cb855",
+          "order": 37
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064565,
+          "known_for_department": "Production",
+          "name": "梅小青",
+          "original_name": "梅小青",
+          "popularity": 0.8255,
+          "profile_path": "/rgVcarC5YcQoCdK0XWEokmsUhYL.jpg",
+          "credit_id": "5d84e0ed8e2e000224eeaea4",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4574020,
+          "known_for_department": "Directing",
+          "name": "刘礴",
+          "original_name": "刘礴",
+          "popularity": 0.2894,
+          "profile_path": "/oxmaCKi779AdPRZPeKwJKOm817p.jpg",
+          "credit_id": "67e4f5842580eef1e8003279",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0493188",
+      "freebase_mid": "/m/04n4372",
+      "freebase_id": "/en/where_the_legend_begins",
+      "tvdb_id": 477174,
+      "tvrage_id": null,
+      "wikidata_id": "Q5232888",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Where The Legend Begins",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "曹氏三雄之洛神",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Where The Legend Begins",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

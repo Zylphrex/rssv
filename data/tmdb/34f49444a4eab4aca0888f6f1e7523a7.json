@@ -1,0 +1,371 @@
+{
+  "canonical_series_id": 132,
+  "title": "黃浦傾情",
+  "english_title": "Remembrance (1994)",
+  "normalized_key": "黃浦傾情",
+  "md5": "34f49444a4eab4aca0888f6f1e7523a7",
+  "matched": true,
+  "query": "黃浦傾情",
+  "query_source": "title",
+  "tmdb_id": 91476,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mfoqIb3IxTLLk0vT5TOxtK7G6xJ.jpg",
+        "genre_ids": [],
+        "id": 91476,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "黃浦傾情",
+        "overview": "《黃浦傾情》是 1994 年香港電視廣播有限公司制作的時裝電視劇，由李國立監制，張智霖、郭可盈、邵仲衡、張鳳妮主演。\n\n講述了民國時期，鴻飛與南星愛恨交纏的感情故事。",
+        "popularity": 3.8069,
+        "poster_path": "/47LTkiWAgPQQqVpJmjLLAl5aaPj.jpg",
+        "first_air_date": "1994-04-20",
+        "softcore": false,
+        "name": "黃浦傾情",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mfoqIb3IxTLLk0vT5TOxtK7G6xJ.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1994-04-20",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/remembrance0001_120640/REMEMBRANCE/",
+    "id": 91476,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-05-17",
+    "last_episode_to_air": {
+      "id": 1860994,
+      "name": "龍五錯殺親兒",
+      "overview": "鴻飛囑青陽代照顧月白及南星母女，安排她們離開上海。\n\n南星為救鴻飛，答允懷光與他復合，回法國居住，以此令他釋放鴻飛，懷光答允。\n\n月白等在碼頭等候，懷光果將鴻光帶來，且讓南星與鴻飛離去，南星甚感動。\n\n鴻飛等人抵天津，由於日軍即將入侵，局勢非常混亂，南星為免鴻飛太多顧慮，竟悄悄與小雨離去，月白亦同時失蹤，剛巧日軍打至，鴻光與青陽同往找眾人，竟遇上龍五，龍五見二人一起，怒火中燒，亂鎗掃射二人，卻誤殺龍正，龍五錯殺親兒，大為失常。\n\n青陽喪子後，痛定思痛，決投身抗日行列，為國家出力。鴻飛遍尋星、月不果，亦投身從軍，殺敵護國。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-05-17",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 91476,
+      "still_path": null
+    },
+    "name": "黃浦傾情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "黃浦傾情",
+    "overview": "《黃浦傾情》是 1994 年香港電視廣播有限公司制作的時裝電視劇，由李國立監制，張智霖、郭可盈、邵仲衡、張鳳妮主演。\n\n講述了民國時期，鴻飛與南星愛恨交纏的感情故事。",
+    "popularity": 3.8069,
+    "poster_path": "/47LTkiWAgPQQqVpJmjLLAl5aaPj.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-04-20",
+        "episode_count": 20,
+        "id": 128289,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/47LTkiWAgPQQqVpJmjLLAl5aaPj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "任鸿飞",
+          "credit_id": "5d38085cab6849105b860729",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222248,
+          "known_for_department": "Acting",
+          "name": "郭可盈",
+          "original_name": "郭可盈",
+          "popularity": 1.735,
+          "profile_path": "/aHAGGlVjwNPZ82Log9xPKY4d99Z.jpg",
+          "character": "李娟",
+          "credit_id": "5d38086fe54d5d2490dc43b2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "董先生",
+          "credit_id": "621b391be7c097006963c845",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1558964,
+          "known_for_department": "Acting",
+          "name": "邵仲衡",
+          "original_name": "邵仲衡",
+          "popularity": 0.9515,
+          "profile_path": "/9VNKWjo22ItlIYRbHYIykgTy8dU.jpg",
+          "character": "",
+          "credit_id": "64359dc6cca7de0098763bdb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1346929,
+          "known_for_department": "Acting",
+          "name": "張鳳妮",
+          "original_name": "張鳳妮",
+          "popularity": 1.2133,
+          "profile_path": "/797T8Vm74Xn6TsgjkWhgUIvUnxk.jpg",
+          "character": "",
+          "credit_id": "64359dcfec8a43023ccd3ff9",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277926,
+          "known_for_department": "Acting",
+          "name": "林尚武",
+          "original_name": "林尚武",
+          "popularity": 0.9008,
+          "profile_path": "/8oWH8D2WEvTmvsirY1Nw1j3uz9z.jpg",
+          "character": "",
+          "credit_id": "64359e1ae6357101110e8036",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "64359e20cca7de010375dc44",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "64359e26af432400e02d5545",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "64359e2eaf432400bd1e4520",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "64359e34cca7de010375dc4c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "64359e3b92e55b00d518a65f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "64359e41e6357100b447efe8",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615354,
+          "known_for_department": "Acting",
+          "name": "李耀敬",
+          "original_name": "李耀敬",
+          "popularity": 0.7204,
+          "profile_path": "/cxT0uwf96a31jUp0bvF6uDZLsVO.jpg",
+          "character": "",
+          "credit_id": "64359e47ec8a430219268cd0",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "64359e4ee6357100b447efef",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "64359e6206f98400d238b927",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "64359e68cca7de00bd215070",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "64359e74cca7de010375dc73",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

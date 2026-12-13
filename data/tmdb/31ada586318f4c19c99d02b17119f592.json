@@ -1,0 +1,546 @@
+{
+  "canonical_series_id": 1077,
+  "title": "千謊百計",
+  "english_title": "The Price of Greed",
+  "normalized_key": "千謊百計",
+  "md5": "31ada586318f4c19c99d02b17119f592",
+  "matched": true,
+  "query": "千謊百計",
+  "query_source": "title",
+  "tmdb_id": 8358,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1GY7ih45OzZKjNCJ97XHxBCtuSU.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 8358,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Lie to Me",
+        "overview": "Tim Roth 飾演卡爾萊特曼博士，世界首屈一指的測謊專家，研究面部表情和無意識肢體語言，不僅能發現誰在説謊，還能找到原因。本劇根據保羅埃克曼博士真實科學研究改編，聚焦萊特曼和他的測謊專家團隊，幫助執法機構與政府部門揭露謊言背後的真相。",
+        "popularity": 53.0879,
+        "poster_path": "/rQTvLhya7KH7AnWykSEPLVUWuZV.jpg",
+        "first_air_date": "2009-01-21",
+        "softcore": false,
+        "name": "千謊百計",
+        "vote_average": 7.851,
+        "vote_count": 1784
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yK9izC8Z4xCMYT4useDvAnmvG2j.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109838,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "千謊百計",
+        "overview": "嫉惡如仇的呂濤（黃宗澤 飾），與啞女殷悦妹（楊思琦 飾），自幼被出身老千集團的魯四娘（苑瓊丹 飾）收養，三人亡命天涯，相依為命。呂濤長大後當上租界巡捕，藉助養母之力，誓要殲滅神棍黨。\n\n呂濤在執行任務時，撿到一隻陀錶，因而結識鍥而不捨尋找失蹤男朋友徐風（陳鍵鋒 飾）的痴情富家女藍屏（徐子珊 飾）。呂濤同情藍屏，決心要幫她找尋，二人感情在不經不覺中滋生。呂濤調查發現徐風原來已死，而認領遺體的更是藍屏本人！不久，風突然出現，讓事情更加撲朔迷離，更讓屏和風已經萌芽的感情膠著。\n\n一切，原來跟屏後母方妙芝（韓馬利 飾）的佈局和一個老千奪產陰謀有關。濤展開連番追查，期間險象環生，更因此而被開除，幸得跟他一起長大的殷悦妹在旁鼓勵。另方面，屏與風結婚後家人陸續出事。原來，以茅泰（陳鴻烈 飾）為首的千門八將已化身不同身份滲入了藍家…",
+        "popularity": 5.1215,
+        "poster_path": "/5WmPu7CZpaaSu0U0U3VFTl65WKm.jpg",
+        "first_air_date": "2008-01-04",
+        "softcore": false,
+        "name": "千謊百計",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dGmypdfGJYmugUHUh7mBR92osAD.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 251501,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "千谎百计",
+        "overview": "",
+        "popularity": 1.3602,
+        "poster_path": "/lVcZ1YA761NByGjpCjAczirI28.jpg",
+        "first_air_date": "2024-04-09",
+        "softcore": false,
+        "name": "千谎百计",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1GY7ih45OzZKjNCJ97XHxBCtuSU.jpg",
+    "created_by": [
+      {
+        "id": 1241210,
+        "credit_id": "525790d5760ee36aaa6d13f2",
+        "name": "Sam Baum",
+        "original_name": "Sam Baum",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "2009-01-21",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "http://www.fox.com/lietome/",
+    "id": 8358,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2011-01-31",
+    "last_episode_to_air": {
+      "id": 395434,
+      "name": "殺手應用",
+      "overview": "萊特曼集團調查社交網絡創始人的死亡。",
+      "vote_average": 6.8,
+      "vote_count": 11,
+      "air_date": "2011-01-31",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "3APW13",
+      "runtime": 44,
+      "season_number": 3,
+      "show_id": 8358,
+      "still_path": "/xthbVtzll3yaYK0atXdXTX5jYDY.jpg"
+    },
+    "name": "千謊百計",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 19,
+        "logo_path": "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
+        "name": "FOX",
+        "origin_country": "US"
+      }
+    ],
+    "number_of_episodes": 48,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Lie to Me",
+    "overview": "Tim Roth 飾演卡爾萊特曼博士，世界首屈一指的測謊專家，研究面部表情和無意識肢體語言，不僅能發現誰在説謊，還能找到原因。本劇根據保羅埃克曼博士真實科學研究改編，聚焦萊特曼和他的測謊專家團隊，幫助執法機構與政府部門揭露謊言背後的真相。",
+    "popularity": 53.0879,
+    "poster_path": "/rQTvLhya7KH7AnWykSEPLVUWuZV.jpg",
+    "production_companies": [
+      {
+        "id": 2850,
+        "logo_path": "/wLBnXtbPu2pESrTtB1hbp3MK9Px.png",
+        "name": "Imagine Television Studios",
+        "origin_country": "US"
+      },
+      {
+        "id": 107919,
+        "logo_path": null,
+        "name": "Samuel Baum Productions",
+        "origin_country": "US"
+      },
+      {
+        "id": 1556,
+        "logo_path": "/31h94rG9hzjprXoYNy3L1ErUya2.png",
+        "name": "20th Century Fox Television",
+        "origin_country": "US"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": null,
+        "episode_count": 8,
+        "id": 471072,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2009-01-21",
+        "episode_count": 13,
+        "id": 18291,
+        "name": "第 1 季",
+        "overview": "萊特曼博士及其團隊不僅能發現你在撒謊，還能找出撒謊原因。",
+        "poster_path": "/5V7c6sa8DVtmR5oBGCSynnLmYeA.jpg",
+        "season_number": 1,
+        "vote_average": 7.0
+      },
+      {
+        "air_date": "2009-09-28",
+        "episode_count": 22,
+        "id": 18292,
+        "name": "第 2 季",
+        "overview": "萊特曼博士及其團隊不僅能發現你在撒謊，還能找出撒謊原因。",
+        "poster_path": "/g6lLTeQgxMnJcAjQ0EhsmwFAUGJ.jpg",
+        "season_number": 2,
+        "vote_average": 7.5
+      },
+      {
+        "air_date": "2010-10-04",
+        "episode_count": 13,
+        "id": 18293,
+        "name": "第 3 季",
+        "overview": "萊特曼博士及其團隊不僅能發現你在撒謊，還能找出撒謊原因。",
+        "poster_path": "/nWTR83VoaWt4wPJ2q7Vll04rdsU.jpg",
+        "season_number": 3,
+        "vote_average": 7.5
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.851,
+    "vote_count": 1784,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3129,
+          "known_for_department": "Acting",
+          "name": "添·羅夫",
+          "original_name": "Tim Roth",
+          "popularity": 3.5339,
+          "profile_path": "/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg",
+          "character": "Cal Lightman",
+          "credit_id": "525790d3760ee36aaa6d1314",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 95468,
+          "known_for_department": "Acting",
+          "name": "凱利·威廉姆斯",
+          "original_name": "Kelli Williams",
+          "popularity": 1.9979,
+          "profile_path": "/6P8MzCm2rgBJFVciaka2r6E6TIt.jpg",
+          "character": "Gillian Foster",
+          "credit_id": "525790d3760ee36aaa6d1332",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 221600,
+          "known_for_department": "Acting",
+          "name": "莫妮卡·雷蒙德",
+          "original_name": "Monica Raymund",
+          "popularity": 2.0788,
+          "profile_path": "/kobJTZoG81lqRZvnBEjjony478Z.jpg",
+          "character": "Ria Torres",
+          "credit_id": "52e24a5119c295720b033ce2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 88466,
+          "known_for_department": "Acting",
+          "name": "布倫丹·海因斯",
+          "original_name": "Brendan Hines",
+          "popularity": 1.2203,
+          "profile_path": "/q0vGTpohmijMogIjzWMIQflTC1l.jpg",
+          "character": "Eli Loker",
+          "credit_id": "525790d3760ee36aaa6d1350",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63663,
+          "known_for_department": "Acting",
+          "name": "海莉·麥克法蘭",
+          "original_name": "Hayley McFarland",
+          "popularity": 1.6327,
+          "profile_path": "/mapxc0eyuNFqj9IybLmMIofhuzF.jpg",
+          "character": "Emily Lightman",
+          "credit_id": "525790d4760ee36aaa6d1397",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1236026,
+          "known_for_department": "Lighting",
+          "name": "John McGonegle",
+          "original_name": "John McGonegle",
+          "popularity": 0.3506,
+          "profile_path": null,
+          "credit_id": "643e015ec6006d04ab805dbc",
+          "department": "Lighting",
+          "job": "Assistant Chief Lighting Technician"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1537675,
+          "known_for_department": "Production",
+          "name": "Russell Scott",
+          "original_name": "Russell Scott",
+          "popularity": 0.5307,
+          "profile_path": null,
+          "credit_id": "5b79ae3a925141294702ee31",
+          "department": "Production",
+          "job": "Casting Associate"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1236527,
+          "known_for_department": "Sound",
+          "name": "Ryan Star",
+          "original_name": "Ryan Star",
+          "popularity": 0.0908,
+          "profile_path": null,
+          "credit_id": "5b79ab1d925141294902ecd6",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6479,
+          "known_for_department": "Production",
+          "name": "莎倫·比亞利",
+          "original_name": "Sharon Bialy",
+          "popularity": 0.6863,
+          "profile_path": "/uOex6LpaQYncD0sQfVYD1frI5uJ.jpg",
+          "credit_id": "5b799611c3a36860ed02a350",
+          "department": "Production",
+          "job": "Casting"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 339,
+          "known_for_department": "Production",
+          "name": "白賴仁·基沙",
+          "original_name": "Brian Grazer",
+          "popularity": 1.4081,
+          "profile_path": "/rNFUflKlpTEbnWDHd2Of293E4lx.jpg",
+          "credit_id": "5b797cea925141294902b2db",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 959387,
+          "known_for_department": "Production",
+          "name": "謝麗·托馬斯",
+          "original_name": "Sherry Thomas",
+          "popularity": 0.408,
+          "profile_path": null,
+          "credit_id": "5b79961c925141295702a549",
+          "department": "Production",
+          "job": "Casting"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1235099",
+      "freebase_mid": "/m/04zy56s",
+      "freebase_id": null,
+      "tvdb_id": 83602,
+      "tvrage_id": null,
+      "wikidata_id": "Q25182",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CL",
+          "title": "Mienteme, si puedes",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "别对我说谎",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "千谎百计",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "别对我撒谎",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Теория лжи",
+          "type": "unofficial"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Lie to Me",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "MA 15+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "16+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PT",
+          "rating": "NR"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PH",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IT",
+          "rating": "T"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SE",
+          "rating": "Från 15 år"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FI",
+          "rating": "K12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "13"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DK",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BE",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "LU",
+          "rating": "16"
+        }
+      ]
+    }
+  }
+}

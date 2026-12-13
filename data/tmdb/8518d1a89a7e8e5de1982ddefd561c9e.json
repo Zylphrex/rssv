@@ -1,0 +1,272 @@
+{
+  "canonical_series_id": 1061,
+  "title": "我阿媽係黑玫瑰",
+  "english_title": "Incredible Mama",
+  "normalized_key": "我阿媽係黑玫瑰",
+  "md5": "8518d1a89a7e8e5de1982ddefd561c9e",
+  "matched": true,
+  "query": "我阿媽係黑玫瑰",
+  "query_source": "title",
+  "tmdb_id": 107929,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r1FdW3D3TKA7SiwfOwfRZ6muEq1.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 107929,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我阿媽係黑玫瑰",
+        "overview": "本劇講述一代女俠黑玫瑰為了家庭而拋棄行俠仗義的職責，安心做其家庭主婦，相夫教子。奈何子女們卻不瞭解這個曾經是英雄的母親，只視她為懦弱怕事、漠視公義的小女子。及後當子女們得悉母親的過去，才真真正正認識這個母親、明白母親的一片苦心。",
+        "popularity": 2.6122,
+        "poster_path": "/3nBtszBmry25xFkfGGLk3nGk3PX.jpg",
+        "first_air_date": "2015-02-09",
+        "softcore": false,
+        "name": "我阿媽係黑玫瑰",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/r1FdW3D3TKA7SiwfOwfRZ6muEq1.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      50
+    ],
+    "first_air_date": "2015-02-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "http://tv.hktvmall.com/programs/incredible-mama/",
+    "id": 107929,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-02-19",
+    "last_episode_to_air": {
+      "id": 3243099,
+      "name": "（大結局） 2015 年 2 月 19 日|星期四",
+      "overview": "親情和正義，怎選也對，卻怎選也會留有遺憾。白武士陸君莊 (林嘉華飾) 心術不正，手段兇殘，甚至欲利用毒氣「清洗」全城。正義聯盟全軍覆沒，身為最後希望的沈法婉 (惠英紅飾) 雖心急如焚但為了守護家庭幸福不得出戰，沒有黑玫瑰的小城，將會迎來怎樣的結局呢…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-02-19",
+      "episode_number": 9,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 107929,
+      "still_path": "/zCZkktlumbA0uGYUXc7OUQvYTrt.jpg"
+    },
+    "name": "我阿媽係黑玫瑰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我阿媽係黑玫瑰",
+    "overview": "本劇講述一代女俠黑玫瑰為了家庭而拋棄行俠仗義的職責，安心做其家庭主婦，相夫教子。奈何子女們卻不瞭解這個曾經是英雄的母親，只視她為懦弱怕事、漠視公義的小女子。及後當子女們得悉母親的過去，才真真正正認識這個母親、明白母親的一片苦心。",
+    "popularity": 2.6122,
+    "poster_path": "/3nBtszBmry25xFkfGGLk3nGk3PX.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-02-09",
+        "episode_count": 9,
+        "id": 159933,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/cyipKvRxcoC2zXRQWebAUUJAJti.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 84205,
+          "known_for_department": "Acting",
+          "name": "惠英紅",
+          "original_name": "惠英紅",
+          "popularity": 4.4689,
+          "profile_path": "/38Z4n6fkNme4hbcbpIGk1pdBzYt.jpg",
+          "character": "Chung Sam Fat Yuen",
+          "credit_id": "643a678c42f19f049d1e6e3f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Chung Hok Saang",
+          "credit_id": "643a679142f19f054a1e6de0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370811,
+          "known_for_department": "Acting",
+          "name": "陳宇琛",
+          "original_name": "陳宇琛",
+          "popularity": 0.7107,
+          "profile_path": "/AkTqzBL33GHXE0aGvvyAjQGHnuP.jpg",
+          "character": "Chung Lok Shan",
+          "credit_id": "643a67978d22fc0466deb3dc",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "Chung Lok Tin",
+          "credit_id": "643a679f091e6205335e0f77",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "character": "Anna Tai On Nah / Angelina Tai On Kei",
+          "credit_id": "643a67a4b6c264044239c0d1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "To Hoi Wing",
+          "credit_id": "643a67aa42f19f049d1e6e55",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "Sir Luk Gwan Chong",
+          "credit_id": "643a67c53123450518d83a0d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "Hung Shue Lam",
+          "credit_id": "643a67cbe3294304c8f9ac81",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Incredible Mama",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

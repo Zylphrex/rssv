@@ -1,0 +1,622 @@
+{
+  "canonical_series_id": 1104,
+  "title": "吉星高照",
+  "english_title": "Legend of Chan Mung Gut",
+  "normalized_key": "吉星高照",
+  "md5": "b465e2cdb74a2e62c3e12133a2a3df97",
+  "matched": true,
+  "query": "吉星高照",
+  "query_source": "title",
+  "tmdb_id": 130019,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          10759,
+          10765
+        ],
+        "id": 130019,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "吉星高照",
+        "overview": "八百年前，謝憐是金枝玉葉的太子殿下，風光無限的天之驕子。誰知一朝得道飛升，成為萬人供奉的武神，卻是急轉直下，一貶再貶貶無可貶。八百年後，謝憐又雙叒飛升了。這一次沒有信徒也沒有香火，某日收破爛歸來的路上，他將一個神秘少年撿回家中，而這少年，居然便是那位三界談之色變的鬼王——花城，兩位一路披荊斬棘，最終修成正果。",
+        "popularity": 4.5454,
+        "poster_path": "/q9TOQQt4ZNEdKvgkBCOQ8bcC36C.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "吉星高照",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 258121,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "吉星高照之陈梦吉与三十六计",
+        "overview": "由廣東電視台投拍的搞笑古裝短劇《吉星高照之陳夢吉與三十六計》(以下簡稱《吉星高照》) 將於 2 月 27 日 19∶08 分登陸廣東電視台珠江頻道，接棒即將停播休整的金牌短劇《外來媳婦本地郎》，以詼諧爆笑的故事情節與廣東觀眾共賀元宵佳節。\n\n與廣東台近年推出的搞笑劇《扭計師爺陳夢吉》相比，這次播出的《吉星高照》也是以傳奇狀師陳夢吉為主角，但兩者在劇情上沒有延續關係。作為一部系列喜劇，《吉星高照》圍繞陳夢吉與方唐鏡鬥法的民間傳説展開劇情，每集帶出一個計謀，",
+        "popularity": 2.692,
+        "poster_path": "/1qAAI0ZTcGWZkh3NGUX6sBDFx7x.jpg",
+        "first_air_date": "2010-02-17",
+        "softcore": false,
+        "name": "吉星高照之陳夢吉與三十六計",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 255726,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天降福宝之吉星高照",
+        "overview": "主人公林峯（張偉飾）因意外獲得福寶，從而獲得神秘力量，展開了一段斬妖除魔的奇幻冒險。與傳統玄幻劇不同，這部劇巧妙地融合了現代都市與古代傳説，讓觀眾在熟悉的環境中感受到奇幻的魅力。林峯從一個普通人到吉星高照的守護者，他的成長曆程充滿了挑戰與機遇，讓人慾罷不能。",
+        "popularity": 0.0555,
+        "poster_path": "/elNjYVmlRmW8Ejvburh3txMMHd3.jpg",
+        "first_air_date": "2024-05-16",
+        "softcore": false,
+        "name": "天降福寶之吉星高照",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 276990,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "吉星高照之捡了个狐仙当媳妇",
+        "overview": "顧航是氣運之子命格，天生有大氣運伴隨，受他影響，女友柳含蕊事業蒸蒸日上。無意間遇到了狐仙，自此開啟不一樣的生活。",
+        "popularity": 0.0516,
+        "poster_path": "/140lBZxHRyna8nWnw8TAXNyWcN5.jpg",
+        "first_air_date": "2024-08-31",
+        "softcore": false,
+        "name": "吉星高照之撿了個狐仙當媳婦",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      25
+    ],
+    "first_air_date": "",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "",
+    "id": 130019,
+    "in_production": true,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": null,
+    "last_episode_to_air": null,
+    "name": "吉星高照",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1330,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQiyi",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "吉星高照",
+    "overview": "八百年前，謝憐是金枝玉葉的太子殿下，風光無限的天之驕子。誰知一朝得道飛升，成為萬人供奉的武神，卻是急轉直下，一貶再貶貶無可貶。八百年後，謝憐又雙叒飛升了。這一次沒有信徒也沒有香火，某日收破爛歸來的路上，他將一個神秘少年撿回家中，而這少年，居然便是那位三界談之色變的鬼王——花城，兩位一路披荊斬棘，最終修成正果。",
+    "popularity": 4.5454,
+    "poster_path": "/q9TOQQt4ZNEdKvgkBCOQ8bcC36C.jpg",
+    "production_companies": [
+      {
+        "id": 172414,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQIYI",
+        "origin_country": "CN"
+      },
+      {
+        "id": 48044,
+        "logo_path": "/4fy2ZRMSq2VmN2wu4cKL1waxO86.png",
+        "name": "Croton Media",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": null,
+        "episode_count": 1,
+        "id": 203876,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "In Production",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3133673,
+          "known_for_department": "Acting",
+          "name": "翟瀟聞",
+          "original_name": "翟潇闻",
+          "popularity": 2.2657,
+          "profile_path": "/sX4Fhh35IZxJwultxPSilG8C8Ng.jpg",
+          "character": "Xie Lian",
+          "credit_id": "61017c9d22931a005c496085",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3091887,
+          "known_for_department": "Acting",
+          "name": "張淩赫",
+          "original_name": "张凌赫",
+          "popularity": 5.0943,
+          "profile_path": "/aLJgImwImy1lfOCZTOBkh4T0xt5.jpg",
+          "character": "Hua Cheng",
+          "credit_id": "61017ce41b72940045121180",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2797425,
+          "known_for_department": "Acting",
+          "name": "肖凱中",
+          "original_name": "Xiao Kaizhong",
+          "popularity": 0.7025,
+          "profile_path": "/zPsyq1TlngjjGtqrzBmw5AyiJld.jpg",
+          "character": "Feng Xin",
+          "credit_id": "610182a91684f70046cb6649",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3188413,
+          "known_for_department": "Acting",
+          "name": "蔡堯",
+          "original_name": "Cai Yao",
+          "popularity": 0.3496,
+          "profile_path": "/np3SLc9JsxX4OraIUY4rOxPlHX2.jpg",
+          "character": "Mu Qing",
+          "credit_id": "6128b5065ed9620065327231",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3025361,
+          "known_for_department": "Acting",
+          "name": "李梵誠",
+          "original_name": "李梵诚",
+          "popularity": 0.5318,
+          "profile_path": null,
+          "character": "Fu Yao",
+          "credit_id": "61017d89a217c00029d7e20c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2945602,
+          "known_for_department": "Acting",
+          "name": "鄭藝彬",
+          "original_name": "郑艺彬",
+          "popularity": 0.6317,
+          "profile_path": null,
+          "character": "Nan Feng",
+          "credit_id": "61017f79db72c03bfb232b5a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2683711,
+          "known_for_department": "Acting",
+          "name": "常華森",
+          "original_name": "Chang Huasen",
+          "popularity": 2.0496,
+          "profile_path": "/6F0qlEZS0xqgxU5lQlRqS2SiUYL.jpg",
+          "character": "Shi Qingxuan [Male]",
+          "credit_id": "61017f0ae9c0dc002c0dc115",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3176248,
+          "known_for_department": "Acting",
+          "name": "田栩寧",
+          "original_name": "田栩宁",
+          "popularity": 1.9383,
+          "profile_path": "/cja4cqfeaTtUvCxmDC4joZqFUDm.jpg",
+          "character": "Ming Yi",
+          "credit_id": "610180f922931a005c496b80",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3176220,
+          "known_for_department": "Acting",
+          "name": "劉津言",
+          "original_name": "Liu Jinyan",
+          "popularity": 0.7325,
+          "profile_path": "/8ikCV1PrHsp8q7JS2B5EGltYtvJ.jpg",
+          "character": "Ling Wen",
+          "credit_id": "61017e4de9c0dc0074437da3",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2512349,
+          "known_for_department": "Acting",
+          "name": "劉昊宇",
+          "original_name": "刘昊宇",
+          "popularity": 0.7517,
+          "profile_path": "/yNnC9tFFlYm9tZyp8VAA7i7yBdQ.jpg",
+          "character": "Pei Ming",
+          "credit_id": "61017e641b7294004512158e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1935149,
+          "known_for_department": "Acting",
+          "name": "劉令姿",
+          "original_name": "刘令姿",
+          "popularity": 1.1788,
+          "profile_path": "/qJP23ZWnyVHyX58kEH6MmS3uHZl.jpg",
+          "character": "Xuan Ji",
+          "credit_id": "61017e7f22931a0045134524",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3161424,
+          "known_for_department": "Acting",
+          "name": "王悦伊",
+          "original_name": "Wang Yueyi",
+          "popularity": 0.938,
+          "profile_path": "/stjMQm0OLVaoynOcUaXsiSaA6cy.jpg",
+          "character": "Shi Qingxuan [Female]",
+          "credit_id": "61017f2722931a007222447f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2417157,
+          "known_for_department": "Acting",
+          "name": "金澤灝",
+          "original_name": "金泽灏",
+          "popularity": 0.8711,
+          "profile_path": "/269gVpUz2iiEtLKpJKziwhShQM8.jpg",
+          "character": "Shi Wudu",
+          "credit_id": "6128b03c12197e008b723f6d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485769,
+          "known_for_department": "Acting",
+          "name": "邊天揚",
+          "original_name": "边天扬",
+          "popularity": 1.7075,
+          "profile_path": "/b8bEIxMaNuc3H0XwESSMiSmgvrC.jpg",
+          "character": "Qi Rong",
+          "credit_id": "610181447d5f4b00743032fb",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3148201,
+          "known_for_department": "Acting",
+          "name": "丁嘉文",
+          "original_name": "丁嘉文",
+          "popularity": 0.9308,
+          "profile_path": null,
+          "character": "Lang Qianqiu",
+          "credit_id": "6101815c0a517c007300ee43",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3176251,
+          "known_for_department": "Acting",
+          "name": "劉子瑞",
+          "original_name": "Liu Zirui",
+          "popularity": 0.2936,
+          "profile_path": "/8fSNhi5ZgkvuL3mrI8M0JEsh92b.jpg",
+          "character": "Quan Yizhen",
+          "credit_id": "610181acf0647c00762d4154",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3093334,
+          "known_for_department": "Acting",
+          "name": "王佳玉",
+          "original_name": "Wang Jiayu",
+          "popularity": 0.4039,
+          "profile_path": null,
+          "character": "Yin Yu",
+          "credit_id": "610181e07d5f4b002d9cf075",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3482613,
+          "known_for_department": "Acting",
+          "name": "林靜",
+          "original_name": "林静",
+          "popularity": 1.7634,
+          "profile_path": "/ynqGYkT89S5Z59jRWjIoPl0iwIt.jpg",
+          "character": "Queen of Xianle",
+          "credit_id": "650dd0714da3d4010bb1d293",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1747021,
+          "known_for_department": "Acting",
+          "name": "孫嘉靈",
+          "original_name": "孫嘉靈",
+          "popularity": 0.7683,
+          "profile_path": null,
+          "character": "Ming Yi",
+          "credit_id": "6128b4f21bf876008b4e5b93",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1694343,
+          "known_for_department": "Acting",
+          "name": "姚奕辰",
+          "original_name": "Yao Yichen",
+          "popularity": 0.5596,
+          "profile_path": "/h6VxHZNch9aRNmOBXIix1DfaryT.jpg",
+          "character": "Jun Wu",
+          "credit_id": "650dd01cf92532010bb05a40",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2399661,
+          "known_for_department": "Acting",
+          "name": "張子健",
+          "original_name": "張子健",
+          "popularity": 0.7638,
+          "profile_path": "/hH0pxUIaCVB1BsS6qB8XXUofRol.jpg",
+          "character": "Pei Xiu",
+          "credit_id": "6101828f4e52ed0048bb6b17",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2612006,
+          "known_for_department": "Acting",
+          "name": "黃日瑩",
+          "original_name": "黄日莹",
+          "popularity": 1.4805,
+          "profile_path": "/2nwrdMHuhG6da5nUQZt62WC4iDL.jpg",
+          "character": "Ban Yue",
+          "credit_id": "61017ef84e52ed0048bb63de",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2817919,
+          "known_for_department": "Acting",
+          "name": "陳天雨",
+          "original_name": "陈天雨",
+          "popularity": 0.8317,
+          "profile_path": "/n6iYS8tZ1sz591SzVShFnWcBmXh.jpg",
+          "character": "Gu Zi",
+          "credit_id": "650dd16429c62600e3b0be9b",
+          "order": 22
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1329825,
+          "known_for_department": "Directing",
+          "name": "陳家霖",
+          "original_name": "陳家霖",
+          "popularity": 0.4823,
+          "profile_path": "/csXDWF6IVH3jXMtzwhYHRkBQvMy.jpg",
+          "credit_id": "640f6e54af85de009b574067",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1593248,
+          "known_for_department": "Visual Effects",
+          "name": "李昭樺",
+          "original_name": "李昭樺",
+          "popularity": 0.2352,
+          "profile_path": "/lS11PfiFyn9LFemvWhtwTlQeO1m.jpg",
+          "credit_id": "64f0606997a4e600fea87a53",
+          "department": "Visual Effects",
+          "job": "Visual Effects"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3500547,
+          "known_for_department": "Art",
+          "name": "韓忠",
+          "original_name": "韩忠",
+          "popularity": 0.2098,
+          "profile_path": null,
+          "credit_id": "64f061b377d23b015038f55d",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3644853,
+          "known_for_department": "Costume & Make-Up",
+          "name": "方思哲",
+          "original_name": "方思哲",
+          "popularity": 0.4753,
+          "profile_path": "/p8GZPagZVI5gC4AOQ1NaMINYR6o.jpg",
+          "credit_id": "64f0622697a4e6011baf5ba3",
+          "department": "Costume & Make-Up",
+          "job": "Costume Designer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4055400,
+          "known_for_department": "Production",
+          "name": "江陸艷",
+          "original_name": "Jiang Lu Yan",
+          "popularity": 0.0998,
+          "profile_path": null,
+          "credit_id": "64f05f1377d23b010d6b9e51",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2361112,
+          "known_for_department": "Creator",
+          "name": "墨香銅臭",
+          "original_name": "Mo Xiang Tong Xiu",
+          "popularity": 0.6267,
+          "profile_path": null,
+          "credit_id": "67a506e0ea49de7ac02fdee7",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt23732672",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 422720,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "天官赐福",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Tian Guan Ci Fu",
+          "type": "pinyin"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Ji Xing Gao Zhao",
+          "type": "pinyin"
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "天官賜福",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Heaven Official's Blessing",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

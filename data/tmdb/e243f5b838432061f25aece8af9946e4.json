@@ -1,0 +1,620 @@
+{
+  "canonical_series_id": 377,
+  "title": "隱門",
+  "english_title": "Secret Door",
+  "normalized_key": "隱門",
+  "md5": "e243f5b838432061f25aece8af9946e4",
+  "matched": true,
+  "query": "隱門",
+  "query_source": "title",
+  "tmdb_id": 226198,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8vHVonqRMGllHR88aws5PXgr7UT.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 226198,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "隱門",
+        "overview": "三十年前，悍匪葉嘯天（吳岱融 飾）在一次械劫案中落網，其同黨莊振南（徐榮 飾）則當場喪命，留下年幼的兒子莊子喬（陳展鵬 飾）。子喬被好心人鄧承謙（魯振順 飾）收養，改名換姓，矢志成為一名正直的保險調查員。葉嘯天的女兒葉敏敏為了擺脫父親的陰影，化名張心月（黃智雯 飾），嫁入豪門成為全職少奶奶，對外隱瞞自己的身世。\n\n多年後，葉嘯天刑滿出獄，旋即重操故業，更成功找到並不斷勒索張心月。心月本已搖搖欲墜的婚姻因此陷入更深的危機。與此同時，一宗離奇車禍將子喬、心月與葉嘯天重新連結在一起，三十年前的恩恩怨怨再度被翻出。警察楊忻曉（湯洛雯 飾）當年痛失殉職的父親楊志強（張國強 飾）——正是死於那宗械劫案的警察，她對葉嘯天、莊子喬等人咬住不放，誓要追查到底。隨著舊案新仇交織，所有被捲入其中的人，都不得不直面自己無法逃避的宿命。",
+        "popularity": 5.6581,
+        "poster_path": "/6zzJwAEPlqqq6o0Vq6JGoPXhHXr.jpg",
+        "first_air_date": "2023-05-29",
+        "softcore": false,
+        "name": "隱門",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8vHVonqRMGllHR88aws5PXgr7UT.jpg",
+    "created_by": [
+      {
+        "id": 2405698,
+        "credit_id": "6471dc6c9408ec013e802805",
+        "name": "王心慰",
+        "original_name": "王心慰",
+        "gender": 1,
+        "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-05-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/secretdoor0002_138552/",
+    "id": 226198,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-06-30",
+    "last_episode_to_air": {
+      "id": 4478996,
+      "name": "心月一步步重蹈嘯天覆轍",
+      "overview": "(大結局) 心月偕同嘯天追截子喬，糾纏間子喬中槍……心月探望昏迷不醒的子喬，碰上忻曉正守候著子喬，心月更得悉子喬有可能已為罪證備份，只要子喬甦醒便難以脱罪。心月掙紮之下，打算將子喬滅口，一切卻非她計算之中。心月已失掉一切，只餘下嘯天一人可以倚靠，心月邀嘯天一同逃亡，並向他透露美琳的保險箱密碼，嘯天高興取走大批現金之際……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-06-30",
+      "episode_number": 25,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 226198,
+      "still_path": "/9rDqGcUz8BN748qhPopeqdOKYSM.jpg"
+    },
+    "name": "隱門",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "隱門",
+    "overview": "三十年前，悍匪葉嘯天（吳岱融 飾）在一次械劫案中落網，其同黨莊振南（徐榮 飾）則當場喪命，留下年幼的兒子莊子喬（陳展鵬 飾）。子喬被好心人鄧承謙（魯振順 飾）收養，改名換姓，矢志成為一名正直的保險調查員。葉嘯天的女兒葉敏敏為了擺脫父親的陰影，化名張心月（黃智雯 飾），嫁入豪門成為全職少奶奶，對外隱瞞自己的身世。\n\n多年後，葉嘯天刑滿出獄，旋即重操故業，更成功找到並不斷勒索張心月。心月本已搖搖欲墜的婚姻因此陷入更深的危機。與此同時，一宗離奇車禍將子喬、心月與葉嘯天重新連結在一起，三十年前的恩恩怨怨再度被翻出。警察楊忻曉（湯洛雯 飾）當年痛失殉職的父親楊志強（張國強 飾）——正是死於那宗械劫案的警察，她對葉嘯天、莊子喬等人咬住不放，誓要追查到底。隨著舊案新仇交織，所有被捲入其中的人，都不得不直面自己無法逃避的宿命。",
+    "popularity": 5.6581,
+    "poster_path": "/6zzJwAEPlqqq6o0Vq6JGoPXhHXr.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-05-29",
+        "episode_count": 25,
+        "id": 340312,
+        "name": "第 1 季",
+        "overview": "三十年前，悍匪葉嘯天於一宗械劫案被捕而入獄。當年曾為嘯天接贓的女兒改名換姓，以張心月之名重新生活，並嫁豫遊艇大王殷昊然；另邊廂，因劫案喪命的同黨遺下兒子莊子喬，幸得好心人鄧承謙收養。一宗車禍令子喬、心月再次相遇，車禍的矛頭卻直指剛出獄的嘯天！心月無法再逃避嘯天這個夢魘，婚姻關係也出現危機。警察楊忻曉介入調查，更對嘯天、子喬死咬不放。三十年的恩怨重新掀起，當年牽涉劫案的所有人，都被卷進漩渦當中……",
+        "poster_path": "/6zzJwAEPlqqq6o0Vq6JGoPXhHXr.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Chong Chi-kiu",
+          "credit_id": "647195b08813e4010356dce0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Cheung Sum-yuet",
+          "credit_id": "647195c39ae6130146678f0a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "Yeung Yan-hiu",
+          "credit_id": "647195e5a199a60116c6c0f5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Yip Siu-tin",
+          "credit_id": "647195febe2d4900dcda5673",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Tang Hei-yi",
+          "credit_id": "6471960f9ae61300a806a246",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "",
+          "credit_id": "6476cdc2d3719700dcff08be",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "6476cdc900508a00f98a7397",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6476cdd089d97f01162ad060",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "",
+          "credit_id": "6476cdd689d97f01162ad066",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "6476cddc1f98d10284720064",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "",
+          "credit_id": "6476d43a255dba00c62fe6c2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "",
+          "credit_id": "6476d46ad3719700bf6e629b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2448748,
+          "known_for_department": "Acting",
+          "name": "梁皓楷",
+          "original_name": "梁皓楷",
+          "popularity": 0.4438,
+          "profile_path": "/ul8Pf1dyDYa8SrzFfvEt5Crd9bO.jpg",
+          "character": "",
+          "credit_id": "6476d48fd3719700dcff0be4",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "6476d49d00508a00dcc4829b",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956927,
+          "known_for_department": "Acting",
+          "name": "袁鎮業",
+          "original_name": "袁鎮業",
+          "popularity": 0.3964,
+          "profile_path": "/3yFArPVCXiCwOyBH68TBndLPob0.jpg",
+          "character": "",
+          "credit_id": "6476d53589d97f00a58f2803",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3957264,
+          "known_for_department": "Acting",
+          "name": "孟希璘",
+          "original_name": "孟希璘",
+          "popularity": 0.2969,
+          "profile_path": "/bBaLjp12KJu9pjlvRUJXpndcN1B.jpg",
+          "character": "",
+          "credit_id": "6476f6a412c604010017fb5a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617303,
+          "known_for_department": "Acting",
+          "name": "利穎怡",
+          "original_name": "利穎怡",
+          "popularity": 0.5741,
+          "profile_path": "/vwtHYFAp9vwCOTFHRsQq7AGy9qu.jpg",
+          "character": "",
+          "credit_id": "6476f6c41f98d102858a3be8",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3228587,
+          "known_for_department": "Acting",
+          "name": "胡㻗",
+          "original_name": "Fei Wu",
+          "popularity": 0.1272,
+          "profile_path": "/9WwsdocGDwssIyxyh1O8ldwMxSH.jpg",
+          "character": "",
+          "credit_id": "6476f6ca1f98d102858a3bed",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "6476f6d0d3719700dcff19cf",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "6476f6d7255dba00e74b8d09",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "6476f6de255dba00a9a1f555",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "6476f6e412c60400e1dc7756",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "",
+          "credit_id": "6476f6eb00508a0133ecb709",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692794,
+          "known_for_department": "Acting",
+          "name": "阮兒",
+          "original_name": "阮兒",
+          "popularity": 0.7112,
+          "profile_path": "/8tgwwp6O2SV2k78K0Uq6Uch1AQ1.jpg",
+          "character": "",
+          "credit_id": "6476f6f11f98d1028233a1e8",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "",
+          "credit_id": "6476f70200508a00f98a8795",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2063812,
+          "known_for_department": "Acting",
+          "name": "吳沚默",
+          "original_name": "吳沚默",
+          "popularity": 0.987,
+          "profile_path": "/7ahrNVUk7fp6T5sAeobo7AwapSV.jpg",
+          "character": "",
+          "credit_id": "6476f70d255dba00c62ff432",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "6476f72189d97f01162ae2a2",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3359545,
+          "known_for_department": "Acting",
+          "name": "程浩駿",
+          "original_name": "程浩駿",
+          "popularity": 0.3271,
+          "profile_path": "/rn88a9JNAMw90BMGlroHf9exsOM.jpg",
+          "character": "",
+          "credit_id": "6476f72c00508a0133ecb720",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394863,
+          "known_for_department": "Acting",
+          "name": "梁珈詠",
+          "original_name": "梁珈詠",
+          "popularity": 0.6906,
+          "profile_path": "/yWtDyXlGHqFxmxMCcDBCMOpWaGK.jpg",
+          "character": "",
+          "credit_id": "6476f73b1f98d1028233a219",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4027222,
+          "known_for_department": "Acting",
+          "name": "梁凱晴",
+          "original_name": "梁凱晴",
+          "popularity": 0.3738,
+          "profile_path": "/kwWuAIPLVgcPyq8zQkWl72viZ5m.jpg",
+          "character": "",
+          "credit_id": "6476f74200508a00dcc4920a",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3955465,
+          "known_for_department": "Acting",
+          "name": "崔錦棠",
+          "original_name": "崔錦棠",
+          "popularity": 0.383,
+          "profile_path": "/opRhIoihbNjiVYaf3TRAWMdTF7T.jpg",
+          "character": "",
+          "credit_id": "6476f748255dba00e74b8d2f",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539742,
+          "known_for_department": "Acting",
+          "name": "董敬文",
+          "original_name": "董敬文",
+          "popularity": 0.5245,
+          "profile_path": "/8lTk76D0VZkJNzz2KWWb6z3SCmF.jpg",
+          "character": "",
+          "credit_id": "6476f74f00508a00f98a87b2",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a3262122839e7f04e95ddf5",
+          "order": 32
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "647197b29ae61301045a1237",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 435175,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Secret Door",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "canonical_series_id": 120,
+  "title": "飞虎之壮志英雄",
+  "english_title": "Flying Tiger 3",
+  "normalized_key": "飞虎之壮志英雄",
+  "md5": "bf7fd6d6d117a036046ef65fb54c9617",
+  "matched": true,
+  "query": "飞虎之壮志英雄",
+  "query_source": "title",
+  "tmdb_id": 153613,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4UHzXh0SFZLtqSdeOf3D1nhyUH4.jpg",
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 153613,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "飛虎3壯志英雄",
+        "overview": "恐怖組織“瓦乾布”滲透香港，在香港掀起一場化武爭奪戰，飛虎隊總指揮範少鋒臨危受命，率飛虎隊與恐怖分子鬥智鬥勇。飛虎隊身陷瓦乾布的無情殺局，特勤隊警司展博文召集警界精英張偉樺、張嘉軒和高子樂成立秘密反恐小組 S Team。面對重重危機，在國際刑警許俊飛的協助下，中青兩代最終放下恩怨情仇，聯手阻止化武病毒在香港蔓延。",
+        "popularity": 7.0184,
+        "poster_path": "/pG1ThLroUznNT8HHlRENBjHbtBE.jpg",
+        "first_air_date": "2021-12-16",
+        "softcore": false,
+        "name": "飛虎之壯志英雄",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/4UHzXh0SFZLtqSdeOf3D1nhyUH4.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-12-16",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/flyingtiger3_134658/episodes/%E9%A3%9B%E8%99%8E3%E5%A3%AF%E5%BF%97%E8%8B%B1%E9%9B%84",
+    "id": 153613,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-01-11",
+    "last_episode_to_air": {
+      "id": 3397999,
+      "name": "警方收到消息，人跡罕至的藍州，有可疑人士在島上活動，S 小隊趕到藍州，發現許森就在島上做實驗；雙方展開了激烈的搏鬥…半年後，一眾人士又來到浩園，在已犧牲的警察面前，大家誓言要繼續保護香港這個深愛的城市。",
+      "overview": "(大結局) 警方收到消息，人跡罕至的藍州，有可疑人士在島上活動，S 小隊趕到藍州，發現許森就在島上做實驗；雙方展開了激烈的搏鬥…半年後，一眾人士又來到浩園，在已犧牲的警察面前，大家誓言要繼續保護香港這個深愛的城市。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-01-11",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 153613,
+      "still_path": "/5qUaZYKfzlpejEOGnTAMmpFguwk.jpg"
+    },
+    "name": "飛虎之壯志英雄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "飛虎3壯志英雄",
+    "overview": "恐怖組織“瓦乾布”滲透香港，在香港掀起一場化武爭奪戰，飛虎隊總指揮範少鋒臨危受命，率飛虎隊與恐怖分子鬥智鬥勇。飛虎隊身陷瓦乾布的無情殺局，特勤隊警司展博文召集警界精英張偉樺、張嘉軒和高子樂成立秘密反恐小組 S Team。面對重重危機，在國際刑警許俊飛的協助下，中青兩代最終放下恩怨情仇，聯手阻止化武病毒在香港蔓延。",
+    "popularity": 7.0184,
+    "poster_path": "/pG1ThLroUznNT8HHlRENBjHbtBE.jpg",
+    "production_companies": [
+      {
+        "id": 5798,
+        "logo_path": "/tmuI9BGXgpWLmokhlxpnG3IGNQB.png",
+        "name": "Shaw Brothers",
+        "origin_country": "HK"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-12-16",
+        "episode_count": 30,
+        "id": 236185,
+        "name": "飛虎之壯志英雄",
+        "overview": "恐怖組織“瓦干布”滲透香港，在香港掀起一場化武爭奪戰，飛虎隊總指揮範少鋒（陳豪飾）臨危受命，率飛虎隊與恐怖分子鬥智鬥勇。飛虎隊身陷瓦幹布的無情殺局，特勤隊警司展博文（馬德鍾飾）召集警界精英張偉樺（張兆輝 飾）、張嘉軒（黃宗澤飾）和高子樂（吳卓羲飾）成立秘密反恐小組 S Team。面對重重危機，在國際刑警許俊飛（苗僑偉飾）的協助下，中青兩代最終放下恩怨情仇，聯手阻止化武病毒在香港蔓延。",
+        "poster_path": "/pG1ThLroUznNT8HHlRENBjHbtBE.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "许俊飞",
+          "credit_id": "61bb5ea8d2f5b5006118d112",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "张嘉轩",
+          "credit_id": "61bb5eafa44d09001d13b7a1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "高子乐",
+          "credit_id": "61bb5eb71c6329009d1c0fd1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "展博文",
+          "credit_id": "61bb5ebf0443c9008750218f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "张伟桦",
+          "credit_id": "61bb5eca28723c006104a7b2",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "范少锋",
+          "credit_id": "61bb5ed313af5f00420040bc",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "杜文彬",
+          "credit_id": "61bb5edc7d5f4b00912c081d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64896,
+          "known_for_department": "Acting",
+          "name": "王敏德",
+          "original_name": "王敏德",
+          "popularity": 1.9454,
+          "profile_path": "/k3iH4zPZ8faWEF5uJeiq7fTtg7p.jpg",
+          "character": "泰勒·史密斯",
+          "credit_id": "61bb5ee9945d3600432efb5e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "许森",
+          "credit_id": "61bb5ef628723c00874217ce",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "蔡肇培",
+          "credit_id": "61bb5efd223e200042afe02d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "何家宝",
+          "credit_id": "61bb5f06d2f5b5006118d1eb",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1379945,
+          "known_for_department": "Acting",
+          "name": "狼森",
+          "original_name": "Philippe Joly",
+          "popularity": 0.4353,
+          "profile_path": "/bnm6kVfTmAn0p4igz3X7pFnnFSE.jpg",
+          "character": "伊萬",
+          "credit_id": "61bb5f0e383df20062c53f3b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "61bb5f23e72fe8001980deec",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545283,
+          "known_for_department": "Acting",
+          "name": "方力申",
+          "original_name": "方力申",
+          "popularity": 1.2016,
+          "profile_path": "/8Q64snS8ruOPW1jdA59DzkZVCMQ.jpg",
+          "character": "",
+          "credit_id": "61bb5f3d894ed6005e9c790a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "杜以盈",
+          "credit_id": "61bb5f467d5f4b004295c7de",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "余晓欣",
+          "credit_id": "61bb5f4d1c63290041152883",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "",
+          "credit_id": "61bb5f55d2f5b5006118d26c",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064574,
+          "known_for_department": "Acting",
+          "name": "羅霖",
+          "original_name": "羅霖",
+          "popularity": 0.946,
+          "profile_path": "/ek1ZgPDV2oSGfgVDa5ZsQ7Amjhi.jpg",
+          "character": "",
+          "credit_id": "61bb5f5d945d36008b5ef5e2",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "",
+          "credit_id": "61bb5f68873f00005f64859d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1139048,
+          "known_for_department": "Acting",
+          "name": "蔣怡",
+          "original_name": "蔣怡",
+          "popularity": 1.0117,
+          "profile_path": "/mTqZrBkTPE9bNFeDFY11EiUGMVk.jpg",
+          "character": "",
+          "credit_id": "61bb5f75e72fe80040daf2cc",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1140989,
+          "known_for_department": "Acting",
+          "name": "黃淑儀",
+          "original_name": "黃淑儀",
+          "popularity": 1.7114,
+          "profile_path": "/kdq98Xdx8yfUuhPZIHbRHrqnk3n.jpg",
+          "character": "",
+          "credit_id": "61bb5f823f8ede00610433c1",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "",
+          "credit_id": "61bb5f8c1c632900696347b8",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "",
+          "credit_id": "61bb5f94945d36008b5ef66a",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196016,
+          "known_for_department": "Acting",
+          "name": "麥美恩",
+          "original_name": "麥美恩",
+          "popularity": 0.9706,
+          "profile_path": "/zhx0RbFuAB3NpsShaNwDts9PcdW.jpg",
+          "character": "",
+          "credit_id": "61bb5fa1383df20099d98bf2",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2221770,
+          "known_for_department": "Acting",
+          "name": "楊梓菁",
+          "original_name": "楊梓菁",
+          "popularity": 0.5333,
+          "profile_path": "/4XwoPwPJNH5PnspLqYRmu8y67Vp.jpg",
+          "character": "",
+          "credit_id": "61bb5fad0443c9006001c3ef",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "61bb5fbc0443c9008750230d",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824850,
+          "known_for_department": "Acting",
+          "name": "周志康",
+          "original_name": "周志康",
+          "popularity": 0.9053,
+          "profile_path": "/vn2krqtTBqFPIWElJ4yfUD1wtVg.jpg",
+          "character": "",
+          "credit_id": "61bb5fca1f3319008d449e49",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "61bb601ad2f5b50041b283df",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "",
+          "credit_id": "61bb60401f331900612615ca",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "61bb60b913af5f00420043f1",
+          "order": 29
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 564833,
+          "known_for_department": "Directing",
+          "name": "查傳誼",
+          "original_name": "查傳誼",
+          "popularity": 0.8048,
+          "profile_path": "/loUp8bNjCDVpY3VY1zWpiFIM0YC.jpg",
+          "credit_id": "61bb5e6a945d36008b5ef49c",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1939300,
+          "known_for_department": "Directing",
+          "name": "黃國強",
+          "original_name": "黃國強",
+          "popularity": 0.3268,
+          "profile_path": null,
+          "credit_id": "61bb5e787d5f4b00912c0752",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5893815,
+          "known_for_department": "Writing",
+          "name": "黃志邦",
+          "original_name": "黃志邦",
+          "popularity": 0.3929,
+          "profile_path": null,
+          "credit_id": "694a25fd806b75e8872fdc22",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 413537,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "飞虎3之壮志英雄",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Flying Tiger",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "飛虎3壯志英雄",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Flying Tiger 3",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

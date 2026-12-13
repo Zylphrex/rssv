@@ -1,0 +1,389 @@
+{
+  "canonical_series_id": 662,
+  "title": "I Picked up a Star on the Road - 나는 길에서 연예인을 주웠다",
+  "english_title": "",
+  "normalized_key": "ipickedupastarontheroad나는길에서연예인을주웠다",
+  "md5": "82018a475c5db73242050f8bf4a5e0cb",
+  "matched": true,
+  "query": "I Picked up a Star on the Road - 나는 길에서 연예인을 주웠다",
+  "query_source": "title",
+  "tmdb_id": 84772,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mjk04V3Q2TsveSLSh8Ag12Qs1vK.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 84772,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "나는 길에서 연예인을 주웠다",
+        "overview": "該劇講述單身女李妍書因一起偶發事件而在路邊撿到世界巨星姜俊赫的故事，將會是一部監禁輕喜劇。",
+        "popularity": 2.735,
+        "poster_path": "/2WKhkFOxRVC0uPVjEYydziE1vwa.jpg",
+        "first_air_date": "2018-11-01",
+        "softcore": false,
+        "name": "我在路邊撿了個藝人",
+        "vote_average": 6.4,
+        "vote_count": 11
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mjk04V3Q2TsveSLSh8Ag12Qs1vK.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2018-11-01",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 84772,
+    "in_production": false,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2018-11-30",
+    "last_episode_to_air": {
+      "id": 1734409,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 8.0,
+      "vote_count": 1,
+      "air_date": "2018-11-30",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 60,
+      "season_number": 1,
+      "show_id": 84772,
+      "still_path": null
+    },
+    "name": "我在路邊撿了個藝人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2586,
+        "logo_path": "/xIHkp7frQMMTlXKEAUtDQUZgDa1.png",
+        "name": "oksusu",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "나는 길에서 연예인을 주웠다",
+    "overview": "該劇講述單身女李妍書因一起偶發事件而在路邊撿到世界巨星姜俊赫的故事，將會是一部監禁輕喜劇。",
+    "popularity": 2.735,
+    "poster_path": "/2WKhkFOxRVC0uPVjEYydziE1vwa.jpg",
+    "production_companies": [
+      {
+        "id": 147577,
+        "logo_path": "/fxEGz64uzjlbfKGIO8n7FAgNIFx.png",
+        "name": "YG Studioplex",
+        "origin_country": "KR"
+      },
+      {
+        "id": 86872,
+        "logo_path": "/y5R2rAd7blLmW4KgNkIxwXqEIu6.png",
+        "name": "SK Broadband",
+        "origin_country": "KR"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-11-01",
+        "episode_count": 10,
+        "id": 114040,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/rW4L7o4tfWQhthhnuimPteP51AX.jpg",
+        "season_number": 1,
+        "vote_average": 8.1
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.4,
+    "vote_count": 11,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1311205,
+          "known_for_department": "Acting",
+          "name": "金佳恩",
+          "original_name": "김가은",
+          "popularity": 2.4504,
+          "profile_path": "/x5xv6LcBvMWj5sGFDs5mOkFXwow.jpg",
+          "character": "Lee Yeon Seo",
+          "credit_id": "5c93a5a70e0a26103fe8d2d6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1256390,
+          "known_for_department": "Acting",
+          "name": "方晟燻",
+          "original_name": "성훈",
+          "popularity": 1.5378,
+          "profile_path": "/wGNCbshSo0YBcrsUCxfWMR9DLNr.jpg",
+          "character": "Kang Joo Hyuk",
+          "credit_id": "5c93a5730e0a261053e8efc7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2270332,
+          "known_for_department": "Acting",
+          "name": "金宗勛",
+          "original_name": "김종훈",
+          "popularity": 0.5441,
+          "profile_path": "/7koWpCyQkMXlpJ0ZWxfv8vfks36.jpg",
+          "character": "Hwang Nam Goo",
+          "credit_id": "5c93a6fc0e0a261048e8d5fd",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80655,
+          "known_for_department": "Acting",
+          "name": "姜成鎮",
+          "original_name": "강성진",
+          "popularity": 0.7565,
+          "profile_path": "/xAD1Ml5KsxxmbtkZlq73SquCSgI.jpg",
+          "character": "CEO Kim",
+          "credit_id": "64891c4cbf31f25058838417",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3089341,
+          "known_for_department": "Acting",
+          "name": "Ji Ho-Sung",
+          "original_name": "Ji Ho-Sung",
+          "popularity": 0.188,
+          "profile_path": "/p2k0kTwXdRzGfZRmDVjc52zrTqt.jpg",
+          "character": "Mir",
+          "credit_id": "64891c746f8d9500e5010939",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1454805,
+          "known_for_department": "Acting",
+          "name": "樸修映",
+          "original_name": "박수영",
+          "popularity": 1.0118,
+          "profile_path": "/lLI3jc288AfCphhNyo8gFsery2V.jpg",
+          "character": "Jin Se Ra",
+          "credit_id": "5c93a88ac3a36861a5e3fcec",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1287905,
+          "known_for_department": "Acting",
+          "name": "韓恩善",
+          "original_name": "한은선",
+          "popularity": 0.5619,
+          "profile_path": "/qknIblSRA8y4cIfvAqUSOf4xnN4.jpg",
+          "character": "Moon Hee",
+          "credit_id": "64891ccde375c000acc74eaa",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418582,
+          "known_for_department": "Acting",
+          "name": "許俊碩",
+          "original_name": "허준석",
+          "popularity": 1.3038,
+          "profile_path": "/7UFyGXrKPDeAICdUUcmJaApyy9h.jpg",
+          "character": "Section Chief Nam",
+          "credit_id": "64891f9abf31f25057085d38",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1891352,
+          "known_for_department": "Acting",
+          "name": "黃貞敏",
+          "original_name": "황정민",
+          "popularity": 1.4101,
+          "profile_path": "/eKD0YL9E72a3JCECIL9ipVTTQvw.jpg",
+          "character": "Yeon Seo's Mother",
+          "credit_id": "64891fb47ef38100e609cd82",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2997636,
+          "known_for_department": "Production",
+          "name": "Ham Jung-yeub",
+          "original_name": "Ham Jung-yeub",
+          "popularity": 0.1348,
+          "profile_path": null,
+          "credit_id": "604039d323168c005ae4966f",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3295321,
+          "known_for_department": "Acting",
+          "name": "강숙",
+          "original_name": "강숙",
+          "popularity": 1.5647,
+          "profile_path": null,
+          "credit_id": "693e8d0d872c1f46eb99f360",
+          "department": "Writing",
+          "job": "Storyboard"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt9108792",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 354997,
+      "tvrage_id": null,
+      "wikidata_id": "Q61091383",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "I Picked Up a Star on the Road",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "15+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DK",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SE",
+          "rating": "Från 15 år"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FI",
+          "rating": "K16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "16"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "canonical_series_id": 240,
+  "title": "活力十一",
+  "english_title": "ACTION 11 (1982)",
+  "normalized_key": "活力十一",
+  "md5": "e4673ca3d17dfdbc9b55dc5c65bec703",
+  "matched": true,
+  "query": "活力十一",
+  "query_source": "title",
+  "tmdb_id": 52115,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zY4kQxuZt4m7cuKwFBC3xjkXvx7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 52115,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "Wut lik sap jat",
+        "overview": "《活力十一》的主要情節由七個重心人物帶出，七個都是充滿活力的年青人，他們是：葉麗霞、池佩芬、區豔蓮、吳明春、張志強、關禮傑和林俊賢。\n\n故事以劇中年青人新成立的廣告公司「Studio 5」為中心，帶出各人身邊發生的故事。\n\n每集故事獨立，以輕松的手法拍攝，劇情寫實，大都和香港年青人有關，如分析年青人的心態、探討青少年如何誤入歧途、年青人初入社會工作時遇到的障礙等。",
+        "popularity": 2.5626,
+        "poster_path": "/iyrAQK2rDr0pAxUakRiOIjypZn8.jpg",
+        "first_air_date": "1982-02-10",
+        "softcore": false,
+        "name": "活力十一",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zY4kQxuZt4m7cuKwFBC3xjkXvx7.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1982-02-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 52115,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1982-06-02",
+    "last_episode_to_air": {
+      "id": 6481565,
+      "name": "第 17 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1982-06-02",
+      "episode_number": 17,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 52115,
+      "still_path": null
+    },
+    "name": "活力十一",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 17,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "Wut lik sap jat",
+    "overview": "《活力十一》的主要情節由七個重心人物帶出，七個都是充滿活力的年青人，他們是：葉麗霞、池佩芬、區豔蓮、吳明春、張志強、關禮傑和林俊賢。\n\n故事以劇中年青人新成立的廣告公司「Studio 5」為中心，帶出各人身邊發生的故事。\n\n每集故事獨立，以輕松的手法拍攝，劇情寫實，大都和香港年青人有關，如分析年青人的心態、探討青少年如何誤入歧途、年青人初入社會工作時遇到的障礙等。",
+    "popularity": 2.5626,
+    "poster_path": "/iyrAQK2rDr0pAxUakRiOIjypZn8.jpg",
+    "production_companies": [
+      {
+        "id": 222478,
+        "logo_path": null,
+        "name": "TVB",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-02-10",
+        "episode_count": 17,
+        "id": 451904,
+        "name": "第 1 季",
+        "overview": "《活力十一》的主要情節由七個重心人物帶出，七個都是充滿活力的年青人，他們是：葉麗霞、池佩芬、區豔蓮、吳明春、張志強、關禮傑和林俊賢。故事以劇中年青人新成立的廣告公司「Studio 5」為中心，帶出各人身邊發生的故事。每集故事獨立，以輕鬆的手法拍攝，劇情寫實，大都和香港年青人有關，如分析年青人的心態、探討青少年如何誤入歧途、年青人初入社會工作時遇到的障礙等。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "67ff881583c6e567c7d93122",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548616,
+          "known_for_department": "Acting",
+          "name": "林俊賢",
+          "original_name": "林俊賢",
+          "popularity": 1.3258,
+          "profile_path": "/iSZ7ggcTeJJDySVWEu8Or3VqQM4.jpg",
+          "character": "",
+          "credit_id": "67ff883f83c6e567c7d93158",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "",
+          "credit_id": "67ff88b583c6e567c7d93192",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0449775",
+      "freebase_mid": "/m/0v_tfzr",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "活力11",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "action 11",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

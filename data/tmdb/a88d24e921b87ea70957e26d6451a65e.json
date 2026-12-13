@@ -1,0 +1,147 @@
+{
+  "canonical_series_id": 1154,
+  "title": "設計新態度",
+  "english_title": "Attitude of Design",
+  "normalized_key": "設計新態度",
+  "md5": "a88d24e921b87ea70957e26d6451a65e",
+  "matched": true,
+  "query": "設計新態度",
+  "query_source": "title",
+  "tmdb_id": 322933,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/67v2ctakTkMRo1FNVhXuSSXsQRQ.jpg",
+        "genre_ids": [],
+        "id": 322933,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "設計新態度",
+        "overview": "說起設計，大眾的印象不外乎都是那幾樣：女生們的童年夢想——時裝設計師？抑或是男生們的「另一半」——汽車設計師。然而更多的，可能是來自父母的反對：不穩定？不實際？在我們創作力最旺盛的時候，這團烈火往往輕易就被澆熄。事實上，我們生活的每一處都充斥著設計的身影。你每天早上苦惱的髮型，你途中走過的建築，甚至是路過的一草一木，背後都是設計師精心設計過後呈現的藝術品。設計，絕非遙不可及。本節目將搜尋並拜訪香港本土各行設計師，了解這個行業的日常工作，發掘這方面的就業前景，讓對設計有興趣的年輕人知道更多這個行業的事，了解設計到底是怎麼一回事，在欣賞各種設計的同時，也希望呈現和宣揚本地設計師的創意，堅定每一位有設計夢的觀眾，讓創作的心燃燒下去。",
+        "popularity": 0.5612,
+        "poster_path": "/9jycG6BBsUQ59BKBrOpvuoHT7rv.jpg",
+        "first_air_date": "2025-07-03",
+        "softcore": false,
+        "name": "設計新態度",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/67v2ctakTkMRo1FNVhXuSSXsQRQ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-03",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/attitude-of-design",
+    "id": 322933,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-10",
+    "last_episode_to_air": {
+      "id": 7808100,
+      "name": "中華花藝 (II)",
+      "overview": "中華花藝風格獨特，不同場所又能如何應用？今集繼續訪問花藝師與其合作夥伴，了解他們的合作故事。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-10",
+      "episode_number": 63,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 322933,
+      "still_path": "/wFxY5uhAdVYpEQQnVkPFaRdKn19.jpg"
+    },
+    "name": "設計新態度",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 63,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "設計新態度",
+    "overview": "說起設計，大眾的印象不外乎都是那幾樣：女生們的童年夢想——時裝設計師？抑或是男生們的「另一半」——汽車設計師。然而更多的，可能是來自父母的反對：不穩定？不實際？在我們創作力最旺盛的時候，這團烈火往往輕易就被澆熄。事實上，我們生活的每一處都充斥著設計的身影。你每天早上苦惱的髮型，你途中走過的建築，甚至是路過的一草一木，背後都是設計師精心設計過後呈現的藝術品。設計，絕非遙不可及。本節目將搜尋並拜訪香港本土各行設計師，了解這個行業的日常工作，發掘這方面的就業前景，讓對設計有興趣的年輕人知道更多這個行業的事，了解設計到底是怎麼一回事，在欣賞各種設計的同時，也希望呈現和宣揚本地設計師的創意，堅定每一位有設計夢的觀眾，讓創作的心燃燒下去。",
+    "popularity": 0.5612,
+    "poster_path": "/9jycG6BBsUQ59BKBrOpvuoHT7rv.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-07-03",
+        "episode_count": 63,
+        "id": 517183,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/9jycG6BBsUQ59BKBrOpvuoHT7rv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

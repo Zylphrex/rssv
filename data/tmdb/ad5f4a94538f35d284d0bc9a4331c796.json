@@ -1,0 +1,317 @@
+{
+  "canonical_series_id": 419,
+  "title": "黯夜守護者",
+  "english_title": "Against Darkness",
+  "normalized_key": "黯夜守護者",
+  "md5": "ad5f4a94538f35d284d0bc9a4331c796",
+  "matched": true,
+  "query": "黯夜守護者",
+  "query_source": "title",
+  "tmdb_id": 209487,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zQRpVp2UbPrC7FeuJgkw2Rypj89.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 209487,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "黯夜守護者",
+        "overview": "沙展高輝完成卧底任務多年，一直走不出陰霾。高輝被調往重案組警署警長方梓翹所屬警區，二人於查案期間逐漸磨合，建立默契。梓翹工作拼搏，難以兼顧家庭，兒子更與小混混結交而陷入危機。火鍋店老闆娘盧倩雯當年少不更事，為社團頭目羅威誕下女兒盧小寶，兩母女幸得高輝關顧。成為 KOL 的小寶為博出位不惜犯險，揭露毒品交易情況，漸漸步入無底深淵……為了保護摯親，高輝、梓翹當上黯夜的守護者，誓要將黑勢力聯根拔起！",
+        "popularity": 5.4678,
+        "poster_path": "/kO94pBS5VRZ4KEQYR9vL0tjUCF.jpg",
+        "first_air_date": "2022-09-05",
+        "softcore": false,
+        "name": "黯夜守護者",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zQRpVp2UbPrC7FeuJgkw2Rypj89.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-09-05",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/againstdarkness_134911/Against-Darkness/",
+    "id": 209487,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-09-30",
+    "last_episode_to_air": {
+      "id": 3933481,
+      "name": "高輝未能走出陰霾",
+      "overview": "(大結局) 重案組取得報案中心的對話錄音，高輝驚悉「挪亞方舟」是昔日社團頭目大輝的兒子。梓翹指小寶提供的記憶卡資料不足，小寶憶起另一裝置也儲存了偷拍樂基的片段。高輝向梓翹訴説當卧底的往事，道出當年開槍擊斃大輝，多年來始終未能釋懷……子俊用小寶的手機開直播，歸還時卻忘記關掉直播。高輝、梓翹於偷拍樂基的片段有新發現，二人擔心小寶遇險，透過直播找到她的位置。高輝、梓翹分頭行動，「挪亞方舟」向梓翹施襲……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-09-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 209487,
+      "still_path": "/rwOevEiZNCVZAFDYX5vSNHrdir4.jpg"
+    },
+    "name": "黯夜守護者",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "黯夜守護者",
+    "overview": "沙展高輝完成卧底任務多年，一直走不出陰霾。高輝被調往重案組警署警長方梓翹所屬警區，二人於查案期間逐漸磨合，建立默契。梓翹工作拼搏，難以兼顧家庭，兒子更與小混混結交而陷入危機。火鍋店老闆娘盧倩雯當年少不更事，為社團頭目羅威誕下女兒盧小寶，兩母女幸得高輝關顧。成為 KOL 的小寶為博出位不惜犯險，揭露毒品交易情況，漸漸步入無底深淵……為了保護摯親，高輝、梓翹當上黯夜的守護者，誓要將黑勢力聯根拔起！",
+    "popularity": 5.4678,
+    "poster_path": "/kO94pBS5VRZ4KEQYR9vL0tjUCF.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-09-05",
+        "episode_count": 20,
+        "id": 307227,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/kO94pBS5VRZ4KEQYR9vL0tjUCF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Ko Fai",
+          "credit_id": "6314e7f6326c19007f2cc0aa",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Fong Chi-kiu",
+          "credit_id": "6314e806f1b571007dba3ed0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "Lo Sin-man",
+          "credit_id": "6314e8170d294400795aa18c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "Law Wai",
+          "credit_id": "6314e8477fcab3007a217baf",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Lo Siu-po",
+          "credit_id": "6314e8650cb335007a929c80",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "",
+          "credit_id": "642d266d0d2f530113611a22",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "642d267a0d2f5300778d2b38",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "642d26826476540093209a33",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "642d268a2dc44e00789b9f23",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847710,
+          "known_for_department": "Acting",
+          "name": "陳國峰",
+          "original_name": "Chan Kwok-Fung",
+          "popularity": 0.2995,
+          "profile_path": "/4nRfkNc6IUnjQPjURU1T9GZDJ6I.jpg",
+          "character": "",
+          "credit_id": "642d26932dc44e00e1ea70a6",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2214352,
+          "known_for_department": "Directing",
+          "name": "Cheng-kang Tse",
+          "original_name": "Cheng-kang Tse",
+          "popularity": 0.0455,
+          "profile_path": null,
+          "credit_id": "631789758ddc34007fa15e9a",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 424289,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "黯夜守護者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Against Darkness",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

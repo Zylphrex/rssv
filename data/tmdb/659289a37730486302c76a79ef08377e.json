@@ -1,0 +1,577 @@
+{
+  "canonical_series_id": 92,
+  "title": "心理心裏有個謎",
+  "english_title": "Placebo Cure",
+  "normalized_key": "心理心裏有個謎",
+  "md5": "659289a37730486302c76a79ef08377e",
+  "matched": true,
+  "query": "心理心裏有個謎",
+  "query_source": "title",
+  "tmdb_id": 43423,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eRzfrwvlsAu88DiCbPTvEZmbw8w.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 43423,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "心理心裏有個謎",
+        "overview": "萬家和（陳錦鴻 飾）是一名心理醫生，他十分熱愛自己的職業，也因為能夠幫助他人走出心理疾病的困擾而充滿了喜悦與自豪。可是，萬家和能夠醫治別人，卻醫治不了自己，曾經的一場意外讓他對男女之事充滿了恐懼，也正因為此，從小到大，他從來就沒有享受過一段長久而又穩定的戀情。\n\n一位名叫應靈山（滕麗名 飾）的女孩出現在了萬家和的生命之中，令萬家和十分心動，然而，就在萬家和以為自己終於找到真愛之時，他的好友張祖堯（鄭嘉穎 飾）卻半路殺出橫刀奪愛。與此同時，應靈山被查出患上了精神分裂症，在各方壓力之中，萬家和能否化險為夷呢？",
+        "popularity": 6.6523,
+        "poster_path": "/6u1TJuISPmiDhTehHEoKE078nzE.jpg",
+        "first_air_date": "2005-05-30",
+        "softcore": false,
+        "name": "心理心裏有個謎",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/eRzfrwvlsAu88DiCbPTvEZmbw8w.jpg",
+    "created_by": [
+      {
+        "id": 2265790,
+        "credit_id": "65949c799661fc191e7962ea",
+        "name": "關永忠",
+        "original_name": "關永忠",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-05-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/placebocure0001_119348/PLACEBO-CURE/",
+    "id": 43423,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-06-24",
+    "last_episode_to_air": {
+      "id": 3640751,
+      "name": "第 20 集",
+      "overview": "家和輕吻靈山後，又因肚子痛而要離開，靈山失望。家和與祖堯到 Joan 家，知道她的丈夫阿健因 Joan 一句話而自殺，Joan 內疚下過度抑壓自己而衍生出 Angel。顧言催眠 Joan，讓 Joan 與 Angel 真情對話及達成協議。\n\n靈山有感家和對她忽冷忽熱，向祖堯打聽，祖堯卻三緘其口。Joan 來電向家和求救，家和即拋下靈山匆匆趕去。靈山跟蹤家和，巧遇家興，二人到 Joan 家，赫見 Joan 衣衫不整與家和糾纏。家興揮拳打向家和，靈山則傷心地離開。家和向靈山解釋，更透露自己的心理陰影，靈山震驚。\n\n家和發現靈山打扮性感，又自稱是 Sexy，更與祖堯打得火熱，妒火中燒。祖堯指靈山也患有多重人格障礙，他要重新追求靈山，並引導她走向 Sexy 的人格發展，家和不知所措。祖堯在 Salsa Club 開派對，更當眾向靈山求婚，家和接到消息慌忙趕去。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-06-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 43423,
+      "still_path": null
+    },
+    "name": "心理心裏有個謎",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "心理心裏有個謎",
+    "overview": "萬家和（陳錦鴻 飾）是一名心理醫生，他十分熱愛自己的職業，也因為能夠幫助他人走出心理疾病的困擾而充滿了喜悦與自豪。可是，萬家和能夠醫治別人，卻醫治不了自己，曾經的一場意外讓他對男女之事充滿了恐懼，也正因為此，從小到大，他從來就沒有享受過一段長久而又穩定的戀情。\n\n一位名叫應靈山（滕麗名 飾）的女孩出現在了萬家和的生命之中，令萬家和十分心動，然而，就在萬家和以為自己終於找到真愛之時，他的好友張祖堯（鄭嘉穎 飾）卻半路殺出橫刀奪愛。與此同時，應靈山被查出患上了精神分裂症，在各方壓力之中，萬家和能否化險為夷呢？",
+    "popularity": 6.6523,
+    "poster_path": "/6u1TJuISPmiDhTehHEoKE078nzE.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-05-30",
+        "episode_count": 20,
+        "id": 52837,
+        "name": "第 1 季",
+        "overview": "萬家和（陳錦鴻 飾）是一名心理醫生，他十分熱愛自己的職業，也因為能夠幫助他人走出心理疾病的困擾而充滿了喜悦與自豪。可是，萬家和能夠醫治別人，卻醫治不了自己，曾經的一場意外讓他對男女之事充滿了恐懼，也正因為此，從小到大，他從來就沒有享受過一段長久而又穩定的戀情。\n\n一位名叫應靈山（滕麗名 飾）的女孩出現在了萬家和的生命之中，令萬家和十分心動，然而，就在萬家和以為自己終於找到真愛之時，他的好友張祖堯（鄭嘉穎 飾）卻半路殺出橫刀奪愛。與此同時，應靈山被查出患上了精神分裂症，在各方壓力之中，萬家和能否化險為夷呢？",
+        "poster_path": "/RMPf49NaV4pkJUhQQivmNN2DH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "Ying Ling San",
+          "credit_id": "525964fa760ee346619a4680",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "Man Ka Wo (Wallace)",
+          "credit_id": "525964fa760ee346619a4690",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Cheng Cho Yiu (Joe)",
+          "credit_id": "5fe54e7672d855003dc43003",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588965,
+          "known_for_department": "Acting",
+          "name": "江芷妮",
+          "original_name": "江芷妮",
+          "popularity": 0.5806,
+          "profile_path": "/hxwRbAeTge5mlbbJfBFzGCltwhD.jpg",
+          "character": "Fong Nga Yin (Carmen)",
+          "credit_id": "61d598cc497560001c11dcb7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "Lung Kam Wai",
+          "credit_id": "61d598d7e10f460042dabeb4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1639008,
+          "known_for_department": "Acting",
+          "name": "黃婉婷",
+          "original_name": "Fiona Wong",
+          "popularity": 0.1963,
+          "profile_path": null,
+          "character": "Yu Siu Mei (May)",
+          "credit_id": "61d598ef77c01f0067c05957",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541260,
+          "known_for_department": "Acting",
+          "name": "袁彩雲",
+          "original_name": "袁彩雲",
+          "popularity": 0.6898,
+          "profile_path": "/pOqKEcuFeXVxHWiUDI2KovBVqnC.jpg",
+          "character": "",
+          "credit_id": "64456f92c8f3c4032044771a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "",
+          "credit_id": "64456fe92811a104d342eb10",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "64456feffba625034170553d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "64456ff5d35dea0481fc635c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "64456ffb058224498d327fc3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "644570007648410840bdeee6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "64457006ad87f704a272b0c5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "6445700cb3f6f504f49f16a6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "64457011b3f6f5049c9f11b1",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2370814,
+          "known_for_department": "Acting",
+          "name": "方伊琪",
+          "original_name": "方伊琪",
+          "popularity": 0.5347,
+          "profile_path": "/ehPTvJeREnr2rEkddVZ9wHp70Wl.jpg",
+          "character": "",
+          "credit_id": "64457017b3f6f5055a9f4207",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "6445701d7648410840bdef11",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240169,
+          "known_for_department": "Acting",
+          "name": "李麗麗",
+          "original_name": "李麗麗",
+          "popularity": 1.9013,
+          "profile_path": "/85kJkwgqnzsY9n5bpBAKp3C3MRf.jpg",
+          "character": "",
+          "credit_id": "64457024651fcf06179c3750",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "6445702b2811a1047f42ec67",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "644570317648410840bdef2c",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "644570377648410840bdef35",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "6445703cd35dea0481fc636f",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "644570427648410840bdef3e",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "",
+          "credit_id": "6445704aa06efe0578a5a681",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619791,
+          "known_for_department": "Acting",
+          "name": "李日昇",
+          "original_name": "李日昇",
+          "popularity": 0.7742,
+          "profile_path": "/bvbqOY1VfnaADVcswcEvNqp0e0T.jpg",
+          "character": "",
+          "credit_id": "644570500582240495336c72",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "644570557648410840bdef63",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3842976,
+          "known_for_department": "Acting",
+          "name": "楊瑞麟",
+          "original_name": "楊瑞麟",
+          "popularity": 0.7786,
+          "profile_path": "/5wPNL0IzgB7UROWEp76tYMbsn8E.jpg",
+          "character": "",
+          "credit_id": "6445705bd35dea0505fc32dc",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1814609,
+          "known_for_department": "Acting",
+          "name": "歐倩怡",
+          "original_name": "歐倩怡",
+          "popularity": 0.8274,
+          "profile_path": "/p4U4kN3U42LsB2p5eRSkm2Dtx8V.jpg",
+          "character": "",
+          "credit_id": "64457062a06efe0578a5a694",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "64457069fba625035a7055b4",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "",
+          "credit_id": "6445706ed35dea7570fc2aeb",
+          "order": 29
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0hzm7t3",
+      "freebase_id": null,
+      "tvdb_id": 258279,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Placebo Cure",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "心灵鸡汤",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Placebo Cure",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "canonical_series_id": 234,
+  "title": "存酒人",
+  "english_title": "Before The End",
+  "normalized_key": "存酒人",
+  "md5": "4f62a68e24522ea892b3d54e467c8592",
+  "matched": true,
+  "query": "存酒人",
+  "query_source": "title",
+  "tmdb_id": 286438,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oKw56QGp9fpIwiPpLXBM0MH2sgO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 286438,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "存酒人",
+        "overview": "經營廿多年的「市井酒吧」快將結業，剩下十數支無人領取的存酒。老闆雄哥主動把存酒歸還給客人，還拉上年輕員工燁仔東奔西走，到處還酒。燁仔最初感到相當煩厭，過程中重遇不同存酒人，聽他們的故事，得知每支酒對客人都有特別意義，燁仔因此明白雄哥為何執著於歸還存酒，也更了解他經營酒吧的理念。坐落於隱蔽巷子的酒吧，還有看透世事的老酒保標叔和熱衷鑽研調酒的年輕酒保鬼妹，與燁仔份屬好友，玩世不恭的阿當亦會在此駐唱。酒吧進入最後倒數，五人卻為這裡帶來令人難以忘懷的燦爛時光。人來人往的酒吧，每個人只是過客，某晚喝不完的酒，存下的不只是酒，還有不同酒精濃度的故事。改編自海笑同名小說的《存酒人》，將會帶大家進入三分醉意，卻溫暖人心的酒吧世界。",
+        "popularity": 3.1364,
+        "poster_path": "/dz06yunAZds9AEjFYZz7Iy1RjAF.jpg",
+        "first_air_date": "2025-12-22",
+        "softcore": false,
+        "name": "存酒人",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oKw56QGp9fpIwiPpLXBM0MH2sgO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-22",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/before-the-end",
+    "id": 286438,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-01-09",
+    "last_episode_to_air": {
+      "id": 6759383,
+      "name": "過客",
+      "overview": "距離酒吧結業只剩數天，酒吧還有兩支存酒未還，存酒牌寫著「戒」字的酒，燁仔得知存酒人故事後，不禁想起「他」。而最後一支存酒，其主人也是酒吧最後一位客人，這是阿當送給雄哥最後的禮物，她徐徐走進酒吧……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-01-09",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 286438,
+      "still_path": "/jeN9b7LpSlhZjLpyqWuShcqwAzT.jpg"
+    },
+    "name": "存酒人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "存酒人",
+    "overview": "經營廿多年的「市井酒吧」快將結業，剩下十數支無人領取的存酒。老闆雄哥主動把存酒歸還給客人，還拉上年輕員工燁仔東奔西走，到處還酒。燁仔最初感到相當煩厭，過程中重遇不同存酒人，聽他們的故事，得知每支酒對客人都有特別意義，燁仔因此明白雄哥為何執著於歸還存酒，也更了解他經營酒吧的理念。坐落於隱蔽巷子的酒吧，還有看透世事的老酒保標叔和熱衷鑽研調酒的年輕酒保鬼妹，與燁仔份屬好友，玩世不恭的阿當亦會在此駐唱。酒吧進入最後倒數，五人卻為這裡帶來令人難以忘懷的燦爛時光。人來人往的酒吧，每個人只是過客，某晚喝不完的酒，存下的不只是酒，還有不同酒精濃度的故事。改編自海笑同名小說的《存酒人》，將會帶大家進入三分醉意，卻溫暖人心的酒吧世界。",
+    "popularity": 3.1364,
+    "poster_path": "/dz06yunAZds9AEjFYZz7Iy1RjAF.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-12-22",
+        "episode_count": 15,
+        "id": 446381,
+        "name": "第 1 季",
+        "overview": "經營廿多年的「市井酒吧」快將結業，剩下十數支無人領取的存酒。老闆雄哥主動把存酒歸還給客人，還拉上年輕員工燁仔東奔西走，到處還酒。燁仔最初感到相當煩厭，過程中重遇不同存酒人，聽他們的故事，得知每支酒對客人都有特別意義，燁仔因此明白雄哥為何執著於歸還存酒，也更了解他經營酒吧的理念。坐落於隱蔽巷子的酒吧，還有看透世事的老酒保標叔和熱衷鑽研調酒的年輕酒保鬼妹，與燁仔份屬好友，玩世不恭的阿當亦會在此駐唱。酒吧進入最後倒數，五人卻為這裡帶來令人難以忘懷的燦爛時光。人來人往的酒吧，每個人只是過客，某晚喝不完的酒，存下的不只是酒，還有不同酒精濃度的故事。改編自海笑同名小說的《存酒人》，將會帶大家進入三分醉意，卻溫暖人心的酒吧世界。",
+        "poster_path": "/dz06yunAZds9AEjFYZz7Iy1RjAF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "67d506b39165f371180112de",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "",
+          "credit_id": "67d506b813d0e96b427b9b8a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4717197,
+          "known_for_department": "Acting",
+          "name": "安柔潔",
+          "original_name": "安柔潔",
+          "popularity": 0.409,
+          "profile_path": "/rqcaGpz0ONP3SoXD3aqDFG4fGhB.jpg",
+          "character": "",
+          "credit_id": "67d506c00525f3d74f0119cb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1063337,
+          "known_for_department": "Acting",
+          "name": "夏韶聲",
+          "original_name": "夏韶聲",
+          "popularity": 1.0995,
+          "profile_path": "/25mCV4wYdvtH97qGqK1WtZKsTGR.jpg",
+          "character": "",
+          "credit_id": "67d506c6411f90fecdf15539",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3454929,
+          "known_for_department": "Acting",
+          "name": "朱柏謙",
+          "original_name": "朱柏謙",
+          "popularity": 0.933,
+          "profile_path": "/vxBKBIa3hZDXxT3PGzUbj666dGe.jpg",
+          "character": "",
+          "credit_id": "67d506f7191868c54ff14817",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3140196,
+          "known_for_department": "Acting",
+          "name": "徐㴓喬",
+          "original_name": "Asha Cuthbert",
+          "popularity": 0.1215,
+          "profile_path": "/5Adb177ibX6SEAH1xywkbux30SQ.jpg",
+          "character": "",
+          "credit_id": "67d507240525f3d74f011a2e",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1278466,
+          "known_for_department": "Directing",
+          "name": "簡君晉",
+          "original_name": "Lawrence Kan",
+          "popularity": 0.1954,
+          "profile_path": "/oB6KYD9LiHNPW82sAWtsSeTAFX4.jpg",
+          "credit_id": "67d5063c5963ebffde7b9c80",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3596550,
+          "known_for_department": "Writing",
+          "name": "譚善揚",
+          "original_name": "Antonio Tam Sin-yeung",
+          "popularity": 0.2998,
+          "profile_path": null,
+          "credit_id": "67d50678191868c54ff147f2",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3197927,
+          "known_for_department": "Acting",
+          "name": "陳俊峰",
+          "original_name": "陳俊峰",
+          "popularity": 0.3872,
+          "profile_path": "/cZJmxPEN2xFoTgjHq848S16LRBU.jpg",
+          "credit_id": "695f63343d23714d22383d90",
+          "department": "Crew",
+          "job": "Stunt Coordinator"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3878716,
+          "known_for_department": "Editing",
+          "name": "盧煒麟",
+          "original_name": "Alan Lo Wai-Lun",
+          "popularity": 0.3881,
+          "profile_path": null,
+          "credit_id": "696da9496e9bb185a936b324",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2765661,
+          "known_for_department": "Camera",
+          "name": "蕭慶華",
+          "original_name": "蕭慶華",
+          "popularity": 0.3369,
+          "profile_path": null,
+          "credit_id": "697140e16cc8bcf3fe77449c",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5821287,
+          "known_for_department": "Art",
+          "name": "駱曉華",
+          "original_name": "Sellwa Lok Hiu Wa",
+          "popularity": 0.0518,
+          "profile_path": null,
+          "credit_id": "697159d5c26d9503e09970d8",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3878716,
+          "known_for_department": "Editing",
+          "name": "盧煒麟",
+          "original_name": "Alan Lo Wai-Lun",
+          "popularity": 0.3881,
+          "profile_path": null,
+          "credit_id": "697159e4febb94fb2194da3b",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5861124,
+          "known_for_department": "Editing",
+          "name": "Queenie Cheung",
+          "original_name": "Queenie Cheung",
+          "popularity": 0.0778,
+          "profile_path": null,
+          "credit_id": "697159fab7138f74038584ee",
+          "department": "Editing",
+          "job": "Assistant Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3836798,
+          "known_for_department": "Directing",
+          "name": "李海華",
+          "original_name": "李海華",
+          "popularity": 0.1871,
+          "profile_path": null,
+          "credit_id": "6979a593e6ff3e4f24cdbaa3",
+          "department": "Directing",
+          "job": "First Assistant Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt35962720",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

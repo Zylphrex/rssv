@@ -1,0 +1,329 @@
+{
+  "canonical_series_id": 433,
+  "title": "雙生陌生人",
+  "english_title": "Stranger Anniversary",
+  "normalized_key": "雙生陌生人",
+  "md5": "6d2124af7852cd7bcfea1c78a14179f9",
+  "matched": true,
+  "query": "雙生陌生人",
+  "query_source": "title",
+  "tmdb_id": 201048,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5P75tKeJ0KJ7npReNjXINcUpBCc.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 201048,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "雙生陌生人",
+        "overview": "一個「人有相似」的網站，讓兩位原本各不相幹，外貌卻極為相像的陌生人聯繫上。律師樓合夥人高收成在網上發現失聯多年的舊戀人俞風，徵聘與自己相似的男人作短期男伴。收成私下接觸長相一模一樣的應徵者巫祺男，二人更秘密協議交換身分兩週，由收成充當俞風「愛的替身」；失敗小人物祺男則冒充收成，周旋於妻子利梓楹與嶽父利冠鏗之間，應付律師樓每個危機。隨著互換身分期限將至，這對雙生人才驚覺彼此的人生軌跡早已不似預期……",
+        "popularity": 4.0446,
+        "poster_path": "/6aUFGbXP73VSSx71jkUWdIg1lWV.jpg",
+        "first_air_date": "2022-05-02",
+        "softcore": false,
+        "name": "雙生陌生人",
+        "vote_average": 2.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5P75tKeJ0KJ7npReNjXINcUpBCc.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-05-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/strangeranniversary_135134/Stranger-Anniversary/",
+    "id": 201048,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-05-31",
+    "last_episode_to_air": {
+      "id": 7524361,
+      "name": "第 22 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-05-31",
+      "episode_number": 22,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 201048,
+      "still_path": null
+    },
+    "name": "雙生陌生人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "雙生陌生人",
+    "overview": "一個「人有相似」的網站，讓兩位原本各不相幹，外貌卻極為相像的陌生人聯繫上。律師樓合夥人高收成在網上發現失聯多年的舊戀人俞風，徵聘與自己相似的男人作短期男伴。收成私下接觸長相一模一樣的應徵者巫祺男，二人更秘密協議交換身分兩週，由收成充當俞風「愛的替身」；失敗小人物祺男則冒充收成，周旋於妻子利梓楹與嶽父利冠鏗之間，應付律師樓每個危機。隨著互換身分期限將至，這對雙生人才驚覺彼此的人生軌跡早已不似預期……",
+    "popularity": 4.0446,
+    "poster_path": "/6aUFGbXP73VSSx71jkUWdIg1lWV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-05-02",
+        "episode_count": 25,
+        "id": 292110,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/97MbALnEFMk9ry0noGbhK1eeSeO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 2.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Ko Sau-shing / Mo Kei-nam",
+          "credit_id": "626f1109fcadb439e5a8e8ae",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "Yu Fung",
+          "credit_id": "626f1151162bc300a827f3c9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Lee Chi-ying",
+          "credit_id": "626f117d7cffda5109c06e53",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Lee Kwun-hang",
+          "credit_id": "626f11fcd55e4d0065debcef",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Pou Yik Chun / Otis",
+          "credit_id": "626f12c9d7107e4aa128c8c4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Gam Ka Ling / Skylar",
+          "credit_id": "626f12e068ff7000524fa423",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "Ha Chim Chim",
+          "credit_id": "626f12f6903c520065f1b2bc",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Koo Lit Chi",
+          "credit_id": "626f131fc56d2d5104fa7066",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "626f2707d13324009e4b6a7f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "",
+          "credit_id": "62fe69f35be00e007af58a37",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a325fa5b16adaa2d6241e81",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "Seung Yi On / Amber",
+          "credit_id": "6ad9a42ed58eb6231d57005b",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 419682,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "雙生陌生人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Stranger Anniversary",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

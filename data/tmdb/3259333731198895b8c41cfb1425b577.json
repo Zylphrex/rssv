@@ -1,0 +1,206 @@
+{
+  "canonical_series_id": 371,
+  "title": "奇幻潮",
+  "english_title": "The Zone",
+  "normalized_key": "奇幻潮",
+  "md5": "3259333731198895b8c41cfb1425b577",
+  "matched": true,
+  "query": "奇幻潮",
+  "query_source": "title",
+  "tmdb_id": 94973,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ytZ3OtEvALhFoeiXm7xIrDt6d9A.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 94973,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "奇幻潮",
+        "overview": "無線電視劇集的演員有 Cookies、楊思琦、曹敏莉、戴夢夢、鄧穎芝、黃馨、吳日言、梁洛施、徐子珊、吳浩康等……節目主題是分成二十二個靈異經歷的故事，以及由觀眾講自己對不思議事件的經驗。一系列神異，詭異故事包括《四人再歸西》，《羨慕死人》，《一日死神》，《地獄的階梯》，《七色天晶》，《我愛你》，《阿媽愛你 4 小時》，《玩新生》，《收買佬》，《奇能異視》，《行運揮春》，《神奇藥水》，《未來聊天室》，《紋身》，《以詐還詐》，《情比金堅》，《星座命盤》，《重生校園》，《踢石》，《兇屋》，《植物人》，《迷路》。",
+        "popularity": 6.2512,
+        "poster_path": "/kFN1xEiDnmyAsphZHuQy5er1dIw.jpg",
+        "first_air_date": "2005-02-05",
+        "softcore": false,
+        "name": "奇幻潮",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765
+        ],
+        "id": 45790,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ジョジョの奇妙な冒険",
+        "overview": "喬斯達家族的好幾代子孫不僅擁有一模一樣的綽號，也都得在各個不同時期，對付超自然的壞蛋。",
+        "popularity": 118.4542,
+        "poster_path": "/v3tg5I7DkyXjSVgV0MINbNaeR12.jpg",
+        "first_air_date": "2012-10-06",
+        "softcore": false,
+        "name": "JoJo 奇妙冒險",
+        "vote_average": 8.5,
+        "vote_count": 1730
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ytZ3OtEvALhFoeiXm7xIrDt6d9A.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-02-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/zonethe0002_129058/THE-ZONE/",
+    "id": 94973,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-08-06",
+    "last_episode_to_air": {
+      "id": 1970043,
+      "name": "迷路",
+      "overview": "一對戀人遇車禍迷路，男的已死去的前女友出來指路，由於猜忌，男的死裏逃生，女的則一命嗚呼",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-08-06",
+      "episode_number": 22,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 94973,
+      "still_path": null
+    },
+    "name": "奇幻潮",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 22,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "奇幻潮",
+    "overview": "無線電視劇集的演員有 Cookies、楊思琦、曹敏莉、戴夢夢、鄧穎芝、黃馨、吳日言、梁洛施、徐子珊、吳浩康等……節目主題是分成二十二個靈異經歷的故事，以及由觀眾講自己對不思議事件的經驗。一系列神異，詭異故事包括《四人再歸西》，《羨慕死人》，《一日死神》，《地獄的階梯》，《七色天晶》，《我愛你》，《阿媽愛你 4 小時》，《玩新生》，《收買佬》，《奇能異視》，《行運揮春》，《神奇藥水》，《未來聊天室》，《紋身》，《以詐還詐》，《情比金堅》，《星座命盤》，《重生校園》，《踢石》，《兇屋》，《植物人》，《迷路》。",
+    "popularity": 6.2512,
+    "poster_path": "/kFN1xEiDnmyAsphZHuQy5er1dIw.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-02-05",
+        "episode_count": 22,
+        "id": 134900,
+        "name": "第 1 季",
+        "overview": "《奇幻潮》也叫“奇幻湖”，是由香港電視廣播有限公司出品發行的關於懸疑恐怖的單元劇，該節目主題分成二十二個詭異的故事，以及由觀眾講自己對不思議事件的經驗。",
+        "poster_path": "/4pxNwzxhkq7BupP4mW2lohvGYi1.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21909,
+          "known_for_department": "Acting",
+          "name": "鄭伊健",
+          "original_name": "鄭伊健",
+          "popularity": 2.4236,
+          "profile_path": "/dS42D99itm6n5ROUoGxJFRH802j.jpg",
+          "character": "主持人",
+          "credit_id": "62779b97d7a70a17a7ef09f4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233365,
+          "known_for_department": "Acting",
+          "name": "羅敏莊",
+          "original_name": "羅敏莊",
+          "popularity": 0.7986,
+          "profile_path": "/7adlBu98duQrsYe7MfJ8AAt9WMf.jpg",
+          "character": "主持人",
+          "credit_id": "62779ba89979d234fdf32029",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 381632,
+      "tvrage_id": null,
+      "wikidata_id": "Q10942154",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

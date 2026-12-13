@@ -1,0 +1,340 @@
+{
+  "canonical_series_id": 996,
+  "title": "十萬噸情緣",
+  "english_title": "Ups and Downs in the Sea of Love",
+  "normalized_key": "十萬噸情緣",
+  "md5": "94b421869aac91607f77c559fa87cff8",
+  "matched": true,
+  "query": "十萬噸情緣",
+  "query_source": "title",
+  "tmdb_id": 93328,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tsPuWlIPp8GMy5XVELun5jK2QsB.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 93328,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十萬噸情緣",
+        "overview": "該劇講述一個發生於一艘郵輪上的愛情故事，田偉晨乃家中獨子，天生愛自由，雖然出身富裕，有大盤家簇生意卻不接管，與嚴父田立光因此關係疎離。晨父光生意失敗破產，晨便頓失所有! 邂逅了另一個失意人─方雅文。在一夕深談後，晨完全被文的氣質所深深吸引! 文不介意晨破產後不名一文，二人迅即墮入愛河. 即興於船上結婚，晨無意中得悉新郎其實另有其人，晨本是個自尊心重的人，覺感情受騙，一怒之下，才做場捉姦戲令文與己離婚，後實行“紅娘先生”計劃! 文本或有機會重新接受晨，但彼此仍未忘記過往對對方的傷害，前嫌始終未能冰釋",
+        "popularity": 4.9647,
+        "poster_path": "/hntdclnkGjnGGgFcAtOsu1qsf9B.jpg",
+        "first_air_date": "2003-05-05",
+        "softcore": false,
+        "name": "十萬噸情緣",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tsPuWlIPp8GMy5XVELun5jK2QsB.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2003-05-05",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/upsanddownsintheseaoflove_103623/Ups-And-Downs-In-The-Sea-of-Love/",
+    "id": 93328,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2003-05-30",
+    "last_episode_to_air": {
+      "id": 1920960,
+      "name": "偉晨與家嘉結婚",
+      "overview": "偉晨等討論劉華的行為，認為他並非愛雅文，但何故要同她結婚不可，偉晨無意中在舊影帶中看到雅文手持彩票的片段，推斷劉華真正的企圖。眾人趕上船，處處針對劉華，企圖令他露出馬腳，但被他避過。偉晨告知雅文已同家嘉開始，並祝福她同劉華，雅文聽後鬱鬱不歡。立光同劉華談婚姻協議，指明若然他日二人離婚，他只可以分雅文一半財產，更謂雅文患哮喘，要他細心照顧她，劉華答應。\n\n雅文和劉華在船上舉行婚禮，但她滿腦都是當日同偉晨結婚的回憶，偉晨擔任司儀，並播出錄影帶，帶中竟有雅文拿起彩票的樣子，偉晨謂彩票中獎，雅文大喜，時志忠表示代雅文把獎金捐出，劉華大驚失色，惱羞成怒，表明為錢才會娶雅文，雅文傷心不已。在混亂中，劉華的債主突然來到，並把他帶走。真相大白，偉晨再向雅文求婚，雅文拒絕，認為不能再相信他，更漏夜下船離開。\n\n偉晨四出找雅文，但她避而不見，偉晨知她曾去占卜，佔出命運之輪，謂她正在轉運中，偉晨唯有到風車山許願。家嘉勸雅文重新考慮偉晨，雅文奇怪她何以完全相信偉晨，自己就不能，家嘉謂這只因雅文太愛偉晨而已。半年之後，偉晨邀請眾人上船參加他和家嘉的婚禮，雅文出席，偉晨致詞時表明心中另有所愛，請雅文回自己的身邊，雅文突然哮喘發作，偉晨竟然……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-05-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 93328,
+      "still_path": "/dE4c6mekGuREUMd8DuiFQcfF2KC.jpg"
+    },
+    "name": "十萬噸情緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十萬噸情緣",
+    "overview": "該劇講述一個發生於一艘郵輪上的愛情故事，田偉晨乃家中獨子，天生愛自由，雖然出身富裕，有大盤家簇生意卻不接管，與嚴父田立光因此關係疎離。晨父光生意失敗破產，晨便頓失所有! 邂逅了另一個失意人─方雅文。在一夕深談後，晨完全被文的氣質所深深吸引! 文不介意晨破產後不名一文，二人迅即墮入愛河. 即興於船上結婚，晨無意中得悉新郎其實另有其人，晨本是個自尊心重的人，覺感情受騙，一怒之下，才做場捉姦戲令文與己離婚，後實行“紅娘先生”計劃! 文本或有機會重新接受晨，但彼此仍未忘記過往對對方的傷害，前嫌始終未能冰釋",
+    "popularity": 4.9647,
+    "poster_path": "/hntdclnkGjnGGgFcAtOsu1qsf9B.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-05-05",
+        "episode_count": 20,
+        "id": 131808,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/icUbV5VA9hilbEaANFLUu8juRVk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "Yama Fong",
+          "credit_id": "5d72c83f3a4a120012d1056d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72731,
+          "known_for_department": "Acting",
+          "name": "張家輝",
+          "original_name": "張家輝",
+          "popularity": 2.5536,
+          "profile_path": "/yjjSMT1bCX7vlJMVt2BiPVwOATo.jpg",
+          "character": "Jason Tin",
+          "credit_id": "5d72c84a12777800152794cf",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "Christine \"Ah Din\" Ting",
+          "credit_id": "5d72c854209f180013fb3656",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "Pauline Chan",
+          "credit_id": "5d72c875a44d090013bca64f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "NG",
+          "credit_id": "5d72c86e209f180012fb390e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "Lau Wah",
+          "credit_id": "5d72c88612777800142793ed",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "Tin Lap-kwong",
+          "credit_id": "5d72c89ba44d090013bca688",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2108324,
+          "known_for_department": "Acting",
+          "name": "楊英偉",
+          "original_name": "楊英偉",
+          "popularity": 1.0777,
+          "profile_path": "/22gUMyvs4BzOfs513pEUZuTHzNm.jpg",
+          "character": "Ng Tsung Keng / \"King Sir\"",
+          "credit_id": "66732ccefd8594e85c722375",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "Cindy Ma",
+          "credit_id": "61ca1fa56f53e10042edd6c0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "Grandmother Wah",
+          "credit_id": "5d72c8a7a44d090012bca65a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238101,
+          "known_for_department": "Acting",
+          "name": "羅利期",
+          "original_name": "Joe Junior",
+          "popularity": 0.779,
+          "profile_path": "/cSCFbdJwRK7mTqA1nNxfn7YEIXg.jpg",
+          "character": "Yeung Kin",
+          "credit_id": "5d72c8dca44d090010bca658",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2338482,
+          "known_for_department": "Acting",
+          "name": "楊婉儀",
+          "original_name": "楊婉儀",
+          "popularity": 0.8383,
+          "profile_path": "/oyixHxQcDS8o8gTu7eNSu32iNI3.jpg",
+          "character": "Lam Yi Man (Zoe)",
+          "credit_id": "5d75e9c112970c00129b4ddf",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2282578,
+          "known_for_department": "Directing",
+          "name": "蘇萬聰",
+          "original_name": "蘇萬聰",
+          "popularity": 0.2615,
+          "profile_path": "/tliDAIAStnyJdvsPfzA93uF3grT.jpg",
+          "credit_id": "5d72d1a8209f180013fb3dd5",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64907,
+          "known_for_department": "Camera",
+          "name": "陳廣鴻",
+          "original_name": "陳廣鴻",
+          "popularity": 0.5641,
+          "profile_path": "/eFAjElJ7EkBi7EQb8ZVsWo1ri9m.jpg",
+          "credit_id": "5d72d1caa44d090014bcae33",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 240081,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

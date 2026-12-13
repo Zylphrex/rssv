@@ -1,0 +1,403 @@
+{
+  "canonical_series_id": 399,
+  "title": "大誠實家",
+  "english_title": "No One Lies",
+  "normalized_key": "大誠實家",
+  "md5": "5de136b6631c5431f09dbbd737dcf662",
+  "matched": true,
+  "query": "大誠實家",
+  "query_source": "title",
+  "tmdb_id": 219043,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/45MEW0WjS22MLGW1RSE9zFy4gll.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 219043,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大誠實家",
+        "overview": "當謊言為你帶來利益和便利時，一覺醒來，發現自己失去了説謊的能力，成為一個只能講真説話的人，誠實的美德將為你的人生帶來核彈級的巨變！準備好經歷人生的轉捩點了沒有？",
+        "popularity": 2.7368,
+        "poster_path": "/sw2CTxIQTIGtg9juAoWpw2EZwWg.jpg",
+        "first_air_date": "2023-01-23",
+        "softcore": false,
+        "name": "大誠實家",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/45MEW0WjS22MLGW1RSE9zFy4gll.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2023-01-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/no-one-lies",
+    "id": 219043,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-02-03",
+    "last_episode_to_air": {
+      "id": 4189984,
+      "name": "乜嘢係烏托邦",
+      "overview": "幾間大型商業機構相繼出現大規模職級調動，這些公司本來的主席、經理、管理層紛紛被替換，箇中原因是－他們突然不能説謊，變成會洩露公司機密的計時炸彈。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-02-03",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 219043,
+      "still_path": null
+    },
+    "name": "大誠實家",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大誠實家",
+    "overview": "當謊言為你帶來利益和便利時，一覺醒來，發現自己失去了説謊的能力，成為一個只能講真説話的人，誠實的美德將為你的人生帶來核彈級的巨變！準備好經歷人生的轉捩點了沒有？",
+    "popularity": 2.7368,
+    "poster_path": "/sw2CTxIQTIGtg9juAoWpw2EZwWg.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-01-23",
+        "episode_count": 10,
+        "id": 326031,
+        "name": "第 1 季",
+        "overview": "當謊言為你帶來利益和便利時，一覺醒來，發現自己失去了説謊的能力，成為一個只能講真説話的人，誠實的美德將為你的人生帶來核彈級的巨變！準備好經歷人生的轉捩點了沒有？",
+        "poster_path": "/wueYbNbgt6tjBIIjdaTOr2st6YZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1317523,
+          "known_for_department": "Acting",
+          "name": "蔡瀚億",
+          "original_name": "蔡瀚億",
+          "popularity": 1.1096,
+          "profile_path": "/1C1FTuxqe4qrlfLQJ8SVOvBDkpX.jpg",
+          "character": "",
+          "credit_id": "63d25dd7a410c81215b68ca7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421219,
+          "known_for_department": "Acting",
+          "name": "何啟華",
+          "original_name": "何啟華",
+          "popularity": 0.713,
+          "profile_path": "/pkXoMwUfLF8f8dmbLjigWNHjo9G.jpg",
+          "character": "",
+          "credit_id": "64f7e62aa8b2ca00fedd3b15",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4211938,
+          "known_for_department": "Acting",
+          "name": "王智德",
+          "original_name": "王智德",
+          "popularity": 0.5736,
+          "profile_path": "/smon73YFMUjUGxzQuzRnLd2kQXw.jpg",
+          "character": "",
+          "credit_id": "64f7e66de0ca7f014f6d1d2f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3140196,
+          "known_for_department": "Acting",
+          "name": "徐㴓喬",
+          "original_name": "Asha Cuthbert",
+          "popularity": 0.1215,
+          "profile_path": "/5Adb177ibX6SEAH1xywkbux30SQ.jpg",
+          "character": "",
+          "credit_id": "68e51c74c13bb5ad7f36f152",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1195006,
+          "known_for_department": "Acting",
+          "name": "李敏",
+          "original_name": "李敏",
+          "popularity": 1.012,
+          "profile_path": "/w4ylcwDofcpMTaXnoU0BuJfGjHx.jpg",
+          "character": "",
+          "credit_id": "64f7e752a8b2ca00ac89cae3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "",
+          "credit_id": "64f7e7694ccc5000fe7dda58",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3454929,
+          "known_for_department": "Acting",
+          "name": "朱柏謙",
+          "original_name": "朱柏謙",
+          "popularity": 0.933,
+          "profile_path": "/vxBKBIa3hZDXxT3PGzUbj666dGe.jpg",
+          "character": "",
+          "credit_id": "64f7e778f29d66356659161b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3220307,
+          "known_for_department": "Acting",
+          "name": "黃正宜",
+          "original_name": "黃正宜",
+          "popularity": 0.2886,
+          "profile_path": "/1gxerd8xjFs6tpDXtaQzigmcgIL.jpg",
+          "character": "",
+          "credit_id": "64f7e7878e20c50cd3ed8774",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3525318,
+          "known_for_department": "Acting",
+          "name": "和泉素行",
+          "original_name": "和泉素行",
+          "popularity": 0.5983,
+          "profile_path": "/oQnoOZnz7y1VSVzK7uoUo0b1ptk.jpg",
+          "character": "",
+          "credit_id": "64f7e79a4ccc5000c4e58b96",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3631444,
+          "known_for_department": "Acting",
+          "name": "鄧麗英",
+          "original_name": "鄧麗英",
+          "popularity": 0.6821,
+          "profile_path": "/nHdyMATxzRLeRqbZsrRss0CSmxf.jpg",
+          "character": "",
+          "credit_id": "64f7e7a3f29d663563ea2019",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2165682,
+          "known_for_department": "Acting",
+          "name": "徐浩昌",
+          "original_name": "徐浩昌",
+          "popularity": 1.1434,
+          "profile_path": "/jtVTaw3HaLQx9H0pobtiAa4fRxZ.jpg",
+          "character": "",
+          "credit_id": "64f7e7b2f29d663561c27c62",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "64f7e7bc8e20c50cd8439f2d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3249990,
+          "known_for_department": "Acting",
+          "name": "陶禧玲",
+          "original_name": "Carol To",
+          "popularity": 0.1566,
+          "profile_path": null,
+          "character": "Amanda",
+          "credit_id": "69c2a67c2076c70804735f20",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6628416,
+          "known_for_department": "Acting",
+          "name": "Summer Wong Sum-Man",
+          "original_name": "Summer Wong Sum-Man",
+          "popularity": 0.1577,
+          "profile_path": null,
+          "character": "Chloe",
+          "credit_id": "6af2b64d5218177d6d3071cb",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3702661,
+          "known_for_department": "Writing",
+          "name": "黃智揚",
+          "original_name": "Wong Chi-Yeung",
+          "popularity": 0.1482,
+          "profile_path": null,
+          "credit_id": "64f7e5f1ffc9de00c4a18c0b",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3640203,
+          "known_for_department": "Directing",
+          "name": "應智贇",
+          "original_name": "應智贇",
+          "popularity": 0.4702,
+          "profile_path": null,
+          "credit_id": "64f7e608f29d6635621e8649",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5934206,
+          "known_for_department": "Production",
+          "name": "譚奕謙",
+          "original_name": "譚奕謙",
+          "popularity": 0.2865,
+          "profile_path": null,
+          "credit_id": "6964e17703f9a4b3f8284713",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6050591,
+          "known_for_department": "Writing",
+          "name": "蘇莎朗",
+          "original_name": "So Sha-long",
+          "popularity": 0.1563,
+          "profile_path": null,
+          "credit_id": "69a8fa3dc8df14a091f387a1",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 429641,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "No One Lies",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "canonical_series_id": 999,
+  "title": "美味情緣",
+  "english_title": "A Taste of Love",
+  "normalized_key": "美味情緣",
+  "md5": "4e9f52fadd28d6c7b9b9bf66eb1ccd69",
+  "matched": true,
+  "query": "美味情緣",
+  "query_source": "title",
+  "tmdb_id": 104489,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mFJ8SxagRIQnTAESOVfxPqyTure.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 104489,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "美味情緣",
+        "overview": "幼稚園老師喬花枝（陳慧珊 飾）與母親、繼父過著安穩的生活。一天她收到一封有關繼承生父江耀柱的「百里鮮」餐廳的律師信，但餐廳里根本沒有出色的大廚，於是她到處尋找天才廚師馬友（吳啟華 飾）。但性格冷傲的馬友因感情受挫無法再品嘗美食而不再出任大廚。原來馬友本是孤兒，幸好遇到啟蒙老師耀柱。為了報恩，馬友最終報答了花枝擔任餐廳大廚。花枝同父異母的弟弟江上遊（林峯 飾）對這兩名突入其來進入餐廳的人充滿敵意，但同樣為了父親的餐廳，三人開始互相合作，上遊與馬友也開展了一段亦師亦友的關係。花枝與馬友日久生情，但令馬友昔日情人蘇眉（滕麗名 飾）再次出現了。而花枝也認識了當年與馬友共同學藝的賜新（馬德鍾 飾），能力與信心十足的賜新在廚藝的地位斐然。但令賜新耿耿於懷的是天才廚師馬友，兩人至此一直沒有比出高低。賜新重新把馬友看作是事業上與愛情上的對手，於是向馬友下了戰書。「百里鮮」的存亡與愛情的選擇使馬友倍感壓力……",
+        "popularity": 7.5066,
+        "poster_path": "/o2zDzaW0wnnjARFvpHA0ZcoRGT7.jpg",
+        "first_air_date": "2001-06-04",
+        "softcore": false,
+        "name": "美味情緣",
+        "vote_average": 7.6,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mFJ8SxagRIQnTAESOVfxPqyTure.jpg",
+    "created_by": [
+      {
+        "id": 2064059,
+        "credit_id": "6599646abd588b014deac8e7",
+        "name": "林志華",
+        "original_name": "林志華",
+        "gender": 2,
+        "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2001-06-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tasteoflovea0002_125434/TASTE-OF-LOVE,-A/",
+    "id": 104489,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2001-07-06",
+    "last_episode_to_air": {
+      "id": 2299100,
+      "name": "百里鮮重新開業",
+      "overview": "寶甜指花枝將離港，馬友欲去機場時蘇眉突然甦醒。友恭要跟花枝一起去旅行，好沿途照顧她，花枝感動。賜新得知蘇眉甦醒後趕到醫院，蘇眉表示沒想過自殺，被車撞純屬意外，並説已醒覺不會執著不屬於自己的東西，賜新知道自己錯怪馬友。馬友回到南丫島遇菊姐，大家對百里鮮結業感唏噓，菊姐叫馬友追回花枝，馬友卻説一切隨緣，菊姐氣結。兩年轉瞬即逝，馬友再次賣魚肉湯維生，文薏來光顧告之花枝雲遊大江南北仍未有歸意，問馬友何時去找她，馬友不置可否。三刀突然約見馬友和賜新，又説自己患癌，希望吃到二人煮的粥，馬友與賜新合力找山水及柴枝煮粥，三刀大讚粥內有感情。賜新將百里鮮舊鋪賣給馬友，馬友找展翅、祥旺等回來幫忙。蘇眉在一小飯店重遇賜新，原來他辭去翡翠軒工作，再嘗當真正廚師的感覺。百里鮮重新開張，眾人都來賀，還有一署名「滋味」的食家送來花籃，惟獨不見花枝，馬友感失落。食家滋味來試食，點了「覆水難收」、「桃花依舊」及「婆麻豆腐」三道菜，馬友如何應付？花枝會否回來？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2001-07-06",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 104489,
+      "still_path": null
+    },
+    "name": "美味情緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "美味情緣",
+    "overview": "幼稚園老師喬花枝（陳慧珊 飾）與母親、繼父過著安穩的生活。一天她收到一封有關繼承生父江耀柱的「百里鮮」餐廳的律師信，但餐廳里根本沒有出色的大廚，於是她到處尋找天才廚師馬友（吳啟華 飾）。但性格冷傲的馬友因感情受挫無法再品嘗美食而不再出任大廚。原來馬友本是孤兒，幸好遇到啟蒙老師耀柱。為了報恩，馬友最終報答了花枝擔任餐廳大廚。花枝同父異母的弟弟江上遊（林峯 飾）對這兩名突入其來進入餐廳的人充滿敵意，但同樣為了父親的餐廳，三人開始互相合作，上遊與馬友也開展了一段亦師亦友的關係。花枝與馬友日久生情，但令馬友昔日情人蘇眉（滕麗名 飾）再次出現了。而花枝也認識了當年與馬友共同學藝的賜新（馬德鍾 飾），能力與信心十足的賜新在廚藝的地位斐然。但令賜新耿耿於懷的是天才廚師馬友，兩人至此一直沒有比出高低。賜新重新把馬友看作是事業上與愛情上的對手，於是向馬友下了戰書。「百里鮮」的存亡與愛情的選擇使馬友倍感壓力……",
+    "popularity": 7.5066,
+    "poster_path": "/o2zDzaW0wnnjARFvpHA0ZcoRGT7.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2001-06-04",
+        "episode_count": 25,
+        "id": 152908,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/qFU1qzsMojJ7eMLI587U9JRMNfy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "",
+          "credit_id": "60cedda42da84600568d9a3a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223045,
+          "known_for_department": "Acting",
+          "name": "陳慧珊",
+          "original_name": "陳慧珊",
+          "popularity": 1.1935,
+          "profile_path": "/oR3CF5xIbUZgci1BQfeHvAGqaYo.jpg",
+          "character": "",
+          "credit_id": "60cede332da84600404dbb92",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "",
+          "credit_id": "60cede3ce267de005728fdad",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "",
+          "credit_id": "60cede4543d9b100275f1f4f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 89409,
+          "known_for_department": "Acting",
+          "name": "林峯",
+          "original_name": "林峯",
+          "popularity": 3.5035,
+          "profile_path": "/lNISOqYpD3XplofEtrX7Y1E1f46.jpg",
+          "character": "",
+          "credit_id": "60cedf62dfe31d0058ffa6a4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 56863,
+          "known_for_department": "Acting",
+          "name": "楊千嬅",
+          "original_name": "楊千嬅",
+          "popularity": 2.1275,
+          "profile_path": "/3NgovoC2nnHOFq7vr6j7m6URS7V.jpg",
+          "character": "",
+          "credit_id": "60cede4f967cc7002a2c6b1e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 237786,
+          "known_for_department": "Acting",
+          "name": "徐濠縈",
+          "original_name": "徐濠縈",
+          "popularity": 1.0257,
+          "profile_path": "/sebpAa10lVxqXMmNuziZs29ILfU.jpg",
+          "character": "",
+          "credit_id": "60cede57cede690025e2f32e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119447,
+          "known_for_department": "Acting",
+          "name": "成奎安",
+          "original_name": "成奎安",
+          "popularity": 2.8114,
+          "profile_path": "/vuTGSPZWhmUZLDANeswGjZIduA3.jpg",
+          "character": "",
+          "credit_id": "60cede617a3c520040bdaf9f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "",
+          "credit_id": "60cede9a33ad8f00581be9f4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "",
+          "credit_id": "60cedea2a579f9006f27ce24",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92824,
+          "known_for_department": "Acting",
+          "name": "張錦程",
+          "original_name": "張錦程",
+          "popularity": 1.9176,
+          "profile_path": "/mpdggPFe4lDkLpFWiRrOlb0MfgA.jpg",
+          "character": "",
+          "credit_id": "60cededd2da846006da1fe69",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "60cedf0fd399e6002a7be36b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "60cedf2adfe31d002a42e947",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136440,
+          "known_for_department": "Acting",
+          "name": "周驄",
+          "original_name": "周驄",
+          "popularity": 0.985,
+          "profile_path": "/pedXZwYQH9HeZ5AJokavNmmbmrn.jpg",
+          "character": "",
+          "credit_id": "60cedf4551e6ab0058eeb76e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "60cedf76002134006e60ece8",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "60cedf84136545007623cb95",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615894,
+          "known_for_department": "Acting",
+          "name": "邱萬城",
+          "original_name": "邱萬城",
+          "popularity": 0.5578,
+          "profile_path": "/zjglJz9BSYsWAYdMleqsAXYFc0L.jpg",
+          "character": "",
+          "credit_id": "621a17f8cee2f6006b97d526",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1825704,
+          "known_for_department": "Acting",
+          "name": "何偉業",
+          "original_name": "何偉業",
+          "popularity": 0.5952,
+          "profile_path": "/yLunnQ4Cjh4OXILUNfzmg0mvP6B.jpg",
+          "character": "",
+          "credit_id": "621a1955383df2006c1a04eb",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "62fb24b11cac8c007f2ff24d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2338482,
+          "known_for_department": "Acting",
+          "name": "楊婉儀",
+          "original_name": "楊婉儀",
+          "popularity": 0.8383,
+          "profile_path": "/oyixHxQcDS8o8gTu7eNSu32iNI3.jpg",
+          "character": "Esther",
+          "credit_id": "642dae25a6a4c1009770e6de",
+          "order": 19
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064059,
+          "known_for_department": "Creator",
+          "name": "林志華",
+          "original_name": "林志華",
+          "popularity": 0.7167,
+          "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg",
+          "credit_id": "60cedcd9fdc4fa00400c14b2",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705906,
+          "known_for_department": "Writing",
+          "name": "歐冠英",
+          "original_name": "歐冠英",
+          "popularity": 0.248,
+          "profile_path": null,
+          "credit_id": "60cedd2f7a3c520078e7b532",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 366546,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "A Taste Of Love",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "canonical_series_id": 878,
+  "title": "賤民20",
+  "english_title": "3 Haters (Uncut Version)",
+  "normalized_key": "賤民20",
+  "md5": "e439e24cbb4942b9b50962607454b69d",
+  "matched": true,
+  "query": "賤民20",
+  "query_source": "title",
+  "tmdb_id": 81564,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Sr9ZjePwN2G6gOSxUqlvZWoZNd.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 81564,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "賤民20",
+        "overview": "生活卑賤的市井男人X與渴求解脫的賤女人Y，加上無錢無女人的賤男人Z，結為賤民同盟，試圖自殺式恐襲公廁作宣洩，最後恐襲失敗三命嗚呼。",
+        "popularity": 1.0661,
+        "poster_path": "/48Cw68F0nxoLLTGvTnUkIIcvOvB.jpg",
+        "first_air_date": "2017-08-28",
+        "softcore": false,
+        "name": "賤民20",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/Sr9ZjePwN2G6gOSxUqlvZWoZNd.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2017-08-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/3-haters",
+    "id": 81564,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-09-22",
+    "last_episode_to_air": {
+      "id": 2849739,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-09-22",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 81564,
+      "still_path": null
+    },
+    "name": "賤民20",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "賤民20",
+    "overview": "生活卑賤的市井男人X與渴求解脫的賤女人Y，加上無錢無女人的賤男人Z，結為賤民同盟，試圖自殺式恐襲公廁作宣洩，最後恐襲失敗三命嗚呼。",
+    "popularity": 1.0661,
+    "poster_path": "/48Cw68F0nxoLLTGvTnUkIIcvOvB.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-08-28",
+        "episode_count": 20,
+        "id": 107734,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/hVdkBmLcsYmqV2MMgAH6QQ0GEE7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "Y",
+          "credit_id": "6069abe99ca759006e56f8b8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132644,
+          "known_for_department": "Acting",
+          "name": "王宗堯",
+          "original_name": "王宗堯",
+          "popularity": 1.0645,
+          "profile_path": "/n4XDAqFOwdpQcOcIv0ZwkHzQcV8.jpg",
+          "character": "Z",
+          "credit_id": "6069ac02699fb7002a36e7c3",
+          "order": 1
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5878364,
+          "known_for_department": "Lighting",
+          "name": "邵其昌",
+          "original_name": "Siu Ki Cheong",
+          "popularity": 0.1858,
+          "profile_path": null,
+          "credit_id": "693fd8b40a25a85155f78d4b",
+          "department": "Lighting",
+          "job": "Assistant Gaffer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 335110,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "3 Haters",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

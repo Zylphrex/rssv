@@ -1,0 +1,280 @@
+{
+  "canonical_series_id": 884,
+  "title": "掌上明珠",
+  "english_title": "Sisters of Pearl",
+  "normalized_key": "掌上明珠",
+  "md5": "d3af036b04e83ee1a8f18e60c4bfb044",
+  "matched": true,
+  "query": "掌上明珠",
+  "query_source": "title",
+  "tmdb_id": 32463,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dTKNZajsAfPFPefijAY95kMTYKr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 32463,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "掌上明珠",
+        "overview": "六十年代香港，經營皓月珠寶店的富商朱兆昌（劉江飾）膝下只有三個女兒，長女朱碧雲（商天娥飾）、次女朱碧霞（宣萱飾）及三女兒朱碧霖（陳美詩飾）。兆昌一直希望勤奮又聰明的碧霞繼承家業，但碧霞不理父親的期望，反而離家出走。兆昌只好將碧雲嫁給自家夥計何祥興（林保怡飾），讓其協助打理家簇生意。而兆昌的外甥洪耀生（陶大宇飾）一直對兆昌的家業虎視眈眈，更利用職務之便以權謀私。\n\n世事無常，碧霞的丈夫身故，兆昌因肝癌去世。碧雲與碧霞共同管理珠寶店。然而覬覦朱家財產已久的耀生，居然與蘇麗嫦（滕麗名飾）合謀，謊稱麗嫦為兆昌情婦。為奪家業，他更不惜挑撥離間三姐妹的感情，三人視如水火。四分五裂的朱家，頻臨家破人亡的慘狀。此時，朱家三姐妹才恍然覺悟，終於團結起來，聯手作出大反擊。",
+        "popularity": 6.3318,
+        "poster_path": "/mdyMnke4b83ToJ95tmtYGlj8b4q.jpg",
+        "first_air_date": "2010-05-03",
+        "softcore": false,
+        "name": "掌上明珠",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sVics2H2sDzsLGv3R9QFObe8JIP.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 311767,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "重回87之掌上明珠",
+        "overview": "",
+        "popularity": 4.3363,
+        "poster_path": "/jCub9FcDHHylRlhwK7wrArPRPpz.jpg",
+        "first_air_date": "2026-01-28",
+        "softcore": false,
+        "name": "重回87之掌上明珠",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dTKNZajsAfPFPefijAY95kMTYKr.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2010-05-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/sistersofpearl0001_111834/Sisters-Of-Pearl/",
+    "id": 32463,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2010-06-09",
+    "last_episode_to_air": {
+      "id": 2828382,
+      "name": "第 29 集",
+      "overview": "（海外版）\n\n有台灣珠商向皓月購買大批珠鍊，眾人正慶幸生意上門，但興不準珠商向皓月供應珍珠。雲等向嫦求援，嫦答應供貨但被興發現。嫦供應之珍珠竟是假貨，而台灣珠商亦是興所安排的圈套。霞等正為鉅額賠償發愁時，幸得生説服「愛媚」的黃老闆願意供貨。霞對生感激之餘，願與生廝守半生。威廉斯公爵到港，宴請雲和霞。公爵表示有興趣籌畫珍珠生意，霞等積極爭取，並得龍少答允挹注資金。興加入競爭，霞自知不敵，本欲退出，但生勸其三姐妹變賣家傳珠鍊籌錢。霞為其真情所動，將變賣所得全數交豫生。截標之日，生和龍將資金提高到八十萬，興為之錯愕。霞等趕到現場，始知生與龍另組新公司競標，三姐妹全被踢出局外。霞感被騙，怒摑生。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-06-09",
+      "episode_number": 29,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 32463,
+      "still_path": null
+    },
+    "name": "掌上明珠",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "掌上明珠",
+    "overview": "六十年代香港，經營皓月珠寶店的富商朱兆昌（劉江飾）膝下只有三個女兒，長女朱碧雲（商天娥飾）、次女朱碧霞（宣萱飾）及三女兒朱碧霖（陳美詩飾）。兆昌一直希望勤奮又聰明的碧霞繼承家業，但碧霞不理父親的期望，反而離家出走。兆昌只好將碧雲嫁給自家夥計何祥興（林保怡飾），讓其協助打理家簇生意。而兆昌的外甥洪耀生（陶大宇飾）一直對兆昌的家業虎視眈眈，更利用職務之便以權謀私。\n\n世事無常，碧霞的丈夫身故，兆昌因肝癌去世。碧雲與碧霞共同管理珠寶店。然而覬覦朱家財產已久的耀生，居然與蘇麗嫦（滕麗名飾）合謀，謊稱麗嫦為兆昌情婦。為奪家業，他更不惜挑撥離間三姐妹的感情，三人視如水火。四分五裂的朱家，頻臨家破人亡的慘狀。此時，朱家三姐妹才恍然覺悟，終於團結起來，聯手作出大反擊。",
+    "popularity": 6.3318,
+    "poster_path": "/mdyMnke4b83ToJ95tmtYGlj8b4q.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2010-05-03",
+        "episode_count": 30,
+        "id": 43787,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/k8Z2EH6Ui6jL7cXPToHLDPL9UXc.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "Chu Pik-Wan",
+          "credit_id": "5dcec3aacc277c0017e57f5a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Chu Pik-Ha",
+          "credit_id": "5258a3e6760ee3466167db1d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "So Lai-Sheung",
+          "credit_id": "5258a3e6760ee3466167daed",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "Ho Cheung-Hing",
+          "credit_id": "5dcec39de263bb0011757af2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "Hung Yiu-Sang",
+          "credit_id": "5258a3e6760ee3466167dafd",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 134994,
+          "known_for_department": "Acting",
+          "name": "陳美詩",
+          "original_name": "陳美詩",
+          "popularity": 0.7722,
+          "profile_path": "/dCfHn6gppsd50NvcJ5uiNI2GQ9K.jpg",
+          "character": "Chu Pik-Lam",
+          "credit_id": "5dcec3d8b76cbb00167703a1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Chu Siu-Cheung",
+          "credit_id": "5258a3e6760ee3466167db0d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Chow Yuk-Tsai",
+          "credit_id": "5258a3e6760ee3466167db2d",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt10111716",
+      "freebase_mid": "/m/0bmbr87",
+      "freebase_id": "/en/sister_of_pearl",
+      "tvdb_id": 166891,
+      "tvrage_id": null,
+      "wikidata_id": "Q7531350",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

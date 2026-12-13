@@ -1,0 +1,277 @@
+{
+  "canonical_series_id": 509,
+  "title": "好人好姐",
+  "english_title": "Sorina Fok",
+  "normalized_key": "好人好姐",
+  "md5": "88d3d107be8c4c886234d6664f908f0c",
+  "matched": true,
+  "query": "好人好姐",
+  "query_source": "title",
+  "tmdb_id": 101956,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 101956,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "好人好姐",
+        "overview": "何美好，美藉華人，人稱「好姐」。54 歲的好姐保養得宜，祟尚自然，在國外生活經常被誤以為是三十出頭、秀色可餐的待嫁中女。一年前，好姐丈夫因病離世後，懷疑自己患上雙重人格症，內心經常出現黑暗面，自我掙紮矛盾；隻身在外的好姐不甘寂寞，毅然回港定居，希望跟女兒互相照應，也希望對病情有所改善。",
+        "popularity": 1.83,
+        "poster_path": "/xTqhuS0mIo2551JNQZVM3wqbbqZ.jpg",
+        "first_air_date": "2020-01-23",
+        "softcore": false,
+        "name": "好人好姐",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cErFnClnNFtxjljACfo3knIvOeG.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10765
+        ],
+        "id": 94904,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…",
+        "overview": "卡塔莉娜·庫萊耶思是公爵家獨生女，任性嬌縱的她八歲時摔跤跌破頭，竟想起了自己前世是個因意外得年十七歲的普通高中生，更發現目前所在的世界，就是她前世玩過的女性向戀愛遊戲《FORTUNE LOVER》的世界。在原遊戲中，卡塔莉娜身為大反派，由於處處刁難平民主人公——瑪麗亞·坎貝爾，最終結局不是流放國外就是死亡。發願今生要安享天年的卡塔莉娜決定改寫命運，拔除破滅旗幟，而性格迥異於原本的她，竟讓劇情發展導向完全不同的境地。",
+        "popularity": 46.7155,
+        "poster_path": "/8LOUaXLcGtNom8gjqwQEIeDuFcW.jpg",
+        "first_air_date": "2020-04-05",
+        "softcore": false,
+        "name": "轉生成女性向遊戲只有毀滅END的壞人大小姐",
+        "vote_average": 7.5,
+        "vote_count": 114
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2020-01-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 101956,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-02-12",
+    "last_episode_to_air": {
+      "id": 2227232,
+      "name": "雨過天青",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-02-12",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 101956,
+      "still_path": null
+    },
+    "name": "好人好姐",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "好人好姐",
+    "overview": "何美好，美藉華人，人稱「好姐」。54 歲的好姐保養得宜，祟尚自然，在國外生活經常被誤以為是三十出頭、秀色可餐的待嫁中女。一年前，好姐丈夫因病離世後，懷疑自己患上雙重人格症，內心經常出現黑暗面，自我掙紮矛盾；隻身在外的好姐不甘寂寞，毅然回港定居，希望跟女兒互相照應，也希望對病情有所改善。",
+    "popularity": 1.83,
+    "poster_path": "/xTqhuS0mIo2551JNQZVM3wqbbqZ.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-01-23",
+        "episode_count": 15,
+        "id": 147995,
+        "name": "第 1 季",
+        "overview": "何美好，美藉華人，人稱「好姐」。54 歲的好姐保養得宜，祟尚自然，在國外生活經常被誤以為是三十出頭、秀色可餐的待嫁中女。一年前，好姐丈夫因病離世後，懷疑自己患上雙重人格症，內心經常出現黑暗面，自我掙紮矛盾；隻身在外的好姐不甘寂寞，毅然回港定居，希望跟女兒互相照應，也希望對病情有所改善。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 544908,
+          "known_for_department": "Acting",
+          "name": "劉美君",
+          "original_name": "劉美君",
+          "popularity": 0.9223,
+          "profile_path": "/eRn37nkErr3aNMClXEw8YPTxUgO.jpg",
+          "character": "Sorina Fok",
+          "credit_id": "5e968d4f2cefc200148dabac",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 118741,
+          "known_for_department": "Acting",
+          "name": "江若琳",
+          "original_name": "江若琳",
+          "popularity": 1.1815,
+          "profile_path": "/n4Lg27FNmDQBQperBHdJWIM4Yxr.jpg",
+          "character": "Jen",
+          "credit_id": "5e968d795907de0014dd64bb",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "Eric",
+          "credit_id": "5e968d9330f79c0014d7f87f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132643,
+          "known_for_department": "Acting",
+          "name": "張建聲",
+          "original_name": "張建聲",
+          "popularity": 1.3009,
+          "profile_path": "/nDDYVeCVhCU1td2kqFtx6ZRUNuv.jpg",
+          "character": "Andy",
+          "credit_id": "5e968dac002134001599fc00",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1282638,
+          "known_for_department": "Acting",
+          "name": "雨僑",
+          "original_name": "雨侨",
+          "popularity": 0.8293,
+          "profile_path": "/c0La9BaWnyhHQJycZsEwnviITrf.jpg",
+          "character": "Maggie",
+          "credit_id": "5e968dc65907de0012dd887e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064574,
+          "known_for_department": "Acting",
+          "name": "羅霖",
+          "original_name": "羅霖",
+          "popularity": 0.946,
+          "profile_path": "/ek1ZgPDV2oSGfgVDa5ZsQ7Amjhi.jpg",
+          "character": "Zoe",
+          "credit_id": "5e968de330f79c0014d7f914",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 238842,
+          "known_for_department": "Acting",
+          "name": "李影",
+          "original_name": "Violet Lee Ying",
+          "popularity": 0.7256,
+          "profile_path": "/g4UC2sA8BM1qPThHvy0aQSXZxC8.jpg",
+          "character": "",
+          "credit_id": "66130ecb6c84920162fbf9c4",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Sorina Fok",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

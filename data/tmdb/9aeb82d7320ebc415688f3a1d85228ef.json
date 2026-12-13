@@ -1,0 +1,203 @@
+{
+  "canonical_series_id": 1416,
+  "title": "旅行最緊要近",
+  "english_title": "Not Far From Here",
+  "normalized_key": "旅行最緊要近",
+  "md5": "9aeb82d7320ebc415688f3a1d85228ef",
+  "matched": true,
+  "query": "旅行最緊要近",
+  "query_source": "title",
+  "tmdb_id": 299283,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rTkywJnMSywS3IgYiJUPGMvY5pA.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 299283,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "旅行最緊要近",
+        "overview": "假期有限，照樣可出發遊玩叉叉電，因為《旅行最緊要近》！C君、陸永、胡敏芝結伴發掘大灣區旅遊情報，細味新派粵菜、頂級素食料理、精緻法國餐、甜品Omakase，獵奇昆蟲宴更衝擊感官體驗。置身爵士威士忌酒吧，歡度黑膠音樂與棟篤笑表演時光。消閒娛樂也驚喜連連，爽歎奢華按摩療程，兼享星級自助餐、玩樂設施。暴風雨主題水療是甚麼玩法？換裝暢玩密室逃脫，夠刺激！團隊還會行逛潮流集中地、西洋舊物博物館，物色心頭好。",
+        "popularity": 1.2633,
+        "poster_path": "/qf1Y8L34bwlEKqFRfVTJ9mbxhov.jpg",
+        "first_air_date": "2025-06-04",
+        "softcore": false,
+        "name": "旅行最紧要近",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rTkywJnMSywS3IgYiJUPGMvY5pA.jpg",
+    "created_by": [
+      {
+        "id": 1136400,
+        "credit_id": "68ae9201df425abfc10f888f",
+        "name": "鄭詩君",
+        "original_name": "鄭詩君",
+        "gender": 2,
+        "profile_path": "/lO0Xj0q6EZKgBjE53cPfaPuXxXm.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-06-04",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/notfarfromhere_142702/%E6%97%85%E8%A1%8C%E6%9C%80%E7%B7%8A%E8%A6%81%E8%BF%91",
+    "id": 299283,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-07-24",
+    "last_episode_to_air": {
+      "id": 6484847,
+      "name": "「開箱」惠州超大型渡假區、遠離繁囂小島遊",
+      "overview": "主持們在惠州的超大型渡假區延續悠閒假期，湖畔策馬漫步，再於湖邊露營野餐，還換上泳裝，在無邊際UFO泳池戲水。渡假區內還設有美景客房，逾180度落地透明玻璃湖景盡入眼簾。\n\n三人乘坐快艇出海，登上遠離繁囂的海上小島。島上設有不同營帳與別墅，都坐擁絕美景觀。旅客即使不留宿，也可於海灘歎咖啡，或登山飽覽全島風光。\n\n在海邊餐廳回味惠州之行，C君笑言三人猶如一個有趣組合；對於被稱為「小薛凱琪」，敏芝有何回應？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-07-24",
+      "episode_number": 16,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 299283,
+      "still_path": null
+    },
+    "name": "旅行最紧要近",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "旅行最緊要近",
+    "overview": "假期有限，照樣可出發遊玩叉叉電，因為《旅行最緊要近》！C君、陸永、胡敏芝結伴發掘大灣區旅遊情報，細味新派粵菜、頂級素食料理、精緻法國餐、甜品Omakase，獵奇昆蟲宴更衝擊感官體驗。置身爵士威士忌酒吧，歡度黑膠音樂與棟篤笑表演時光。消閒娛樂也驚喜連連，爽歎奢華按摩療程，兼享星級自助餐、玩樂設施。暴風雨主題水療是甚麼玩法？換裝暢玩密室逃脫，夠刺激！團隊還會行逛潮流集中地、西洋舊物博物館，物色心頭好。",
+    "popularity": 1.2633,
+    "poster_path": "/qf1Y8L34bwlEKqFRfVTJ9mbxhov.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-06-04",
+        "episode_count": 16,
+        "id": 471840,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/qf1Y8L34bwlEKqFRfVTJ9mbxhov.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136400,
+          "known_for_department": "Acting",
+          "name": "鄭詩君",
+          "original_name": "鄭詩君",
+          "popularity": 1.0194,
+          "profile_path": "/lO0Xj0q6EZKgBjE53cPfaPuXxXm.jpg",
+          "character": "",
+          "credit_id": "68ae8e6e08850157ddb37010",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173596,
+          "known_for_department": "Acting",
+          "name": "陸永",
+          "original_name": "陸永",
+          "popularity": 1.276,
+          "profile_path": "/lLMSaX0ONn2rStJxb5V4VvbtHls.jpg",
+          "character": "",
+          "credit_id": "68ae8e7914a92b1f7c62485b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3928405,
+          "known_for_department": "Acting",
+          "name": "胡敏芝",
+          "original_name": "胡敏芝",
+          "popularity": 0.3402,
+          "profile_path": "/2gm6oZO9pNw0tLxoTB5ST3t43wg.jpg",
+          "character": "",
+          "credit_id": "68ae8e838fc53c2e7856b637",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556834,
+          "known_for_department": "Acting",
+          "name": "麥玲玲",
+          "original_name": "麥玲玲",
+          "popularity": 0.9889,
+          "profile_path": "/8YzBU4dVewZXCPIP2lztqbUlbYz.jpg",
+          "character": "",
+          "credit_id": "68ae90eeb11f422cc13d8897",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Not Far From Here",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

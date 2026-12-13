@@ -1,0 +1,293 @@
+{
+  "canonical_series_id": 467,
+  "title": "太平纹身店",
+  "english_title": "Ink at Tai Ping",
+  "normalized_key": "太平纹身店",
+  "md5": "d109672ab0a24cfad9dadd7e2cacd78f",
+  "matched": true,
+  "query": "太平纹身店",
+  "query_source": "title",
+  "tmdb_id": 117680,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27vlfHoTXmV3BD6z1o5dRyzbpeg.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 117680,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "太平紋身店",
+        "overview": "傳奇的太平街是黑白兩道均不能動武之地。\n\n叱吒江湖的葉蓋天 (黃德斌) 慘受獨子天晴 (姜濤@ Mirror) 被殺的傷痛，訂立了太平街的和平規矩；漸漸，一些走頭無路的江湖兒女，都來投靠他，並承諾放下刀槍和仇恨，共同守護太平街。",
+        "popularity": 3.2718,
+        "poster_path": "/luqBRHGZJ8dqTIYyAyrBUvd79TI.jpg",
+        "first_air_date": "2021-01-18",
+        "softcore": false,
+        "name": "太平紋身店",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/27vlfHoTXmV3BD6z1o5dRyzbpeg.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2021-01-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/ink-at-tai-ping",
+    "id": 117680,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-02-05",
+    "last_episode_to_air": {
+      "id": 2718515,
+      "name": "太平街的傳説",
+      "overview": "Nana 向太平街眾人道別，更獲各人送贈的臨別禮物，便向東和會進發。重返故地，Nana 與真一劍拔弩張，一戰泯恩仇。劍一齣鞘，仇恨就像決堤的洪水一發不可收拾。劍鋒略過，Nana 生死未卜，從此人間蒸發。而太平街則人去樓空，後人無從得知前人去向。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-02-05",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 117680,
+      "still_path": null
+    },
+    "name": "太平紋身店",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "太平紋身店",
+    "overview": "傳奇的太平街是黑白兩道均不能動武之地。\n\n叱吒江湖的葉蓋天 (黃德斌) 慘受獨子天晴 (姜濤@ Mirror) 被殺的傷痛，訂立了太平街的和平規矩；漸漸，一些走頭無路的江湖兒女，都來投靠他，並承諾放下刀槍和仇恨，共同守護太平街。",
+    "popularity": 3.2718,
+    "poster_path": "/luqBRHGZJ8dqTIYyAyrBUvd79TI.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-01-18",
+        "episode_count": 15,
+        "id": 178733,
+        "name": "第 1 季",
+        "overview": "傳奇的太平街是黑白兩道均不能動武之地。\n\n叱吒江湖的葉蓋天 (黃德斌) 慘受獨子天晴 (姜濤@ Mirror) 被殺的傷痛，訂立了太平街的和平規矩；漸漸，一些走頭無路的江湖兒女，都來投靠他，並承諾放下刀槍和仇恨，共同守護太平街。",
+        "poster_path": "/luqBRHGZJ8dqTIYyAyrBUvd79TI.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556829,
+          "known_for_department": "Acting",
+          "name": "周秀娜",
+          "original_name": "周秀娜",
+          "popularity": 1.7966,
+          "profile_path": "/8oPb6Ck8zEXRyMJKKQDlhP2YV1o.jpg",
+          "character": "\"Na Na\" / Cheung Ling",
+          "credit_id": "68dbe17fef910ececd2df531",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "Yip Goi Tin",
+          "credit_id": "68dbe18932ac9414c6c76e8f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1282640,
+          "known_for_department": "Acting",
+          "name": "林德信",
+          "original_name": "Alex Lam Tak-Shun",
+          "popularity": 0.7476,
+          "profile_path": "/she3Gt5LTnD8mMtDiDEHunB80Ra.jpg",
+          "character": "\"Food Dragon\" / Hui Zi Lung",
+          "credit_id": "68dbe1949dfaa2792dc77001",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1401915,
+          "known_for_department": "Acting",
+          "name": "吳綺莉",
+          "original_name": "吳綺莉",
+          "popularity": 1.4978,
+          "profile_path": "/vpzJf3PA6eADQvK8WLls53XQJHs.jpg",
+          "character": "Pak Mui / Mut Lei",
+          "credit_id": "68dbe1b1686bca377f2df3f5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "\"Wi-Fi\" / Gao Shing",
+          "credit_id": "68e533ae2be556d05b962379",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3387311,
+          "known_for_department": "Acting",
+          "name": "譚凱倫",
+          "original_name": "Helen Tam",
+          "popularity": 0.3896,
+          "profile_path": "/q4johzv11GQUBdprexy1F1st7L5.jpg",
+          "character": "Queen",
+          "credit_id": "68e52f2c95e6715b2ff8241f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "\"Zi Dan\" / Keung Yik Yuen",
+          "credit_id": "68dbe19da0fcc7403ce1c635",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5084826,
+          "known_for_department": "Acting",
+          "name": "李賞",
+          "original_name": "李賞",
+          "popularity": 0.3796,
+          "profile_path": null,
+          "character": "\"Lung Mui\" / Hui Fung",
+          "credit_id": "68e529310c55a0bc6ef82326",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3185076,
+          "known_for_department": "Acting",
+          "name": "姜濤",
+          "original_name": "姜濤",
+          "popularity": 0.8409,
+          "profile_path": "/i1KD8Tiur08Ny4oRwZwhaLwohNh.jpg",
+          "character": "Yip Tin Ching",
+          "credit_id": "68dbe1a734959a1419bb1660",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2182993,
+          "known_for_department": "Acting",
+          "name": "栢天男",
+          "original_name": "栢天男",
+          "popularity": 1.0299,
+          "profile_path": "/l4ECrPBAFqfGK4TSQJTmggbdtUI.jpg",
+          "character": "Shinichi",
+          "credit_id": "68e7fc218769f3657bb7ad32",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 395082,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Ink at Tai Ping",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

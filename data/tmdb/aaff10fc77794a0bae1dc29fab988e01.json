@@ -1,0 +1,410 @@
+{
+  "canonical_series_id": 281,
+  "title": "富貴千團",
+  "english_title": "OPM",
+  "normalized_key": "富貴千團",
+  "md5": "aaff10fc77794a0bae1dc29fab988e01",
+  "matched": true,
+  "query": "富貴千團",
+  "query_source": "title",
+  "tmdb_id": 201464,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h2no6e3d4clMA81JpCtirXOEc9K.jpg",
+        "genre_ids": [],
+        "id": 201464,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "OPM / 富貴千團",
+        "overview": "此劇以金融作為劇集背景，講述一班金錢詐騙受害者，如何學懂財技，化身成「OPM」集團，賺回屬於自己的金錢。",
+        "popularity": 2.806,
+        "poster_path": "/dem1gUib5exrQMe8OVNrM3rJdTC.jpg",
+        "first_air_date": "2022-04-29",
+        "softcore": false,
+        "name": "OPM / 富貴千團",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/h2no6e3d4clMA81JpCtirXOEc9K.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-04-29",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/opm_135140/OPM/",
+    "id": 201464,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-05-12",
+    "last_episode_to_air": {
+      "id": 3708533,
+      "name": "Katty 揭發「千億新市鎮」騙局真相",
+      "overview": "(大結局) OPM 成立「反 Fintech City 正義聯盟」，利用殼股「TOD Ideas」推出財金遊戲，大受歡迎，引 SmartCap 空倉瘋狂沽空他們的股票，並號召股民跟隨 OPM 大手入貨。眾股民爭先恐後入貨，威廉等急謀對策。Katty 發現「千億新市鎮」計劃實是超大型騙局，秘密把證據交給 Season……政府及時剎停「千億新市鎮」；威廉等樹倒猢猻散；哈利、Hook、古大師又何去何從？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-05-12",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 201464,
+      "still_path": "/wvq3AusBGrfuGQgcMkECZwIhCR0.jpg"
+    },
+    "name": "OPM / 富貴千團",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 7047,
+        "logo_path": "/5Sd331jFGxtjgaozbJwCnDMeG6C.png",
+        "name": "myTV SUPER",
+        "origin_country": "HK"
+      },
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "OPM / 富貴千團",
+    "overview": "此劇以金融作為劇集背景，講述一班金錢詐騙受害者，如何學懂財技，化身成「OPM」集團，賺回屬於自己的金錢。",
+    "popularity": 2.806,
+    "poster_path": "/dem1gUib5exrQMe8OVNrM3rJdTC.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-04-29",
+        "episode_count": 10,
+        "id": 292818,
+        "name": "第 1 季",
+        "overview": "研究生哈利為籌募科研資金，加入有“燈神”之稱、財演古大師的股票羣組，慘墮騙局血本無歸，於是找上其他苦主 Simon Sir、Katty 及 Hook 一起追討損失。他們及後組成賺錢聯盟“OPM”，步上玩弄財技之路，當中涉及倫敦金、股壇大莊、上市公司甚至 IPO 等，賺上 100 億。有人要錢為理想、有人要錢為財務自由，但當財技變成騙局，每人最後都被牽著鼻子走！騙局越來越大，哈利等是否還可重拾初心，把騙局變回理想？",
+        "poster_path": "/dem1gUib5exrQMe8OVNrM3rJdTC.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539732,
+          "known_for_department": "Acting",
+          "name": "黃庭鋒",
+          "original_name": "黃庭鋒",
+          "popularity": 0.8591,
+          "profile_path": "/wPWe00yzkYvwPwnIfNAyKKTLZW.jpg",
+          "character": "曹家声（哈利）",
+          "credit_id": "627658f172d8551308d157b1",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394601,
+          "known_for_department": "Acting",
+          "name": "李啟傑",
+          "original_name": "李啟傑",
+          "popularity": 0.7566,
+          "profile_path": "/zKkUnFx6tW3ymTMirOxuDNHRZ3z.jpg",
+          "character": "萧生",
+          "credit_id": "627659c567e0f70066d7069e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539742,
+          "known_for_department": "Acting",
+          "name": "董敬文",
+          "original_name": "董敬文",
+          "popularity": 0.5245,
+          "profile_path": "/8lTk76D0VZkJNzz2KWWb6z3SCmF.jpg",
+          "character": "陈导",
+          "credit_id": "627659f1e7868700ac5d8303",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "杜绮琪（Katty）",
+          "credit_id": "627658e2e786870051d90d63",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1979452,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 0.3772,
+          "profile_path": "/iv3fSE1zZfTMdr33gVOksUnajos.jpg",
+          "character": "古柏荣",
+          "credit_id": "627658ff713ea610d7b22c81",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196089,
+          "known_for_department": "Acting",
+          "name": "張寶兒",
+          "original_name": "張寶兒",
+          "popularity": 0.903,
+          "profile_path": "/qZ9L2x0bcN6qQuV3sltsKnAz5sv.jpg",
+          "character": "施晨（Season）",
+          "credit_id": "6276592a95665811eca02263",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "Irene",
+          "credit_id": "62765958713ea610d8b7bfec",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1727254,
+          "known_for_department": "Acting",
+          "name": "林穎彤",
+          "original_name": "林穎彤",
+          "popularity": 0.5679,
+          "profile_path": "/uRjkdOaNQsLaOg9BEFX6D1rCfVd.jpg",
+          "character": "曹丽丽",
+          "credit_id": "6276596603bf840050a4be8d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "威廉",
+          "credit_id": "62765973e7868700ac5d8179",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2671665,
+          "known_for_department": "Acting",
+          "name": "蘇皓兒",
+          "original_name": "蘇皓兒",
+          "popularity": 0.6569,
+          "profile_path": "/foxhIgTXgDivkCmFgiov0DrDWuk.jpg",
+          "character": "徐莹",
+          "credit_id": "62765980713ea610d8b7c025",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1353945,
+          "known_for_department": "Acting",
+          "name": "翟凱泰",
+          "original_name": "翟凱泰",
+          "popularity": 0.7831,
+          "profile_path": "/ntputVb77UA8RrO04k1VC5UUzM4.jpg",
+          "character": "罗渣",
+          "credit_id": "6276598b323eba13372045d8",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "滔爷",
+          "credit_id": "627659a3a802361414592849",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310286,
+          "known_for_department": "Acting",
+          "name": "孫慧雪",
+          "original_name": "孫慧雪",
+          "popularity": 0.871,
+          "profile_path": "/pKCf3iiNWN06ULjDNVaMmea7V9b.jpg",
+          "character": "求真社编辑",
+          "credit_id": "627659d195665811ebb2c96a",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553881,
+          "known_for_department": "Acting",
+          "name": "黃柏文",
+          "original_name": "黃柏文",
+          "popularity": 1.4965,
+          "profile_path": "/tYgmuuA4iNK1eecRgMGGcVGub9Y.jpg",
+          "character": "张世民",
+          "credit_id": "627659dc9979d214825b451d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4948526,
+          "known_for_department": "Acting",
+          "name": "姚宏遠",
+          "original_name": "姚宏遠",
+          "popularity": 0.3047,
+          "profile_path": "/cD8lIOakP49ZEPOl4CKsxMgWv1y.jpg",
+          "character": "区力勤（Hook）",
+          "credit_id": "67972cb2c7b01b72c723fd83",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3539722,
+          "known_for_department": "Directing",
+          "name": "Shu-ming Kwan",
+          "original_name": "Shu-ming Kwan",
+          "popularity": 0.0607,
+          "profile_path": null,
+          "credit_id": "6276581603bf840066c94c7b",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3539726,
+          "known_for_department": "Writing",
+          "name": "Kin-Lok Kwok",
+          "original_name": "Kin-Lok Kwok",
+          "popularity": 0.0443,
+          "profile_path": null,
+          "credit_id": "6276586ae7868700676bdd95",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3539723,
+          "known_for_department": "Directing",
+          "name": "Man Sum Kwan",
+          "original_name": "Man Sum Kwan",
+          "popularity": 0.0295,
+          "profile_path": null,
+          "credit_id": "62765833713ea610d697b1e5",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Other People's Money",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "富貴千團",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Other People's Money",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Liên Minh Moi Tiền",
+          "type": "drama"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

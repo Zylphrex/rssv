@@ -1,0 +1,194 @@
+{
+  "canonical_series_id": 1250,
+  "title": "試真D",
+  "english_title": "Try It? Really?",
+  "normalized_key": "試真d",
+  "md5": "b93cc4c4a37f3787cae832a6c8cb2f62",
+  "matched": true,
+  "query": "試真D",
+  "query_source": "title",
+  "tmdb_id": 319597,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bmmO30zzsm0pzIuWDejiaHNfEsN.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 319597,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "試真D",
+        "overview": "許多港人近年「北上」玩樂，不論食、買、玩、住，想必已有一定心得，大家也希望尋找最高「性價比」的吃喝玩樂地點，獲得滿滿的「情緒價值」。主持江美儀暢遊深圳、珠海、惠州、東莞、潮州、汕頭等廣東省不同地方，每站聯同周嘉洛、朱敏瀚、曾展望、吳業坤當中兩位男拍檔，以顧客的身分測試多款美食可會有「伏」，探索各式玩樂景點值得光顧與否，為香港觀眾提供貼地的參考指數。",
+        "popularity": 1.9763,
+        "poster_path": "/qIR3QRdVqpce7P9J8bHHDouqx0O.jpg",
+        "first_air_date": "2026-04-13",
+        "softcore": false,
+        "name": "試真D",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bmmO30zzsm0pzIuWDejiaHNfEsN.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-04-13",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/goodvalueformoney_146028/%E8%A9%A6%E7%9C%9FD",
+    "id": 319597,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-08",
+    "last_episode_to_air": {
+      "id": 8081217,
+      "name": "第 10 集",
+      "overview": "本集延續台北試食行程。主持們於午市光顧高評分素食餐廳，看到座無虛席的場面，原本寄予厚望。無奈嚐過絲瓜小籠包、酸菜魚等菜式後，某主持直言該店名大於實！珍珠奶茶配鍋燒意麵的破格組合，令朱仔入店前亦想「縮沙」。儘管湯頭的奶茶味道「失蹤」，大家卻都讚意麵相當滋味。喝湯可反映身體健康狀況，而每位要索價逾六百港元？湯還未入口，美儀姐單憑氣味已臉色一變；朱仔自言愛喝湯，美儀姐即提醒他不要盲目「立Flag」……",
+      "vote_average": 5.0,
+      "vote_count": 1,
+      "air_date": "2026-11-08",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 319597,
+      "still_path": null
+    },
+    "name": "試真D",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "試真D",
+    "overview": "許多港人近年「北上」玩樂，不論食、買、玩、住，想必已有一定心得，大家也希望尋找最高「性價比」的吃喝玩樂地點，獲得滿滿的「情緒價值」。主持江美儀暢遊深圳、珠海、惠州、東莞、潮州、汕頭等廣東省不同地方，每站聯同周嘉洛、朱敏瀚、曾展望、吳業坤當中兩位男拍檔，以顧客的身分測試多款美食可會有「伏」，探索各式玩樂景點值得光顧與否，為香港觀眾提供貼地的參考指數。",
+    "popularity": 1.9763,
+    "poster_path": "/qIR3QRdVqpce7P9J8bHHDouqx0O.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-04-13",
+        "episode_count": 15,
+        "id": 510729,
+        "name": "試真D",
+        "overview": "許多港人近年「北上」玩樂，不論食、買、玩、住，想必已有一定心得，大家也希望尋找最高「性價比」的吃喝玩樂地點，獲得滿滿的「情緒價值」。主持江美儀暢遊深圳、珠海、惠州、東莞、潮州、汕頭等廣東省不同地方，每站聯同周嘉洛、朱敏瀚、曾展望、吳業坤當中兩位男拍檔，以顧客的身分測試多款美食可會有「伏」，探索各式玩樂景點值得光顧與否，為香港觀眾提供貼地的參考指數。",
+        "poster_path": "/sdE744a5Wkytmas3xfXlxXY5XHQ.jpg",
+        "season_number": 1,
+        "vote_average": 1.0
+      },
+      {
+        "air_date": "2026-09-06",
+        "episode_count": 10,
+        "id": 542101,
+        "name": "試真D唷",
+        "overview": "江美儀再度領軍，攜手張振朗、朱敏瀚、吳業坤、曾展望組成「試真D團隊」，在首季熱播及網民的熱烈推崇下載譽歸來。這趟全新的台灣深度探索之旅，各人將繼續以輕鬆真實、貼地玩樂的風格，引領觀眾深入寶島腹地。團隊前赴高雄、台南與台北，延續節目精神，發掘在網路上評價兩極的爭議店舖，以及隱藏於城市角落、鮮為人知的小眾新奇體驗。眾人堅持呈現最真實的現場反饋，旨在為觀眾打造一本不踩坑的實用遊台指南。",
+        "poster_path": "/wiiV6Wcucr2wkWK5MaJriLS0Gns.jpg",
+        "season_number": 2,
+        "vote_average": 4.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 556684,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "In Production",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "",
+          "credit_id": "69dd8f4f31ad1491d5b65f7a",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Good Value For Money",
+          "type": "ENGLISH"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

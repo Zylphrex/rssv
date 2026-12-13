@@ -1,0 +1,289 @@
+{
+  "canonical_series_id": 299,
+  "title": "珠玉在側",
+  "english_title": "Treasures Around",
+  "normalized_key": "珠玉在側",
+  "md5": "13473bb52e69b98f1396ad11f19e1be0",
+  "matched": true,
+  "query": "珠玉在側",
+  "query_source": "title",
+  "tmdb_id": 257881,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b5kjVxi0b0VgmWPq9G9jZOVkptM.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 257881,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "珠玉在侧",
+        "overview": "單單單自幼無父無母，精靈古怪且胸懷事業。入裴府後，裴沛百般刁難，單單見招拆招，發生了一系列啼笑皆非的故事。裴沛在與其相處中漸漸心生愛慕。可一次陰謀掀出了八年前的恩怨，單單單和裴沛的人生才剛剛開始……",
+        "popularity": 5.0584,
+        "poster_path": "/fkL8NrXLEidACR3JPF7btjlp2qp.jpg",
+        "first_air_date": "2024-06-28",
+        "softcore": false,
+        "name": "珠玉在側",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/b5kjVxi0b0VgmWPq9G9jZOVkptM.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-06-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc002002dg8u4w/t4100bblv1m.html",
+    "id": 257881,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2024-07-16",
+    "last_episode_to_air": {
+      "id": 5440794,
+      "name": "綺裴閣得到朝廷贊賞",
+      "overview": "裴沛與單單單、單雙雙三人陷入生死考驗。裴沛智慧應對蘇珏的詭計，利用時間差成功營救被綁架的單單單，並在最後時刻展現出超凡的手藝，以更精緻的鳳冠贏得城主賞識，不僅洗清家族冤屈，還恢復了裴家名譽。蘇珏敗北後坦白一切罪行，飲毒自盡前請求單雙雙轉達對裴家的歉意，最終在單雙雙懷中離世，結束了與裴家多年的恩怨。蘇家覆滅，裴家重振輝煌，雲翠城見證了一場關於愛恨、背叛與救贖的傳奇。（大結局）",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-07-16",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 257881,
+      "still_path": "/tJfbj0B7dlYMXrdISEPPHAmdOj1.jpg"
+    },
+    "name": "珠玉在側",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "珠玉在侧",
+    "overview": "單單單自幼無父無母，精靈古怪且胸懷事業。入裴府後，裴沛百般刁難，單單見招拆招，發生了一系列啼笑皆非的故事。裴沛在與其相處中漸漸心生愛慕。可一次陰謀掀出了八年前的恩怨，單單單和裴沛的人生才剛剛開始……",
+    "popularity": 5.0584,
+    "poster_path": "/fkL8NrXLEidACR3JPF7btjlp2qp.jpg",
+    "production_companies": [
+      {
+        "id": 10338,
+        "logo_path": "/a8HjeCqXlm96IKSHvwaBPTMmAIp.png",
+        "name": "Perfect World Pictures",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-06-28",
+        "episode_count": 24,
+        "id": 399951,
+        "name": "第 1 季",
+        "overview": "單單單自幼無父無母，精靈古怪且胸懷事業。入裴府後，裴沛百般刁難，單單見招拆招，發生了一系列啼笑皆非的故事。裴沛在與其相處中漸漸心生愛慕。可一次陰謀掀出了八年前的恩怨，單單單和裴沛的人生才剛剛開始……",
+        "poster_path": "/7m9ZoIZxPkhKhlckp14GQUw7kKr.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1236326,
+          "known_for_department": "Acting",
+          "name": "徐璐",
+          "original_name": "徐璐",
+          "popularity": 2.6762,
+          "profile_path": "/hgaIcXhEhS68u5ACYLKO9FIv06k.jpg",
+          "character": "Shan Dandan",
+          "credit_id": "667e3af7793e2859bdb3d048",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2492320,
+          "known_for_department": "Acting",
+          "name": "畢雯珺",
+          "original_name": "毕雯珺",
+          "popularity": 1.7536,
+          "profile_path": "/l5660lRS4dzmsFZwX6KXKinSi53.jpg",
+          "character": "Pei Shi",
+          "credit_id": "667e3b00bd0a824a3145f24e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2133083,
+          "known_for_department": "Acting",
+          "name": "代超",
+          "original_name": "Dai Chao",
+          "popularity": 0.4328,
+          "profile_path": "/uZPt9b9Ktd4sEVKdJBUW8tDsy7p.jpg",
+          "character": "Su Jue",
+          "credit_id": "667e3b093db19dfeccc229c0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4453672,
+          "known_for_department": "Acting",
+          "name": "李蒙萌",
+          "original_name": "Mengmeng Li",
+          "popularity": 0.3281,
+          "profile_path": null,
+          "character": "Shan Shuangshuang",
+          "credit_id": "667e3b123fed526bd78d7287",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3575428,
+          "known_for_department": "Acting",
+          "name": "馬睿",
+          "original_name": "Ma Rui",
+          "popularity": 0.4612,
+          "profile_path": "/8wghjEMb842f7NTtO7Z4b41bhkd.jpg",
+          "character": "Madame Pei",
+          "credit_id": "669bb91cd48495a9398b9c04",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2731993,
+          "known_for_department": "Acting",
+          "name": "朱戩",
+          "original_name": "朱戬",
+          "popularity": 0.9314,
+          "profile_path": "/tffwJYmKxY03vbiXGLvzT7xvSKi.jpg",
+          "character": "Si Ruyu",
+          "credit_id": "669bb95c2830c1acb25653f2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3299796,
+          "known_for_department": "Acting",
+          "name": "龍馨悦",
+          "original_name": "龙馨悦",
+          "popularity": 0.883,
+          "profile_path": "/taYOFRbP1vwsmsveMsL97Osi00E.jpg",
+          "character": "Nanny Li",
+          "credit_id": "669bb97c8bc846e9489bc86b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4445493,
+          "known_for_department": "Acting",
+          "name": "郁曉東",
+          "original_name": "郁晓东",
+          "popularity": 0.4986,
+          "profile_path": "/6JeauQ08YGNKXZHeL4Li13xFNk2.jpg",
+          "character": "Shopkeeper Hao",
+          "credit_id": "669bb9996df2d464b377734f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4359095,
+          "known_for_department": "Acting",
+          "name": "孫翊",
+          "original_name": "杨宛翊",
+          "popularity": 0.2301,
+          "profile_path": "/l1Wz2GWkWTjDgldLI2UL2Nyb7co.jpg",
+          "character": "Hua Xi",
+          "credit_id": "675023b3656702a792ffaf32",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 451609,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "KR",
+          "title": "주옥재측: 기배각 연애담",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "珠玉在側",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

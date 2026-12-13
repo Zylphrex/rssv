@@ -1,0 +1,466 @@
+{
+  "canonical_series_id": 1000,
+  "title": "後生可畏",
+  "english_title": "The Tough Fight",
+  "normalized_key": "後生可畏",
+  "md5": "8bdcac6911f5830fd2dc67cc1f416e70",
+  "matched": true,
+  "query": "後生可畏",
+  "query_source": "title",
+  "tmdb_id": 108061,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vZEVQQ9ZVi4vCBkW8lTv9OBjs6M.jpg",
+        "genre_ids": [],
+        "id": 108061,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "後生可畏",
+        "overview": "青年黃學勤 (黃日華) 的好友羅祖光 (湯振業) 從外國留學返港，欲在公司內大展拳腳，卻為繼母鍾月湄 (關菊英) 阻撓，幸得學勤和潔瑩 (劉嘉玲) 幫助，才能度過難關。\n\n祖光打動潔瑩成為情侶。祖光因未婚妻返港，即與潔瑩分手。潔瑩被祖光欺騙感情，非常傷心，幸得學勤細心開解，兩人漸生情愫。祖光與未婚妻感情破裂，再次向潔瑩展開追求，令潔瑩難於抉擇。\n\n祖光生意失敗，企圖以非法手段騙取保險金，後為學勤知悉，加以勸阻，祖光痛悟前非，排除萬難，重新振作。",
+        "popularity": 5.4669,
+        "poster_path": "/xakgZZH2VHO4s0R6x32rDtLtrg2.jpg",
+        "first_air_date": "1985-11-01",
+        "softcore": false,
+        "name": "後生可畏",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vZEVQQ9ZVi4vCBkW8lTv9OBjs6M.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1985-11-01",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thetoughfight_103398/The-Tough-Fight/",
+    "id": 108061,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1985-11-28",
+    "last_episode_to_air": {
+      "id": 3196999,
+      "name": "祖光欲燒廠房騙保險金",
+      "overview": "潔瑩正欲向學勤表明心意之際，突獲學勤事業觸礁消息，不忍向他再施打擊，惟黯然隻身赴歐，以便彼此冷靜一段時期。\n\n學勤獲悉真相後，更加上國輝感情失意，決結束時裝店生意，頓感萬念俱灰。後經素蘭開解下，決回元朗雞場發展事業，希望藉此挽回潔瑩信心。\n\n學聰為報被開除之仇，向月湄賣弄商業情報，以便晉身月湄助理。後月湄見事成後學聰已責任完成，狠然將他踢走，令學聰上了一課。\n\n祖光事業發展一落千丈，經濟上出現極度困難，走投無路之際，欲自燒廠房以騙取保險金，終被學勤及時制止。二人糾纏之際，令祖光徹悟過來，決排除萬難，重新再起，與學勤和好如初。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1985-11-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 108061,
+      "still_path": null
+    },
+    "name": "後生可畏",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "後生可畏",
+    "overview": "青年黃學勤 (黃日華) 的好友羅祖光 (湯振業) 從外國留學返港，欲在公司內大展拳腳，卻為繼母鍾月湄 (關菊英) 阻撓，幸得學勤和潔瑩 (劉嘉玲) 幫助，才能度過難關。\n\n祖光打動潔瑩成為情侶。祖光因未婚妻返港，即與潔瑩分手。潔瑩被祖光欺騙感情，非常傷心，幸得學勤細心開解，兩人漸生情愫。祖光與未婚妻感情破裂，再次向潔瑩展開追求，令潔瑩難於抉擇。\n\n祖光生意失敗，企圖以非法手段騙取保險金，後為學勤知悉，加以勸阻，祖光痛悟前非，排除萬難，重新振作。",
+    "popularity": 5.4669,
+    "poster_path": "/xakgZZH2VHO4s0R6x32rDtLtrg2.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1985-11-01",
+        "episode_count": 20,
+        "id": 160086,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/rroWGTI0jM44rBayn6YJRLZ4xgW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "643c57e341ad8d02eb648829",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 88495,
+          "known_for_department": "Acting",
+          "name": "吳君如",
+          "original_name": "吳君如",
+          "popularity": 3.3047,
+          "profile_path": "/4x5DKG7EFjYxOa9RfV0YkKyheEG.jpg",
+          "character": "",
+          "credit_id": "643c57e925b95502ebf7215b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "",
+          "credit_id": "643c57ef8ec4ab0446af1813",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "",
+          "credit_id": "643c57f531d09b04c81cad9c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2063704,
+          "known_for_department": "Acting",
+          "name": "關菊英",
+          "original_name": "關菊英",
+          "popularity": 1.2255,
+          "profile_path": "/9wWnSJbRtMDaSjnlq6nxBHAz33O.jpg",
+          "character": "",
+          "credit_id": "643c57fba0f1a20467d62eec",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65971,
+          "known_for_department": "Acting",
+          "name": "石堅",
+          "original_name": "石堅",
+          "popularity": 3.9097,
+          "profile_path": "/aFf4n1OvDtCgrI4i3dNJktAaHkv.jpg",
+          "character": "",
+          "credit_id": "643c58a98ec4ab0470af1bed",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "643c58b0da10f01b4464f164",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1710517,
+          "known_for_department": "Acting",
+          "name": "藍天",
+          "original_name": "Lam Tin",
+          "popularity": 0.6716,
+          "profile_path": "/aQ52lthSjPWo47qHBteLp3vLTBd.jpg",
+          "character": "",
+          "credit_id": "643c58b825b9550476f721a6",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1180159,
+          "known_for_department": "Acting",
+          "name": "曾楚霖",
+          "original_name": "曾楚霖",
+          "popularity": 1.1612,
+          "profile_path": "/ggVuG1PWbj2BioYODBocT90C4Pg.jpg",
+          "character": "",
+          "credit_id": "643c58bd31d09b04c81cadd0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "643c58c5d7a70a04cf16988b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3432044,
+          "known_for_department": "Acting",
+          "name": "梁珊",
+          "original_name": "梁珊",
+          "popularity": 0.9898,
+          "profile_path": "/qighL7Wsot2JfVAceBRifLa522z.jpg",
+          "character": "",
+          "credit_id": "643c59403780620492162a69",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "643c594f46aed4051c4fc606",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "643c596ad7a70a02eb1697b2",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "643c597c41ad8d044564866f",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "643c598b3780620468162b13",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3821617,
+          "known_for_department": "Acting",
+          "name": "曹濟",
+          "original_name": "曹濟",
+          "popularity": 0.7534,
+          "profile_path": "/4wLkPpKa0XLLQUNahmZEcuYYltE.jpg",
+          "character": "",
+          "credit_id": "643c59993780620468162b18",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "643c59a031d09b051c1cada5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2593751,
+          "known_for_department": "Acting",
+          "name": "陳庭威",
+          "original_name": "陳庭威",
+          "popularity": 1.1951,
+          "profile_path": "/qJFMV4djjEXDN5pXgPwWEWEgayv.jpg",
+          "character": "",
+          "credit_id": "643c59a8da10f01b3b64ee14",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1359893,
+          "known_for_department": "Acting",
+          "name": "吳夏萍",
+          "original_name": "Ng Ha-Ping",
+          "popularity": 0.444,
+          "profile_path": "/8NBQR1f4TtAG4iAXhYBFW7V2DGd.jpg",
+          "character": "",
+          "credit_id": "643c59b34d679104c1d7cbc9",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "643c59b94d67910521d7cd93",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "643c59c0d7a70a047b169860",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "643c59ccda10f01b8764f212",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "643c59eb25b9550476f721e2",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2042277,
+          "known_for_department": "Acting",
+          "name": "葉振棠",
+          "original_name": "葉振棠",
+          "popularity": 0.6045,
+          "profile_path": "/1IH4EvS8ERmLpdDaqH3azjN8JCt.jpg",
+          "character": "",
+          "credit_id": "67a8f92d8b718b66c50f5ff2",
+          "order": 23
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Tough Fight",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

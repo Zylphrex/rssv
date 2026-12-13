@@ -1,0 +1,394 @@
+{
+  "canonical_series_id": 499,
+  "title": "二月廿九",
+  "english_title": "Leap Day",
+  "normalized_key": "二月廿九",
+  "md5": "5140e0b513aadd69a20dd4e742b72d5d",
+  "matched": true,
+  "query": "二月廿九",
+  "query_source": "title",
+  "tmdb_id": 103596,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nK1I4fKUKJp95p4dudO8HBeb8il.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10765
+        ],
+        "id": 103596,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "二月廿九",
+        "overview": "張麗紗 Yeesa（吳海昕 飾），2 月 29 日出生的平凡少女。2017 年，Yeesa 於 2 月 28 日為自己慶祝生日，在 11 時 59 分一刻，竟然穿越時空，來到天寒地凍的北海道，過程中遇上和她未來命脈相聯的兩個男人－馬智浩 Ryan（徐天佑 飾）與餘家聰（劉俊謙 飾），兩個香港男生都不約而同地聲稱與她相識。24 小時過去，Yeesa 穿越回到香港，現實卻只過了一秒鐘。Yeesa 發現自己的穿越能力不由自主，而她竟然在現實里重新認識 Ryan 及家聰……命運的齒輪在靜靜地轉動著……",
+        "popularity": 2.0334,
+        "poster_path": "/cLSLAtcFMLceRG7VkueNic6Csrn.jpg",
+        "first_air_date": "2020-03-02",
+        "softcore": false,
+        "name": "二月廿九",
+        "vote_average": 6.8,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/nK1I4fKUKJp95p4dudO8HBeb8il.jpg",
+    "created_by": [
+      {
+        "id": 3012531,
+        "credit_id": "6050346a8c7b0f0028566a78",
+        "name": "羅嘉駿",
+        "original_name": "Law Ka Chun",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      46
+    ],
+    "first_air_date": "2020-03-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/leap-day",
+    "id": 103596,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-03-13",
+    "last_episode_to_air": {
+      "id": 2274542,
+      "name": "知命",
+      "overview": "本集暫時沒有劇情介紹，敬請期待",
+      "vote_average": 7.0,
+      "vote_count": 1,
+      "air_date": "2020-03-13",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 103596,
+      "still_path": "/5tFOFQ8eVOb9yYpaBjb5vTkSsoC.jpg"
+    },
+    "name": "二月廿九",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "二月廿九",
+    "overview": "張麗紗 Yeesa（吳海昕 飾），2 月 29 日出生的平凡少女。2017 年，Yeesa 於 2 月 28 日為自己慶祝生日，在 11 時 59 分一刻，竟然穿越時空，來到天寒地凍的北海道，過程中遇上和她未來命脈相聯的兩個男人－馬智浩 Ryan（徐天佑 飾）與餘家聰（劉俊謙 飾），兩個香港男生都不約而同地聲稱與她相識。24 小時過去，Yeesa 穿越回到香港，現實卻只過了一秒鐘。Yeesa 發現自己的穿越能力不由自主，而她竟然在現實里重新認識 Ryan 及家聰……命運的齒輪在靜靜地轉動著……",
+    "popularity": 2.0334,
+    "poster_path": "/cLSLAtcFMLceRG7VkueNic6Csrn.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-03-02",
+        "episode_count": 10,
+        "id": 151166,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/bsx5ZzfArVYghQhtEtpWYZePNxG.jpg",
+        "season_number": 1,
+        "vote_average": 6.8
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.8,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "Yeesa Cheung",
+          "credit_id": "5ec157e18e2e0000211b53e3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127432,
+          "known_for_department": "Acting",
+          "name": "徐天佑",
+          "original_name": "徐天佑",
+          "popularity": 1.1021,
+          "profile_path": "/6Zl47FGtl0SA0xjsUIKvbZBOmjl.jpg",
+          "character": "Ryan Ma",
+          "credit_id": "5ec157b99979d200212ff857",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217481,
+          "known_for_department": "Acting",
+          "name": "劉俊謙",
+          "original_name": "劉俊謙",
+          "popularity": 1.133,
+          "profile_path": "/3ZWjXWNGz7OVc02qZskFiUt0qVk.jpg",
+          "character": "Yu Ka-chung",
+          "credit_id": "5ec157f48e2e00001f1555b7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "Cheung San",
+          "credit_id": "5ec1580b28723c002046a43b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "Pak Sai-kai 'Brazil Turtle'",
+          "credit_id": "5ec1581fd2147c0022b36c22",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2642177,
+          "known_for_department": "Acting",
+          "name": "麥可怡",
+          "original_name": "Krince Mak",
+          "popularity": 0.1908,
+          "profile_path": "/69zhtqORQXym4MQ5HwJv4Y4xTta.jpg",
+          "character": "Ma Tsz-ching",
+          "credit_id": "5ec1583b9979d200212ffa3f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1195006,
+          "known_for_department": "Acting",
+          "name": "李敏",
+          "original_name": "李敏",
+          "popularity": 1.012,
+          "profile_path": "/w4ylcwDofcpMTaXnoU0BuJfGjHx.jpg",
+          "character": "Fiona Tse",
+          "credit_id": "5ec158543d3557001ddfea29",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2514716,
+          "known_for_department": "Acting",
+          "name": "柯煒林",
+          "original_name": "柯煒林",
+          "popularity": 1.3738,
+          "profile_path": "/6Uv70pPhBZ2C4xVH3WK9HH41LiE.jpg",
+          "character": "Jonathan",
+          "credit_id": "5ec1587228723c002046a4b2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201403,
+          "known_for_department": "Acting",
+          "name": "吳浣儀",
+          "original_name": "吳浣儀",
+          "popularity": 1.3392,
+          "profile_path": "/c5VycQpsANoFGUH0yVjnCHzatgo.jpg",
+          "character": "Lee",
+          "credit_id": "6235c2bb894ed600794c5821",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4891734,
+          "known_for_department": "Acting",
+          "name": "梁嘉進",
+          "original_name": "梁嘉進",
+          "popularity": 0.4424,
+          "profile_path": null,
+          "character": "Leung",
+          "credit_id": "697edb679429317fa3dc9977",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6627905,
+          "known_for_department": "Acting",
+          "name": "Esther So",
+          "original_name": "Esther So",
+          "popularity": 0.1915,
+          "profile_path": null,
+          "character": "Jump Switch",
+          "credit_id": "6af2a61582f20cb0a7ed564e",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2642206,
+          "known_for_department": "Writing",
+          "name": "Yellow Wong",
+          "original_name": "Yellow Wong",
+          "popularity": 0.0648,
+          "profile_path": null,
+          "credit_id": "5ec15ad58e2e0000211b5b48",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3468400,
+          "known_for_department": "Directing",
+          "name": "Steve Law Ka Chun",
+          "original_name": "Steve Law Ka Chun",
+          "popularity": 0.1147,
+          "profile_path": null,
+          "credit_id": "6232a1a4d5191f0049a1694e",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6050591,
+          "known_for_department": "Writing",
+          "name": "蘇莎朗",
+          "original_name": "So Sha-long",
+          "popularity": 0.1563,
+          "profile_path": null,
+          "credit_id": "69a8fabdbf4817fd11049224",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5954365,
+          "known_for_department": "Writing",
+          "name": "李瑞娜",
+          "original_name": "李瑞娜",
+          "popularity": 0.1456,
+          "profile_path": null,
+          "credit_id": "6af69b3f5061bd3f879de508",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt15964514",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 379089,
+      "tvrage_id": null,
+      "wikidata_id": "Q87349562",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "二月廿九",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Leap Day",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "二月廿九",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-PG"
+        }
+      ]
+    }
+  }
+}

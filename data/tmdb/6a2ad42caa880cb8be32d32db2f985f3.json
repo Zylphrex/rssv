@@ -1,0 +1,434 @@
+{
+  "canonical_series_id": 395,
+  "title": "飛狐外傳",
+  "english_title": "Side Story of Fox Volant",
+  "normalized_key": "飛狐外傳",
+  "md5": "6a2ad42caa880cb8be32d32db2f985f3",
+  "matched": true,
+  "query": "飛狐外傳",
+  "query_source": "title",
+  "tmdb_id": 209055,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yAcGs4JSWJqATbtsEEk4vRltnPx.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 209055,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "飞狐外传",
+        "overview": "乾隆年間，少年胡斐為父報仇踏入險象叢生的江湖，從一個有勇無謀的莽撞少年，成長為心繫蒼生、為國為民的一代大俠的故事。在尋仇的路上，胡斐因為打抱不平得罪了惡霸鳳天南，並與鳳天南的女兒天山派女俠袁紫衣產生了一段相愛相殺的悽美愛情。胡斐找到苗人鳳的時候，苗人鳳已經被被陰險的田歸農陷害，眼睛失明。胡斐不願乘人之危，鋌而走險來到藥王谷尋求解藥，在藥王谷結識了毒手藥王的弟子程靈素，兩人發生了一段悽美的故事。隨著線索的不斷浮現，原來殺父仇人另有其人，胡斐逐漸對苗人鳳產生了敬仰之情，胡斐最終除掉了真兇田歸農，大仇得報，最後和袁紫衣合力粉碎了福康安的陰謀。",
+        "popularity": 9.4173,
+        "poster_path": "/1smhhojac4N2KFbPYtBx1K7iyjd.jpg",
+        "first_air_date": "2022-08-31",
+        "softcore": false,
+        "name": "飛狐外傳",
+        "vote_average": 6.1,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yAcGs4JSWJqATbtsEEk4vRltnPx.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2022-08-31",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc00200016zk9d.html",
+    "id": 209055,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2022-10-06",
+    "last_episode_to_air": {
+      "id": 3922462,
+      "name": "程靈素為救胡斐犧牲",
+      "overview": "海蘭弼不顧周鐵鷦等人的阻攔，執意要用火藥炮轟孤島，將此處夷為平地，全然不管福康安的死活。千鈞一發之際，太監總管攜口諭前來，僅有四字“止戈相安”，意思已經很明確，可是海蘭弼依舊無視聖意，正當他下令開炮，好在福康安及時現身。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-10-06",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 209055,
+      "still_path": "/xxwO6OSpffSCbIfJINSkEbKbSQk.jpg"
+    },
+    "name": "飛狐外傳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "飞狐外传",
+    "overview": "乾隆年間，少年胡斐為父報仇踏入險象叢生的江湖，從一個有勇無謀的莽撞少年，成長為心繫蒼生、為國為民的一代大俠的故事。在尋仇的路上，胡斐因為打抱不平得罪了惡霸鳳天南，並與鳳天南的女兒天山派女俠袁紫衣產生了一段相愛相殺的悽美愛情。胡斐找到苗人鳳的時候，苗人鳳已經被被陰險的田歸農陷害，眼睛失明。胡斐不願乘人之危，鋌而走險來到藥王谷尋求解藥，在藥王谷結識了毒手藥王的弟子程靈素，兩人發生了一段悽美的故事。隨著線索的不斷浮現，原來殺父仇人另有其人，胡斐逐漸對苗人鳳產生了敬仰之情，胡斐最終除掉了真兇田歸農，大仇得報，最後和袁紫衣合力粉碎了福康安的陰謀。",
+    "popularity": 9.4173,
+    "poster_path": "/1smhhojac4N2KFbPYtBx1K7iyjd.jpg",
+    "production_companies": [
+      {
+        "id": 74457,
+        "logo_path": "/mPsCbXC5k20bpKErrbOQd1fG0L7.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      },
+      {
+        "id": 84946,
+        "logo_path": "/8wrAXwrNZ5zHImKb0SyVLQbXkaM.png",
+        "name": "Tencent Penguin Pictures",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-08-31",
+        "episode_count": 40,
+        "id": 306384,
+        "name": "飛狐外傳",
+        "overview": "乾隆年間，少年胡斐為父報仇踏入險象叢生的江湖，從一個有勇無謀的莽撞少年，成長為心系蒼生、為國為民的一代大俠的故事。在尋仇的路上，胡斐因為打抱不平得罪了惡霸鳳天南，並與鳳天南的女兒天山派女俠袁紫衣產生了一段相愛相殺的淒美愛情。胡斐找到苗人鳳的時候，苗人鳳已經被被陰險的田歸農陷害，眼睛失明。胡斐不願乘人之危，鋌而走險來到藥王谷尋求解藥，在藥王谷結識了毒手藥王的弟子程靈素，兩人發生了一段淒美的故事。隨著線索的不斷浮現，原來殺父仇人另有其人，胡斐逐漸對苗人鳳產生了敬仰之情，胡斐最終除掉了真兇田歸農，大仇得報，最後和袁紫衣合力粉碎了福康安的陰謀。",
+        "poster_path": "/4zLnF9fLhsWMBaPCmmY1ZIriRey.jpg",
+        "season_number": 1,
+        "vote_average": 2.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.1,
+    "vote_count": 8,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 17385,
+          "known_for_department": "Acting",
+          "name": "秦俊傑",
+          "original_name": "秦俊杰",
+          "popularity": 2.3226,
+          "profile_path": "/iYdwWhvd4QuipsNkeB3XzFa27jo.jpg",
+          "character": "Hu Fei /Hu Yidao",
+          "credit_id": "630b37f963536a008272e4c8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1855300,
+          "known_for_department": "Acting",
+          "name": "梁潔",
+          "original_name": "梁洁",
+          "popularity": 1.8874,
+          "profile_path": "/pYYvBkKizMO8vulvZNNdqEkEYPL.jpg",
+          "character": "Yuan Ziyi",
+          "credit_id": "630b38120398ab007a29e088",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1737082,
+          "known_for_department": "Acting",
+          "name": "邢菲",
+          "original_name": "邢菲",
+          "popularity": 1.7487,
+          "profile_path": "/pQaUc5pJRaGwD8iwwzY1Z2YbrEj.jpg",
+          "character": "Cheng Lingsu",
+          "credit_id": "630b382bb3e627007d4548e2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2296491,
+          "known_for_department": "Acting",
+          "name": "林雨申",
+          "original_name": "林雨申",
+          "popularity": 1.4954,
+          "profile_path": "/qDxvfC4GiM0rrEo22oWgxAAwm4a.jpg",
+          "character": "Miao Renfeng",
+          "credit_id": "630b3885ca7ec6007bcd30b7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1777095,
+          "known_for_department": "Acting",
+          "name": "黃夢瑩",
+          "original_name": "Maggie Huang",
+          "popularity": 0.7904,
+          "profile_path": "/ePUdPVMnJWPV6TVBYRYrTaM6iAB.jpg",
+          "character": "Nan Lan",
+          "credit_id": "630b38b7d051d9009227137c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1599900,
+          "known_for_department": "Acting",
+          "name": "海鈴",
+          "original_name": "海铃",
+          "popularity": 1.4712,
+          "profile_path": "/zIvCjzsRIDbLOXd4dy7xlxDht2f.jpg",
+          "character": "Ma Chunhua",
+          "credit_id": "630b38dde18b97007bdb0e66",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 122822,
+          "known_for_department": "Acting",
+          "name": "翁虹",
+          "original_name": "翁虹",
+          "popularity": 1.3368,
+          "profile_path": "/tipKKgJYkbVPyD8AeCyZe3o3QXi.jpg",
+          "character": "Fu Jin",
+          "credit_id": "630b392763536a008272e50d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2337443,
+          "known_for_department": "Acting",
+          "name": "何潤東",
+          "original_name": "何润东",
+          "popularity": 2.606,
+          "profile_path": "/7zXa53TqSE0jU5HWeF3K8iweC19.jpg",
+          "character": "Tian Guinong",
+          "credit_id": "630b3975dcb6a3008359bb6b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258371,
+          "known_for_department": "Acting",
+          "name": "黑子",
+          "original_name": "黑子",
+          "popularity": 2.6424,
+          "profile_path": "/b7coEiCPXOwkIj92WGxK8zcCP6r.jpg",
+          "character": "Feng Tiannan",
+          "credit_id": "630b398eb7d352007bca93f7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254217,
+          "known_for_department": "Acting",
+          "name": "劉雪華",
+          "original_name": "劉雪華",
+          "popularity": 2.2075,
+          "profile_path": null,
+          "character": "Madame Shang",
+          "credit_id": "67a52b681fcbfee54d2fe81f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2062754,
+          "known_for_department": "Acting",
+          "name": "趙櫻子",
+          "original_name": "Zhao Yingzi",
+          "popularity": 1.0126,
+          "profile_path": "/91eFPEQyGaKrGtty22ISjy1nrwL.jpg",
+          "character": "Madame Hu",
+          "credit_id": "67a52b831fcbfee54d2fe827",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2225195,
+          "known_for_department": "Acting",
+          "name": "劉瑜峰",
+          "original_name": "刘瑜峰",
+          "popularity": 0.6592,
+          "profile_path": "/b0lZFNUpoqMSoSsDz4DwLzw1UY7.jpg",
+          "character": "Shang Baozhen",
+          "credit_id": "67b055e8ddbc64cc91361e77",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1671010,
+          "known_for_department": "Acting",
+          "name": "赫子銘",
+          "original_name": "赫子铭",
+          "popularity": 1.134,
+          "profile_path": "/yh7CS770lyowIDMgNtPF10q8zps.jpg",
+          "character": "Xu Zheng",
+          "credit_id": "67b055f34fddfd52e335aafc",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1882289,
+          "known_for_department": "Acting",
+          "name": "聯奕名",
+          "original_name": "连奕名",
+          "popularity": 1.3524,
+          "profile_path": "/pkMqdrBLzYe2fogV0ClvOkP2V1R.jpg",
+          "credit_id": "630b3ea70f5265007aac428a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2392817,
+          "known_for_department": "Writing",
+          "name": "湯佳羽",
+          "original_name": "Tang Jiayu",
+          "popularity": 0.0066,
+          "profile_path": null,
+          "credit_id": "630b3ede0f5265008266877f",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67218,
+          "known_for_department": "Writing",
+          "name": "金庸",
+          "original_name": "金庸",
+          "popularity": 1.6139,
+          "profile_path": "/7zpS5byvvwtKYqDrfirFThofhS3.jpg",
+          "credit_id": "67ce677246d50f08cf2aa18a",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 424115,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Fei Hu Wai Zhuan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "飛狐外傳",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "ES",
+          "title": "La Historia Secundaria de Fox Volant",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "داستان روباه پرنده",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "روباه پرنده جوان",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "داستان جانبی روباه پرنده",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "飛狐外伝（ひこがいでん） レガシー・オブ・ヒーロー",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "飛狐外伝 レガシー・オブ・ヒーロー",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "飛狐外傳",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Young Flying Fox",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

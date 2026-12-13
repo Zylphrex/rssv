@@ -1,0 +1,344 @@
+{
+  "canonical_series_id": 41,
+  "title": "男人勿近",
+  "english_title": "A Tale of One City (1991)",
+  "normalized_key": "男人勿近",
+  "md5": "97e635d59f5f800833e64924ad4d98f2",
+  "matched": true,
+  "query": "男人勿近",
+  "query_source": "title",
+  "tmdb_id": 109841,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h8WFsAWATllx57eWj4gcjuOLiO7.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 109841,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "男人勿近",
+        "overview": "脱城龍 (張兆輝飾) 自幼被母遺棄於九龍城寨，後被城寨中開設牙醫舖的脱可喜 (曾近榮飾) 和麥妹 (蘇杏璇飾) 兩夫婦收養，城龍與可喜的親兒脱城津 (鄭伊健飾) 情如親兄弟，一家生活愉快融洽。\n\n城龍自小便染上口吃的陋習，甚感自卑，由求學階段至掛牌成為牙醫，事事並不如意，就是診所開張的第一天，湯紀君 (李婉華飾) 的男友求醫時，因心臟病而暴斃，令城龍的診所暫停營業。另一方面，男友之死亦揭開紀君背後辛酸一頁，紀君曾與數名男友來往，最後皆不了了之，此事被長洲一些好事之徒稱之為「劏豬凳」。\n\n城寨遷拆，令城龍一家搬入長洲居住，與紀君及其父湯鵬 (光毅飾) 成為鄰居。城津追求紀君時，常遇倒黴事，使城津對紀君畏而遠之。紀君的好友吳芷雅 (黎海珊飾) 乃城津公司的老闆女，為了替紀君報被拋棄之仇，刻意為難城津，最後卻成為情侶。\n\n城龍、紀君兩個當黑、失意的人，機緣下走在一起，互相開解，愛意萌生。",
+        "popularity": 4.3073,
+        "poster_path": "/eS9SBXsQXHY23p1ANuoeqtnHwNw.jpg",
+        "first_air_date": "1991-06-06",
+        "softcore": false,
+        "name": "男人勿近",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/h8WFsAWATllx57eWj4gcjuOLiO7.jpg",
+    "created_by": [
+      {
+        "id": 1251225,
+        "credit_id": "648d13d8c3c89100cad9b8b6",
+        "name": "潘嘉德",
+        "original_name": "潘嘉德",
+        "gender": 2,
+        "profile_path": "/avo9VJEvk2KhI8i6nrFLvU2edPS.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1991-06-06",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/taleofonecitya_123965/TALE-OF-ONE-CITY%2C-A/",
+    "id": 109841,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1991-07-03",
+    "last_episode_to_air": {
+      "id": 4425692,
+      "name": "城龍懷疑患上絕症",
+      "overview": "芷雅等誤會震波已死，為他舉行喪禮，才發現震波已痛改前非，做了神父，眾人才稍感安慰。芷雅提議欲與城津結婚，藉此拖延紀君之離港日期，城津無奈答允。湯鵬受不住露露相求，製造機會讓城龍與紀君見面，但紀君始終不肯接受城龍之解釋。\n\n芷雅與城津欲在結婚之日灌醉紀君，阻延搭機時間，卻弄巧反拙，二人雙雙醉倒，紀君依時出發，城龍盡最後努力，終令紀君原諒他。城龍與紀君籌辦婚事之際，城龍突然腰痛不止，醫生檢驗後懷疑他患上癌症，紀君不得不懷疑自己是否命硬剋夫，為城龍安危著想，紀君欲自動退出，解除婚約，經龍及其家人一番苦勸下，紀君才打消這念頭，城龍與紀君終結為夫婦，與此同時檢驗報告亦顯示城龍沒患上絕症。\n\n一日，律師突往脱家宣佈委託人妹之大筆遺產，眾人始知城龍乃可喜與妓女喜之兒子，故城龍可繼承大筆遺產，麥妹突然驚聞此消息後怒氣難消！\n\n城龍與紀君婚後欲乘飛機往度蜜月，起飛不久即遇上氣流，幸仍安然到達目的地。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1991-07-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 109841,
+      "still_path": null
+    },
+    "name": "男人勿近",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "男人勿近",
+    "overview": "脱城龍 (張兆輝飾) 自幼被母遺棄於九龍城寨，後被城寨中開設牙醫舖的脱可喜 (曾近榮飾) 和麥妹 (蘇杏璇飾) 兩夫婦收養，城龍與可喜的親兒脱城津 (鄭伊健飾) 情如親兄弟，一家生活愉快融洽。\n\n城龍自小便染上口吃的陋習，甚感自卑，由求學階段至掛牌成為牙醫，事事並不如意，就是診所開張的第一天，湯紀君 (李婉華飾) 的男友求醫時，因心臟病而暴斃，令城龍的診所暫停營業。另一方面，男友之死亦揭開紀君背後辛酸一頁，紀君曾與數名男友來往，最後皆不了了之，此事被長洲一些好事之徒稱之為「劏豬凳」。\n\n城寨遷拆，令城龍一家搬入長洲居住，與紀君及其父湯鵬 (光毅飾) 成為鄰居。城津追求紀君時，常遇倒黴事，使城津對紀君畏而遠之。紀君的好友吳芷雅 (黎海珊飾) 乃城津公司的老闆女，為了替紀君報被拋棄之仇，刻意為難城津，最後卻成為情侶。\n\n城龍、紀君兩個當黑、失意的人，機緣下走在一起，互相開解，愛意萌生。",
+    "popularity": 4.3073,
+    "poster_path": "/eS9SBXsQXHY23p1ANuoeqtnHwNw.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1991-06-06",
+        "episode_count": 20,
+        "id": 162781,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/qBh1nuw6pIJPOGq2NgUWCUZlZ9n.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "642af7dca3e4ba3248d84c14",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1171386,
+          "known_for_department": "Acting",
+          "name": "李婉華",
+          "original_name": "李婉華",
+          "popularity": 1.4125,
+          "profile_path": "/qhewnFSse7fTMzBfy3dOoN6sCDw.jpg",
+          "character": "",
+          "credit_id": "642af7e4fc653800d3c9cdb8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21909,
+          "known_for_department": "Acting",
+          "name": "鄭伊健",
+          "original_name": "鄭伊健",
+          "popularity": 2.4236,
+          "profile_path": "/dS42D99itm6n5ROUoGxJFRH802j.jpg",
+          "character": "",
+          "credit_id": "642af7eb01b1ca00777b9feb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "642af7f58de0ae00f4c13867",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1347052,
+          "known_for_department": "Acting",
+          "name": "黎海珊",
+          "original_name": "黎海珊",
+          "popularity": 1.0087,
+          "profile_path": "/k6iU6hT8j8wHXtbdBKdWonsDslo.jpg",
+          "character": "",
+          "credit_id": "642af7feac8e6b00d32b3ce3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "642af8069cc67b059cc53129",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413335,
+          "known_for_department": "Acting",
+          "name": "曾近榮",
+          "original_name": "曾近榮",
+          "popularity": 0.8561,
+          "profile_path": "/hAXDDF6WFdpDC3c4KfHNgYm4xq2.jpg",
+          "character": "",
+          "credit_id": "642af847fc653800779c7ba1",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148750,
+          "known_for_department": "Acting",
+          "name": "柳影虹",
+          "original_name": "Katherine Lau Ying-Hung",
+          "popularity": 0.855,
+          "profile_path": "/wKmiAlnuDjAmnwe9FVGLoLBPCsj.jpg",
+          "character": "",
+          "credit_id": "6441aae8fcec2e04bdd911d6",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "6441aaf1e2bca804b542f585",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "6441aaf8cee2f6044b359188",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394862,
+          "known_for_department": "Acting",
+          "name": "李煒棋",
+          "original_name": "李煒棋",
+          "popularity": 0.509,
+          "profile_path": "/uAFNP3FfyAxTC879WuhEAuAa99f.jpg",
+          "character": "",
+          "credit_id": "6441aafeb3f6f505269d8d49",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "6441ab04cee2f6044b35918c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "",
+          "credit_id": "6441ab0d651fcf04dc9c28d2",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "A Tale of One City",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

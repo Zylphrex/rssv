@@ -1,0 +1,175 @@
+{
+  "canonical_series_id": 214,
+  "title": "正印冤家",
+  "english_title": "THE CURTAIN RISES (1987)",
+  "normalized_key": "正印冤家",
+  "md5": "be17c40dff20220e28f7768d575b0821",
+  "matched": true,
+  "query": "正印冤家",
+  "query_source": "title",
+  "tmdb_id": 238476,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 238476,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "正印冤家",
+        "overview": "雲與艷本來一生一旦，是粵劇界非常合拍的好拍檔，但後來卻因故反目，成為一對冤家。雲因為嫁了富家子而息影，之後二人斷絕來往；而紅則因生活需要，依然做正印花旦。電視台想找雲與艷一起做慈視義演，終令二人再走在一起。艷與夫關係惡劣，令她與女兒蚊關係亦緊張，女兒怪母親不肯認父親，令艷十分難為。而艷本身亦與一警察志交往，感情甚佳。蚊愛上了一花花公子，對方卻不想與她長久在一起，終於將她拋棄，令她傷心不已。後來志被人殺死，雲被情人所害淪為被告頂罪，雲若要無罪獲釋，必須得艷之口供幫助，最後雲無罪釋放，並與艷和好如初。",
+        "popularity": 1.1116,
+        "poster_path": "/lqvy1xUMJdWqKkiXx0j69t6KOZ6.jpg",
+        "first_air_date": "1987-11-23",
+        "softcore": false,
+        "name": "正印冤家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1987-11-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 238476,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1987-11-23",
+    "last_episode_to_air": {
+      "id": 4876709,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1987-11-23",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 238476,
+      "still_path": null
+    },
+    "name": "正印冤家",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "正印冤家",
+    "overview": "雲與艷本來一生一旦，是粵劇界非常合拍的好拍檔，但後來卻因故反目，成為一對冤家。雲因為嫁了富家子而息影，之後二人斷絕來往；而紅則因生活需要，依然做正印花旦。電視台想找雲與艷一起做慈視義演，終令二人再走在一起。艷與夫關係惡劣，令她與女兒蚊關係亦緊張，女兒怪母親不肯認父親，令艷十分難為。而艷本身亦與一警察志交往，感情甚佳。蚊愛上了一花花公子，對方卻不想與她長久在一起，終於將她拋棄，令她傷心不已。後來志被人殺死，雲被情人所害淪為被告頂罪，雲若要無罪獲釋，必須得艷之口供幫助，最後雲無罪釋放，並與艷和好如初。",
+    "popularity": 1.1116,
+    "poster_path": "/lqvy1xUMJdWqKkiXx0j69t6KOZ6.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "1987-11-23",
+        "episode_count": 20,
+        "id": 363484,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 238842,
+          "known_for_department": "Acting",
+          "name": "李影",
+          "original_name": "Violet Lee Ying",
+          "popularity": 0.7256,
+          "profile_path": "/g4UC2sA8BM1qPThHvy0aQSXZxC8.jpg",
+          "character": "肖艳侬",
+          "credit_id": "65410c6333a533014d46bb1f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 541233,
+          "known_for_department": "Acting",
+          "name": "羅明珠",
+          "original_name": "羅明珠",
+          "popularity": 0.8138,
+          "profile_path": "/xu0V3eljqBRABcweanqb0cbOT5.jpg",
+          "character": "童真",
+          "credit_id": "65410c71eec5b500c78f4bc4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1365929,
+          "known_for_department": "Acting",
+          "name": "陳美琪",
+          "original_name": "陳美琪",
+          "popularity": 1.3456,
+          "profile_path": "/v1D3ivMbCKcLr5Md2XclhtCZnAu.jpg",
+          "character": "楚行云",
+          "credit_id": "65410c7b33a533010b2ee3f8",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

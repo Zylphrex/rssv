@@ -1,0 +1,339 @@
+{
+  "canonical_series_id": 554,
+  "title": "婚內情",
+  "english_title": "Till Death Do Us Part",
+  "normalized_key": "婚內情",
+  "md5": "ec43ccd66326efbd938e8eb95d2bbc6c",
+  "matched": true,
+  "query": "婚內情",
+  "query_source": "title",
+  "tmdb_id": 117252,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hzcGTqcYVpIudSBllMYod9YbT61.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 117252,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "婚內情",
+        "overview": "藝術品商人兼收藏家馬淑湘與丈夫孫逸結婚二十週年，決定委託插畫師許或然將她和孫逸共同走過的這些年畫成十幅畫作，以作紀念。籌備期間，孫逸及許或然漸生情愫。馬淑湘發現二人關係後，找回多年沒有聯絡的妹妹馬淑媛協助自己力挽狂瀾。另一方面，馬淑湘與一直暗戀她的主診醫生林若德也發展出一段親密關係。",
+        "popularity": 4.3129,
+        "poster_path": "/2RPJvCDhSvBh1vvXED7DUZGxu6w.jpg",
+        "first_air_date": "2019-04-29",
+        "softcore": false,
+        "name": "婚內情",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hzcGTqcYVpIudSBllMYod9YbT61.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23,
+      43
+    ],
+    "first_air_date": "2019-04-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/till-death-do-us-part",
+    "id": 117252,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-06-09",
+    "last_episode_to_air": {
+      "id": 2849694,
+      "name": "第 31 集",
+      "overview": "湘收到了孫逸與許或然婚禮的請帖，心如刀割。婚禮當天，若德欲與湘更進一步，但卻發現已昏迷了的湘。婚禮上，新娘不知所蹤，真相逐步揭示，揭開逸所種下的惡果。婚姻關係中有人得到最愛，有人不，但又有多少天長地久是真的？\n\n從此愉快地一起生活，只是一個寓言。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-06-09",
+      "episode_number": 31,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 117252,
+      "still_path": null
+    },
+    "name": "婚內情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 31,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "婚內情",
+    "overview": "藝術品商人兼收藏家馬淑湘與丈夫孫逸結婚二十週年，決定委託插畫師許或然將她和孫逸共同走過的這些年畫成十幅畫作，以作紀念。籌備期間，孫逸及許或然漸生情愫。馬淑湘發現二人關係後，找回多年沒有聯絡的妹妹馬淑媛協助自己力挽狂瀾。另一方面，馬淑湘與一直暗戀她的主診醫生林若德也發展出一段親密關係。",
+    "popularity": 4.3129,
+    "poster_path": "/2RPJvCDhSvBh1vvXED7DUZGxu6w.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-04-29",
+        "episode_count": 31,
+        "id": 177816,
+        "name": "第 1 季",
+        "overview": "藝術品商人兼收藏家馬淑湘與丈夫孫逸結婚二十週年，決定委託插畫師許或然將她和孫逸共同走過的這些年畫成十幅畫作，以作紀念。籌備期間，孫逸及許或然漸生情愫。馬淑湘發現二人關係後，找回多年沒有聯絡的妹妹馬淑媛協助自己力挽狂瀾。另 一方面，馬淑湘與一直暗戀她的主診醫生林若德也發展出一段親密關係。",
+        "poster_path": "/2RPJvCDhSvBh1vvXED7DUZGxu6w.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "Ma Shuxiang",
+          "credit_id": "6069a60e0c3ec8006e7fe383",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "Sun Yi",
+          "credit_id": "6069a63a0d2f5300293095ff",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1674433,
+          "known_for_department": "Acting",
+          "name": "談善言",
+          "original_name": "談善言",
+          "popularity": 0.8782,
+          "profile_path": "/ynHaIWDDZ9saWz7xC7QG78XUCEJ.jpg",
+          "character": "Xu Huoran",
+          "credit_id": "6069a65712c604005731b99b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "Ma Shuyuan",
+          "credit_id": "6069a6aaebb99d007029dcb2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1282640,
+          "known_for_department": "Acting",
+          "name": "林德信",
+          "original_name": "Alex Lam Tak-Shun",
+          "popularity": 0.7476,
+          "profile_path": "/she3Gt5LTnD8mMtDiDEHunB80Ra.jpg",
+          "character": "Lin Ruode",
+          "credit_id": "6069a6c8124c8d0078d2e1ba",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6107517,
+          "known_for_department": "Writing",
+          "name": "黃安培",
+          "original_name": "Anson Wong On-Pui",
+          "popularity": 0.1318,
+          "profile_path": null,
+          "credit_id": "69cb6015b8c81118284bffd5",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2726421,
+          "known_for_department": "Writing",
+          "name": "曾憲寧",
+          "original_name": "曾憲寧",
+          "popularity": 0.235,
+          "profile_path": "/6AaAA2DF3KCpZJHEoFOSX83Lm0Q.jpg",
+          "credit_id": "69e4604ea3d7f30cb665c4fb",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3459039,
+          "known_for_department": "Directing",
+          "name": "劉國瑞",
+          "original_name": "Lau Kok-Rui",
+          "popularity": 0.1422,
+          "profile_path": "/A8b64DX4nzp1loT4BI2DYwtLMyk.jpg",
+          "credit_id": "69e4605f780c9dcfb84b2f03",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3270611,
+          "known_for_department": "Writing",
+          "name": "楊兩全",
+          "original_name": "楊兩全",
+          "popularity": 0.5799,
+          "profile_path": "/h3xgS5KpQZHQNyI1RFqOPBmDnsW.jpg",
+          "credit_id": "69e46070780c9dcfb84b2f06",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5855713,
+          "known_for_department": "Directing",
+          "name": "麥家威",
+          "original_name": "Mak Ka Wai",
+          "popularity": 0.1528,
+          "profile_path": null,
+          "credit_id": "69e4608eeda543689065c55e",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2726421,
+          "known_for_department": "Writing",
+          "name": "曾憲寧",
+          "original_name": "曾憲寧",
+          "popularity": 0.235,
+          "profile_path": "/6AaAA2DF3KCpZJHEoFOSX83Lm0Q.jpg",
+          "credit_id": "69e4609cb6f879d87d7a0705",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3459039,
+          "known_for_department": "Directing",
+          "name": "劉國瑞",
+          "original_name": "Lau Kok-Rui",
+          "popularity": 0.1422,
+          "profile_path": "/A8b64DX4nzp1loT4BI2DYwtLMyk.jpg",
+          "credit_id": "69e460aaef262add1f4b2f2f",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6152190,
+          "known_for_department": "Camera",
+          "name": "Chiu Yun Sum",
+          "original_name": "Chiu Yun Sum",
+          "popularity": 0.0753,
+          "profile_path": null,
+          "credit_id": "69e4613965647a0e994b2fb0",
+          "department": "Camera",
+          "job": "Director of Photography"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Till Death Do Us Part",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

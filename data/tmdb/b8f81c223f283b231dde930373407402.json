@@ -1,0 +1,379 @@
+{
+  "canonical_series_id": 788,
+  "title": "楊貴妃",
+  "english_title": "Lady Young",
+  "normalized_key": "楊貴妃",
+  "md5": "b8f81c223f283b231dde930373407402",
+  "matched": true,
+  "query": "楊貴妃",
+  "query_source": "title",
+  "tmdb_id": 79096,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n7nq3QKUbCKIA9m7fVp9B4aEELm.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 79096,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "楊貴妃秘史",
+        "overview": "西元 736 年，一個叫楊玉環的女孩兒（殷桃），出現在唐明皇（黃秋生）的面前，皇帝如痴如迷地愛上了她，他們都熱愛音樂舞蹈詩歌，他們越愛越深、不可自拔，他們的愛情經歷了大唐皇朝由盛而衰，終於成了一幕悲劇…",
+        "popularity": 9.2825,
+        "poster_path": "/sOuuGitjWEzR6WKLExZtNJycBuy.jpg",
+        "first_air_date": "2010-04-27",
+        "softcore": false,
+        "name": "楊貴妃秘史",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qm08j1tGhQX0Cqm64yGiBhdMlCS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 108222,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "楊貴妃",
+        "overview": "孤女楊玉環（向海嵐飾）天生麗質，一次機緣讓她初遇風流倜儻的唐玄宗（江華飾），兩人情愫暗生。幾經波折，楊玉環被玄宗招為才人，初入宮廷之內。風華絕色又舞姿艷壓羣芳的楊玉環，很快成為玄宗的寵妃，卻遭來宮廷妃嬪等人的妒忌和陷害。武惠妃（郭少藝飾）假言相好，卻暗中對楊玉環加以陷害，更挑撥楊玉環與梅妃（吳美珩飾）之間恩怨，造成兩妃爭寵的局面。另一方面，楊玉環的堂兄楊國忠（曾偉權飾）在朝中穩步高昇，卻惹來李林甫（郭峯飾）的抗衡，更促成安祿山（阮兆祥飾）叛變，由此揭開歷史上著名的「安史之亂」。\n\n本部由香港無線電視製作的二十集古裝電視劇《楊貴妃》，再次演繹一代美人楊玉環的人物傳記故事。多年來，這位堪稱大唐第一美女的傳奇女子楊玉環，曾被多次搬上戲劇、電視等螢幕舞台，此劇也是無線電視拍攝製作的第二部同名劇集，由莊偉建監制，江華、向海嵐領銜主演。",
+        "popularity": 2.9404,
+        "poster_path": "/4B2XR48nUGkMd7GZwchtcplRZpu.jpg",
+        "first_air_date": "2000-02-21",
+        "softcore": false,
+        "name": "楊貴妃",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5hFUa6c8MSMkywLSwYmTUnBnt63.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 203891,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "杨贵妃外传",
+        "overview": "該劇主要描述在歷史上著名的馬嵬坡兵變中，楊貴妃被救，逃往揚州，東渡日本以及唐明皇與楊貴妃的愛情故事。該劇一反“女人是禍水”的傳統觀點，洗去了壓在楊貴妃身上的歷史沉冤，給唐明皇和楊貴妃作出了新的評價。\n\n1989 年峨眉電影製片廠影視公司、汕頭音像總公司聯合錄製，汕頭音像出版社出版發行。",
+        "popularity": 0.7781,
+        "poster_path": "/tdeTD26GQLRnAEn2BD7NyNXqdUA.jpg",
+        "first_air_date": "1994-02-15",
+        "softcore": false,
+        "name": "楊貴妃外傳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/n7nq3QKUbCKIA9m7fVp9B4aEELm.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      47
+    ],
+    "first_air_date": "2010-04-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 79096,
+    "in_production": true,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2010-06-20",
+    "last_episode_to_air": {
+      "id": 6014972,
+      "name": "第 50 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-06-20",
+      "episode_number": 50,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 79096,
+      "still_path": null
+    },
+    "name": "楊貴妃秘史",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 952,
+        "logo_path": "/zJQHSCwHcIGNQlHptJRZpUX88Ro.png",
+        "name": "Hunan Television",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 50,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "楊貴妃秘史",
+    "overview": "西元 736 年，一個叫楊玉環的女孩兒（殷桃），出現在唐明皇（黃秋生）的面前，皇帝如痴如迷地愛上了她，他們都熱愛音樂舞蹈詩歌，他們越愛越深、不可自拔，他們的愛情經歷了大唐皇朝由盛而衰，終於成了一幕悲劇…",
+    "popularity": 9.2825,
+    "poster_path": "/sOuuGitjWEzR6WKLExZtNJycBuy.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2010-04-27",
+        "episode_count": 50,
+        "id": 103003,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "",
+          "credit_id": "61021480f706de0026be0a4d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1562575,
+          "known_for_department": "Acting",
+          "name": "殷桃",
+          "original_name": "殷桃",
+          "popularity": 2.8038,
+          "profile_path": "/iSHgfG1hp3oTL1EklP3GTRZ4PC0.jpg",
+          "character": "",
+          "credit_id": "610214cd4284ea00463a10aa",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 93990,
+          "known_for_department": "Acting",
+          "name": "葉璇",
+          "original_name": "叶璇",
+          "popularity": 1.8642,
+          "profile_path": "/9mUtU7rYbYYEBytDv98tXHTGVrN.jpg",
+          "character": "",
+          "credit_id": "610214eba84a47005f1f7163",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 429401,
+          "known_for_department": "Acting",
+          "name": "謝鶴群",
+          "original_name": "Ho-Kwan Tse",
+          "popularity": 0.4665,
+          "profile_path": "/amz22nCvRXbSnrEF38PrzIK2598.jpg",
+          "character": "",
+          "credit_id": "610215010cd32a002fd58d44",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 133957,
+          "known_for_department": "Acting",
+          "name": "王洛勇",
+          "original_name": "王洛勇",
+          "popularity": 1.3199,
+          "profile_path": "/8Zb1b2YHxwzy6RlQhFk1HAMKU4h.jpg",
+          "character": "",
+          "credit_id": "610215174e52ed002ea453ab",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2092598,
+          "known_for_department": "Acting",
+          "name": "石筱群",
+          "original_name": "Xiaoqun Shi",
+          "popularity": 0.4783,
+          "profile_path": "/yHWC9kJqy6Jyc1Kqnjwhehsi0My.jpg",
+          "character": "",
+          "credit_id": "6102152c22931a004514ab7a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83631,
+          "known_for_department": "Acting",
+          "name": "徐錦江",
+          "original_name": "徐錦江",
+          "popularity": 4.4257,
+          "profile_path": "/cMz6Cnd16AQRSnYwVAW5KH6SKxb.jpg",
+          "character": "",
+          "credit_id": "610215e41684f70046ccd384",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1086250,
+          "known_for_department": "Acting",
+          "name": "張頌文",
+          "original_name": "张颂文",
+          "popularity": 1.9542,
+          "profile_path": "/niMrmo5vkWJVcIwIt7rgmXPTBPi.jpg",
+          "character": "",
+          "credit_id": "61021607db72c03bfb25c917",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276624,
+          "known_for_department": "Acting",
+          "name": "李承鉉",
+          "original_name": "李承炫",
+          "popularity": 1.5255,
+          "profile_path": "/s7JlCO6C9lyXk4v3DIs5uACGmG.jpg",
+          "character": "",
+          "credit_id": "610216d14e52ed002ea4585e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2062755,
+          "known_for_department": "Acting",
+          "name": "鄔靖靖",
+          "original_name": "Wu Jingjing",
+          "popularity": 0.6347,
+          "profile_path": "/8EiJ0o362kCtkScufikVTT5Dr15.jpg",
+          "character": "",
+          "credit_id": "66fafc731c5df25f10d022ce",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1185787,
+          "known_for_department": "Acting",
+          "name": "柳巖",
+          "original_name": "柳岩",
+          "popularity": 3.469,
+          "profile_path": "/v51CzFQ7kiyLE8sZwKPNCNftpYi.jpg",
+          "character": "张良娣",
+          "credit_id": "69d6673b7f97889042cc0b5a",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1789804,
+          "known_for_department": "Directing",
+          "name": "尤小剛",
+          "original_name": "You Xiaogang",
+          "popularity": 0.4384,
+          "profile_path": "/cAriLj6HKhFkMPF7ruFbb0aHaUW.jpg",
+          "credit_id": "61021403a84a4700462e70cf",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2935831,
+          "known_for_department": "Writing",
+          "name": "張建偉",
+          "original_name": "Zhang Jianwei",
+          "popularity": 0.3184,
+          "profile_path": "/4G952cb3gJFofYWQEpMnKmoVkMA.jpg",
+          "credit_id": "6102142f0a517c0073024478",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt6363176",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q7746793",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "杨贵妃秘史",
+          "type": "Simplified"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Secret History of Concubine Yang",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

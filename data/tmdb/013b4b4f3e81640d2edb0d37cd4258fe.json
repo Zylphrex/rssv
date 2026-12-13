@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 775,
+  "title": "情牽百子櫃",
+  "english_title": "A Herbalist Affair",
+  "normalized_key": "情牽百子櫃",
+  "md5": "013b4b4f3e81640d2edb0d37cd4258fe",
+  "matched": true,
+  "query": "情牽百子櫃",
+  "query_source": "title",
+  "tmdb_id": 43244,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fNZGQqmAvIEDKWuQQVxvjfjfLVE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 43244,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "en",
+        "original_name": "情牽百子櫃",
+        "overview": "張二輝（郭晉安 飾）是典型的香港人，拼搏上進，總希望在最短的時間內賺到最多的錢。新來的女秘書阿 bee（佘詩曼 飾）俏麗可人，二輝看她身上衣物不似尋常人家，誤以為她是老闆情婦。搞了一個大烏龍後發現原來她是老闆的千金，來公司當女秘書是為了從低做起，不靠父蔭生存。如同所有愛情的起源一樣，他們成為了鬥氣冤家。然而天意弄人，這邊二輝的爺爺由於健康狀況不佳，渴望孫子回上海尋找當年父親拋棄的妻兒；那邊阿 bee 的父親由於生意失敗，欲利用阿 bee 跟對手兒子聯婚改變公司危機。這對情人的關係岌岌可危。",
+        "popularity": 4.5786,
+        "poster_path": "/p7P49DcvNu5vvgIVtrQYXyPiMBO.jpg",
+        "first_air_date": "2002-03-11",
+        "softcore": false,
+        "name": "情牽百子櫃",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fNZGQqmAvIEDKWuQQVxvjfjfLVE.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2002-03-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 43244,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2002-04-05",
+    "last_episode_to_air": {
+      "id": 887058,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2002-04-05",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 43244,
+      "still_path": null
+    },
+    "name": "情牽百子櫃",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "en",
+    "original_name": "情牽百子櫃",
+    "overview": "張二輝（郭晉安 飾）是典型的香港人，拼搏上進，總希望在最短的時間內賺到最多的錢。新來的女秘書阿 bee（佘詩曼 飾）俏麗可人，二輝看她身上衣物不似尋常人家，誤以為她是老闆情婦。搞了一個大烏龍後發現原來她是老闆的千金，來公司當女秘書是為了從低做起，不靠父蔭生存。如同所有愛情的起源一樣，他們成為了鬥氣冤家。然而天意弄人，這邊二輝的爺爺由於健康狀況不佳，渴望孫子回上海尋找當年父親拋棄的妻兒；那邊阿 bee 的父親由於生意失敗，欲利用阿 bee 跟對手兒子聯婚改變公司危機。這對情人的關係岌岌可危。",
+    "popularity": 4.5786,
+    "poster_path": "/p7P49DcvNu5vvgIVtrQYXyPiMBO.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2002-03-11",
+        "episode_count": 20,
+        "id": 52724,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "Cheung Yee Fai",
+          "credit_id": "5259647d760ee3466199c996",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Ng Sin Yu",
+          "credit_id": "5259647d760ee3466199c976",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "Choi Chi Wah",
+          "credit_id": "5259647d760ee3466199c986",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Cheung Si Sung",
+          "credit_id": "5259647d760ee3466199c9a6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "Cheung Wai On",
+          "credit_id": "55170cc09251416f1000111c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "Geung Sum Yu",
+          "credit_id": "5dd64b5b7f1d83001561fa61",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1414615,
+          "known_for_department": "Acting",
+          "name": "李浩林",
+          "original_name": "Derek Lee Ho-Lam",
+          "popularity": 0.1311,
+          "profile_path": null,
+          "character": "Gook Yut Siu",
+          "credit_id": "5dd64b76af85de00137d7afd",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1680238,
+          "known_for_department": "Directing",
+          "name": "文偉鴻",
+          "original_name": "文偉鴻",
+          "popularity": 0.6741,
+          "profile_path": "/1sg3ACbMe8G9R3FS8qtJP0h11TT.jpg",
+          "credit_id": "5dd65076af85de00157da10a",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064059,
+          "known_for_department": "Creator",
+          "name": "林志華",
+          "original_name": "林志華",
+          "popularity": 0.7167,
+          "profile_path": "/5MBPK9EAMYNwb2gjYrMRid0spT9.jpg",
+          "credit_id": "61ca101fb0422800613de7a4",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357898,
+          "known_for_department": "Writing",
+          "name": "關頌玲",
+          "original_name": "關頌玲",
+          "popularity": 0.2724,
+          "profile_path": null,
+          "credit_id": "61ca1032ce9e91001d9f08da",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0hzmbxt",
+      "freebase_id": null,
+      "tvdb_id": 81455,
+      "tvrage_id": null,
+      "wikidata_id": "Q4657288",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "A Herbalist Affair",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "NR"
+        }
+      ]
+    }
+  }
+}

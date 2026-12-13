@@ -1,0 +1,250 @@
+{
+  "canonical_series_id": 1012,
+  "title": "人在邊緣",
+  "english_title": "The Challenge of Life",
+  "normalized_key": "人在邊緣",
+  "md5": "57f4baa44b891792925b1600f7efa666",
+  "matched": true,
+  "query": "人在邊緣",
+  "query_source": "title",
+  "tmdb_id": 105342,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7aVb7lV8dYAQj4bHC6vlm8keBY1.jpg",
+        "genre_ids": [],
+        "id": 105342,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "人在邊緣",
+        "overview": "林雪娥永遠也不會忘記自己曾經犯下的罪孽，為了保護家人而將殺人的重罪嫁禍到了阿鳳的頭上，如今阿鳳越獄逃跑不知蹤跡，成為了林雪娥心中永遠的痛。一晃眼數十年過去，林雪娥的兒子劉志光成長為了錚錚鐵骨，一次偶然中結識了名為葉芷玲的女子，兩人墜入了愛河。\n\n林奕龍是阿鳳的兒子，與母親失散多年的他誤入歧途，被收入了懲教署，遇見了在那裏任職的劉志光。得知了林奕龍的真實身份，劉志光的心中充滿了愧疚，隨著時間的推移，兩人成為了好友，林奕龍更是愛上了劉志光的妹妹劉靜宜。",
+        "popularity": 4.0707,
+        "poster_path": "/vzGccFlbvgokBZZp6DtQW2fm3Hd.jpg",
+        "first_air_date": "1990-12-10",
+        "softcore": false,
+        "name": "人在邊緣",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7aVb7lV8dYAQj4bHC6vlm8keBY1.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1990-12-10",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thechallengeoflife_107094/CHALLENGE-OF-LIFE%2CTHE-%28TVB-ON-AIR%29/",
+    "id": 105342,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1991-01-18",
+    "last_episode_to_air": {
+      "id": 2328319,
+      "name": "第 30 集",
+      "overview": "(大結局) 靜宜欲以婚姻縛住奕龍，怎料奕龍拒絕婚事。靜宜心急如焚之餘，不惜登報宣佈與奕龍婚事之期，以圖迫他現身。志基幾經調查下，發現遺囑落在一旅客身上，遂設法取回。奕龍不甘被志基得到遺囑，持槍與他決戰。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1991-01-18",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 34,
+      "season_number": 1,
+      "show_id": 105342,
+      "still_path": null
+    },
+    "name": "人在邊緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "人在邊緣",
+    "overview": "林雪娥永遠也不會忘記自己曾經犯下的罪孽，為了保護家人而將殺人的重罪嫁禍到了阿鳳的頭上，如今阿鳳越獄逃跑不知蹤跡，成為了林雪娥心中永遠的痛。一晃眼數十年過去，林雪娥的兒子劉志光成長為了錚錚鐵骨，一次偶然中結識了名為葉芷玲的女子，兩人墜入了愛河。\n\n林奕龍是阿鳳的兒子，與母親失散多年的他誤入歧途，被收入了懲教署，遇見了在那裏任職的劉志光。得知了林奕龍的真實身份，劉志光的心中充滿了愧疚，隨著時間的推移，兩人成為了好友，林奕龍更是愛上了劉志光的妹妹劉靜宜。",
+    "popularity": 4.0707,
+    "poster_path": "/vzGccFlbvgokBZZp6DtQW2fm3Hd.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1990-12-10",
+        "episode_count": 30,
+        "id": 154860,
+        "name": "第 1 季",
+        "overview": "林雪娥（吳浣儀 飾）永遠也不會忘記自己曾經犯下的罪孽，為了保護家人而將殺人的重罪嫁禍到了阿鳳的頭上，如今阿鳳越獄逃跑不知蹤跡，成為了林雪娥心中永遠的痛。一晃眼數十年過去，林雪娥的兒子劉志光（劉青雲 飾）成長為了錚錚鐵骨，一次偶然中結識了名為葉芷玲（陳法蓉 飾）的女子，兩人墜入了愛河。\n\n林奕龍（黎明 飾）是阿鳳的兒子，與母親失散多年的他誤入歧途，被收入了懲教署，遇見了在那裏任職的劉志光。得知了林奕龍的真實身份，劉志光的心中充滿了愧疚，隨著時間的推移，兩人成為了好友，林奕龍更是愛上了劉志光的妹妹劉靜宜（羅慧娟 飾）。",
+        "poster_path": "/3rNtdynTYoHaNUwsABOPaA9iwNP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66761,
+          "known_for_department": "Acting",
+          "name": "黎明",
+          "original_name": "黎明",
+          "popularity": 2.533,
+          "profile_path": "/muGAHc7aIQZQ5HwldoJElqz4dZx.jpg",
+          "character": "林奕龙",
+          "credit_id": "5ef8112cbe7f3500349ef560",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 940339,
+          "known_for_department": "Acting",
+          "name": "劉青雲",
+          "original_name": "劉青雲",
+          "popularity": 3.6513,
+          "profile_path": "/ecxJyPA6EPDG2AXomVJORaN4qLZ.jpg",
+          "character": "刘志光",
+          "credit_id": "5ef810f027d9cc0036abd92d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414203,
+          "known_for_department": "Acting",
+          "name": "黎美嫻",
+          "original_name": "黎美嫻",
+          "popularity": 1.3585,
+          "profile_path": "/iEakUavfU0fgQceRL2bUYF3Zz5s.jpg",
+          "character": "尚敏華",
+          "credit_id": "6018be2e0f1e580040e70f92",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224929,
+          "known_for_department": "Acting",
+          "name": "陳法蓉",
+          "original_name": "陳法蓉",
+          "popularity": 1.8588,
+          "profile_path": "/9NGVBuA4TlTiKMRedMnUN4Kp9tW.jpg",
+          "character": "叶芷玲",
+          "credit_id": "5ef8111313af5f003457d5b7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201403,
+          "known_for_department": "Acting",
+          "name": "吳浣儀",
+          "original_name": "吳浣儀",
+          "popularity": 1.3392,
+          "profile_path": "/c5VycQpsANoFGUH0yVjnCHzatgo.jpg",
+          "character": "林雪娥",
+          "credit_id": "62204f329f1be7001b19d79b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1361817,
+          "known_for_department": "Acting",
+          "name": "羅慧娟",
+          "original_name": "羅慧娟",
+          "popularity": 1.5167,
+          "profile_path": "/uEZCTKgW4CTO0ALAhzAZUfKVgXt.jpg",
+          "character": "刘静宜",
+          "credit_id": "6285d0a24975600067b7ae4b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "",
+          "credit_id": "685b66daa9936d5e26e42e35",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Challenge of Life",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Nhân Tại Biên Duyên",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

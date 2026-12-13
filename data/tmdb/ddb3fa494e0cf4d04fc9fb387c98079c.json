@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 326,
+  "title": "婚後事",
+  "english_title": "Happily Ever After?",
+  "normalized_key": "婚後事",
+  "md5": "ddb3fa494e0cf4d04fc9fb387c98079c",
+  "matched": true,
+  "query": "婚後事",
+  "query_source": "title",
+  "tmdb_id": 246713,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6A9oiS9bDDW9WzB6jwOBwt8Vfjp.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 246713,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "婚後事",
+        "overview": "都會愛情劇《婚後事》，描述六位主角包括庸碌中年潘善仁；完美人妻張明芯；萬人迷甘誠鈞；拜金女呂靜林；無根草與愛情狂呂靜海；kidult 與交友程式玩家程天暉的多角關係愛情故事，分為「離婚」、「不忠」、「錯愛」、「修復」四個章節。每集俱有題旨，呼應相關章節，由一至兩位主角的視角作敍述，展現故事情節的不同版本，透過切換敍述者、視角及時空，突顯當局者迷！故事裏的衝突與懸念，亦是現實中愛情與婚姻的考驗！",
+        "popularity": 3.4906,
+        "poster_path": "/6PNRWW4Vv5JTiXksjVTYrMLCaS3.jpg",
+        "first_air_date": "2024-02-26",
+        "softcore": false,
+        "name": "婚後事",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6A9oiS9bDDW9WzB6jwOBwt8Vfjp.jpg",
+    "created_by": [
+      {
+        "id": 4575701,
+        "credit_id": "65e82f223fe160017b5d4fe9",
+        "name": "Hang Lam",
+        "original_name": "Hang Lam",
+        "gender": 2,
+        "profile_path": "/eyzHJqFvxLQkEvtJ4KZgpDV67GA.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-02-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/happilyeverafter0001_140496",
+    "id": 246713,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-03-22",
+    "last_episode_to_air": {
+      "id": 5154234,
+      "name": "善仁重新適應生活",
+      "overview": "(大結局)（全視點）誠鈞昏迷，靜林才知道他一直沒有忘記兒子的臉容。善仁、明芯約定從此保持適度的距離欣賞對方，不佔有、不操控、不強求。天暉、靜海分居，因為距離，天暉終能以靜海的視點看到自己對靜海的傷害，靜海亦回顧天暉的愛與付出。靜林找到誠鈞保留的兒子遺物，終於明白……善仁做完手術後，跟明芯一起重新適應生活裏每個細節……天暉、靜海共同創作，明白愛情故事無所謂大團圓結局，婚後事就是終身修行，周而復始……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-03-22",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 246713,
+      "still_path": "/e3eK5cdr1wKcBjtu6mUjeD9Z2Xc.jpg"
+    },
+    "name": "婚後事",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "婚後事",
+    "overview": "都會愛情劇《婚後事》，描述六位主角包括庸碌中年潘善仁；完美人妻張明芯；萬人迷甘誠鈞；拜金女呂靜林；無根草與愛情狂呂靜海；kidult 與交友程式玩家程天暉的多角關係愛情故事，分為「離婚」、「不忠」、「錯愛」、「修復」四個章節。每集俱有題旨，呼應相關章節，由一至兩位主角的視角作敍述，展現故事情節的不同版本，透過切換敍述者、視角及時空，突顯當局者迷！故事裏的衝突與懸念，亦是現實中愛情與婚姻的考驗！",
+    "popularity": 3.4906,
+    "poster_path": "/6PNRWW4Vv5JTiXksjVTYrMLCaS3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-04-14",
+        "episode_count": 2,
+        "id": 468622,
+        "name": "特別篇",
+        "overview": "獨家專訪+刪減片段",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-02-26",
+        "episode_count": 20,
+        "id": 379771,
+        "name": "第 1 季",
+        "overview": "都會愛情劇《婚後事》，描述六位主角包括庸碌中年潘善仁；完美人妻張明芯；萬人迷甘誠鈞；拜金女呂靜林；無根草與愛情狂呂靜海；kidult 與交友程式玩家程天暉的多角關係愛情故事，分為「離婚」、「不忠」、「錯愛」、「修復」四個章節。每集俱有題旨，呼應相關章節，由一至兩位主角的視角作敍述，展現故事情節的不同版本，透過切換敍述者、視角及時空，突顯當局者迷！故事裏的衝突與懸念，亦是現實中愛情與婚姻的考驗！",
+        "poster_path": "/6PNRWW4Vv5JTiXksjVTYrMLCaS3.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Cheung Ming-sum (Emma)",
+          "credit_id": "65d29c2628d7fe017c345d40",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Poon Sin-yan (Tim)",
+          "credit_id": "65d29c33f495ee017c3f8094",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Kam Sing-kwan (Davey)",
+          "credit_id": "65d29c45387651018631364c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Ching Tin-fai",
+          "credit_id": "65d29c4f761421017cff02e2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "Lui Ching-lam (Gina)",
+          "credit_id": "65d29c5612425c017ce35732",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Lui Ching-hoi (Mira)",
+          "credit_id": "65d29c7c2fccee016ca49972",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "",
+          "credit_id": "65d45d1dbbcae0018204d1cd",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99c12682292fe05480722",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "June",
+          "credit_id": "6ad5c080a8c87983520da187",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 446331,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "婚後事",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Happily Ever After",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

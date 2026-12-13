@@ -1,0 +1,478 @@
+{
+  "canonical_series_id": 385,
+  "title": "狀王宋世傑",
+  "english_title": "Justice Sung",
+  "normalized_key": "狀王宋世傑",
+  "md5": "bb474d8f71b21b3795e9c714e2470d16",
+  "matched": true,
+  "query": "狀王宋世傑",
+  "query_source": "title",
+  "tmdb_id": 8057,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/85hYuScjI3TmSfG3Uc7ehCRtNmR.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 8057,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "狀王宋世傑",
+        "overview": "宋世傑（張達明飾），是清末廣東一帶名聞遐邇的大狀師，機智過人，憑三寸不爛之舌常能在公堂上扭轉乾坤，官司每打必贏。無奈此人見錢眼開，為了斂財不惜顛倒黑白替惡人開脱罪名，因而名聲極臭，人憎鬼厭。\n\n宋的妻子白玲瓏（郭藹明飾）武藝高強，夫妻雖恩愛，但多年未有子嗣。後宋妻雖有喜，卻不斷遇險，宋父（胡楓飾）認定這是作孽太多的報應，要宋世傑多積陰德，打官司時手下留情。\n\n宋世傑從善如流，在劣紳告丫環小虹一案中，竟反過來為小虹爭取權益，隨後更為孤苦伶仃的忠僕洪星（樊少皇飾）出頭，欲推翻由宋父當年主辦的一樁「無屍奇案」，為此與新科狀元妻子從前的情人唐雪喬（郭耀明飾）對峙公堂，歷經千難萬險，找尋人證物證，終於為洪父伸冤昭雪。\n\n宋妻順利產下一男嬰，為求今後生活太平，宋世傑為老父和愛妻所逼從此封筆退隱。\n\n美貌少婦楊柳青一樁謀殺親夫的命案，使得宋世傑不得不重出江湖，獨自應對七省狀師的車輪大戰，幾番山重水複，終於查出真正的隱形兇手，不料卻陷進別人為自己設置的圈套而被判斬首，幸得洪星等力劫法場，方才死裏逃生。\n\n此後，宋世傑又捲入「天龍門」拳腳二宗之間的龍爭虎鬥，以口舌免除了天龍門的滅門之災；為了給洪星及其所愛的姑娘小燕（陳少霞飾）討回公道，又白白受了多次「三十大板」，但屁股可以被打爛，官司一定要打贏，於是宋世傑又上京城告狀，驚動了曾國藩等一幹達官貴人，也深得太後的賞識，更為了民族利益與八國列強的律師團大過招，最後竟鬥膽公然開罪太後。",
+        "popularity": 12.8626,
+        "poster_path": "/zvLdPPiPDti3VBvrhhLTBcW5UQM.jpg",
+        "first_air_date": "1997-09-29",
+        "softcore": false,
+        "name": "狀王宋世傑",
+        "vote_average": 6.8,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/85hYuScjI3TmSfG3Uc7ehCRtNmR.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1997-09-29",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/justicesung_103008/Justice-Sung/",
+    "id": 8057,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-07-20",
+    "last_episode_to_air": {
+      "id": 1889135,
+      "name": "第 32 集",
+      "overview": "傑傳召妓院門前小販、乞丐及夜香婆等，眾均聲稱曾見治與三出入妓院。三掩面避在一旁，恭立即中途退堂。恭欲利用傑推翻後，傑早料恭會有此一著，竟承擔所有罪名，並暗示三乃幫兇。後得悉恭陰謀後，在處決傑時與三調包，更安排傑等人離開京城前往香港。一年後，瓏在香港繼續跌打老本行，而明及翠則開設診所，當然，我們的宋世傑先生，依然貫徹他的狀王本色－到處撩事鬥非啦！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-07-20",
+      "episode_number": 32,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 2,
+      "show_id": 8057,
+      "still_path": null
+    },
+    "name": "狀王宋世傑",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 62,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "狀王宋世傑",
+    "overview": "宋世傑（張達明飾），是清末廣東一帶名聞遐邇的大狀師，機智過人，憑三寸不爛之舌常能在公堂上扭轉乾坤，官司每打必贏。無奈此人見錢眼開，為了斂財不惜顛倒黑白替惡人開脱罪名，因而名聲極臭，人憎鬼厭。\n\n宋的妻子白玲瓏（郭藹明飾）武藝高強，夫妻雖恩愛，但多年未有子嗣。後宋妻雖有喜，卻不斷遇險，宋父（胡楓飾）認定這是作孽太多的報應，要宋世傑多積陰德，打官司時手下留情。\n\n宋世傑從善如流，在劣紳告丫環小虹一案中，竟反過來為小虹爭取權益，隨後更為孤苦伶仃的忠僕洪星（樊少皇飾）出頭，欲推翻由宋父當年主辦的一樁「無屍奇案」，為此與新科狀元妻子從前的情人唐雪喬（郭耀明飾）對峙公堂，歷經千難萬險，找尋人證物證，終於為洪父伸冤昭雪。\n\n宋妻順利產下一男嬰，為求今後生活太平，宋世傑為老父和愛妻所逼從此封筆退隱。\n\n美貌少婦楊柳青一樁謀殺親夫的命案，使得宋世傑不得不重出江湖，獨自應對七省狀師的車輪大戰，幾番山重水複，終於查出真正的隱形兇手，不料卻陷進別人為自己設置的圈套而被判斬首，幸得洪星等力劫法場，方才死裏逃生。\n\n此後，宋世傑又捲入「天龍門」拳腳二宗之間的龍爭虎鬥，以口舌免除了天龍門的滅門之災；為了給洪星及其所愛的姑娘小燕（陳少霞飾）討回公道，又白白受了多次「三十大板」，但屁股可以被打爛，官司一定要打贏，於是宋世傑又上京城告狀，驚動了曾國藩等一幹達官貴人，也深得太後的賞識，更為了民族利益與八國列強的律師團大過招，最後竟鬥膽公然開罪太後。",
+    "popularity": 12.8626,
+    "poster_path": "/zvLdPPiPDti3VBvrhhLTBcW5UQM.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-09-29",
+        "episode_count": 30,
+        "id": 129806,
+        "name": "狀王宋世傑",
+        "overview": "宋世傑（張達明飾），是清末廣東一帶名聞遐邇的大狀師，機智過人，憑三寸不爛之舌常能在公堂上扭轉乾坤，官司每打必贏。無奈此人見錢眼開，為了斂財不惜顛倒黑白替惡人開脱罪名，因而名聲極臭，人憎鬼厭。\n\n宋的妻子白玲瓏（郭藹明飾）武藝高強，夫妻雖恩愛，但多年未有子嗣。後宋妻雖有喜，卻不斷遇險，宋父（胡楓飾）認定這是作孽太多的報應，要宋世傑多積陰德，打官司時手下留情。\n\n宋世傑從善如流，在劣紳告丫環小虹一案中，竟反過來為小虹爭取權益，隨後更為孤苦伶仃的忠僕洪星（樊少皇飾）出頭，欲推翻由宋父當年主辦的一樁「無屍奇案」，為此與新科狀元妻子從前的情人唐雪喬（郭耀明飾）對峙公堂，歷經千難萬險，找尋人證物證，終於為洪父伸冤昭雪。\n\n宋妻順利產下一男嬰，為求今後生活太平，宋世傑為老父和愛妻所逼從此封筆退隱。\n\n美貌少婦楊柳青一樁謀殺親夫的命案，使得宋世傑不得不重出江湖，獨自應對七省狀師的車輪大戰，幾番山重水複，終於查出真正的隱形兇手，不料卻陷進別人為自己設置的圈套而被判斬首，幸得洪星等力劫法場，方才死裏逃生。\n\n此後，宋世傑又捲入「天龍門」拳腳二宗之間的龍爭虎鬥，以口舌免除了天龍門的滅門之災；為了給洪星及其所愛的姑娘小燕（陳少霞飾）討回公道，又白白受了多次「三十大板」，但屁股可以被打爛，官司一定要打贏，於是宋世傑又上京城告狀，驚動了曾國藩等一幹達官貴人，也深得太後的賞識，更為了民族利益與八國列強的律師團大過招，最後竟鬥膽公然開罪太後。",
+        "poster_path": "/6FPYi6TW19cppXMiG2t01sdPn0h.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1999-06-07",
+        "episode_count": 32,
+        "id": 129807,
+        "name": "狀王宋世傑（貳）",
+        "overview": "當日慈禧太後下旨置宋世傑（張達明）一家於死地，傑遂帶妻玲瓏（郭藹明）及兒子祖隱姓埋名居於某窮村內，一直相安無事；後因孤女小白菜 (姚樂怡) 的出現，傑身份被迫曝露，幸得恭親王（李子雄）以免死金牌保命三年，更因此成為朝廷禦用大狀，替百姓申冤。\n\n傑重踏公堂，官司接踵而來，其中有：「鐵頭將軍」、「鬼兇手」、「殺降」及「天國逆子」等奇案，後傑因揭發恭親王的得意門生、新科狀元雪林 (魏駿傑) 弒母殺妹，令恭親王蒙羞，二人關係轉壞。時菜與傑好友明（黃智賢）被陷入獄，傑為公義竟願代表大英帝國與恭親王對簿公堂！但傑如獲勝，將成大清千古罪人，必死無疑，究竟他會如何抉擇？",
+        "poster_path": "/3ST1u7nOD1kmYSkzfbYUqrAEqJ6.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.8,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118350,
+          "known_for_department": "Acting",
+          "name": "張達明",
+          "original_name": "張達明",
+          "popularity": 1.5322,
+          "profile_path": "/mL2pnPlGiXmL2taknHcszkXi85C.jpg",
+          "character": "Justice Sung/Sung Sai Kit 宋世傑",
+          "credit_id": "5fa8b26d519bbb003d5398d4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 263591,
+          "known_for_department": "Acting",
+          "name": "郭藹明",
+          "original_name": "郭藹明",
+          "popularity": 1.3562,
+          "profile_path": "/qLvidMwwS5IrF48UQgBT2fy8lEi.jpg",
+          "character": "Bak Ling Lung 白玲瓏",
+          "credit_id": "5fa8b28b34e152004178fa05",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110847,
+          "known_for_department": "Acting",
+          "name": "黃子華",
+          "original_name": "黃子華",
+          "popularity": 1.8783,
+          "profile_path": "/7mped66Uz3YHCNFzOiAJRGNK1bW.jpg",
+          "character": "Lai Sam 賴三",
+          "credit_id": "61dd5e36945c2000406bd925",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25249,
+          "known_for_department": "Acting",
+          "name": "李子雄",
+          "original_name": "李子雄",
+          "popularity": 3.8731,
+          "profile_path": "/4ajNY6SMdCAbNh0kWCRAl4yrTJ.jpg",
+          "character": "Kung Chan Wong 恭親王",
+          "credit_id": "61dd5e616743fa0068d3a9b8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1065055,
+          "known_for_department": "Acting",
+          "name": "姚樂怡",
+          "original_name": "姚樂怡",
+          "popularity": 1.1669,
+          "profile_path": "/tlu1iN0KXYr9YoxuKUdwHUn7lmy.jpg",
+          "character": "Bak Siu Chui 白小翠",
+          "credit_id": "61dd605cc175b200664b13f9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Sung Sau Ting 宋壽廷",
+          "credit_id": "61dd5edb945c2000194fe75d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "Yeung Chor Gau 楊初九",
+          "credit_id": "61dd61762588230068e6c234",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "Yi Dong 倪東",
+          "credit_id": "61dd5fbe07291c0040fcb068",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "Koo Ying 古英",
+          "credit_id": "61dd5e0d0b5fd600438294cc",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "61dd6105945c2000194fe952",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "Empress Chi Hei 慈禧太后",
+          "credit_id": "61dd5fe3c175b200664b139b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377754,
+          "known_for_department": "Acting",
+          "name": "鄧英敏",
+          "original_name": "鄧英敏",
+          "popularity": 0.6721,
+          "profile_path": "/gqVkI0UfyNvIw4qyfZqrilxYsN6.jpg",
+          "character": "",
+          "credit_id": "61dd5ff1b0040a008e8d7686",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1964897,
+          "known_for_department": "Acting",
+          "name": "鍾麗淇",
+          "original_name": "鍾麗淇",
+          "popularity": 0.9942,
+          "profile_path": "/4tvdU0bnRU5HtfRJZk7eAMNWVeM.jpg",
+          "character": "",
+          "credit_id": "61dd60b1c525c4001a9014ec",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "61dd60f8c175b20041c63d12",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "61dd6113c175b200664b1510",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "61dd6121c175b2001c87e536",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "",
+          "credit_id": "61dd612e6743fa008f98fa7d",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "",
+          "credit_id": "61dd616868b1ea00195a5d02",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "田七",
+          "credit_id": "621af5df90cf51006c20c0bd",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377746,
+          "known_for_department": "Acting",
+          "name": "安德尊",
+          "original_name": "安德尊",
+          "popularity": 0.7379,
+          "profile_path": "/u0kO6tQR8ytweUk4Z37jKesZx6I.jpg",
+          "character": "",
+          "credit_id": "621af6e309dda40042abfa44",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "",
+          "credit_id": "6440b29de2bca804df428857",
+          "order": 27
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3377769,
+          "known_for_department": "Writing",
+          "name": "文健輝",
+          "original_name": "文健輝",
+          "popularity": 0.0471,
+          "profile_path": null,
+          "credit_id": "61dd6331c175b2001c87e710",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2277993,
+          "known_for_department": "Directing",
+          "name": "徐正康",
+          "original_name": "徐正康",
+          "popularity": 0.5015,
+          "profile_path": "/w4783j9dq5gQLcQeik0RzSS6cLM.jpg",
+          "credit_id": "61dd628e6743fa001db0682e",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04n0x1c",
+      "freebase_id": "/en/justice_sung_ii",
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Justice Sung",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

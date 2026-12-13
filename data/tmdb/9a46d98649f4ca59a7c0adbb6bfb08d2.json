@@ -1,0 +1,153 @@
+{
+  "canonical_series_id": 1126,
+  "title": "午間新聞",
+  "english_title": "Noon News",
+  "normalized_key": "午間新聞",
+  "md5": "9a46d98649f4ca59a7c0adbb6bfb08d2",
+  "matched": true,
+  "query": "Noon News",
+  "query_source": "english_title",
+  "tmdb_id": 297732,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10763
+        ],
+        "id": 297732,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Channel 4 News at Noon",
+        "overview": "",
+        "popularity": 0.0934,
+        "poster_path": null,
+        "first_air_date": "2003-01-01",
+        "softcore": false,
+        "name": "Channel 4 News at Noon",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2003-01-01",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      }
+    ],
+    "homepage": "",
+    "id": 297732,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2003-01-01",
+    "last_episode_to_air": {
+      "id": 6434292,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-01-01",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 297732,
+      "still_path": null
+    },
+    "name": "Channel 4 News at Noon",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 26,
+        "logo_path": "/7Ai64ZDaVbGDtm7f0QSZAKohjk4.png",
+        "name": "Channel 4",
+        "origin_country": "GB"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Channel 4 News at Noon",
+    "overview": "",
+    "popularity": 0.0934,
+    "poster_path": null,
+    "production_companies": [
+      {
+        "id": 228839,
+        "logo_path": "/Q5WguuAAmBLA34GbEZEBrfngxi.png",
+        "name": "ITN",
+        "origin_country": "GB"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "GB",
+        "name": "United Kingdom"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-01-01",
+        "episode_count": 1,
+        "id": 468637,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "News",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "Channel Four News at Noon",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Noon News"
+}

@@ -1,0 +1,201 @@
+{
+  "canonical_series_id": 1414,
+  "title": "真相猜•情•尋",
+  "english_title": "Ctrl+F The Truth",
+  "normalized_key": "真相猜情尋",
+  "md5": "90941b8fe0fe17fbf847e69aeffe42af",
+  "matched": true,
+  "query": "真相猜•情•尋",
+  "query_source": "title",
+  "tmdb_id": 296353,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ukzwuAo22QPLAIs1i1AnlSNvsRv.jpg",
+        "genre_ids": [
+          10763
+        ],
+        "id": 296353,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "真相猜•情•尋",
+        "overview": "這些年來,新聞部方東昇團隊穿過時光隧道,尋過小人物的大意義,猜過大人物的小故 事。今次團隊挑戰難度,打開羅生門,走進大新聞的現場,嘗試找出歷史的真相。有些世紀案 件,我們從小聽到大,但版本多,謠言多,傳聞滿天飛,一傳幾十年。團隊翻查塵封紀錄,追蹤 關鍵人物,釐清事實,解開疑團。就算多一塊拼圖,也有助重現歷史原貌,哪怕只有一步進展, 都能拉近和真相的距離。真相早已大白?還是另有內情?團隊和大家一起猜·情尋!",
+        "popularity": 0.274,
+        "poster_path": "/1dOFhSycqaoiOjRa3MH3HiIQMfO.jpg",
+        "first_air_date": "2025-07-21",
+        "softcore": false,
+        "name": "真相猜•情•尋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ukzwuAo22QPLAIs1i1AnlSNvsRv.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-21",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/ctrlfthetruth_143733/%E7%9C%9F%E7%9B%B8%E7%8C%9C%E2%80%A2%E6%83%85%E2%80%A2%E5%B0%8B",
+    "id": 296353,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-07-31",
+    "last_episode_to_air": {
+      "id": 6402833,
+      "name": "第 8 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-07-31",
+      "episode_number": 8,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 296353,
+      "still_path": null
+    },
+    "name": "真相猜•情•尋",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "真相猜•情•尋",
+    "overview": "這些年來,新聞部方東昇團隊穿過時光隧道,尋過小人物的大意義,猜過大人物的小故 事。今次團隊挑戰難度,打開羅生門,走進大新聞的現場,嘗試找出歷史的真相。有些世紀案 件,我們從小聽到大,但版本多,謠言多,傳聞滿天飛,一傳幾十年。團隊翻查塵封紀錄,追蹤 關鍵人物,釐清事實,解開疑團。就算多一塊拼圖,也有助重現歷史原貌,哪怕只有一步進展, 都能拉近和真相的距離。真相早已大白?還是另有內情?團隊和大家一起猜·情尋!",
+    "popularity": 0.274,
+    "poster_path": "/1dOFhSycqaoiOjRa3MH3HiIQMfO.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-07-21",
+        "episode_count": 8,
+        "id": 466106,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1dOFhSycqaoiOjRa3MH3HiIQMfO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "News",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2146076,
+          "known_for_department": "Acting",
+          "name": "方東昇",
+          "original_name": "方東昇",
+          "popularity": 0.1425,
+          "profile_path": "/hPKvDADtsx1jCXRGe5Ala8MzXTl.jpg",
+          "character": "主持人",
+          "credit_id": "688068f1342a4dafbf72d61c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234749,
+          "known_for_department": "Acting",
+          "name": "Vinky Wong",
+          "original_name": "Vinky Wong",
+          "popularity": 0.0958,
+          "profile_path": "/rwvgsY0AwbqDlIjqGOumquxOLJ3.jpg",
+          "character": "主持人",
+          "credit_id": "68806942b1b942dfdc38e42f",
+          "order": 1
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2146076,
+          "known_for_department": "Acting",
+          "name": "方東昇",
+          "original_name": "方東昇",
+          "popularity": 0.1425,
+          "profile_path": "/hPKvDADtsx1jCXRGe5Ala8MzXTl.jpg",
+          "credit_id": "68806aed6d678e7159d99a14",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Ctrl+F The Truth",
+          "type": "News"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

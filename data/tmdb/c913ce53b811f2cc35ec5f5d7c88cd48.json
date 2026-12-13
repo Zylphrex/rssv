@@ -1,0 +1,168 @@
+{
+  "canonical_series_id": 965,
+  "title": "綠豆前的我們",
+  "english_title": "Before Green Bean",
+  "normalized_key": "綠豆前的我們",
+  "md5": "c913ce53b811f2cc35ec5f5d7c88cd48",
+  "matched": true,
+  "query": "綠豆前的我們",
+  "query_source": "title",
+  "tmdb_id": 85842,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9QiREXYggB1H1sAa7j0FoC8g4PO.jpg",
+        "genre_ids": [],
+        "id": 85842,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "綠豆前的我們",
+        "overview": "",
+        "popularity": 0.1797,
+        "poster_path": "/7ysLap4Ttbh7rxQgsiad63pxbA4.jpg",
+        "first_air_date": "2016-07-11",
+        "softcore": false,
+        "name": "綠豆前的我們",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/41FzGW1S5D1IAoRgyM9rgvHKC44.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 81567,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "瑪嘉烈與大衛",
+        "overview": "該劇通過六位演員分別飾演戀愛不同階段的瑪嘉烈與大衞，以生活化片段展現情侶日常互動。作品通過沙灘、彩票、香腸等意象構建獨特的敘事脈絡，每集聚焦戀愛細節刻畫人物狀態。",
+        "popularity": 2.1419,
+        "poster_path": "/6rS4PGVtRIJspSTplNd0E2W5U6v.jpg",
+        "first_air_date": "2016-04-11",
+        "softcore": false,
+        "name": "瑪嘉烈與大衛",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9QiREXYggB1H1sAa7j0FoC8g4PO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2016-07-11",
+    "genres": [],
+    "homepage": "",
+    "id": 85842,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2016-07-19",
+    "last_episode_to_air": {
+      "id": 1672487,
+      "name": "第 4 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2016-07-19",
+      "episode_number": 4,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 85842,
+      "still_path": "/i2TylOEgXow1sL8Fc7nkfOaFi79.jpg"
+    },
+    "name": "綠豆前的我們",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "綠豆前的我們",
+    "overview": "",
+    "popularity": 0.1797,
+    "poster_path": "/7ysLap4Ttbh7rxQgsiad63pxbA4.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2016-07-11",
+        "episode_count": 4,
+        "id": 116662,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/7ysLap4Ttbh7rxQgsiad63pxbA4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 253,
+  "title": "在我心中,你是獨一無二",
+  "english_title": "You and Only You",
+  "normalized_key": "在我心中你是獨一無二",
+  "md5": "a175c3f61ad3a47d129779b15773fb40",
+  "matched": true,
+  "query": "在我心中,你是獨一無二",
+  "query_source": "title",
+  "tmdb_id": 303487,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 303487,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "在我心中，你是獨一無二",
+        "overview": "",
+        "popularity": 0.0505,
+        "poster_path": null,
+        "first_air_date": "2025-09-15",
+        "softcore": false,
+        "name": "在我心中，你是獨一無二",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-15",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/tc/programme/youandonlyyou_144293/%E5%9C%A8%E6%88%91%E5%BF%83%E4%B8%AD%E4%BD%A0%E6%98%AF%E7%8D%A8%E4%B8%80%E7%84%A1%E4%BA%8C/",
+    "id": 303487,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2025-09-22",
+    "last_episode_to_air": {
+      "id": 6616232,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-22",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 2,
+      "season_number": 1,
+      "show_id": 303487,
+      "still_path": null
+    },
+    "name": "在我心中，你是獨一無二",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "在我心中，你是獨一無二",
+    "overview": "",
+    "popularity": 0.0505,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-09-15",
+        "episode_count": 10,
+        "id": 480808,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

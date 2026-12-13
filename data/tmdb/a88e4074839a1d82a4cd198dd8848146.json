@@ -1,0 +1,540 @@
+{
+  "canonical_series_id": 1033,
+  "title": "天幕下的戀人",
+  "english_title": "Under The Canopy of Love",
+  "normalized_key": "天幕下的戀人",
+  "md5": "a88e4074839a1d82a4cd198dd8848146",
+  "matched": true,
+  "query": "天幕下的戀人",
+  "query_source": "title",
+  "tmdb_id": 3140,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x3jXEMbxv8ue4O38k6KDPdKUTzP.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 3140,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "天幕下的戀人",
+        "overview": "沈朗（鄭嘉穎 飾）自信只有靠著良好的人際關係才能成功，於是他十分認真對待收到的每一張名片，每次都將新的名片信息存到自己的 PDA，沈朗的努力沒有白費，他工作的酒店裏的上上下下和他關係都十分好。豈料一天的沈朗的 PDA 遺失了，被與酒店相聯的傲翔坊大商場的一個商戶逸詩（周麗淇 飾）拾獲。逸詩小時候青梅竹馬的一個大哥哥曾告訴她做人一定要誠實，這句話一直深深影響著她，所以逸詩一直千方百計想找到 PDA 的主人。豈料 PDA 上的資料後被姐姐逸嵐不小心刪除，而沈朗也因為遺失 PDA 影響到了工作被調往負責傲翔坊的工作。原來沈朗就是逸詩青梅竹馬的大哥哥，兩人在商場相認。但是逸詩發現沈朗似乎已經不再是以往那個誠實的大哥哥",
+        "popularity": 7.0558,
+        "poster_path": "/kaKElQiNjfHzfl4s8wfI1cFSXXV.jpg",
+        "first_air_date": "2006-02-20",
+        "softcore": false,
+        "name": "天幕下的戀人",
+        "vote_average": 1.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/x3jXEMbxv8ue4O38k6KDPdKUTzP.jpg",
+    "created_by": [
+      {
+        "id": 2405698,
+        "credit_id": "5ddf4dc2c51acd0013f2a129",
+        "name": "王心慰",
+        "original_name": "王心慰",
+        "gender": 1,
+        "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2006-02-20",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/underthecanopyoflove_103633/UNDER-THE-CANOPY-OF-LOVE/",
+    "id": 3140,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2006-03-17",
+    "last_episode_to_air": {
+      "id": 235772,
+      "name": "情誼已逝形同陌路",
+      "overview": "權力向逸詩求婚，逸詩不忍拒絕，卻沒有一絲喜悦；另一邊，沈朗黯然辭職離開傲翔坊，更婉拒嘉雲好意。沈朗在離去時卻遇上權力、逸詩二人，只見電梯內三人尷尬萬分，昔日情誼已一去不復還，相見形同陌路人。\n\n逸詩終從光碟中發現，自己原來一直錯怪沈朗；幾經波折之下二人終在大嶼山相遇，更重拾失而復得的戀情。權力在碼頭發現二人復合後，未等解釋便怒責沈朗背信棄義，憤而離去。失意至極的權力因醉酒生事，更被打成重傷送院。沈朗見權力情緖激動，惟有假稱二人並非被復合，逸詩只是擔心才趕來，以釋疑慮。\n\n面對友情愛情的抉擇，沈朗與逸詩相對無言，不知如何是好；唯一的共識，就是不欲再對權力造成傷害…\n\n沈朗以協助嘉雲到美國發展為由，表明無法出席婚禮，避免尷尬；逸詩眼見逸嵐為抓緊幸福，不惜遠赴青海，不禁撫心自問暗自神傷。到了婚禮之日，逸嵐成功與羅波復合雙雙出席，卻不見新郎新娘的身影。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2006-03-17",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 3140,
+      "still_path": null
+    },
+    "name": "天幕下的戀人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "天幕下的戀人",
+    "overview": "沈朗（鄭嘉穎 飾）自信只有靠著良好的人際關係才能成功，於是他十分認真對待收到的每一張名片，每次都將新的名片信息存到自己的 PDA，沈朗的努力沒有白費，他工作的酒店裏的上上下下和他關係都十分好。豈料一天的沈朗的 PDA 遺失了，被與酒店相聯的傲翔坊大商場的一個商戶逸詩（周麗淇 飾）拾獲。逸詩小時候青梅竹馬的一個大哥哥曾告訴她做人一定要誠實，這句話一直深深影響著她，所以逸詩一直千方百計想找到 PDA 的主人。豈料 PDA 上的資料後被姐姐逸嵐不小心刪除，而沈朗也因為遺失 PDA 影響到了工作被調往負責傲翔坊的工作。原來沈朗就是逸詩青梅竹馬的大哥哥，兩人在商場相認。但是逸詩發現沈朗似乎已經不再是以往那個誠實的大哥哥",
+    "popularity": 7.0558,
+    "poster_path": "/kaKElQiNjfHzfl4s8wfI1cFSXXV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2006-02-20",
+        "episode_count": 20,
+        "id": 9915,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2AH6WHoq59dUhktvW5IftBzkVtD.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 1.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 944553,
+          "known_for_department": "Acting",
+          "name": "周勵淇",
+          "original_name": "周勵淇",
+          "popularity": 1.6389,
+          "profile_path": "/5ob370nwmfNJQYMft7yl9VruNzZ.jpg",
+          "character": "Ko Yat-Sze",
+          "credit_id": "52574cc919c29531db0bf16e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Shum Long (Alan)",
+          "credit_id": "56637d74c3a3682c010057d9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Kuen Lik (Nick)",
+          "credit_id": "56637d66c3a3682bd0005496",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "Yip Ga-Wan",
+          "credit_id": "5d7302e93a4a120011d1547a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Ko Yat-Ching (Coco)",
+          "credit_id": "5d7302f7127778001527e183",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Sum Sau-Ching",
+          "credit_id": "5ddf787263e6fb0012446b10",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "Ma Siu-Mui (Suki)",
+          "credit_id": "5ddf787d6e3b680015656c28",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "",
+          "credit_id": "643c7aecd7a70a04cf169f0c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1641315,
+          "known_for_department": "Acting",
+          "name": "何芷姍",
+          "original_name": "何芷姍",
+          "popularity": 0.7441,
+          "profile_path": "/4IdY9zX1YsASqcPTpdHr4nwlfzn.jpg",
+          "character": "",
+          "credit_id": "643c7af425b95504caf727a0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238099,
+          "known_for_department": "Acting",
+          "name": "司徒瑞祈",
+          "original_name": "司徒瑞祈",
+          "popularity": 0.3642,
+          "profile_path": "/du0wSLicvp8FU1uwz0M0dRNgSK6.jpg",
+          "character": "",
+          "credit_id": "643c7afb2ea6b9048d51932e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240093,
+          "known_for_department": "Acting",
+          "name": "楊秀惠",
+          "original_name": "楊秀惠",
+          "popularity": 1.0035,
+          "profile_path": "/qLhex12qwHLJK1Fd0XVSrJP6Fne.jpg",
+          "character": "",
+          "credit_id": "643c7b0237806204e616305b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "643c7b088ec4ab04eeaf1d3f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334856,
+          "known_for_department": "Acting",
+          "name": "羅冠蘭",
+          "original_name": "羅冠蘭",
+          "popularity": 1.5474,
+          "profile_path": "/ed9wfTluBR4ZgMj8HpvHeqHiGU0.jpg",
+          "character": "",
+          "credit_id": "643c7b6c46aed404c84fcc31",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "643c7b732ea6b9054651905d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "",
+          "credit_id": "643c7b7a8ec4ab049aaf1e00",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "643c7b8025b955044cf727a2",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1642269,
+          "known_for_department": "Acting",
+          "name": "曹眾",
+          "original_name": "曹眾",
+          "popularity": 0.6672,
+          "profile_path": "/z9GfKfoidH5pi52fnAyMndYDjiA.jpg",
+          "character": "",
+          "credit_id": "643c7b8631d09b02eb1cb393",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238907,
+          "known_for_department": "Acting",
+          "name": "河國榮",
+          "original_name": "Gregory Charles Rivers",
+          "popularity": 0.6558,
+          "profile_path": "/vjDNeYDXJaEPAHQzLDHM2wmao4n.jpg",
+          "character": "",
+          "credit_id": "643c7b8e4d67910495d7d307",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "643c7b9531d09b04c81cb431",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "643c7b9b2ea6b90485518b84",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "643c7ba12ea6b904c7519471",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1039925,
+          "known_for_department": "Acting",
+          "name": "陳霽平",
+          "original_name": "陳霽平",
+          "popularity": 1.0444,
+          "profile_path": "/ocHiojm79gFfrijOEcy05zSP63p.jpg",
+          "character": "",
+          "credit_id": "643c7bd22ea6b90485518b90",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "",
+          "credit_id": "643c7bdbda10f01bd764f925",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "643c7be14d679102ecd7d090",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176775,
+          "known_for_department": "Acting",
+          "name": "陳琪",
+          "original_name": "陳琪",
+          "popularity": 0.8385,
+          "profile_path": "/PTgOuKLLIIPNqbemqZGXWmGDwR.jpg",
+          "character": "",
+          "credit_id": "643c7bf031d09b04f21cb435",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834337,
+          "known_for_department": "Acting",
+          "name": "郭耀明",
+          "original_name": "郭耀明",
+          "popularity": 0.9488,
+          "profile_path": "/p5nQfmbAA1QIm8vH1lFh4FKg1y2.jpg",
+          "character": "",
+          "credit_id": "643c7bf641ad8d02eb64966d",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233365,
+          "known_for_department": "Acting",
+          "name": "羅敏莊",
+          "original_name": "羅敏莊",
+          "popularity": 0.7986,
+          "profile_path": "/7adlBu98duQrsYe7MfJ8AAt9WMf.jpg",
+          "character": "",
+          "credit_id": "643c7bfc2ea6b90485518b9b",
+          "order": 26
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "5ddf4dd0c51acd0011f2d753",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0843230",
+      "freebase_mid": "/m/0dgnny",
+      "freebase_id": "/en/under_the_canopy_of_love",
+      "tvdb_id": 84438,
+      "tvrage_id": null,
+      "wikidata_id": "Q7883266",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Under the Canopy of Love",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Under The Canopy Of Love",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

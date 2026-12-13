@@ -1,0 +1,239 @@
+{
+  "canonical_series_id": 524,
+  "title": "娛樂風雲",
+  "english_title": "Showman’s Show",
+  "normalized_key": "娛樂風雲",
+  "md5": "f540b637df3fd27367762c73f19a53d9",
+  "matched": true,
+  "query": "娛樂風雲",
+  "query_source": "title",
+  "tmdb_id": 197693,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zgIG03VOmIykzn1NYFr5G0v0eoZ.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 197693,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "娛樂風雲",
+        "overview": "承上季杜魯福和芝芝的演藝掙紮之路，今年的 2019 香港金像奬頒奬典禮紅地氈上，終於有著二人身影！然而兩人的星途與關係卻自此出現鴻溝！",
+        "popularity": 6.0277,
+        "poster_path": "/nkrDDm643pgd98KaQXJuCF6BOMw.jpg",
+        "first_air_date": "2019-07-15",
+        "softcore": false,
+        "name": "娛樂風雲",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zgIG03VOmIykzn1NYFr5G0v0eoZ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2019-07-15",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/showmans-show",
+    "id": 197693,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-07-15",
+    "last_episode_to_air": {
+      "id": 3668096,
+      "name": "一個演員的誕生",
+      "overview": "承上季杜魯福和芝芝的演藝掙紮之路，今年的 2019 香港金像奬頒奬典禮紅地氈上，終於有著二人身影！然而兩人的星途與關係卻自此出現鴻溝！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-07-15",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 197693,
+      "still_path": null
+    },
+    "name": "娛樂風雲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 100,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "娛樂風雲",
+    "overview": "承上季杜魯福和芝芝的演藝掙紮之路，今年的 2019 香港金像奬頒奬典禮紅地氈上，終於有著二人身影！然而兩人的星途與關係卻自此出現鴻溝！",
+    "popularity": 6.0277,
+    "poster_path": "/nkrDDm643pgd98KaQXJuCF6BOMw.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-07-15",
+        "episode_count": 100,
+        "id": 287826,
+        "name": "第 1 季",
+        "overview": "承上季杜魯福和芝芝的演藝掙紮之路，今年的 2019 香港金像奬頒奬典禮紅地氈上，終於有著二人身影！然而兩人的星途與關係卻自此出現鴻溝！",
+        "poster_path": "/nkrDDm643pgd98KaQXJuCF6BOMw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421219,
+          "known_for_department": "Acting",
+          "name": "何啟華",
+          "original_name": "何啟華",
+          "popularity": 0.713,
+          "profile_path": "/pkXoMwUfLF8f8dmbLjigWNHjo9G.jpg",
+          "character": "",
+          "credit_id": "695105d0198c6023124ad028",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5902816,
+          "known_for_department": "Acting",
+          "name": "胡希文",
+          "original_name": "胡希文",
+          "popularity": 0.0866,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "695105d8678196e6c77c6e37",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "695105e01ae704f54d7c6e9d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "",
+          "credit_id": "695105e9b00bf43c4e7c6f03",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "695105f0834580fc99e40edb",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551605,
+          "known_for_department": "Acting",
+          "name": "袁富華",
+          "original_name": "袁富華",
+          "popularity": 1.3847,
+          "profile_path": "/XFt49WTIm48LRjsELMIaDozNLw.jpg",
+          "character": "",
+          "credit_id": "695105fbd81c52dae1c3757e",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Showman's Show",
+          "type": "sitcom"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

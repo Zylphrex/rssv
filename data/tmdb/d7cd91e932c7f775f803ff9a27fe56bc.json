@@ -1,0 +1,154 @@
+{
+  "canonical_series_id": 1273,
+  "title": "醫美直擊 首爾篇",
+  "english_title": "Don't Worry Be Pretty - Seoul",
+  "normalized_key": "醫美直擊首爾篇",
+  "md5": "d7cd91e932c7f775f803ff9a27fe56bc",
+  "matched": true,
+  "query": "醫美直擊 首爾篇",
+  "query_source": "title",
+  "tmdb_id": 322318,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l1jgEipLQ8NnGBNngHOR2TIw4iX.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 322318,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "醫美直擊首爾篇",
+        "overview": "",
+        "popularity": 0.4874,
+        "poster_path": "/xPqUdbvEt01IiQWdPoCrHJLY4kG.jpg",
+        "first_air_date": "2026-02-09",
+        "softcore": false,
+        "name": "醫美直擊首爾篇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/l1jgEipLQ8NnGBNngHOR2TIw4iX.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-02-09",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 322318,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "2026-04-27",
+    "last_episode_to_air": {
+      "id": 7391067,
+      "name": "第 12 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-04-27",
+      "episode_number": 12,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 322318,
+      "still_path": null
+    },
+    "name": "醫美直擊首爾篇",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "醫美直擊首爾篇",
+    "overview": "",
+    "popularity": 0.4874,
+    "poster_path": "/xPqUdbvEt01IiQWdPoCrHJLY4kG.jpg",
+    "production_companies": [
+      {
+        "id": 298525,
+        "logo_path": null,
+        "name": "TVB",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-02-09",
+        "episode_count": 12,
+        "id": 516096,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/xPqUdbvEt01IiQWdPoCrHJLY4kG.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "",
+          "credit_id": "6a3200ee64caa43248b380eb",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Don't Worry Be Pretty Seoul",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

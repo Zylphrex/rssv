@@ -1,0 +1,479 @@
+{
+  "canonical_series_id": 1114,
+  "title": "晚吹 - 空肚講宵夜",
+  "english_title": "Talker - Foodie Talkies",
+  "normalized_key": "晚吹空肚講宵夜",
+  "md5": "f66b5e8358465a9bf20cb2fea69dba12",
+  "matched": true,
+  "query": "晚吹 - 空肚講宵夜",
+  "query_source": "title",
+  "tmdb_id": 292930,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y0pMoHgMr1Apk5d03DniD6XgODV.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 292930,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "晚吹 - 空肚講宵夜",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "popularity": 16.2397,
+        "poster_path": "/sCe9gV6HAKgrou3SJYR70FKSAwr.jpg",
+        "first_air_date": "2019-12-04",
+        "softcore": false,
+        "name": "晚吹 - 空肚講宵夜",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 316910,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "晚吹 - 空肚講宵夜",
+        "overview": "",
+        "popularity": 0.0316,
+        "poster_path": "/tfcggMlEMI6anWrJcuNH8k23Dk2.jpg",
+        "first_air_date": "2019-12-14",
+        "softcore": false,
+        "name": "晚吹 - 空肚講宵夜",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/y0pMoHgMr1Apk5d03DniD6XgODV.jpg",
+    "created_by": [
+      {
+        "id": 1617687,
+        "credit_id": "683e4ed7c67bb371a1ad88ed",
+        "name": "梁祖堯",
+        "original_name": "梁祖堯",
+        "gender": 2,
+        "profile_path": "/fkMLu8Liltf9pOdIPAyKaWHp3WW.jpg"
+      },
+      {
+        "id": 1317523,
+        "credit_id": "683e4ee0f5b378169bf2ba71",
+        "name": "蔡瀚億",
+        "original_name": "蔡瀚億",
+        "gender": 2,
+        "profile_path": "/1C1FTuxqe4qrlfLQJ8SVOvBDkpX.jpg"
+      },
+      {
+        "id": 1631335,
+        "credit_id": "683e4ef0776b5bf5e07baf55",
+        "name": "陳俞希",
+        "original_name": "陳俞希",
+        "gender": 1,
+        "profile_path": "/viTgykljLli7lChOWlRx4Zr0E74.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2019-12-04",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/talker-foodie-talkies",
+    "id": 292930,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-21",
+    "last_episode_to_air": {
+      "id": 7997272,
+      "name": "便利店",
+      "overview": "限時挑戰，十分鐘完成十道「創新便利店食譜」Hailey 同 BabyJohn 會整到雞手鴨腳定游刃有餘？除咗挑戰食譜三位主持更分享各國便利店奇趣見聞。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-10-21",
+      "episode_number": 345,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 12,
+      "show_id": 292930,
+      "still_path": "/wDnGblIBrfsijAAmaCWQQqhI2fJ.jpg"
+    },
+    "name": "晚吹 - 空肚講宵夜",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 345,
+    "number_of_seasons": 25,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "晚吹 - 空肚講宵夜",
+    "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+    "popularity": 16.2397,
+    "poster_path": "/sCe9gV6HAKgrou3SJYR70FKSAwr.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2019-12-04",
+        "episode_count": 13,
+        "id": 459126,
+        "name": "2019 年 (第一季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/6sPa9ajIYdmcFKeaJImCwHBBqpJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 13,
+        "id": 459127,
+        "name": "2020 年 (第二季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/1HeaLwpTnVHc5gck4xLtL5bmEGl.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 15,
+        "id": 459128,
+        "name": "2020 年 (第三季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/bK4HujltXiQijsGb86cQO8X2jvh.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 11,
+        "id": 459129,
+        "name": "2020 年 (第四季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/paQayzWX61gzdxMHXkqTuoEfeSn.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 13,
+        "id": 459130,
+        "name": "2020 年 (第五季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/saWER8eeAAyZpjkt7xMGHS5cmcS.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 13,
+        "id": 459131,
+        "name": "2021 年 (第六季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/p7fynKCpwXUSkAdYsTz7zc88gVx.jpg",
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 29,
+        "id": 459132,
+        "name": "2021 年 (第七季)",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/899G0ztwNCbsdgopE7d2aaTL5VF.jpg",
+        "season_number": 7,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 51,
+        "id": 459133,
+        "name": "2022 年",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/1n70g180ylxj5omucncLdbtE0L7.jpg",
+        "season_number": 8,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 51,
+        "id": 459134,
+        "name": "2023 年",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/8A1rTDXIYjNUCFsp3ggVkDo2ytf.jpg",
+        "season_number": 9,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 46,
+        "id": 459135,
+        "name": "2024 年",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/zfP5zSvh3gbbGziT1WNlYDfDYs9.jpg",
+        "season_number": 10,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 48,
+        "id": 459137,
+        "name": "2025 年",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/nwVoiDUs0bPneyrLL6rtGvv09aK.jpg",
+        "season_number": 11,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 42,
+        "id": 494305,
+        "name": "2026 年",
+        "overview": "當今世上食物之誘惑中，有一種堪稱最邪惡但亦最難自拔，就是宵夜！宵夜好味，原來講宵夜都津津有味！可能是電視史上首個「齋 talk」飲食節目，三位食力主持，將畢生食宵夜的味覺體驗、所見所聞，交叉分享！",
+        "poster_path": "/xYPasEF7jC0ANqxOKURzLVPaajE.jpg",
+        "season_number": 12,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509494,
+        "name": "第 13 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 13,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509495,
+        "name": "第 14 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 14,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509496,
+        "name": "第 15 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 15,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509497,
+        "name": "第 16 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 16,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509498,
+        "name": "第 17 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 17,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509499,
+        "name": "第 18 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 18,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509500,
+        "name": "第 19 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 19,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509501,
+        "name": "第 20 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 20,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509502,
+        "name": "第 21 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 21,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509503,
+        "name": "第 22 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 22,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509504,
+        "name": "第 23 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 23,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509505,
+        "name": "第 24 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 24,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 509506,
+        "name": "第 25 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 25,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1617687,
+          "known_for_department": "Acting",
+          "name": "梁祖堯",
+          "original_name": "梁祖堯",
+          "popularity": 0.5508,
+          "profile_path": "/fkMLu8Liltf9pOdIPAyKaWHp3WW.jpg",
+          "character": "",
+          "credit_id": "683e758d7c283d21e07bb2b4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631335,
+          "known_for_department": "Acting",
+          "name": "陳俞希",
+          "original_name": "陳俞希",
+          "popularity": 0.7522,
+          "profile_path": "/viTgykljLli7lChOWlRx4Zr0E74.jpg",
+          "character": "",
+          "credit_id": "683e759dbd31116436fcab1b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1317523,
+          "known_for_department": "Acting",
+          "name": "蔡瀚億",
+          "original_name": "蔡瀚億",
+          "popularity": 1.1096,
+          "profile_path": "/1C1FTuxqe4qrlfLQJ8SVOvBDkpX.jpg",
+          "character": "",
+          "credit_id": "683e75a9b38c79449efcab65",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q80996763",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Talker - Foodie Talkies",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "canonical_series_id": 503,
+  "title": "性敢中環",
+  "english_title": "Sexy Central",
+  "normalized_key": "性敢中環",
+  "md5": "2be720a4b15af39977998f9dc76434b7",
+  "matched": true,
+  "query": "性敢中環",
+  "query_source": "title",
+  "tmdb_id": 91491,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7TGvapQFuWJCgL5hL1ilKk4tpEI.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 91491,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "性敢中環",
+        "overview": "故事描述香港鬧區的五位年輕女性如何面對背叛、單戀和其他內心糾葛。",
+        "popularity": 3.2904,
+        "poster_path": "/d4veyR3FQxmXhBqqDRWAQiJaiTr.jpg",
+        "first_air_date": "2019-07-19",
+        "softcore": false,
+        "name": "性敢中環",
+        "vote_average": 7.4,
+        "vote_count": 26
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7TGvapQFuWJCgL5hL1ilKk4tpEI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2019-07-19",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "",
+    "id": 91491,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-08-07",
+    "last_episode_to_air": {
+      "id": 2359479,
+      "name": "第 12 集",
+      "overview": "阿 O 和網友見面，韋林和傑夫回顧初次約會的情況，偉麟露出真面目。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-08-07",
+      "episode_number": 12,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 39,
+      "season_number": 1,
+      "show_id": 91491,
+      "still_path": null
+    },
+    "name": "性敢中環",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 213,
+        "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+        "name": "Netflix",
+        "origin_country": ""
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "性敢中環",
+    "overview": "故事描述香港鬧區的五位年輕女性如何面對背叛、單戀和其他內心糾葛。",
+    "popularity": 3.2904,
+    "poster_path": "/d4veyR3FQxmXhBqqDRWAQiJaiTr.jpg",
+    "production_companies": [
+      {
+        "id": 156668,
+        "logo_path": null,
+        "name": "HMV Digital China Group Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-07-19",
+        "episode_count": 12,
+        "id": 128306,
+        "name": "第 1 季",
+        "overview": "故事描述香港鬧區的五位年輕女性如何面對背叛、單戀和其他內心糾葛。",
+        "poster_path": "/jBNxiJfZWv6tNcWk9V7a4BxLTCp.jpg",
+        "season_number": 1,
+        "vote_average": 6.4
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.4,
+    "vote_count": 26,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2374230,
+          "known_for_department": "Acting",
+          "name": "陳嘉莉",
+          "original_name": "Kelly Chen Jia-li",
+          "popularity": 0.3321,
+          "profile_path": "/85tuknuGdSnzqb9G37CljzVCGhT.jpg",
+          "character": "",
+          "credit_id": "5d3f7ef6b87aec08283a4f10",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090339,
+          "known_for_department": "Acting",
+          "name": "孫耀威",
+          "original_name": "孫耀威",
+          "popularity": 1.1739,
+          "profile_path": "/yg4Dzipw5Gh40TgQnhFTScS3AHv.jpg",
+          "character": "",
+          "credit_id": "5d3f7f19b87aec2c3d3c5fd9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63588,
+          "known_for_department": "Acting",
+          "name": "鄧健泓",
+          "original_name": "鄧健泓",
+          "popularity": 0.9823,
+          "profile_path": "/ics5Pode6UQsbUEqigmj3Fw7TJ0.jpg",
+          "character": "",
+          "credit_id": "5d3f7f2a21621b0012f57841",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2182993,
+          "known_for_department": "Acting",
+          "name": "栢天男",
+          "original_name": "栢天男",
+          "popularity": 1.0299,
+          "profile_path": "/l4ECrPBAFqfGK4TSQJTmggbdtUI.jpg",
+          "character": "",
+          "credit_id": "5d3f7f0334e1525dace9bf15",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1147122,
+          "known_for_department": "Acting",
+          "name": "鄭欣宜",
+          "original_name": "鄭欣宜",
+          "popularity": 0.9044,
+          "profile_path": "/gPDtm9N54T9sEYgiNsQEJum2oro.jpg",
+          "character": "",
+          "credit_id": "5d3f7f0f60b58d00136ba762",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 590921,
+          "known_for_department": "Acting",
+          "name": "連詩雅",
+          "original_name": "連詩雅",
+          "popularity": 1.2232,
+          "profile_path": "/reQP5suIoILSYxYnscQdjTZdleV.jpg",
+          "character": "",
+          "credit_id": "5d3f7f52b87aec32b4390915",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1282638,
+          "known_for_department": "Acting",
+          "name": "雨僑",
+          "original_name": "雨侨",
+          "popularity": 0.8293,
+          "profile_path": "/c0La9BaWnyhHQJycZsEwnviITrf.jpg",
+          "character": "",
+          "credit_id": "5d3f7f3c21621b3083ed7871",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1467341,
+          "known_for_department": "Acting",
+          "name": "郭偉亮",
+          "original_name": "郭偉亮",
+          "popularity": 0.9425,
+          "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg",
+          "character": "",
+          "credit_id": "5d3f7f4a60b58d00106ba952",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1156587,
+          "known_for_department": "Acting",
+          "name": "何佩瑜",
+          "original_name": "何佩瑜",
+          "popularity": 1.4817,
+          "profile_path": "/cDwvElqtOFLfzLfqzH09gHLVBzE.jpg",
+          "character": "",
+          "credit_id": "5d3f7ee160b58d00116bad71",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2678347,
+          "known_for_department": "Directing",
+          "name": "陳錦強",
+          "original_name": "CK Chan",
+          "popularity": 0.0632,
+          "profile_path": null,
+          "credit_id": "6887afeea684bf0e3872f59d",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10619724",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 367103,
+      "tvrage_id": null,
+      "wikidata_id": "Q76850177",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "性敢中环",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "性敢中環",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "AP"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "19"
+        }
+      ]
+    }
+  }
+}

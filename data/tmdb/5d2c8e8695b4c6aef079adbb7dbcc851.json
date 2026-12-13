@@ -1,0 +1,357 @@
+{
+  "canonical_series_id": 840,
+  "title": "發現灣",
+  "english_title": "Discovery Bay",
+  "normalized_key": "發現灣",
+  "md5": "5d2c8e8695b4c6aef079adbb7dbcc851",
+  "matched": true,
+  "query": "發現灣",
+  "query_source": "title",
+  "tmdb_id": 109887,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pJXTTSPR1GFDGcwD8yWHVMuY9IR.jpg",
+        "genre_ids": [],
+        "id": 109887,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "發現灣",
+        "overview": "神秘懸疑電視聯續劇《發現灣》監制為李沛權，劇情模仿日本金田一耕助的小説《犬神家之一族》，至於標題為甚麼叫《發現灣》，則是故事發生在 Discovery Bay，該劇為歐陽佩珊自已演過的電視劇中最喜歡的一部，也是林嘉華加入無線後首次擔任主演的劇集。林嘉華畢業於香港第一屆少年警察訓練學校，畢業後曾在旺角駐守數個月，之後被派去做《少年警訊》的主持，又再調回旺角。直至 1978 年，麥當雄邀請他參與麗的電視劇集《鱷魚淚》的演出，反應出奇的好，他便毅然辭去警員工作，全身心投入娛樂圈。\n\n1979 年，林嘉華過檔無線，處男作《發現灣》口碑及收視均不俗，為了該劇的拍攝，他需用膠水戴上面具，導致皮膚出現敏感，臉上有很多坑坑窪窪，很久後才復原。看到觀眾滿意，他覺得自己的付出總算有所回報！",
+        "popularity": 3.1475,
+        "poster_path": "/mhJk4mlE0tlG3tsNslDfm38EPtd.jpg",
+        "first_air_date": "1980-06-30",
+        "softcore": false,
+        "name": "發現灣",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6YxnzBA4622zKJxn9piaA0VIs3F.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 236547,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "發現台灣大地奧秘",
+        "overview": "",
+        "popularity": 0.0263,
+        "poster_path": "/zSxsV30s59iKP0e6qC1GNSq2li3.jpg",
+        "first_air_date": "2010-01-01",
+        "softcore": false,
+        "name": "發現台灣大地奧秘",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/pJXTTSPR1GFDGcwD8yWHVMuY9IR.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1980-06-30",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/discoverybay_103345/Discovery-Bay/",
+    "id": 109887,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1980-07-18",
+    "last_episode_to_air": {
+      "id": 3074701,
+      "name": "第 15 集",
+      "overview": "一平去勸戴雪霜把若林放了，正在此時，雪霜也已見到警員們，便滿心歡喜的，發出傻笑，説巫家三姐妹是兇手。雪霜見方探長不信她的説話，便把若林擋在身前，退回樓上，神槍手無怯施展其技，大家就這樣的對峙著，全場寂然，呈現緊張氣氛。美英瞥見他們二人，不想他人也發覺，即衝入屋內。這時警員們也已發覺了忠與石二人、便潛向他們隱伏之處。美英入屋後，即衝上樓，仇人見面，雪霜放開若林，持釵刺向美英，這時槍聲一晌，雪霜倒地，美英望著雪霜，發出陰險的微笑，便和若林下樓而去。國忠再次聽到槍聲，欲再撲出搶救若林，仍被黑石所阻，而此時，警員已行近，他們二人只好翻落山坡逃去。一平在旅店內研究著殺人兇器上的指模，露出了勝利的微笑。\n\n於是，國忠便回到巫家後園，翻牆而入，來到美英房外，輕敲著門，門開處美英見是國忠，真是悲喜交集、千愁萬緖不知怎麼開口，這時探員們另抄一小路追蹤，國忠如喪家犬般，逃到了海灘，但見船已離去，警員們已追蹤至，展開包圍，數枝電筒照向他身上，國忠已被捕。\n\n最後，美英在警方、律師，及毛家所有人面前，承認了自己才是兇手的真相。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1980-07-18",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109887,
+      "still_path": null
+    },
+    "name": "發現灣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "發現灣",
+    "overview": "神秘懸疑電視聯續劇《發現灣》監制為李沛權，劇情模仿日本金田一耕助的小説《犬神家之一族》，至於標題為甚麼叫《發現灣》，則是故事發生在 Discovery Bay，該劇為歐陽佩珊自已演過的電視劇中最喜歡的一部，也是林嘉華加入無線後首次擔任主演的劇集。林嘉華畢業於香港第一屆少年警察訓練學校，畢業後曾在旺角駐守數個月，之後被派去做《少年警訊》的主持，又再調回旺角。直至 1978 年，麥當雄邀請他參與麗的電視劇集《鱷魚淚》的演出，反應出奇的好，他便毅然辭去警員工作，全身心投入娛樂圈。\n\n1979 年，林嘉華過檔無線，處男作《發現灣》口碑及收視均不俗，為了該劇的拍攝，他需用膠水戴上面具，導致皮膚出現敏感，臉上有很多坑坑窪窪，很久後才復原。看到觀眾滿意，他覺得自己的付出總算有所回報！",
+    "popularity": 3.1475,
+    "poster_path": "/mhJk4mlE0tlG3tsNslDfm38EPtd.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-06-30",
+        "episode_count": 15,
+        "id": 162829,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1Fq3LC6vn3pxlTDia8YelqAHik7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "",
+          "credit_id": "642d7a0c2dc44e00beb02598",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1269909,
+          "known_for_department": "Acting",
+          "name": "歐陽佩珊",
+          "original_name": "歐陽佩珊",
+          "popularity": 1.808,
+          "profile_path": "/1bSFqm12hPwGOf5VfyroMXoBb5i.jpg",
+          "character": "",
+          "credit_id": "642d7a1554a8ac0aba5fd117",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3432044,
+          "known_for_department": "Acting",
+          "name": "梁珊",
+          "original_name": "梁珊",
+          "popularity": 0.9898,
+          "profile_path": "/qighL7Wsot2JfVAceBRifLa522z.jpg",
+          "character": "",
+          "credit_id": "642d7a1d158c8501031f83e2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "642d7a2554a8ac0b575843c0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1042831,
+          "known_for_department": "Acting",
+          "name": "陳立品",
+          "original_name": "Chan Lap-Ban",
+          "popularity": 0.5978,
+          "profile_path": "/yCaLSvDLahJ7SHTVia9hH1QO09i.jpg",
+          "character": "",
+          "credit_id": "642d7a2f0d2f5300f4f756f7",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642d7a39158c8500e0b7ebc3",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "642d7a41158c8501031f83f2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "642d7a4964765400f2be2893",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794837,
+          "known_for_department": "Acting",
+          "name": "甘國衞",
+          "original_name": "甘国卫",
+          "popularity": 0.6104,
+          "profile_path": "/8e5lDT9VlfG9z5qYgx8aBwzvZGT.jpg",
+          "character": "",
+          "credit_id": "642d7a9c54a8ac0b34849455",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "642d7aa7158c8501031f841e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134165,
+          "known_for_department": "Acting",
+          "name": "黃新",
+          "original_name": "黃新",
+          "popularity": 1.7525,
+          "profile_path": "/p7Jzy7O9mKgpgeSjd0jzoBnLmuM.jpg",
+          "character": "",
+          "credit_id": "642d7aaf647654009320bc35",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "642d7ab76476540111d4ed3d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "642d7ac064765400b4df9d27",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642d7acc58361b011153e6e9",
+          "order": 13
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Discovery Bay",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

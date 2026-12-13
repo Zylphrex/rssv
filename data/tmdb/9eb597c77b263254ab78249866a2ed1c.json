@@ -1,0 +1,380 @@
+{
+  "canonical_series_id": 677,
+  "title": "歲月風雲",
+  "english_title": "The Drive of Life",
+  "normalized_key": "歲月風雲",
+  "md5": "9eb597c77b263254ab78249866a2ed1c",
+  "matched": true,
+  "query": "歲月風雲",
+  "query_source": "title",
+  "tmdb_id": 2754,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/huUvADN3JRH0O7iDe9KzP47GlrH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 2754,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "歲月風雲",
+        "overview": "這是一個家族的興衰史，更是中國汽車產業的興衰史。華家三兄弟，文翰、文鴻和文碩自小就相依為命，終於，他們等到了兩個移居到香港名額。文碩是小弟，自然享有一個名額，另外一個有文翰和文鴻抽籤決定，文翰認為自己是大哥，應該負起出去闖蕩和照顧弟弟的責任，於是在籤上做了手腳，最終抽籤結果不言而喻。文翰和文碩去了香港，而文鴻也知曉了文翰的把戲，心裏一直放不下。一晃眼十幾年過去，當年的懵懂少年都已經長大成人，文翰早就成了香港一間最大的鋼鐵企業的老總，文碩也在鋼鐵廠任職，而文鴻也成了內地一間中日合資的汽車廠的廠長。文翰看好中國大汽車產業，而此時文鴻的汽車效益不好，面臨倒閉壓力。文翰決心出資收購文鴻所在的汽車廠，幫他度過難關。然而文鴻一直對文翰當年所做到事情放不下，而且他性格倔犟，於是文翰請他們的一位從國外歸來的老朋友出面收購。華家三兄弟的命運和中國汽車的命運緊緊的綁在了一起。",
+        "popularity": 11.5393,
+        "poster_path": "/4KNF63MaI5SecHdoej9zO1Oo8iW.jpg",
+        "first_air_date": "2007-07-16",
+        "softcore": false,
+        "name": "歲月風雲",
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qAibwQASFcvRBg0pPL9j33nezmg.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 122994,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "风云岁月",
+        "overview": "踏入二十一世紀的上海再次肩負起歷史重任，成為中國對外貿易的重要港口。當各國外商盡力在上海分一杯羹之際，沈氏家族掌門人沈正山從大馬遷至上海已二十餘年，事業癒做癒大，沈氏集團也成為濾上首屈一指的大企業。\n\n正山育有一子家偉，一女家敏，二人皆繼承其父狠辣個性，並為爭家產一事明爭暗鬥。大馬青年區仲文的介入又使一場掩蓋多年的悲歡戀情大曝天下。原來正山繼室李燕當年與任司機的仲文父親發生戀情並有了愛情結晶，正山得之大受打擊，一次酒醉後又把女傭秀蓮奸汙，並舉家遷往上海，李燕到濾後產下一子，取名家偉。秀蓮與信安結合後，也產下正山的兒子仲文。\n\n該劇講述了沈氏家族的風雲變換的故事。",
+        "popularity": 2.1016,
+        "poster_path": "/3dFcl8sTTMuGvvflBAhxahRigyo.jpg",
+        "first_air_date": "2000-09-01",
+        "softcore": false,
+        "name": "風雲歲月",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/huUvADN3JRH0O7iDe9KzP47GlrH.jpg",
+    "created_by": [
+      {
+        "id": 130317,
+        "credit_id": "5dd092fc255dba0015dc4e67",
+        "name": "梁家樹",
+        "original_name": "Tommy Leung Ga-Shu",
+        "gender": 0,
+        "profile_path": "/zxJkmUxpPacnEp5I2TCArzjKCuP.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2007-07-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thedriveoflife0001_116323/The-Drive-Of-Life/",
+    "id": 2754,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-10-05",
+    "last_episode_to_air": {
+      "id": 3771392,
+      "name": "永標自首振邦獲釋",
+      "overview": "文翰勸清瑜不要指證振邦，並指知道她為了永標而所受的委屈，清瑜終崩潰痛哭。文翰告知三小時後便會開董事會，動議罷免永標的主席一職，屆時他將受到法律制裁。清瑜跪地求文翰給她三小時，讓她可親勸永標自首，文翰無奈答應。清瑜相約永標，並勸他前往自首，永標聞言發難，指清瑜背叛他，並欲扼殺清瑜，幸而最後關頭，看到兩人以往所拍的甜蜜片段，終放過清瑜，並反鎖她在屋內。怎料，清瑜此時突然作動，獨自在屋內痛苦不已。另一方面，永標欲賤賣華喆的股份，文翰、文碩與文鴻前往找永標，文翰告知一早已知他的所為，但卻一直給豫他改過的機會，又指清瑜對他不離不棄，終令永標醒悟，趕往醫院陪伴清瑜生產。永標看罷兒子後，親往自首。振邦亦被釋放，秀風前往迎接，並向他道歉，振邦終原諒秀風。而文翰亦重登華喆董事局主席，帶領華喆跨出一大步。而文鴻則在華喆大學任教，文碩則繼續經營汽車銷售店，並發展得有聲有色。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-10-05",
+      "episode_number": 60,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 2754,
+      "still_path": null
+    },
+    "name": "歲月風雲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 521,
+        "logo_path": "/2aXk02xBwG2Nhu4lftabfqSpwY3.png",
+        "name": "CCTV-8",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 60,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "歲月風雲",
+    "overview": "這是一個家族的興衰史，更是中國汽車產業的興衰史。華家三兄弟，文翰、文鴻和文碩自小就相依為命，終於，他們等到了兩個移居到香港名額。文碩是小弟，自然享有一個名額，另外一個有文翰和文鴻抽籤決定，文翰認為自己是大哥，應該負起出去闖蕩和照顧弟弟的責任，於是在籤上做了手腳，最終抽籤結果不言而喻。文翰和文碩去了香港，而文鴻也知曉了文翰的把戲，心裏一直放不下。一晃眼十幾年過去，當年的懵懂少年都已經長大成人，文翰早就成了香港一間最大的鋼鐵企業的老總，文碩也在鋼鐵廠任職，而文鴻也成了內地一間中日合資的汽車廠的廠長。文翰看好中國大汽車產業，而此時文鴻的汽車效益不好，面臨倒閉壓力。文翰決心出資收購文鴻所在的汽車廠，幫他度過難關。然而文鴻一直對文翰當年所做到事情放不下，而且他性格倔犟，於是文翰請他們的一位從國外歸來的老朋友出面收購。華家三兄弟的命運和中國汽車的命運緊緊的綁在了一起。",
+    "popularity": 11.5393,
+    "poster_path": "/4KNF63MaI5SecHdoej9zO1Oo8iW.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-07-16",
+        "episode_count": 60,
+        "id": 8950,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/wQ5rAF5AGqG6o2uvqEiblv707p.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "Wah Man-hon",
+          "credit_id": "5257443619c29531db0778e2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Wah Ching-yu",
+          "credit_id": "5257443419c29531db0778af",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 89409,
+          "known_for_department": "Acting",
+          "name": "林峯",
+          "original_name": "林峯",
+          "popularity": 3.5035,
+          "profile_path": "/lNISOqYpD3XplofEtrX7Y1E1f46.jpg",
+          "character": "Wah Chen-bong",
+          "credit_id": "5257443619c29531db0778d2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936431,
+          "known_for_department": "Acting",
+          "name": "馮紹峰",
+          "original_name": "冯绍峰",
+          "popularity": 2.4827,
+          "profile_path": "/tSn5BIRw3Xdj3XYKIycjyNTgl49.jpg",
+          "character": "Wah Chun-man",
+          "credit_id": "5dd0935b79a1c300174c9d5a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "Wah Man-sek",
+          "credit_id": "5dd093662866fa0013882a44",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "Wang Siu-fun",
+          "credit_id": "5dd0937057d3780018d785f3",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1232672,
+          "known_for_department": "Acting",
+          "name": "梁靖琪",
+          "original_name": "梁靖琪",
+          "popularity": 1.2608,
+          "profile_path": "/tSIye8OaBmCzAr2xA2TaFItWuNT.jpg",
+          "character": "Wah Ching-lam",
+          "credit_id": "5257443619c29531db0778c2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "Ngai Kai-keung",
+          "credit_id": "5257443319c29531db07787c",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Ngai Wing-biu",
+          "credit_id": "5257443419c29531db07789f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Wing Sau-fung",
+          "credit_id": "5257443619c29531db0778f2",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "Fong Bing-yi",
+          "credit_id": "5dd093ce2d531a0015d89675",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "独立董事",
+          "credit_id": "621ace924e4dff0043094764",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 130317,
+          "known_for_department": "Production",
+          "name": "梁家樹",
+          "original_name": "Tommy Leung Ga-Shu",
+          "popularity": 0.4361,
+          "profile_path": "/zxJkmUxpPacnEp5I2TCArzjKCuP.jpg",
+          "credit_id": "5dd632527f1d83001861cc2f",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1503079",
+      "freebase_mid": "/m/02pl30n",
+      "freebase_id": "/en/the_drive_of_life",
+      "tvdb_id": 259960,
+      "tvrage_id": null,
+      "wikidata_id": "Q2198632",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "岁月风云",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "The Drive of Life",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Sui yuet fung wan",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

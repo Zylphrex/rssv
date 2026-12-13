@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 741,
+  "title": "ID精英",
+  "english_title": "The Threshold Of A Persona",
+  "normalized_key": "id精英",
+  "md5": "dabb4f1c761253550d3b21e4bd9033d1",
+  "matched": true,
+  "query": "ID精英",
+  "query_source": "title",
+  "tmdb_id": 7793,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c0Aw3G811hYyDvftXkCrGWJs0ky.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 7793,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "ID精英",
+        "overview": "十多年前，方浚傑 (郭晉安飾) 隨著守寡已久的母親陳美萍嫁入鍾國誠家裏。國誠離婚多年，前妻帶同幼女鍾志欣 (梁靖琪飾) 離港，消息漸杳。國誠、美萍兩個單親家庭合而為一，浚傑從此多了個異母異父的兄長鍾志榮。二人皆以誠相待，心無城府，雖兩家猶同一家，雖異姓，仍情同手足。\n\n浚傑六年前在深圳認識了書城售貨員張思敏 (姚嘉妮飾)，二人情投意合，結婚並誕下兒子家希。在申請五年後，思敏終取得單程證來港，正式和浚傑一齊生活。「初歸新抱、落地孩兒」。思敏和浚傑結婚多年，如今才正式和浚傑及其家人一起生活，當然會遇到相處上的問題，加上志榮和妻趙麗文臨時決定搬回父母家同住，麗文的小心眼更為浚傑、思敏帶來壓力。浚傑一向以和為貴，萬事以遷就他人為先，以往不惜自己作出犧牲，如今卻不期然聯帶思敏的權益也犧牲了，兩夫婦在生活上因此起了小風波。",
+        "popularity": 7.3162,
+        "poster_path": "/mPjoy2SfqR9Q2CGWaE9UI3VMrYh.jpg",
+        "first_air_date": "2009-06-01",
+        "softcore": false,
+        "name": "ID 精英",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/c0Aw3G811hYyDvftXkCrGWJs0ky.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2009-06-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thethresholdofapersona0001_116881/The-Threshold-Of-A-Persona/",
+    "id": 7793,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2009-07-10",
+    "last_episode_to_air": {
+      "id": 391308,
+      "name": "浚傑堅守思敏信念",
+      "overview": "正當浚傑欲射殺柏宇之際，志榮與安琪趕到，更欲勸服浚傑放下手槍。另一方面，啟銘被調離調查組，子軒自覺累及父親，在向傑琛求情時更不慎誤傷了他的手下；傑琛提出要報警，讓啟銘父子永無翻身之日……\n\n順風巧遇子軒，並要求子軒自首，子軒拒絕並暱藏於啟銘的遊艇內。在啟銘的遊説下，子軒終願意跟隨順風自首。安兒及志欣巧遇使用假證件的神秘人，並聯絡調查組把其拘捕。神秘人供出傑琛為假證集團主腦，入境處與警方進行聯合行動欲把傑琛之假證集團聯根拔起。\n\n聯合行動的指揮官為柏宇，柏宇等待傑琛出現才展開拘捕行動，重案組與傑琛及其手下展開槍戰。混亂中傑琛登上浚傑座駕往貨倉逃去，柏宇追至並發生交通意外。意外發生後，柏宇欲殺死眼中釘傑琛，怎料中途殺出浚傑，三人陷於對峙局面，傑琛最終也被拘捕。浚傑及柏宇到達醫院並得知智倫已回復清醒，柏宇逃往天台欲與浚傑同歸於盡。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-07-10",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 7793,
+      "still_path": null
+    },
+    "name": "ID 精英",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "ID精英",
+    "overview": "十多年前，方浚傑 (郭晉安飾) 隨著守寡已久的母親陳美萍嫁入鍾國誠家裏。國誠離婚多年，前妻帶同幼女鍾志欣 (梁靖琪飾) 離港，消息漸杳。國誠、美萍兩個單親家庭合而為一，浚傑從此多了個異母異父的兄長鍾志榮。二人皆以誠相待，心無城府，雖兩家猶同一家，雖異姓，仍情同手足。\n\n浚傑六年前在深圳認識了書城售貨員張思敏 (姚嘉妮飾)，二人情投意合，結婚並誕下兒子家希。在申請五年後，思敏終取得單程證來港，正式和浚傑一齊生活。「初歸新抱、落地孩兒」。思敏和浚傑結婚多年，如今才正式和浚傑及其家人一起生活，當然會遇到相處上的問題，加上志榮和妻趙麗文臨時決定搬回父母家同住，麗文的小心眼更為浚傑、思敏帶來壓力。浚傑一向以和為貴，萬事以遷就他人為先，以往不惜自己作出犧牲，如今卻不期然聯帶思敏的權益也犧牲了，兩夫婦在生活上因此起了小風波。",
+    "popularity": 7.3162,
+    "poster_path": "/mPjoy2SfqR9Q2CGWaE9UI3VMrYh.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2009-06-01",
+        "episode_count": 30,
+        "id": 17957,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8nm0HrHfiU7qgXOixyXQsgRpxRK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25248,
+          "known_for_department": "Acting",
+          "name": "蒙嘉慧",
+          "original_name": "蒙嘉慧",
+          "popularity": 1.9554,
+          "profile_path": "/2PDxWwabY352CKmNul2CVZN0UEI.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe2a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe3a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1232672,
+          "known_for_department": "Acting",
+          "name": "梁靖琪",
+          "original_name": "梁靖琪",
+          "popularity": 1.2608,
+          "profile_path": "/tSIye8OaBmCzAr2xA2TaFItWuNT.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe4a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63588,
+          "known_for_department": "Acting",
+          "name": "鄧健泓",
+          "original_name": "鄧健泓",
+          "popularity": 0.9823,
+          "profile_path": "/ics5Pode6UQsbUEqigmj3Fw7TJ0.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe5a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237837,
+          "known_for_department": "Acting",
+          "name": "鄧上文",
+          "original_name": "鄧上文",
+          "popularity": 0.4604,
+          "profile_path": "/4zZdoRrRopiu6CYIVg8RujosvMs.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe6a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe7a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "52578e4b760ee36aaa6abe8a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "52578e4c760ee36aaa6abe9a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "",
+          "credit_id": "52578e4c760ee36aaa6abeaa",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Kelvin Mak Chi-hin",
+          "credit_id": "52578e4c760ee36aaa6abeba",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04jlw_5",
+      "freebase_id": "/en/the_threshold_of_a_persona",
+      "tvdb_id": 96721,
+      "tvrage_id": 23300,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Threshold of a Person",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Cordial Heroes",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "canonical_series_id": 597,
+  "title": "吾係差人",
+  "english_title": "Side Beat",
+  "normalized_key": "吾係差人",
+  "md5": "16be1a04394c373030a91e8fc69cf28b",
+  "matched": true,
+  "query": "吾係差人",
+  "query_source": "title",
+  "tmdb_id": 109420,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9XVUNYOi28dtGdyJbQRRcuigPia.jpg",
+        "genre_ids": [],
+        "id": 109420,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "吾係差人",
+        "overview": "芬兼職當輔警多年，一次因誤發告票豫正職上司，竟遭對方藉詞辭退，幸得好友蔚相助，於一食品公司覓得小主管一職，後更被下屬視為偶像。另一方面，輔警隊中有新人信加入，態度冷傲，但卻非常拼搏，跟隨芬工作。一次，信意外槍傷芬好友，令二人起衝突。時芬獲悉食品公司新經理上任，而對方竟是信！自此，二人不論在正職或兼職上，都時生磨擦，幸二人經相處後，終成為好友。\n\n本與芬有誤會的記者晴，亦當上輔警，後更與信成為情侶，令暗戀信的蔚頓感失望。不料，晴被揭發曾為人情婦，更育有一女，大受打擊。芬對晴遭遇萬分同情，遂不斷支持鼓勵。後芬竟發現自己愛上晴，究竟晴在信與芬之間，會如何抉擇呢？",
+        "popularity": 4.911,
+        "poster_path": "/gZqXPxS2mEdH3Y9sbiZZVkV65zU.jpg",
+        "first_air_date": "1999-09-09",
+        "softcore": false,
+        "name": "吾係差人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9XVUNYOi28dtGdyJbQRRcuigPia.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1999-09-09",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/sidebeat0001_120297/SIDE-BEAT/",
+    "id": 109420,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-10-06",
+    "last_episode_to_air": {
+      "id": 3243298,
+      "name": "第 20 集",
+      "overview": "權墮入信所設之陷阱，被各方勢力追殺，終身受重傷入院。信欲親自殺權，芬得悉信為報仇而矇蔽一切，遂苦勸信臨崖勒馬，信於是向蔚表白感情後，向警方自首，蔚感動。晴將被調派到紐約，正當她為自己的去留而猶豫不決時，卻再一次被芬的誠意打動，終繼續留港生活。芬和晴經過時日培養，最後亦終能走在一起。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-10-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 109420,
+      "still_path": null
+    },
+    "name": "吾係差人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "吾係差人",
+    "overview": "芬兼職當輔警多年，一次因誤發告票豫正職上司，竟遭對方藉詞辭退，幸得好友蔚相助，於一食品公司覓得小主管一職，後更被下屬視為偶像。另一方面，輔警隊中有新人信加入，態度冷傲，但卻非常拼搏，跟隨芬工作。一次，信意外槍傷芬好友，令二人起衝突。時芬獲悉食品公司新經理上任，而對方竟是信！自此，二人不論在正職或兼職上，都時生磨擦，幸二人經相處後，終成為好友。\n\n本與芬有誤會的記者晴，亦當上輔警，後更與信成為情侶，令暗戀信的蔚頓感失望。不料，晴被揭發曾為人情婦，更育有一女，大受打擊。芬對晴遭遇萬分同情，遂不斷支持鼓勵。後芬竟發現自己愛上晴，究竟晴在信與芬之間，會如何抉擇呢？",
+    "popularity": 4.911,
+    "poster_path": "/gZqXPxS2mEdH3Y9sbiZZVkV65zU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-09-09",
+        "episode_count": 20,
+        "id": 162194,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/u0jWkJbvDyipGmTmD7BdpsXQZaE.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178563,
+          "known_for_department": "Acting",
+          "name": "王喜",
+          "original_name": "王喜",
+          "popularity": 1.3039,
+          "profile_path": "/hycF3GCcNTnPVRabdLEjyGFm9BJ.jpg",
+          "character": "",
+          "credit_id": "642d810e0d2f530097374581",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 223915,
+          "known_for_department": "Acting",
+          "name": "呂頌賢",
+          "original_name": "呂頌賢",
+          "popularity": 2.0205,
+          "profile_path": "/yumQULnmz9fOYnBFafX0ufKIs41.jpg",
+          "character": "",
+          "credit_id": "642d8116158c8501263a445b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223045,
+          "known_for_department": "Acting",
+          "name": "陳慧珊",
+          "original_name": "陳慧珊",
+          "popularity": 1.1935,
+          "profile_path": "/oR3CF5xIbUZgci1BQfeHvAGqaYo.jpg",
+          "character": "",
+          "credit_id": "642d811e158c8501263a445f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1401915,
+          "known_for_department": "Acting",
+          "name": "吳綺莉",
+          "original_name": "吳綺莉",
+          "popularity": 1.4978,
+          "profile_path": "/vpzJf3PA6eADQvK8WLls53XQJHs.jpg",
+          "character": "",
+          "credit_id": "642d812554a8ac0ac23d40be",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "642d813254a8ac0b348497ce",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "642d813b54a8ac0aba5fd4ad",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "",
+          "credit_id": "642d814258361b011153ea1b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "642d814b58361b00b4bffe92",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "",
+          "credit_id": "642d815364765400b4dfa093",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1614092,
+          "known_for_department": "Acting",
+          "name": "鄺文洵",
+          "original_name": "鄺文洵",
+          "popularity": 0.9487,
+          "profile_path": "/AmRPGtd3QDCAPZ4m4eeUQtnRLo3.jpg",
+          "character": "",
+          "credit_id": "642d815b2dc44e0104e2fdbf",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "642d816958361b011153ea30",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "642d81720d2f5300778d52b0",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "642d817a2dc44e00beb02922",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136440,
+          "known_for_department": "Acting",
+          "name": "周驄",
+          "original_name": "周驄",
+          "popularity": 0.985,
+          "profile_path": "/pedXZwYQH9HeZ5AJokavNmmbmrn.jpg",
+          "character": "",
+          "credit_id": "642d81820d2f5300b6cbb782",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "",
+          "credit_id": "642d818c647654009320bfb1",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "642d81960d2f5300d5da81c8",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "",
+          "credit_id": "642d819f2dc44e0104e2fdd5",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "兼职差人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Side Beat",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

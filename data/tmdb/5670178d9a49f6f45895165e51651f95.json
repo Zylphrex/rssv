@@ -1,0 +1,431 @@
+{
+  "canonical_series_id": 337,
+  "title": "冰上火花",
+  "english_title": "SPARKS",
+  "normalized_key": "冰上火花",
+  "md5": "5670178d9a49f6f45895165e51651f95",
+  "matched": true,
+  "query": "冰上火花",
+  "query_source": "title",
+  "tmdb_id": 237490,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ArSA0KMTG0SKvS9nk28qDPzCyuB.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 237490,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "冰上火花",
+        "overview": "百威和千帆作為兩兄弟，性格相距甚遠，哥哥百威充滿陽光氣息，帶領球隊勇往直前，即使面對強敵天城，他總覺得人只要努力、懷著熱血和夢想便能獲勝⋯豈料他卻在更衣室裏意外猝死。剩下來的弟弟千帆曾經討厭哥哥的熱血，他覺得自己再努力也追不上哥哥的球技，沒想到如今剩下他這個沒用的人⋯還有哥哥的女友阿 Yu。自從百威死後，千帆和阿 Yu 過著頹廢的生活，靠懷緬百威的生平趣事來苟且偷生，而百威帶領的火花隊就四分五裂，一蹶不震⋯直至，千帆出售百威的冰球器材時遇到陽光少女阿豆，重燃千帆的鬥志，並重組火花隊，也重新裝修在工廈裏的仿冰場，重投業務。未幾，千帆和火花隊在冰場上遇到哥哥昔日的勁敵天城和暴風隊，他們再次感到自己的無力，但同時明白百威的熱血並不是一股傻勁，而是當你真正喜歡一件東⻄時，你自然會有全力以赴的決心，即使機會渺茫，你也會想獲得勝利，他們誓要把宿敵打敗，並向職業聯賽進發!",
+        "popularity": 3.0625,
+        "poster_path": "/aLpEmjU5lsVjLC8fLO2GXNOOaQY.jpg",
+        "first_air_date": "2023-10-30",
+        "softcore": false,
+        "name": "冰上火花",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ArSA0KMTG0SKvS9nk28qDPzCyuB.jpg",
+    "created_by": [
+      {
+        "id": 2464073,
+        "credit_id": "65314fc77eb5f2011e57d1d7",
+        "name": "文佩卿",
+        "original_name": "文佩卿",
+        "gender": 1,
+        "profile_path": "/irGdaQjjTGZRza3ye9uw8IVVWTP.jpg"
+      },
+      {
+        "id": 1843856,
+        "credit_id": "653163ac6d9fe800fea8ec66",
+        "name": "何永航",
+        "original_name": "Ho Wing-Hong",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 4328919,
+        "credit_id": "653164f5efe37c00e42cdc7f",
+        "name": "Junpei Huang",
+        "original_name": "Junpei Huang",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 1173603,
+        "credit_id": "69e846ec926b824f71c0111e",
+        "name": "甄栢榮",
+        "original_name": "Yan Pak-Wing",
+        "gender": 2,
+        "profile_path": "/tvf0kIXAHOQ3sGival54FbqrC6E.jpg"
+      }
+    ],
+    "episode_run_time": [
+      46
+    ],
+    "first_air_date": "2023-10-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.makerville.hk/works/Spark",
+    "id": 237490,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-11-24",
+    "last_episode_to_air": {
+      "id": 5221785,
+      "name": "完結篇－杜 Sir",
+      "overview": "完結篇－杜 Sir",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-11-24",
+      "episode_number": 26,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 2,
+      "season_number": 1,
+      "show_id": 237490,
+      "still_path": null
+    },
+    "name": "冰上火花",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "冰上火花",
+    "overview": "百威和千帆作為兩兄弟，性格相距甚遠，哥哥百威充滿陽光氣息，帶領球隊勇往直前，即使面對強敵天城，他總覺得人只要努力、懷著熱血和夢想便能獲勝⋯豈料他卻在更衣室裏意外猝死。剩下來的弟弟千帆曾經討厭哥哥的熱血，他覺得自己再努力也追不上哥哥的球技，沒想到如今剩下他這個沒用的人⋯還有哥哥的女友阿 Yu。自從百威死後，千帆和阿 Yu 過著頹廢的生活，靠懷緬百威的生平趣事來苟且偷生，而百威帶領的火花隊就四分五裂，一蹶不震⋯直至，千帆出售百威的冰球器材時遇到陽光少女阿豆，重燃千帆的鬥志，並重組火花隊，也重新裝修在工廈裏的仿冰場，重投業務。未幾，千帆和火花隊在冰場上遇到哥哥昔日的勁敵天城和暴風隊，他們再次感到自己的無力，但同時明白百威的熱血並不是一股傻勁，而是當你真正喜歡一件東⻄時，你自然會有全力以赴的決心，即使機會渺茫，你也會想獲得勝利，他們誓要把宿敵打敗，並向職業聯賽進發!",
+    "popularity": 3.0625,
+    "poster_path": "/aLpEmjU5lsVjLC8fLO2GXNOOaQY.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-10-30",
+        "episode_count": 26,
+        "id": 361445,
+        "name": "Season 1",
+        "overview": "百威和千帆作為兩兄弟，性格相距甚遠，哥哥百威充滿陽光氣息，帶領球隊勇往直前，即使面對強敵天城，他總覺得人只要努力、懷著熱血和夢想便能獲勝⋯豈料他卻在更衣室裏意外猝死。剩下來的弟弟千帆曾經討厭哥哥的熱血，他覺得自己再努力也追不上哥哥的球技，沒想到如今剩下他這個沒用的人⋯還有哥哥的女友阿 Yu。自從百威死後，千帆和阿 Yu 過著頹廢的生活，靠懷緬百威的生平趣事來苟且偷生，而百威帶領的火花隊就四分五裂，一蹶不震. . . 直至，千帆出售百威的冰球器材時遇到陽光少女阿豆，重燃千帆的鬥志，並重組火花隊，也重新裝修在工廈裏的仿冰場，重投業務。未幾，千帆和火花隊在冰場上遇到哥哥昔日的勁敵天城和暴風隊，他們再次感到自己的無力，但同時明白百威的熱血並不是一股傻勁，而是當你真正喜歡一件東西時，你自然會有全力以赴的決心，即使機會渺茫，你也會想獲得勝利，他們誓要把宿敵打敗，並向職業聯賽進發!",
+        "poster_path": "/AcgrmgfTTyig2y9ygjomrPY0aS3.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059056,
+          "known_for_department": "Acting",
+          "name": "陳卓賢",
+          "original_name": "Ian Chan",
+          "popularity": 0.3945,
+          "profile_path": "/wPgjIBKFJI2oHyNOPYbf7oiToFZ.jpg",
+          "character": "林千帆",
+          "credit_id": "6531501930f79c011b3b7c76",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2959425,
+          "known_for_department": "Acting",
+          "name": "江熚生",
+          "original_name": "江熚生",
+          "popularity": 0.9633,
+          "profile_path": "/u855FOXF78pF3uO91cVYDOyvVWS.jpg",
+          "character": "王天城",
+          "credit_id": "6531502251a64e00c8fdf1e6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3140197,
+          "known_for_department": "Acting",
+          "name": "Dixon Wong",
+          "original_name": "Dixon Wong",
+          "popularity": 0.1807,
+          "profile_path": "/jtXklGWFuMVbQnfECw6j9xgHb5c.jpg",
+          "character": "",
+          "credit_id": "65315035f1759c011c162515",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3006564,
+          "known_for_department": "Acting",
+          "name": "林愷鈴",
+          "original_name": "林愷鈴",
+          "popularity": 0.6915,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6531503dc439c000e175fd7b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2514716,
+          "known_for_department": "Acting",
+          "name": "柯煒林",
+          "original_name": "柯煒林",
+          "popularity": 1.3738,
+          "profile_path": "/6Uv70pPhBZ2C4xVH3WK9HH41LiE.jpg",
+          "character": "",
+          "credit_id": "6531504451a64e010a8b85d3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2163709,
+          "known_for_department": "Acting",
+          "name": "朱鑑然",
+          "original_name": "朱鑑然",
+          "popularity": 1.5756,
+          "profile_path": "/cOGqlL930ErSCfoezdYnR7qPnCw.jpg",
+          "character": "",
+          "credit_id": "6531504d1108a8012ca4f1c5",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266160,
+          "known_for_department": "Acting",
+          "name": "黃溢濠",
+          "original_name": "黃溢濠",
+          "popularity": 0.8712,
+          "profile_path": "/tG53lFh0a3j52JPy9pvfmRpntbS.jpg",
+          "character": "",
+          "credit_id": "6531505451a64e00c8fdf1fc",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3600032,
+          "known_for_department": "Acting",
+          "name": "林家熙",
+          "original_name": "林家熙",
+          "popularity": 0.7196,
+          "profile_path": "/r0ordpDqVQiCfOFM5rfceiwfzFk.jpg",
+          "character": "",
+          "credit_id": "6531505e1108a800ac75523f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3633537,
+          "known_for_department": "Acting",
+          "name": "Martin Wong",
+          "original_name": "Martin Wong",
+          "popularity": 0.1024,
+          "profile_path": "/ruJIT5WLWBmVYIeOHRazbddcCSO.jpg",
+          "character": "",
+          "credit_id": "6531506a30f79c00e1c043f9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2742900,
+          "known_for_department": "Acting",
+          "name": "郭爾君",
+          "original_name": "Alma Kwok",
+          "popularity": 0.3642,
+          "profile_path": "/e2FERvQuoj0jXBMWNsQEq4uwMFu.jpg",
+          "character": "",
+          "credit_id": "653150771108a8014d358a33",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "",
+          "credit_id": "6531507d7eb5f200ffea28a6",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4993684,
+          "known_for_department": "Acting",
+          "name": "沈貞巧",
+          "original_name": "沈貞巧",
+          "popularity": 0.6684,
+          "profile_path": "/gjhIE9YdydPkM6J0kT8ext0miRS.jpg",
+          "character": "陳嘉雯",
+          "credit_id": "6708f5a48d487f6541287580",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2464073,
+          "known_for_department": "Production",
+          "name": "文佩卿",
+          "original_name": "文佩卿",
+          "popularity": 0.4376,
+          "profile_path": "/irGdaQjjTGZRza3ye9uw8IVVWTP.jpg",
+          "credit_id": "65314d0d1108a800ac75512e",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1843856,
+          "known_for_department": "Writing",
+          "name": "何永航",
+          "original_name": "Ho Wing-Hong",
+          "popularity": 0.1951,
+          "profile_path": null,
+          "credit_id": "65314deb51a64e012baa40a1",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4328919,
+          "known_for_department": "Writing",
+          "name": "Junpei Huang",
+          "original_name": "Junpei Huang",
+          "popularity": 0.0831,
+          "profile_path": null,
+          "credit_id": "653164e3efe37c00e42cdc72",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173603,
+          "known_for_department": "Writing",
+          "name": "甄栢榮",
+          "original_name": "Yan Pak-Wing",
+          "popularity": 0.5241,
+          "profile_path": "/tvf0kIXAHOQ3sGival54FbqrC6E.jpg",
+          "credit_id": "69e84706bb68e5674de0cad8",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173603,
+          "known_for_department": "Writing",
+          "name": "甄栢榮",
+          "original_name": "Yan Pak-Wing",
+          "popularity": 0.5241,
+          "profile_path": "/tvf0kIXAHOQ3sGival54FbqrC6E.jpg",
+          "credit_id": "69e8471a67cdd4c5412409c8",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6607332,
+          "known_for_department": "Camera",
+          "name": "黃樂晉",
+          "original_name": "Wong Lok-Chun",
+          "popularity": 0.1093,
+          "profile_path": null,
+          "credit_id": "6aeeac27e98888da4f14e020",
+          "department": "Camera",
+          "job": "Second Assistant Camera"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt29413172",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 441645,
+      "tvrage_id": null,
+      "wikidata_id": "Q116777610",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Sparks",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

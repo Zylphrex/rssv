@@ -1,0 +1,297 @@
+{
+  "canonical_series_id": 614,
+  "title": "寫意人生",
+  "english_title": "Life Art",
+  "normalized_key": "寫意人生",
+  "md5": "8c09e829957823ed4c1099e5e64a5bd6",
+  "matched": true,
+  "query": "寫意人生",
+  "query_source": "title",
+  "tmdb_id": 109651,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7yuSlSqjVRQ2o5UAYRdTyTXtYw8.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109651,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "寫意人生",
+        "overview": "任清泉是香港知名的書畫家，在上環開設了一家專賣文房四寶兼賣名家書畫的店鋪「多寶軒」。為了推廣中華文化，還開班教授書法和國畫。\n\n清泉妻子早喪，多年來與妻舅高大威和女兒芝華一同生活。芝華在北京完成了美術課程返回香港，這個慈父顯得特別著緊，花盡心神為女兒打點一切。為了女兒回家，清泉快活了大半天。他説：「我一定要為女兒做一點事，否則我的心總是耿耿於懷. . . . 」\n\n這段父女關係，似乎有不為人知的內情. . .\n\n方子聰是 IT 界的青年才俊，終日和時間競賽，令到人的脾性也有點急燥。唯獨他對母親慧玲感情特別深厚，事母至孝，是母親眼中的寶貝乖仔。\n\n子聰偶然機會下認識芝華，卻誤會芝華是個見死不救的人，從此對芝華毫無好感，芝華卻似有難言之隱，有苦自己知。\n\n子聰工作的 IT 公司突然有中資財團注資，總公司派來一個新老總來重組公司管理，這個新老總，竟然是個説普通話的三十來歲女人---江風。\n\n隨著中方人員的入主，IT 公司內一班説慣了英文的年青人忽然都要北望神州，子聰是個香港長大的年青人，聯簡體字都未能夠完全理解，卻還要以普通話和新來的上司溝通，弄得笑話百出。更令子聰不忿的是，他公司內的競爭對手全英偉以他的蹩腳普通話為笑柄！子聰為了應付公司內的改變，在母親慧玲的介紹下，跟隨慧玲的字畫老師清泉學習普通話。",
+        "popularity": 3.5028,
+        "poster_path": "/1tfKqHOztZQD80QAE5OcZbXthfU.jpg",
+        "first_air_date": "2007-03-12",
+        "softcore": false,
+        "name": "寫意人生",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7yuSlSqjVRQ2o5UAYRdTyTXtYw8.jpg",
+    "created_by": [
+      {
+        "id": 2407913,
+        "credit_id": "659977161d1bf4014d232b3c",
+        "name": "梁材遠",
+        "original_name": "梁材遠",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2007-03-12",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/lifeart0001_118284/Life-Art/",
+    "id": 109651,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-04-06",
+    "last_episode_to_air": {
+      "id": 2495180,
+      "name": "江總重臨重用子聰",
+      "overview": "慧玲約芝華購物後齊到方家，卻遇上子聰與 Janice 共處一室。江總秘密回港，原來之前高賓的所作所為已悉數曝光，江總正式還子聰一個清白時，更提出欲收購他的公司，好讓子聰復職。子聰約見芝華，欲解釋自己心中只有她，但芝華卻沒有接納，反主動説出要讓大家進入冷靜期，暫時不再見面。因大威處處追迫黃大師，清泉主動向他道歉，卻發覺黃大師是為了還兒子賭債才出此下策。子聰從拍檔的口中，明白到原來他們不欲回巢，因此心中有所打算。清泉欲賣出尚寶軒還債，在結業前舉行師生聯展，清泉想芝華將多年前的創作參展，兩父女一起在畫上題字，父女間的心意終於相通。在聯展的當天，黃大師突然出現，更在眾傳媒前説出真相，令賣假畫之事得以水落石出，清泉感動。另一邊廂，子聰為了讓芝華明白自己的真心意，一直努力將芝華畫中的構圖化為現實，更帶了她與 Janice 一同參觀。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-04-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109651,
+      "still_path": null
+    },
+    "name": "寫意人生",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "寫意人生",
+    "overview": "任清泉是香港知名的書畫家，在上環開設了一家專賣文房四寶兼賣名家書畫的店鋪「多寶軒」。為了推廣中華文化，還開班教授書法和國畫。\n\n清泉妻子早喪，多年來與妻舅高大威和女兒芝華一同生活。芝華在北京完成了美術課程返回香港，這個慈父顯得特別著緊，花盡心神為女兒打點一切。為了女兒回家，清泉快活了大半天。他説：「我一定要為女兒做一點事，否則我的心總是耿耿於懷. . . . 」\n\n這段父女關係，似乎有不為人知的內情. . .\n\n方子聰是 IT 界的青年才俊，終日和時間競賽，令到人的脾性也有點急燥。唯獨他對母親慧玲感情特別深厚，事母至孝，是母親眼中的寶貝乖仔。\n\n子聰偶然機會下認識芝華，卻誤會芝華是個見死不救的人，從此對芝華毫無好感，芝華卻似有難言之隱，有苦自己知。\n\n子聰工作的 IT 公司突然有中資財團注資，總公司派來一個新老總來重組公司管理，這個新老總，竟然是個説普通話的三十來歲女人---江風。\n\n隨著中方人員的入主，IT 公司內一班説慣了英文的年青人忽然都要北望神州，子聰是個香港長大的年青人，聯簡體字都未能夠完全理解，卻還要以普通話和新來的上司溝通，弄得笑話百出。更令子聰不忿的是，他公司內的競爭對手全英偉以他的蹩腳普通話為笑柄！子聰為了應付公司內的改變，在母親慧玲的介紹下，跟隨慧玲的字畫老師清泉學習普通話。",
+    "popularity": 3.5028,
+    "poster_path": "/1tfKqHOztZQD80QAE5OcZbXthfU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-03-12",
+        "episode_count": 20,
+        "id": 162520,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4c3SWJskcPhsFEGLqWuC3ssYEQv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Fong Chi-Chung",
+          "credit_id": "5fa4184ae93e95003f34a37f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "Yam Tsi-Wah",
+          "credit_id": "5fa4185843494f004117ffc5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Yam Ching-Chuen",
+          "credit_id": "61d599cd1b722c004132ee72",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Fong Chi-Man",
+          "credit_id": "61d599d7c15f890040c3e9b1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "Ko Dai-Wai",
+          "credit_id": "61d599e3e194b000649a8486",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "Liu Siu-Bing",
+          "credit_id": "61d599f04975600067abff42",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Chuen Ying-Wai",
+          "credit_id": "61d599fa49756000422851a9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1253376,
+          "known_for_department": "Acting",
+          "name": "陳芷菁",
+          "original_name": "陳芷菁",
+          "popularity": 0.798,
+          "profile_path": "/w4UYEcGywNH2WBGk2c4yExHLp6o.jpg",
+          "character": "Kong Fung",
+          "credit_id": "61d59a0612197e008bbb992a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127433,
+          "known_for_department": "Acting",
+          "name": "朱慧敏",
+          "original_name": "朱慧敏",
+          "popularity": 1.0079,
+          "profile_path": "/HP66DdhdUFxiAz6DTJO2cN6uXB.jpg",
+          "character": "Janice",
+          "credit_id": "61d59a12a22d3e0067b7e8d7",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0989526",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q2095525",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "写意人生",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Life Art",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "寫意人生",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

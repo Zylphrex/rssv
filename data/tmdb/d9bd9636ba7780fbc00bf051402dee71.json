@@ -1,0 +1,447 @@
+{
+  "canonical_series_id": 1048,
+  "title": "三面形醫",
+  "english_title": "Hidden Faces",
+  "normalized_key": "三面形醫",
+  "md5": "d9bd9636ba7780fbc00bf051402dee71",
+  "matched": true,
+  "query": "三面形醫",
+  "query_source": "title",
+  "tmdb_id": 107924,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9Amyhb7p0HTpfMxrtu0Kw8N0DIA.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107924,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "三面形醫",
+        "overview": "人，天生都愛美。很多人會化妝、美容、甚至是整容。但沒有多少人，能夠正視鏡子，坦然自在地剖開表面的華麗皮囊，曝露自己最赤裸最潛藏的一面。所以，醫生從來都只能醫「身」，難醫「心」。此劇以整形醫生加盟聯鎖醫療集團作為引子，批判現世代主流的價值觀，啟發大眾反思「美」的定義及自我價值。\n\n此劇為香港電視廣播史上首部呈現手術真實面貌的電視劇。此劇將會披露整容的真實過程，配合特技化妝及拍攝技術，呈現幾可亂真的手術前後，為觀眾帶來刺激的視覺效果。",
+        "popularity": 5.139,
+        "poster_path": "/rSqBREYXRjKqJss0tLS3HtD4aMU.jpg",
+        "first_air_date": "2015-07-24",
+        "softcore": false,
+        "name": "三面形醫",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9Amyhb7p0HTpfMxrtu0Kw8N0DIA.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2015-07-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 107924,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-08-18",
+    "last_episode_to_air": {
+      "id": 2831636,
+      "name": "第 18 集",
+      "overview": "診所新戀情乃倩、宏相戀曝光，正當眾人替二人高興之時，楠卻發現倩只貪慕宏醫生虛名，並非真心喜歡宏，楠看不過眼戳破倩虛偽，最後竟令二人分手收場，潤再次痛罵楠，兄弟感情亦再受考驗. . . 翔要往英國進修，邦、進為此衝突，新仇舊恨交纏，邦、進陷入難解死結. . . 難捨、愛難離，希最終還是回來找楠，但卻向楠提出極為驚人要求，楠面對希的「難題」，進退不得兩難死局，不知如何決擇. . . . . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-08-18",
+      "episode_number": 18,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 107924,
+      "still_path": null
+    },
+    "name": "三面形醫",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "三面形醫",
+    "overview": "人，天生都愛美。很多人會化妝、美容、甚至是整容。但沒有多少人，能夠正視鏡子，坦然自在地剖開表面的華麗皮囊，曝露自己最赤裸最潛藏的一面。所以，醫生從來都只能醫「身」，難醫「心」。此劇以整形醫生加盟聯鎖醫療集團作為引子，批判現世代主流的價值觀，啟發大眾反思「美」的定義及自我價值。\n\n此劇為香港電視廣播史上首部呈現手術真實面貌的電視劇。此劇將會披露整容的真實過程，配合特技化妝及拍攝技術，呈現幾可亂真的手術前後，為觀眾帶來刺激的視覺效果。",
+    "popularity": 5.139,
+    "poster_path": "/rSqBREYXRjKqJss0tLS3HtD4aMU.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-07-24",
+        "episode_count": 18,
+        "id": 159928,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/aaO5pA2suPDKQFRLfxXPREI13aW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "",
+          "credit_id": "60602897a39d0b003d400ed4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "",
+          "credit_id": "6060289f1b7c590028852acf",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 115495,
+          "known_for_department": "Acting",
+          "name": "楊淇",
+          "original_name": "楊淇",
+          "popularity": 1.3451,
+          "profile_path": "/dFhENeLfmDd3dmAnQmBe5t3lQFo.jpg",
+          "character": "",
+          "credit_id": "606028b67f6c8d002a5b826d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370811,
+          "known_for_department": "Acting",
+          "name": "陳宇琛",
+          "original_name": "陳宇琛",
+          "popularity": 0.7107,
+          "profile_path": "/AkTqzBL33GHXE0aGvvyAjQGHnuP.jpg",
+          "character": "",
+          "credit_id": "606028c00e64af006b4fd18f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "643a7830e3294304f2f9b1df",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1371592,
+          "known_for_department": "Acting",
+          "name": "劉玉翠",
+          "original_name": "劉玉翠",
+          "popularity": 1.1847,
+          "profile_path": "/rJXPj54Qq94ihTwJEbScLBM3HLi.jpg",
+          "character": "",
+          "credit_id": "643a783fb6c26404ea39c772",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "",
+          "credit_id": "643a7848091e6205055e18c5",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3200642,
+          "known_for_department": "Acting",
+          "name": "陳莉敏",
+          "original_name": "Queenie Chan",
+          "popularity": 0.2496,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643a785a091e6205055e18cb",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140478,
+          "known_for_department": "Acting",
+          "name": "姜皓文",
+          "original_name": "姜皓文",
+          "popularity": 3.1864,
+          "profile_path": "/sy07oaWguC4Q4c45dRkFuRTYld0.jpg",
+          "character": "",
+          "credit_id": "643a7862e3294304c8f9b3d7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824853,
+          "known_for_department": "Acting",
+          "name": "姜文傑",
+          "original_name": "Chiang Man Kit",
+          "popularity": 0.284,
+          "profile_path": "/y4KHh7nhWDa4XY3P5Tga7gFMvwV.jpg",
+          "character": "",
+          "credit_id": "643a787f42f19f051b1e7414",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1039925,
+          "known_for_department": "Acting",
+          "name": "陳霽平",
+          "original_name": "陳霽平",
+          "popularity": 1.0444,
+          "profile_path": "/ocHiojm79gFfrijOEcy05zSP63p.jpg",
+          "character": "金建雯（Kimmy）",
+          "credit_id": "643a788ee8d0b41018cd8448",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4960200,
+          "known_for_department": "Acting",
+          "name": "盧希萊",
+          "original_name": "盧希萊",
+          "popularity": 0.4929,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643a7a69b6c26404c039c87d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "643a7a71b6c26402ec39c82b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643a7a78091e6205335e173f",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2183001,
+          "known_for_department": "Acting",
+          "name": "李忠希",
+          "original_name": "李忠希",
+          "popularity": 0.5222,
+          "profile_path": "/wpdmDUvtGiY9Rxjv0Hq9AcSPoj8.jpg",
+          "character": "",
+          "credit_id": "643a7a7f42f19f02ec1e75c5",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 138492,
+          "known_for_department": "Acting",
+          "name": "吳日言",
+          "original_name": "吳日言",
+          "popularity": 0.6813,
+          "profile_path": "/fVeOAlokhas8XSpakyd0Mok7mlL.jpg",
+          "character": "",
+          "credit_id": "643a7a92091e6205335e174c",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "643a7a9a091e6202eb5e1821",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "",
+          "credit_id": "643a7aa331234504eed842d3",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1175760,
+          "known_for_department": "Acting",
+          "name": "張雪芹",
+          "original_name": "張雪芹",
+          "popularity": 0.5461,
+          "profile_path": "/cqc2O3uRhvrcatHTwIUm7tleyy.jpg",
+          "character": "",
+          "credit_id": "643a7ac5e329430522f9b2ae",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "",
+          "credit_id": "643a7acde8d0b41099cd8267",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "643a7ad4091e6202eb5e183d",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2732206,
+          "known_for_department": "Acting",
+          "name": "關偉倫",
+          "original_name": "關偉倫",
+          "popularity": 1.0138,
+          "profile_path": "/bcIc4uURmeibPi6l5uKqANDQ1WO.jpg",
+          "character": "",
+          "credit_id": "643a7adce3294304f2f9b2f2",
+          "order": 21
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Hidden Faces",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

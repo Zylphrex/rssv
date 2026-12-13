@@ -1,0 +1,329 @@
+{
+  "canonical_series_id": 191,
+  "title": "IT狗2.0",
+  "english_title": "In Geek We Trust 2.0",
+  "normalized_key": "it狗20",
+  "md5": "ad1145dbe2170da4c70512f37ca74bc8",
+  "matched": true,
+  "query": "IT狗2.0",
+  "query_source": "title",
+  "tmdb_id": 155330,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vF8T7CzHM8uWihdiMfQWczyvgM1.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 155330,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "IT狗",
+        "overview": "曾經，香港是擁有 N 個世界第一，現在全球趨之若鶩的電子支付及娛樂串流平台，早在二十年前香港就曾經起步過，但種種原因竟原地踏步了足足兩個十年。這個曾經有機會成為東方矽谷的城市，不停錯失發展機會，導致現在香港做 IT 的都離不開被恥笑！阿信本是一家銀行 IT 部的小主管，替公司優化完網上服務系統就被解僱，女朋友同時離他而去。雙失的阿信仍樂觀地堅守他的創業夢，冀望在遍地 IT 神話的今天，自己終能成為其中的一份子。他在剛開業的共享辦公室”Born Hub”租了一張小小的辦公桌，希望把”宴會人情 APP”這個意念實現。",
+        "popularity": 5.9483,
+        "poster_path": "/dTGDG1eCPaSNJLsDMRCIaNIz9Ob.jpg",
+        "first_air_date": "2022-01-10",
+        "softcore": false,
+        "name": "IT 狗",
+        "vote_average": 8.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vF8T7CzHM8uWihdiMfQWczyvgM1.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      46
+    ],
+    "first_air_date": "2022-01-10",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/in-geek-we-trust-2-0",
+    "id": 155330,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-05-15",
+    "last_episode_to_air": {
+      "id": 7171939,
+      "name": "信 Faith",
+      "overview": "阿信為挽救IT人的未來，決心殺死AI George，卻遇上意料不到的命運⋯後世仍流傳著阿信「世紀騙徒」傳奇，眾說紛紜，PayPayDuck眾人各自以不同方式延續「Web 3」的信仰。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-05-15",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 2,
+      "show_id": 155330,
+      "still_path": "/kV1o1AnhOeBgBOST3PhNDmduGjw.jpg"
+    },
+    "name": "IT 狗",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 35,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "IT狗",
+    "overview": "曾經，香港是擁有 N 個世界第一，現在全球趨之若鶩的電子支付及娛樂串流平台，早在二十年前香港就曾經起步過，但種種原因竟原地踏步了足足兩個十年。這個曾經有機會成為東方矽谷的城市，不停錯失發展機會，導致現在香港做 IT 的都離不開被恥笑！阿信本是一家銀行 IT 部的小主管，替公司優化完網上服務系統就被解僱，女朋友同時離他而去。雙失的阿信仍樂觀地堅守他的創業夢，冀望在遍地 IT 神話的今天，自己終能成為其中的一份子。他在剛開業的共享辦公室”Born Hub”租了一張小小的辦公桌，希望把”宴會人情 APP”這個意念實現。",
+    "popularity": 5.9483,
+    "poster_path": "/dTGDG1eCPaSNJLsDMRCIaNIz9Ob.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-01-08",
+        "episode_count": 1,
+        "id": 239422,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/dTGDG1eCPaSNJLsDMRCIaNIz9Ob.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-01-10",
+        "episode_count": 20,
+        "id": 239421,
+        "name": "IT狗",
+        "overview": "曾經，香港是擁有N個世界第一，現在全球趨之若鶩的電子支付及娛樂串流平台，早在二十年前香港就曾經起步過，但種種原因竟原地踏步了足足兩個十年。這個曾經有機會成為東方矽谷的城市，不停錯失發展機會，導致現在香港做IT的都離不開被恥笑！阿信本是一家銀行IT部的小主管，替公司優化完網上服務系統就被解僱，女朋友同時離他而去。雙失的阿信仍樂觀地堅守他的創業夢，冀望在遍地IT神話的今天，自己終能成為其中的一份子。他在剛開業的共享辦公室”Born Hub”租了一張小小的辦公桌，希望把”宴會人情APP”這個意念實現。",
+        "poster_path": "/dTGDG1eCPaSNJLsDMRCIaNIz9Ob.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-04-27",
+        "episode_count": 15,
+        "id": 505051,
+        "name": "IT狗2.0",
+        "overview": "承接第一季結局，四年後的 Paypayduck 已成為香港炙可熱的初創公司。Aqua 的 Mark 先生非常欣賞阿信去中心化的視野，但接連開發NFT 和元宇宙，令阿信失去市民信任，慘變信狗。Mark 先生的合夥人：Lisa 來到，逼令阿信等人將Paypayduck 撥亂反正。阿信邁向 Web3 的同時，跟蒙玲的情路也面臨挑戰。另一邊廂，男 B跟女B因 Kelvin的介入，再加上機械人 Beta 卻組成了多元家庭。Kenneth Sir 不再愚弄學生，還為 Jayden的初創出心出力；Marcus在苟延殘喘的 PaypayEgg 與新任CEO Cindy糾纏不清，意外跟阿信擦出一段新的友誼；Never 開發遊戲軟件事業即將有成，卻遇上他「成功的後母」處處挑剔；開開真的難逃「富不過三代」的詛咒? 星之子 Tony將《大台理論》發揚光大推向極致……新一季新角色陸續登場，繼續致力令觀眾笑到標眼淚……當大台不再是理論、AI 也不再是夢；機會既然留給了有信念的人，阿信的 Web3 夢想又是否會成功。",
+        "poster_path": "/idyW6ZneGAOVAe07WACJ3OyAuAa.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1976503,
+          "known_for_department": "Acting",
+          "name": "淩文龍",
+          "original_name": "淩文龍",
+          "popularity": 0.5942,
+          "profile_path": "/9QdaYqA1mVFXDHx9xh5Ea5X1xn4.jpg",
+          "character": "Ah Seun",
+          "credit_id": "61dc522112197e001c6c6528",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1879409,
+          "known_for_department": "Acting",
+          "name": "陳漢娜",
+          "original_name": "陳漢娜",
+          "popularity": 1.145,
+          "profile_path": "/2YnnhzrciSjNSjPXf2KbKv3fPyu.jpg",
+          "character": "Mung Ling",
+          "credit_id": "61dc522eefea7a001dd7750a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "Kenneth",
+          "credit_id": "61dc524a4539d00066a7a7d3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "Tony",
+          "credit_id": "62e2335747c9fb016938994d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2557400,
+          "known_for_department": "Acting",
+          "name": "陳湛文",
+          "original_name": "陳湛文",
+          "popularity": 1.0038,
+          "profile_path": "/eui1sqCp7BP6L58WC5xGhgMw202.jpg",
+          "character": "Billy",
+          "credit_id": "62ba99527ef3810436851c87",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3604565,
+          "known_for_department": "Acting",
+          "name": "陳瑞輝",
+          "original_name": "Frankie Chan Sui Fai",
+          "popularity": 0.2692,
+          "profile_path": "/8mvXsAVSi2BN3F39J3P2scsoKx1.jpg",
+          "character": "Never",
+          "credit_id": "62ba99c5abdafc006166a644",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3123632,
+          "known_for_department": "Acting",
+          "name": "邱士縉",
+          "original_name": "邱士縉",
+          "popularity": 1.3061,
+          "profile_path": "/rRlXvS7GeIFSG2hUZB9FZWRBTRq.jpg",
+          "character": "Marcus",
+          "credit_id": "62ba9b0a68b766005122155b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3630317,
+          "known_for_department": "Acting",
+          "name": "余逸思",
+          "original_name": "余逸思",
+          "popularity": 0.2351,
+          "profile_path": "/kweY552xHj3RVsx1KMhEPkQ5SYu.jpg",
+          "character": "",
+          "credit_id": "69f483c69dfd8a3a992374f5",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5438796,
+          "known_for_department": "Writing",
+          "name": "李卓乘",
+          "original_name": "Li Cheuk Shing",
+          "popularity": 0.213,
+          "profile_path": null,
+          "credit_id": "6aed5618e3d493d823e4e09c",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6417617,
+          "known_for_department": "Camera",
+          "name": "Timothy A. Richardson",
+          "original_name": "Timothy A. Richardson",
+          "popularity": 0.0655,
+          "profile_path": null,
+          "credit_id": "6a82dcfd1a9c3d6db7103dd5",
+          "department": "Camera",
+          "job": "Director of Photography"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt16243268",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 414170,
+      "tvrage_id": null,
+      "wikidata_id": "Q106603823",
+      "facebook_id": null,
+      "instagram_id": "paypayduck.official",
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "IT狗2.0",
+          "type": "season 2"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "In Geek We Trust",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "In Geek We Trust 2.0",
+          "type": "season 2"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

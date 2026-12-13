@@ -1,0 +1,331 @@
+{
+  "canonical_series_id": 239,
+  "title": "破繭邊緣",
+  "english_title": "BEYOND LOVE",
+  "normalized_key": "破繭邊緣",
+  "md5": "b8cb0cb38ad428f2ca6063dafe110846",
+  "matched": true,
+  "query": "破繭邊緣",
+  "query_source": "title",
+  "tmdb_id": 109741,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cQ8WiKQOlGisWuMnJjRAWgEJcl6.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109741,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "破茧边缘",
+        "overview": "《破繭邊緣》是梅小青執導、陳鈺萍編劇的 20 集香港時裝劇，由香港電視廣播有限公司（TVB）制作，1992 年首播，張兆輝、李麗珍、楊寶玲、陳美琪等主演 。該劇講述李蘇（陳美琪飾）與弟弟李蘇弟（張兆輝飾）自幼相依為命，李蘇曾因戀人留心田（戴志偉飾）背棄私奔承諾而輕生，被富商古瑞祥（胡楓飾）救下 。李蘇弟以卧底身份潛入犯罪集團，因誤傷周蜜（李麗珍飾）捲入情感糾葛。隨著案件深入，李蘇弟發現周蜜兄長周宏被迫參與軍火交易，同時與警局上司殷怡（楊寶玲飾）因價值觀差異漸生隔閡，最終在正義、責任與情感間艱難抉擇 。劇中通過卧底警察的身份困境，展現親情羈絆與愛情理念的衝突，刻畫人物在命運漩渦中的掙紮與成長 。",
+        "popularity": 3.3112,
+        "poster_path": "/zlmNbv0ZYRM0JsNSL4KyOKDWywx.jpg",
+        "first_air_date": "1992-02-02",
+        "softcore": false,
+        "name": "破繭邊緣",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cQ8WiKQOlGisWuMnJjRAWgEJcl6.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1992-02-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 109741,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-02-27",
+    "last_episode_to_air": {
+      "id": 4256238,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-02-27",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109741,
+      "still_path": null
+    },
+    "name": "破繭邊緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 8593,
+        "logo_path": null,
+        "name": "TVB",
+        "origin_country": ""
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "破茧边缘",
+    "overview": "《破繭邊緣》是梅小青執導、陳鈺萍編劇的 20 集香港時裝劇，由香港電視廣播有限公司（TVB）制作，1992 年首播，張兆輝、李麗珍、楊寶玲、陳美琪等主演 。該劇講述李蘇（陳美琪飾）與弟弟李蘇弟（張兆輝飾）自幼相依為命，李蘇曾因戀人留心田（戴志偉飾）背棄私奔承諾而輕生，被富商古瑞祥（胡楓飾）救下 。李蘇弟以卧底身份潛入犯罪集團，因誤傷周蜜（李麗珍飾）捲入情感糾葛。隨著案件深入，李蘇弟發現周蜜兄長周宏被迫參與軍火交易，同時與警局上司殷怡（楊寶玲飾）因價值觀差異漸生隔閡，最終在正義、責任與情感間艱難抉擇 。劇中通過卧底警察的身份困境，展現親情羈絆與愛情理念的衝突，刻畫人物在命運漩渦中的掙紮與成長 。",
+    "popularity": 3.3112,
+    "poster_path": "/zlmNbv0ZYRM0JsNSL4KyOKDWywx.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-02-02",
+        "episode_count": 20,
+        "id": 162616,
+        "name": "第 1 季",
+        "overview": "李蘇（陳美琪 飾）和李蘇弟（張兆輝 飾）是情同手足的姐弟，在很小的時候，他們的父母就不幸離世了，這麼多年來，一直是李蘇承擔著撫養李蘇弟長大的責任。曾經，李蘇和富二代留心田（戴志偉 飾）之間有過一段戀情，然而，他們的感情遭到了留心田家人的強烈反對。李蘇和留心田相約私奔，可是事到臨頭，留心田卻沒有出現，李蘇認為留心田拋棄了自己，一怒之下決定自殺，幸運的是，她被富商古瑞祥（胡楓 飾）救了下來。\n\n古瑞祥對姐弟兩人的遭遇十分同情，之後一直明里暗裏給他們提供幫助，實際上，古瑞祥早已經默默的喜歡上了堅強的李蘇，只是礙於年齡差距沒有表露。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135177,
+          "known_for_department": "Acting",
+          "name": "李麗珍",
+          "original_name": "李麗珍",
+          "popularity": 3.8645,
+          "profile_path": "/mhPz4rSKuTYiGYHOQpptdNkVnmM.jpg",
+          "character": "周蜜",
+          "credit_id": "63f8cf3ad1ca2a008eb6f13b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87839,
+          "known_for_department": "Acting",
+          "name": "楊寶玲",
+          "original_name": "楊寶玲",
+          "popularity": 1.2426,
+          "profile_path": "/k70VPfAn4OjHsPgrT6PQM1tV9wo.jpg",
+          "character": "程殷怡",
+          "credit_id": "63f8cf7269c70f00bdbd9e2b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "李苏弟",
+          "credit_id": "63f8cf8a3d745400961e9f9b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1365929,
+          "known_for_department": "Acting",
+          "name": "陳美琪",
+          "original_name": "陳美琪",
+          "popularity": 1.3456,
+          "profile_path": "/v1D3ivMbCKcLr5Md2XclhtCZnAu.jpg",
+          "character": "李苏",
+          "credit_id": "63f8cfb3d1ca2a008eb6f15d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "古瑞祥",
+          "credit_id": "63f8cfc63d745400f0ac7714",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "六姐",
+          "credit_id": "63f8cfe1d1ca2a00aad8aef8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "Kelvin",
+          "credit_id": "63f8cff669c70f009ea65542",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "周宏",
+          "credit_id": "63f8d0191f33190096cb13a6",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1346929,
+          "known_for_department": "Acting",
+          "name": "張鳳妮",
+          "original_name": "張鳳妮",
+          "popularity": 1.2133,
+          "profile_path": "/797T8Vm74Xn6TsgjkWhgUIvUnxk.jpg",
+          "character": "",
+          "credit_id": "68d15f66c835f4eb2ccc3876",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "68d15f7e8091feb0e8cc39bd",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135160,
+          "known_for_department": "Acting",
+          "name": "黃敏儀",
+          "original_name": "黃敏儀",
+          "popularity": 1.3247,
+          "profile_path": "/ld1wCznlHabwSayZymm1Ir29CoL.jpg",
+          "character": "",
+          "credit_id": "68d15f8d86a549200bcc3966",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "68d15f9b4dd0410a64749cdc",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "68d15fafc835f4eb2ccc387a",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064565,
+          "known_for_department": "Production",
+          "name": "梅小青",
+          "original_name": "梅小青",
+          "popularity": 0.8255,
+          "profile_path": "/rgVcarC5YcQoCdK0XWEokmsUhYL.jpg",
+          "credit_id": "68d15f4763370bc3d1ac85e4",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

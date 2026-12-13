@@ -1,0 +1,288 @@
+{
+  "canonical_series_id": 285,
+  "title": "老是常出現",
+  "english_title": "Golden Oldies",
+  "normalized_key": "老是常出現",
+  "md5": "3a0d37012a50f464792c452c2514a1bc",
+  "matched": true,
+  "query": "老是常出現",
+  "query_source": "title",
+  "tmdb_id": 281067,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l5prFMnAsekPbOlTHif0MkekguT.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 281067,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "老是常出現",
+        "overview": "失意中年阿蘇脱離電騙集團人間煉獄，因緣際會下加入彰老院，更被委以重任，獲聘為行政經理。阿蘇把握機會，努力重過新生，卻發現院捨中人位位卧虎藏龍，殊不簡單。彰老院靈魂人物老大、過氣風月版才子木村、火爆搞笑前消防貓叔及鬼靈精前編輯貓嬸組成「最強院友」，每天在院捨生出各種事端。一眾職員也不讓院友專美，好勝心過頭的阿 Ca、表面甜美實則腹黑的娜娜、負能量爆燈的班班及勁純情、超善良的 Martin 充當「無敵豬隊友」，專為阿蘇添煩添亂。加上一對比 「First Love」更清純的超齡純愛戀人蓮妹、Peter，彰老院每天上演不同瘋狂戲碼，讓阿蘇疲於奔命，但不知不覺又樂在其中。",
+        "popularity": 2.9571,
+        "poster_path": "/fwBLTO2zXELrUQqfKvNkPFzMTk5.jpg",
+        "first_air_date": "2025-01-20",
+        "softcore": false,
+        "name": "老是常出現",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/l5prFMnAsekPbOlTHif0MkekguT.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-20",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/golden-oldies",
+    "id": 281067,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-02-07",
+    "last_episode_to_air": {
+      "id": 5924348,
+      "name": "本故事純屬收唔到科",
+      "overview": "Mario 遇上車禍昏迷，任氏集團追究責任，彰老院陷入大危機。阿蘇勢要拯救院捨，Mario 卻以另一個姿態出現大鬧彰老院，院友們叫苦聯天，Martin 則化解了多年兄弟心結 。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-02-07",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 281067,
+      "still_path": "/kUp31ejdv7Ph0YlunIpTbTagMKc.jpg"
+    },
+    "name": "老是常出現",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "老是常出現",
+    "overview": "失意中年阿蘇脱離電騙集團人間煉獄，因緣際會下加入彰老院，更被委以重任，獲聘為行政經理。阿蘇把握機會，努力重過新生，卻發現院捨中人位位卧虎藏龍，殊不簡單。彰老院靈魂人物老大、過氣風月版才子木村、火爆搞笑前消防貓叔及鬼靈精前編輯貓嬸組成「最強院友」，每天在院捨生出各種事端。一眾職員也不讓院友專美，好勝心過頭的阿 Ca、表面甜美實則腹黑的娜娜、負能量爆燈的班班及勁純情、超善良的 Martin 充當「無敵豬隊友」，專為阿蘇添煩添亂。加上一對比 「First Love」更清純的超齡純愛戀人蓮妹、Peter，彰老院每天上演不同瘋狂戲碼，讓阿蘇疲於奔命，但不知不覺又樂在其中。",
+    "popularity": 2.9571,
+    "poster_path": "/fwBLTO2zXELrUQqfKvNkPFzMTk5.jpg",
+    "production_companies": [
+      {
+        "id": 211426,
+        "logo_path": null,
+        "name": "Studio VO",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-01-20",
+        "episode_count": 15,
+        "id": 436120,
+        "name": "第 1 季",
+        "overview": "失意中年阿蘇脱離電騙集團人間煉獄，因緣際會下加入彰老院，更被委以重任，獲聘為行政經理。阿蘇把握機會，努力重過新生，卻發現院捨中人位位卧虎藏龍，殊不簡單。彰老院靈魂人物老大、過氣風月版才子木村、火爆搞笑前消防貓叔及鬼靈精前編輯貓嬸組成「最強院友」，每天在院捨生出各種事端。一眾職員也不讓院友專美，好勝心過頭的阿 Ca、表面甜美實則腹黑的娜娜、負能量爆燈的班班及勁純情、超善良的 Martin 充當「無敵豬隊友」，專為阿蘇添煩添亂。加上一對比 「First Love」更清純的超齡純愛戀人蓮妹、Peter，彰老院每天上演不同瘋狂戲碼，讓阿蘇疲於奔命，但不知不覺又樂在其中。",
+        "poster_path": "/fwBLTO2zXELrUQqfKvNkPFzMTk5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "戴勞國",
+          "credit_id": "6778a6f115521f83d966b952",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2557400,
+          "known_for_department": "Acting",
+          "name": "陳湛文",
+          "original_name": "陳湛文",
+          "popularity": 1.0038,
+          "profile_path": "/eui1sqCp7BP6L58WC5xGhgMw202.jpg",
+          "character": "阿蘇",
+          "credit_id": "6778a6f938d26a2a63726f6c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64384,
+          "known_for_department": "Acting",
+          "name": "米雪",
+          "original_name": "米雪",
+          "popularity": 2.6639,
+          "profile_path": "/l5uVP500buTFpF8bX3Gx8Bu2dK8.jpg",
+          "character": "蓮妹",
+          "credit_id": "6778a70638d26a2a63726f6f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "Peter",
+          "credit_id": "6778a722c11ee61dd874c55e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4189563,
+          "known_for_department": "Acting",
+          "name": "劉沛蘅",
+          "original_name": "劉沛蘅",
+          "popularity": 0.3705,
+          "profile_path": "/jwapjpwxotkFOZisXyP9HpBqSjr.jpg",
+          "character": "A Ca",
+          "credit_id": "6778a73115521f83d966b96d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3764584,
+          "known_for_department": "Acting",
+          "name": "陳毅燊",
+          "original_name": "陈毅燊",
+          "popularity": 0.4354,
+          "profile_path": "/2ixDLVrKEy6nzM0ja7dBuJNQkJE.jpg",
+          "character": "Martin",
+          "credit_id": "6778a73a15521f83d966b970",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417961,
+          "known_for_department": "Acting",
+          "name": "張雷",
+          "original_name": "張雷",
+          "popularity": 1.5982,
+          "profile_path": "/qSYj6r8lExfXCu6woOLjToewifN.jpg",
+          "character": "木村",
+          "credit_id": "6778a74925e0e91c5774b5ee",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "貓叔",
+          "credit_id": "6778a750ab5ec4c3dc727347",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4879127,
+          "known_for_department": "Acting",
+          "name": "張錦霞",
+          "original_name": "張錦霞",
+          "popularity": 0.6019,
+          "profile_path": "/2h3YV9lNOkvmjIqrrp0fY4RSzEw.jpg",
+          "character": "阿喱",
+          "credit_id": "6a105e9c7b844917fe563c1d",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt35512071",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 459832,
+      "tvrage_id": null,
+      "wikidata_id": "Q131604799",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "老是常出现",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Golden Oldies",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

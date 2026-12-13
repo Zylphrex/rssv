@@ -1,0 +1,169 @@
+{
+  "canonical_series_id": 1381,
+  "title": "明明沙漠乜都冇",
+  "english_title": "The Handy Sandy Guide",
+  "normalized_key": "明明沙漠乜都冇",
+  "md5": "6624357b94ef74151e027572394185ff",
+  "matched": true,
+  "query": "明明沙漠乜都冇",
+  "query_source": "title",
+  "tmdb_id": 302643,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p8I2mUUnnarOMthQpuhajqY1CBw.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 302643,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "明明沙漠乜都冇",
+        "overview": "沙漠就是乜都冇？是？卻又不是。全球超過十億人以沙漠地帶為家，聽似寸草不生，實際充滿無限驚喜。去慣「冷門」國家的 Chris 夥拍最叻食玩買的 XXX 來一場不可能任務，飛去三個擁有「沙漠界世一」的國度，嘗試每集做齊食、玩、買、打卡！荒漠都可以玩出滿足，打卡都可以影出深度。",
+        "popularity": 0.4595,
+        "poster_path": "/9xOTn01HmitkZzp7ZfKAMyGVx7j.jpg",
+        "first_air_date": "2025-09-08",
+        "softcore": false,
+        "name": "明明沙漠乜都冇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/p8I2mUUnnarOMthQpuhajqY1CBw.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-08",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/the-handy-sandy-guide",
+    "id": 302643,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-25",
+    "last_episode_to_air": {
+      "id": 7250491,
+      "name": "陶瓷小村突尼斯",
+      "overview": "娟和Chris繼白沙漠後來到黑沙漠，烈日當空下Chris希望登上高處鳥瞰奇景，娟卻希望盡快止步，他們如何“達成共識”，成功下山？隨後二人返回綠洲，Chris更跟隨本地人在小水池浸浴一番，好不舒暢。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-25",
+      "episode_number": 14,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 302643,
+      "still_path": "/cCQeXwWAK0zPD56fyAYlnqeyfJh.jpg"
+    },
+    "name": "明明沙漠乜都冇",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "明明沙漠乜都冇",
+    "overview": "沙漠就是乜都冇？是？卻又不是。全球超過十億人以沙漠地帶為家，聽似寸草不生，實際充滿無限驚喜。去慣「冷門」國家的 Chris 夥拍最叻食玩買的 XXX 來一場不可能任務，飛去三個擁有「沙漠界世一」的國度，嘗試每集做齊食、玩、買、打卡！荒漠都可以玩出滿足，打卡都可以影出深度。",
+    "popularity": 0.4595,
+    "poster_path": "/9xOTn01HmitkZzp7ZfKAMyGVx7j.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-09-08",
+        "episode_count": 15,
+        "id": 479176,
+        "name": "第 1 季",
+        "overview": "沙漠就是乜都冇？是？卻又不是。全球超過十億人以沙漠地帶為家，聽似寸草不生，實際充滿無限驚喜。去慣「冷門」國家的 Chris 夥拍最叻食玩買的 XXX 來一場不可能任務，飛去三個擁有「沙漠界世一」的國度，嘗試每集做齊食、玩、買、打卡！荒漠都可以玩出滿足，打卡都可以影出深度。",
+        "poster_path": "/9xOTn01HmitkZzp7ZfKAMyGVx7j.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4719846,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.408,
+          "profile_path": "/yG6venn5dAKOcvMawFt2IwoHBjH.jpg",
+          "character": "self",
+          "credit_id": "69feb91eeecfdd97b32213cb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3663068,
+          "known_for_department": "Acting",
+          "name": "梁彥宗",
+          "original_name": "Chris Leung Yin Chung",
+          "popularity": 0.0991,
+          "profile_path": "/h5ImM40CwuubgjpqWQwnyOcN8aQ.jpg",
+          "character": "self",
+          "credit_id": "69feb9315f96a0f0eeed722d",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

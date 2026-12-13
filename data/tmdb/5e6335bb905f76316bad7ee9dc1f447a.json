@@ -1,0 +1,229 @@
+{
+  "canonical_series_id": 919,
+  "title": "午夜伴廊",
+  "english_title": "Midnight Cousin",
+  "normalized_key": "午夜伴廊",
+  "md5": "5e6335bb905f76316bad7ee9dc1f447a",
+  "matched": true,
+  "query": "午夜伴廊",
+  "query_source": "title",
+  "tmdb_id": 81566,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qEjE0cp4lwyt3DaAun6QVTfaWTc.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 81566,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "午夜伴廊",
+        "overview": "油麻地某歌廳老闆為振興生意，請年青樂隊 < 藍鋼鐵>每晚串場表演。一夜，某田姓地產發展商的出現，令這班香港仔、小市民的平凡生活從此翻天複地。",
+        "popularity": 2.2227,
+        "poster_path": "/ffXz7X9YjKiDZro0qTuX2hTwbSz.jpg",
+        "first_air_date": "2017-04-03",
+        "softcore": false,
+        "name": "午夜伴廊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qEjE0cp4lwyt3DaAun6QVTfaWTc.jpg",
+    "created_by": [
+      {
+        "id": 2684219,
+        "credit_id": "67da9002b05c8a380fa1f4fc",
+        "name": "朱栢康",
+        "original_name": "朱栢康",
+        "gender": 2,
+        "profile_path": "/bC97NfPQM2KM9BfuteOaHP7xLxu.jpg"
+      },
+      {
+        "id": 3202177,
+        "credit_id": "67da902aae4a8d1b0fa6d911",
+        "name": "楊偉倫",
+        "original_name": "楊偉倫",
+        "gender": 2,
+        "profile_path": "/g5Mu76URAgs6uAsD3WG1PTMnbUF.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2017-04-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/midnight-cousin",
+    "id": 81566,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-04-28",
+    "last_episode_to_air": {
+      "id": 6059042,
+      "name": "歌廳的最終命運",
+      "overview": "在吵鬧的責罵聲中，德成開出條件，如果有人想要離開，必須先幹掉其他人。阿盾一馬當先拾起利刀衝向媚姨，權哥瞓身保護愛人，又發表愛的宣言，媚姨冧冧豬，不忍權哥送死，盾與權哥僵持不下，Gordon 自告奮勇，希望以自己一死換來其餘各人快快樂樂生活下去",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-04-28",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 81566,
+      "still_path": null
+    },
+    "name": "午夜伴廊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "午夜伴廊",
+    "overview": "油麻地某歌廳老闆為振興生意，請年青樂隊 < 藍鋼鐵>每晚串場表演。一夜，某田姓地產發展商的出現，令這班香港仔、小市民的平凡生活從此翻天複地。",
+    "popularity": 2.2227,
+    "poster_path": "/ffXz7X9YjKiDZro0qTuX2hTwbSz.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-04-03",
+        "episode_count": 20,
+        "id": 107736,
+        "name": "第 1 季",
+        "overview": "油麻地某歌廳老闆為振興生意，請年青樂隊 < 藍鋼鐵>每晚串場表演。一夜，某田姓地產發展商的出現，令這班香港仔、小市民的平凡生活從此翻天複地。",
+        "poster_path": "/ffXz7X9YjKiDZro0qTuX2hTwbSz.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3202177,
+          "known_for_department": "Acting",
+          "name": "楊偉倫",
+          "original_name": "楊偉倫",
+          "popularity": 1.1694,
+          "profile_path": "/g5Mu76URAgs6uAsD3WG1PTMnbUF.jpg",
+          "character": "",
+          "credit_id": "67da98eee54e922d726cb3d0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1450373,
+          "known_for_department": "Acting",
+          "name": "白只",
+          "original_name": "白只",
+          "popularity": 1.0748,
+          "profile_path": "/AhPAMPOC7EK81O6U7Dq3siW0ral.jpg",
+          "character": "",
+          "credit_id": "67da98f9e54e922d726cb3f9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2684219,
+          "known_for_department": "Acting",
+          "name": "朱栢康",
+          "original_name": "朱栢康",
+          "popularity": 1.3286,
+          "profile_path": "/bC97NfPQM2KM9BfuteOaHP7xLxu.jpg",
+          "character": "",
+          "credit_id": "67da99132bea975f8da6d9a6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3454929,
+          "known_for_department": "Acting",
+          "name": "朱柏謙",
+          "original_name": "朱柏謙",
+          "popularity": 0.933,
+          "profile_path": "/vxBKBIa3hZDXxT3PGzUbj666dGe.jpg",
+          "character": "",
+          "credit_id": "67da992483d5f32a576ca9fd",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt35939372",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q28932303",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

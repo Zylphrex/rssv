@@ -1,0 +1,279 @@
+{
+  "canonical_series_id": 369,
+  "title": "寵愛Pet Pet",
+  "english_title": "My Pet My Angel",
+  "normalized_key": "寵愛petpet",
+  "md5": "8cc72b8b3f6f6ac47328199fcf5fbbb5",
+  "matched": true,
+  "query": "寵愛Pet Pet",
+  "query_source": "title",
+  "tmdb_id": 231241,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Aih2rkm0Ct35wzSrJYHzvsJGi5Y.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 231241,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "寵愛 Pet Pet",
+        "overview": "獸醫金惠婷（林夏薇 飾）信科學、做事講規矩，與診所眾人格格不入，與鄰居汪聲仁（周嘉洛 飾）更是冤家。仁是動物讀心師，診治寵物全靠揣摩主人心理。在婷眼中，仁的診治手法是「呃神騙鬼」，而在仁眼中，婷則是個人不懂變通的人，且身為獸醫竟管不好自己的「毛孩」，二人因而產生嫌隙。\n\n仁因一次意外，竟然可與「毛孩」冬甩以人類的語言溝通。冬甩每遇困難都會向仁求助，而仁在診症時，冬甩都會協助仁與動物溝通，一人一狗逐漸發展出真摯友誼。仁透過冬甩，開始瞭解剛強的婷有顆脆弱的內心。\n\n此時，婷的父親金青松（姜大衞 飾）突然回港，松知悉婷因曾受情傷而無法再闖情關，於是決定幫女兒在仁及其他追求者之間作出選擇。冬甩面對好友仁有機會成為自己的新主人，既高興又迷惘，施展渾身解數幫忙，卻令仁惹上官非……\n\n到底冬甩如何相助仁？仁和冬甩之間的神奇溝通技能能否力挽狂瀾？抑或憑藉人類的真心誠意，才是化解危機的靈丹妙藥？",
+        "popularity": 3.4936,
+        "poster_path": "/8klDgNZjIWm4g44sB5y8BdtQtmL.jpg",
+        "first_air_date": "2023-07-31",
+        "softcore": false,
+        "name": "寵愛 Pet Pet",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/Aih2rkm0Ct35wzSrJYHzvsJGi5Y.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-07-31",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/mypetmyangel_139014/寵愛Pet-Pet",
+    "id": 231241,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-08-24",
+    "last_episode_to_air": {
+      "id": 4608760,
+      "name": "冬甩上庭作供",
+      "overview": "(大結局) 為求冬甩可上庭作供，定風願意讓冬甩及聲仁在庭上接受測試。冬甩以按鈴作供，起初有條不紊，但在主控官聯珠炮發的質問下，冬甩不停按鈴及吠叫。小泡芙見冬甩痛苦，有所決定……案件審到最後階段，聲仁、惠婷自行做結案陳詞。定風找到關鍵證據……塵埃落定，一切回復正常，聲仁卻發現惠婷仍有去意，在冬甩的鼓勵下，聲仁鼓起勇氣向惠婷求婚，卻在關鍵時刻發生意外，失去與冬甩溝通的能力，不知道冬甩將婚戒藏在何處……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-08-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 231241,
+      "still_path": null
+    },
+    "name": "寵愛 Pet Pet",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "寵愛 Pet Pet",
+    "overview": "獸醫金惠婷（林夏薇 飾）信科學、做事講規矩，與診所眾人格格不入，與鄰居汪聲仁（周嘉洛 飾）更是冤家。仁是動物讀心師，診治寵物全靠揣摩主人心理。在婷眼中，仁的診治手法是「呃神騙鬼」，而在仁眼中，婷則是個人不懂變通的人，且身為獸醫竟管不好自己的「毛孩」，二人因而產生嫌隙。\n\n仁因一次意外，竟然可與「毛孩」冬甩以人類的語言溝通。冬甩每遇困難都會向仁求助，而仁在診症時，冬甩都會協助仁與動物溝通，一人一狗逐漸發展出真摯友誼。仁透過冬甩，開始瞭解剛強的婷有顆脆弱的內心。\n\n此時，婷的父親金青松（姜大衞 飾）突然回港，松知悉婷因曾受情傷而無法再闖情關，於是決定幫女兒在仁及其他追求者之間作出選擇。冬甩面對好友仁有機會成為自己的新主人，既高興又迷惘，施展渾身解數幫忙，卻令仁惹上官非……\n\n到底冬甩如何相助仁？仁和冬甩之間的神奇溝通技能能否力挽狂瀾？抑或憑藉人類的真心誠意，才是化解危機的靈丹妙藥？",
+    "popularity": 3.4936,
+    "poster_path": "/8klDgNZjIWm4g44sB5y8BdtQtmL.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-07-31",
+        "episode_count": 20,
+        "id": 349913,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8klDgNZjIWm4g44sB5y8BdtQtmL.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Kam Wai-ting",
+          "credit_id": "64be895bac6c7908e087241c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Wong Sing-yan",
+          "credit_id": "64c367cfd861af011ceace42",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "",
+          "credit_id": "64c367d8af6e94010098f9d5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "",
+          "credit_id": "64c367e36331b2013920c88b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "杜志德(Dou Zi-dak)",
+          "credit_id": "64c367f7ec370c0139676f2d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064596,
+          "known_for_department": "Acting",
+          "name": "陳庭欣",
+          "original_name": "陳庭欣",
+          "popularity": 1.0027,
+          "profile_path": "/cEKL3NNaiwZD6cZCbrVrWW3ePda.jpg",
+          "character": "",
+          "credit_id": "64c368051d1bf4010249d4a7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617315,
+          "known_for_department": "Acting",
+          "name": "何沛珈",
+          "original_name": "何沛珈",
+          "popularity": 0.672,
+          "profile_path": "/rIBR7ZZuMqe5rSQ3l18tOqrEybV.jpg",
+          "character": "",
+          "credit_id": "64c36818eec4f301444b0d46",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "64c36837d861af00e2b2b533",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a325fcfbd4cd8450c469ecd",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt28539275",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 437757,
+      "tvrage_id": null,
+      "wikidata_id": "Q121300514",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

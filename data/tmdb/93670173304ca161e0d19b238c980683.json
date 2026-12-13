@@ -1,0 +1,258 @@
+{
+  "canonical_series_id": 715,
+  "title": "豹子膽",
+  "english_title": "The Bold Ones",
+  "normalized_key": "豹子膽",
+  "md5": "93670173304ca161e0d19b238c980683",
+  "matched": true,
+  "query": "豹子膽",
+  "query_source": "title",
+  "tmdb_id": 110028,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sLPboYCePTdklK0eqztBdgiIGYQ.jpg",
+        "genre_ids": [],
+        "id": 110028,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "豹子膽",
+        "overview": "姜四與姚五本是在孤兒院一同成長，後因孤兒院失火而失散，姚五被江湖叔父收養，以出千、扒竊度日；而姜四則當上巡捕。三十年代的上海，龍蛇混雜，喬、樊兩大家族對立，時起紛爭。樊老大不滿喬老大天一被眾幫派推舉，出面請退居天津的丁力出山與廣東千王譚昇談判，樊老大勾結喬家二老闆定一策劃報復。兩大家族的第二代，天一之女婉濃卻心儀樊寶光，遭利用感情對付喬家，幸天一幼子震宇機智，又工於心計，在姚五和姜四相助下反擊……",
+        "popularity": 3.2803,
+        "poster_path": "/liUfAgmYZ6gmD9sDCmdD100IH3m.jpg",
+        "first_air_date": "1983-04-04",
+        "softcore": false,
+        "name": "豹子膽",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sLPboYCePTdklK0eqztBdgiIGYQ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1983-04-04",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/boldonesthe_117373/BOLD-ONES%2CTHE/",
+    "id": 110028,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1983-04-29",
+    "last_episode_to_air": {
+      "id": 4455041,
+      "name": "第 20 集",
+      "overview": "軍火被巡捕房充公後，古買辦突從長春到上海，指責震宇不負責任，震宇不欲再有差錯，斷然拒絕合作，古買辦氣極乘火車返長春向張軍長解釋，卻被姜四捉返巡捕房，震宇大驚，立即命馬輝佈置一切，欲將姜四殺死，姜四僥倖逃出，藏身孤兒院。\n\n震宇帶同手下搜查孤兒院，見碧笙推一病牀出外，即命手下跟蹤，馬騮頭駕車接應，震宇手下亂槍掃射，但車子已撞向山邊，馬騮頭慘死。\n\n姜四與碧笙匿居神父家中，小五替二人安排離開上海，但到處受震宇手下監視，小五遂利用調虎離山之計，使碧笙與姜四安然離去。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1983-04-29",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 110028,
+      "still_path": null
+    },
+    "name": "豹子膽",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "豹子膽",
+    "overview": "姜四與姚五本是在孤兒院一同成長，後因孤兒院失火而失散，姚五被江湖叔父收養，以出千、扒竊度日；而姜四則當上巡捕。三十年代的上海，龍蛇混雜，喬、樊兩大家族對立，時起紛爭。樊老大不滿喬老大天一被眾幫派推舉，出面請退居天津的丁力出山與廣東千王譚昇談判，樊老大勾結喬家二老闆定一策劃報復。兩大家族的第二代，天一之女婉濃卻心儀樊寶光，遭利用感情對付喬家，幸天一幼子震宇機智，又工於心計，在姚五和姜四相助下反擊……",
+    "popularity": 3.2803,
+    "poster_path": "/liUfAgmYZ6gmD9sDCmdD100IH3m.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1983-04-04",
+        "episode_count": 20,
+        "id": 163034,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3VoFmMbmdrAbkhbuO97vXMqdloh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "",
+          "credit_id": "64434873cee2f604753655c0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173203,
+          "known_for_department": "Acting",
+          "name": "惠天賜",
+          "original_name": "惠天賜",
+          "popularity": 1.2306,
+          "profile_path": "/pO6CScPtDMQ8NMyjjxkjkdi6xwH.jpg",
+          "character": "",
+          "credit_id": "6443487905822404bf326460",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65931,
+          "known_for_department": "Acting",
+          "name": "董瑋",
+          "original_name": "董瑋",
+          "popularity": 2.0106,
+          "profile_path": "/qXcaPPa4or5bVTR299IZ7anp3m4.jpg",
+          "character": "",
+          "credit_id": "64434880fcec2e04e9d9d84c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1356188,
+          "known_for_department": "Acting",
+          "name": "黃曼凝",
+          "original_name": "黄曼凝",
+          "popularity": 1.4859,
+          "profile_path": "/gAykA4c8RgldLFELBHmZ7VI2kxk.jpg",
+          "character": "",
+          "credit_id": "64434886ad87f70515ccaa31",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 96890,
+          "known_for_department": "Acting",
+          "name": "符鈺晶",
+          "original_name": "符鈺晶",
+          "popularity": 1.1641,
+          "profile_path": "/xs5zIIloiAHovZ7VftSTDh1P3Pb.jpg",
+          "character": "",
+          "credit_id": "64434905058224053d32659b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "6443490bd35dea04adfb56d1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "644349110582240513326632",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1359902,
+          "known_for_department": "Acting",
+          "name": "劉雅麗",
+          "original_name": "劉雅麗",
+          "popularity": 1.0674,
+          "profile_path": "/1BaWJZ336qChlhDst3JBE4oX8n8.jpg",
+          "character": "",
+          "credit_id": "64434918cee2f60475365612",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Bold Ones",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

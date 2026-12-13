@@ -1,0 +1,342 @@
+{
+  "canonical_series_id": 169,
+  "title": "香港探秘地圖",
+  "english_title": "The Map Of Truth (2026)",
+  "normalized_key": "香港探秘地圖",
+  "md5": "62ee7f0eb01912dc92f29cdac640d345",
+  "matched": true,
+  "query": "香港探秘地圖",
+  "query_source": "title",
+  "tmdb_id": 277870,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yND3j0FEldIleJR244jeohLa3Rq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 277870,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港探秘地圖",
+        "overview": "玄學家莊一臣創立網上頻道，並藉年輕女子王秀儀被指遇鬼昏迷之事，提升聲望。一臣同時招攬打假網紅畢萍、攝影師高文彬與秀儀組成探秘團隊，深入查訪連串古怪詭異的人和事！畢萍不齒一臣利用怪力亂神炒作，宣揚迷信，要藉工作共事撕破其假面具，與一臣鬥氣鬥智鬥力，卻逐漸理解他隱藏的另一面。另邊廂，一臣向富豪金夫人自薦，可助其尋回離奇失蹤的兒子。深信的風水師龍貴尋人多時但無所獲，金夫人心生疑慮，最終決定向一臣求助……",
+        "popularity": 5.3402,
+        "poster_path": "/rJLl3iJZvDa74Bkc41pDOoV0x1R.jpg",
+        "first_air_date": "2026-05-18",
+        "softcore": false,
+        "name": "香港探秘地圖",
+        "vote_average": 7.8,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yND3j0FEldIleJR244jeohLa3Rq.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/themapoftruth0002_146369/%E9%A6%99%E6%B8%AF%E6%8E%A2%E7%A7%98%E5%9C%B0%E5%9C%96",
+    "id": 277870,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-12",
+    "last_episode_to_air": {
+      "id": 7288655,
+      "name": "畢萍打假龍貴招魂",
+      "overview": "(大結局)龍貴找來各大傳媒見證招魂，只見龍貴作法後地上出現血腳印，似是金年顯靈。龍貴指金年亡魂就在龍脊的密林中，引導金夫人走入，金夫人終於親眼見到金年「亡魂」。畢萍等人試圖當場指出龍貴招魂的種種異象，是人為造成，但金夫人堅持不信。此時，一臣突然現身……事情告一段落，一臣卻不辭而別。眾人如常生活，直至一女子來港要找一臣；探秘地圖頻道亦因此事，再次發佈影片……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-12",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 277870,
+      "still_path": "/2QBbBOZ7Lj2JHgxk0UYFtUN4Epn.jpg"
+    },
+    "name": "香港探秘地圖",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港探秘地圖",
+    "overview": "玄學家莊一臣創立網上頻道，並藉年輕女子王秀儀被指遇鬼昏迷之事，提升聲望。一臣同時招攬打假網紅畢萍、攝影師高文彬與秀儀組成探秘團隊，深入查訪連串古怪詭異的人和事！畢萍不齒一臣利用怪力亂神炒作，宣揚迷信，要藉工作共事撕破其假面具，與一臣鬥氣鬥智鬥力，卻逐漸理解他隱藏的另一面。另邊廂，一臣向富豪金夫人自薦，可助其尋回離奇失蹤的兒子。深信的風水師龍貴尋人多時但無所獲，金夫人心生疑慮，最終決定向一臣求助……",
+    "popularity": 5.3402,
+    "poster_path": "/rJLl3iJZvDa74Bkc41pDOoV0x1R.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-05-18",
+        "episode_count": 20,
+        "id": 429890,
+        "name": "第 1 季",
+        "overview": "玄學家莊一臣創立網上頻道，並藉年輕女子王秀儀被指遇鬼昏迷之事，提升聲望。一臣同時招攬打假網紅畢萍、攝影師高文彬與秀儀組成探秘團隊，深入查訪連串古怪詭異的人和事！畢萍不齒一臣利用怪力亂神炒作，宣揚迷信，要藉工作共事撕破其假面具，與一臣鬥氣鬥智鬥力，卻逐漸理解他隱藏的另一面。另邊廂，一臣向富豪金夫人自薦，可助其尋回離奇失蹤的兒子。深信的風水師龍貴尋人多時但無所獲，金夫人心生疑慮，最終決定向一臣求助……",
+        "poster_path": "/rWTQEgznWMGwAAtXxGgmM1mciFo.jpg",
+        "season_number": 1,
+        "vote_average": 6.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "Chong Yat-san",
+          "credit_id": "674146d64dfa06b5df931657",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "But Ping",
+          "credit_id": "674146e34dfa06b5df93165b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Ko Man-bun",
+          "credit_id": "674146e94a3dc178173d4a94",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386077,
+          "known_for_department": "Acting",
+          "name": "孔德賢",
+          "original_name": "Danny Hung",
+          "popularity": 0.4912,
+          "profile_path": "/zqhLL1tF4QlQDfvOE3Mb4PFvzNF.jpg",
+          "character": "",
+          "credit_id": "674146f04dfa06b5df931663",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "691317419dc833aed6d26184",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 551898,
+          "known_for_department": "Acting",
+          "name": "楊玉梅",
+          "original_name": "楊玉梅",
+          "popularity": 1.9802,
+          "profile_path": "/qYe4jZdOkHnNINlSNC7wXaD6m7V.jpg",
+          "character": "",
+          "credit_id": "6913174f9dc833aed6d26187",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556835,
+          "known_for_department": "Acting",
+          "name": "莊鍶敏",
+          "original_name": "莊鍶敏",
+          "popularity": 1.2859,
+          "profile_path": "/6t2DvN0IqdXwhG6d1iV5KZyzi1N.jpg",
+          "character": "",
+          "credit_id": "6913175b95143dfa46a0d0e2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007623,
+          "known_for_department": "Acting",
+          "name": "莊思明",
+          "original_name": "莊思明",
+          "popularity": 0.6327,
+          "profile_path": "/ldODvQNy2DO3oRk6iXKidwJJiNr.jpg",
+          "character": "",
+          "credit_id": "691317683cd80ce17f3a3718",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4011360,
+          "known_for_department": "Acting",
+          "name": "關曜儁",
+          "original_name": "關曜儁",
+          "popularity": 0.5137,
+          "profile_path": "/et7Hpsf1ebd7VYi5rj4JJ6mfzJZ.jpg",
+          "character": "",
+          "credit_id": "691317712d43dd68d6d260d9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "69131b2ab82cc8c707dd2b8c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99da335d9efcec2de31e7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "Karina",
+          "credit_id": "6ad5bf787dbad46dff36785d",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3104914,
+          "known_for_department": "Creator",
+          "name": "王偉仁",
+          "original_name": "Simon Wong",
+          "popularity": 0.3969,
+          "profile_path": "/9oSdqtPUhl0T1HYN7f5OcN8Tegh.jpg",
+          "credit_id": "674145ebd7bee5585c55be59",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt43213554",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 477971,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "香港探秘地图",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Xiang Gang Tan Mi Di Tu",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "canonical_series_id": 488,
+  "title": "法證先鋒4",
+  "english_title": "Forensic Heroes 4",
+  "normalized_key": "法證先鋒4",
+  "md5": "478c6f7b97c9f56aedc0ce846d694b29",
+  "matched": true,
+  "query": "法證先鋒4",
+  "query_source": "title",
+  "tmdb_id": 93874,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v1tPXkymbIu70fbfPa75RbFqBCh.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 93874,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "法證先鋒IV",
+        "overview": "香港法證部高級化驗師高安、法醫科高級醫生聞家希、西九龍重案組高級督察郭輝煌，這「滅罪鐵三角」帶領著精英團隊，用專業的法證科學，揭示驚人的預謀策劃；用精密的法醫知識，破解隱蔽的人體密碼；用嚴謹的執法精神，披露震撼的罪惡真相！熱血記者徐意，童年憾事竟與高安緊扣牽聯；法證專才水慧明，遭至愛背叛頓成殺人疑兇；警隊精英高靖，鍥而不捨追尋親人被誘拐真相. . . . . .\n\n謎團奇案，重重交錯；冷血兇徒，幕幕驚心！人在做，天在看！「滅罪鐵三角」堅守「邪不勝正，惡不抵善」的信念，誓為死者發聲，替生者雪冤！",
+        "popularity": 7.5706,
+        "poster_path": "/w0gIiwAqImIowMZWdLBAHLYrwaP.jpg",
+        "first_air_date": "2020-02-17",
+        "softcore": false,
+        "name": "法證先鋒IV",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/v1tPXkymbIu70fbfPa75RbFqBCh.jpg",
+    "created_by": [
+      {
+        "id": 2064565,
+        "credit_id": "5d84eb746cf3d5023c275ffd",
+        "name": "梅小青",
+        "original_name": "梅小青",
+        "gender": 1,
+        "profile_path": "/rgVcarC5YcQoCdK0XWEokmsUhYL.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2020-02-17",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/forensic0001_125599/%E6%B3%95%E8%AD%89%E5%85%88%E9%8B%92IV",
+    "id": 93874,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-03-22",
+    "last_episode_to_air": {
+      "id": 2205720,
+      "name": "高安、Emma 命懸一線",
+      "overview": "高安發現高靖受重傷並失去佩槍，同時更驚悉 Emma 不知所蹤。高安臨危不亂，透過各種蛛絲馬跡重組事發經過，推斷出傷害高靖、帶走 Emma 的犯人誰屬。輝煌、慧明前往醫院途中，正好遇上案件的關鍵人物昇，追逐期間升車撞壆起火，輝煌冒死營救，慧明看在眼內，決定重新審視自己對輝煌的情感。家希在商場瞥見一可疑身影，遂尾隨跟蹤，未料遭對方察覺，更擎槍直指家希，家希性命危在旦夕。高安憑觀察力，加上見賢的聲紋分析，揪出犯人藏身之處並尋回 Emma，豈料被犯人發現，脅持至天台，高安、Emma 頓時身陷險境，命懸一線…海邊長堤，法證、法醫、重案組又再接報到場，發現了四具排列奇異、身穿小醜裝束的屍體，眾人凜然無懼，勢要將更離奇、更詭異的案件一一破解。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-03-22",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 93874,
+      "still_path": "/p4LQnG7BML4m4xiOE5J7ZlWFdpL.jpg"
+    },
+    "name": "法證先鋒IV",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "法證先鋒IV",
+    "overview": "香港法證部高級化驗師高安、法醫科高級醫生聞家希、西九龍重案組高級督察郭輝煌，這「滅罪鐵三角」帶領著精英團隊，用專業的法證科學，揭示驚人的預謀策劃；用精密的法醫知識，破解隱蔽的人體密碼；用嚴謹的執法精神，披露震撼的罪惡真相！熱血記者徐意，童年憾事竟與高安緊扣牽聯；法證專才水慧明，遭至愛背叛頓成殺人疑兇；警隊精英高靖，鍥而不捨追尋親人被誘拐真相. . . . . .\n\n謎團奇案，重重交錯；冷血兇徒，幕幕驚心！人在做，天在看！「滅罪鐵三角」堅守「邪不勝正，惡不抵善」的信念，誓為死者發聲，替生者雪冤！",
+    "popularity": 7.5706,
+    "poster_path": "/w0gIiwAqImIowMZWdLBAHLYrwaP.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-02-17",
+        "episode_count": 30,
+        "id": 132788,
+        "name": "法證先鋒 4",
+        "overview": "香港法證部高級化驗師高安（黃浩然飾）、法醫科高級醫生聞家希（李施嬅飾）、西九龍重案組高級督察郭輝煌（譚俊彥飾），這「滅罪鐵三角」帶領著精英團隊，用專業的法證科學，揭示驚人的預謀策劃；用精密的法醫知識，破解隱蔽的人體密碼；用嚴謹的執法精神，披露震撼的罪惡真相！熱血記者徐意（湯洛雯飾），童年憾事竟與高安緊扣牽聯；法證專才水慧明（陳煒飾），遭至愛背叛頓成殺人疑兇；警隊精英高靖（朱晨麗飾），鍥而不捨追尋親人被誘拐真相. . . . . .\n\n謎團奇案，重重交錯；冷血兇徒，幕幕驚心！人在做，天在看！「滅罪鐵三角」堅守「邪不勝正，惡不抵善」的信念，誓為死者發聲，替生者雪冤！",
+        "poster_path": "/qtUn9DYJtBeY9LUtgOjL0NDjpa4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "Ko On (Dr. Ko)",
+          "credit_id": "5d84d9a68e2e000256ec6d53",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Man Ka Hei (Dr. Man)",
+          "credit_id": "5d84da451f748b02238bfa02",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Shui Wai Ming (Queen)",
+          "credit_id": "5d84da9b8e2e000256ec6e4e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Kwok Fai Wong (King Sir)",
+          "credit_id": "5d84dc508e2e000256ec6f94",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "Ko Jing",
+          "credit_id": "5d84dc7e8e2e000256ec6fa6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "Charm Ting",
+          "credit_id": "5d84db706cf3d5023c2749f1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "Tsui Yi (Chris)",
+          "credit_id": "610aa777e61e6d0022dae6aa",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174030,
+          "known_for_department": "Acting",
+          "name": "鄭希怡",
+          "original_name": "鄭希怡",
+          "popularity": 1.8549,
+          "profile_path": "/k3jvVW2KvtXXLOUTiRPjO65aLDC.jpg",
+          "character": "Hau Man Li (Monique)",
+          "credit_id": "610ab4f59f5dfb007ee5aa40",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 108831,
+          "known_for_department": "Acting",
+          "name": "海俊傑",
+          "original_name": "海俊傑",
+          "popularity": 1.075,
+          "profile_path": "/tdmYExDYvgtSnHVChV6NXYqmEwQ.jpg",
+          "character": "Sze Kin Yin (Stan)",
+          "credit_id": "610aa8025c5634007fe41634",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1700573,
+          "known_for_department": "Directing",
+          "name": "方俊華",
+          "original_name": "Ben Fong",
+          "popularity": 0.3457,
+          "profile_path": "/mNscmm865TeJ9wcL0IwZ3ClTxlL.jpg",
+          "credit_id": "5d84ec476cf3d5022328732c",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064565,
+          "known_for_department": "Production",
+          "name": "梅小青",
+          "original_name": "梅小青",
+          "popularity": 0.8255,
+          "profile_path": "/rgVcarC5YcQoCdK0XWEokmsUhYL.jpg",
+          "credit_id": "5d84dd971f748b025589a2fa",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10280034",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 376872,
+      "tvrage_id": null,
+      "wikidata_id": "Q60991751",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Forensic.Heroes.4",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋4",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "法證先鋒IV",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "法證先鋒4",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Forensic Heroes 4",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MY",
+          "title": "法证先锋4",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

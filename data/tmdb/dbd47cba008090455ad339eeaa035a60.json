@@ -1,0 +1,431 @@
+{
+  "canonical_series_id": 525,
+  "title": "致我們終將逝去的青春",
+  "english_title": "So Young",
+  "normalized_key": "致我們終將逝去的青春",
+  "md5": "dbd47cba008090455ad339eeaa035a60",
+  "matched": true,
+  "query": "So Young",
+  "query_source": "english_title",
+  "tmdb_id": 89615,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jOgZ3q30jUrKnpdKPV8j0eps3xh.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 89615,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "致青春",
+        "overview": "自喻為“玉面小飛龍”的鄭微，懷著對鄰家哥哥林靜的愛意考入大學。當她聯系林靜的時候，卻發現林靜不告而別，匆匆出國留學。生性豁達的她與同宿捨女生之間結下了深厚的友誼，並開始享受著大學時代的快樂生活，直到她意外愛上了學長陳孝正。而刻板敏感自尊的陳孝正卻在畢業之際又選擇了出國留學。\n\n幾年後，林靜和陳孝正先後歸來再次走進鄭微的生活，而美麗動人的好友阮莞意外離世，促使鄭微重新思考自己的人生道路。在經歷了與陳孝正跌宕起伏的愛和林靜的細心呵護之後，鄭微明白了什麼才是平凡的幸福，並最終選擇了更加成熟陽光的生活。",
+        "popularity": 5.4609,
+        "poster_path": "/aF3QVJYl17phTGBvK4hynRCvJzL.jpg",
+        "first_air_date": "2016-07-11",
+        "softcore": false,
+        "name": "致青春",
+        "vote_average": 5.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mimkESoJWatTGNWgnbMbOroouLM.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 210214,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "当你年少时",
+        "overview": "“麻糖鎮五子”從小一起長大，五家關係好到勝似一家。他們青梅竹馬、性格各異，在 2006 年的麻糖鎮同一所高中讀書，平時打打鬧鬧，但始終是彼此最信賴、最親密的夥伴。朱成海（何與飾）、向南（牛澤萌飾）、周瑞（李嘉豪飾）、林濤（譚嘉泰飾）為了給張笑然（陳怡馨飾）過生日，提前秘密籌劃了一場盛大的“煙火表演”，沒想到發生意外差點“炸”了學校。儘管過程中笑料不斷，但就是這樣幼稚又真誠的友情，點亮了他們彼此珍貴的年少時光",
+        "popularity": 3.6824,
+        "poster_path": "/6InaS3ayaA7ws2NPF9EOSPvhMwM.jpg",
+        "first_air_date": "2022-09-13",
+        "softcore": false,
+        "name": "當你年少時",
+        "vote_average": 7.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iHArqtp9XlhmfRgc0YD1xnxiivy.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 261007,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "九部的检察官",
+        "overview": "空降未成年人檢察部的主任雷旭，與未檢檢察官都子瑜、書記員楊甜、法警徐張荔等九部成員在辦理未成年人刑事案時，案件突然發生逆轉。與此同時，一起意外致死案中的少年嫌疑人也進入九部視線……看似毫無關聯的幾個案子，卻有著千絲萬縷的聯絡，九部的檢察官們一步步查出案件背後的真相，將犯罪分子繩之以法。他們同心呵護少年，以愛澆灌未來，期盼終有一日，無案可辦！",
+        "popularity": 4.1494,
+        "poster_path": "/oKPLweEEdJwRXyelW4oAKff3yK9.jpg",
+        "first_air_date": "2024-08-14",
+        "softcore": false,
+        "name": "九部的檢察官",
+        "vote_average": 7.4,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fJs6R0CcBJA0vNVU4l3hXQ8GNmj.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 210687,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "我奇怪的17岁",
+        "overview": "故事講述了一名居住於小城松溪的高三女孩安靜，在獨立創作一本名為《再見，十七歲》的校園小説過程中，分別化身三段故事的主人公安娜、安崎、安靜，穿梭於不同的時空與不同的同學相遇，有怯弱的學霸韓雲、温暖的學長楚渝、性格迥異的雙胞胎兄弟程浩軒與程浩宇。同學之間從陌生到熟悉，在緊張的高中生活中覓得友情，一同度過青春期的苦澀終於迎來 17 歲的蜕變時刻。",
+        "popularity": 1.6614,
+        "poster_path": "/yrs3In1CwNj7X4W1Foi03r92j0x.jpg",
+        "first_air_date": "2022-09-20",
+        "softcore": false,
+        "name": "我奇怪的 17 歲³",
+        "vote_average": 5.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/c6HYiX5PyMjjnP4KKLCUIT4cDAH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 128754,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "心里住着老灵魂",
+        "overview": "",
+        "popularity": 0.9209,
+        "poster_path": "/tJ8Rd3t4ogKIpfoluXufBNCbniK.jpg",
+        "first_air_date": "2021-06-07",
+        "softcore": false,
+        "name": "心里住着老灵魂",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nYBTmeGJQDJhkFBlKhSfnmK5WF4.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765,
+          35
+        ],
+        "id": 281623,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "白豚貴族ですが前世の記憶が生えたのでひよこな弟育てます",
+        "overview": "一個五歲、外表肥胖且任性妄為的伯爵家長子，菊乃井鳳蝶，突然想起自己前世——極度熱愛料理、裁縫和唱歌的「文藝男子」的記憶。\n\n在閃閃發光的奇幻今生，充滿了優雅美麗的事物和不可思議的存在！有俊美的精靈、超越人類智慧的神祇，甚至還有魔法的力量！而且最重要的是，擁有像「雛鳥」般毛茸茸、又「最喜歡哥哥」的弟弟！但是，在看不見的地方，身為伯爵的菊乃井家內部正產生摩擦，帝國貴族的腐敗也日益嚴重……。\n\n決心改變的主角，不僅要應對貴族間的紛爭和冷漠的父母，更要照顧同父異母的弟弟。他運用前世的才能，以及現有神祇、精靈，偶爾還有魔法的力量，為弟弟製作温暖物品，逐漸轉變為溺愛弟弟的兄長…。\n\n一對年幼的兄弟即將挑戰領地經營的奇幻故事就此展開！",
+        "popularity": 8.3338,
+        "poster_path": "/lt1wvy7Af1WxwxcfeRrc4urWnTt.jpg",
+        "first_air_date": "2025-04-20",
+        "softcore": false,
+        "name": "轉生為白豬貴族的我，運用前世記憶養育雛鳥般的弟弟",
+        "vote_average": 7.042,
+        "vote_count": 12
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jOgZ3q30jUrKnpdKPV8j0eps3xh.jpg",
+    "created_by": [
+      {
+        "id": 1171918,
+        "credit_id": "62d4fd682ac499004ded437f",
+        "name": "辛夷塢",
+        "original_name": "Yiwu Xin",
+        "gender": 1,
+        "profile_path": "/gWHzCxnwpjWmyQUyzzSghv4aY7H.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2016-07-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 89615,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2016-08-31",
+    "last_episode_to_air": {
+      "id": 2307376,
+      "name": "第 52 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2016-08-31",
+      "episode_number": 52,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 89615,
+      "still_path": null
+    },
+    "name": "致青春",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1056,
+        "logo_path": "/neufSFU0ZrXxA3c0JRNpuNXzLdx.png",
+        "name": "Dragon Television",
+        "origin_country": "CN"
+      },
+      {
+        "id": 1161,
+        "logo_path": "/xT5539iFCKxwU0iW4t2j2GijHqf.png",
+        "name": "Anhui Television",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 52,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "致青春",
+    "overview": "自喻為“玉面小飛龍”的鄭微，懷著對鄰家哥哥林靜的愛意考入大學。當她聯系林靜的時候，卻發現林靜不告而別，匆匆出國留學。生性豁達的她與同宿捨女生之間結下了深厚的友誼，並開始享受著大學時代的快樂生活，直到她意外愛上了學長陳孝正。而刻板敏感自尊的陳孝正卻在畢業之際又選擇了出國留學。\n\n幾年後，林靜和陳孝正先後歸來再次走進鄭微的生活，而美麗動人的好友阮莞意外離世，促使鄭微重新思考自己的人生道路。在經歷了與陳孝正跌宕起伏的愛和林靜的細心呵護之後，鄭微明白了什麼才是平凡的幸福，並最終選擇了更加成熟陽光的生活。",
+    "popularity": 5.4609,
+    "poster_path": "/aF3QVJYl17phTGBvK4hynRCvJzL.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2016-07-11",
+        "episode_count": 52,
+        "id": 124583,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/aF3QVJYl17phTGBvK4hynRCvJzL.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2080701,
+          "known_for_department": "Acting",
+          "name": "張丹峰",
+          "original_name": "Zhang Danfeng",
+          "popularity": 1.0498,
+          "profile_path": "/mkdAKLWQobvc37DNLbXCwfT0jXi.jpg",
+          "character": "Lin Jing",
+          "credit_id": "5ce501f10e0a265256d2c70d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2018045,
+          "known_for_department": "Acting",
+          "name": "楊玏",
+          "original_name": "杨玏",
+          "popularity": 1.411,
+          "profile_path": "/6yvhf8DffccXncVffVveNKTDScz.jpg",
+          "character": "Chen Xiaozheng",
+          "credit_id": "5ce501ce9251414a92baacb1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1865921,
+          "known_for_department": "Acting",
+          "name": "陳瑤",
+          "original_name": "陈瑶",
+          "popularity": 2.9265,
+          "profile_path": "/9sqEtFKYtPZ5InwqmfX6qVOYNKV.jpg",
+          "character": "Zheng Wei",
+          "credit_id": "5ce501c20e0a265cdecbad4f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1782299,
+          "known_for_department": "Acting",
+          "name": "馬可",
+          "original_name": "Ma Ke",
+          "popularity": 0.8809,
+          "profile_path": "/lsGxV5LauPMzacrQFDY9Oka0e9W.jpg",
+          "character": "Xu Kaiyang",
+          "credit_id": "62962d5bf8e9820067ec2d33",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1680738,
+          "known_for_department": "Acting",
+          "name": "蔡文靜",
+          "original_name": "蔡文静",
+          "popularity": 2.0249,
+          "profile_path": "/hJpHJYLfEM4SL6ruhsqSvNXpFGa.jpg",
+          "character": "Ruan Guan",
+          "credit_id": "5ce501fe9251414902bac14d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1177817,
+          "known_for_department": "Acting",
+          "name": "曹雷",
+          "original_name": "Cao Lei",
+          "popularity": 0.4629,
+          "profile_path": "/yCaH7zpAGhg5qkPm4BzxOCfmOMk.jpg",
+          "character": "Guo Chen",
+          "credit_id": "62962f181e9225006417c415",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3164388,
+          "known_for_department": "Acting",
+          "name": "董春輝",
+          "original_name": "Dong Chunhui",
+          "popularity": 0.6733,
+          "profile_path": "/oefc8GfsgrKBfB52QsOfuyDDdaf.jpg",
+          "character": "Zhang Kai",
+          "credit_id": "6296305109ed8f12547ed4a7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1519029,
+          "known_for_department": "Acting",
+          "name": "王紫璇",
+          "original_name": "王紫璇",
+          "popularity": 1.3195,
+          "profile_path": "/4W6rNpWdUvlR690BaazYKNjifa.jpg",
+          "character": "Li Weijuan",
+          "credit_id": "5ce502229251414bbabad31e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3483244,
+          "known_for_department": "Acting",
+          "name": "陳佳意",
+          "original_name": "Chen Jiayi",
+          "popularity": 0.4462,
+          "profile_path": "/yMwVJrfHm5ppwNDcTkAnu3dUNk3.jpg",
+          "character": "Chen Chen",
+          "credit_id": "624168120f3655005ff6cb22",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1502598,
+          "known_for_department": "Acting",
+          "name": "米露",
+          "original_name": "米露",
+          "popularity": 1.2029,
+          "profile_path": "/1poySBVmWclsxZFA1hbPfO4rBAf.jpg",
+          "character": "Shi Jie",
+          "credit_id": "629630dcf8e982009acd1ec2",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1171918,
+          "known_for_department": "Writing",
+          "name": "辛夷塢",
+          "original_name": "Yiwu Xin",
+          "popularity": 0.2927,
+          "profile_path": "/gWHzCxnwpjWmyQUyzzSghv4aY7H.jpg",
+          "credit_id": "62d8e7f60d9f5a004b3c4357",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt7793434",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 333960,
+      "tvrage_id": null,
+      "wikidata_id": "Q56272373",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "致我们终将逝去的青春",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "So Young",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "So Young"
+}

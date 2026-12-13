@@ -1,0 +1,413 @@
+{
+  "canonical_series_id": 944,
+  "title": "盛裝舞步愛作戰",
+  "english_title": "Dressage to Win",
+  "normalized_key": "盛裝舞步愛作戰",
+  "md5": "c2e0d7ae35e3c5cdab1b61f709bd006a",
+  "matched": true,
+  "query": "盛裝舞步愛作戰",
+  "query_source": "title",
+  "tmdb_id": 32512,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nfkG7HpOgaQ85ZbSTqWdln3Xdyg.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 32512,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "盛裝舞步愛作戰",
+        "overview": "Ben（洪卓立飾）與 Michelle（衞詩雅飾）早於小學時已是歡喜冤家，中學時在旋轉木馬上開展了一段朦朧的盛夏初戀。二人其後因一次誤會及信任不足而以為對方背叛自己，再在旋轉木馬上一刀兩斷。幾年後，已升讀大學的兩人在“馬術研習班”上重遇，更結識了不修邊幅的阿謙（羅子溢飾）、爽朗的 Boy（趙碩之飾）、千金小姐 Kimmy（關婉珊飾）和娘娘腔的 Nel（陳家樂飾）。經過重重考驗後，六人由初時的男女惡鬥變成知心好友，Boy 與 Nel、阿謙與 Kimmy 更發展成戀人。Ben 與 Michelle 雖表面與對方貌合神離，但心底裏卻是餘情未了。馬術訓練即將結束，他們能否跨越障礙，再次走在一起。",
+        "popularity": 4.1933,
+        "poster_path": "/Ap5UFjYorgyS4DuEIlCWYheQpcb.jpg",
+        "first_air_date": "2008-06-16",
+        "softcore": false,
+        "name": "盛裝舞步愛作戰",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/nfkG7HpOgaQ85ZbSTqWdln3Xdyg.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2008-06-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/dressagetowin_101451/Dressage-To-Win/",
+    "id": 32512,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-06-30",
+    "last_episode_to_air": {
+      "id": 4419375,
+      "name": "結局",
+      "overview": "結局",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-06-30",
+      "episode_number": 11,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 20,
+      "season_number": 1,
+      "show_id": 32512,
+      "still_path": null
+    },
+    "name": "盛裝舞步愛作戰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 11,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "盛裝舞步愛作戰",
+    "overview": "Ben（洪卓立飾）與 Michelle（衞詩雅飾）早於小學時已是歡喜冤家，中學時在旋轉木馬上開展了一段朦朧的盛夏初戀。二人其後因一次誤會及信任不足而以為對方背叛自己，再在旋轉木馬上一刀兩斷。幾年後，已升讀大學的兩人在“馬術研習班”上重遇，更結識了不修邊幅的阿謙（羅子溢飾）、爽朗的 Boy（趙碩之飾）、千金小姐 Kimmy（關婉珊飾）和娘娘腔的 Nel（陳家樂飾）。經過重重考驗後，六人由初時的男女惡鬥變成知心好友，Boy 與 Nel、阿謙與 Kimmy 更發展成戀人。Ben 與 Michelle 雖表面與對方貌合神離，但心底裏卻是餘情未了。馬術訓練即將結束，他們能否跨越障礙，再次走在一起。",
+    "popularity": 4.1933,
+    "poster_path": "/Ap5UFjYorgyS4DuEIlCWYheQpcb.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-06-16",
+        "episode_count": 11,
+        "id": 43803,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/5olYxqP6jW9XFNXeK2Y48FtEM8G.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172631,
+          "known_for_department": "Acting",
+          "name": "Ken Hung Cheuk-Lap",
+          "original_name": "Ken Hung Cheuk-Lap",
+          "popularity": 0.2263,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6114d1c73a9937005b04d6fa",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1005911,
+          "known_for_department": "Acting",
+          "name": "衛詩雅",
+          "original_name": "衛詩雅",
+          "popularity": 2.8909,
+          "profile_path": "/hsQOe3LU8g2Ck53AS8Gqi2fSlVI.jpg",
+          "character": "",
+          "credit_id": "6114d1ceb686b900740782a8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "",
+          "credit_id": "6114d1d4006b010072e36aa3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "",
+          "credit_id": "6114d1dcb686b9005dbd60e6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "",
+          "credit_id": "6114d1eeb686b90045299f58",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1611476,
+          "known_for_department": "Acting",
+          "name": "洪卓立",
+          "original_name": "洪卓立",
+          "popularity": 0.4482,
+          "profile_path": "/tS3EKwhxaHn3buG18ekls8CrOWU.jpg",
+          "character": "",
+          "credit_id": "644cd554336e01283a73eb3a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1098620,
+          "known_for_department": "Acting",
+          "name": "趙碩之",
+          "original_name": "趙碩之",
+          "popularity": 0.3347,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "644cd56153f83305021928fd",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "644cd57cf794ad088e2752b6",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125100,
+          "known_for_department": "Acting",
+          "name": "許志安",
+          "original_name": "許志安",
+          "popularity": 1.5998,
+          "profile_path": "/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg",
+          "character": "",
+          "credit_id": "644cd589726fb10520068321",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1142354,
+          "known_for_department": "Acting",
+          "name": "劉碧麗",
+          "original_name": "劉碧麗",
+          "popularity": 0.3859,
+          "profile_path": "/pV6MAF8XiIKRXFOwofXsTZrnBda.jpg",
+          "character": "",
+          "credit_id": "644cd59151a64e394ddd5997",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1610517,
+          "known_for_department": "Acting",
+          "name": "王淑玲",
+          "original_name": "Vanko Wong",
+          "popularity": 0.0527,
+          "profile_path": "/8zdKrMGQcsB5ETDzbZu4lGbfPPG.jpg",
+          "character": "",
+          "credit_id": "644ce1f453f8330556192cc0",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2464058,
+          "known_for_department": "Acting",
+          "name": "關宛珊",
+          "original_name": "Kimmy Kwan",
+          "popularity": 0.2409,
+          "profile_path": "/aanqqTvRBgDtLig64ycHOrc6b6V.jpg",
+          "character": "",
+          "credit_id": "644ce215336e013b98730dda",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1189927,
+          "known_for_department": "Acting",
+          "name": "李藴",
+          "original_name": "李藴",
+          "popularity": 0.4823,
+          "profile_path": "/xNjY8J7FbLOWz7CJUtOf9C51fje.jpg",
+          "character": "",
+          "credit_id": "644ce31d001bbd033967ff4e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "",
+          "credit_id": "644ce3432d3721174900ef4e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357910,
+          "known_for_department": "Acting",
+          "name": "葉翠翠",
+          "original_name": "葉翠翠",
+          "popularity": 0.7281,
+          "profile_path": "/stpP2SKqbLZcRNquC3GO0KLTwc5.jpg",
+          "character": "",
+          "credit_id": "644ce3532d372117bb00ef68",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "",
+          "credit_id": "644ce373001bbd02fb67ff5d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1636564,
+          "known_for_department": "Acting",
+          "name": "吳國敬",
+          "original_name": "吳國敬",
+          "popularity": 0.8386,
+          "profile_path": "/7hfAM9jsxfuMseyXrtb3M1Ozjqa.jpg",
+          "character": "",
+          "credit_id": "644ce382336e013b98730ead",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110846,
+          "known_for_department": "Acting",
+          "name": "梁漢文",
+          "original_name": "Edmond Leung",
+          "popularity": 1.0287,
+          "profile_path": "/kjbq0Xs1qlazEJ700t1VLEH2G0O.jpg",
+          "character": "",
+          "credit_id": "644ce38951a64e3feddd5c06",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5761158,
+          "known_for_department": "Acting",
+          "name": "陳思靜",
+          "original_name": "陳思靜",
+          "popularity": 0.2016,
+          "profile_path": "/dYjjAdN67dYnv7PLo44QULbcFJj.jpg",
+          "character": "Phoebe",
+          "credit_id": "6921e6684369726d22dd454f",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0bmbg_3",
+      "freebase_id": "/en/dressage_to_win",
+      "tvdb_id": 262857,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "盛装舞步爱作战",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

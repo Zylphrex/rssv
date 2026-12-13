@@ -1,0 +1,418 @@
+{
+  "canonical_series_id": 451,
+  "title": "七公主",
+  "english_title": "Battle Of The Seven Sisters",
+  "normalized_key": "七公主",
+  "md5": "40e2ecf688ae1060edf7afb19892f58c",
+  "matched": true,
+  "query": "七公主",
+  "query_source": "title",
+  "tmdb_id": 130695,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/TkpguF1nYoWroXHp8gyMW2K3bY.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 130695,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "七公主",
+        "overview": "大律師顧靈珊事業有成，但感情一塌糊塗，與任職司機的親妹青桐關係疎離；共享空間經理語嫣飽受喪夫之痛，陷於人生低谷，三人機緣巧合下為了一筆遺產，接受了不同任務，過程中遇上因擁有雙面性格，差點闖下彌天大禍的雙兒；憤世嫉俗，充滿負能量的君月；入世未深，鍾情劍擊的方楚瑜；她們最終的任務，就是要尋回第七個公主，同時也要尋回自身的價值，彌補親情的遺憾。",
+        "popularity": 5.0307,
+        "poster_path": "/vtM1FOxst4vjgt3fZEaeSu7HnSR.jpg",
+        "first_air_date": "2021-08-09",
+        "softcore": false,
+        "name": "七公主",
+        "vote_average": 4.6,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qW63gGblzgDLmqgWHyYWjsZS4W0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 119094,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "소문난 칠공주",
+        "overview": "這部電視劇一句話就是女兒王國的家庭故事。劇中主要描寫了性格不同的四位姐妹的故事。“七公主”並不是七個女兒的意思，而是這四個姐妹的名字里都帶著“七”字。\n\n軍人出身的平凡的父親羅陽八的四個女兒德七，雪七，美七，終七, 她們就是劇裏的主角。該劇通過這四位姐妹們和她們周圍人物的不同的人生，給人們展現了現代女人的人生的另一面，並從中瞭解到多樣的人生哲理。",
+        "popularity": 15.0282,
+        "poster_path": "/aLoR3M3kHYLASg42Zy2NwSZQaVZ.jpg",
+        "first_air_date": "2006-04-01",
+        "softcore": false,
+        "name": "傳聞中的七公主",
+        "vote_average": 7.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gSmPn7yLOlmZSi8lIaCpR5L609i.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          18,
+          10765
+        ],
+        "id": 44377,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "白雪姫の伝説",
+        "overview": "改編自《格林童話》的《雪姑七友》。\n\n白雪公主（天野由梨 配音）的母親去世後，父親再娶，繼母是一個心狠手辣的女人，她一直妒忌國王對於白雪公主的寵愛，於是派出獵人想要暗殺白雪公主。善良的獵人並沒有真的殺死白雪公主，而是放了她一條生路，在森林裏迷了路的白雪公主在誤打誤撞之中走進了小矮人的家，又累又困的她在小矮人的牀上睡著了。\n\n沒過多久，外出工作的小矮人們紛紛回家了，看見了熟睡的白雪公主，被她的美貌驚呆了。就這樣，白雪公主和七個小矮人生活在了一起。很快，繼母就得知了白雪公主沒有死的消息，她假扮成老婆婆，鬨騙白雪公主吃下了毒蘋果，白雪公主昏死過去。",
+        "popularity": 17.8709,
+        "poster_path": "/zrk0bPpUezEY1ryt0L0cF6gXQp.jpg",
+        "first_air_date": "1994-04-06",
+        "softcore": false,
+        "name": "白雪公主傳奇",
+        "vote_average": 8.6,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/TkpguF1nYoWroXHp8gyMW2K3bY.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-08-09",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/battleofthesevensisters_132913/Battle-Of-The-Seven-Sisters/",
+    "id": 130695,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-09-11",
+    "last_episode_to_air": {
+      "id": 3113850,
+      "name": "楚瑜迎戰宿敵天鈞",
+      "overview": "(大結局) 美雅的富貴男友勸服美雅一起回韓國，如果美雅離開香港，允基的官司便沒法挽回。青桐、語嫣等人阻止美雅離港，語嫣希望她在庭上説出真話，但美雅拒絕所求。在最後一庭上，檢控官卓賢進行結案陳詞，此時竟出現意想不到的狀況……楚瑜參加劍擊比賽，要面對宿敵天鈞，靈珊等人同往體育館為楚瑜打氣。楚瑜不負眾望，苦戰之下進入決賽，跟天鈞作最後一戰。另一方面，靈珊等人亦迎來新的開始……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-09-11",
+      "episode_number": 26,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 130695,
+      "still_path": null
+    },
+    "name": "七公主",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "七公主",
+    "overview": "大律師顧靈珊事業有成，但感情一塌糊塗，與任職司機的親妹青桐關係疎離；共享空間經理語嫣飽受喪夫之痛，陷於人生低谷，三人機緣巧合下為了一筆遺產，接受了不同任務，過程中遇上因擁有雙面性格，差點闖下彌天大禍的雙兒；憤世嫉俗，充滿負能量的君月；入世未深，鍾情劍擊的方楚瑜；她們最終的任務，就是要尋回第七個公主，同時也要尋回自身的價值，彌補親情的遺憾。",
+    "popularity": 5.0307,
+    "poster_path": "/vtM1FOxst4vjgt3fZEaeSu7HnSR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-08-09",
+        "episode_count": 26,
+        "id": 204967,
+        "name": "第 1 季",
+        "overview": "大律師顧靈珊事業有成，但感情一塌糊塗，與任職司機的親妹青桐關係疎離；共享空間經理語嫣飽受喪夫之痛，陷於人生低谷，三人機緣巧合下為了一筆遺產，接受了不同任務，過程中遇上因擁有雙面性格，差點闖下彌天大禍的雙兒；憤世嫉俗，充滿負能量的君月；入世未深，鍾情劍擊的方楚瑜；她們最終的任務，就是要尋回第七個公主，同時也要尋回自身的價值，彌補親情的遺憾。",
+        "poster_path": "/64tGqFlivjZoaINuSPMmXBP9P4k.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.6,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3189902,
+          "known_for_department": "Acting",
+          "name": "鄺潔楹",
+          "original_name": "鄺潔楹",
+          "popularity": 1.088,
+          "profile_path": "/b2jV64vAqbFAv8LWLh2HS4Pw7Wi.jpg",
+          "character": "Fong Chor-yu",
+          "credit_id": "610eb9d5f6fd18005e7f722a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "Koo Ling-shan",
+          "credit_id": "610eb8dcae38430030682620",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Koo Ching-tung",
+          "credit_id": "610eb8f9263462004591e66f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Koo Yu-yin",
+          "credit_id": "610eb9105bce9e0075a7b51b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Koo Sheung-yi",
+          "credit_id": "610eb94adcf875006075af95",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Kwan-yuet",
+          "credit_id": "610eb97eb33903002fd02eff",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "",
+          "credit_id": "644707f3e18b9704775aa711",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173596,
+          "known_for_department": "Acting",
+          "name": "陸永",
+          "original_name": "陸永",
+          "popularity": 1.276,
+          "profile_path": "/lLMSaX0ONn2rStJxb5V4VvbtHls.jpg",
+          "character": "",
+          "credit_id": "64470804025764047826f4e8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6447080b397df004e84b9027",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "6447081102576404d026f4d9",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "",
+          "credit_id": "64470816397df004e84b902c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "6447081d21118f04e3f2e4e2",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6447082235818f0514f8aa93",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956973,
+          "known_for_department": "Acting",
+          "name": "吳子冲",
+          "original_name": "吳子冲",
+          "popularity": 0.4638,
+          "profile_path": "/fIxMXLbN8aW3LFJT0se2hs9jFSs.jpg",
+          "character": "",
+          "credit_id": "6447082835818f0572f8aa81",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "",
+          "credit_id": "64737fbdbe2d490116c94f9b",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 408308,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Battle Of The Seven Sisters",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "七公主",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Семь наследниц",
+          "type": "literal Cantonese title translation"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

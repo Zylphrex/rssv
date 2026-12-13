@@ -1,0 +1,182 @@
+{
+  "canonical_series_id": 1166,
+  "title": "港出好味道",
+  "english_title": "Hong Kong's Warmest Delicacies in Europe",
+  "normalized_key": "港出好味道",
+  "md5": "83356e978bffe69923ac754d12300a8d",
+  "matched": true,
+  "query": "港出好味道",
+  "query_source": "title",
+  "tmdb_id": 340123,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AcumQxCj0xp2yhViA6cpGoKBHTc.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 340123,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "港出好味道",
+        "overview": "英國常被笑稱為「美食沙漠」，但其實只要找對地方，千里之外一樣可以食到熟悉的香港味道！每一道港式食物背後，不單有令人掛念的滋味，亦盛載着店主由選取食材、調整口味到經營店舖的心血與故事。出名為食的主持人COLLAR成員Ivy和Gao，會跟住廚藝出眾嘅英國地膽Kit Mak，踏上英國與荷蘭尋味之旅，走進一間又一間港人食肆，品嘗美食之餘，亦認識店主背後的故事，看看這些源自香港的味道如何跨越地域，逐漸走進當地人的日常。",
+        "popularity": 0.4267,
+        "poster_path": "/kDDVxUTS392C31WwZJJdLuhYGK6.jpg",
+        "first_air_date": "2026-11-02",
+        "softcore": false,
+        "name": "港出好味道",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/AcumQxCj0xp2yhViA6cpGoKBHTc.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-02",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/hong-kongs-warmest-delicacies-in-europe",
+    "id": 340123,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-20",
+    "last_episode_to_air": {
+      "id": 8137084,
+      "name": "More Than A Pint II",
+      "overview": "<港出好味道>最終回! 手工啤酒吧東主Brian和Priscilla帶主持到訪Altrincham另一間由港人經營的Café，品嚐精品咖啡、麵包和甜點。三位主持其後到酒吧做一日店長，試飲多款啤酒，當然包括具香港特色口味的手工啤酒！她們更與酒客瘋狂互動，務求令酒吧生意衝上高峰！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-20",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 340123,
+      "still_path": "/6Jmx0yWhoZ98wS8ztRcKRy0XmAS.jpg"
+    },
+    "name": "港出好味道",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "港出好味道",
+    "overview": "英國常被笑稱為「美食沙漠」，但其實只要找對地方，千里之外一樣可以食到熟悉的香港味道！每一道港式食物背後，不單有令人掛念的滋味，亦盛載着店主由選取食材、調整口味到經營店舖的心血與故事。出名為食的主持人COLLAR成員Ivy和Gao，會跟住廚藝出眾嘅英國地膽Kit Mak，踏上英國與荷蘭尋味之旅，走進一間又一間港人食肆，品嘗美食之餘，亦認識店主背後的故事，看看這些源自香港的味道如何跨越地域，逐漸走進當地人的日常。",
+    "popularity": 0.4267,
+    "poster_path": "/kDDVxUTS392C31WwZJJdLuhYGK6.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-11-02",
+        "episode_count": 15,
+        "id": 553464,
+        "name": "第 1 季",
+        "overview": "英國常被笑稱為「美食沙漠」，但其實只要找對地方，千里之外一樣可以食到熟悉的香港味道！每一道港式食物背後，不單有令人掛念的滋味，亦盛載着店主由選取食材、調整口味到經營店舖的心血與故事。出名為食的主持人COLLAR成員Ivy和Gao，會跟住廚藝出眾嘅英國地膽Kit Mak，踏上英國與荷蘭尋味之旅，走進一間又一間港人食肆，品嘗美食之餘，亦認識店主背後的故事，看看這些源自香港的味道如何跨越地域，逐漸走進當地人的日常。",
+        "poster_path": "/kDDVxUTS392C31WwZJJdLuhYGK6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4993684,
+          "known_for_department": "Acting",
+          "name": "沈貞巧",
+          "original_name": "沈貞巧",
+          "popularity": 0.6684,
+          "profile_path": "/gjhIE9YdydPkM6J0kT8ext0miRS.jpg",
+          "character": "",
+          "credit_id": "6ae083153a22f0ad06d58bfe",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4014011,
+          "known_for_department": "Acting",
+          "name": "蘇雅琳",
+          "original_name": "蘇雅琳",
+          "popularity": 0.3987,
+          "profile_path": "/1hnErdh7UQGocqBwqaGurOBtKKV.jpg",
+          "character": "",
+          "credit_id": "6ae0831e439ca4f213eeb32c",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "Hong Kong's Warmest Delicacies in Europe",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

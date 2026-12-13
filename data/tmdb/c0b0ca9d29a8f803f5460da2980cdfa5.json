@@ -1,0 +1,680 @@
+{
+  "canonical_series_id": 124,
+  "title": "天梯",
+  "english_title": "The Last Steep Ascent",
+  "normalized_key": "天梯",
+  "md5": "c0b0ca9d29a8f803f5460da2980cdfa5",
+  "matched": true,
+  "query": "天梯",
+  "query_source": "title",
+  "tmdb_id": 109874,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A1mhpBqcswQANDtpMlSvZpPKpmY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109874,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "天梯",
+        "overview": "深山中，年邁的老夫妻苗天（陳豪飾）與長他八歲的妻子顧新月（張可頤飾）隱居於此。為了方便妻子上下山，苗天用了五十年的時間完成了一條長達六千級的天梯，名為“愛情天梯”。幾十年前，廣東二牛村。藥農苗天年少時初見正要出嫁的新娘新月便一見鍾情，畢生難忘。二十年後，已為賀世章（張國強飾）妻子的新月與苗天重逢。然而世章與侍婢田愛娣（陳茵媺飾）有染，新月忍辱負重，直至世章病逝。接手管理藥行的新月在家族的操控下心力交瘁，此時苗天挺身而出，全力幫助新月度過難關。苗天埋藏心底多年的真情打動了新月，新月終於決定與苗天搬到深山隱居。\n\n由香港電視廣播有限公司推出的 25 集民初電視劇《天梯》根據重慶江津區中山古鎮高灘村一對男女“愛情天梯”的真人真事改編而成。監制李添勝，由張可頤、陳豪、黃德斌及陳茵媺領銜主演。本劇集為 2012 年無線電視推介的六部重頭劇之一，也將會是張可頤在無線的告別作。",
+        "popularity": 6.241,
+        "poster_path": "/rL9yOrgINyEUrKXroWMnGjZUQ9F.jpg",
+        "first_air_date": "2012-09-17",
+        "softcore": false,
+        "name": "天梯",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mPS95pRUxJnTDXsDfnbXfHn4TaZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 5178,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "천국의 계단",
+        "overview": "靜書的父親迎娶女明星邰美蘿為妻，繼母將她的一雙兒女泰華和友莉帶來同住，友莉表面上乖巧懂事，事實上對靜書充滿敵意，奪取她的一切佔為己有，而靜書也只能默默承受繼母和友莉的欺淩。誠俊是靜書青梅竹馬的玩伴，兩人感情深厚並且依賴著彼此，他作為跨國集團會長的獨生子，前往國外學習經營學。轉眼間三年過去，友莉為了讓誠俊回國後無法與靜書相見，開車撞向靜書並慌張地將失去意識的靜書帶到生父家，而這場車禍導致靜書失去了所有記憶……",
+        "popularity": 6.5332,
+        "poster_path": "/wPKTMK7J11YJT8Lteb26i0aYMsa.jpg",
+        "first_air_date": "2003-12-03",
+        "softcore": false,
+        "name": "天國的階梯",
+        "vote_average": 8.168,
+        "vote_count": 1199
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 114426,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "喜马拉雅天梯",
+        "overview": "",
+        "popularity": 0.0275,
+        "poster_path": "/ewuYGAczRQM5XTvC3d7M7xKFjxO.jpg",
+        "first_air_date": "2017-03-06",
+        "softcore": false,
+        "name": "喜马拉雅天梯",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/A1mhpBqcswQANDtpMlSvZpPKpmY.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "659518d0326ec1543206c191",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2012-09-17",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thelaststeepascent0001_110375/The-Last-Steep-Ascent/",
+    "id": 109874,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2012-10-19",
+    "last_episode_to_air": {
+      "id": 2446998,
+      "name": "月光引路苗天再見新月",
+      "overview": "攝影師替賀正堂拍照時發覺所有人都苦著口臉，美娟和新月表示這是賀正堂的全家福，請各人展示笑臉。火車到了香港，香港警察及馮科長在火車等候世豪，指他走私的藥材已被海關扣押……\n\n世豪再次\n\n收買村長\n\n買家柯先生來到賀正堂，他表示自己只是濟民藥行香港辦事處的出納主任，真正買下賀正堂的是苗天。苗天現身表示一直留意廣州的報紙及賀正堂的消息，他指所有事都是世豪一手造成；原來苗天表示世豪再收買鍾鑑加害二牛村，鍾鑑必須依世豪的話做，苗天知道世豪一定會到田中察看何首烏是否真的枯死，所以犧牲了一塊田的何首烏，並使計令世豪打消上山的念頭。\n\n人贓並獲\n\n世豪被捕\n\n苗天從香港行家中得知會有一批黑市貨由廣州運到香港，於是安排鄭嬌等人到賀正堂，目的是逼世豪盡快行動。另一方面，他通知馮科長，馮科長請香港警方協助，伺機拘捕世豪。\n\n苗天猜測世豪定會把賀正堂賣掉，於是從濟民藥行調動資金，請柯先生扮買家。\n\n苗天把賀正堂的轉名契交到美娟手上，表示要物歸原主。契約上的繼承人是思行，代管人是新月。\n\n美娟表示苗天這樣做他們無能力償還，苗天謂賀正堂缺濟民藥行的數，濟民自會追他們還。不過濟民不志在，賀正堂可賺到錢後逐點歸還。苗天計算過，以何首烏的收成，賀正堂未來幾年都會有錢賺。苗天又指保羅擔心二牛村村民在未來一年都要捱餓，便借貴利，但貴利利息高，他借三千實際只得二千四元，他唯有向職員籌集其餘六百元，苗天表示已把缺單贖回，並請保羅把夥計的戒指、手錶等贖回，還給各人。美娟無以為報，只能邀苗天到家中吃飯。\n\n新月送苗天離開，她雖有千言萬語，卻不知從何説起，苗天表示往後替濟民打理生意，可能久久不能回廣州。\n\n艷萍難明\n\n苗天做法\n\n新月問若想請他吃紅豆沙，在哪裏可找到他，苗天只説月光在那兒，他就會在那兒。\n\n濟民恢復視力回到廣州，心情大好。苗天趁濟民心情好，又向他提出請辭，但表明不是轉投賀正堂，並謂心目中有一個能替他保住羊城第一莊招牌的人選，濟民信任苗天，表示他安排妥當就是了，不用向他詳細匯報。\n\n艷萍問苗天替新月做了那麼多，新月知不知道他要走，苗天但笑不語。艷萍對苗天的只求對方好，不求回報的做法無法明白。… . . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2012-10-19",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 65,
+      "season_number": 1,
+      "show_id": 109874,
+      "still_path": null
+    },
+    "name": "天梯",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "天梯",
+    "overview": "深山中，年邁的老夫妻苗天（陳豪飾）與長他八歲的妻子顧新月（張可頤飾）隱居於此。為了方便妻子上下山，苗天用了五十年的時間完成了一條長達六千級的天梯，名為“愛情天梯”。幾十年前，廣東二牛村。藥農苗天年少時初見正要出嫁的新娘新月便一見鍾情，畢生難忘。二十年後，已為賀世章（張國強飾）妻子的新月與苗天重逢。然而世章與侍婢田愛娣（陳茵媺飾）有染，新月忍辱負重，直至世章病逝。接手管理藥行的新月在家族的操控下心力交瘁，此時苗天挺身而出，全力幫助新月度過難關。苗天埋藏心底多年的真情打動了新月，新月終於決定與苗天搬到深山隱居。\n\n由香港電視廣播有限公司推出的 25 集民初電視劇《天梯》根據重慶江津區中山古鎮高灘村一對男女“愛情天梯”的真人真事改編而成。監制李添勝，由張可頤、陳豪、黃德斌及陳茵媺領銜主演。本劇集為 2012 年無線電視推介的六部重頭劇之一，也將會是張可頤在無線的告別作。",
+    "popularity": 6.241,
+    "poster_path": "/rL9yOrgINyEUrKXroWMnGjZUQ9F.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2012-09-17",
+        "episode_count": 25,
+        "id": 162815,
+        "name": "第 1 季",
+        "overview": "深山中，年邁的老夫妻苗天（陳豪飾）與長他八歲的妻子顧新月（張可頤飾）隱居於此。為了方便妻子上下山，苗天用了五十年的時間完成了一條長達六千級的天梯，名為“愛情天梯”。幾十年前，廣東二牛村。藥農苗天年少時初見正要出嫁的新娘新月便一見鍾情，畢生難忘。二十年後，已為賀世章（張國強飾）妻子的新月與苗天重逢。然而世章與侍婢田愛娣（陳茵媺飾）有染，新月忍辱負重，直至世章病逝。接手管理藥行的新月在家族的操控下心力交瘁，此時苗天挺身而出，全力幫助新月度過難關。苗天埋藏心底多年的真情打動了新月，新月終於決定與苗天搬到深山隱居。\n\n由香港電視廣播有限公司推出的 25 集民初電視劇《天梯》根據重慶江津區中山古鎮高灘村一對男女“愛情天梯”的真人真事改編而成。監制李添勝，由張可頤、陳豪、黃德斌及陳茵媺領銜主演。本劇集為 2012 年無線電視推介的六部重頭劇之一，也將會是張可頤在無線的告別作。",
+        "poster_path": "/akwMjsf790FqliZAIotHl6XtXki.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "賀世豪",
+          "credit_id": "5f7297cffea0d70034ffab0e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1566076,
+          "known_for_department": "Acting",
+          "name": "陳茵媺",
+          "original_name": "陳茵媺",
+          "popularity": 0.942,
+          "profile_path": "/gyPt1TdOTOb6EPlhyL0APZ6U6yG.jpg",
+          "character": "田愛娣",
+          "credit_id": "5f7297a9ef48890039f5b0fa",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "苗天",
+          "credit_id": "5f72976dfbe36f00377737f9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "徐小妹",
+          "credit_id": "5f729802fbe36f00365c970c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "鄭嬌",
+          "credit_id": "5f729782d40d4c0038613169",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "顧新月",
+          "credit_id": "5f729777fbe36f0037773808",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "姜艷萍",
+          "credit_id": "5f729811d38b580038ea2a59",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "贊祥叔",
+          "credit_id": "621a3c2b9c24fc00199914fa",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "賀梁美娟",
+          "credit_id": "6431bafb9a6435068948368e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "賀世章",
+          "credit_id": "6431bb056dea3a00f3979a06",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "賀坤堯",
+          "credit_id": "6431bb0c924ce600b691e4a7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "賀世雯",
+          "credit_id": "6431bbde6dea3a00b54f1414",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626046,
+          "known_for_department": "Acting",
+          "name": "余子明",
+          "original_name": "余子明",
+          "popularity": 1.0169,
+          "profile_path": "/zBUAccv2b7KLFUjU91NA8J7J7KD.jpg",
+          "character": "鍾鑑",
+          "credit_id": "6431bbe4924ce600d54878d1",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 94972,
+          "known_for_department": "Acting",
+          "name": "岳華",
+          "original_name": "岳華",
+          "popularity": 2.8878,
+          "profile_path": "/5yOPmbZfqQ3uHtQsLY5fgksz5I7.jpg",
+          "character": "苗海",
+          "credit_id": "6431bbea8289a0007811c5b5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2193283,
+          "known_for_department": "Acting",
+          "name": "梁嘉琪",
+          "original_name": "梁嘉琪",
+          "popularity": 0.4641,
+          "profile_path": "/6D4v0pugKRnuTnMaxbd3ofMLrqo.jpg",
+          "character": "鍾樂荷",
+          "credit_id": "6431bbf18289a000f5eb78c1",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3370379,
+          "known_for_department": "Acting",
+          "name": "鄧永健",
+          "original_name": "鄧永健",
+          "popularity": 0.4871,
+          "profile_path": "/gOXqztHZxc4hVUdzdodWuKSJnNO.jpg",
+          "character": "劉家明",
+          "credit_id": "6431bbfb6dea3a00d4377cbb",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "達嫂",
+          "credit_id": "6431bc03e92d8300b6e4bb65",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3666795,
+          "known_for_department": "Acting",
+          "name": "黃嘉雯",
+          "original_name": "Carmaney Wong",
+          "popularity": 0.6746,
+          "profile_path": "/4eQUlgYtCC6plycyLm4ALQPCp3e.jpg",
+          "character": "",
+          "credit_id": "6431bc0a1f98d101f645e5fb",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413746,
+          "known_for_department": "Acting",
+          "name": "麥子樂",
+          "original_name": "麥子樂",
+          "popularity": 0.6416,
+          "profile_path": "/lIzA1lZvUlUUJwh34GCUFXUzzaZ.jpg",
+          "character": "細奀",
+          "credit_id": "6431bc111b7294007658ee02",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "喜叔",
+          "credit_id": "6431bc191b729400b326007d",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "賀仁龍",
+          "credit_id": "6431bc27e92d830113078ba1",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "賀仁華",
+          "credit_id": "6431bc2e31032501036ef886",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "賀仲堯",
+          "credit_id": "6431bc34e92d830097c582bf",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1641315,
+          "known_for_department": "Acting",
+          "name": "何芷姍",
+          "original_name": "何芷姍",
+          "popularity": 0.7441,
+          "profile_path": "/4IdY9zX1YsASqcPTpdHr4nwlfzn.jpg",
+          "character": "江碧琪",
+          "credit_id": "6431bc3b8289a000f5eb78cc",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "賀世亮",
+          "credit_id": "6431bc48e92d830077f82c39",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "賀思行（壯年）",
+          "credit_id": "6431bc55310325012697465f",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "紅嫂",
+          "credit_id": "6431bc66253fab0113160752",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "賀家堂哥",
+          "credit_id": "6431bc708289a0009885ab8c",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "賀家叔父",
+          "credit_id": "6431bc766dea3a0112e4682a",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809912,
+          "known_for_department": "Acting",
+          "name": "趙永洪",
+          "original_name": "趙永洪",
+          "popularity": 1.002,
+          "profile_path": "/vXd17TvJ1sPm45y0AErI9CFo5b3.jpg",
+          "character": "孫文華",
+          "credit_id": "6431bc7c31032500e0dcdeb4",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "魏保羅",
+          "credit_id": "6431bc831f98d101f645e614",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "張六",
+          "credit_id": "6431bc8a9a643506cebce484",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "黎濟民",
+          "credit_id": "6431bc988289a000f5eb78df",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "廖三斤",
+          "credit_id": "6431bc9f924ce60097a08274",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "關廣達",
+          "credit_id": "6431bca8924ce600ed3b2808",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "警察隊長",
+          "credit_id": "6431bcb431032500bd56665b",
+          "order": 35
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 262445,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Last Steep Ascent",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

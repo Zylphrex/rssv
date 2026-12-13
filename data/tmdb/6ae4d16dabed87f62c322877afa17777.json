@@ -1,0 +1,344 @@
+{
+  "canonical_series_id": 455,
+  "title": "刑偵日記",
+  "english_title": "Murder Diary",
+  "normalized_key": "刑偵日記",
+  "md5": "6ae4d16dabed87f62c322877afa17777",
+  "matched": true,
+  "query": "刑偵日記",
+  "query_source": "title",
+  "tmdb_id": 127582,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gTWAhmXxtkEe2HASPNxNEliMxkl.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 127582,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "刑偵日記",
+        "overview": "多年前，楊碧芯因精神分裂險些毒殺兒子葉勁峯與女兒葉朗晴。勁峯遭逢巨變解離出體弱但高智的人格朱璣，朱璣苦讀成筆跡專家，助身手不凡的勁峯執行卧底任務。雙重炸彈案、血字裸屍案促總督察江政勳集合勁峯、精神科醫生韋睿傑、拆彈警花遊雁星、法醫人類學家方菀芊組成特案組緝兇，竟譜出四人五角戀！刑偵之父聶山從躁鬱症康復，奉召帶領特案組調查種種懸疑奇案，卻發現碧芯似牽涉其妻梁日思失蹤之謎……當謎圖逐塊解開，各人如何面對？",
+        "popularity": 4.8938,
+        "poster_path": "/aTgHftTLb8WK2nBP7Z3R9r14hcZ.jpg",
+        "first_air_date": "2021-06-15",
+        "softcore": false,
+        "name": "刑偵日記",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gTWAhmXxtkEe2HASPNxNEliMxkl.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-06-15",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/murderdiary0001_132271/Murder-Diary/",
+    "id": 127582,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-07-27",
+    "last_episode_to_air": {
+      "id": 3030418,
+      "name": "- 碧芯病發上天台尋死",
+      "overview": "(大結局) 聶山在日思故居找到蛛絲馬跡，曉蔓亦驗出日思骸骨另有異常，應是被謀殺。Parker 查出關鍵證據，並發現疑兇牽涉多宗老人院命案，即隨聶山回港追捕。Matt 在醫院醒來偷走，行為古怪，睿傑判斷這是新人格 Michael。碧芯受刺激病發，上天台尋死。眾人叫 Michael 假扮 Matt 勸止碧芯，危急之際……聶山及後趕至，終於解開日思遇害之謎……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-07-27",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 127582,
+      "still_path": null
+    },
+    "name": "刑偵日記",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "刑偵日記",
+    "overview": "多年前，楊碧芯因精神分裂險些毒殺兒子葉勁峯與女兒葉朗晴。勁峯遭逢巨變解離出體弱但高智的人格朱璣，朱璣苦讀成筆跡專家，助身手不凡的勁峯執行卧底任務。雙重炸彈案、血字裸屍案促總督察江政勳集合勁峯、精神科醫生韋睿傑、拆彈警花遊雁星、法醫人類學家方菀芊組成特案組緝兇，竟譜出四人五角戀！刑偵之父聶山從躁鬱症康復，奉召帶領特案組調查種種懸疑奇案，卻發現碧芯似牽涉其妻梁日思失蹤之謎……當謎圖逐塊解開，各人如何面對？",
+    "popularity": 4.8938,
+    "poster_path": "/aTgHftTLb8WK2nBP7Z3R9r14hcZ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-06-15",
+        "episode_count": 25,
+        "id": 199281,
+        "name": "第 1 季",
+        "overview": "多年前，楊碧芯 (惠英紅飾) 因精神分裂險些毒殺兒子葉勁峯 (王浩信飾) 與女兒葉朗晴 (戴祖儀飾)。勁峯遭逢巨變解離出體弱但高智的人格朱璣，朱璣苦讀成筆跡專家，助身手不凡的勁峯執行卧底任務。雙重炸彈案、血字裸屍案促總督察江政勳 (黎諾懿飾) 集合勁峯、精神科醫生韋睿傑 (袁偉豪飾)、拆彈警花遊雁星 (黃智雯飾)、法醫人類學家方菀芊 (王敏奕飾) 組成特案組緝兇，竟譜出四人五角戀！刑偵之父聶山 (姜皓文飾) 從躁鬱症康復，奉召帶領特案組調查種種懸疑奇案，卻發現碧芯似牽涉其妻梁日思 (陳煒飾) 失蹤之謎……當謎圖逐塊解開，各人如何面對？",
+        "poster_path": "/aTgHftTLb8WK2nBP7Z3R9r14hcZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Ip King-Fung / Chu Kei / Matt",
+          "credit_id": "60c8e9d23679a100585da7e0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Yau Ngan-sing",
+          "credit_id": "60c8ea422fccee007809169d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Wai Yui-kit",
+          "credit_id": "60c8ea2a1130bd0029ccd923",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 84205,
+          "known_for_department": "Acting",
+          "name": "惠英紅",
+          "original_name": "惠英紅",
+          "popularity": 4.4689,
+          "profile_path": "/38Z4n6fkNme4hbcbpIGk1pdBzYt.jpg",
+          "character": "Yeung Bik-sum",
+          "credit_id": "60c8e9e7f12cf400787083f7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Kong Ching-fun",
+          "credit_id": "60c8ead8326c19003f3fa6f5",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Fong Yuen-chin",
+          "credit_id": "60c8eb16283ed9006fa9ba89",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Ip Long-ching",
+          "credit_id": "60cba172665408003fd2a8ef",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140478,
+          "known_for_department": "Acting",
+          "name": "姜皓文",
+          "original_name": "姜皓文",
+          "popularity": 3.1864,
+          "profile_path": "/sy07oaWguC4Q4c45dRkFuRTYld0.jpg",
+          "character": "Nip Shan",
+          "credit_id": "60c8ea1b326c190056abe31d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "Leung Yat-sze",
+          "credit_id": "60c8eb311130bd003fbdef01",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "Mok Hei Yan / Mok Hei Yu",
+          "credit_id": "6800891bb113ff8723d939fa",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1739147,
+          "known_for_department": "Writing",
+          "name": "朱鏡祺",
+          "original_name": "朱鏡祺",
+          "popularity": 0.5644,
+          "profile_path": null,
+          "credit_id": "611ce8ac85c0a2007f1bc445",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt13365794",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 405067,
+      "tvrage_id": null,
+      "wikidata_id": "Q97200253",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "解离日记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Murder Diary",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "刑偵日記",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "살인일기",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Nhật Ký Trinh Sát Hình Sự",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

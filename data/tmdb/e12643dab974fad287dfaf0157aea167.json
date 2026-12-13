@@ -1,0 +1,325 @@
+{
+  "canonical_series_id": 838,
+  "title": "家山有福",
+  "english_title": "Family Fortune",
+  "normalized_key": "家山有福",
+  "md5": "e12643dab974fad287dfaf0157aea167",
+  "matched": true,
+  "query": "家山有福",
+  "query_source": "title",
+  "tmdb_id": 108419,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gU3jFt0pUcOX2Vy7VZMGYNfamzj.jpg",
+        "genre_ids": [],
+        "id": 108419,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "家山有福",
+        "overview": "功名鎮上，柳家和洪家的三代祖先皆葬於同一洞穴。柳博學 (譚炳文飾) 欲獨佔洞穴的風水，聘來神棍地師賈英明 (何偉龍飾) 以破壞洪家祖墳的風水，而洪振宇 (許紹雄飾) 亦請來地師與之進行聯串風水鬥法。雙方地師見有利可圖，實行合謀騙財，在破壞兩家風水之餘，更把罪名推卸到投靠學的遊家身上，迫其離開，又截其水源，使本來感情發展不錯的柳家長子柳世文 (王書麒飾) 與遊家長女遊雪瑩 (林穎嫻飾) 無奈分開，幸得浪子淩初九 (關禮傑飾) 協助覓水源，遊家始能以釀酒為生。瑩與九的感情亦在不知不覺間發展起來。時與九自幼分開的兄長倪天機 (鄭君熾飾) 為奪取四龍大會穴竟引領軍閥入主功名鎮，九終大義滅親，與柳、洪、遊三家聯手對抗外敵。",
+        "popularity": 4.0215,
+        "poster_path": "/8Rf1lvErbxclPbPKv12bLt7Vw9D.jpg",
+        "first_air_date": "1989-10-23",
+        "softcore": false,
+        "name": "家山有福",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gU3jFt0pUcOX2Vy7VZMGYNfamzj.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1989-10-23",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/familyfortune0001_111630/FAMILY-FORTUNE/",
+    "id": 108419,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-11-17",
+    "last_episode_to_air": {
+      "id": 4411193,
+      "name": "初九天機決戰",
+      "overview": "明珠知道天機卑鄙所為後，遊説其父收服天機，怎料財添仍依賴天機尋龍追穴，未敢公然攻擊他。\n\n初九從朗天遺物中，發現風水學中的「八仙陣」可對抗天機，遂聯同世文等佈陣。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-11-17",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 108419,
+      "still_path": null
+    },
+    "name": "家山有福",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "家山有福",
+    "overview": "功名鎮上，柳家和洪家的三代祖先皆葬於同一洞穴。柳博學 (譚炳文飾) 欲獨佔洞穴的風水，聘來神棍地師賈英明 (何偉龍飾) 以破壞洪家祖墳的風水，而洪振宇 (許紹雄飾) 亦請來地師與之進行聯串風水鬥法。雙方地師見有利可圖，實行合謀騙財，在破壞兩家風水之餘，更把罪名推卸到投靠學的遊家身上，迫其離開，又截其水源，使本來感情發展不錯的柳家長子柳世文 (王書麒飾) 與遊家長女遊雪瑩 (林穎嫻飾) 無奈分開，幸得浪子淩初九 (關禮傑飾) 協助覓水源，遊家始能以釀酒為生。瑩與九的感情亦在不知不覺間發展起來。時與九自幼分開的兄長倪天機 (鄭君熾飾) 為奪取四龍大會穴竟引領軍閥入主功名鎮，九終大義滅親，與柳、洪、遊三家聯手對抗外敵。",
+    "popularity": 4.0215,
+    "poster_path": "/8Rf1lvErbxclPbPKv12bLt7Vw9D.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-10-23",
+        "episode_count": 20,
+        "id": 160729,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/fL7nZdpFEAunv3evQsoKwv8xh6T.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "621b4bac2e0697001cdbaab5",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548328,
+          "known_for_department": "Acting",
+          "name": "王書麒",
+          "original_name": "王書麒",
+          "popularity": 1.6848,
+          "profile_path": "/8rOKeupd2QE90TX03okFSA7MzPW.jpg",
+          "character": "",
+          "credit_id": "621b4bb72e0697001cdbaacf",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "621b4bd021621d001b855a54",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "欧阳朗天",
+          "credit_id": "621b4becfd6fa1004195e0ba",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556802,
+          "known_for_department": "Acting",
+          "name": "林穎嫻",
+          "original_name": "林穎嫻",
+          "popularity": 1.3586,
+          "profile_path": "/kqNqz5PGJiLSv5s41N1YSkSCabR.jpg",
+          "character": "",
+          "credit_id": "6425371e37b3a900d5f9187c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132614,
+          "known_for_department": "Acting",
+          "name": "譚炳文",
+          "original_name": "譚炳文",
+          "popularity": 1.1566,
+          "profile_path": "/vMkyWN2xBSrbxTedO1fwcgwBxxe.jpg",
+          "character": "",
+          "credit_id": "6430f9a69a6435065ead476c",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1634896,
+          "known_for_department": "Acting",
+          "name": "吳啟明",
+          "original_name": "吳啟明",
+          "popularity": 0.9129,
+          "profile_path": "/g55tlHytwJfhz0seavMoZa6Vw8Q.jpg",
+          "character": "",
+          "credit_id": "6430f9ac6dea3a00f39754d2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "6430f9b31f98d10268b1ced6",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1415250,
+          "known_for_department": "Acting",
+          "name": "何偉龍",
+          "original_name": "Jeffrey Ho Wai-Lung",
+          "popularity": 0.3368,
+          "profile_path": "/zHvssvoKJLK3wAy4N3PfbybmW6R.jpg",
+          "character": "",
+          "credit_id": "6430f9bb9a643506f1b011db",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1401223,
+          "known_for_department": "Acting",
+          "name": "鄭君熾",
+          "original_name": "鄭君熾",
+          "popularity": 0.6404,
+          "profile_path": "/2vp9yzvesacgL7dGGUWOjBSJgO1.jpg",
+          "character": "",
+          "credit_id": "6430f9c4e92d830097c53ce9",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "6430f9cc1b72940094eb0c1c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1374622,
+          "known_for_department": "Acting",
+          "name": "吳詠紅",
+          "original_name": "吳詠紅",
+          "popularity": 1.0579,
+          "profile_path": "/91j4W8sKUjxl5khiFsAFFOYOKTr.jpg",
+          "character": "",
+          "credit_id": "6430f9dc1f98d10268b1cee6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134944,
+          "known_for_department": "Acting",
+          "name": "李家聲",
+          "original_name": "李家聲",
+          "popularity": 1.2363,
+          "profile_path": "/vqYmEyR72RyvkbOP14GeGCek4NU.jpg",
+          "character": "",
+          "credit_id": "6430f9e4310325012696ff5a",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Family Fortune",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 327,
+  "title": "本尊就位",
+  "english_title": "A Fallen Xian (2024)",
+  "normalized_key": "本尊就位",
+  "md5": "9fc2f89256e65631c3257687d8847a4c",
+  "matched": true,
+  "query": "本尊就位",
+  "query_source": "title",
+  "tmdb_id": 244481,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uTBQuY3EI3j1wR0STuWmoltbc67.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 244481,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "本尊就位",
+        "overview": "民國年代，騙徒陳木昆善於假扮道士，一次惹禍，逃至五族房鎮。與此同時，木昆假借神仙呂洞賓之名行騙的事情，驚動了呂祖本尊，決定下凡懲治他。陰差陽錯下，洞賓失去法力，被迫滯留人間。洞賓及後以雷石之名伴隨木昆，以導化他踏上正途，期間竟破解鄉中不少奇案。一人一仙還遇上青樓女子白雪花，關係糾纏不清。鎮長辛虎退位，木昆暗中阻攔惡霸金士豪參選，新任鎮長辛正義亦針對士豪過往所為推行改革，為五族房鎮掀起聯場風波……",
+        "popularity": 3.8131,
+        "poster_path": "/itSxgiHzJO1XyzdUGijXStm4jtj.jpg",
+        "first_air_date": "2024-01-29",
+        "softcore": false,
+        "name": "本尊就位",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uTBQuY3EI3j1wR0STuWmoltbc67.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-01-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/afallenxian_140292",
+    "id": 244481,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-02-23",
+    "last_episode_to_air": {
+      "id": 5099153,
+      "name": "呂祖變成妖道",
+      "overview": "(大結局) 被封印在大石的洞賓莫名其妙地重獲自由，回到鎮上發現呂祖和穿山甲妖的身份已顛倒，洞賓甚至因此和鎮民爭吵，一時之間成為過街老鼠，被當成妖道，遭木昆和信眾毆打。木昆想燒死洞賓之際，雪花及時出現阻止，並喚醒木昆。三人各自訴説經歷，商討如何對抗穿山甲妖。洞賓、木昆潛入呂祖廟前院破壞丹爐，驚動穿山甲妖到場，洞賓與穿山甲妖展開大戰，木昆為了對付穿山甲妖，用肉身封印丹爐……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-02-23",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 244481,
+      "still_path": null
+    },
+    "name": "本尊就位",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "本尊就位",
+    "overview": "民國年代，騙徒陳木昆善於假扮道士，一次惹禍，逃至五族房鎮。與此同時，木昆假借神仙呂洞賓之名行騙的事情，驚動了呂祖本尊，決定下凡懲治他。陰差陽錯下，洞賓失去法力，被迫滯留人間。洞賓及後以雷石之名伴隨木昆，以導化他踏上正途，期間竟破解鄉中不少奇案。一人一仙還遇上青樓女子白雪花，關係糾纏不清。鎮長辛虎退位，木昆暗中阻攔惡霸金士豪參選，新任鎮長辛正義亦針對士豪過往所為推行改革，為五族房鎮掀起聯場風波……",
+    "popularity": 3.8131,
+    "poster_path": "/itSxgiHzJO1XyzdUGijXStm4jtj.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-01-29",
+        "episode_count": 20,
+        "id": 375763,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/itSxgiHzJO1XyzdUGijXStm4jtj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "Lu Dong-bin",
+          "credit_id": "65b210cc78570e00c9677541",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386077,
+          "known_for_department": "Acting",
+          "name": "孔德賢",
+          "original_name": "Danny Hung",
+          "popularity": 0.4912,
+          "profile_path": "/zqhLL1tF4QlQDfvOE3Mb4PFvzNF.jpg",
+          "character": "Chan Muk-kwan",
+          "credit_id": "65b210f62866fa0148e34c77",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "Pak Suet-fa",
+          "credit_id": "65b211066eecee0147341b81",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "Sun Ching-yee",
+          "credit_id": "65b21113b1f68d014ad4bf38",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1274607,
+          "known_for_department": "Acting",
+          "name": "莫偉文",
+          "original_name": "莫偉文",
+          "popularity": 0.7077,
+          "profile_path": "/2jwbJetQ3jVkGhwgfCDFq7eojkS.jpg",
+          "character": "",
+          "credit_id": "65b211232866fa017be3b3f2",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "Sun Fu",
+          "credit_id": "65b2113178570e018468072e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1169410,
+          "known_for_department": "Acting",
+          "name": "黎燕珊",
+          "original_name": "黎燕珊",
+          "popularity": 0.9015,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "65b211421c63290184937f4f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "Kam Shi-ho",
+          "credit_id": "65b2114e2866fa017be3b413",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "65b21166ab1bc7014ba85bf6",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4687562,
+          "known_for_department": "Acting",
+          "name": "冼靖峰",
+          "original_name": "Archie Sin",
+          "popularity": 0.3775,
+          "profile_path": "/5bLZ2w3mqOvFzK8u2DC29MRgD5K.jpg",
+          "credit_id": "68ab15abd730bd042d9daf30",
+          "department": "Sound",
+          "job": "Theme Song Performance"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 445420,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "A Fallen Xian",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "本尊就位",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

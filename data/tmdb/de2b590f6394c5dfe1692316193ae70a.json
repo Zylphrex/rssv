@@ -1,0 +1,187 @@
+{
+  "canonical_series_id": 1391,
+  "title": "偽鐵膠遊九州",
+  "english_title": "Pseudo Train Maniac",
+  "normalized_key": "偽鐵膠遊九州",
+  "md5": "de2b590f6394c5dfe1692316193ae70a",
+  "matched": true,
+  "query": "偽鐵膠遊九州",
+  "query_source": "title",
+  "tmdb_id": 298328,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rW78RcEeqEZ4I3zHje6CVqXVOaa.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 298328,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "偽鐵膠遊九州",
+        "overview": "1889 年，日本九州第一條鐵路開通，幾乎與香港同台灣在同一時期引入。全九州有大約 400 個車站，覆蓋幾乎全島所有地區。作為交通樞紐的重要大站可能大家都有去過，部份為鄉民服務的隱世小站則人跡罕至。最舊的車站有百多年歷史，亦有不斷發展的新型車站。無論是 JR、私鐵甚至已廢棄路線，由車站出發，到附近社區發掘有趣事物，讓鐵路帶觀眾去到更遠、更美麗的地方。",
+        "popularity": 0.6532,
+        "poster_path": "/l8uqKWLHfE565cls5puX2qAtsrd.jpg",
+        "first_air_date": "2025-08-18",
+        "softcore": false,
+        "name": "偽鐵膠遊九州",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rW78RcEeqEZ4I3zHje6CVqXVOaa.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-08-18",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/pseudo-train-maniac",
+    "id": 298328,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-05",
+    "last_episode_to_air": {
+      "id": 6485200,
+      "name": "橙色鐵路文藝與自然之旅",
+      "overview": "Alice 在充滿文藝氣息的阿久根駅即席彈琴，再與 Yoyo 搭橙色鐵路去湯田口海岸，於靚景之下許個願，為今次火車之旅作結。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-05",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 298328,
+      "still_path": "/v38KGxfWOlaVnNXwWhDQq0UxUZ3.jpg"
+    },
+    "name": "偽鐵膠遊九州",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "偽鐵膠遊九州",
+    "overview": "1889 年，日本九州第一條鐵路開通，幾乎與香港同台灣在同一時期引入。全九州有大約 400 個車站，覆蓋幾乎全島所有地區。作為交通樞紐的重要大站可能大家都有去過，部份為鄉民服務的隱世小站則人跡罕至。最舊的車站有百多年歷史，亦有不斷發展的新型車站。無論是 JR、私鐵甚至已廢棄路線，由車站出發，到附近社區發掘有趣事物，讓鐵路帶觀眾去到更遠、更美麗的地方。",
+    "popularity": 0.6532,
+    "poster_path": "/l8uqKWLHfE565cls5puX2qAtsrd.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-08-18",
+        "episode_count": 15,
+        "id": 469849,
+        "name": "第 1 季",
+        "overview": "1889 年，日本九州第一條鐵路開通，幾乎與香港同台灣在同一時期引入。全九州有大約 400 個車站，覆蓋幾乎全島所有地區。作為交通樞紐的重要大站可能大家都有去過，部份為鄉民服務的隱世小站則人跡罕至。最舊的車站有百多年歷史，亦有不斷發展的新型車站。無論是 JR、私鐵甚至已廢棄路線，由車站出發，到附近社區發掘有趣事物，讓鐵路帶觀眾去到更遠、更美麗的地方。",
+        "poster_path": "/l8uqKWLHfE565cls5puX2qAtsrd.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4271891,
+          "known_for_department": "Acting",
+          "name": "葛綽瑤",
+          "original_name": "Yoyo Kot",
+          "popularity": 0.3286,
+          "profile_path": "/ePUogOlsHgGGfMOcINba24u3nkp.jpg",
+          "character": "",
+          "credit_id": "689df3dc1c3e7e26bdb713fa",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4863726,
+          "known_for_department": "Acting",
+          "name": "許寶恆",
+          "original_name": "許寶恆",
+          "popularity": 0.4465,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "689df3e5f7c834ebd3c70cda",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "Pseudo Train Maniac",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

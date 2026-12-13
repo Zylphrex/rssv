@@ -1,0 +1,513 @@
+{
+  "canonical_series_id": 774,
+  "title": "當狗愛上貓",
+  "english_title": "When A Dog Loves A Cat",
+  "normalized_key": "當狗愛上貓",
+  "md5": "0b8dd4dae68349a47b782af769f1345f",
+  "matched": true,
+  "query": "當狗愛上貓",
+  "query_source": "title",
+  "tmdb_id": 15954,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/242bMW69HvyuZDd4MokdWNdrnjC.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 15954,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "當狗愛上貓",
+        "overview": "周自瑜（胡杏兒飾）曾因收留流浪狗大巴，令父親的狗場全部狗隻受病毒感染而死，聯累哥哥周自沾（呂方飾）及阿嫂水天蘭（曾華倩飾）轉開寵物店為生，所以當遇上大巴的弟弟小巴時，只好聽從男友應海亮（黃浩然飾）的意見暫放小巴在隔鄰的空屋。\n\n苗隼（羅嘉良飾）的女友嘉嘉為救愛犬大巴於車禍中喪生，苗隼自此性情大變，任牠淪為流浪狗，只願將愛留給嘉嘉的愛貓 Cancan。當苗隼搬進新居時，赫然發現小巴，並得知是鄰居周自瑜所養，苗隼非常憤怒，令同屬一家廣告公司的二人從此勢成水火，公私內外，天天上演「貓狗大戰」。\n\n自瑜與海亮的地下戀情不慎被苗隼知道，所以當自瑜發現海亮有第三者時惟向苗隼一人傾訴，苗隼突變成自瑜的愛情軍師，二人漸生感情卻無從開口，直至公司太子女文梓淇（廖碧兒飾）對苗隼展開追求，苗隼才曉悟所愛是誰。",
+        "popularity": 6.6486,
+        "poster_path": "/sjLjiz2xwC3ObCtOC54AusLhN5Z.jpg",
+        "first_air_date": "2008-07-21",
+        "softcore": false,
+        "name": "當狗愛上貓",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/242bMW69HvyuZDd4MokdWNdrnjC.jpg",
+    "created_by": [
+      {
+        "id": 1739147,
+        "credit_id": "648d083b42bf0100ae30be85",
+        "name": "朱鏡祺",
+        "original_name": "朱鏡祺",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2008-07-21",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/whenadoglovesacat0002_116752/When-A-Dog-Loves-A-Cat/",
+    "id": 15954,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-08-15",
+    "last_episode_to_air": {
+      "id": 2300121,
+      "name": "第 20 集",
+      "overview": "苗隼的喪禮上，眾親朋好友説出了對苗隼的真心話，自瑜説至激動處更不支暈倒。原來苗隼不想各人擔心偽裝死去，只得海亮知道真相。自沾把天蘭當成狗評分的資料無意中讓各義工及若施得知，眾人覺自沾過分。自沾經若施提醒後感到自己有錯欲向天蘭道歉。自沾回家後收到妹妹電話指天蘭可能患上抑鬱症；自沾提議用狗醫生幫助她。自沾留下小巴給天蘭，天蘭認為是小巴聯累自己離婚，欲把牠遺棄街上；但天蘭遇上大狼狗，小巴竟把大狗嚇退，天蘭終把心中的不安對小巴哭訴出來。自沾知道天蘭的不安後，把對天蘭的不滿也説出來，夫婦和好如初。海亮見自瑜仍放不下苗隼，對自瑜説出想與她一起，代苗隼照顧她……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-08-15",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15954,
+      "still_path": null
+    },
+    "name": "當狗愛上貓",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "當狗愛上貓",
+    "overview": "周自瑜（胡杏兒飾）曾因收留流浪狗大巴，令父親的狗場全部狗隻受病毒感染而死，聯累哥哥周自沾（呂方飾）及阿嫂水天蘭（曾華倩飾）轉開寵物店為生，所以當遇上大巴的弟弟小巴時，只好聽從男友應海亮（黃浩然飾）的意見暫放小巴在隔鄰的空屋。\n\n苗隼（羅嘉良飾）的女友嘉嘉為救愛犬大巴於車禍中喪生，苗隼自此性情大變，任牠淪為流浪狗，只願將愛留給嘉嘉的愛貓 Cancan。當苗隼搬進新居時，赫然發現小巴，並得知是鄰居周自瑜所養，苗隼非常憤怒，令同屬一家廣告公司的二人從此勢成水火，公私內外，天天上演「貓狗大戰」。\n\n自瑜與海亮的地下戀情不慎被苗隼知道，所以當自瑜發現海亮有第三者時惟向苗隼一人傾訴，苗隼突變成自瑜的愛情軍師，二人漸生感情卻無從開口，直至公司太子女文梓淇（廖碧兒飾）對苗隼展開追求，苗隼才曉悟所愛是誰。",
+    "popularity": 6.6486,
+    "poster_path": "/sjLjiz2xwC3ObCtOC54AusLhN5Z.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-07-21",
+        "episode_count": 20,
+        "id": 152926,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/sjLjiz2xwC3ObCtOC54AusLhN5Z.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "你的終身承諾　不再讓我感情流浪",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "",
+          "credit_id": "5edc5dc28d52c90021a38c62",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "",
+          "credit_id": "5edc5dcc1dcb77002003787c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "5edc5e151dcb7700200378d5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174084,
+          "known_for_department": "Acting",
+          "name": "曾華倩",
+          "original_name": "曾華倩",
+          "popularity": 1.3489,
+          "profile_path": "/Ai8aHTmCxoDpOUwFIChyJo50dlE.jpg",
+          "character": "",
+          "credit_id": "5edc5de5f36a32001d89ae9b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548618,
+          "known_for_department": "Acting",
+          "name": "呂方",
+          "original_name": "呂方",
+          "popularity": 1.029,
+          "profile_path": "/hOs5VRzfpsCFrLaJPBTFNvWTDCp.jpg",
+          "character": "",
+          "credit_id": "648d097f559d2200ff103734",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "5edc5e391dcb77001e0292e7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127437,
+          "known_for_department": "Acting",
+          "name": "陸詩韻",
+          "original_name": "陸詩韻",
+          "popularity": 0.4983,
+          "profile_path": "/xZXEuc1hhQHMudOBnErxIGmTCsP.jpg",
+          "character": "",
+          "credit_id": "5edc5eb91dcb77001e0293e9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "5edc5e44b42242002191bf7b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "",
+          "credit_id": "5edc5e2db422420020918c9d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "5edc5ea6b422420022920fed",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "5edc5e698d52c90021a38cb1",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "648d0a6626346200ae1b3352",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "648d0a6c559d22011c4b97d3",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1627420,
+          "known_for_department": "Acting",
+          "name": "鄧梓峰",
+          "original_name": "鄧梓峰",
+          "popularity": 0.8385,
+          "profile_path": "/1uhicJvbzjfGvzJBF6VL33ZDZ1D.jpg",
+          "character": "",
+          "credit_id": "648d0c8b42bf01011e72a12a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134944,
+          "known_for_department": "Acting",
+          "name": "李家聲",
+          "original_name": "李家聲",
+          "popularity": 1.2363,
+          "profile_path": "/vqYmEyR72RyvkbOP14GeGCek4NU.jpg",
+          "character": "",
+          "credit_id": "648d0c94c2ff3d00ad015ca3",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1403101,
+          "known_for_department": "Acting",
+          "name": "馬蹄露",
+          "original_name": "馬蹄露",
+          "popularity": 0.9512,
+          "profile_path": "/tqbGXhun0dODmWtveaZskYLG3Ci.jpg",
+          "character": "",
+          "credit_id": "648d0c9ac2ff3d00ffbaadd2",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2131041,
+          "known_for_department": "Acting",
+          "name": "黃瑩",
+          "original_name": "黃瑩",
+          "popularity": 1.1748,
+          "profile_path": "/pkQ0My4Se34w9e0FZ4Nw6IxeKAe.jpg",
+          "character": "",
+          "credit_id": "648d0c9f559d22011c4b99de",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3849755,
+          "known_for_department": "Acting",
+          "name": "周寶霖",
+          "original_name": "周寶霖",
+          "popularity": 0.4219,
+          "profile_path": "/rYWfUCr32SKpmaPYCpcHBbaZKRL.jpg",
+          "character": "",
+          "credit_id": "648d0cb5c3c89100ae505aeb",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "648d0cbd26346200ca198ed3",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4034945,
+          "known_for_department": "Acting",
+          "name": "陳念君",
+          "original_name": "陳念君",
+          "popularity": 0.2893,
+          "profile_path": "/aSIH90HFRNWTyMml7eF14c0huq3.jpg",
+          "character": "",
+          "credit_id": "648d0cc326346200eb757920",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617302,
+          "known_for_department": "Acting",
+          "name": "吳幸美",
+          "original_name": "吳幸美",
+          "popularity": 0.5648,
+          "profile_path": "/fQ5ZdYMfmph5yVZDTMuxDT6J5M6.jpg",
+          "character": "",
+          "credit_id": "648d0cc92f8d09011d235f7c",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357910,
+          "known_for_department": "Acting",
+          "name": "葉翠翠",
+          "original_name": "葉翠翠",
+          "popularity": 0.7281,
+          "profile_path": "/stpP2SKqbLZcRNquC3GO0KLTwc5.jpg",
+          "character": "",
+          "credit_id": "648d0cce42bf01011e72a178",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "",
+          "credit_id": "648d0cd5c3c89100cad9b44d",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "648d0cdfc2ff3d00e2df9695",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "648d0ce826346200ae1b357e",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "648d0ceec3c891012d5d1195",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/03d997h",
+      "freebase_id": "/en/when_a_dog_loves_a_cat",
+      "tvdb_id": 84403,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "When A Dog Loves A Cat",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "canonical_series_id": 823,
+  "title": "戀愛星求人",
+  "english_title": "Cupid Stupid",
+  "normalized_key": "戀愛星求人",
+  "md5": "5fbe90ff60cdf23e73b2413bcb3499ed",
+  "matched": true,
+  "query": "戀愛星求人",
+  "query_source": "title",
+  "tmdb_id": 80123,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hnFxE6j1qJq4UVulL2pQVV2kbVL.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 80123,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "戀愛星求人",
+        "overview": "星座運程的一句提示就能簡單地操控著一對戀人的緣分嗎？就是一句“會遇到一生中最重要的人”把賣魚佬池一寶（馬浚偉飾）、玩具店售貨員簡傲藍（楊怡飾）和玩具設計師官星皓（謝天華飾）扯進了一座被緣分支配的迷宮裏追追逐逐，當快走近真愛的出口時大家又徘徊不定……到底戀愛這回事，會否事先張揚作預告嗎？\n\n一寶從不相信星座運程，這剛好與他青梅竹馬的老友傲藍背道而馳，但二人的感情卻一天一天地倍添，一寶為幫傲藍治療失戀甘被街坊嘲笑，傲藍以為一寶就是生命中那一個重要的人，曾多番向他暗表心意，但一寶總是走遲一步，眼白白看著傲藍與她無論在星座、性格及興趣上都同樣合拍的星皓拍拖了；但星皓的多年女友方卓琪（曹敏莉飾）因受不住分開的傷痛，迫使傲藍拋棄星皓，一寶又再擔負療傷輔導員的角色，誰料二人擦出了愛火花，但此時星皓卻回來要求與傲藍再續情緣……對傲藍來説，一寶是現實，星皓是理想，她最終應如何選擇？",
+        "popularity": 4.8542,
+        "poster_path": "/3I6RMMWEX7itg0proKHJIhcHTuN.jpg",
+        "first_air_date": "2010-01-25",
+        "softcore": false,
+        "name": "戀愛星求人",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hnFxE6j1qJq4UVulL2pQVV2kbVL.jpg",
+    "created_by": [
+      {
+        "id": 2064082,
+        "credit_id": "659862e46e938a00ee4c2827",
+        "name": "徐遇安",
+        "original_name": "徐遇安",
+        "gender": 2,
+        "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2010-01-25",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/cupidstupid0001_114649/Cupid-Stupid/",
+    "id": 80123,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2010-02-19",
+    "last_episode_to_air": {
+      "id": 3232564,
+      "name": "第 20 集",
+      "overview": "皓、藍及寶三人暢談小時候趣事，皓教藍跳土風舞時，愛火湧現，寶見狀感心酸，藍醒覺失態逃離寶家，險被貨車撞倒，失控哭訴不知道如何選擇而失眠，寶、皓心痛。寶決定讓愛，皓反對，二人協議比賽踢毽子來決定，藍不允。嬌心知茂母不喜歡自己，更氣茂不敢示愛，此時洗心革面的炳回來要求復合，茂不知所措。藍約見寶與皓，認為大家不應再見面，讓命運來決定三人的緣分。茂不理母親反對向嬌求婚。藍離開香港後，寶與皓日夜掛念她。娟透露藍會在嬌的婚禮上出現，結果令二人失望。寶與貴聊天時靈機一動，推測藍會在迪士尼樂園出現，慌忙趕去。樂園內，當寶找到藍的一剎那竟看見皓在附近。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-02-19",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 80123,
+      "still_path": null
+    },
+    "name": "戀愛星求人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "戀愛星求人",
+    "overview": "星座運程的一句提示就能簡單地操控著一對戀人的緣分嗎？就是一句“會遇到一生中最重要的人”把賣魚佬池一寶（馬浚偉飾）、玩具店售貨員簡傲藍（楊怡飾）和玩具設計師官星皓（謝天華飾）扯進了一座被緣分支配的迷宮裏追追逐逐，當快走近真愛的出口時大家又徘徊不定……到底戀愛這回事，會否事先張揚作預告嗎？\n\n一寶從不相信星座運程，這剛好與他青梅竹馬的老友傲藍背道而馳，但二人的感情卻一天一天地倍添，一寶為幫傲藍治療失戀甘被街坊嘲笑，傲藍以為一寶就是生命中那一個重要的人，曾多番向他暗表心意，但一寶總是走遲一步，眼白白看著傲藍與她無論在星座、性格及興趣上都同樣合拍的星皓拍拖了；但星皓的多年女友方卓琪（曹敏莉飾）因受不住分開的傷痛，迫使傲藍拋棄星皓，一寶又再擔負療傷輔導員的角色，誰料二人擦出了愛火花，但此時星皓卻回來要求與傲藍再續情緣……對傲藍來説，一寶是現實，星皓是理想，她最終應如何選擇？",
+    "popularity": 4.8542,
+    "poster_path": "/3I6RMMWEX7itg0proKHJIhcHTuN.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2010-01-25",
+        "episode_count": 20,
+        "id": 105023,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3I6RMMWEX7itg0proKHJIhcHTuN.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "",
+          "credit_id": "5b1eb33f0e0a264fbb00de37",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222259,
+          "known_for_department": "Acting",
+          "name": "楊茜堯",
+          "original_name": "楊茜堯",
+          "popularity": 1.6153,
+          "profile_path": "/tuvy2JTxuYPzkS6YqYJ0RvOlPlE.jpg",
+          "character": "",
+          "credit_id": "5b1eb312925141666400d176",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "",
+          "credit_id": "5b1eb334c3a36808a300f705",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4021841,
+          "known_for_department": "Acting",
+          "name": "曹敏莉",
+          "original_name": "曹敏莉",
+          "popularity": 0.6192,
+          "profile_path": "/jmxqZQhtTVMXcCgnaFfu8PUwDQO.jpg",
+          "character": "",
+          "credit_id": "68ee66511f506d6760d698ea",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "643201da1b72940094eb6384",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "5b1eb32a0e0a264fa700d1ff",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1274608,
+          "known_for_department": "Acting",
+          "name": "謝雪心",
+          "original_name": "謝雪心",
+          "popularity": 1.2867,
+          "profile_path": "/4K66G20ntTiQX3hPD9tHIaTHLE2.jpg",
+          "character": "",
+          "credit_id": "643201e23103250077287b61",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "643201ea924ce60077afdb06",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "",
+          "credit_id": "5b1eb3230e0a264fa100df49",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "6432023a1f98d101cba663e6",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237837,
+          "known_for_department": "Acting",
+          "name": "鄧上文",
+          "original_name": "鄧上文",
+          "popularity": 0.4604,
+          "profile_path": "/4zZdoRrRopiu6CYIVg8RujosvMs.jpg",
+          "character": "",
+          "credit_id": "5b1eb31cc3a368089f00d891",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "",
+          "credit_id": "643202411b729400d2b52836",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "",
+          "credit_id": "643202491f98d101f645f4cd",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64320250924ce6011396b123",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "",
+          "credit_id": "6432025ce92d8300b6e4c996",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "643202639a6435065ead94e3",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "643202701f98d101d36f6e48",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "64320279253fab011316159e",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1138519,
+          "known_for_department": "Acting",
+          "name": "黃泆潼",
+          "original_name": "黃泆潼",
+          "popularity": 0.9235,
+          "profile_path": "/k9mvF87wyJHw7Cqp6KA0uGznD8z.jpg",
+          "character": "",
+          "credit_id": "6432027f6dea3a00f397a8d4",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "",
+          "credit_id": "643202851b7294007658fcaf",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6432028c253fab00b6b21d32",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "64320294253fab0077cca21b",
+          "order": 21
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "星座小王子",
+          "type": "巡礼名"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "占星情缘",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Cupid Stupid",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "canonical_series_id": 1179,
+  "title": "MIRROR ACE",
+  "english_title": "",
+  "normalized_key": "mirrorace",
+  "md5": "00f34ac74e5492712cc22fdf4d656135",
+  "matched": true,
+  "query": "MIRROR ACE",
+  "query_source": "title",
+  "tmdb_id": 339693,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6hBPCzS8biwqe1MnCCYwqxBUYlO.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 339693,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "MIRROR ACE",
+        "overview": "打破MIRROR 「純偶像」 標籤，透過與「世一」標準或「百人軍團」的ACE對決，展現MIRROR 12 人團魂及團隊協作上超越 ACE 等級實力 。",
+        "popularity": 3.0499,
+        "poster_path": "/hGswOMRElHTXuZdi9yNP14jo8xn.jpg",
+        "first_air_date": "2026-10-12",
+        "softcore": false,
+        "name": "MIRROR ACE",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6hBPCzS8biwqe1MnCCYwqxBUYlO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-12",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/mirror-ace",
+    "id": 339693,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-30",
+    "last_episode_to_air": {
+      "id": 7997313,
+      "name": "兄弟圍爐迎接團Con",
+      "overview": "《MIRROR ACE》迎來最後一集！MIRROR 12子決定在正式閉關進入團Con特訓前，先聚在一起「擦餐飽」！今集除了有得食，亦有得玩。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-10-30",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 339693,
+      "still_path": null
+    },
+    "name": "MIRROR ACE",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "MIRROR ACE",
+    "overview": "打破MIRROR 「純偶像」 標籤，透過與「世一」標準或「百人軍團」的ACE對決，展現MIRROR 12 人團魂及團隊協作上超越 ACE 等級實力 。",
+    "popularity": 3.0499,
+    "poster_path": "/hGswOMRElHTXuZdi9yNP14jo8xn.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-10-12",
+        "episode_count": 15,
+        "id": 552555,
+        "name": "Season 1",
+        "overview": "打破MIRROR 「純偶像」 標籤，透過與「世一」標準或「百人軍團」的ACE對決，展現MIRROR 12 人團魂及團隊協作上超越 ACE 等級實力 。",
+        "poster_path": "/rzczlqOfFZv5Vl8obWVVs1k8f5P.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3140188,
+          "known_for_department": "Acting",
+          "name": "呂爵安",
+          "original_name": "呂爵安",
+          "popularity": 0.9941,
+          "profile_path": "/yh8nI6FFGqgWKrLEV9RjiFGbVM2.jpg",
+          "character": "",
+          "credit_id": "6adaf20824096980a7257a97",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3185076,
+          "known_for_department": "Acting",
+          "name": "姜濤",
+          "original_name": "姜濤",
+          "popularity": 0.8409,
+          "profile_path": "/i1KD8Tiur08Ny4oRwZwhaLwohNh.jpg",
+          "character": "",
+          "credit_id": "6adaf213a028255bb12579ad",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3140190,
+          "known_for_department": "Acting",
+          "name": "盧瀚霆",
+          "original_name": "Anson Lo",
+          "popularity": 0.5028,
+          "profile_path": "/1NetWmlGN10kyflZnAn1uonfKQF.jpg",
+          "character": "",
+          "credit_id": "6adaf2253fb9ed3c5a519995",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "",
+          "credit_id": "6adaf25dcaa2800b4dd67201",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059056,
+          "known_for_department": "Acting",
+          "name": "陳卓賢",
+          "original_name": "Ian Chan",
+          "popularity": 0.3945,
+          "profile_path": "/wPgjIBKFJI2oHyNOPYbf7oiToFZ.jpg",
+          "character": "",
+          "credit_id": "6adaf22c3e4bf52fbc309458",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3438780,
+          "known_for_department": "Acting",
+          "name": "柳應廷",
+          "original_name": "柳應廷",
+          "popularity": 0.7019,
+          "profile_path": "/wTF1J6boXkmLerjdmp5T3DrGKuU.jpg",
+          "character": "",
+          "credit_id": "6adaf2331abc25eb41519a99",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "6adaf23a5c0b39dee0519a8a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789214,
+          "known_for_department": "Acting",
+          "name": "李駿傑",
+          "original_name": "李駿傑",
+          "popularity": 0.4541,
+          "profile_path": "/85MMJYIE1RAKhAYcrOXL74jbcIK.jpg",
+          "character": "",
+          "credit_id": "6adaf247a7ba13649e3094ba",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2959425,
+          "known_for_department": "Acting",
+          "name": "江熚生",
+          "original_name": "江熚生",
+          "popularity": 0.9633,
+          "profile_path": "/u855FOXF78pF3uO91cVYDOyvVWS.jpg",
+          "character": "",
+          "credit_id": "6adaf24dd678ed88ecb0dcc9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3123632,
+          "known_for_department": "Acting",
+          "name": "邱士縉",
+          "original_name": "邱士縉",
+          "popularity": 1.3061,
+          "profile_path": "/rRlXvS7GeIFSG2hUZB9FZWRBTRq.jpg",
+          "character": "",
+          "credit_id": "6adaf2545af2c7fc47215d1b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4211938,
+          "known_for_department": "Acting",
+          "name": "王智德",
+          "original_name": "王智德",
+          "popularity": 0.5736,
+          "profile_path": "/smon73YFMUjUGxzQuzRnLd2kQXw.jpg",
+          "character": "",
+          "credit_id": "6adaf2642e2b9dd666d67438",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789202,
+          "known_for_department": "Acting",
+          "name": "陳瑞輝",
+          "original_name": "Frankie Chan",
+          "popularity": 0.2393,
+          "profile_path": "/n0FttZBiIGxVKUPb0bmsorN7qMV.jpg",
+          "character": "",
+          "credit_id": "6adaf2764b723a533730948b",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Mirror Ace",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

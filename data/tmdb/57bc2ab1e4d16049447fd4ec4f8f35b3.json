@@ -1,0 +1,618 @@
+{
+  "canonical_series_id": 394,
+  "title": "新四十二章",
+  "english_title": "Treasure Of Destiny",
+  "normalized_key": "新四十二章",
+  "md5": "57bc2ab1e4d16049447fd4ec4f8f35b3",
+  "matched": true,
+  "query": "新四十二章",
+  "query_source": "title",
+  "tmdb_id": 212323,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dAIWKdKD8JV2E4rYNBO3UrmeCEP.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          10765
+        ],
+        "id": 212323,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新四十二章",
+        "overview": "豬肉檔老闆娘朱螢嬌（龔嘉欣 飾）天生神力，卻得了會生鬍鬚的怪病，渴望找到傳說中的「四十二章經」寶藏，以獲取能根治怪病的神藥。大學中文系教授章經（陳豪 飾）多年前已醉心於尋找這個寶藏，卻因一次事故大受打擊，從此飽受失眠困擾。數學天才邵桂芝（江嘉敏 飾）游走於正邪之間，極想得到寶藏以求一朝發達。\n\n三人因緣際會下相遇，為搶奪寶藏而各出奇謀。在尋寶過程中，他們與臨床心理學家關玉菁（譚凱琪 飾）、擁有雙重人格的男護士柯建寧（周嘉洛 飾）等人陸續加入，共同踏上奇幻歷險之旅。然而，他們很快發現，自己竟是《鹿鼎記》中人物的轉世：章經是康熙的轉世，朱螢嬌是鰲拜的轉世，彼此之間的前世恩怨在現代得以延續。他們不僅要面對寶藏背後的黑暗勢力，還要在人性善惡的爭戰中認清自我，找到真正的救贖。",
+        "popularity": 5.0015,
+        "poster_path": "/1RZAoA8XTPuAiK8SzxibS8u04Zs.jpg",
+        "first_air_date": "2023-01-30",
+        "softcore": false,
+        "name": "新四十二章",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dAIWKdKD8JV2E4rYNBO3UrmeCEP.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-01-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/treasureofdestiny_137679/%E6%96%B0%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%AB%A0/",
+    "id": 212323,
+    "in_production": false,
+    "languages": [
+      "zh",
+      "cn"
+    ],
+    "last_air_date": "2023-03-02",
+    "last_episode_to_air": {
+      "id": 4177385,
+      "name": "- 眾人聯手圍攻曉嵐",
+      "overview": "(大結局) 桂芝奮不顧身拯救建寧，建寧深受感動，二人感情升温。桂芝指導章經如何喚醒螢嬌，章經憑過去經驗鼓勵螢嬌，螢嬌終於甦醒。曉嵐準備離港，施朗臨行前將身處的地點告訴子瑜。章經、螢嬌、桂芝等聯合奕晨的力量圍攻曉嵐，奈何曉嵐功力太高強，雙方鬥得難分難解……混亂中，其中一顆大寶丹墜海，另一顆則被章經及時搶回。章經打算前赴美國，用手中的寶丹，去救玉菁的妹妹，這時有不速之客突然不請自來，誓要搶走寶丹……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-03-02",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 212323,
+      "still_path": null
+    },
+    "name": "新四十二章",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "新四十二章",
+    "overview": "豬肉檔老闆娘朱螢嬌（龔嘉欣 飾）天生神力，卻得了會生鬍鬚的怪病，渴望找到傳說中的「四十二章經」寶藏，以獲取能根治怪病的神藥。大學中文系教授章經（陳豪 飾）多年前已醉心於尋找這個寶藏，卻因一次事故大受打擊，從此飽受失眠困擾。數學天才邵桂芝（江嘉敏 飾）游走於正邪之間，極想得到寶藏以求一朝發達。\n\n三人因緣際會下相遇，為搶奪寶藏而各出奇謀。在尋寶過程中，他們與臨床心理學家關玉菁（譚凱琪 飾）、擁有雙重人格的男護士柯建寧（周嘉洛 飾）等人陸續加入，共同踏上奇幻歷險之旅。然而，他們很快發現，自己竟是《鹿鼎記》中人物的轉世：章經是康熙的轉世，朱螢嬌是鰲拜的轉世，彼此之間的前世恩怨在現代得以延續。他們不僅要面對寶藏背後的黑暗勢力，還要在人性善惡的爭戰中認清自我，找到真正的救贖。",
+    "popularity": 5.0015,
+    "poster_path": "/1RZAoA8XTPuAiK8SzxibS8u04Zs.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-01-30",
+        "episode_count": 24,
+        "id": 312611,
+        "name": "第 1 季",
+        "overview": "豬肉檔老闆娘朱螢嬌（龔嘉欣飾）在大學修讀中文系碩士課程，期間遇上為人風趣幽默但精神萎靡的教授章經（陳豪飾）。二人經常發生磨擦，猶如前世冤家，卻不知命運早注定二人要經歷百般波折，才能修成正果、得到解藥。經知悉地球將會出現疫症，塗炭生靈，唯有找到新四十二章寶藏中的解藥，才能拯救世人。經帶領嬌、臨牀心理學家關玉菁（譚凱琪飾）、擁有數學天賦的邵桂芝（江嘉敏飾），以及擁有雙重人格的柯建寧（周嘉洛飾）一同尋找寶藏。然而，在寶藏重見天日之際，一股黑暗勢力緩緩接近……疫症逐漸擴大，各人陷入絕望……",
+        "poster_path": "/1RZAoA8XTPuAiK8SzxibS8u04Zs.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      },
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Cheung King",
+          "credit_id": "634a8b4dd55c3d0079622eae",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Chu Ying-kiu",
+          "credit_id": "63cb9cc1d363e5009d67e64a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Siu Kwai-chi",
+          "credit_id": "63cb9d016d97e60089effe64",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Orr Kin-ning",
+          "credit_id": "63cba08a9a6435008def3aa4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "",
+          "credit_id": "6439f25a42f19f04c71e3079",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6439f260e3294304f2f96d3b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070063,
+          "known_for_department": "Acting",
+          "name": "糖妹",
+          "original_name": "糖妹",
+          "popularity": 0.9381,
+          "profile_path": "/gQ1ak4CR7kloUq8iKjKFIXk5GKT.jpg",
+          "character": "",
+          "credit_id": "6439f267b6c26404ea39824f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3189902,
+          "known_for_department": "Acting",
+          "name": "鄺潔楹",
+          "original_name": "鄺潔楹",
+          "popularity": 1.088,
+          "profile_path": "/b2jV64vAqbFAv8LWLh2HS4Pw7Wi.jpg",
+          "character": "",
+          "credit_id": "6439f270e8d0b404f39de095",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3626789,
+          "known_for_department": "Acting",
+          "name": "林景程",
+          "original_name": "林景程",
+          "popularity": 0.6581,
+          "profile_path": "/tIRDZYaWqqSMQoOq63BH3dMsCuv.jpg",
+          "character": "",
+          "credit_id": "6439f27ae8d0b404f39de0a2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735401,
+          "known_for_department": "Acting",
+          "name": "朱利安·蓋特納",
+          "original_name": "Julian Gaertner",
+          "popularity": 0.4703,
+          "profile_path": "/kRM9mIz7gAQQ7PP0lAr2bNQEdjk.jpg",
+          "character": "",
+          "credit_id": "6439f281091e6205335dd271",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956973,
+          "known_for_department": "Acting",
+          "name": "吳子冲",
+          "original_name": "吳子冲",
+          "popularity": 0.4638,
+          "profile_path": "/fIxMXLbN8aW3LFJT0se2hs9jFSs.jpg",
+          "character": "",
+          "credit_id": "6439f2908d22fc02ebde7831",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "",
+          "credit_id": "6439f2a1e8d0b404f39de0d9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386075,
+          "known_for_department": "Acting",
+          "name": "林正峰",
+          "original_name": "林正峰",
+          "popularity": 0.6537,
+          "profile_path": "/4kSuZ4Qly2BDMVKdB3iqi27GyKj.jpg",
+          "character": "",
+          "credit_id": "6439f36542f19f04f11e3126",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3955461,
+          "known_for_department": "Acting",
+          "name": "彭翔翎",
+          "original_name": "彭翔翎",
+          "popularity": 0.38,
+          "profile_path": "/92jDSf4H2cFzFewUABAgQvJ2G7G.jpg",
+          "character": "",
+          "credit_id": "6439f3798d22fc04bade7912",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2434769,
+          "known_for_department": "Acting",
+          "name": "易智遠",
+          "original_name": "易智遠",
+          "popularity": 0.2988,
+          "profile_path": "/rDm0NmS5nc6pIFxSD0Vv2CoY5mr.jpg",
+          "character": "",
+          "credit_id": "6439f381b6c264044239836f",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "",
+          "credit_id": "6439f390091e6204d35dd3f9",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3617323,
+          "known_for_department": "Acting",
+          "name": "游莨維",
+          "original_name": "游莨維",
+          "popularity": 0.2329,
+          "profile_path": "/qC3xXCmuOBaIpp66CsVwQegPOZQ.jpg",
+          "character": "",
+          "credit_id": "6439f397b6c26404c0398363",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "6439f3aae329430552f96e63",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "",
+          "credit_id": "6439f3b3e329430552f96e6b",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614089,
+          "known_for_department": "Acting",
+          "name": "衛志豪",
+          "original_name": "衛志豪",
+          "popularity": 0.5863,
+          "profile_path": "/jgigDEmGAJFjxDuN4Z6aIDyMb49.jpg",
+          "character": "",
+          "credit_id": "6439f3b98d22fc04bade794d",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "6439f3c042f19f054a1e318e",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "6439f3cbb6c26404c039839a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1380235,
+          "known_for_department": "Acting",
+          "name": "潘芳芳",
+          "original_name": "潘芳芳",
+          "popularity": 0.7877,
+          "profile_path": "/433fu3KCKLLnaiOhwGw91ZN9KQ1.jpg",
+          "character": "",
+          "credit_id": "6439f3d1e8d0b402ec9de11a",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "6439f3d8b6c26402ec3983f7",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671078,
+          "known_for_department": "Acting",
+          "name": "蘇麗明",
+          "original_name": "蘇麗明",
+          "popularity": 0.4635,
+          "profile_path": "/abdxeCYJhgmA1N6yW1bkVyatxul.jpg",
+          "character": "",
+          "credit_id": "6439f3df651fcf056e6eb8f8",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "6439f3e6b6c26404423983d1",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1591056,
+          "known_for_department": "Acting",
+          "name": "區靄玲",
+          "original_name": "區靄玲",
+          "popularity": 1.1598,
+          "profile_path": "/96MspZvHOZvMFmGAAMWWKFXEtUM.jpg",
+          "character": "",
+          "credit_id": "6439f3ed091e6202eb5dd44d",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "6439f3f9b6c26404423983ed",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "",
+          "credit_id": "6439f400e329430580f96e3a",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "6439f407651fcf05416eb900",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6439f40ee8d0b4049f9de1c4",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "6439f423b6c26404ea3983ef",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "6439f435b6c26404963983a7",
+          "order": 32
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt28534224",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 430042,
+      "tvrage_id": null,
+      "wikidata_id": "Q116488605",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "傲娇与章经",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "新四十二章",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Treasure of Destiny",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

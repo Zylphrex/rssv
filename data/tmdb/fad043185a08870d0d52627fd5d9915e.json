@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 1268,
+  "title": "放學玩啲咩",
+  "english_title": "After School Playtime",
+  "normalized_key": "放學玩啲咩",
+  "md5": "fad043185a08870d0d52627fd5d9915e",
+  "matched": true,
+  "query": "放學玩啲咩",
+  "query_source": "title",
+  "tmdb_id": 322923,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ivKew78w4T3V44P3XIgmJiZSsSA.jpg",
+        "genre_ids": [],
+        "id": 322923,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "放學玩啲咩",
+        "overview": "放學玩啲咩？顧名思義就是指放學後進行的各種學習與體驗，例如運動、藝術、才藝發展或個人興趣探索，朋友仔放學後希望到外面更專業的場地、跟更資深的導師學習，接觸校園裡沒有的器材與課程，真正專注磨練自己的興趣與專長，吸收更多元的知識、技能與人生經驗。其實香港好多同學都身懷絕技、他們之所以出色，正是因為願意利用放學後的時間，在外堅持練習、不斷進步，把興趣變成自己的優勢。",
+        "popularity": 0.2058,
+        "poster_path": "/ccLfR8HwCNiV1jVKDeFIAjuthQj.jpg",
+        "first_air_date": "2026-03-15",
+        "softcore": false,
+        "name": "放學玩啲咩",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ivKew78w4T3V44P3XIgmJiZSsSA.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-03-15",
+    "genres": [],
+    "homepage": "",
+    "id": 322923,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-09-13",
+    "last_episode_to_air": {
+      "id": 7808016,
+      "name": "西洋棋",
+      "overview": "西洋棋作為世界上最受歡迎的棋類之一，很多地方都會舉辦一些比賽或活動，今年六月，國際知名的西洋棋大師 Magnus Carlsen，聯同多位頂級棋手來到香港，與粉絲見面和切磋棋藝。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-13",
+      "episode_number": 27,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 322923,
+      "still_path": "/w4eXVWsYw891fC77eiBPruGsmmO.jpg"
+    },
+    "name": "放學玩啲咩",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 27,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "放學玩啲咩",
+    "overview": "放學玩啲咩？顧名思義就是指放學後進行的各種學習與體驗，例如運動、藝術、才藝發展或個人興趣探索，朋友仔放學後希望到外面更專業的場地、跟更資深的導師學習，接觸校園裡沒有的器材與課程，真正專注磨練自己的興趣與專長，吸收更多元的知識、技能與人生經驗。其實香港好多同學都身懷絕技、他們之所以出色，正是因為願意利用放學後的時間，在外堅持練習、不斷進步，把興趣變成自己的優勢。",
+    "popularity": 0.2058,
+    "poster_path": "/ccLfR8HwCNiV1jVKDeFIAjuthQj.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-03-15",
+        "episode_count": 27,
+        "id": 517170,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ccLfR8HwCNiV1jVKDeFIAjuthQj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

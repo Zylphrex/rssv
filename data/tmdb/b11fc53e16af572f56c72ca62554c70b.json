@@ -1,0 +1,412 @@
+{
+  "canonical_series_id": 656,
+  "title": "是咁的,法官閣下",
+  "english_title": "OMG, Your Honour",
+  "normalized_key": "是咁的法官閣下",
+  "md5": "b11fc53e16af572f56c72ca62554c70b",
+  "matched": true,
+  "query": "是咁的,法官閣下",
+  "query_source": "title",
+  "tmdb_id": 91374,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cLHAo9ZXDYssXyzx0HNGkK4nnDN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 91374,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "是咁的，法官閣下",
+        "overview": "透過幾個「新牌」律師和他們師傅的經歷，描述香港近年的社會變化和麵臨的衝擊。以打刑事案著稱的大律師範小和饒力宏認識多年卻面和心不和；加上小宇的分居妻子莫希萊後來搭上了力宏，令小宇和力宏這對冤家更加糾纒不清。小宇和力宏的徒弟們各有生存之道，有人堅守原則、有人甘願減價，有人仰賴昔日人脈、有人憑藉父蔭，也有人信靠門面工夫。",
+        "popularity": 5.7854,
+        "poster_path": "/ujn9xemmBbPmn8bI0ZqPByXS6u3.jpg",
+        "first_air_date": "2018-10-29",
+        "softcore": false,
+        "name": "是咁的，法官閣下",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cLHAo9ZXDYssXyzx0HNGkK4nnDN.jpg",
+    "created_by": [
+      {
+        "id": 2462519,
+        "credit_id": "5dd513d8b39e3500188e3ef9",
+        "name": "陳耀全",
+        "original_name": "Andy Yiu-Chuen Chan",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2018-10-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/omgyourhonour_118791/OMG%2C-Your-Honour/",
+    "id": 91374,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-11-30",
+    "last_episode_to_air": {
+      "id": 1857872,
+      "name": "力宏、小宇解開心結",
+      "overview": "(大結局) 婉曼向力宏道出與鉅偉的關係，亦揭開與丈夫關係惡劣的真相。力宏至此才知母親苦衷，母子和好。力宏為大學時欺淩小宇的惡行，正式向小宇道歉。庭上，鬼的小學老師力證鬼在父母重大壓力下長大，性格因而扭曲，並走到犯人欄安慰他，鬼聞言潸然落淚。Lone 在庭上作供時大讚 Bell 善良無機心，又自責曾向她施暴。鬼因病沒有出庭，誰知突然傳來震驚消息……希萊毅然遠赴尼泊爾山區，與 Icy 見面……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-11-30",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 91374,
+      "still_path": null
+    },
+    "name": "是咁的，法官閣下",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "是咁的，法官閣下",
+    "overview": "透過幾個「新牌」律師和他們師傅的經歷，描述香港近年的社會變化和麵臨的衝擊。以打刑事案著稱的大律師範小和饒力宏認識多年卻面和心不和；加上小宇的分居妻子莫希萊後來搭上了力宏，令小宇和力宏這對冤家更加糾纒不清。小宇和力宏的徒弟們各有生存之道，有人堅守原則、有人甘願減價，有人仰賴昔日人脈、有人憑藉父蔭，也有人信靠門面工夫。",
+    "popularity": 5.7854,
+    "poster_path": "/ujn9xemmBbPmn8bI0ZqPByXS6u3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-10-29",
+        "episode_count": 25,
+        "id": 128118,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6xZK5Zy7iS4DJ6jS3FdoObjOlx2.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Fan Siu Yue (John)",
+          "credit_id": "5d341a6fcaab6d1640abe17f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "Jiu Lik Wang (James)",
+          "credit_id": "5dd515c428723c00144f842a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "Mok Hei Loi (Ophelia)",
+          "credit_id": "5dd51628b39e3500138e0ee5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1727249,
+          "known_for_department": "Acting",
+          "name": "麥明詩",
+          "original_name": "麥明詩",
+          "popularity": 0.5734,
+          "profile_path": "/rSGGVmtVyv2NYlbt4ky3Yf3574f.jpg",
+          "character": "Ha Sum Ling (Helen)",
+          "credit_id": "5dd5164428723c00144f84b7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "Lai Chak Ming (Michael)",
+          "credit_id": "5dd516383faba00015f43d1b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "Jiu Gam Shui (Charles)",
+          "credit_id": "5dd516513faba00013f46dc7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1440176,
+          "known_for_department": "Acting",
+          "name": "王梓軒",
+          "original_name": "王梓軒",
+          "popularity": 0.6752,
+          "profile_path": "/mUjrMPefGTWdmpESsWZ7yJVO6ys.jpg",
+          "character": "",
+          "credit_id": "6439f570091e6205335dd51a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007594,
+          "known_for_department": "Acting",
+          "name": "林秀怡",
+          "original_name": "林秀怡",
+          "popularity": 0.8658,
+          "profile_path": "/szcaHjlB62vP5OmCjbD3ag5A5AG.jpg",
+          "character": "",
+          "credit_id": "6439f58be329430580f96f9e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3626789,
+          "known_for_department": "Acting",
+          "name": "林景程",
+          "original_name": "林景程",
+          "popularity": 0.6581,
+          "profile_path": "/tIRDZYaWqqSMQoOq63BH3dMsCuv.jpg",
+          "character": "",
+          "credit_id": "6439f597091e62047b5dd583",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "6439f59e091e62047b5dd589",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6439f5a48d22fc043cde7afa",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "6439f5ab651fcf04b86ebabf",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "6439f5b1651fcf04e56ebadc",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1549891,
+          "known_for_department": "Acting",
+          "name": "楊詩敏",
+          "original_name": "楊詩敏",
+          "popularity": 0.9106,
+          "profile_path": "/9OTADxfadxurA78eZPSfxL0LL6j.jpg",
+          "character": "",
+          "credit_id": "6439f5b9e3294304f2f97018",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Fan Siu Yue (Young)",
+          "credit_id": "6aaa934eb7a688afc51468a9",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "",
+          "credit_id": "6aaa935c0e5343be124bce56",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "",
+          "credit_id": "6aaa9366674d0c8dad4bce1d",
+          "order": 16
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462519,
+          "known_for_department": "Creator",
+          "name": "陳耀全",
+          "original_name": "Andy Yiu-Chuen Chan",
+          "popularity": 0.339,
+          "profile_path": null,
+          "credit_id": "5dd51515b39e3574dd8c4d73",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462519,
+          "known_for_department": "Creator",
+          "name": "陳耀全",
+          "original_name": "Andy Yiu-Chuen Chan",
+          "popularity": 0.339,
+          "profile_path": null,
+          "credit_id": "5dd85f6d3faba00015f9b3f4",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10475612",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 354802,
+      "tvrage_id": null,
+      "wikidata_id": "Q48895176",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "canonical_series_id": 425,
+  "title": "尚食",
+  "english_title": "Royal Feast",
+  "normalized_key": "尚食",
+  "md5": "88b79465fbba37f3490e033a32c0d300",
+  "matched": true,
+  "query": "尚食",
+  "query_source": "title",
+  "tmdb_id": 95457,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sOTo6piZFypnUPry7qqt7O1J9cw.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 95457,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "尚食",
+        "overview": "永樂二十年，大明朝國事昌隆，萬邦來朝。為招待源源不絕的各國使節團，永樂帝不問出身，不論權勢，廣招天下擅長烹飪的女子入宮競技，擇能者，擔大明尚食局掌膳之職。經過重重選拔，少女姚子衿入選為尚食局宮女，因此與丐戶出身的殷紫萍、天才掌膳蘇月華結識。向來得過且過的姚子衿受到他們二人的激勵，對烹飪之道真正燃起興趣。三人奇計百出，創新百道新鮮菜色，巧妙融入中華藥膳，更令歷代古籍名餚重現人間。姚子衿步步高昇，從宮女、女秀才、女史到掌膳、司膳，烹飪技術也隨之精進。大明宮尚食之位，指日可待。而在整個競技過程中，姚子衿漸漸領悟到美食文化的精髓，毅然拋棄了尚食參賽資格，離開皇宮投身民間，將傳統美食文化擴散至華夏各地，以效傳承之勞。",
+        "popularity": 7.5637,
+        "poster_path": "/2NxFULcjAy13aHWio1cgSBIEo77.jpg",
+        "first_air_date": "2022-02-22",
+        "softcore": false,
+        "name": "尚食",
+        "vote_average": 7.4,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rMsipTQlsMf51tIKVj7ms2XX467.jpg",
+        "genre_ids": [
+          10765,
+          16,
+          10759,
+          35,
+          10751,
+          10762
+        ],
+        "id": 69289,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "キラキラ☆プリキュアアラモード",
+        "overview": "性格活潑開朗的國中二年級生宇佐美一花是一個非常喜歡甜點的超級甜點愛好者。有一天，她的在海外工作的媽媽回家了，正當她準備製作一件草莓蛋糕給媽媽的時候，突然遇見了在自己面前從天而降，同樣喜歡甜點的小精靈佩科琳。從佩科琳那裡，她得知了邪惡勢力正在準備偷走寄宿在甜品里的神秘甜蜜能量——閃閃能量（キラキラル），企圖令全世界變得沒有甜蜜的罪惡陰謀。為了阻止這一陰謀，一花連同她的五個同伴一起變身成為傳說中的甜點師「光之美少女」（Precure），與敵人展開了激烈的戰鬥，發誓要守護世上的甜蜜……",
+        "popularity": 20.8123,
+        "poster_path": "/eWfUP7xkusKasH2YDUVdiL1N2ZF.jpg",
+        "first_air_date": "2017-01-05",
+        "softcore": false,
+        "name": "光之美少女：食尚甜心",
+        "vote_average": 6.2,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sOTo6piZFypnUPry7qqt7O1J9cw.jpg",
+    "created_by": [
+      {
+        "id": 3439656,
+        "credit_id": "62159a4e44a424001f6723bf",
+        "name": "王威",
+        "original_name": "Wei Wang",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 3064215,
+        "credit_id": "62159a57dfe31d006e3e6ac9",
+        "name": "白雲默",
+        "original_name": "白云默",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2022-02-22",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://m.mgtv.com/h/348764.html",
+    "id": 95457,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2022-03-26",
+    "last_episode_to_air": {
+      "id": 3515630,
+      "name": "大結局 朱瞻基遊一帆對決",
+      "overview": "眼看乾清宮就要淪陷，忽然局勢轉變，錦衣衞圍住了整個乾清宮，朱瞻基帶著援兵趕到。朱瞻基活捉了試圖謀逆的漢王，將之全部帶到乾清宮。其實這一切都是遊一帆的計謀，想讓義父和親生父親互相殘殺，到時候自己才能恢復王室身份。朱瞻基讓遊一帆放了太後，遊一帆自然是不肯，好在陳蕪早已在遠處瞄準遊一帆，遊一帆直接被箭射傷，太後也逃離了虎穴。遊一帆並沒有倒下，他還是不甘心，畢竟兩個人都是皇子，可朱瞻基從生下來就喊著金湯匙，自己卻過得如此艱難。朱瞻基和遊一帆開始比劍，遊一帆控斥大明現在饑荒連連，百姓流離失所，親生父親和義父養尊處優不思進取，嘴上説著是為了江山社稷，實則都是為了自己的利益。朱瞻基認為沒人理解皇爺爺，也只有自己能幫皇爺爺見證這盛世太平。朱瞻基並不想殺死遊一帆，提醒他，明白先皇苦心和理想的人不多，自己會留著遊一帆性命，讓他見證日後大明的宏圖大業，朱瞻基如此開明，遊一帆羞愧至極，主動迎上朱瞻基手裏的利劍。遊一帆死了，叛軍紛紛束手就擒。姚子衿整日陪伴在皇后身邊，當初還好有太醫及時醫治，皇后才撿回一條命，姚子衿看見皇后醒來非常激動，這一夜太長了。方典膳在為災民盛飯，如今災情已經得到控制，陳蕪來到方典膳身邊，方典膳鼓起勇氣表達愛意。素日來她守著那道用糧食做的牆，從不敢失職，多次壓抑她的愛慕之心，如今她已經完成孟尚食的囑託，有機會説出心事，無論陳蕪的回答如何，她也心滿意足了。此時天空下起大雨，殷紫萍和眾人紛紛把糧食蓋起來，陳蕪看見方典膳在忙著做事還去幫她撐傘，也算是表明心意。紫萍遠遠看著兩人琴瑟和諧，心裏默默為他們祝福。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-03-26",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 95457,
+      "still_path": "/f8pC7JqrDvh1yJ9TYKNnaQoguyI.jpg"
+    },
+    "name": "尚食",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1631,
+        "logo_path": "/iE3rtBcUfWGiJosaZv2TroBxEZz.png",
+        "name": "Mango TV",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "尚食",
+    "overview": "永樂二十年，大明朝國事昌隆，萬邦來朝。為招待源源不絕的各國使節團，永樂帝不問出身，不論權勢，廣招天下擅長烹飪的女子入宮競技，擇能者，擔大明尚食局掌膳之職。經過重重選拔，少女姚子衿入選為尚食局宮女，因此與丐戶出身的殷紫萍、天才掌膳蘇月華結識。向來得過且過的姚子衿受到他們二人的激勵，對烹飪之道真正燃起興趣。三人奇計百出，創新百道新鮮菜色，巧妙融入中華藥膳，更令歷代古籍名餚重現人間。姚子衿步步高昇，從宮女、女秀才、女史到掌膳、司膳，烹飪技術也隨之精進。大明宮尚食之位，指日可待。而在整個競技過程中，姚子衿漸漸領悟到美食文化的精髓，毅然拋棄了尚食參賽資格，離開皇宮投身民間，將傳統美食文化擴散至華夏各地，以效傳承之勞。",
+    "popularity": 7.5637,
+    "poster_path": "/2NxFULcjAy13aHWio1cgSBIEo77.jpg",
+    "production_companies": [
+      {
+        "id": 139947,
+        "logo_path": "/yTjVB6bJfdbuuZOhKdmjkY70cxn.png",
+        "name": "MangoTV",
+        "origin_country": "CN"
+      },
+      {
+        "id": 110510,
+        "logo_path": "/gXgZZmYPtkj75tuZuYa4FYb70KG.png",
+        "name": "Huanyu Film and Television",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-02-22",
+        "episode_count": 40,
+        "id": 135812,
+        "name": "第 1 季",
+        "overview": "該劇講述了大明永樂年間，少女姚子衿入選為尚食局宮女，一路堅持對中華美食技藝的追求，結識友情並邂逅愛情，最終與英明神武的皇太孫朱瞻基相知相伴的勵志情感故事。",
+        "poster_path": "/2NxFULcjAy13aHWio1cgSBIEo77.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.4,
+    "vote_count": 10,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2091759,
+          "known_for_department": "Acting",
+          "name": "許凱",
+          "original_name": "许凯",
+          "popularity": 4.2849,
+          "profile_path": "/uf98JMVE5oNQmanK6eeYJoY3dRF.jpg",
+          "character": "Zhu Zhanji",
+          "credit_id": "5dce3fd5e263bb001774f648",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2091760,
+          "known_for_department": "Acting",
+          "name": "吳謹言",
+          "original_name": "吴谨言",
+          "popularity": 2.1939,
+          "profile_path": "/f3TigKaQis7ciGJpovK9J7QGXIx.jpg",
+          "character": "Yao Zijin",
+          "credit_id": "61e472c3efcea90042ec96b8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2500629,
+          "known_for_department": "Acting",
+          "name": "王一哲",
+          "original_name": "王一哲",
+          "popularity": 1.1796,
+          "profile_path": "/9iZnc0JBMzsZW8VbRqfXA3ijru1.jpg",
+          "character": "You Yifan",
+          "credit_id": "61e473182d93750066efe626",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2271369,
+          "known_for_department": "Acting",
+          "name": "王楚然",
+          "original_name": "王楚然",
+          "popularity": 4.8028,
+          "profile_path": "/trE6PMD0vgcuvEMog7gRpnWr8TQ.jpg",
+          "character": "Su Yuehua",
+          "credit_id": "62159a810b5fd6001b2d9e0c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2977002,
+          "known_for_department": "Acting",
+          "name": "張楠",
+          "original_name": "張楠",
+          "popularity": 1.5615,
+          "profile_path": "/fSazbVPJyAxjXAUllce5hhcAZoa.jpg",
+          "character": "Hu Shanxiang",
+          "credit_id": "61e4736f5346610067c17760",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3093293,
+          "known_for_department": "Acting",
+          "name": "何奉天",
+          "original_name": "何奉天",
+          "popularity": 1.2416,
+          "profile_path": "/7FkFjxRmaOiYvkwZw5AXbFQ702.jpg",
+          "character": "Yuan Qi",
+          "credit_id": "638cbbaec3aa3f00c89cbfdb",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2463275,
+          "known_for_department": "Acting",
+          "name": "劉敏",
+          "original_name": "刘敏",
+          "popularity": 2.0102,
+          "profile_path": "/v4XUk6hdJPXGXgiVxLfMsPe1Mrn.jpg",
+          "character": "Princess Zhang",
+          "credit_id": "638cbcaa7d5db50fbf00f3a2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2513783,
+          "known_for_department": "Acting",
+          "name": "何瑞賢",
+          "original_name": "何瑞贤",
+          "popularity": 1.7192,
+          "profile_path": "/i5ZjOyhbtZumfdqUo27obFagoBo.jpg",
+          "character": "Yin Ziping",
+          "credit_id": "61e4734a6beaea0043e0b0e8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2041041,
+          "known_for_department": "Acting",
+          "name": "王艷",
+          "original_name": "王艳",
+          "popularity": 1.3559,
+          "profile_path": "/tYdzpRs98LQ0qMZJgwl6FBnzzKZ.jpg",
+          "character": "Meng Ziyun",
+          "credit_id": "638cbc8fab5e3400cf5fe9b9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2091752,
+          "known_for_department": "Acting",
+          "name": "練練",
+          "original_name": "练练",
+          "popularity": 1.4855,
+          "profile_path": "/sckJK5ZakUbjvTfUnMf8uzsaoOV.jpg",
+          "character": "Wang Yaoqing",
+          "credit_id": "62159ab41685da004365f58e",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3064215,
+          "known_for_department": "Directing",
+          "name": "白雲默",
+          "original_name": "白云默",
+          "popularity": 0.4993,
+          "profile_path": null,
+          "credit_id": "62159a2a0499f20042b21649",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3439656,
+          "known_for_department": "Directing",
+          "name": "王威",
+          "original_name": "Wei Wang",
+          "popularity": 0.2209,
+          "profile_path": null,
+          "credit_id": "62159a1c9ba86a0067c2920f",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2857193,
+          "known_for_department": "Writing",
+          "name": "周末",
+          "original_name": "周末",
+          "popularity": 0.2155,
+          "profile_path": null,
+          "credit_id": "68f2e0a39aa30d74a2c6fa8e",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11285768",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 416444,
+      "tvrage_id": null,
+      "wikidata_id": "Q111008263",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Shang Shi",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "丐户",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Императорская кухня",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Imperial Cuisine",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Royal Feast",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

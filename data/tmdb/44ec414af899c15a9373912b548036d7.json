@@ -1,0 +1,159 @@
+{
+  "canonical_series_id": 1122,
+  "title": "730 玩返轉",
+  "english_title": "Let's travel around the world",
+  "normalized_key": "730玩返轉",
+  "md5": "44ec414af899c15a9373912b548036d7",
+  "matched": true,
+  "query": "730 玩返轉",
+  "query_source": "title",
+  "tmdb_id": 321747,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cdgzFqvfmJY6RJjwSIfgywGx97J.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 321747,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "730 玩返轉",
+        "overview": "《730玩返轉》每晚為你帶來世界各地最新、最實用的旅遊情報，更有當地特色文化體驗、旅遊優惠資訊、以及旅遊達人的獨家分享。節目更與各地旅遊 KOL合作，希望為熱愛旅遊的香港人激發旅遊靈感，一起展開下一段未知的旅程啦！",
+        "popularity": 1.605,
+        "poster_path": "/9FEpkLmUJHkrpX0bYea02SsBepw.jpg",
+        "first_air_date": "2025-06-30",
+        "softcore": false,
+        "name": "730 玩返轉",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cdgzFqvfmJY6RJjwSIfgywGx97J.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-06-30",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/lets-travel-around-the-world",
+    "id": 321747,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-14",
+    "last_episode_to_air": {
+      "id": 7807721,
+      "name": "別府舊餅舖咖啡店｜高雄鳳山社區活化",
+      "overview": "《730 玩返轉》UPPACASE 走訪別府一間由舊西餅舖改建而成的咖啡店，保留昔日烘焙坊的溫暖記憶。阿靖分享他遊歷世界各地不同博物館的經驗，從藝術殿堂到科學殿堂，滿載文化養分。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-14",
+      "episode_number": 299,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 2,
+      "show_id": 321747,
+      "still_path": "/jklCRtuUZvIoY3OcCkolH5qvOCU.jpg"
+    },
+    "name": "730 玩返轉",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 299,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "730 玩返轉",
+    "overview": "《730玩返轉》每晚為你帶來世界各地最新、最實用的旅遊情報，更有當地特色文化體驗、旅遊優惠資訊、以及旅遊達人的獨家分享。節目更與各地旅遊 KOL合作，希望為熱愛旅遊的香港人激發旅遊靈感，一起展開下一段未知的旅程啦！",
+    "popularity": 1.605,
+    "poster_path": "/9FEpkLmUJHkrpX0bYea02SsBepw.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-06-30",
+        "episode_count": 163,
+        "id": 515059,
+        "name": "第 1 季",
+        "overview": "《730 玩返轉》每晚為你帶來世界各地最新、最實用的旅遊情報，更有當地特色文化體驗、旅遊優惠資訊、以及旅遊達人的獨家分享。節目更與各地旅遊 KOL 合作，希望為熱愛旅遊的香港人激發旅遊靈感，一起展開下一段未知的旅程啦！",
+        "poster_path": "/9FEpkLmUJHkrpX0bYea02SsBepw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2025-06-30",
+        "episode_count": 136,
+        "id": 515060,
+        "name": "第 2 季",
+        "overview": "《730 玩返轉》每晚為你帶來世界各地最新、最實用的旅遊情報，更有當地特色文化體驗、旅遊優惠資訊、以及旅遊達人的獨家分享。節目更與各地旅遊 KOL 合作，希望為熱愛旅遊的香港人激發旅遊靈感，一起展開下一段未知的旅程啦！",
+        "poster_path": "/9FEpkLmUJHkrpX0bYea02SsBepw.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "canonical_series_id": 1232,
+  "title": "夫妻肺片",
+  "english_title": "Lose the Battle, Win the War",
+  "normalized_key": "夫妻肺片",
+  "md5": "2e88f8fa84ca64c5ecd65e9bc0328d90",
+  "matched": true,
+  "query": "夫妻肺片",
+  "query_source": "title",
+  "tmdb_id": 324569,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/53OlOOmu7JcOAXwZht2NQURzdau.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 324569,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "夫妻肺片",
+        "overview": "",
+        "popularity": 0.3132,
+        "poster_path": "/bibk38hztYyELbX6juJCq6Vz2aK.jpg",
+        "first_air_date": "2026-06-01",
+        "softcore": false,
+        "name": "夫妻肺片",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/53OlOOmu7JcOAXwZht2NQURzdau.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-06-01",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 324569,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-12-08",
+    "last_episode_to_air": {
+      "id": 8235799,
+      "name": "第 3 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-09",
+      "episode_number": 3,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 324569,
+      "still_path": null
+    },
+    "name": "夫妻肺片",
+    "next_episode_to_air": {
+      "id": 8235800,
+      "name": "第 4 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-10",
+      "episode_number": 4,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 324569,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "夫妻肺片",
+    "overview": "",
+    "popularity": 0.3132,
+    "poster_path": "/bibk38hztYyELbX6juJCq6Vz2aK.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-06-01",
+        "episode_count": 10,
+        "id": 520542,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ziLr4w0WChymPB5Qp2zS3518mtY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-12-07",
+        "episode_count": 10,
+        "id": 563491,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/bibk38hztYyELbX6juJCq6Vz2aK.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 142644,
+          "known_for_department": "Acting",
+          "name": "單立文",
+          "original_name": "單立文",
+          "popularity": 1.8914,
+          "profile_path": "/hRx1G9DtH7Vjo5vLZynbTFMFaD9.jpg",
+          "character": "主持人",
+          "credit_id": "6b18db88d712344e73165f26",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405641,
+          "known_for_department": "Acting",
+          "name": "胡蓓蔚",
+          "original_name": "胡蓓蔚",
+          "popularity": 0.2226,
+          "profile_path": "/2XGUaGgKApJAWgn7czf4RtPB6EG.jpg",
+          "character": "主持人",
+          "credit_id": "6b18db9801445e9006165f49",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "主持人",
+          "credit_id": "6b18dba3ffd5a17334cfa1e8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "主持人",
+          "credit_id": "6b18dbb004a969aabfcfa1e0",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Lose The Battle Win The War",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "canonical_series_id": 744,
+  "title": "冒險王衛斯理之支離人",
+  "english_title": "Wesley: The Great Adventurer",
+  "normalized_key": "冒險王衛斯理之支離人",
+  "md5": "699986b3870dc4257b5affa88d696df3",
+  "matched": true,
+  "query": "Wesley: The Great Adventurer",
+  "query_source": "english_title",
+  "tmdb_id": 78756,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ux95GWI88nrnn4LZzGEr3pHcPBz.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          10765
+        ],
+        "id": 78756,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "冒險王衛斯理",
+        "overview": "改編自香港科幻作家倪匡的科幻小説《衞斯理系列》，《冒險王衞斯理》系列共分為三季《支離人》、《藍血人》、《無名髮》",
+        "popularity": 7.5145,
+        "poster_path": "/r1l0l4TPa0eFoDEG2ZK3llolGLn.jpg",
+        "first_air_date": "2018-04-09",
+        "softcore": false,
+        "name": "冒險王衞斯理",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ux95GWI88nrnn4LZzGEr3pHcPBz.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2018-04-09",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "http://www.iqiyi.com/lib/m_217035414.html",
+    "id": 78756,
+    "in_production": false,
+    "languages": [
+      "zh",
+      "en",
+      "cn"
+    ],
+    "last_air_date": "2018-05-15",
+    "last_episode_to_air": {
+      "id": 1818492,
+      "name": "第 12 集",
+      "overview": "郊外，在衞斯理的感應下，方天涯的衣冠塚慢慢顯現。他從衣冠塚裏取出了一個盒子，此時跟蹤他們而來的無名現身，她以為這就是「藍血寶典」，想要搶奪。羅約翰卻突然出現阻止了她，還將盒子緊緊握在了自己手裏。無名利用頭髮的電波對付二人，白素出現幫忙，衞斯理對白素説這裏太危險她不該來，但是白素卻突然表露真情，衞心中感動。無名的長發刺穿了衞斯理的身體，「藍血寶典」竟然在他的體內閃爍著藍光，無名終於拿到了夢寐以求的「藍血寶典」。就在她開心於終於能夠得到永恆的愛時，緊緊抱住她的羅約翰打開了手裏的盒子。那裏面裝的竟是外星使者留下的黑洞射線球，射線球瞬間將無名擊垮，無數閃光的粒子從她身體中飄散出來，無名難以置信地看著羅約翰。羅約翰眼中的愛真實且熱烈，他打算和無名一起消失，永遠陪伴著她。但他沒想到的是，無名用最後的能量保護了自己。雖然無法同羅約翰實現永恆的愛，但是保護這個男人就是她此刻最想要表達的愛意。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-05-15",
+      "episode_number": 12,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 3,
+      "show_id": 78756,
+      "still_path": null
+    },
+    "name": "冒險王衞斯理",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1330,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQiyi",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 36,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "冒險王衛斯理",
+    "overview": "改編自香港科幻作家倪匡的科幻小説《衞斯理系列》，《冒險王衞斯理》系列共分為三季《支離人》、《藍血人》、《無名髮》",
+    "popularity": 7.5145,
+    "poster_path": "/r1l0l4TPa0eFoDEG2ZK3llolGLn.jpg",
+    "production_companies": [
+      {
+        "id": 74307,
+        "logo_path": null,
+        "name": "iQiyi Motion Pictures",
+        "origin_country": "CN"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-04-09",
+        "episode_count": 12,
+        "id": 102417,
+        "name": "冒險王衞斯理之支離人",
+        "overview": "幾千年來外星文明早已秘密滲入地球。國際刑警特殊顧問衞斯理（餘文樂飾），天生喜愛冒險，善用高科技武器來抓捕外星生物，維持地球秩序。一次，一隻可以自由活動的斷手出現在國際刑警高層白老大（任達華飾）家中。衞斯理與白老大女兒，同為國際刑警的白素（胡然飾）攜手調查，發現世界上竟然存在可以任意分解身體的支離人——鄧石。隨後埃及發現的被分肢製成木乃伊的法老王屍體，將眾人引向一座神秘的古墓。那裏不僅藏著人體支離的秘密, 更有著令世人趨之若鶩的外星能量。衞斯理和支離人鄧石（林家棟飾）為此展開了一場驚心動魄的古墓爭奪戰。而隨著真相一步步揭開，藏在所有陰謀之後的白老大終於顯現出自己的邪惡野心，一場惡戰在所難免 。",
+        "poster_path": "/r1l0l4TPa0eFoDEG2ZK3llolGLn.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-04-24",
+        "episode_count": 12,
+        "id": 103073,
+        "name": "冒險王衞斯理之藍血人",
+        "overview": "衞斯理（餘文樂飾）為喚醒昏迷的愛人白素（胡然飾），求助於擁有著超凡能力的藍血星人方天涯。方天涯在三百年前的一次意外中墜落地球，當時和她一起的還有他的愛人洛卡，兩人失散。三百年間，方天涯（文詠珊飾）一刻也沒有拋棄過尋找愛人。作為回報，衞斯理答應幫助她尋找洛卡（黃浩然飾）。方天涯明知和衞斯理之間存在巨大差異，仍義無返顧墮入情網。衞斯理面對同甘共苦的知心愛人白素，和不忍傷害有著莫名情愫的方天涯，陷入了兩難境地。",
+        "poster_path": "/yuDXLavwU5rvBRAWi2Mr5FOwQkH.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-05-15",
+        "episode_count": 12,
+        "id": 106416,
+        "name": "冒險王衞斯理之無名髮",
+        "overview": "衞斯理和羅約翰到日本度假, 偶遇正在協助日本警察調查神秘兇殺案的白素。白素仍有心結, 不肯接納衞斯理, 要衞斯理離開日本。羅約翰卻在機緣巧合下遇見了酷似自己初戀的女子無名。無名温柔美麗, 羅約翰一見傾心, 執意留下。但隨著警方調查的深入, 發現幾起神秘兇殺案似乎都和無名有關。羅約翰更是驚奇地發現, 無名竟然和日本黑幫教父藤原龍太年輕時迷戀的女子是同一個人。無奈羅約翰愛的痴迷, 誓要保護無名。衞斯理聞訊而至, 和白素二人在查案過程中重歸於好。羅約翰則為保護自己的愛人, 不惜與衞斯理反目成仇。",
+        "poster_path": "/jaBgpG37hVnL9u1yqb4OUY530MT.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      },
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      },
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78869,
+          "known_for_department": "Acting",
+          "name": "余文樂",
+          "original_name": "余文樂",
+          "popularity": 1.7453,
+          "profile_path": "/yZWngh6eSSqZGWIEvGQ0VqW6OnG.jpg",
+          "character": "卫斯理",
+          "credit_id": "5b4d70b1c3a36823e6053fc9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1209782,
+          "known_for_department": "Acting",
+          "name": "胡然",
+          "original_name": "胡然",
+          "popularity": 1.4126,
+          "profile_path": "/j1wj4sUk5gtpKLznCfY00LAWEiw.jpg",
+          "character": "白素",
+          "credit_id": "5b4d749bc3a36823ed054849",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258369,
+          "known_for_department": "Acting",
+          "name": "楊蓉",
+          "original_name": "Yang Rong",
+          "popularity": 1.5269,
+          "profile_path": "/2f8Tdr649D8ba9tjndddENPgAIP.jpg",
+          "character": "舒颂 / 无名",
+          "credit_id": "5b4d74c39251417d2704ae6f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 100585,
+          "known_for_department": "Acting",
+          "name": "伍允龍",
+          "original_name": "伍允龍",
+          "popularity": 1.5335,
+          "profile_path": "/dUvw7dvUyfAiXhyzGWNV0Gd5ycN.jpg",
+          "character": "罗约翰",
+          "credit_id": "5b4d74e59251417d2004946f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26756,
+          "known_for_department": "Acting",
+          "name": "倉田保昭",
+          "original_name": "倉田保昭",
+          "popularity": 2.3922,
+          "profile_path": "/ma6hViQ2q2xce4t1Wp7HYm2GRR4.jpg",
+          "character": "藤原龙太",
+          "credit_id": "5b4d75e7c3a36823ed054a18",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 931778,
+          "known_for_department": "Directing",
+          "name": "霍耀良",
+          "original_name": "霍耀良",
+          "popularity": 0.951,
+          "profile_path": "/1AnldwOu1YgK5dpwJjzy0F5UjwB.jpg",
+          "credit_id": "5b4d73a99251417d1104529a",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70675,
+          "known_for_department": "Writing",
+          "name": "倪匡",
+          "original_name": "倪匡",
+          "popularity": 3.9266,
+          "profile_path": "/t7PqLCu20cGOzjOo0Rsa9QBSBq2.jpg",
+          "credit_id": "5b4d729b0e0a26453e04a0f2",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "The Great Adventurer Wesley Fragment Man",
+          "type": "Adventure"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "冒险王卫斯理",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Wesley: The Great Adventurer"
+}

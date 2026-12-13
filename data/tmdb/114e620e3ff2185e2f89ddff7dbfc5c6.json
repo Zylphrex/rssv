@@ -1,0 +1,252 @@
+{
+  "canonical_series_id": 665,
+  "title": "已读不回",
+  "english_title": "Bluetick",
+  "normalized_key": "已读不回",
+  "md5": "114e620e3ff2185e2f89ddff7dbfc5c6",
+  "matched": true,
+  "query": "已读不回",
+  "query_source": "title",
+  "tmdb_id": 91640,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oBZJX8KNSzEpB54VhYOf2xHrw7t.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 91640,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "已讀不回的戀人",
+        "overview": "來自未來的聯串神秘簡訊，為一名快遞妹和一位厲害單車運動員的生活，掀起陣陣波瀾。",
+        "popularity": 3.3193,
+        "poster_path": "/cEdhbGlstHbw4NiSUKokSJr7ZgA.jpg",
+        "first_air_date": "2017-12-10",
+        "softcore": false,
+        "name": "已讀不回的戀人",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aZtDK3Yp65DwVryYLyBm6oKiuBe.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 87695,
+        "origin_country": [
+          "SG",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "已讀不回",
+        "overview": "十個互不相識的人出席葬禮，其間女主角發訊息給死者，竟然見到閲讀訊息後的“雙藍剔”(訊息已讀)，觀眾初以為是鬼故事，原來不是。男女主角追查真相，觀眾以為是小清新的愛情加點懸疑，卻發現有出席者死於非命，主角也身陷險境，竟是驚險的尋兇查案。到兇手落網，以為事件結束，觀眾才發現真正的佈局與危機才剛展現，死者、男女主角的身份，竟然也另有內情? ! 短短 20 集劇情卻幾次反轉，局中有局，叫觀眾拍案叫絕。",
+        "popularity": 2.5151,
+        "poster_path": "/n769Rl3zQz09vC9RnbibLsNZTLo.jpg",
+        "first_air_date": "2018-09-24",
+        "softcore": false,
+        "name": "已讀不回",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oBZJX8KNSzEpB54VhYOf2xHrw7t.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      90
+    ],
+    "first_air_date": "2017-12-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 91640,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2018-04-08",
+    "last_episode_to_air": {
+      "id": 1964056,
+      "name": "第 16 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-04-08",
+      "episode_number": 16,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 73,
+      "season_number": 1,
+      "show_id": 91640,
+      "still_path": "/9IOX0dCPND0JL5hcF20sJt9qDPN.jpg"
+    },
+    "name": "已讀不回的戀人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 726,
+        "logo_path": "/5Nv8DkUTpbJKbFwz27PT5jgHk6e.png",
+        "name": "Sanlih E-Television",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "TW"
+    ],
+    "original_language": "zh",
+    "original_name": "已讀不回的戀人",
+    "overview": "來自未來的聯串神秘簡訊，為一名快遞妹和一位厲害單車運動員的生活，掀起陣陣波瀾。",
+    "popularity": 3.3193,
+    "poster_path": "/cEdhbGlstHbw4NiSUKokSJr7ZgA.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "TW",
+        "name": "Taiwan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-12-10",
+        "episode_count": 16,
+        "id": 128560,
+        "name": "第 1 季",
+        "overview": "西元 2017 年，天文現象太陽黑子異常活躍影響地球，也引發電信錯亂等現象。\n\n身為國際腳踏車車手的體育明星馮影，為了重建外公的車隊而回到台灣，卻因接到神秘的未來訊息，與車隊的助理季紫琪相遇，兩人不打不相識，展開一場「已讀不回」的戀情，也意外喚醒一段十五年前的愛恨情仇。而來自未來的神秘手機訊息，更預告了一段「因愛而死」的命運……",
+        "poster_path": "/sARkb0i3ce1h78mWfBK63b7QgEz.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1651606,
+          "known_for_department": "Acting",
+          "name": "蔡黃汝",
+          "original_name": "蔡黃汝",
+          "popularity": 0.6459,
+          "profile_path": "/pFTMpIjfzJ5XjA9hql0xfkm1zfY.jpg",
+          "character": "Ji Zi Qi",
+          "credit_id": "5d98c9638c40f7002179d786",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1257652,
+          "known_for_department": "Acting",
+          "name": "黃瀞怡",
+          "original_name": "小薰",
+          "popularity": 1.2111,
+          "profile_path": "/yGiHpKyLoM3gJKKhpXqtqs4KF1s.jpg",
+          "character": "Song Wei Wei",
+          "credit_id": "5d98c97d55937b002134bf9b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539647,
+          "known_for_department": "Acting",
+          "name": "邱昊奇",
+          "original_name": "邱昊奇",
+          "popularity": 0.6865,
+          "profile_path": "/vtSQhMuR14DaTVxF7YeawbnfrNQ.jpg",
+          "character": "Feng Xing Yu",
+          "credit_id": "5d98c994a0be280011f7209f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2304365,
+          "known_for_department": "Acting",
+          "name": "鍾承翰",
+          "original_name": "鍾承翰",
+          "popularity": 0.8844,
+          "profile_path": "/h41TrJdbp9dmeiX8lbO9d9i4fi3.jpg",
+          "character": "Feng Ying",
+          "credit_id": "5d98c920a0be28002af72a12",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2481478,
+          "known_for_department": "Acting",
+          "name": "楊銘威",
+          "original_name": "楊銘威",
+          "popularity": 1.1662,
+          "profile_path": "/rQEcdcMy8zeFMVcAWAOOyQQvCwR.jpg",
+          "character": "Han Sen (Hanson)",
+          "credit_id": "5df31e31fac50200178300f2",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1290671,
+          "known_for_department": "Directing",
+          "name": "羅安得",
+          "original_name": "羅安得",
+          "popularity": 0.2975,
+          "profile_path": "/cWLuOUZifRFAiUN1EjmlBXZ75my.jpg",
+          "credit_id": "6714d6b62bbba65f7b112a5b",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt9015686",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 338388,
+      "tvrage_id": null,
+      "wikidata_id": "Q44740455",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

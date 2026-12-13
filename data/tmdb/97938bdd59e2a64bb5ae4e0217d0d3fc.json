@@ -1,0 +1,278 @@
+{
+  "canonical_series_id": 1277,
+  "title": "馬力十足賀新年",
+  "english_title": "Full Throttle into the Year of the Horse",
+  "normalized_key": "馬力十足賀新年",
+  "md5": "97938bdd59e2a64bb5ae4e0217d0d3fc",
+  "matched": true,
+  "query": "馬力十足賀新年",
+  "query_source": "title",
+  "tmdb_id": 323871,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/20LwE4JUm8O3EageYa1TZhatf1H.jpg",
+        "genre_ids": [],
+        "id": 323871,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "馬力十足賀新年",
+        "overview": "2026 馬年，癲覆傳統！ViuTV 集結青春勢力，踢走老套賀年套路，展開十晚狂歡。由年廿九「蛇年清算大會」開始，玩盡初一馬場狂奔、初二行運馬拉松、初三發達嘉年華，再到人日「走甜特攻」、初八「金鑊廚神激戰」，最後營火圓願。每集加碼中西玄學師傅，解構行運密碼。今個新年，ViuTV 用 Party Game 踢走姨媽姑爹，同全港一齊「馬力十足賀新年」！",
+        "popularity": 1.0843,
+        "poster_path": null,
+        "first_air_date": "2026-02-16",
+        "softcore": false,
+        "name": "馬力十足賀新年",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/20LwE4JUm8O3EageYa1TZhatf1H.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-02-16",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/full-throttle-into-the-year-of-the-horse",
+    "id": 323871,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-02-27",
+    "last_episode_to_air": {
+      "id": 7319530,
+      "name": "元宵野營 (II)",
+      "overview": "元宵之夜，挑戰升級！ROVER、Beanies 如何突破感官限制搓湯圓？又如何團結腦力，破解燈謎，贏到鼓王勳的暖心宵夜！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-02-27",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 323871,
+      "still_path": "/jAnDY5du4F7BnC9AQL8PhQtoNIk.jpg"
+    },
+    "name": "馬力十足賀新年",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "馬力十足賀新年",
+    "overview": "2026 馬年，癲覆傳統！ViuTV 集結青春勢力，踢走老套賀年套路，展開十晚狂歡。由年廿九「蛇年清算大會」開始，玩盡初一馬場狂奔、初二行運馬拉松、初三發達嘉年華，再到人日「走甜特攻」、初八「金鑊廚神激戰」，最後營火圓願。每集加碼中西玄學師傅，解構行運密碼。今個新年，ViuTV 用 Party Game 踢走姨媽姑爹，同全港一齊「馬力十足賀新年」！",
+    "popularity": 1.0843,
+    "poster_path": null,
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-02-16",
+        "episode_count": 10,
+        "id": 518971,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421215,
+          "known_for_department": "Acting",
+          "name": "梁業",
+          "original_name": "梁業",
+          "popularity": 1.1313,
+          "profile_path": "/3Tg9QiRYf9Ti9pN8rQORTwHzFBW.jpg",
+          "character": "self",
+          "credit_id": "6a16f0b65cc01aea65b469fc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5614543,
+          "known_for_department": "Acting",
+          "name": "程人富",
+          "original_name": "程人富",
+          "popularity": 0.056,
+          "profile_path": "/wDDJbd4OomPc5iZNyMz8AfZ9tFg.jpg",
+          "character": "self",
+          "credit_id": "6a16f0ca885bb4f583634ac0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5528943,
+          "known_for_department": "Acting",
+          "name": "葉振弘",
+          "original_name": "葉振弘",
+          "popularity": 0.2529,
+          "profile_path": "/wyBQfGgF7EwLntB7675vXYBXISz.jpg",
+          "character": "self",
+          "credit_id": "6a16f0df520eb53bd3fce699",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4719846,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.408,
+          "profile_path": "/yG6venn5dAKOcvMawFt2IwoHBjH.jpg",
+          "character": "self",
+          "credit_id": "6a16f114ab1d2c74e127b370",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2646188,
+          "known_for_department": "Acting",
+          "name": "陳海寧",
+          "original_name": "陳海寧",
+          "popularity": 0.5043,
+          "profile_path": "/bE1BvCMSZF9OWfUGsQNMGV5aIg.jpg",
+          "character": "self",
+          "credit_id": "6a16f13fe9cf0d9aafd2a8ec",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2671665,
+          "known_for_department": "Acting",
+          "name": "蘇皓兒",
+          "original_name": "蘇皓兒",
+          "popularity": 0.6569,
+          "profile_path": "/foxhIgTXgDivkCmFgiov0DrDWuk.jpg",
+          "character": "self",
+          "credit_id": "6a16f16de9cf0d9aafd2a8f1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4439716,
+          "known_for_department": "Acting",
+          "name": "何洛瑤",
+          "original_name": "何洛瑤",
+          "popularity": 0.3217,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a16f187e9cf0d9aafd2a8f8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5528949,
+          "known_for_department": "Acting",
+          "name": "楊安妮",
+          "original_name": "楊安妮",
+          "popularity": 0.1795,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a16f1b6cb27563c6dd2aa51",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4517424,
+          "known_for_department": "Acting",
+          "name": "米露迪",
+          "original_name": "米露迪",
+          "popularity": 0.2637,
+          "profile_path": "/9re6yAfVsmqEH0RGiVWGiqaXrNm.jpg",
+          "character": "self",
+          "credit_id": "6a16f1dbec003430d46349bf",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4496815,
+          "known_for_department": "Acting",
+          "name": "Beanie",
+          "original_name": "Beanie",
+          "popularity": 0.0687,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a16f1fbcb27563c6dd2aa5f",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

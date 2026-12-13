@@ -1,0 +1,261 @@
+{
+  "canonical_series_id": 1137,
+  "title": "一周星星",
+  "english_title": "Star Weekly",
+  "normalized_key": "一周星星",
+  "md5": "4f57cc8279f72e244d00e0d901f45ead",
+  "matched": true,
+  "query": "一周星星",
+  "query_source": "title",
+  "tmdb_id": 309203,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5NrHNfuYBNyMUrnC8cxsK0jgWVz.jpg",
+        "genre_ids": [
+          10764,
+          10767
+        ],
+        "id": 309203,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "一周星星",
+        "overview": "訪談節目《一周星星》，每集邀請星級藝人、界別名人，與區永權、許文軒、王鎮泉等娛樂主播，分享新近工作企劃，談論電影、電視、演唱會相關的特別話題，尤其是網民與圈中朋友關心熱議的人和事！周邊訊息如此多，節目特設「Fact Check」核實環節，由嘉賓親自回應各式各樣的傳聞，讓當事人說清楚箇中真相！",
+        "popularity": 1.2093,
+        "poster_path": "/a6AzvPrfOwDYFGhnUY5NHJ0fAXr.jpg",
+        "first_air_date": "2025-12-07",
+        "softcore": false,
+        "name": "一周星星",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/i5JrD3vYfU6S6P5NUiOyw5RAxel.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 229329,
+        "origin_country": [
+          "ID"
+        ],
+        "original_language": "id",
+        "original_name": "Sabtu Bersama Bapak",
+        "overview": "",
+        "popularity": 2.2015,
+        "poster_path": "/q934JD4xqKlK611EthSpl48WtuN.jpg",
+        "first_air_date": "2023-06-29",
+        "softcore": false,
+        "name": "Sabtu Bersama Bapak",
+        "vote_average": 7.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5NrHNfuYBNyMUrnC8cxsK0jgWVz.jpg",
+    "created_by": [
+      {
+        "id": 3580150,
+        "credit_id": "694e1fbddb02de37f58cdc46",
+        "name": "區永權",
+        "original_name": "區永權",
+        "gender": 2,
+        "profile_path": "/jL3mJaukcpJNLq4rDhnnADfryDm.jpg"
+      },
+      {
+        "id": 3902396,
+        "credit_id": "694e1fc6aa073435feb1c176",
+        "name": "許文軒",
+        "original_name": "許文軒",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 5898701,
+        "credit_id": "694e1fd025b7767cee8eb1a6",
+        "name": "王鎮泉",
+        "original_name": "王鎮泉",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-07",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      },
+      {
+        "id": 10767,
+        "name": "脱口秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/starweekly_145043",
+    "id": 309203,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-25",
+    "last_episode_to_air": {
+      "id": 7841810,
+      "name": "第 52 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-06",
+      "episode_number": 52,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 309203,
+      "still_path": null
+    },
+    "name": "一周星星",
+    "next_episode_to_air": {
+      "id": 7841811,
+      "name": "第 53 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 53,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 309203,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 61,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "一周星星",
+    "overview": "訪談節目《一周星星》，每集邀請星級藝人、界別名人，與區永權、許文軒、王鎮泉等娛樂主播，分享新近工作企劃，談論電影、電視、演唱會相關的特別話題，尤其是網民與圈中朋友關心熱議的人和事！周邊訊息如此多，節目特設「Fact Check」核實環節，由嘉賓親自回應各式各樣的傳聞，讓當事人說清楚箇中真相！",
+    "popularity": 1.2093,
+    "poster_path": "/a6AzvPrfOwDYFGhnUY5NHJ0fAXr.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-12-07",
+        "episode_count": 61,
+        "id": 491194,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/a6AzvPrfOwDYFGhnUY5NHJ0fAXr.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3580150,
+          "known_for_department": "Acting",
+          "name": "區永權",
+          "original_name": "區永權",
+          "popularity": 0.3473,
+          "profile_path": "/jL3mJaukcpJNLq4rDhnnADfryDm.jpg",
+          "character": "",
+          "credit_id": "694e1a2c70cc74ff92072a35",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3902396,
+          "known_for_department": "Acting",
+          "name": "許文軒",
+          "original_name": "許文軒",
+          "popularity": 0.2178,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "694e1a36fded9b89a6154b0e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5898701,
+          "known_for_department": "Acting",
+          "name": "王鎮泉",
+          "original_name": "王鎮泉",
+          "popularity": 0.1355,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "694e1a3e7dd2d5a761154cd2",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Star Weekly",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "canonical_series_id": 398,
+  "title": "潛行狙擊",
+  "english_title": "Lives of Omission",
+  "normalized_key": "潛行狙擊",
+  "md5": "6fe3436bd9b0f3aaa3245c85be5a1630",
+  "matched": true,
+  "query": "潛行狙擊",
+  "query_source": "title",
+  "tmdb_id": 38234,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zTh9Omp6yfkTuqeQGATfx5980LE.jpg",
+        "genre_ids": [
+          10759,
+          80
+        ],
+        "id": 38234,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "潛行狙擊",
+        "overview": "綽號“Laughing Gor”的警員梁笑棠成功完成卧底任務，並在 CIB 得到重任。但總管 Harry 和上司 Jodie，對他的操縱者之死有懷疑，在調查中發現其中另有隱情。在 CIB 招新後，Laughing 和 Jodie 因訓練理念不同，成 為一對歡喜冤家，互有勝負，各不相讓。Harry 在照顧患癌症的妻子之外，又要面對因他坐牢二十年剛出獄的前女友袁君嵐，好在兒子 Aidon 舞技出眾，又樂於助人，讓他心安。為了對抗義興，Laughing 培植跛 CoMichael 為線人，後者逐漸在幫派頭馬辣姜與威利爭鬥中獲得重用，並脱離了 Laughing 的掌控，與昔日律師女友姚可可愛火重燃，並努力上位。隨著幫派坐館莫一烈的回歸，一場警匪卧底之爭、黑白人性纏鬥癒演癒烈……",
+        "popularity": 5.8522,
+        "poster_path": "/f2ptMCkbxla9b4gwVHwPpRaygu8.jpg",
+        "first_air_date": "2011-08-01",
+        "softcore": false,
+        "name": "潛行狙擊",
+        "vote_average": 8.2,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zTh9Omp6yfkTuqeQGATfx5980LE.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "5dd62bef7f1d83001861beb6",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2011-08-01",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/livesofomission_101017/Lives-Of-Omission/",
+    "id": 38234,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2011-09-13",
+    "last_episode_to_air": {
+      "id": 2298789,
+      "name": "第 31 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2011-09-13",
+      "episode_number": 31,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 38234,
+      "still_path": null
+    },
+    "name": "潛行狙擊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 31,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "潛行狙擊",
+    "overview": "綽號“Laughing Gor”的警員梁笑棠成功完成卧底任務，並在 CIB 得到重任。但總管 Harry 和上司 Jodie，對他的操縱者之死有懷疑，在調查中發現其中另有隱情。在 CIB 招新後，Laughing 和 Jodie 因訓練理念不同，成 為一對歡喜冤家，互有勝負，各不相讓。Harry 在照顧患癌症的妻子之外，又要面對因他坐牢二十年剛出獄的前女友袁君嵐，好在兒子 Aidon 舞技出眾，又樂於助人，讓他心安。為了對抗義興，Laughing 培植跛 CoMichael 為線人，後者逐漸在幫派頭馬辣姜與威利爭鬥中獲得重用，並脱離了 Laughing 的掌控，與昔日律師女友姚可可愛火重燃，並努力上位。隨著幫派坐館莫一烈的回歸，一場警匪卧底之爭、黑白人性纏鬥癒演癒烈……",
+    "popularity": 5.8522,
+    "poster_path": "/f2ptMCkbxla9b4gwVHwPpRaygu8.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2011-08-01",
+        "episode_count": 31,
+        "id": 136186,
+        "name": "第 1 季",
+        "overview": "綽號“Laughing Gor”的警員梁笑棠成功完成卧底任務，並在 CIB 得到重任。但總管 Harry 和上司 Jodie，對他的操縱者之死有懷疑，在調查中發現其中另有隱情。在 CIB 招新後，Laughing 和 Jodie 因訓練理念不同，成 為一對歡喜冤家，互有勝負，各不相讓。Harry 在照顧患癌症的妻子之外，又要面對因他坐牢二十年剛出獄的前女友袁君嵐，好在兒子 Aidon 舞技出眾，又樂於助人，讓他心安。為了對抗義興，Laughing 培植跛 CoMichael 為線人，後者逐漸在幫派頭馬辣姜與威利爭鬥中獲得重用，並脱離了 Laughing 的掌控，與昔日律師女友姚可可愛火重燃，並努力上位。隨著幫派坐館莫一烈的回歸，一場警匪卧底之爭、黑白人性纏鬥癒演癒烈……",
+        "poster_path": "/8sJkc2DxP3NfapR9Lwf8CDi1PhG.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.2,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "Laughing / SSGT Leung Siu-tong",
+          "credit_id": "5dd5df1b2634620016b8804f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Michael So",
+          "credit_id": "5dd5df273faba00019f57520",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123701,
+          "known_for_department": "Acting",
+          "name": "陳法拉",
+          "original_name": "陳法拉",
+          "popularity": 2.1083,
+          "profile_path": "/nsucfzPlPHeYVXhIS2b8ZtKr4wJ.jpg",
+          "character": "Jodie \"Madam Jo\" Chau",
+          "credit_id": "5dd5df353faba00019f57533",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "Harry Kung",
+          "credit_id": "5dd5df517f1d830013610750",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 131256,
+          "known_for_department": "Acting",
+          "name": "徐子珊",
+          "original_name": "徐子珊",
+          "popularity": 1.6499,
+          "profile_path": "/d1YkPN0x4o46Jz7ws5WowWgOoW8.jpg",
+          "character": "Paris Yiu",
+          "credit_id": "5dd5df412634620012b86a25",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "Yuen Kwan-lam",
+          "credit_id": "5dd743468566d200171eb36a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Tang Kwok-ban",
+          "credit_id": "5dd7435312aabc00138d3925",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "Szeto Hoi",
+          "credit_id": "5dd743603faba00019f809ba",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 8178,
+          "known_for_department": "Acting",
+          "name": "歐陽靖",
+          "original_name": "歐陽靖",
+          "popularity": 1.3731,
+          "profile_path": "/uZRNsDfYl5fnKtcLp7MQ3t90ZtS.jpg",
+          "character": "Yeung Lap-ching",
+          "credit_id": "5dd743708566d200171eb406",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Mok Yat-lit",
+          "credit_id": "6a33f2490feae10ec36b0fa4",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Mung Sum-ling",
+          "credit_id": "6a33f38061add9c16a26921f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "Ho Sau-mei",
+          "credit_id": "6a33f3a2ca803e4c37c2ed9e",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "Ho Chi-tang",
+          "credit_id": "6a33f3ed63eb02ede76b0ecd",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1498964,
+          "known_for_department": "Creator",
+          "name": "莊偉建",
+          "original_name": "莊偉建",
+          "popularity": 1.1012,
+          "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg",
+          "credit_id": "5dd62c07af85de00197d3db6",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt6280520",
+      "freebase_mid": "/m/0gh91rg",
+      "freebase_id": null,
+      "tvdb_id": 250573,
+      "tvrage_id": null,
+      "wikidata_id": "Q6658720",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "潜行阻击",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "潜行阻击 2011",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Lives of Omission",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tiềm Hành Truy Kích",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "NR"
+        }
+      ]
+    }
+  }
+}

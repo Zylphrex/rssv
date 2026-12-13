@@ -1,0 +1,574 @@
+{
+  "canonical_series_id": 79,
+  "title": "皆大歡喜 2",
+  "english_title": "Virtues of Harmony 2",
+  "normalized_key": "皆大歡喜2",
+  "md5": "f7253b031759707e5663146d0b708a83",
+  "matched": true,
+  "query": "皆大歡喜 2",
+  "query_source": "title",
+  "tmdb_id": 4013,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ulfQAr9vrBp5FCldESWbz9w8x6v.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 4013,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "皆大歡喜時裝版",
+        "overview": "慈姑要照顧金年、金月和金日，亦要打理洞蜜園茶餐廳。月夾在林玉露與石美之間，常感頭痛。日仍是演出不起眼的小角色，與阿康關係微妙。洪白嵐與阿山由仇人變成互相愛慕，歡喜冤家感情上竟進退不得。",
+        "popularity": 86.8283,
+        "poster_path": "/wjbMH64U7fZDvzvNS9gwkBhpxSi.jpg",
+        "first_air_date": "2003-05-05",
+        "softcore": false,
+        "name": "皆大歡喜 (II)",
+        "vote_average": 7.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ulfQAr9vrBp5FCldESWbz9w8x6v.jpg",
+    "created_by": [
+      {
+        "id": 2064082,
+        "credit_id": "648d2b1e42bf01011e72bbd7",
+        "name": "徐遇安",
+        "original_name": "徐遇安",
+        "gender": 2,
+        "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg"
+      }
+    ],
+    "episode_run_time": [
+      30
+    ],
+    "first_air_date": "2003-05-05",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/virtuesofharmonyii0001_112959/%E7%9A%86%E5%A4%A7%E6%AD%A1%E5%96%9C-%28II%29/",
+    "id": 4013,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-02-28",
+    "last_episode_to_air": {
+      "id": 4528670,
+      "name": "皆大歡喜",
+      "overview": "金家看電視報道，知道圖的私家車撞毀著火，司機卻不知所蹤。金家眾人分別到警察局自首，向警方説圖之死和他們有關，但警方卻説證據不足。金家為查出失蹤真相，要阿山重組案件，豈料眾人在山頭遇劫。劉錦掙紮逃脱，意外發現圖也被綁在樹上。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-02-28",
+      "episode_number": 443,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 4013,
+      "still_path": "/bv8l6SGKxqxhXzTspUtXm2uSBX1.jpg"
+    },
+    "name": "皆大歡喜 (II)",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 444,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "皆大歡喜時裝版",
+    "overview": "慈姑要照顧金年、金月和金日，亦要打理洞蜜園茶餐廳。月夾在林玉露與石美之間，常感頭痛。日仍是演出不起眼的小角色，與阿康關係微妙。洪白嵐與阿山由仇人變成互相愛慕，歡喜冤家感情上竟進退不得。",
+    "popularity": 86.8283,
+    "poster_path": "/wjbMH64U7fZDvzvNS9gwkBhpxSi.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-05-05",
+        "episode_count": 444,
+        "id": 11864,
+        "name": "第 1 季",
+        "overview": "念慈生日有意外禮物 念慈跟大家吃早餐時覺得像少了些甚麼，突然有飛簡留書，看見署名血骷髏者綁架了念富一大家才恍然少了念富。念慈一眾到山頭交贖金，念慈先取出鳳凰鏢恐嚇他，血骷髏拿出「寬頻攝」將鏢吸走，指念慈已經過曬氣。阿月取出微型算盤跟他講價，血骷髏嫌他煩，願將贖金減半，眾大喜時始發覺沒有帶錢。念慈阻止血骷髏殺念富，又大叫「咪走」！\n\n鏡頭一轉到現代，原來是洞蜜園茶餐廳的老闆娘念慈在發夢。念慈為三子女準備好早餐，又在亡夫的神位前希望盡快找到他的舅仔，一家團聚。時姑你紗紗拿大袋衣服出廳，表示要替房間重新上漆。阿月返公司，同事阿美買了小金羊給念慈做生日禮物，前妻玉露則只取貨辦當禮物，還振振有詞，阿月無奈。豈料上司萬看中貨辦拿走，玉露氣結。\n\n阿年等回家途中險撞到劉錦，劉錦開天殺價向他們索取賠償。紗紗以為來租套房的劉錦是油漆師傅，念慈又將寫錯自己家地址的租約讓他籤。阿日給念慈生日禮物，念慈見眾人只給她一個小小壽桃，感失望，仍強顏歡笑，原來宇人整蠱她，此時劉錦拿行李搬進來，阿年等見到他，錯愕。",
+        "poster_path": "/4KBxagHYv21kk12iIg0RNa8iLyH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 987137,
+          "known_for_department": "Acting",
+          "name": "薛家燕",
+          "original_name": "薛家燕",
+          "popularity": 2.13,
+          "profile_path": "/vaa8WG3iml4ZNbBwXJFiXqtIcyH.jpg",
+          "character": "游念慈",
+          "credit_id": "52575a2519c29531db171bdd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "金年",
+          "credit_id": "61c9c955e72fe800417dc389",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21912,
+          "known_for_department": "Acting",
+          "name": "謝天華",
+          "original_name": "謝天華",
+          "popularity": 1.7532,
+          "profile_path": "/pOrspTGCQNIkZLOSklMgEVK7yU8.jpg",
+          "character": "金月",
+          "credit_id": "61c9c9788813e400b385dceb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1381143,
+          "known_for_department": "Acting",
+          "name": "趙學而",
+          "original_name": "趙學而",
+          "popularity": 0.9504,
+          "profile_path": "/o5VVtpww8nYUA0flxqqeJ2FCNZz.jpg",
+          "character": "林玉露",
+          "credit_id": "61c9c9b6f5f1c5008f4f7012",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "王尚",
+          "credit_id": "61c9c9d6549dda0041705017",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1072191,
+          "known_for_department": "Acting",
+          "name": "陳彥行",
+          "original_name": "陳彥行",
+          "popularity": 0.7969,
+          "profile_path": "/r1d9CdOVdr7esIGVljdCfQqGy6u.jpg",
+          "character": "",
+          "credit_id": "648d2b44263462010cbb537b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "648d2b4e2f8d0900e384fa39",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 579496,
+          "known_for_department": "Acting",
+          "name": "阮兆祥",
+          "original_name": "阮兆祥",
+          "popularity": 1.574,
+          "profile_path": "/9Ws35BMwo00MUOI53vCaLPhAdZ.jpg",
+          "character": "",
+          "credit_id": "648d2b5cc2ff3d011cb8e580",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "648d2b62c2ff3d00e2dfb14d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "",
+          "credit_id": "648d2b69263462012d49aecd",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1404925,
+          "known_for_department": "Acting",
+          "name": "鄧兆尊",
+          "original_name": "鄧兆尊",
+          "popularity": 0.8115,
+          "profile_path": "/nveZl7aShOzIuzZLovSOszv4Kyk.jpg",
+          "character": "",
+          "credit_id": "648d2b6fc2ff3d00c5997b3f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "648d2b75263462012d49aedb",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "648d2b94c2ff3d0139ad99f5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "648d2b9c263462010cbb53cc",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1576140,
+          "known_for_department": "Acting",
+          "name": "顏國樑",
+          "original_name": "顏國樑",
+          "popularity": 0.8685,
+          "profile_path": "/baMCXrJr1SLTjpuNC33ZDnZJHme.jpg",
+          "character": "",
+          "credit_id": "648d2ba242bf010101bdee33",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "648d2ba8263462014e5767e6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "",
+          "credit_id": "648d2bb4263462012d49af11",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "648d2bbac2ff3d00ffbaca56",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "",
+          "credit_id": "648d2bc32f8d09011d23787e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223046,
+          "known_for_department": "Acting",
+          "name": "劉愷威",
+          "original_name": "劉愷威",
+          "popularity": 1.5313,
+          "profile_path": "/zU4ZgnWcsjPx7eTO2wLUf5z5H3c.jpg",
+          "character": "",
+          "credit_id": "648d2bce559d2200c5760f08",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "",
+          "credit_id": "648d2bd4559d220139bd1bc2",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146654,
+          "known_for_department": "Acting",
+          "name": "鐘嘉欣",
+          "original_name": "鐘嘉欣",
+          "popularity": 1.7664,
+          "profile_path": "/ao0Hei6czNVCJq1m8n0lRFk9SqG.jpg",
+          "character": "",
+          "credit_id": "648d2bdbc2ff3d0139ad9a32",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "",
+          "credit_id": "648d2be2c2ff3d0139ad9a37",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1832364,
+          "known_for_department": "Acting",
+          "name": "蕭亮",
+          "original_name": "蕭亮",
+          "popularity": 0.5912,
+          "profile_path": "/h8yfcBIbCdpmY0ADtG5ZA4WqQTI.jpg",
+          "character": "",
+          "credit_id": "648d2bea559d2200e205bb7a",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "648d2c5dc2ff3d00c5997c08",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "648d2c6426346200eb7593cb",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394647,
+          "known_for_department": "Acting",
+          "name": "尤程",
+          "original_name": "尤程",
+          "popularity": 0.3978,
+          "profile_path": "/sbRQnzloQtXysCRut2pYR8oGYZ.jpg",
+          "character": "",
+          "credit_id": "648d2c70c3c891014ebd2d29",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1371592,
+          "known_for_department": "Acting",
+          "name": "劉玉翠",
+          "original_name": "劉玉翠",
+          "popularity": 1.1847,
+          "profile_path": "/rJXPj54Qq94ihTwJEbScLBM3HLi.jpg",
+          "character": "",
+          "credit_id": "648d2c762f8d09011d23791f",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2345614,
+          "known_for_department": "Acting",
+          "name": "岑寶兒",
+          "original_name": "岑寶兒",
+          "popularity": 0.4707,
+          "profile_path": "/jz507xk9usE4j7ORtU2HW7GxTzR.jpg",
+          "character": "",
+          "credit_id": "648d2c80559d220139bd1c6a",
+          "order": 28
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/02p4jgg",
+      "freebase_id": "/en/virtues_of_harmony_ii",
+      "tvdb_id": 81377,
+      "tvrage_id": 14448,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "皆大欢喜 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Virtues Of Harmony II",
+          "type": "情景喜剧"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "皆大歡喜II",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Virtues Of Harmony 2",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

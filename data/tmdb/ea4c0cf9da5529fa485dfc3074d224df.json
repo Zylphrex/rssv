@@ -1,0 +1,182 @@
+{
+  "canonical_series_id": 1115,
+  "title": "收夜的美食家",
+  "english_title": "Late Night Foodie",
+  "normalized_key": "收夜的美食家",
+  "md5": "ea4c0cf9da5529fa485dfc3074d224df",
+  "matched": true,
+  "query": "收夜的美食家",
+  "query_source": "title",
+  "tmdb_id": 344798,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10764,
+          99
+        ],
+        "id": 344798,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "收夜的美食家",
+        "overview": "疫情後，打工仔一旦OT收夜，街上還有甚麼餐廳可以光顧？范卓賢（Jacky）與曾傲棐（Arvin）化身「收夜的美食家」，走訪香港各區晚上9點後仍然熱鬧營業的中式、日式、美式、韓式及港式食肆，除介紹深夜美食外，亦訪問小店老闆了解他們的故事，並邀好友作飯腳。節目另設小環節，分享主持們方便快捷的神秘食法。",
+        "popularity": 0.2171,
+        "poster_path": "/627EdwVdBXLLGTr4xO06e1RzZOk.jpg",
+        "first_air_date": "2026-11-23",
+        "softcore": false,
+        "name": "收夜的美食家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2026-11-23",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      },
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/late-night-foodie",
+    "id": 344798,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-12-08",
+    "last_episode_to_air": {
+      "id": 8222767,
+      "name": "今晚要食雞",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-09",
+      "episode_number": 13,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 344798,
+      "still_path": null
+    },
+    "name": "收夜的美食家",
+    "next_episode_to_air": {
+      "id": 8222769,
+      "name": "性價比之選",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-10",
+      "episode_number": 14,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 344798,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "收夜的美食家",
+    "overview": "疫情後，打工仔一旦OT收夜，街上還有甚麼餐廳可以光顧？范卓賢（Jacky）與曾傲棐（Arvin）化身「收夜的美食家」，走訪香港各區晚上9點後仍然熱鬧營業的中式、日式、美式、韓式及港式食肆，除介紹深夜美食外，亦訪問小店老闆了解他們的故事，並邀好友作飯腳。節目另設小環節，分享主持們方便快捷的神秘食法。",
+    "popularity": 0.2171,
+    "poster_path": "/627EdwVdBXLLGTr4xO06e1RzZOk.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-11-23",
+        "episode_count": 15,
+        "id": 562630,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6344878,
+          "known_for_department": "Acting",
+          "name": "曾傲棐",
+          "original_name": "曾傲棐",
+          "popularity": 0.0122,
+          "profile_path": null,
+          "character": "Self - Host",
+          "credit_id": "6b14ad652d7ca7e19fd1177d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6224193,
+          "known_for_department": "Acting",
+          "name": "范卓賢",
+          "original_name": "范卓賢",
+          "popularity": 0.0174,
+          "profile_path": null,
+          "character": "Self - Host",
+          "credit_id": "6b14ada209b6373bb5d11708",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

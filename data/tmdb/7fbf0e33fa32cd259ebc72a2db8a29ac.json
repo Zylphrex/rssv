@@ -1,0 +1,417 @@
+{
+  "canonical_series_id": 241,
+  "title": "七號差館",
+  "english_title": "POLICE STATION NO.7",
+  "normalized_key": "七號差館",
+  "md5": "7fbf0e33fa32cd259ebc72a2db8a29ac",
+  "matched": true,
+  "query": "七號差館",
+  "query_source": "title",
+  "tmdb_id": 96512,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vN4AUzTXfYsJkEL7bB9VMhVkPLw.jpg",
+        "genre_ids": [],
+        "id": 96512,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "七號差館",
+        "overview": "黃英姑（薛家燕）生性樂觀，與女兒孫敏華（汪琳）等一家人自給自足。英與鄰居王志祥（許紹雄）交情甚篤，其子王劍（吳啟華）更把英當作再生母親看待。時下的香港貪汙盛行，在攤檔工作的英因缺債，偶然會替人當替死鬼做償還，坐數日監。一次，英不知就裏，便一口氣答應當替死鬼，結果被人屈成殺人犯，判以死刑。英行刑剪下辮子，吩咐當獄警的祥將之交給華做紀念。英死後冤魂附在辮子上，卻因辮子落在裝有關公像的證物房裏無法出來，一困十數年……\n\n轉眼間劍已長大成人，當上警察，正直的劍因不願貪汙而只能負責看守證物房。劍在證物房翻出英的辮子，二人終相認。當年駕禍給英的葉家聲（張兆輝）升做探長，把關公像重新移位，英冤魂得以重獲自由。英掛念華，劍積極助她尋找華的下落；而劍亦得英的幫助而屢破奇案，許是宿命使然，英找到了華，卻發現華如她一樣被屈做替死鬼……",
+        "popularity": 5.5583,
+        "poster_path": "/AnTBwYK7xdfbh576IiVCf9vfNFS.jpg",
+        "first_air_date": "2004-06-21",
+        "softcore": false,
+        "name": "七號差館",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vN4AUzTXfYsJkEL7bB9VMhVkPLw.jpg",
+    "created_by": [
+      {
+        "id": 122818,
+        "credit_id": "61c4cb473e6f2b00867dff5f",
+        "name": "吳啟華",
+        "original_name": "吳啟華",
+        "gender": 2,
+        "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2004-06-21",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/policestationno7_102416/POLICE-STATION-NO.7",
+    "id": 96512,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-07-23",
+    "last_episode_to_air": {
+      "id": 3195012,
+      "name": "燕暈倒街上被送到醫院，劍往探望，二人冰釋前嫌。光被多方證人出庭指證，光承認所有控罪，被判死刑。聲感不適，往診所檢查，被驗出患了末期癌症。家人接二連三遭遇不測，聲知道鴻運已過。聲感一切乃英所做成，故激憤找英，卻反遭英責是應得的報應。聲終罹患絕症而死，死前一生罪孽像影話戲般逐一重現眼前。英心事了結，投胎轉世。七十年代後期，香港成立了廉政公署，況恐收黑錢一事被揭發，故移民到台灣。而被況設局收了黑錢的燕，為劍誕下麟兒後，到廉署自首，被判入獄。劍一直等待燕出獄，與燕團聚。",
+      "overview": "燕暈倒街上被送到醫院，劍往探望，二人冰釋前嫌。光被多方證人出庭指證，光承認所有控罪，被判死刑。聲感不適，往診所檢查，被驗出患了末期癌症。家人接二聯三遭遇不測，聲知道鴻運已過。聲感一切乃英所做成，故激憤找英，卻反遭英責是應得的報應。聲終罹患絕症而死，死前一生罪孽像影話戲般逐一重現眼前。英心事了結，投胎轉世。七十年代後期，香港成立了廉政公署，況恐收黑錢一事被揭發，故移民到台灣。而被況設局收了黑錢的燕，為劍誕下麟兒後，到廉署自首，被判入獄。劍一直等待燕出獄，與燕團聚。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-07-23",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 96512,
+      "still_path": null
+    },
+    "name": "七號差館",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "七號差館",
+    "overview": "黃英姑（薛家燕）生性樂觀，與女兒孫敏華（汪琳）等一家人自給自足。英與鄰居王志祥（許紹雄）交情甚篤，其子王劍（吳啟華）更把英當作再生母親看待。時下的香港貪汙盛行，在攤檔工作的英因缺債，偶然會替人當替死鬼做償還，坐數日監。一次，英不知就裏，便一口氣答應當替死鬼，結果被人屈成殺人犯，判以死刑。英行刑剪下辮子，吩咐當獄警的祥將之交給華做紀念。英死後冤魂附在辮子上，卻因辮子落在裝有關公像的證物房裏無法出來，一困十數年……\n\n轉眼間劍已長大成人，當上警察，正直的劍因不願貪汙而只能負責看守證物房。劍在證物房翻出英的辮子，二人終相認。當年駕禍給英的葉家聲（張兆輝）升做探長，把關公像重新移位，英冤魂得以重獲自由。英掛念華，劍積極助她尋找華的下落；而劍亦得英的幫助而屢破奇案，許是宿命使然，英找到了華，卻發現華如她一樣被屈做替死鬼……",
+    "popularity": 5.5583,
+    "poster_path": "/AnTBwYK7xdfbh576IiVCf9vfNFS.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-06-21",
+        "episode_count": 25,
+        "id": 138317,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2PpA0L1U5pJJJojtNMsgSI8sXv4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "",
+          "credit_id": "61c4cb5dd861af001b0c884f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "",
+          "credit_id": "61c4cb9621c4ca00627b24f6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "61c4cb9fd861af005ee240f3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 987137,
+          "known_for_department": "Acting",
+          "name": "薛家燕",
+          "original_name": "薛家燕",
+          "popularity": 2.13,
+          "profile_path": "/vaa8WG3iml4ZNbBwXJFiXqtIcyH.jpg",
+          "character": "",
+          "credit_id": "61c4cba863a6950019d78855",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "61c4cbc5ecaef50042a0ee77",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "61c4cbce19ab590096998eec",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "61c4cbdde72fe8001c07fa7f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "61c4cbe60102c90041fe822a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "61c4cbee65e0a2004210548e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "牙医",
+          "credit_id": "621a56c3dd926a004224f9b8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1404925,
+          "known_for_department": "Acting",
+          "name": "鄧兆尊",
+          "original_name": "鄧兆尊",
+          "popularity": 0.8115,
+          "profile_path": "/nveZl7aShOzIuzZLovSOszv4Kyk.jpg",
+          "character": "",
+          "credit_id": "62f1e19b23be46007a149142",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3539382,
+          "known_for_department": "Acting",
+          "name": "汪琳",
+          "original_name": "汪琳",
+          "popularity": 0.9585,
+          "profile_path": "/o67hPHEgcmlTNr3hufE0r6Nt3db.jpg",
+          "character": "",
+          "credit_id": "6431950b1b72940110bdaaba",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "64319512310325009a215a68",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "64319519924ce600b691d9c7",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "",
+          "credit_id": "643195201f98d102a62ae8f9",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64319597e92d8300f46c9231",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "6431959de92d830097c5781a",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1609696,
+          "known_for_department": "Acting",
+          "name": "劉綽琪",
+          "original_name": "劉綽琪",
+          "popularity": 0.7141,
+          "profile_path": "/AjVjo0IVOoGEaKCUzngVmxA47L2.jpg",
+          "character": "",
+          "credit_id": "643195a49a64350689482c32",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626046,
+          "known_for_department": "Acting",
+          "name": "余子明",
+          "original_name": "余子明",
+          "popularity": 1.0169,
+          "profile_path": "/zBUAccv2b7KLFUjU91NA8J7J7KD.jpg",
+          "character": "",
+          "credit_id": "643195aae92d830097c57820",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "Police Station No. 7",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "七號差館",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

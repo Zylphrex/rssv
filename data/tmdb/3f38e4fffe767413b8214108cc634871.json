@@ -1,0 +1,590 @@
+{
+  "canonical_series_id": 794,
+  "title": "播音人",
+  "english_title": "The Radio Tycoon",
+  "normalized_key": "播音人",
+  "md5": "3f38e4fffe767413b8214108cc634871",
+  "matched": true,
+  "query": "播音人",
+  "query_source": "title",
+  "tmdb_id": 109974,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iJdL1PmXy9TjPvXffGsPKuoXlv5.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109974,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "播音人",
+        "overview": "韋業昌（周潤發 飾）自小與母親彩姐（南紅 飾）相依為命，後來獲海外進修法律，學成歸來。彩姐早前租其家豫多位在電台工作的街坊，包括裝作風流的太子佳（羅浩楷 飾），常扮演孩子聲的阿紅（莊文清 飾）、風騷的阿娟（劉雅麗 飾）等，大家相處和諧，各人亦有不同個性。與昌同屋自小成長的呂熙（苗僑偉 飾）有次幸獲電台聘約，昌與他一起往電台時與電台女播音員歐若芷（趙雅芝 飾）相識，二人產生好感。身為節目總監的陸小姐（程可為 飾），暗戀歐若芷的播音王子蕭文駿（蕭亮 飾）……",
+        "popularity": 11.2157,
+        "poster_path": "/fV9X946dtA7GZFXbI9TxxvXgrbu.jpg",
+        "first_air_date": "1983-01-03",
+        "softcore": false,
+        "name": "播音人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4l08XfwTaIs37sZKia9MoAacjkM.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10765
+        ],
+        "id": 29716,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "アンドロイド・アナ MAICO 2010",
+        "overview": "",
+        "popularity": 6.2992,
+        "poster_path": "/sfOa0AuW6hurtSzRdglCmxXL8S6.jpg",
+        "first_air_date": "1998-04-06",
+        "softcore": false,
+        "name": "機器人播音員",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nxMzc1UmDnkQlF8B8G2moGbAuB2.jpg",
+        "genre_ids": [],
+        "id": 324838,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "播音人 (數碼修復版)",
+        "overview": "",
+        "popularity": 5.6211,
+        "poster_path": "/kdWNe7q472aklRY1I6mkgWrqtUi.jpg",
+        "first_air_date": "1983-01-03",
+        "softcore": false,
+        "name": "播音人 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 320417,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "播音人",
+        "overview": "",
+        "popularity": 0.0256,
+        "poster_path": "/j42mnRycGGe0LthRoiD6QLovl8R.jpg",
+        "first_air_date": "1998-08-10",
+        "softcore": false,
+        "name": "播音人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 20862,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "Right Frequency",
+        "overview": "",
+        "popularity": 0.058,
+        "poster_path": "/j42mnRycGGe0LthRoiD6QLovl8R.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Right Frequency",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iJdL1PmXy9TjPvXffGsPKuoXlv5.jpg",
+    "created_by": [
+      {
+        "id": 1169116,
+        "credit_id": "65987f471d1bf4025edd7393",
+        "name": "邱家雄",
+        "original_name": "Yau Kar-Hung",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1983-01-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/radiotycoonthe0001_115835/THE-RADIO-TYCOON/",
+    "id": 109974,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1983-02-11",
+    "last_episode_to_air": {
+      "id": 3203529,
+      "name": "第 30 集",
+      "overview": "家英突被槍殺而死，傷痕纍纍，各人均有嫌疑，李探長更懷疑兇手不止一人，於是派手下在甄家大屋內搜查證據，並在花瓶內發現藏有手槍。\n\n家傑知悉珠女行蹤，大喜過望，自動到警局自首，希望能洗脱罪名，而珠女亦答應出庭作證。\n\n手槍經化驗後，證明有呂熙及素宜指紋，李探長將兩人拘控，而家傑亦因當晚曾潛入甄家，用刀刺家英，同被控意圖謀殺。\n\n娟對鍇一往情深，鍇詐稱到加拿大發展，騙取娟鉅款逃去，令娟傷心不已。\n\n若芷對業昌説出家英被槍殺當晚曾到甄家，見家英身受重傷，若芷難掩心頭憤恨，用石塊擊向家英，家英當場死去，若芷承認殺死家英，在業昌陪同下到警局自首。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1983-02-11",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 41,
+      "season_number": 1,
+      "show_id": 109974,
+      "still_path": null
+    },
+    "name": "播音人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "播音人",
+    "overview": "韋業昌（周潤發 飾）自小與母親彩姐（南紅 飾）相依為命，後來獲海外進修法律，學成歸來。彩姐早前租其家豫多位在電台工作的街坊，包括裝作風流的太子佳（羅浩楷 飾），常扮演孩子聲的阿紅（莊文清 飾）、風騷的阿娟（劉雅麗 飾）等，大家相處和諧，各人亦有不同個性。與昌同屋自小成長的呂熙（苗僑偉 飾）有次幸獲電台聘約，昌與他一起往電台時與電台女播音員歐若芷（趙雅芝 飾）相識，二人產生好感。身為節目總監的陸小姐（程可為 飾），暗戀歐若芷的播音王子蕭文駿（蕭亮 飾）……",
+    "popularity": 11.2157,
+    "poster_path": "/fV9X946dtA7GZFXbI9TxxvXgrbu.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1983-01-03",
+        "episode_count": 30,
+        "id": 162976,
+        "name": "第 1 季",
+        "overview": "韋業昌（周潤發飾），年少有為，獲委任為新電台行政經理不久即鋒芒畢露。當他叱吒風雲之際，忽傳出他乃是大股東甄汝軒（關海山飾）的私生子，此事震撼整個播音界。自從昌身分被洩露後，即被捲入甄家奪產的漩渦。甄家英（馮淬帆飾）欲獨吞家產，不惜千方百計陷害昌，令昌的事業危機重重。另外，昌鍾情著名播音員歐若芷（趙雅芝飾），二人正欲訂婚之時，芷的父親被報界爆出實為毒梟，再度震撼播音界。",
+        "poster_path": "/fV9X946dtA7GZFXbI9TxxvXgrbu.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619,
+          "known_for_department": "Acting",
+          "name": "周潤發",
+          "original_name": "周潤發",
+          "popularity": 4.7745,
+          "profile_path": "/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg",
+          "character": "",
+          "credit_id": "5fa650e8ffc9de003d883217",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 327585,
+          "known_for_department": "Acting",
+          "name": "趙雅芝",
+          "original_name": "趙雅芝",
+          "popularity": 1.9024,
+          "profile_path": "/tCaMjfyoDronfODreMxusKfQyj.jpg",
+          "character": "",
+          "credit_id": "5fa650f48c7b0f0040781407",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "",
+          "credit_id": "62bb1adb229ae21212d4848a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "",
+          "credit_id": "62bb1ae43d43e013f84af74d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "6441362ccee2f6044b356282",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1285082,
+          "known_for_department": "Acting",
+          "name": "南紅",
+          "original_name": "南紅",
+          "popularity": 1.423,
+          "profile_path": "/qhFqUwlupveSWi8KOpJqwQLiGZD.jpg",
+          "character": "",
+          "credit_id": "64413633d35dea04d9fa59b5",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 62419,
+          "known_for_department": "Acting",
+          "name": "馮淬帆",
+          "original_name": "馮淬帆",
+          "popularity": 2.4896,
+          "profile_path": "/sZ4TS9qoRReLKIMx0pprh0Basw0.jpg",
+          "character": "",
+          "credit_id": "6441363dd35dea02fcfa54be",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "",
+          "credit_id": "64413645b3f6f502fc9d6575",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1140989,
+          "known_for_department": "Acting",
+          "name": "黃淑儀",
+          "original_name": "黃淑儀",
+          "popularity": 1.7114,
+          "profile_path": "/kdq98Xdx8yfUuhPZIHbRHrqnk3n.jpg",
+          "character": "",
+          "credit_id": "6441364dcee2f6049f355d7c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1710517,
+          "known_for_department": "Acting",
+          "name": "藍天",
+          "original_name": "Lam Tin",
+          "popularity": 0.6716,
+          "profile_path": "/aQ52lthSjPWo47qHBteLp3vLTBd.jpg",
+          "character": "",
+          "credit_id": "644136a2b3f6f5055a9d6537",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "",
+          "credit_id": "644136b7cee2f6044b3562be",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415775,
+          "known_for_department": "Acting",
+          "name": "莊文清",
+          "original_name": "莊文清",
+          "popularity": 0.7624,
+          "profile_path": "/3ZaopDcvWVuw06R6FRZ4HLkJIXB.jpg",
+          "character": "",
+          "credit_id": "644136bee2bca804b542cd16",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "644136c4cee2f6049f355db6",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1832364,
+          "known_for_department": "Acting",
+          "name": "蕭亮",
+          "original_name": "蕭亮",
+          "popularity": 0.5912,
+          "profile_path": "/h8yfcBIbCdpmY0ADtG5ZA4WqQTI.jpg",
+          "character": "",
+          "credit_id": "644136cbb3f6f505269d65b1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "644136d2e2bca8050942ced0",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "644136dffcec2e0465d8e62a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "644136f1fcec2e0491d8e6b6",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "644136f9cee2f602fb35625f",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "64413700d35dea04adfa5ab5",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548616,
+          "known_for_department": "Acting",
+          "name": "林俊賢",
+          "original_name": "林俊賢",
+          "popularity": 1.3258,
+          "profile_path": "/iSZ7ggcTeJJDySVWEu8Or3VqQM4.jpg",
+          "character": "",
+          "credit_id": "64413708cee2f6049f355ddb",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "6441371d651fcf04dc9bffad",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "",
+          "credit_id": "64413724fcec2e04bdd8e476",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1319283,
+          "known_for_department": "Acting",
+          "name": "陸應康",
+          "original_name": "陸應康",
+          "popularity": 0.7582,
+          "profile_path": "/aLwRX7hncWcQygglzaWGSm5BGKo.jpg",
+          "character": "",
+          "credit_id": "6441372bd35dea02fcfa5530",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3643608,
+          "known_for_department": "Acting",
+          "name": "麥景婷",
+          "original_name": "麦景婷",
+          "popularity": 0.8212,
+          "profile_path": "/yvopyF74KPf8dzI1XJwLqRTxBUk.jpg",
+          "character": "",
+          "credit_id": "64413732fcec2e04e9d8e3de",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "64413739d35dea04adfa5ace",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a4e22de6b0a50921040b",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Radio Tycoon",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

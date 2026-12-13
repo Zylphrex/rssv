@@ -1,0 +1,381 @@
+{
+  "canonical_series_id": 356,
+  "title": "蘇乞兒",
+  "english_title": "The Legend of Master So (1982)",
+  "normalized_key": "蘇乞兒",
+  "md5": "206a473c886cb52376473c05c7c62b92",
+  "matched": true,
+  "query": "蘇乞兒",
+  "query_source": "title",
+  "tmdb_id": 101335,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uKKwgjEPPvd6vvQ9XYIrfVL58cH.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 101335,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "蘇乞兒",
+        "overview": "清末民初，廣州兩大武館，蘇家館與萬家館時起衝突。但蘇家獨子燦（周潤發飾）與萬家幼子鐵豪（劉德華飾）卻成莫逆。\n\n二人因緣際會結識馬坤（苗僑偉飾）及蕭玲（米雪飾），坤遭人陷害，收監等待處死。玲急找燦、豪，二人往劫獄，救出坤。燦父因比服下「寧神丸」中毒身亡，燦被誣弒父，還押收監。玲本與燦相戀，但為救燦而失身於鄧隊長。另一方面，坤施計帶燦逃獄。\n\n燦以為玲水性楊花，與坤、豪往省城發展，吃盡苦頭。燦得陳盈盈（陳秀珠飾）從旁鼓勵，終在泉伯協助下開辦武館，卻招來當地武館諸多留難。玲來到省城遇坤，坤向玲吐露愛意，玲知燦對己誤會太深，坦然接受坤好意。燦偶從鄧隊長口中得悉當年真相，欲找玲冰釋前嫌，但玲已答應坤之婚事，燦內心悲痛，毅然向盈盈求婚。\n\n坤被鄧隊長利用偷取軍事藍圖，而藍圖卻輾轉落在燦手上，玲又搜得坤與日本人合謀之罪證，豪亦因誤會被坤打死，坤約燦決一死戰，燦悲憤交集，誓要替豪報仇。",
+        "popularity": 4.7194,
+        "poster_path": "/oD7FZWh2jsCvRryQpBH2UbukOzy.jpg",
+        "first_air_date": "1982-09-27",
+        "softcore": false,
+        "name": "蘇乞兒",
+        "vote_average": 8.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/twF8h5BFrZOhNqYBMjeIaM7HEKB.jpg",
+        "genre_ids": [],
+        "id": 324843,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "蘇乞兒 (數碼修復版)",
+        "overview": "",
+        "popularity": 3.3856,
+        "poster_path": "/edd6Ojp3fy1gHn65ApalJt1Amrz.jpg",
+        "first_air_date": "1982-09-27",
+        "softcore": false,
+        "name": "蘇乞兒 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x9H3mTqaBhSzH6Wo4comAW1X4ZY.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 122657,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "醉拳苏乞儿",
+        "overview": "民國初年，廣東落溪鎮\"大蘇記\"老闆蘇燦本為當地一霸，生性不羈，沉迷武學，並因酒廠之事與當地斧頭幫結下冤仇。當地洪鷹拳館的大小姐，從國外留學歸來的洪綺蓮是他的未婚妻。蘇燦本過著富裕逍遙的日子，在遭遇到斧頭黑幫的糾纏、洋人買辦史密斯的陰謀、因為自己的過錯而使戀人洪綺蓮的離去等等困難後，終於在淪為乞丐的流落地--湖南長沙鎮再度雄起。在朋友餘楓、父親蘇貴、摯友兼情敵鐵橋三等人的傾力幫助下，使自己的品德、武功不斷提升，其匡扶正義的豪舉，同鐵橋三一起名震廣東，被民眾推選為廣東十虎之一。其自強不息，終於另闢武學新境界，創出醉拳的聲威，使其成為真正受人敬重的一代武林宗師。",
+        "popularity": 2.7215,
+        "poster_path": "/7nBbYGIBwRPZuTN37AyexfElpOt.jpg",
+        "first_air_date": "2003-01-13",
+        "softcore": false,
+        "name": "醉拳蘇乞兒",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uKKwgjEPPvd6vvQ9XYIrfVL58cH.jpg",
+    "created_by": [
+      {
+        "id": 1193744,
+        "credit_id": "65948a3a944a5749ed1f3d04",
+        "name": "伍潤泉",
+        "original_name": "Thomas Ng Yun-Chuen",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1982-09-27",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/legendofmastersothe0001_125291/THE-LEGEND-OF-MASTER-SO/",
+    "id": 101335,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1982-10-22",
+    "last_episode_to_air": {
+      "id": 2451278,
+      "name": "第 20 集",
+      "overview": "馬坤命乞丐將鐵豪屍體送返，並交一信豫蘇燦，約定翌日在山下決一死戰，蘇燦悲憤交集，誓要替鐵豪報仇。\n\n盈盈知蘇燦只愛蕭玲一人，求蕭玲勸蘇燦不要前去應戰，蕭玲頷首應允。\n\n蕭玲獨自往山下找馬坤，深疚過往對他未盡妻子之責，希望與馬坤重新結為夫婦，並共飲合巹酒，不料蕭玲在酒中下毒，馬坤早料她有此一著，並未將酒喝下，但蕭玲旋即毒發身亡。\n\n蘇燦為與馬坤決戰之事，心煩意亂，遂到法華寺與大師傾談，盈盈生怕蘇燦此去不回，傷心痛哭，無奈蘇燦去意已決，忍痛分別。\n\n盈盈深愛蘇燦，獨自往法華寺鄰近的庵堂內，兩度寫信勸蘇燦不要應戰，但蘇燦在寺中喝至爛醉如泥，未有回信，盈盈心灰意冷，決定落髮為尼。\n\n蘇燦與馬坤決鬥，最後結局當然是邪不能勝正。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1982-10-22",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 101335,
+      "still_path": null
+    },
+    "name": "蘇乞兒",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "蘇乞兒",
+    "overview": "清末民初，廣州兩大武館，蘇家館與萬家館時起衝突。但蘇家獨子燦（周潤發飾）與萬家幼子鐵豪（劉德華飾）卻成莫逆。\n\n二人因緣際會結識馬坤（苗僑偉飾）及蕭玲（米雪飾），坤遭人陷害，收監等待處死。玲急找燦、豪，二人往劫獄，救出坤。燦父因比服下「寧神丸」中毒身亡，燦被誣弒父，還押收監。玲本與燦相戀，但為救燦而失身於鄧隊長。另一方面，坤施計帶燦逃獄。\n\n燦以為玲水性楊花，與坤、豪往省城發展，吃盡苦頭。燦得陳盈盈（陳秀珠飾）從旁鼓勵，終在泉伯協助下開辦武館，卻招來當地武館諸多留難。玲來到省城遇坤，坤向玲吐露愛意，玲知燦對己誤會太深，坦然接受坤好意。燦偶從鄧隊長口中得悉當年真相，欲找玲冰釋前嫌，但玲已答應坤之婚事，燦內心悲痛，毅然向盈盈求婚。\n\n坤被鄧隊長利用偷取軍事藍圖，而藍圖卻輾轉落在燦手上，玲又搜得坤與日本人合謀之罪證，豪亦因誤會被坤打死，坤約燦決一死戰，燦悲憤交集，誓要替豪報仇。",
+    "popularity": 4.7194,
+    "poster_path": "/oD7FZWh2jsCvRryQpBH2UbukOzy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-09-27",
+        "episode_count": 20,
+        "id": 146729,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/oD7FZWh2jsCvRryQpBH2UbukOzy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "陈盈盈",
+          "credit_id": "5f771eddd18fb900358eb9ab",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "character": "万铁豪",
+          "credit_id": "5f771ec3532acb0038766cba",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "马坤",
+          "credit_id": "5f771ef9d4d5090034086b54",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "萧毅",
+          "credit_id": "5f771f43d4d509003207a2b4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619,
+          "known_for_department": "Acting",
+          "name": "周潤發",
+          "original_name": "周潤發",
+          "popularity": 4.7745,
+          "profile_path": "/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg",
+          "character": "苏灿",
+          "credit_id": "5f771eb258efd30037b6867d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64384,
+          "known_for_department": "Acting",
+          "name": "米雪",
+          "original_name": "米雪",
+          "popularity": 2.6639,
+          "profile_path": "/l5uVP500buTFpF8bX3Gx8Bu2dK8.jpg",
+          "character": "萧玲",
+          "credit_id": "5f771f269a64350036a256ad",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65971,
+          "known_for_department": "Acting",
+          "name": "石堅",
+          "original_name": "石堅",
+          "popularity": 3.9097,
+          "profile_path": "/aFf4n1OvDtCgrI4i3dNJktAaHkv.jpg",
+          "character": "苏松轩",
+          "credit_id": "642c5e349cc67b05bf7098b2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1359902,
+          "known_for_department": "Acting",
+          "name": "劉雅麗",
+          "original_name": "劉雅麗",
+          "popularity": 1.0674,
+          "profile_path": "/1BaWJZ336qChlhDst3JBE4oX8n8.jpg",
+          "character": "",
+          "credit_id": "644302050582240513324190",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "64430213651fcf04889cc206",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "",
+          "credit_id": "6443021ccee2f6044b363bf5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "64430223fcec2e02fcd9c91e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6443022cd35dea0505fb2298",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0245664",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q7746749",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "The Legend of Master So",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Legend of Master So",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tửu Quyền Tô Khất Nhi",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

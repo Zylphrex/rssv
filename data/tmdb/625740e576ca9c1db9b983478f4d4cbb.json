@@ -1,0 +1,179 @@
+{
+  "canonical_series_id": 908,
+  "title": "鮮浪潮。語",
+  "english_title": "We are from Fresh Wave",
+  "normalized_key": "鮮浪潮語",
+  "md5": "625740e576ca9c1db9b983478f4d4cbb",
+  "matched": true,
+  "query": "We are from Fresh Wave",
+  "query_source": "english_title",
+  "tmdb_id": 210097,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fwOr03A8Qb99KfssAwbqobkFVeV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 210097,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "鲜浪潮·语",
+        "overview": "",
+        "popularity": 0.0477,
+        "poster_path": "/3wAfy6O3aHw6BcIKKr8EhI4P9do.jpg",
+        "first_air_date": "2017-05-01",
+        "softcore": false,
+        "name": "鲜浪潮·语",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fwOr03A8Qb99KfssAwbqobkFVeV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2017-05-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 210097,
+    "in_production": true,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2021-08-16",
+    "last_episode_to_air": {
+      "id": 3951403,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-08-16",
+      "episode_number": 1,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 4,
+      "show_id": 210097,
+      "still_path": null
+    },
+    "name": "鲜浪潮·语",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 4,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "鲜浪潮·语",
+    "overview": "",
+    "popularity": 0.0477,
+    "poster_path": "/3wAfy6O3aHw6BcIKKr8EhI4P9do.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-05-01",
+        "episode_count": 1,
+        "id": 308405,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-05-13",
+        "episode_count": 1,
+        "id": 308406,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-07-03",
+        "episode_count": 1,
+        "id": 308407,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-08-16",
+        "episode_count": 1,
+        "id": 308408,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "We Are From Fresh Wave",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "We are from Fresh Wave"
+}

@@ -1,0 +1,354 @@
+{
+  "canonical_series_id": 1242,
+  "title": "人類觀察學",
+  "english_title": "People Watching Variety Program: Monitoring",
+  "normalized_key": "人類觀察學",
+  "md5": "4d9b80886d2bf50d0843e29cf3601cf6",
+  "matched": true,
+  "query": "人類觀察學",
+  "query_source": "title",
+  "tmdb_id": 107105,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rYeKiipRh2NgLs7a3Vlu6h8H9W3.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 107105,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ニンゲン観察バラエティ モニタリング",
+        "overview": "“如果我是XX，你會怎麼做？”《人類觀察學》是一個有關率直反應概念題材的節目，它採訪了大街上的素人以及名人，並利用隱藏攝像頭捕捉被觀察者的反應。例如，如果一個受歡迎的名人打扮成普通的店員會怎樣呢？或者當一個略為微醉的丈夫決定問妻子是否愛他時，會發生什麼事情？她的反應會是什麼？她又會否作出回應？在這個節目裡，人們的坦率反應屢屢超乎想像。",
+        "popularity": 26.7445,
+        "poster_path": "/68V209IpGr3ulBHWFrdiz3GWZ7o.jpg",
+        "first_air_date": "2012-10-24",
+        "softcore": false,
+        "name": "人類觀察學",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5tPoBC5EyLt3B13kPw4TDBA6h5c.jpg",
+        "genre_ids": [],
+        "id": 318050,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "人類觀察學",
+        "overview": "“如果我是XX，你會怎麼做？”《人類觀察學》是一個有關率直反應概念題材的節目，它採訪了大街上的素人以及名人，並利用隱藏攝像頭捕捉被觀察者的反應。例如，如果一個受歡迎的名人打扮成普通的店員會怎樣呢？或者當一個略為微醉的丈夫決定問妻子是否愛他時，會發生什麼事情？她的反應會是什麼？她又會否作出回應？在這個節目裡，人們的坦率反應屢屢超乎想像。",
+        "popularity": 0.0891,
+        "poster_path": "/qVCbPal7uRDFz6u4GdG76TbRgiM.jpg",
+        "first_air_date": "2020-09-20",
+        "softcore": false,
+        "name": "人類觀察學",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/rYeKiipRh2NgLs7a3Vlu6h8H9W3.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      110
+    ],
+    "first_air_date": "2012-10-24",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.tbs.co.jp/monitoring-golden/",
+    "id": 107105,
+    "in_production": true,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2020-12-03",
+    "last_episode_to_air": {
+      "id": 2556096,
+      "name": "第 37 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-12-03",
+      "episode_number": 37,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 9,
+      "show_id": 107105,
+      "still_path": null
+    },
+    "name": "人類觀察學",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 160,
+        "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
+        "name": "TBS",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 266,
+    "number_of_seasons": 9,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "ニンゲン観察バラエティ モニタリング",
+    "overview": "“如果我是XX，你會怎麼做？”《人類觀察學》是一個有關率直反應概念題材的節目，它採訪了大街上的素人以及名人，並利用隱藏攝像頭捕捉被觀察者的反應。例如，如果一個受歡迎的名人打扮成普通的店員會怎樣呢？或者當一個略為微醉的丈夫決定問妻子是否愛他時，會發生什麼事情？她的反應會是什麼？她又會否作出回應？在這個節目裡，人們的坦率反應屢屢超乎想像。",
+    "popularity": 26.7445,
+    "poster_path": "/68V209IpGr3ulBHWFrdiz3GWZ7o.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2012-10-24",
+        "episode_count": 9,
+        "id": 158334,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2013-01-09",
+        "episode_count": 28,
+        "id": 171910,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2014-01-09",
+        "episode_count": 21,
+        "id": 171911,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2015-01-15",
+        "episode_count": 25,
+        "id": 171912,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-01-14",
+        "episode_count": 36,
+        "id": 171913,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-01-12",
+        "episode_count": 37,
+        "id": 171914,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-01-02",
+        "episode_count": 37,
+        "id": 171915,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 7,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-01-02",
+        "episode_count": 36,
+        "id": 171916,
+        "name": "第 8 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 8,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-01-02",
+        "episode_count": 37,
+        "id": 171917,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 9,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2734631,
+          "known_for_department": "Acting",
+          "name": "吉田敬",
+          "original_name": "Takashi Yoshida",
+          "popularity": 0.3882,
+          "profile_path": "/gzs3tnPlwSccVeSWAtU2V2ODHCs.jpg",
+          "character": "",
+          "credit_id": "5f2d6718cdbaff0036a4f6e4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1111225,
+          "known_for_department": "Acting",
+          "name": "內藤大湖",
+          "original_name": "DAIGO",
+          "popularity": 0.8373,
+          "profile_path": "/dBR9J6CKXcyVZgX5uq9GSF4kyTO.jpg",
+          "character": "",
+          "credit_id": "5f2d6258cdbaff0034a4f26b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 544087,
+          "known_for_department": "Acting",
+          "name": "小泉孝太郎",
+          "original_name": "小泉孝太郎",
+          "popularity": 1.7803,
+          "profile_path": "/5BpUwwuH8Q7kZlnF7R6eEcwa3us.jpg",
+          "character": "",
+          "credit_id": "5f2d675113af5f00347b5232",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80865,
+          "known_for_department": "Acting",
+          "name": "笹野高史",
+          "original_name": "笹野高史",
+          "popularity": 2.4475,
+          "profile_path": "/172tux6gIAzCP1quDE0KqrUzNQL.jpg",
+          "character": "",
+          "credit_id": "5f2d676ccdbaff0036a4f75f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2721112,
+          "known_for_department": "Acting",
+          "name": "ハリセンボン",
+          "original_name": "ハリセンボン",
+          "popularity": 0.2663,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "5f2d67ad81da3900372caa05",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556786,
+          "known_for_department": "Acting",
+          "name": "近藤春菜",
+          "original_name": "近藤春菜",
+          "popularity": 0.7985,
+          "profile_path": "/iG5NruhI6fbrPgdqOOTTVcTZ7JS.jpg",
+          "character": "",
+          "credit_id": "5f2d67f60372640037844769",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1791795,
+          "known_for_department": "Acting",
+          "name": "箕輪はるか",
+          "original_name": "箕輪はるか",
+          "popularity": 0.3942,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "5f2d6806a9117f0036af92d1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2201144,
+          "known_for_department": "Acting",
+          "name": "片岡直人",
+          "original_name": "NAOTO",
+          "popularity": 0.6606,
+          "profile_path": "/pnmdxh3VMsjeeTy8iLw3pLiKcaB.jpg",
+          "character": "",
+          "credit_id": "5f2d682acdbaff0034a4fdd6",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt2873144",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 403276,
+      "tvrage_id": null,
+      "wikidata_id": "Q11325062",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "Ningen kansatsu Baraeti Monitaringu",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

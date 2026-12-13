@@ -1,0 +1,470 @@
+{
+  "canonical_series_id": 533,
+  "title": "我們遇見的奇蹟",
+  "english_title": "The Miracle We Met",
+  "normalized_key": "我們遇見的奇蹟",
+  "md5": "3220a9b8cd0968d42753d3839bceb0cf",
+  "matched": true,
+  "query": "我們遇見的奇蹟",
+  "query_source": "title",
+  "tmdb_id": 78446,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/512YPXC9TXUq9g9DaIABcPkOCws.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 78446,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "우리가 만난 기적",
+        "overview": "此劇講述兩名同名同姓的男子在車禍後，其中一人的靈魂居然跑到另一個人內，產生一體兩魂而演變成為兩個家庭的男主人的故事。",
+        "popularity": 5.2169,
+        "poster_path": "/3LLwUl2esQJNN5xmMuSqrIhuUBh.jpg",
+        "first_air_date": "2018-04-02",
+        "softcore": false,
+        "name": "我們遇見的奇蹟",
+        "vote_average": 7.8,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/512YPXC9TXUq9g9DaIABcPkOCws.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2018-04-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "http://www.kbs.co.kr/drama/miracle/",
+    "id": 78446,
+    "in_production": false,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2018-05-29",
+    "last_episode_to_air": {
+      "id": 1497974,
+      "name": "第 18 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-05-29",
+      "episode_number": 18,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 62,
+      "season_number": 1,
+      "show_id": 78446,
+      "still_path": "/iyQEO3c5PnGzv2IX4fg6mVjcooV.jpg"
+    },
+    "name": "我們遇見的奇蹟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 342,
+        "logo_path": "/nFmWwUAf2D3iAtizUcmkxufaM0q.png",
+        "name": "KBS2",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "우리가 만난 기적",
+    "overview": "此劇講述兩名同名同姓的男子在車禍後，其中一人的靈魂居然跑到另一個人內，產生一體兩魂而演變成為兩個家庭的男主人的故事。",
+    "popularity": 5.2169,
+    "poster_path": "/3LLwUl2esQJNN5xmMuSqrIhuUBh.jpg",
+    "production_companies": [
+      {
+        "id": 87422,
+        "logo_path": "/yipyNbVGcdyUtss9RtA4i7Zkkey.png",
+        "name": "AStory",
+        "origin_country": "KR"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-04-02",
+        "episode_count": 18,
+        "id": 101692,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3LLwUl2esQJNN5xmMuSqrIhuUBh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 13,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 97024,
+          "known_for_department": "Acting",
+          "name": "金明民",
+          "original_name": "김명민",
+          "popularity": 1.2273,
+          "profile_path": "/aL6Bk0G967ApblXS0RCppCvXAjo.jpg",
+          "character": "Song Hyun-chul (A)",
+          "credit_id": "5ac0a891c3a3682d66000c0d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 232599,
+          "known_for_department": "Acting",
+          "name": "金賢珠",
+          "original_name": "김현주",
+          "popularity": 3.6438,
+          "profile_path": "/AeYZSlVauG1BMJdzfyaw3u5jcyA.jpg",
+          "character": "Sun Hye-jin",
+          "credit_id": "5ac0a8a30e0a260c4a000988",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 980225,
+          "known_for_department": "Acting",
+          "name": "羅美蘭",
+          "original_name": "라미란",
+          "popularity": 2.6428,
+          "profile_path": "/45jkWK6vQpQo32FsbGMSDrZig62.jpg",
+          "character": "Jo Yeon-hwa",
+          "credit_id": "5ac0a8b40e0a260c4a00099f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 150697,
+          "known_for_department": "Acting",
+          "name": "高昌錫",
+          "original_name": "고창석",
+          "popularity": 2.4746,
+          "profile_path": "/zhR1UpGXvh5oEsKNixHHoyfeoZH.jpg",
+          "character": "Song Hyun-chul (B)",
+          "credit_id": "5ac0a8cd0e0a260c2a000a58",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2125528,
+          "known_for_department": "Acting",
+          "name": "約瑟夫·李",
+          "original_name": "Joseph Lee",
+          "popularity": 0.9887,
+          "profile_path": "/77OZFr81qHDJl9JE9xAnsMj7Iuo.jpg",
+          "character": "Geum Sung-moo",
+          "credit_id": "5b9653860e0a26197803397d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1239675,
+          "known_for_department": "Acting",
+          "name": "黃寶羅",
+          "original_name": "황보라",
+          "popularity": 2.3939,
+          "profile_path": "/kYqk3HTZkE5HLvDJC7h1q0usbNl.jpg",
+          "character": "Song Sa-ran",
+          "credit_id": "5ac0a93e92514127200009fe",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1607301,
+          "known_for_department": "Acting",
+          "name": "崔秉默",
+          "original_name": "최병모",
+          "popularity": 1.2027,
+          "profile_path": "/eANEWvYi7yBygB2CjNHgZIX9EmA.jpg",
+          "character": "\"Ttak-pool\" Heo Dong-gu",
+          "credit_id": "5ac0a95b9251412712000948",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1731537,
+          "known_for_department": "Acting",
+          "name": "黃石正",
+          "original_name": "황석정",
+          "popularity": 1.6219,
+          "profile_path": "/MEhgvZBDS890lfCSeUwHxWL3Xh.jpg",
+          "character": "Lim Do-hee",
+          "credit_id": "5ac0a96e0e0a260c14000a06",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1681260,
+          "known_for_department": "Acting",
+          "name": "金煥熙",
+          "original_name": "김환희",
+          "popularity": 1.364,
+          "profile_path": "/j3LPA7qgk12J1rTgojRHiMuKFOF.jpg",
+          "character": "Song Ji-soo",
+          "credit_id": "5ac0a9ae0e0a260c2a000b7b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1199744,
+          "known_for_department": "Acting",
+          "name": "全錫浩",
+          "original_name": "전석호",
+          "popularity": 1.98,
+          "profile_path": "/xMUCuermXrjVNOWDV3gIfpP5yhF.jpg",
+          "character": "Detective Park",
+          "credit_id": "5ac0a9c292514127120009b0",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109646,
+          "known_for_department": "Acting",
+          "name": "尹智慧",
+          "original_name": "윤지혜",
+          "popularity": 1.7045,
+          "profile_path": "/7zePMNGe149OzzsyVCdL0Mx1dT2.jpg",
+          "character": "Kwak Hyo-joo",
+          "credit_id": "5ac0a9d40e0a260c01000ac3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 17127,
+          "known_for_department": "Acting",
+          "name": "鄭錫勇",
+          "original_name": "정석용",
+          "popularity": 1.8753,
+          "profile_path": "/tyTSdGaVKotPmJXGNtz6fXoj8Tc.jpg",
+          "character": "Yook Bang-woo",
+          "credit_id": "5ac0ab67c3a3682d9a000d1f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578102,
+          "known_for_department": "Acting",
+          "name": "金鐘仁",
+          "original_name": "카이",
+          "popularity": 1.949,
+          "profile_path": "/jYBUycbcZMraysP3xa1l9pnPHjY.jpg",
+          "character": "Messenger Ato",
+          "credit_id": "5ac0ab8392514126b0000ce0",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2330965,
+          "known_for_department": "Acting",
+          "name": "裴允京",
+          "original_name": "배윤경",
+          "popularity": 1.2231,
+          "profile_path": "/nuJaxHf4ymigiW76PKbkkqW9INB.jpg",
+          "character": "Sun Hye-Jin (young)",
+          "credit_id": "5cf91373c3a3680b4e21e475",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2327595,
+          "known_for_department": "Production",
+          "name": "오승준",
+          "original_name": "오승준",
+          "popularity": 0.1978,
+          "profile_path": null,
+          "credit_id": "5cf33c37c3a36877582252e2",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2327591,
+          "known_for_department": "Production",
+          "name": "이상백",
+          "original_name": "이상백",
+          "popularity": 0.4655,
+          "profile_path": null,
+          "credit_id": "5cf33b9d0e0a2670bdce283c",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1769578,
+          "known_for_department": "Writing",
+          "name": "白美瓊",
+          "original_name": "Baek Mi-kyung",
+          "popularity": 0.6285,
+          "profile_path": "/kWP4K2Xy0P8Cl8ecftPXni8ERAk.jpg",
+          "credit_id": "5d64c2c3bcf8c90014766f45",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1252022,
+          "known_for_department": "Directing",
+          "name": "李亨民",
+          "original_name": "이형민",
+          "popularity": 0.5913,
+          "profile_path": "/fbZs9CwH8hPiBOK3ciKK9U43lOa.jpg",
+          "credit_id": "5de1c9ccdcb6a300116c6f24",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3908959,
+          "known_for_department": "Directing",
+          "name": "Jo Woong",
+          "original_name": "Jo Woong",
+          "popularity": 0.188,
+          "profile_path": null,
+          "credit_id": "685d094a52a1cf3f7734efe5",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3295321,
+          "known_for_department": "Acting",
+          "name": "강숙",
+          "original_name": "강숙",
+          "popularity": 1.5647,
+          "profile_path": null,
+          "credit_id": "693e970f673d0a74f0780f29",
+          "department": "Writing",
+          "job": "Storyboard"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt8083950",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 345221,
+      "tvrage_id": null,
+      "wikidata_id": "Q48518346",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "TW",
+          "title": "我們相遇的奇蹟",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Miracle That We Met",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "DK",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SE",
+          "rating": "Från 15 år"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FI",
+          "rating": "K16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BE",
+          "rating": "16"
+        }
+      ]
+    }
+  }
+}

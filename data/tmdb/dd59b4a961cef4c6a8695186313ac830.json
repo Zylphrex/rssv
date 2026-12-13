@@ -1,0 +1,503 @@
+{
+  "canonical_series_id": 1015,
+  "title": "棟篤神探",
+  "english_title": "To Catch the Uncatchable",
+  "normalized_key": "棟篤神探",
+  "md5": "dd59b4a961cef4c6a8695186313ac830",
+  "matched": true,
+  "query": "棟篤神探",
+  "query_source": "title",
+  "tmdb_id": 15167,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dgMG0lOjPTxVNpcoBGnnFZ2HQwH.jpg",
+        "genre_ids": [
+          80,
+          35
+        ],
+        "id": 15167,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "棟篤神探",
+        "overview": "探員莫作棟（黃子華 飾）手腳慢、體能差，腦筋可是動的快，智商更是一等一。他破案無數，但冤家路窄，多次碰上保險經紀李慧慧（蔡少芬 飾）。另外，他的朋友兼情敵健身教練詹沾（唐文龍 飾），以及舊同學兼慧的對頭同事羅密歐（魏駿傑 飾）也不約而同的牽涉入多宗案件中。\n\n棟不按牌理出牌，卻又能於細微處看出破綻，叫人拍案稱奇。",
+        "popularity": 10.4692,
+        "poster_path": "/xprCoIfVbRkIThqsXGIs65g5r6f.jpg",
+        "first_air_date": "2004-07-19",
+        "softcore": false,
+        "name": "棟篤神探",
+        "vote_average": 8.4,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dgMG0lOjPTxVNpcoBGnnFZ2HQwH.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2004-07-19",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tocatchtheuncatchable0016_124366/TO-CATCH-THE-UNCATCHABLE/",
+    "id": 15167,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-08-22",
+    "last_episode_to_air": {
+      "id": 2162372,
+      "name": "作棟慧慧共諧聯理",
+      "overview": "作棟昏迷送院，慧慧等擔心不已，大劍對眾人表示作棟的情況與詹霑當日的傷勢相似，若要他甦醒，除非奇蹟再次發生。慧慧仿傚作棟安慰眾人，自己卻暗自悲傷，每天前往醫院照顧作棟。\n\n詹霑出院，帶慧慧前往廟宇「喊驚」，希望能藉此喚醒作棟。慧慧作夢，以為作棟終甦醒過來，後發現只是南柯一夢，頓感失落，萬料不到，此時作棟果然有跡象甦醒。大劍指作棟腦中血塊已移位，眾人靜侍作棟甦醒時刻來臨。\n\n作棟醒來，與慧慧看著別人的孩子，甜蜜地計劃著將來。眾同事在病房中起鬨，並安排好一切要作棟向慧慧求婚，作棟順應眾人意思，慧慧欣然答應。大劍向作棟展示其腦部 X 光照片，説出當中仍有隱憂，作棟雖感難過，卻作出最壞打算，並要求大劍替自己守秘。\n\n並蒂等人為作棟與慧慧擇日結婚，並聲言包辦一切婚禮上大小事項。慧慧向作棟表示自己第一次向流星所許的願望快將達成，作棟卻昏睡過去，慧慧喊不醒作棟，大為驚慌。\n\n眾人浩浩蕩蕩陪伴作棟與慧慧前往拍婚紗照，不料各人準備就緖時，攝影器材卻告壞了，作棟等待攝影師修理器材期間，瞥見門前一小偷正偷銀包，作棟為盡警察責任，窮追小偷。慧慧等見作棟遲遲未回，既焦急又擔心。作棟終將小偷擒獲，慧慧接報頓感安心，並著作棟趕快回來拍照。怎料作棟回程途中，突感天旋地轉。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-08-22",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 15167,
+      "still_path": "/fSylH5dzOWtMrJOgUgXl0o6MCmX.jpg"
+    },
+    "name": "棟篤神探",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "棟篤神探",
+    "overview": "探員莫作棟（黃子華 飾）手腳慢、體能差，腦筋可是動的快，智商更是一等一。他破案無數，但冤家路窄，多次碰上保險經紀李慧慧（蔡少芬 飾）。另外，他的朋友兼情敵健身教練詹沾（唐文龍 飾），以及舊同學兼慧的對頭同事羅密歐（魏駿傑 飾）也不約而同的牽涉入多宗案件中。\n\n棟不按牌理出牌，卻又能於細微處看出破綻，叫人拍案稱奇。",
+    "popularity": 10.4692,
+    "poster_path": "/xprCoIfVbRkIThqsXGIs65g5r6f.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-07-19",
+        "episode_count": 25,
+        "id": 143278,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1vd0ReYFlt4ybQU3mIE8zM4Ngou.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "棟篤神探",
+    "type": "Scripted",
+    "vote_average": 8.4,
+    "vote_count": 7,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110847,
+          "known_for_department": "Acting",
+          "name": "黃子華",
+          "original_name": "黃子華",
+          "popularity": 1.8783,
+          "profile_path": "/7mped66Uz3YHCNFzOiAJRGNK1bW.jpg",
+          "character": "莫作棟",
+          "credit_id": "5e462bc19603310019f60957",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "李慧慧",
+          "credit_id": "5e462bc941465c0016d46e5f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "羅密歐",
+          "credit_id": "5e462bd241465c0016d46e74",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "史高拔",
+          "credit_id": "6355039f43cd5400826716cb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "劉並蒂",
+          "credit_id": "635503fe43cd54007f7741f3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254990,
+          "known_for_department": "Acting",
+          "name": "唐文龍",
+          "original_name": "唐文龍",
+          "popularity": 1.4638,
+          "profile_path": "/1oPPOKKrsrSlAIF3nddfeKnQFSs.jpg",
+          "character": "詹霑",
+          "credit_id": "643a04cb8d22fc0466de8588",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "余大劍",
+          "credit_id": "643a04d28d22fc04bade8667",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224057,
+          "known_for_department": "Acting",
+          "name": "韓君婷",
+          "original_name": "韓君婷",
+          "popularity": 0.667,
+          "profile_path": "/r3CBbVcIDwGeLfgrZ30LeVb9uxu.jpg",
+          "character": "索瑪莉（Mary）",
+          "credit_id": "643a04d942f19f049d1e3e96",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3547534,
+          "known_for_department": "Acting",
+          "name": "伍文生",
+          "original_name": "伍文生",
+          "popularity": 0.4698,
+          "profile_path": "/tL7Ls5uwqnJplzaEmTm2tIeAZMH.jpg",
+          "character": "何偉橋（阿嬌）",
+          "credit_id": "643a05a042f19f04f11e3eec",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "龍慶松（大隻佬）",
+          "credit_id": "643a05a6b6c26404c03990d9",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "程國明（阿明）",
+          "credit_id": "643a05ace329430522f97ba5",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "李佩貞（師奶）",
+          "credit_id": "643a05b2312345049ad80acd",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1832364,
+          "known_for_department": "Acting",
+          "name": "蕭亮",
+          "original_name": "蕭亮",
+          "popularity": 0.5912,
+          "profile_path": "/h8yfcBIbCdpmY0ADtG5ZA4WqQTI.jpg",
+          "character": "周老闆",
+          "credit_id": "643a05b8651fcf05416ec633",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847717,
+          "known_for_department": "Acting",
+          "name": "鄭世豪",
+          "original_name": "鄭世豪",
+          "popularity": 0.5462,
+          "profile_path": "/sez2oMsfGGfJNUxlG1OghvIbqCY.jpg",
+          "character": "Calvin",
+          "credit_id": "643a05be8d22fc02ebde8700",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "Andy",
+          "credit_id": "643a05d6651fcf04e56ec6a2",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1175760,
+          "known_for_department": "Acting",
+          "name": "張雪芹",
+          "original_name": "張雪芹",
+          "popularity": 0.5461,
+          "profile_path": "/cqc2O3uRhvrcatHTwIUm7tleyy.jpg",
+          "character": "Apple",
+          "credit_id": "6a255bee295eaa52fe5a7dfe",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3190539,
+          "known_for_department": "Acting",
+          "name": "葉凱茵",
+          "original_name": "葉凱茵",
+          "popularity": 0.5586,
+          "profile_path": "/stVU34dd6TS85XHcNdBdGYPUUYd.jpg",
+          "character": "Bonnie",
+          "credit_id": "6a255bfac82adaedd61e5c3e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "Cat",
+          "credit_id": "6a255c02aa16c71327c0fdc0",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224028,
+          "known_for_department": "Acting",
+          "name": "李焯寧",
+          "original_name": "李焯寧",
+          "popularity": 0.9082,
+          "profile_path": "/yZeMDOFrtNeaKvWIMprvjYmP7qU.jpg",
+          "character": "Diane",
+          "credit_id": "6a255c107653b5d8511e5c77",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1609695,
+          "known_for_department": "Acting",
+          "name": "李思蓓",
+          "original_name": "李思蓓",
+          "popularity": 1.0943,
+          "profile_path": "/nifNhL4ZSZgVqxyTeD8k9ZGzmKK.jpg",
+          "character": "Eva",
+          "credit_id": "6a255c1df7111e66ac5d1960",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5866426,
+          "known_for_department": "Acting",
+          "name": "林影紅",
+          "original_name": "林影紅",
+          "popularity": 0.1224,
+          "profile_path": "/8RkIbhdcpVq5gIVCo9cQKVN9KxN.jpg",
+          "character": "Fanny",
+          "credit_id": "6a255c2606f1893ae55d19c6",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4615290,
+          "known_for_department": "Acting",
+          "name": "劉深宜",
+          "original_name": "劉深宜",
+          "popularity": 0.3432,
+          "profile_path": "/lkhdbWKxAd3GusKLGf1mho3ZY7D.jpg",
+          "character": "Benny",
+          "credit_id": "6a255c3c78410b04c3ec61c3",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394606,
+          "known_for_department": "Acting",
+          "name": "鍾建文",
+          "original_name": "鍾建文",
+          "popularity": 0.4065,
+          "profile_path": "/jfHM6j1lK2Uh6kWZ4prour1p1cX.jpg",
+          "character": "Derek",
+          "credit_id": "6a255c5541a5e24a69b24686",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3236775,
+          "known_for_department": "Acting",
+          "name": "李泳豪",
+          "original_name": "李泳豪",
+          "popularity": 0.9729,
+          "profile_path": "/nPvf6kseFmxQaiM6pqkfT0dHg66.jpg",
+          "character": "Edward",
+          "credit_id": "6a255c624d99aa3482882566",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4071419,
+          "known_for_department": "Acting",
+          "name": "李泳漢",
+          "original_name": "Augustine Lee",
+          "popularity": 0.1244,
+          "profile_path": "/9ctl4eR57N7YtD91EUbPDs3LHW4.jpg",
+          "character": "Frankie",
+          "credit_id": "6a255c6e78a29939c2882450",
+          "order": 24
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0852720",
+      "freebase_mid": "/m/03rm_9",
+      "freebase_id": "/en/to_catch_the_uncatchable",
+      "tvdb_id": 276768,
+      "tvrage_id": null,
+      "wikidata_id": "Q7810879",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "栋笃神探",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "棟篤神探",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "To Catch The Uncatchable",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

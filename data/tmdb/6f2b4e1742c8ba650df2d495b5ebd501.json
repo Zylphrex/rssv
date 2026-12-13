@@ -1,0 +1,722 @@
+{
+  "canonical_series_id": 502,
+  "title": "向西聞記",
+  "english_title": "HONG KONG WEST SIDE STORIES",
+  "normalized_key": "向西聞記",
+  "md5": "6f2b4e1742c8ba650df2d495b5ebd501",
+  "matched": true,
+  "query": "向西聞記",
+  "query_source": "title",
+  "tmdb_id": 88964,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ewPIQDQT5wjY0IcXFHOcc8Fwg7t.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 88964,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "向西闻记",
+        "overview": "文明時代、反智社會！幽默是無聲的吶喊，苦笑是絕望的掙紮！\n\n新香港黑色曲線單元劇。由你我眼中，所聞所見的奇人奇事，構成一聯串香港故事！揭露城市陰暗荒謬的另一側，探射香港人心底裏身在社會角落的貪、嗔、痴、恨、愛！每段難以置信卻真實貼地的人生奇遇。追求黃金、卻製造垃圾，在慾望泛濫的時代，迷失掙紮的你和我，最後得到的會是甚麼？失去的又是甚麼？",
+        "popularity": 4.8843,
+        "poster_path": "/dFnIrarsLsvJbCQdFc7m0EvuJ93.jpg",
+        "first_air_date": "2019-04-18",
+        "softcore": false,
+        "name": "向西聞記",
+        "vote_average": 7.0,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ewPIQDQT5wjY0IcXFHOcc8Fwg7t.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2019-04-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.netflix.com/title/81050394",
+    "id": 88964,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-04-18",
+    "last_episode_to_air": {
+      "id": 1794739,
+      "name": "碌架牀 (下)",
+      "overview": "黃家謙與太太 Julia 是一對新婚夫婦，婚後 Julia 搬進黃家同住，可是他們過的是六人生活，380 呎，兩房一廳的蝸居。黃家謙夫婦與哥哥黃家全夫婦同房亦幾乎同牀，兩對夫婦睡一張雙層牀，互相忍受對方的牀事滋擾。一次，黃父一怒之下提出誰人首先誕下兒子，就可以獨佔整個睡房，黃家謙找來好友張洛文借種，讓好友令老婆成功懷孕！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-04-18",
+      "episode_number": 12,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 27,
+      "season_number": 1,
+      "show_id": 88964,
+      "still_path": "/jowl1l1RPn41lQShjgSEWGFt4rO.jpg"
+    },
+    "name": "向西聞記",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 213,
+        "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+        "name": "Netflix",
+        "origin_country": ""
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "向西闻记",
+    "overview": "文明時代、反智社會！幽默是無聲的吶喊，苦笑是絕望的掙紮！\n\n新香港黑色曲線單元劇。由你我眼中，所聞所見的奇人奇事，構成一聯串香港故事！揭露城市陰暗荒謬的另一側，探射香港人心底裏身在社會角落的貪、嗔、痴、恨、愛！每段難以置信卻真實貼地的人生奇遇。追求黃金、卻製造垃圾，在慾望泛濫的時代，迷失掙紮的你和我，最後得到的會是甚麼？失去的又是甚麼？",
+    "popularity": 4.8843,
+    "poster_path": "/dFnIrarsLsvJbCQdFc7m0EvuJ93.jpg",
+    "production_companies": [
+      {
+        "id": 156668,
+        "logo_path": null,
+        "name": "HMV Digital China Group Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-04-18",
+        "episode_count": 12,
+        "id": 124549,
+        "name": "第 1 季",
+        "overview": "文明時代、反智社會！幽默是無聲的吶喊，苦笑是絕望的掙紮！\n\n新香港黑色曲線單元劇。由你我眼中，所聞所見的奇人奇事，構成一聯串香港故事！揭露城市陰暗荒謬的另一側，探射香港人心底裏身在社會角落的貪、嗔、痴、恨、愛！每段難以置信卻真實貼地的人生奇遇。追求黃金、卻製造垃圾，在慾望泛濫的時代，迷失掙紮的你和我，最後得到的會是甚麼？失去的又是甚麼？",
+        "poster_path": "/9Wmklv9ViicMYVUv3wYq0FpSMXe.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 9,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202564,
+          "known_for_department": "Acting",
+          "name": "張繼聰",
+          "original_name": "張繼聰",
+          "popularity": 1.6141,
+          "profile_path": "/fbx7dSzTzJnKibucDfdV3C5836u.jpg",
+          "character": "",
+          "credit_id": "6072b455cc277c005acfeafd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "",
+          "credit_id": "6072b4607c6de30056bf5891",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1732120,
+          "known_for_department": "Acting",
+          "name": "陳意嵐",
+          "original_name": "Tarah Chan",
+          "popularity": 0.2737,
+          "profile_path": "/edcmJXuZSvghyiAwADjiApJITiC.jpg",
+          "character": "",
+          "credit_id": "6072b47066565a0078cadbbf",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1140046,
+          "known_for_department": "Acting",
+          "name": "甄采浠",
+          "original_name": "甄采浠",
+          "popularity": 0.5255,
+          "profile_path": "/d8wlm63K6CXAsJLByxZyiP3XGyH.jpg",
+          "character": "",
+          "credit_id": "6072b4a61da7a6003f12bb26",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047452,
+          "known_for_department": "Acting",
+          "name": "Wong Ka-wa",
+          "original_name": "Wong Ka-wa",
+          "popularity": 0.1232,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b4b24b9bae00578e4144",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132644,
+          "known_for_department": "Acting",
+          "name": "王宗堯",
+          "original_name": "王宗堯",
+          "popularity": 1.0645,
+          "profile_path": "/n4XDAqFOwdpQcOcIv0ZwkHzQcV8.jpg",
+          "character": "",
+          "credit_id": "6072b4bf78570e006e334d82",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809912,
+          "known_for_department": "Acting",
+          "name": "趙永洪",
+          "original_name": "趙永洪",
+          "popularity": 1.002,
+          "profile_path": "/vXd17TvJ1sPm45y0AErI9CFo5b3.jpg",
+          "character": "",
+          "credit_id": "6072b4d366565a0029fdbab9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047454,
+          "known_for_department": "Acting",
+          "name": "Kelly Chen",
+          "original_name": "Kelly Chen",
+          "popularity": 0.1968,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b5344d0e8d007b0156ae",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3047455,
+          "known_for_department": "Acting",
+          "name": "姚紫恩",
+          "original_name": "Bonnie Yiu",
+          "popularity": 0.1139,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b54bc74eba002ad2bd72",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047456,
+          "known_for_department": "Acting",
+          "name": "Eva Chan",
+          "original_name": "Eva Chan",
+          "popularity": 0.0431,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b55a2fe2fa006f5b2ce6",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3047458,
+          "known_for_department": "Acting",
+          "name": "李亦喬",
+          "original_name": "李亦喬",
+          "popularity": 0.0472,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b5752a210c0028497896",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3047459,
+          "known_for_department": "Acting",
+          "name": "張沛樂",
+          "original_name": "Charlotte Cheung",
+          "popularity": 0.187,
+          "profile_path": "/sCDomxXrVfSk6Kk5s1scTgWMeLR.jpg",
+          "character": "",
+          "credit_id": "6072b5947c6de30056bf593f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "",
+          "credit_id": "6072b5bf4d0e8d005a305a79",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2165682,
+          "known_for_department": "Acting",
+          "name": "徐浩昌",
+          "original_name": "徐浩昌",
+          "popularity": 1.1434,
+          "profile_path": "/jtVTaw3HaLQx9H0pobtiAa4fRxZ.jpg",
+          "character": "",
+          "credit_id": "6072b5e2d4b9d900791f98ae",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047463,
+          "known_for_department": "Acting",
+          "name": "Sheung-ching Lee",
+          "original_name": "Sheung-ching Lee",
+          "popularity": 0.016,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b5edcc277c006f0e3a97",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3047464,
+          "known_for_department": "Acting",
+          "name": "黎紀君",
+          "original_name": "Christy Lai",
+          "popularity": 0.2267,
+          "profile_path": "/hoEBuVPtbyT4E2VnmyYORmEpwVI.jpg",
+          "character": "",
+          "credit_id": "6072b5fa78570e005792dfa0",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047465,
+          "known_for_department": "Acting",
+          "name": "Hana Tam",
+          "original_name": "Hana Tam",
+          "popularity": 0.0348,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b6051da7a60027c8c140",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3047466,
+          "known_for_department": "Acting",
+          "name": "Lai Maa",
+          "original_name": "Lai Maa",
+          "popularity": 0.0,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b60f7c6de3002967e863",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1422521,
+          "known_for_department": "Acting",
+          "name": "白健恩",
+          "original_name": "白健恩",
+          "popularity": 0.217,
+          "profile_path": "/lVYw5Gw8te69cw4zvsdplz0vy0v.jpg",
+          "character": "",
+          "credit_id": "6072b4de498bc20057603349",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25251,
+          "known_for_department": "Acting",
+          "name": "林雪",
+          "original_name": "林雪",
+          "popularity": 4.6831,
+          "profile_path": "/oX3TgMGXBR1dCcOGs9llrL6E8O6.jpg",
+          "character": "",
+          "credit_id": "6072b4e866565a0078cadbeb",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132643,
+          "known_for_department": "Acting",
+          "name": "張建聲",
+          "original_name": "張建聲",
+          "popularity": 1.3009,
+          "profile_path": "/nDDYVeCVhCU1td2kqFtx6ZRUNuv.jpg",
+          "character": "",
+          "credit_id": "6072b4f42a210c00402fa4c2",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63588,
+          "known_for_department": "Acting",
+          "name": "鄧健泓",
+          "original_name": "鄧健泓",
+          "popularity": 0.9823,
+          "profile_path": "/ics5Pode6UQsbUEqigmj3Fw7TJ0.jpg",
+          "character": "",
+          "credit_id": "6072b5074d0e8d007b01569c",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2713855,
+          "known_for_department": "Acting",
+          "name": "石詠莉",
+          "original_name": "石詠莉",
+          "popularity": 0.4705,
+          "profile_path": "/2hLKGfXyj0ZNRj7yRCNyw7UDI4J.jpg",
+          "character": "",
+          "credit_id": "6072b510d4b9d90027cf12c4",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2101007,
+          "known_for_department": "Acting",
+          "name": "鄒文正",
+          "original_name": "鄒文正",
+          "popularity": 0.4689,
+          "profile_path": "/1qrjueDN9ptFmi5J2GpkwHhFGgi.jpg",
+          "character": "",
+          "credit_id": "6072b53f7776f0006dc47eb5",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "6072b56b7776f0006dc47edc",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201403,
+          "known_for_department": "Acting",
+          "name": "吳浣儀",
+          "original_name": "吳浣儀",
+          "popularity": 1.3392,
+          "profile_path": "/c5VycQpsANoFGUH0yVjnCHzatgo.jpg",
+          "character": "",
+          "credit_id": "6072b57f7c6de3004045eff0",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2012530,
+          "known_for_department": "Production",
+          "name": "Jessica Choi",
+          "original_name": "Jessica Choi",
+          "popularity": 0.3458,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6072b58b4d0e8d007b0156da",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1638505,
+          "known_for_department": "Acting",
+          "name": "廖子妤",
+          "original_name": "廖子妤",
+          "popularity": 1.7943,
+          "profile_path": "/5DdEQnAqSscHFbn3hlu0mna7Fwu.jpg",
+          "character": "",
+          "credit_id": "6072b59e78570e006e334e07",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1583614,
+          "known_for_department": "Acting",
+          "name": "陳穎欣",
+          "original_name": "陳穎欣",
+          "popularity": 0.5657,
+          "profile_path": "/2NUnPg910x153FLsYSaN8QGMRxE.jpg",
+          "character": "",
+          "credit_id": "6072b5ab66565a0078cadccd",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2418061,
+          "known_for_department": "Acting",
+          "name": "方志駒",
+          "original_name": "方志駒",
+          "popularity": 0.5074,
+          "profile_path": "/rJ2ZqWMy9VVlMJCA0B3Ysdtmpmr.jpg",
+          "character": "",
+          "credit_id": "6072b61aca835400408bad9b",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1282638,
+          "known_for_department": "Acting",
+          "name": "雨僑",
+          "original_name": "雨侨",
+          "popularity": 0.8293,
+          "profile_path": "/c0La9BaWnyhHQJycZsEwnviITrf.jpg",
+          "character": "",
+          "credit_id": "6072b6261da7a60058998038",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173604,
+          "known_for_department": "Acting",
+          "name": "趙善恆",
+          "original_name": "趙善恆",
+          "popularity": 0.6102,
+          "profile_path": "/lLF1obcaKdUl7S8vDBMwBxFjHNI.jpg",
+          "character": "",
+          "credit_id": "635abb462d8ef3007c9dd7d3",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1884171,
+          "known_for_department": "Acting",
+          "name": "杜小喬",
+          "original_name": "杜小喬",
+          "popularity": 0.6096,
+          "profile_path": "/nd36BcdRr5mDYf6PHRdZsqtWHA1.jpg",
+          "character": "",
+          "credit_id": "69f74abdf320407fb33a4bc4",
+          "order": 32
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1486008,
+          "known_for_department": "Writing",
+          "name": "吳兆麟",
+          "original_name": "Nero Ng",
+          "popularity": 0.456,
+          "profile_path": null,
+          "credit_id": "5da5fe8cc9044c00135ac86d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3504117,
+          "known_for_department": "Editing",
+          "name": "鄭偉麟",
+          "original_name": "鄭偉麟",
+          "popularity": 0.3676,
+          "profile_path": "/3j3SEMjb2ABYE2TN6tmjlEcF7KI.jpg",
+          "credit_id": "6255db64976a23009a3d55f4",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1486008,
+          "known_for_department": "Writing",
+          "name": "吳兆麟",
+          "original_name": "Nero Ng",
+          "popularity": 0.456,
+          "profile_path": null,
+          "credit_id": "692c0e7dba158350efe73f49",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5847386,
+          "known_for_department": "Writing",
+          "name": "梁子康",
+          "original_name": "Ringo Leung Tsz Hong",
+          "popularity": 0.0693,
+          "profile_path": null,
+          "credit_id": "692c0e8c67a6756ecee73e36",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2272514,
+          "known_for_department": "Camera",
+          "name": "譚運佳",
+          "original_name": "譚運佳",
+          "popularity": 0.3077,
+          "profile_path": null,
+          "credit_id": "692c0ebc9c796b4c5717cf2d",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548483,
+          "known_for_department": "Production",
+          "name": "蕭定一",
+          "original_name": "Stephen Shiu Jr.",
+          "popularity": 0.2733,
+          "profile_path": "/t8BDyRMnh6BIhmyc94uPLBxOHK0.jpg",
+          "credit_id": "692c0ed79ef181635eaa40e7",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10282734",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 364194,
+      "tvrage_id": null,
+      "wikidata_id": "Q63688079",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "向西闻记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "向西聞記",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-MA"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "AP"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "canonical_series_id": 396,
+  "title": "女法醫JD",
+  "english_title": "Forensic JD",
+  "normalized_key": "女法醫jd",
+  "md5": "d178fc143b1bc43344167c72f5211ec7",
+  "matched": true,
+  "query": "女法醫JD",
+  "query_source": "title",
+  "tmdb_id": 216220,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o6jFKsYAdcimx3EHXOSmMCwsVq3.jpg",
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 216220,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "女法醫JD",
+        "overview": "患有 HSP“高敏症”的女法醫 JD 宋安妍（蔡卓妍飾）一邊協助警方偵破案件，一邊為父翻案，更與神秘女子林小美（鍾欣潼飾）糾纏上，在熱血探員劉志明（張孝全飾）幫助下，發現 20 年前聯環兇殺案的真兇。",
+        "popularity": 6.2465,
+        "poster_path": "/AkMTAzObZij6t9H5TBO89yNhkzk.jpg",
+        "first_air_date": "2022-12-12",
+        "softcore": false,
+        "name": "女法醫 JD",
+        "vote_average": 4.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/o6jFKsYAdcimx3EHXOSmMCwsVq3.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-12-12",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/forensicjd0003_138145/Forensic-JD-%28Jade-Ver.%29/",
+    "id": 216220,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-12-23",
+    "last_episode_to_air": {
+      "id": 4101568,
+      "name": "樂賢和 Kinki 吃飯途中突然想起苗康正的真正死因，所以趕到其住所調查，卻發現有個女人中毒垂危，Kinki 也中毒昏迷，樂賢為此與安妍吵起來。安妍做偽證讓林小美獲釋，並尾隨林小美進入山洞，兩人在山洞發生爭執…",
+      "overview": "樂賢和 Kinki 吃飯途中突然想起苗康正的真正死因，所以趕到其住所調查，卻發現有個女人中毒垂危，Kinki 也中毒昏迷，樂賢為此與安妍吵起來。安妍做偽證讓林小美獲釋，並尾隨林小美進入山洞，兩人在山洞發生爭執…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-12-23",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 216220,
+      "still_path": "/9prlVbtyeRn09wvyrib09sr4V8N.jpg"
+    },
+    "name": "女法醫 JD",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "女法醫JD",
+    "overview": "患有 HSP“高敏症”的女法醫 JD 宋安妍（蔡卓妍飾）一邊協助警方偵破案件，一邊為父翻案，更與神秘女子林小美（鍾欣潼飾）糾纏上，在熱血探員劉志明（張孝全飾）幫助下，發現 20 年前聯環兇殺案的真兇。",
+    "popularity": 6.2465,
+    "poster_path": "/AkMTAzObZij6t9H5TBO89yNhkzk.jpg",
+    "production_companies": [
+      {
+        "id": 118420,
+        "logo_path": "/iwBz77C1xlaUy5WgEbJSlA6Y47k.png",
+        "name": "英皇娱乐集团",
+        "origin_country": "HK"
+      },
+      {
+        "id": 81620,
+        "logo_path": "/7LkIVuWBVScdujpKhBPx1TMnPQE.png",
+        "name": "Tencent Pictures",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-12-12",
+        "episode_count": 12,
+        "id": 319849,
+        "name": "第 1 季",
+        "overview": "該劇以單元形式展開講述女法醫“JD 宋安妍”（蔡卓妍 飾）在“死因解碼研究所”的遭遇為線索，協助警方破獲一個個詭異案件，同時試圖探尋父親舊案的真相，並與熱血探員劉志明（張孝全 飾）之間展開的一系列驚心動魄的故事。JD 宋安妍”因患 HSP“高敏症”而擁有極高敏感度的大腦，不由自主全天候接收一切資訊，在不堪其擾的同時也屢次憑借信息儲備量非凡的“最強大腦”打開線索關竅，解開懸案謎題。",
+        "poster_path": "/3KIIrXeRKOl0a1zonBlWcMDJOsA.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64434,
+          "known_for_department": "Acting",
+          "name": "蔡卓妍",
+          "original_name": "蔡卓妍",
+          "popularity": 1.9698,
+          "profile_path": "/m9e8DI0DUbLiwTX4uehJZGDvNdd.jpg",
+          "character": "Song On Yin / JD",
+          "credit_id": "63973b89a1a9ba009430509f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126717,
+          "known_for_department": "Acting",
+          "name": "張孝全",
+          "original_name": "張孝全",
+          "popularity": 1.6192,
+          "profile_path": "/jZY7c982XpzwUWmnLxDhP7QaypY.jpg",
+          "character": "Lau Chi Ming",
+          "credit_id": "63973b958a88b20091ab06d1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 64433,
+          "known_for_department": "Acting",
+          "name": "鍾欣潼",
+          "original_name": "鍾欣潼",
+          "popularity": 2.0605,
+          "profile_path": "/4JjevqOLAgAdm8VhMgsD4vd2PY2.jpg",
+          "character": "Lam Siu Mei",
+          "credit_id": "63973b8e2cefc200a2fe156c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130606,
+          "known_for_department": "Acting",
+          "name": "關智斌",
+          "original_name": "關智斌",
+          "popularity": 1.4065,
+          "profile_path": "/pKTpNYdL37MBwESmvAnVrHjBMc6.jpg",
+          "character": "Chau Lok Yin",
+          "credit_id": "63973b9b79b3d400bdf462ee",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "Ching Chin Bok",
+          "credit_id": "63973bcc2cefc2007c1f7ba0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2133337,
+          "known_for_department": "Acting",
+          "name": "麥亨利",
+          "original_name": "Henry Prince Mak",
+          "popularity": 0.5669,
+          "profile_path": "/6pEq31qGaGHlAmYn4aKC5zYytiq.jpg",
+          "character": "Kwan Yiu Yu",
+          "credit_id": "63973bdb2cefc200d1739428",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1156587,
+          "known_for_department": "Acting",
+          "name": "何佩瑜",
+          "original_name": "何佩瑜",
+          "popularity": 1.4817,
+          "profile_path": "/cDwvElqtOFLfzLfqzH09gHLVBzE.jpg",
+          "character": "",
+          "credit_id": "643a6fba091e6204d35e13f7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87944,
+          "known_for_department": "Acting",
+          "name": "羅家英",
+          "original_name": "羅家英",
+          "popularity": 2.2963,
+          "profile_path": "/7iyYjMjSzMSp5OMGVbbmIszpF9m.jpg",
+          "character": "",
+          "credit_id": "643a6fc43123450470d83d4f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "643a6fcbe8d0b41099cd7e4a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "",
+          "credit_id": "643a6fd38d22fc0466deb713",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "643a7001b6c26402ec39c3e3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "",
+          "credit_id": "643a7009091e6205335e1313",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "643a701231234504c4d83d83",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2030514,
+          "known_for_department": "Acting",
+          "name": "余家倫",
+          "original_name": "Alan Yu Ga-Lun",
+          "popularity": 0.436,
+          "profile_path": "/sKB9xSSRkJ5jMOXZcs9AHw6fYEW.jpg",
+          "character": "",
+          "credit_id": "643a701ce8d0b41099cd7e7d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1035980,
+          "known_for_department": "Acting",
+          "name": "鮑起靜",
+          "original_name": "鮑起靜",
+          "popularity": 2.2007,
+          "profile_path": "/wQFuXG8F4LIMcO2vtH5IxBGE5wx.jpg",
+          "character": "",
+          "credit_id": "643a7023b6c26404ea39c3fe",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4643132,
+          "known_for_department": "Directing",
+          "name": "黃偉傑",
+          "original_name": "黃偉傑",
+          "popularity": 0.6429,
+          "profile_path": "/2FAS73eShx8Vmcz4GdHTI92BNOk.jpg",
+          "credit_id": "6615189e9408ec01632b5370",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3631453,
+          "known_for_department": "Writing",
+          "name": "黃天城",
+          "original_name": "Wong Tin-shing",
+          "popularity": 0.1323,
+          "profile_path": null,
+          "credit_id": "694a15617d9897366c8ec02e",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 428304,
+      "tvrage_id": null,
+      "wikidata_id": "Q123900659",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Forensic JD",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "canonical_series_id": 1248,
+  "title": "本地尋味",
+  "english_title": "A Taste of the Local",
+  "normalized_key": "本地尋味",
+  "md5": "7b3d7b40a71723afb752b8d4cd4a1437",
+  "matched": true,
+  "query": "本地尋味",
+  "query_source": "title",
+  "tmdb_id": 321452,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q5mRDRfcDia9vBXeOmNFXzGgaDC.jpg",
+        "genre_ids": [],
+        "id": 321452,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "本地尋味",
+        "overview": "在香港，每一碟菜背後，都有一個關於堅持、生存與創意的故事。Brian和Kay將會走入社區，以「傳統手工」和「新派創意」為主線，探訪多間本地中小餐廳，透過二人與店主及員工的真實互動，呈現他們如何在困難環境下，繼續為香港人煮出一餐好飯。",
+        "popularity": 0.604,
+        "poster_path": "/lQN2kL2YUsoEqtHz7pF29SVlR8G.jpg",
+        "first_air_date": "2026-05-02",
+        "softcore": false,
+        "name": "本地尋味",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/q5mRDRfcDia9vBXeOmNFXzGgaDC.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-02",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/a-taste-of-the-local",
+    "id": 321452,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-05-09",
+    "last_episode_to_air": {
+      "id": 7251367,
+      "name": "本地尋味 (II)",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-05-09",
+      "episode_number": 2,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 321452,
+      "still_path": "/8d9g2J5qKUD4nOybbd6H57IC1sA.jpg"
+    },
+    "name": "本地尋味",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "本地尋味",
+    "overview": "在香港，每一碟菜背後，都有一個關於堅持、生存與創意的故事。Brian和Kay將會走入社區，以「傳統手工」和「新派創意」為主線，探訪多間本地中小餐廳，透過二人與店主及員工的真實互動，呈現他們如何在困難環境下，繼續為香港人煮出一餐好飯。",
+    "popularity": 0.604,
+    "poster_path": "/lQN2kL2YUsoEqtHz7pF29SVlR8G.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-05-02",
+        "episode_count": 2,
+        "id": 514389,
+        "name": "第 1 季",
+        "overview": "在香港，每一碟菜背後，都有一個關於堅持、生存與創意的故事。Brian和Kay將會走入社區，以「傳統手工」和「新派創意」為主線，探訪多間本地中小餐廳，透過二人與店主及員工的真實互動，呈現他們如何在困難環境下，繼續為香港人煮出一餐好飯。",
+        "poster_path": "/lQN2kL2YUsoEqtHz7pF29SVlR8G.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1570777,
+          "known_for_department": "Acting",
+          "name": "李凱賢",
+          "original_name": "李凱賢",
+          "popularity": 0.9011,
+          "profile_path": "/lOnmgpHe3T9Mmyo2WVX1NokExHQ.jpg",
+          "character": "",
+          "credit_id": "69f7327bdcde32605ddb445b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5998413,
+          "known_for_department": "Acting",
+          "name": "蔡蕙琪",
+          "original_name": "蔡蕙琪",
+          "popularity": 0.2146,
+          "profile_path": "/wGuEXouFQhvhbPQCTUx934vg261.jpg",
+          "character": "",
+          "credit_id": "69f73287df07012b0c7d11ee",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

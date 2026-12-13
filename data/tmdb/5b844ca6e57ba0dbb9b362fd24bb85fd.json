@@ -1,0 +1,389 @@
+{
+  "canonical_series_id": 1057,
+  "title": "驚異世紀",
+  "english_title": "Karma",
+  "normalized_key": "驚異世紀",
+  "md5": "5b844ca6e57ba0dbb9b362fd24bb85fd",
+  "matched": true,
+  "query": "驚異世紀",
+  "query_source": "title",
+  "tmdb_id": 75672,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vyZ0uL5M3Ucb45BAycjXSGktMGN.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 75672,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "驚異世紀",
+        "overview": "恐懼源自內心。《驚異世紀》內的八個單元故事，分別圍繞著醫院、豪華大宅、大學教授、心理學家與催眠師、神秘老人、聯環兇殺桉、舊相機鏡頭以及高級酒店，各個單元故事卻又以一個聯續故事串聯起來。配以電影級數的 ARRI 攝影機拍攝，加強畫面震撼，挑戰觀眾膽量！更重要的是，這個恐怖、驚栗世界以外，背後都希望帶出警世意義和反省意味。",
+        "popularity": 2.1149,
+        "poster_path": "/iOfHnJN30UpSyc3zQygIOpdlzgo.jpg",
+        "first_air_date": "2015-04-29",
+        "softcore": false,
+        "name": "驚異世紀",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vyZ0uL5M3Ucb45BAycjXSGktMGN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      50
+    ],
+    "first_air_date": "2015-04-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "",
+    "id": 75672,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-05-11",
+    "last_episode_to_air": {
+      "id": 2831604,
+      "name": "大結局",
+      "overview": "沉船意外的真相終漸漸浮現！時至今天，杜鋒率領温子賢、方曉青等人重新研發這只封存多年、仍未生產的「孕婦營養素」，意圖再推出市場。國良為免藥廠再傷害他人，趁這次退修活動，暗中設計炸船，希望殺掉杜鋒整個研發團隊。奈何杜鋒等人僥幸生還，國良遂持槍威脅眾人，説故事也只是玩弄把戲，最後還是計劃殺掉所有人. . . . . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-05-11",
+      "episode_number": 9,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 50,
+      "season_number": 1,
+      "show_id": 75672,
+      "still_path": null
+    },
+    "name": "驚異世紀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "驚異世紀",
+    "overview": "恐懼源自內心。《驚異世紀》內的八個單元故事，分別圍繞著醫院、豪華大宅、大學教授、心理學家與催眠師、神秘老人、聯環兇殺桉、舊相機鏡頭以及高級酒店，各個單元故事卻又以一個聯續故事串聯起來。配以電影級數的 ARRI 攝影機拍攝，加強畫面震撼，挑戰觀眾膽量！更重要的是，這個恐怖、驚栗世界以外，背後都希望帶出警世意義和反省意味。",
+    "popularity": 2.1149,
+    "poster_path": "/iOfHnJN30UpSyc3zQygIOpdlzgo.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-04-29",
+        "episode_count": 9,
+        "id": 96526,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/pH1RDGO0QqbKYOAovXKFhPU6iBp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "",
+          "credit_id": "606020f2eb14fa0069ab43ec",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "",
+          "credit_id": "606020fdd2f5b500539541e8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65262,
+          "known_for_department": "Acting",
+          "name": "周俊偉",
+          "original_name": "周俊偉",
+          "popularity": 1.0157,
+          "profile_path": "/1bxzsTu6afz7F75yksrZZW9UigX.jpg",
+          "character": "",
+          "credit_id": "6060210b6f6a99006afa7d8b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "",
+          "credit_id": "6060213c53866e005264a886",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "626b987ed7107e009980d8fb",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "626b988ca6c104006868d809",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1350166,
+          "known_for_department": "Acting",
+          "name": "李雨陽",
+          "original_name": "李雨陽",
+          "popularity": 0.7766,
+          "profile_path": "/bpWfitEbW8haXDU2a2eNWj1DjZ9.jpg",
+          "character": "",
+          "credit_id": "626b98c1b09bde009c2e378b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "",
+          "credit_id": "626b98d1b09bde0066407a06",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "",
+          "credit_id": "643ab102b6c26404c039e068",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643ab10842f19f054a1e8da0",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1939302,
+          "known_for_department": "Acting",
+          "name": "鮑康兒",
+          "original_name": "鮑康兒",
+          "popularity": 0.3992,
+          "profile_path": "/c5N9oI0Suj0iJCTwdIFMo9fo9nE.jpg",
+          "character": "",
+          "credit_id": "643ab10fb6c264049639ddbf",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "643ab115e8d0b410bdcd9eed",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643ab11c3123450470d8596b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "643ab129e8d0b410bdcd9ef1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "643ab1333123450518d85951",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1396933,
+          "known_for_department": "Acting",
+          "name": "古天祥",
+          "original_name": "古天祥",
+          "popularity": 0.5738,
+          "profile_path": "/gP7A0B3EO5JXK2H6f5ILr6fehJT.jpg",
+          "character": "",
+          "credit_id": "643ab13942f19f02ec1e8dc9",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1926681,
+          "known_for_department": "Acting",
+          "name": "陳佩思",
+          "original_name": "陳佩思",
+          "popularity": 0.7916,
+          "profile_path": "/szr7MEMHk8UqD0eFiMspQXkFf8S.jpg",
+          "character": "",
+          "credit_id": "643ab147b6c26404c039e07e",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Karma",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

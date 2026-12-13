@@ -1,0 +1,780 @@
+{
+  "canonical_series_id": 1035,
+  "title": "大唐雙龍傳",
+  "english_title": "Twin of Brothers",
+  "normalized_key": "大唐雙龍傳",
+  "md5": "727b485ebd907e09dfc950213f96e406",
+  "matched": true,
+  "query": "大唐雙龍傳",
+  "query_source": "title",
+  "tmdb_id": 6685,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gnQttiiwFAWTRRXnAW9KMtO4J7f.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 6685,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大唐雙龍傳",
+        "overview": "邪王石之軒武功蓋世，但他害怕自己的一身邪惡武功將來為禍人間，於是將自己和封存住巨大功力的邪帝捨利一起冰封在邪王墓裏面。進入邪王墓的唯一鑰匙就是記載著上乘武功的秘笈《長生訣》，因此江湖上人人都想得到它，但它已經失落於江湖多年，無人得知它的去向。另一方面，楊州城的兩個自幼相依為命的孤兒寇仲（林峯 飾）和徐子陵（吳卓羲 飾）雖然一直在幹些小偷小摸維持生計，但二人天資過人，都希望學成一身好武功將來出人投地，於是想拜當地的石龍道長為師。豈料去找石龍的時候，發現石龍正與一武功高強的女子傅君婥相鬥。原來石龍從傅君婥身上盜走了江湖上人人慾得之的《長生訣》。一番惡鬥後，傅君婥取回了《長生訣》，但也受了重傷，寇仲、徐子陵和她一起逃走。這時，朝廷的禁衞軍總共宇文化及率領一幹人等前來搶《長生訣》，傅君婥知道三人再一起走的話肯定都跑不掉了，於是將《長生訣》交給寇仲二人保管，然後她獨自引開追兵。寇仲、徐子陵這對自稱的楊州雙龍自此開始了他們的江湖之旅。",
+        "popularity": 12.1411,
+        "poster_path": "/teOEizPIdu72UfP3soVd6bMmFZZ.jpg",
+        "first_air_date": "2004-07-19",
+        "softcore": false,
+        "name": "大唐雙龍傳",
+        "vote_average": 7.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10759
+        ],
+        "id": 85279,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "大唐雙龍傳之長生訣",
+        "overview": "隋朝末年，揚州城裏生活著兩個小混混寇仲和徐子陵，寇仲為人機靈多計、重情重義、雄心壯志、不甘平凡；徐子陵則為人忠厚純樸、感性細膩、甘於淡泊。兩人是一對生死不離的好兄弟，自稱“揚州雙龍”。他們無意間偷了楊廣想得到的《長生訣》，遭到宇文化及的追殺。兩兄弟被高麗女傅君婥所救。為救兩兄弟，傅君婥被宇文化及打死，兩兄弟發誓要找宇文化及報仇，並在無心下練就《長生訣》武功。在走向宇文化及復仇的路上，他們被宇文化及、韓蓋天、李密等眾多高手和海沙幫、陰癸派等勢力追殺，也結識了李靖、跋鋒寒、侯希白等好友，並受到江淮軍統帥杜伏威、太原李世民等勢力的招攬。而這一切，都是那本千古奇書《長生訣》帶給他們的。在被不斷的追殺中，雙龍終於從揚州混混成長為武林高手。",
+        "popularity": 6.8449,
+        "poster_path": "/yDIY1ingWBPMXFD1AQxc4h0C2cc.jpg",
+        "first_air_date": "2011-08-08",
+        "softcore": false,
+        "name": "大唐雙龍傳之長生訣",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gnQttiiwFAWTRRXnAW9KMtO4J7f.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "5dd5d6a82634620010b81682",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2004-07-19",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/twinofbrothers0002_125685/TWIN-OF-BROTHERS/",
+    "id": 6685,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-09-14",
+    "last_episode_to_air": {
+      "id": 1809031,
+      "name": "雙龍被殺",
+      "overview": "世民知李淵旨意，感為難，部將勸他應以大局為重，世民約見雙龍。雙龍得悉李淵的要求，既不願死，又不願引起戰亂，想起和氏璧的預兆，感天意難違。子陵難捨妃暄，二人傷感話別，子陵要她好好活下去。寇仲分別向秀寧和玉致道別，為免二女傷心，隱瞞世民被迫殺害自己一事，二女誤會寇仲選擇另一方，答應離開他。\n\n玉致和秀寧回家途中遇上對方，傾談之下，才發現寇仲另有計劃，擔心他出事，即趕回長安。時世民正與雙龍會面，雙方步步為營對峙中。幕後策劃者淑妮正在一角，欣賞其計劃的一切。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-09-14",
+      "episode_number": 42,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 6685,
+      "still_path": null
+    },
+    "name": "大唐雙龍傳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 42,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大唐雙龍傳",
+    "overview": "邪王石之軒武功蓋世，但他害怕自己的一身邪惡武功將來為禍人間，於是將自己和封存住巨大功力的邪帝捨利一起冰封在邪王墓裏面。進入邪王墓的唯一鑰匙就是記載著上乘武功的秘笈《長生訣》，因此江湖上人人都想得到它，但它已經失落於江湖多年，無人得知它的去向。另一方面，楊州城的兩個自幼相依為命的孤兒寇仲（林峯 飾）和徐子陵（吳卓羲 飾）雖然一直在幹些小偷小摸維持生計，但二人天資過人，都希望學成一身好武功將來出人投地，於是想拜當地的石龍道長為師。豈料去找石龍的時候，發現石龍正與一武功高強的女子傅君婥相鬥。原來石龍從傅君婥身上盜走了江湖上人人慾得之的《長生訣》。一番惡鬥後，傅君婥取回了《長生訣》，但也受了重傷，寇仲、徐子陵和她一起逃走。這時，朝廷的禁衞軍總共宇文化及率領一幹人等前來搶《長生訣》，傅君婥知道三人再一起走的話肯定都跑不掉了，於是將《長生訣》交給寇仲二人保管，然後她獨自引開追兵。寇仲、徐子陵這對自稱的楊州雙龍自此開始了他們的江湖之旅。",
+    "popularity": 12.1411,
+    "poster_path": "/teOEizPIdu72UfP3soVd6bMmFZZ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 140139,
+        "logo_path": null,
+        "name": "香港电视广播有限公司",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-07-19",
+        "episode_count": 42,
+        "id": 16949,
+        "name": "第 1 部",
+        "overview": "邪王石之軒武功蓋世，但他害怕自己的一身邪惡武功將來為禍人間，於是將自己和封存住巨大功力的邪帝捨利一起冰封在邪王墓裏面。進入邪王墓的唯一鑰匙就是記載著上乘武功的秘笈《長生訣》，因此江湖上人人都想得到它，但它已經失落於江湖多年，無人得知它的去向。另一方面，楊州城的兩個自幼相依為命的孤兒寇仲（林峯 飾）和徐子陵（吳卓羲 飾）雖然一直在幹些小偷小摸維持生計，但二人天資過人，都希望學成一身好武功將來出人投地，於是想拜當地的石龍道長為師。豈料去找石龍的時候，發現石龍正與一武功高強的女子傅君婥相鬥。原來石龍從傅君婥身上盜走了江湖上人人慾得之的《長生訣》。一番惡鬥後，傅君婥取回了《長生訣》，但也受了重傷，寇仲、徐子陵和她一起逃走。這時，朝廷的禁衞軍總共宇文化及率領一幹人等前來搶《長生訣》，傅君婥知道三人再一起走的話肯定都跑不掉了，於是將《長生訣》交給寇仲二人保管，然後她獨自引開追兵。寇仲、徐子陵這對自稱的楊州雙龍自此開始了他們的江湖之旅。",
+        "poster_path": "/8mFcb9sqXSZjVjpaN7gZiaZsHXT.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 89409,
+          "known_for_department": "Acting",
+          "name": "林峯",
+          "original_name": "林峯",
+          "popularity": 3.5035,
+          "profile_path": "/lNISOqYpD3XplofEtrX7Y1E1f46.jpg",
+          "character": "寇仲",
+          "credit_id": "525787db760ee36aaa64bdd6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "徐子陵",
+          "credit_id": "525787db760ee36aaa64bdc6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222259,
+          "known_for_department": "Acting",
+          "name": "楊茜堯",
+          "original_name": "楊茜堯",
+          "popularity": 1.6153,
+          "profile_path": "/tuvy2JTxuYPzkS6YqYJ0RvOlPlE.jpg",
+          "character": "李秀寧",
+          "credit_id": "525787db760ee36aaa64bd96",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "師妃暄",
+          "credit_id": "525787db760ee36aaa64bda6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "婠婠",
+          "credit_id": "525787db760ee36aaa64bdb6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1528925,
+          "known_for_department": "Acting",
+          "name": "李倩",
+          "original_name": "李倩",
+          "popularity": 1.6784,
+          "profile_path": "/4h0zNrw2X3RiSKzzn8UzDIEDOoh.jpg",
+          "character": "宋玉致",
+          "credit_id": "5d832b61162bc30227de0058",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6083872,
+          "known_for_department": "Acting",
+          "name": "毛華鋒",
+          "original_name": "毛华锋",
+          "popularity": 0.2122,
+          "profile_path": "/lB3yJaMNqcYC83Npx2LhfLOFar.jpg",
+          "character": "柴紹",
+          "credit_id": "69bcb640c337961e7fee3056",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191744,
+          "known_for_department": "Acting",
+          "name": "阮德鏘",
+          "original_name": "阮德鏘",
+          "popularity": 0.8297,
+          "profile_path": "/DfTeOKDttEF8holOMd5hFpIWaX.jpg",
+          "character": "李世民",
+          "credit_id": "69bcba5e910546070e7c1e38",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "傅君婥/傅君瑜",
+          "credit_id": "525787db760ee36aaa64bd86",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 122822,
+          "known_for_department": "Acting",
+          "name": "翁虹",
+          "original_name": "翁虹",
+          "popularity": 1.3368,
+          "profile_path": "/tipKKgJYkbVPyD8AeCyZe3o3QXi.jpg",
+          "character": "祝玉妍",
+          "credit_id": "69bcbb1f2a2ec7cb4b5fb344",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "石之軒",
+          "credit_id": "69bcbb1315cceaf51f5fb36b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25249,
+          "known_for_department": "Acting",
+          "name": "李子雄",
+          "original_name": "李子雄",
+          "popularity": 3.8731,
+          "profile_path": "/4ajNY6SMdCAbNh0kWCRAl4yrTJ.jpg",
+          "character": "宇文化及",
+          "credit_id": "5cf7d1e4c3a3684eb9211f3b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "楊虛彥/侯希白",
+          "credit_id": "69bcbb303064bc000cea36da",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "梵清惠",
+          "credit_id": "69bcba3e910546070e7c1e2e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "李密",
+          "credit_id": "69bcb84c075ec159716e549e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "李淵",
+          "credit_id": "69bcba4c69d3dffd29ee3036",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3157349,
+          "known_for_department": "Acting",
+          "name": "張志超",
+          "original_name": "张志超",
+          "popularity": 0.3852,
+          "profile_path": "/1jzEx7VJ4IBGGbbpNSi5sI0jCaW.jpg",
+          "character": "了空",
+          "credit_id": "69bcbaa4b818abc35806e4b6",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "宇文智及",
+          "credit_id": "5d832b7e162bc30227de008f",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4999045,
+          "known_for_department": "Acting",
+          "name": "鄭敏",
+          "original_name": "郑敏",
+          "popularity": 0.3887,
+          "profile_path": "/apZCtE3R1ViIYHLy0FWoo4hmO5H.jpg",
+          "character": "紅拂",
+          "credit_id": "69bcb89d37cfadc122ea365f",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "李靖",
+          "credit_id": "69bcb96a035afc286b45f1a8",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834337,
+          "known_for_department": "Acting",
+          "name": "郭耀明",
+          "original_name": "郭耀明",
+          "popularity": 0.9488,
+          "profile_path": "/p5nQfmbAA1QIm8vH1lFh4FKg1y2.jpg",
+          "character": "李建成",
+          "credit_id": "69bcba569fba86ed949deb84",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1402393,
+          "known_for_department": "Acting",
+          "name": "鄧浩光",
+          "original_name": "鄧浩光",
+          "popularity": 1.0834,
+          "profile_path": "/h24HzZ6L9cuoYsba9ZWQba4P9Eg.jpg",
+          "character": "李元吉",
+          "credit_id": "69bcba6c156643fd018c1d16",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "陳老謀",
+          "credit_id": "69bcb99ccbf0161c298c1d86",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394711,
+          "known_for_department": "Acting",
+          "name": "李鴻傑",
+          "original_name": "李鴻傑",
+          "popularity": 0.8274,
+          "profile_path": "/v8gA3Sf9gsoLJlmXukWj8UZdZAu.jpg",
+          "character": "卜天志",
+          "credit_id": "69bcba7f356f856bd606e4f1",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 229302,
+          "known_for_department": "Acting",
+          "name": "谷峰",
+          "original_name": "谷峰",
+          "popularity": 4.6411,
+          "profile_path": "/xHapsB0Px5nbwpjh5cnVkDuzUwA.jpg",
+          "character": "一心",
+          "credit_id": "69bcba9649eeefb7c045f1b6",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "宋缺",
+          "credit_id": "69bcbaecd4a0cd74426e54c9",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2108324,
+          "known_for_department": "Acting",
+          "name": "楊英偉",
+          "original_name": "楊英偉",
+          "popularity": 1.0777,
+          "profile_path": "/22gUMyvs4BzOfs513pEUZuTHzNm.jpg",
+          "character": "宋師道",
+          "credit_id": "69bcbaf58f27d0d8b67c1ea1",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176160,
+          "known_for_department": "Acting",
+          "name": "李亞男",
+          "original_name": "李亞男",
+          "popularity": 0.8861,
+          "profile_path": "/5aSXe7VdzqJx2iteLQTj1sOWB6H.jpg",
+          "character": "商秀珣",
+          "credit_id": "69bcbb05d76c123ef8ee2feb",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "邊不負",
+          "credit_id": "69bcbb4ae7698a960d06e48e",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 565147,
+          "known_for_department": "Acting",
+          "name": "曾守明",
+          "original_name": "曾守明",
+          "popularity": 0.9222,
+          "profile_path": "/aoqr23iFU2oSCkIplKQTEdAml3o.jpg",
+          "character": "尤鳥倦",
+          "credit_id": "69bcbb55da04fa003d7c1e0e",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671101,
+          "known_for_department": "Acting",
+          "name": "華忠男",
+          "original_name": "華忠男",
+          "popularity": 0.2641,
+          "profile_path": "/9hgjnjpTbQRtTE53wGHCudXndwX.jpg",
+          "character": "榮鳳祥",
+          "credit_id": "69bcbb5e7c4ea23a8106e4aa",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "傅采林",
+          "credit_id": "69bcbb7ea4afc84052ea36c2",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "任少名",
+          "credit_id": "69bcbb88d4a0cd74426e54cf",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6083898,
+          "known_for_department": "Acting",
+          "name": "蔡潔雯",
+          "original_name": "蔡潔雯",
+          "popularity": 0.144,
+          "profile_path": "/uZQUaRoLLjKWWej5lv9V00KJwWB.jpg",
+          "character": "董淑妮",
+          "credit_id": "69bcbbf68257e66d19ee302a",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "王世充",
+          "credit_id": "69bcbdcdd88b2e36429dec17",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "魯妙子",
+          "credit_id": "69bcbdde65b6efcb999debd2",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "王玄應",
+          "credit_id": "69bcbde9314b55794dee2fdb",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "獨孤策",
+          "credit_id": "69bcbdf7035afc286b45f1bc",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "虛行之",
+          "credit_id": "69bcbe02035afc286b45f1bf",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "楊廣",
+          "credit_id": "69bcbe12d88b2e36429dec1e",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "秦叔寶",
+          "credit_id": "69bcbeb924f7f2e6009dec07",
+          "order": 40
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1498964,
+          "known_for_department": "Creator",
+          "name": "莊偉建",
+          "original_name": "莊偉建",
+          "popularity": 1.1012,
+          "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg",
+          "credit_id": "5dd5d79828723c001250255a",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83564,
+          "known_for_department": "Writing",
+          "name": "黃易",
+          "original_name": "黃易",
+          "popularity": 0.402,
+          "profile_path": "/2Yjdxrai1I4QxOKITwxQhB0dqce.jpg",
+          "credit_id": "69c0c5736557155d0ba25551",
+          "department": "Writing",
+          "job": "Author"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10686792",
+      "freebase_mid": "/m/02vy8k_",
+      "freebase_id": "/en/twin_of_brothers",
+      "tvdb_id": 280819,
+      "tvrage_id": null,
+      "wikidata_id": "Q7858344",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "大唐双龙传",
+          "type": "Simplified"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "大唐双龙传 2004",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Story of the Twin Dragons of Great Tang",
+          "type": "literal meaning"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

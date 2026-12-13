@@ -1,0 +1,609 @@
+{
+  "canonical_series_id": 47,
+  "title": "摩登小男人",
+  "english_title": "Big Little Man",
+  "normalized_key": "摩登小男人",
+  "md5": "b5741e344fb06e9c91d05905fc63dcfe",
+  "matched": true,
+  "query": "摩登小男人",
+  "query_source": "title",
+  "tmdb_id": 212118,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jq0ICtFvYyqk6nse8AAkZkaSsXY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 212118,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "摩登小男人",
+        "overview": "《摩登小男人》每個故事以現代男女愛情觀為骨幹，如婚外情、分居、三角戀等，道盡現今社會大眾對戀愛的態度；並邀得美女明星參與演出，如關之琳、劉嘉玲、吳君如、李嘉欣、毛舜筠、陳玉蓮、黎姿、吳雪雯、劉小慧、於莉等。\n\n每集又請來心理學家及嘉賓分析、探討兩性關係，如盧陳清泉、顧修全、孫天倫、鄭裕玲、張堅庭、麥嘉、姜大偉、李琳琳、梁繼璋、陳嘉熙、紀文鳳、西茜凰、黃百鳴、陳欣健、陳友、陳任、蔡少芬等。節目中還有當時得令歌手獻唱歌曲配合場景，包括黎明、張學友、劉德華、張智霖、許秋怡、許志安、黃寶欣、何婉盈、曾航生、陳潔靈、孟庭葦、黃凱芹、彭家麗、倫永亮等。\n\n故事由劇中男主角梁寬 (鄭丹瑞飾) 與妻子 Ann (朱慧珊飾) 結婚五年後離婚開始，其後阿寬開展了多段霧水情緣，包括辦公室戀情、忘年戀、重遇初戀情人，還分別邂逅了作家、富家女、歡場女子、婚紗店女老闆等，最後始發覺最愛還是分居中的妻子 Ann。",
+        "popularity": 4.7663,
+        "poster_path": "/zBqahqHGO3lH2fFeC5piAX0B5UJ.jpg",
+        "first_air_date": "1992-04-01",
+        "softcore": false,
+        "name": "摩登小男人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jq0ICtFvYyqk6nse8AAkZkaSsXY.jpg",
+    "created_by": [
+      {
+        "id": 3736444,
+        "credit_id": "6345b3accdf2e60091042aaa",
+        "name": "陈伟鸣",
+        "original_name": "陈伟鸣",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1992-04-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/biglittleman_110794/Big-Little-Man/",
+    "id": 212118,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-04-17",
+    "last_episode_to_air": {
+      "id": 4444536,
+      "name": "最後的抉擇",
+      "overview": "Ann 與馬而安離港在即，寬心情沉重。他心想必須在一星期內與 Ann 解決所有瓜葛，期間大蠱惑及 Q 太郎陪伴在側，防止寬受打擊做傻事。大蠱惑不想寬意志消沉，鼓勵他如認為 Ann 是生命中最愛，必須搶她回來。寬被點醒，決與馬而安拗手瓜，究竟寬與 Ann 最後情歸何處？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-04-17",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 35,
+      "season_number": 1,
+      "show_id": 212118,
+      "still_path": null
+    },
+    "name": "摩登小男人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "摩登小男人",
+    "overview": "《摩登小男人》每個故事以現代男女愛情觀為骨幹，如婚外情、分居、三角戀等，道盡現今社會大眾對戀愛的態度；並邀得美女明星參與演出，如關之琳、劉嘉玲、吳君如、李嘉欣、毛舜筠、陳玉蓮、黎姿、吳雪雯、劉小慧、於莉等。\n\n每集又請來心理學家及嘉賓分析、探討兩性關係，如盧陳清泉、顧修全、孫天倫、鄭裕玲、張堅庭、麥嘉、姜大偉、李琳琳、梁繼璋、陳嘉熙、紀文鳳、西茜凰、黃百鳴、陳欣健、陳友、陳任、蔡少芬等。節目中還有當時得令歌手獻唱歌曲配合場景，包括黎明、張學友、劉德華、張智霖、許秋怡、許志安、黃寶欣、何婉盈、曾航生、陳潔靈、孟庭葦、黃凱芹、彭家麗、倫永亮等。\n\n故事由劇中男主角梁寬 (鄭丹瑞飾) 與妻子 Ann (朱慧珊飾) 結婚五年後離婚開始，其後阿寬開展了多段霧水情緣，包括辦公室戀情、忘年戀、重遇初戀情人，還分別邂逅了作家、富家女、歡場女子、婚紗店女老闆等，最後始發覺最愛還是分居中的妻子 Ann。",
+    "popularity": 4.7663,
+    "poster_path": "/zBqahqHGO3lH2fFeC5piAX0B5UJ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-04-01",
+        "episode_count": 13,
+        "id": 312265,
+        "name": "第 1 季",
+        "overview": "《小男人周記》的電視版，每集請不同嘉賓演一些都市男女愛情生活故事",
+        "poster_path": "/zBqahqHGO3lH2fFeC5piAX0B5UJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 111298,
+          "known_for_department": "Acting",
+          "name": "鄭丹瑞",
+          "original_name": "鄭丹瑞",
+          "popularity": 1.4694,
+          "profile_path": "/d9F8HbTfkofQFS5CkS1cKykxrqa.jpg",
+          "character": "",
+          "credit_id": "6446aa1c7648410524be6648",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 65987,
+          "known_for_department": "Acting",
+          "name": "關之琳",
+          "original_name": "關之琳",
+          "popularity": 2.7135,
+          "profile_path": "/pbHKTJaOzFVTD1HNOnPD0RyLMlK.jpg",
+          "character": "",
+          "credit_id": "6446aa22a06efe3a54a50dd5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 56816,
+          "known_for_department": "Acting",
+          "name": "李嘉欣",
+          "original_name": "李嘉欣",
+          "popularity": 2.5605,
+          "profile_path": "/bXIJEJj25l1z2jI32uKHuwZBDAz.jpg",
+          "character": "",
+          "credit_id": "6446aa29a06efe3a54a50dd9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 70590,
+          "known_for_department": "Acting",
+          "name": "毛舜筠",
+          "original_name": "毛舜筠",
+          "popularity": 2.264,
+          "profile_path": "/21iZ6Fa2TIj1zgqCujvyfoTH2qD.jpg",
+          "character": "",
+          "credit_id": "6446aa2e7648412688c01f76",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 113797,
+          "known_for_department": "Acting",
+          "name": "陳玉蓮",
+          "original_name": "陳玉蓮",
+          "popularity": 1.5715,
+          "profile_path": "/liZlwiw6EmeKgpcElQDE6cGRcnK.jpg",
+          "character": "",
+          "credit_id": "6446aa34058224588f329522",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227778,
+          "known_for_department": "Acting",
+          "name": "鄭裕玲",
+          "original_name": "鄭裕玲",
+          "popularity": 2.9991,
+          "profile_path": "/fnbJTW1jf93T8pexvjWNjOxW3gq.jpg",
+          "character": "",
+          "credit_id": "6446aa396dc5070358d4a755",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1137012,
+          "known_for_department": "Acting",
+          "name": "朱慧珊",
+          "original_name": "Jaclyn Chu Wai-San",
+          "popularity": 0.6379,
+          "profile_path": "/aXs0R12ZCEwvAThaZlP7Jj1yex1.jpg",
+          "character": "",
+          "credit_id": "6446aa3eb5400220b4269f5e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 936675,
+          "known_for_department": "Acting",
+          "name": "陳慧儀",
+          "original_name": "陳慧儀",
+          "popularity": 1.1521,
+          "profile_path": "/iW96dNb6uSopytTGJ7pLhVrQ9A3.jpg",
+          "character": "",
+          "credit_id": "6446aa4405822458e2328ede",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125100,
+          "known_for_department": "Acting",
+          "name": "許志安",
+          "original_name": "許志安",
+          "popularity": 1.5998,
+          "profile_path": "/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg",
+          "character": "",
+          "credit_id": "6446aa4da06efe3a54a50dea",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3346228,
+          "known_for_department": "Acting",
+          "name": "孟庭葦",
+          "original_name": "Mai Meng",
+          "popularity": 0.3568,
+          "profile_path": "/x9WXaSChy7WUTTkVlbpUS2JWTl4.jpg",
+          "character": "",
+          "credit_id": "6446aa5476484104d0be65ea",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83560,
+          "known_for_department": "Acting",
+          "name": "陳友",
+          "original_name": "陳友",
+          "popularity": 1.5474,
+          "profile_path": "/neuuHgRqrszDQC1qA3rMmNUFcKo.jpg",
+          "character": "",
+          "credit_id": "6446aa62c8f3c404754533f4",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70591,
+          "known_for_department": "Acting",
+          "name": "陳欣健",
+          "original_name": "陳欣健",
+          "popularity": 1.8978,
+          "profile_path": "/2eEbrWbpdm8EHvhQsjmpIu3wjlt.jpg",
+          "character": "",
+          "credit_id": "6446aa676dc5070324d4a769",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "character": "",
+          "credit_id": "6446aa6dc8f3c423f245342f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25245,
+          "known_for_department": "Acting",
+          "name": "張學友",
+          "original_name": "張學友",
+          "popularity": 2.0041,
+          "profile_path": "/eoh2sI1IBYmQSuIapr32EUbl3Nw.jpg",
+          "character": "",
+          "credit_id": "6446aa7205822458e2328ef6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66761,
+          "known_for_department": "Acting",
+          "name": "黎明",
+          "original_name": "黎明",
+          "popularity": 2.533,
+          "profile_path": "/muGAHc7aIQZQ5HwldoJElqz4dZx.jpg",
+          "character": "",
+          "credit_id": "6446aa786dc5070324d4a76f",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "",
+          "credit_id": "6446aa7ea06efe5ccba512a5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 88495,
+          "known_for_department": "Acting",
+          "name": "吳君如",
+          "original_name": "吳君如",
+          "popularity": 3.3047,
+          "profile_path": "/4x5DKG7EFjYxOa9RfV0YkKyheEG.jpg",
+          "character": "",
+          "credit_id": "6446aa83b5400220b4269f9e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "6446aa8fa06efe0f9da5126c",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 122812,
+          "known_for_department": "Acting",
+          "name": "甄楚倩",
+          "original_name": "甄楚倩",
+          "popularity": 1.0719,
+          "profile_path": "/ljNuYe5j2OoPTDdkIjLNvumxVX2.jpg",
+          "character": "",
+          "credit_id": "6473560f5cd16e0116d97b5d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "6446aa9ab5400220b4269fbb",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1641104,
+          "known_for_department": "Acting",
+          "name": "彭家麗",
+          "original_name": "Angela Pang",
+          "popularity": 0.2696,
+          "profile_path": "/84fN7EM6Gem3LblhVJ1KVfJaCJh.jpg",
+          "character": "",
+          "credit_id": "6446aa9f6dc5070313d4a6fc",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66122,
+          "known_for_department": "Acting",
+          "name": "張堅庭",
+          "original_name": "張堅庭",
+          "popularity": 2.2053,
+          "profile_path": "/veaGtUTk9MSN2mlG7Ghw5tqVDBd.jpg",
+          "character": "",
+          "credit_id": "6446aaa5a06efe3a54a50e04",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "",
+          "credit_id": "6446aaabb3f6f504f49faf7f",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178931,
+          "known_for_department": "Acting",
+          "name": "劉小慧",
+          "original_name": "劉小慧",
+          "popularity": 0.7476,
+          "profile_path": "/9iaqBIDBQQBiOLHBw1PXN6KUtfn.jpg",
+          "character": "",
+          "credit_id": "6446aab1c8f3c402fb45345c",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "",
+          "credit_id": "6446aab6b5400220b4269fd8",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87839,
+          "known_for_department": "Acting",
+          "name": "楊寶玲",
+          "original_name": "楊寶玲",
+          "popularity": 1.2426,
+          "profile_path": "/k70VPfAn4OjHsPgrT6PQM1tV9wo.jpg",
+          "character": "",
+          "credit_id": "6446aabc6dc5070324d4a77b",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26726,
+          "known_for_department": "Acting",
+          "name": "麥嘉",
+          "original_name": "麥嘉",
+          "popularity": 1.0343,
+          "profile_path": "/thI2IhMQlJskBG8EToYjftW8H8V.jpg",
+          "character": "",
+          "credit_id": "6446aac2c8f3c4047545340a",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1381144,
+          "known_for_department": "Acting",
+          "name": "彭羚",
+          "original_name": "Cass Phang",
+          "popularity": 0.1197,
+          "profile_path": "/8Ho4cn5UeIsryldqKOw3t9us2i3.jpg",
+          "character": "",
+          "credit_id": "6446aac8b3f6f505269fcf87",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 239977,
+          "known_for_department": "Acting",
+          "name": "李琳琳",
+          "original_name": "李琳琳",
+          "popularity": 1.382,
+          "profile_path": "/3aNVa4MRrLz9s1x3PMFSOKE0hWI.jpg",
+          "character": "",
+          "credit_id": "6446aaceb3f6f5049c9fafa5",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "",
+          "credit_id": "6446aad46dc50702fbd4a714",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2377144,
+          "known_for_department": "Acting",
+          "name": "倫永亮",
+          "original_name": "Anthony Lun Wing-Leung",
+          "popularity": 0.3045,
+          "profile_path": "/z9jxeeK4fzHYBz4Gj0uq7q30q3F.jpg",
+          "character": "",
+          "credit_id": "6446aadaa06efe3a54a50e16",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191926,
+          "known_for_department": "Acting",
+          "name": "鄭敬基",
+          "original_name": "鄭敬基",
+          "popularity": 1.0239,
+          "profile_path": "/zJNn1jh1T9Xy7DJvvgNCyvssZ6j.jpg",
+          "character": "",
+          "credit_id": "6446aae076484104d0be6620",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240177,
+          "known_for_department": "Acting",
+          "name": "黃百鳴",
+          "original_name": "黃百鳴",
+          "popularity": 2.2885,
+          "profile_path": "/jCYQivP9OZKoIdWYS3l33Bnftju.jpg",
+          "character": "",
+          "credit_id": "6446aae5a06efe0f9da5129f",
+          "order": 32
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "摩登小男人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "摩登小男人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Big Little Man",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

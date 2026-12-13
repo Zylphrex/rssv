@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 464,
+  "title": "無限斜棟有限公司",
+  "english_title": "Generation Slash",
+  "normalized_key": "無限斜棟有限公司",
+  "md5": "824b8b56c846f9b8302aa671b0ae34fc",
+  "matched": true,
+  "query": "無限斜棟有限公司",
+  "query_source": "title",
+  "tmdb_id": 123698,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e8MIYNrZDcEysSsICpg5Ex2Wm6V.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 123698,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "無限斜棟有限公司",
+        "overview": "一家本已停業十年有餘的偵探社，由三位迷失的斜棟青年重新激活，改變成專為世界解決各類煩雜問題的事務所，偵測、尋人、尋物、運送、示愛、分手、㧜煲、教仔……只要不犯法的委託都會做，他們是「無限斜棟有限公司」。",
+        "popularity": 3.7918,
+        "poster_path": "/nICQm9a1h6xoKc9UhkHdWgiL7Jp.jpg",
+        "first_air_date": "2021-04-05",
+        "softcore": false,
+        "name": "無限斜棟有限公司",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/e8MIYNrZDcEysSsICpg5Ex2Wm6V.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2021-04-05",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/generation-slash",
+    "id": 123698,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-04-30",
+    "last_episode_to_air": {
+      "id": 2894698,
+      "name": "金謬平戲院",
+      "overview": "家晞失蹤了數天，展翹與諾恆四出找尋不果！「無限斜楝有限公司」協助過的客戶，都紛紛協助搜尋！時間一分一秒流逝，聯警方也束手無策。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-04-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 123698,
+      "still_path": "/ctmhiE978Ocx5KYPTGwdrEzUY5u.jpg"
+    },
+    "name": "無限斜棟有限公司",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "無限斜棟有限公司",
+    "overview": "一家本已停業十年有餘的偵探社，由三位迷失的斜棟青年重新激活，改變成專為世界解決各類煩雜問題的事務所，偵測、尋人、尋物、運送、示愛、分手、㧜煲、教仔……只要不犯法的委託都會做，他們是「無限斜棟有限公司」。",
+    "popularity": 3.7918,
+    "poster_path": "/nICQm9a1h6xoKc9UhkHdWgiL7Jp.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-04-05",
+        "episode_count": 20,
+        "id": 191287,
+        "name": "第 1 季",
+        "overview": "一家本已停業十年有餘的偵探社，由三位迷失的斜棟青年重新激活，改變成專為世界解決各類煩雜問題的事務所，偵測、尋人、尋物、運送、示愛、分手、㧜煲、教仔……只要不犯法的委託都會做，他們是「無限斜棟有限公司」。",
+        "poster_path": "/nICQm9a1h6xoKc9UhkHdWgiL7Jp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059056,
+          "known_for_department": "Acting",
+          "name": "陳卓賢",
+          "original_name": "Ian Chan",
+          "popularity": 0.3945,
+          "profile_path": "/wPgjIBKFJI2oHyNOPYbf7oiToFZ.jpg",
+          "character": "Cheung Lok Hang",
+          "credit_id": "607d391aa1d3320029fbfb22",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3059058,
+          "known_for_department": "Acting",
+          "name": "盧慧敏",
+          "original_name": "盧慧敏",
+          "popularity": 0.9091,
+          "profile_path": "/oE3bFvCBQcdN4JgWl0AW7zMHCnv.jpg",
+          "character": "Chan Ka Hei",
+          "credit_id": "607d3982f6787a0058fb8ba8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059059,
+          "known_for_department": "Acting",
+          "name": "郭嘉駿",
+          "original_name": "郭嘉駿",
+          "popularity": 0.7351,
+          "profile_path": "/lBO0FlWdxdTTGPaUzju26sAPgUT.jpg",
+          "character": "Wong Fat",
+          "credit_id": "607d39dfab68490058c0d3ab",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217492,
+          "known_for_department": "Acting",
+          "name": "黃定謙",
+          "original_name": "黃定謙",
+          "popularity": 0.5667,
+          "profile_path": null,
+          "character": "Lee Jin Hiu",
+          "credit_id": "607d39b1ab6849006f638bf1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83696,
+          "known_for_department": "Acting",
+          "name": "葉童",
+          "original_name": "葉童",
+          "popularity": 2.7554,
+          "profile_path": "/10iQp4s5JUWG9ACpvHwOjFieV4Q.jpg",
+          "character": "Yip Wing Mui",
+          "credit_id": "607d39bfe04d8a004169b55c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109301,
+          "known_for_department": "Acting",
+          "name": "吳家麗",
+          "original_name": "吳家麗",
+          "popularity": 2.6136,
+          "profile_path": "/qLyGOZWhRCntGJDNYH9YErfPqec.jpg",
+          "character": "So Lai Hing",
+          "credit_id": "607d39cb7776f0003f682d68",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1536911,
+          "known_for_department": "Acting",
+          "name": "蘇麗珊",
+          "original_name": "蘇麗珊",
+          "popularity": 0.6309,
+          "profile_path": "/qiPkqyBS8p5xz1ApwPe1fooUHOs.jpg",
+          "character": "Mok Tsz Yui",
+          "credit_id": "607d39fec390c5006ff6e042",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6628416,
+          "known_for_department": "Acting",
+          "name": "Summer Wong Sum-Man",
+          "original_name": "Summer Wong Sum-Man",
+          "popularity": 0.1577,
+          "profile_path": null,
+          "character": "Little Ka-Hei",
+          "credit_id": "6af2b6b5893e3c1ffc6faf9d",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3085276,
+          "known_for_department": "Directing",
+          "name": "Ralph Chau",
+          "original_name": "Ralph Chau",
+          "popularity": 0.0979,
+          "profile_path": null,
+          "credit_id": "609888204284ea003d576c5d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3121963,
+          "known_for_department": "Directing",
+          "name": "Lam Wing Lui",
+          "original_name": "Lam Wing Lui",
+          "popularity": 0.0544,
+          "profile_path": null,
+          "credit_id": "60c3f679a284eb00796db436",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954515,
+          "known_for_department": "Editing",
+          "name": "李嘉榮",
+          "original_name": "李嘉榮",
+          "popularity": 0.0537,
+          "profile_path": null,
+          "credit_id": "697155fc24eb5a876408dd30",
+          "department": "Editing",
+          "job": "Editor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 398552,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

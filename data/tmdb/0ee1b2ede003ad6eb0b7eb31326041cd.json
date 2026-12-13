@@ -1,0 +1,251 @@
+{
+  "canonical_series_id": 469,
+  "title": "木棘証人",
+  "english_title": "The Witness",
+  "normalized_key": "木棘証人",
+  "md5": "0ee1b2ede003ad6eb0b7eb31326041cd",
+  "matched": true,
+  "query": "木棘証人",
+  "query_source": "title",
+  "tmdb_id": 111502,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7qEQ0LWeHVTsvkT4dauPBsfGHQM.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 111502,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "木棘証人",
+        "overview": "一宗槍殺案，便衣沙展高力基遇上「木獨」又「棘手」的目擊證人李浩帆。力基被指派貼身保護浩帆，兩人由陌生與抗拒，漸漸接受對方。此時，由浩帆做大股東的成衣公司被發現捲入犯罪交易，公司高層葉長樂、葉明鈞父子牽涉其中。力基聯同浩帆，以及其任職大律師的妹妹李頌盈合力追查，期間力基、頌盈產生糾纏不清的感情，力基的姊姊高詠音亦與浩帆成為鬥氣冤家。命運將四人拉在一起，而一宗廿多年前的懸案，也因此再次掀開序幕……",
+        "popularity": 3.33,
+        "poster_path": "/m0V1sEJDBwHiYpApp97FIrNyyGz.jpg",
+        "first_air_date": "2020-10-19",
+        "softcore": false,
+        "name": "木棘證人",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7qEQ0LWeHVTsvkT4dauPBsfGHQM.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2020-10-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/thewitness",
+    "id": 111502,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-11-13",
+    "last_episode_to_air": {
+      "id": 2463291,
+      "name": "- 力基拒捕被通緝",
+      "overview": "(大結局) 長樂驚悉力基的身份，明鈞回家，見狀阻止力基追問並趕走他。明鈞與長樂發生爭執，激動地將長樂推撞牆上……明鈞將長樂之事的責任推到力基身上，力基拒捕並被通緝。力基與頌盈秘密會面後，引浩帆到墳場見面，遊説他幫助卻不果。詠音找浩帆請求和好，期間明鈞現身帶走浩帆，此時浩帆再次勾起零碎片段。明鈞策劃要令浩帆失蹤，幸力基於危急關頭出現阻止。明鈞與力基對峙，更開槍擊向力基，浩帆終記起當年命案的經過……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-11-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 111502,
+      "still_path": null
+    },
+    "name": "木棘證人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "木棘証人",
+    "overview": "一宗槍殺案，便衣沙展高力基遇上「木獨」又「棘手」的目擊證人李浩帆。力基被指派貼身保護浩帆，兩人由陌生與抗拒，漸漸接受對方。此時，由浩帆做大股東的成衣公司被發現捲入犯罪交易，公司高層葉長樂、葉明鈞父子牽涉其中。力基聯同浩帆，以及其任職大律師的妹妹李頌盈合力追查，期間力基、頌盈產生糾纏不清的感情，力基的姊姊高詠音亦與浩帆成為鬥氣冤家。命運將四人拉在一起，而一宗廿多年前的懸案，也因此再次掀開序幕……",
+    "popularity": 3.33,
+    "poster_path": "/m0V1sEJDBwHiYpApp97FIrNyyGz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-10-19",
+        "episode_count": 20,
+        "id": 165704,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/jg5ZJ5aAypQFxFESezlIubcc40Y.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Ko Lik-kei",
+          "credit_id": "5f862a366082eb0036f550a6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "Lee Ho-fan",
+          "credit_id": "5f862a81afe22400361a2202",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Yip Ming-kwan",
+          "credit_id": "5f862ace5a46900037f06b53",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Lee Chung-ying",
+          "credit_id": "5f862a628258fc0036a645fd",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Yip Cheung-lok",
+          "credit_id": "621b1e172e0697001cdb4ca5",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "Ko Wing-yum",
+          "credit_id": "621b1e579824c80070f5f5e8",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 390101,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "木棘証人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Witness",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "canonical_series_id": 835,
+  "title": "誇世代",
+  "english_title": "My Ages Apart",
+  "normalized_key": "誇世代",
+  "md5": "7b6aebf45d154fc934df79fc9b6d0109",
+  "matched": true,
+  "query": "誇世代",
+  "query_source": "title",
+  "tmdb_id": 75469,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hXVuyskpGeyNnZ7XmFWxyaGZQcl.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 75469,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "誇世代",
+        "overview": "宋仲基與徒弟鄺港生是兩大投資銀行家，但港生為利益不擇手段，兩師徒走向決裂。仲基專橫自大，卻因一次墜機意外變成「90 後」的包豹，被迫與阿姨包美娜同居，又懷疑妻子淩潔茹跟港生出軌。迷惘之際，仲基巧遇劉行，有感惺惺相惜，並聯同他尋找回復真身之法。仲基為重拾昔日光景，審時度勢，決與銀行界名門尚家有血海深仇的港生，以及欲報契爺之仇的劉行聯手，兵分三路混入尚家「做世界」，引發一場跨越世代的驚天風波!",
+        "popularity": 11.6697,
+        "poster_path": "/dyYZ1U5MtT916x5Viz7yYbvjtEg.jpg",
+        "first_air_date": "2017-11-06",
+        "softcore": false,
+        "name": "誇世代",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hXVuyskpGeyNnZ7XmFWxyaGZQcl.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2017-11-06",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/https://www.mytvsuper.com/en/programme/myagesapart_113798/My-Ages-Apart//myagesapart/",
+    "id": 75469,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-01-12",
+    "last_episode_to_air": {
+      "id": 2303159,
+      "name": "三人糾纏劉行中槍",
+      "overview": "（大結局）仲基欲拿高倉的手槍殺港生，劉行求他放過港生。醫生指可瑤心臟未能負荷懷孕，提議終止懷孕。可瑤已知懷龍鳳胎，她不肯墮胎，更要與港生離婚。港生出奇不意打暈劉行，要脅仲基奪取磅重卡；仲基乘亂拔槍欲殺港生，三人糾纏，劉行中槍。仲基告訴港生去過 2047 年，香港核爆變成廢墟，滿街喪屍，要他答應阻止災難發生。港生回想三人經歷患難、苦樂。慶端指可瑤不顧性命危險，繼續懷孕，請求港生拯救可瑤；港生想到辦法……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-01-12",
+      "episode_number": 50,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 75469,
+      "still_path": null
+    },
+    "name": "誇世代",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 50,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "誇世代",
+    "overview": "宋仲基與徒弟鄺港生是兩大投資銀行家，但港生為利益不擇手段，兩師徒走向決裂。仲基專橫自大，卻因一次墜機意外變成「90 後」的包豹，被迫與阿姨包美娜同居，又懷疑妻子淩潔茹跟港生出軌。迷惘之際，仲基巧遇劉行，有感惺惺相惜，並聯同他尋找回復真身之法。仲基為重拾昔日光景，審時度勢，決與銀行界名門尚家有血海深仇的港生，以及欲報契爺之仇的劉行聯手，兵分三路混入尚家「做世界」，引發一場跨越世代的驚天風波!",
+    "popularity": 11.6697,
+    "poster_path": "/dyYZ1U5MtT916x5Viz7yYbvjtEg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-11-06",
+        "episode_count": 50,
+        "id": 96019,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/dyYZ1U5MtT916x5Viz7yYbvjtEg.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "Sung Chung Kei",
+          "credit_id": "5a230d63c3a3680b9d0b357e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Kwong Kong Sang",
+          "credit_id": "5a230da792514103240ba5ea",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123650,
+          "known_for_department": "Acting",
+          "name": "田蕊妮",
+          "original_name": "田蕊妮",
+          "popularity": 1.8986,
+          "profile_path": "/mbN4cXw1QgJ08rgvcTeHzUQDKVT.jpg",
+          "character": "Ling Kit Yu",
+          "credit_id": "5a230db3c3a3680b9d0b35c5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202564,
+          "known_for_department": "Acting",
+          "name": "張繼聰",
+          "original_name": "張繼聰",
+          "popularity": 1.6141,
+          "profile_path": "/fbx7dSzTzJnKibucDfdV3C5836u.jpg",
+          "character": "Lau Hang",
+          "credit_id": "5a230dc992514103300b75b9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "Bau Mei Na",
+          "credit_id": "5a230de60e0a264cc40b75f8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Sung Lai",
+          "credit_id": "633e7bfbe93e9500845d5dff",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1278468,
+          "known_for_department": "Acting",
+          "name": "陳嘉寶",
+          "original_name": "陳嘉寶",
+          "popularity": 0.7914,
+          "profile_path": "/uqoZ15MK2reuCQD9FlRVvx7Su6l.jpg",
+          "character": "Sung On On",
+          "credit_id": "633e7c2585b105007d37dde2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1727249,
+          "known_for_department": "Acting",
+          "name": "麥明詩",
+          "original_name": "麥明詩",
+          "popularity": 0.5734,
+          "profile_path": "/rSGGVmtVyv2NYlbt4ky3Yf3574f.jpg",
+          "character": "Sung Kai Kai",
+          "credit_id": "633e7c3cc15f89007c11df6d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "Chan Yuet Fan",
+          "credit_id": "633e7c75c15f89007c11df7a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "Sheung Hing Duen",
+          "credit_id": "633e7c87957e6d0085db8fd0",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Lui Chun",
+          "credit_id": "633e7c90a313b8007ec7c409",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "Sheung Ho Sau",
+          "credit_id": "633e7cadfe5c91007caa9033",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "Ko Man Kin",
+          "credit_id": "633e7cbcc4ad59007d6cf261",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556835,
+          "known_for_department": "Acting",
+          "name": "莊鍶敏",
+          "original_name": "莊鍶敏",
+          "popularity": 1.2859,
+          "profile_path": "/6t2DvN0IqdXwhG6d1iV5KZyzi1N.jpg",
+          "character": "Sheung Ho Chung",
+          "credit_id": "633e7cd2a313b8007ec7c428",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "Sheung Ho Yiu",
+          "credit_id": "633e7ce8e93e9500845d5e42",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "Sheung Ho Ka",
+          "credit_id": "633e7d22a313b8007ec7c447",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "Sheung Ho Yan",
+          "credit_id": "633e7d32fe5c91007caa905e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1839420,
+          "known_for_department": "Acting",
+          "name": "江嘉敏",
+          "original_name": "江嘉敏",
+          "popularity": 1.0,
+          "profile_path": "/afkKRVordOeilyWvRJFZN0AMGbf.jpg",
+          "character": "Sheung Ho Yi",
+          "credit_id": "633e7e53c15f89007c11e022",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3234049,
+          "known_for_department": "Acting",
+          "name": "余德丞",
+          "original_name": "Dickson Yu",
+          "popularity": 0.2895,
+          "profile_path": "/8fTu2SzR4W4CmFAMLZKIvKLS8O5.jpg",
+          "character": "Sheung Ho Yueng",
+          "credit_id": "633e7ec43dc313007cef4826",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Bau Pau",
+          "credit_id": "633e7ee8e93e9500845d5ed1",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Yeung Tzi Wai",
+          "credit_id": "633e7ef290ea4b007f60d8c8",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071065,
+          "known_for_department": "Acting",
+          "name": "胡鴻鈞",
+          "original_name": "Hubert Wu",
+          "popularity": 0.911,
+          "profile_path": "/wUwG6yplwRoIrQChpbUB0LEehfQ.jpg",
+          "character": "Poon Wing Hang / Hang Siu",
+          "credit_id": "6acb1f3a01efac6cb5d34419",
+          "order": 21
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1933720,
+          "known_for_department": "Writing",
+          "name": "鄭成武",
+          "original_name": "郑成武",
+          "popularity": 0.1975,
+          "profile_path": null,
+          "credit_id": "5a231022c3a3680b8a0b9d5d",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357898,
+          "known_for_department": "Writing",
+          "name": "關頌玲",
+          "original_name": "關頌玲",
+          "popularity": 0.2724,
+          "profile_path": null,
+          "credit_id": "633e8666a6e2d2008219ca54",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "633e86847d41aa0081cf2f0a",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "My Ages Apart",
+          "type": "English"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

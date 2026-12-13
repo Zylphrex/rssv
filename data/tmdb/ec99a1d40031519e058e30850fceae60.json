@@ -1,0 +1,937 @@
+{
+  "canonical_series_id": 751,
+  "title": "真相",
+  "english_title": "The Other Truth",
+  "normalized_key": "真相",
+  "md5": "ec99a1d40031519e058e30850fceae60",
+  "matched": true,
+  "query": "真相",
+  "query_source": "title",
+  "tmdb_id": 1450,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mL5qHLgVWqeoH5bbj6Q1gdyldhM.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 1450,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Closer",
+        "overview": "這是電視圈近十年來最好的女性角色 Brenda Leigh Johnson (Kyra Sedgwick 飾演) 的最後一季。足以説明問題了吧！\n\n金發美女 Brenda Leigh Johnson 是一位從亞特蘭大調職到洛杉磯的警察局副局長。Brenda 所在的部門是 LAPD 主要處理一些引人注目非常敏感的謀殺案。在這個男性的領域，站在最高峯的 Brenda 會怎樣收服一群驍勇善戰的手下？又是怎樣讓這些驕傲的大男人在危急時刻站在她的身前替她説話？Brenda 的才能只有走進那間審訊室你才會體會到。不管你的嘴巴有多固若金湯，只要你有秘密，美麗的 Brenda 都會讓你滔滔不絕",
+        "popularity": 89.1697,
+        "poster_path": "/q6FhABXGf3TaYKoKNwzGAEzW7bt.jpg",
+        "first_air_date": "2005-06-13",
+        "softcore": false,
+        "name": "真相追擊",
+        "vote_average": 7.8,
+        "vote_count": 365
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rxioG57DoIGZExXyI30PjemY3qf.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 34578,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "真相",
+        "overview": "律師康芷欣（楊怡 飾）出身法律世家，做事重原則、敢言敢行。而在同一間事務所的另一位大狀劉思傑（ 陳展鵬 飾）卻是截然不同的作風，做事不拘小節，有時為了伸張正義，甚至不惜踩線。劉思傑的好友卓少謙（黃浩然 飾）家庭富有，為人重義氣，做事散漫，做律師的初衷不過是為了一個光鮮的職業。還有正義憨厚的韋文瀚（阮兆祥 飾）、不諳世事的見習律師潘巧如（唐詩詠 飾）、精靈事故的事務律師毛敬業（黎諾懿 飾）……這些來自不同階層的人在一起，遇到許多棘手的案件——弒父案、強奸案、殺警案、買兇案等，真相是什麼？是不是真有非黑即白的世界？",
+        "popularity": 8.7746,
+        "poster_path": "/412g9a4pxtyohXUO6iiBpLwhqvG.jpg",
+        "first_air_date": "2011-06-27",
+        "softcore": false,
+        "name": "真相",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nxqRVJ3QP76CZBaunWl42hQVK0.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 1803,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Facts of Life",
+        "overview": "《生活的真相》是一部美國情景喜劇，最初於 1979 年 8 月 24 日至 1988 年 5 月 7 日在 NBC 電視網絡上播出，使其成為 20 世紀 80 年代播出時間最長的情景喜劇。作為情景喜劇《Diff'rent Strokes》的衍生劇，該劇的故事背景是埃德娜·加勒特 (Edna Garrett) 成為虛構的伊斯特蘭學校 (紐約皮克斯基爾的一所全女子寄宿學校) 的女捨監。",
+        "popularity": 60.0276,
+        "poster_path": "/45i9VujUbQITmHl3QE3eNs9ZUv3.jpg",
+        "first_air_date": "1979-08-24",
+        "softcore": false,
+        "name": "生活的真相",
+        "vote_average": 7.0,
+        "vote_count": 109
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lVWku9LX2qdJTtAbRzaCDhhWeTK.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 39852,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Sinner",
+        "overview": "在一座紐約小鎮裏，一名困擾不安的警探遇上棘手難解的罪案，他得著手尋找解答，還要與自己的心魔對抗。",
+        "popularity": 31.0462,
+        "poster_path": "/iBy5VSltNvh0QFu4xQa4F3Zzvdt.jpg",
+        "first_air_date": "2017-08-02",
+        "softcore": false,
+        "name": "罪人的真相",
+        "vote_average": 7.47,
+        "vote_count": 1351
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cXjRGoYFAFkwPzhOZXFARPuYQ00.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 80054,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Truth Be Told",
+        "overview": "走進報導真實罪案的網台節目世界。本劇榮獲美國有色人種協進會形象獎，奧緹華史賓莎飾演的網台主持冒著一切風險去追求真理和公義，甚至冒上生命危險。",
+        "popularity": 27.2848,
+        "poster_path": "/bzdhCrabjpMmtncf2nnSvh2iehZ.jpg",
+        "first_air_date": "2019-12-06",
+        "softcore": false,
+        "name": "真相大白",
+        "vote_average": 7.022,
+        "vote_count": 230
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/weu0ucVzG2XeQQDU4gwcYBxjkK9.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 136116,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "真相",
+        "overview": "《真實芳言》是由香港電視廣播有限公司出品，王心慰執導，關頌玲編劇，陳展鵬、楊怡、黃浩然、唐詩詠等主演的犯罪懸疑劇。該劇於 2011 年 6 月 27 日於香港首播。\n\n該劇講述了一群來自不同背景和身分的青年律師，共同就職於同一間律師事務所。當他們面對一樁樁看似毫無破綻的案件，在仔細偵查之後卻又疑點重重，案件一度反轉。經過他們的相互配合和協助，層層剝開案件疑團，最後還受害者一個公平正義的故事。",
+        "popularity": 5.3575,
+        "poster_path": "/Aa2hVnqfaKlHHqNQmPEspEaaoo8.jpg",
+        "first_air_date": "2021-10-14",
+        "softcore": false,
+        "name": "真相",
+        "vote_average": 5.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eT5hedcuueC0aR0L0dgQJaoeQlf.jpg",
+        "genre_ids": [
+          10763
+        ],
+        "id": 6538,
+        "origin_country": [
+          "ZA"
+        ],
+        "original_language": "en",
+        "original_name": "Carte Blanche",
+        "overview": "",
+        "popularity": 20.8029,
+        "poster_path": "/kAgxy63SbyUCmubaYmOwydvl9UW.jpg",
+        "first_air_date": "1988-08-21",
+        "softcore": false,
+        "name": "直擊真相",
+        "vote_average": 5.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xQqp69Ik9bcpvW5i1vs0fYf80Yu.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 44729,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "추적자",
+        "overview": "17 歲少女之死，對一個人來説，只是一件為了野心需要隱蔽的麻煩事，但對一個父親來説，是人生崩塌的瞬間。刑警白弘錫在女兒因事故死亡後，發現不能茫然等待法律措施，決定親自偵查女兒死亡案件的真相。",
+        "popularity": 10.465,
+        "poster_path": "/mnKfLW6hkbPWK5wsG5bsWtMkcBi.jpg",
+        "first_air_date": "2012-05-28",
+        "softcore": false,
+        "name": "愛的真相",
+        "vote_average": 7.9,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8zPoUJECL6X8G5T95OuJDorHdtV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 113984,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Anatomy of a Scandal",
+        "overview": "蘇菲是有權有勢的政治家詹姆士之妻，生活十分優渥，但醜惡的祕密浮上檯面，丈夫遭控犯下驚人罪行，使她的生活天翻地覆。",
+        "popularity": 10.0108,
+        "poster_path": "/e1pUQkXbFNI6xH4oDuHnyJoOSib.jpg",
+        "first_air_date": "2022-04-15",
+        "softcore": false,
+        "name": "醜聞真相",
+        "vote_average": 7.019,
+        "vote_count": 270
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bXTMPZsqyIprQl89ZzFYLEi05jI.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          80
+        ],
+        "id": 105053,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "沉默的真相",
+        "overview": "侯貴平是苗高鄉的教師，支教時發現卡恩集團的犯罪事實，他為了保護自己的女學生，毅然與黑暗勢力做對，被冤枉致死。侯貴平女朋友李靜發現事情並不是那麼簡單，便求助老同學江陽。江陽是江華大學政法系研究生畢業，年輕的時候陽光英俊，一身正氣，曾任平康縣檢察院檢察官，在李靜的求助和女友吳愛可的鼓勵下，著手侯貴平案，江陽等人一查就是 10 年。10 年後，江陽的身體抱恙，便跟李靜、張超、朱偉、陳明章、張曉倩策劃了一場地鐵拋屍案。而接手這個地鐵拋屍案的嚴良是專案組副組長，辦案風格劍走偏鋒，不按常理出牌，對細節有著敏鋭的洞察力。嫌疑人殺人拋屍，卻因意外在大庭廣眾之下被當場抓獲。現場至少有幾百個目擊證人，嫌疑人對整個犯罪經過也供認不諱。人證、物證、口供，證據鏈齊全。就在檢察機關對嫌疑人正式提起公訴之時，案情卻陡然生變。當他們開始收到所謂的“九宮格”照片信的時候，一點一點地牽扯出 10 年前的案件真相。",
+        "popularity": 5.0473,
+        "poster_path": "/wU5L7mZA0Yy764D1WPP2403d0MG.jpg",
+        "first_air_date": "2020-09-16",
+        "softcore": false,
+        "name": "沉默的真相",
+        "vote_average": 8.5,
+        "vote_count": 65
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yakBXYvKIypD8UzimvShVVAnHUf.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 136301,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "換命真相",
+        "overview": "唐樓維利大廈突然倒塌，多人離世。工程師時光曾為大廈做評估，認為塌樓事有蹺蹊，私下調查。漸有眉目之際，時光任職發展商律師的女友張旻車禍身亡，同父異母的妹妹歐陽家純相繼遇害，時光更遭滅口。時光醒來，竟回到塌樓事件還未發生時，是上天給了他一個重生的機會！時光懷疑塌樓跟發展商老闆康永仁與師父英耀華有關，並要阻止災難發生。為避免聯累張旻和家純，時光決定先不與妹妹相認，也不跟張旻發展戀情，只暗中守護二人……",
+        "popularity": 4.3039,
+        "poster_path": "/lgsHeXLl5YV5NtSrRqs44oVTlFd.jpg",
+        "first_air_date": "2021-10-18",
+        "softcore": false,
+        "name": "換命真相",
+        "vote_average": 1.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hYHVecXSSIJrbu6EMYTHL7zuXK4.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 250470,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "真相",
+        "overview": "《真實芳言》是 ATV 出品、譚朗昌執導的一部偵探類型電視劇。該劇由關禮傑、王鐘、黎淑賢、莊靜而等主演。多宗離奇命案接二聯三地發生，令全城震驚。重案組探員添叔（王鐘）和暴龍（關禮傑）肩負著破案的重任，在調查期間，他們發現了一聯串不為人知的秘密，令案情更為複雜。兇徒時而故弄玄虛，時而佈下天羅地網，一場鬥智鬥力的的兵捉賊遊戲正在慢慢展開。",
+        "popularity": 1.6454,
+        "poster_path": "/6V1FZzJibJo2qVFumHSfX1na54L.jpg",
+        "first_air_date": "1997-10-06",
+        "softcore": false,
+        "name": "真相",
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/UyQ0TFmaW0frnIOwWE2P3LMrmZ.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 72743,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "Burden of Truth",
+        "overview": "大城市律師喬安娜·漢利返回家鄉，處理一群患有神秘疾病的女孩的案件。",
+        "popularity": 10.2587,
+        "poster_path": "/2YLg5PQ27kgRp6uncqUhKHoXXUC.jpg",
+        "first_air_date": "2018-01-10",
+        "softcore": false,
+        "name": "真相的負擔",
+        "vote_average": 7.342,
+        "vote_count": 114
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yGpmZYJ8fb543B3tIKjzcRHgJsX.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 134029,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "True Story",
+        "overview": "紅遍全球的喜劇演員與自家兄弟在費城玩了一夜後，卻迎來嚴重後果，恐將摧毀他的成就和人生，他於是拚命尋找解套方法。",
+        "popularity": 6.1795,
+        "poster_path": "/kadLgphdpZiltvHqZHXYoCMtP3d.jpg",
+        "first_air_date": "2021-11-24",
+        "softcore": false,
+        "name": "真相",
+        "vote_average": 7.09,
+        "vote_count": 155
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1yvyMxmnZq9zrYSwpcBfNd6AdEZ.jpg",
+        "genre_ids": [
+          10759,
+          18,
+          80
+        ],
+        "id": 124416,
+        "origin_country": [
+          "US",
+          "IL"
+        ],
+        "original_language": "en",
+        "original_name": "Hit & Run",
+        "overview": "為了追查妻子死亡的真相，他一路從紐約找到特拉維夫，卻步步捲入秘密與陰謀交織的危險羅網。",
+        "popularity": 8.7053,
+        "poster_path": "/eHVlrgU3wSJ27FgQEmCujk7HKy0.jpg",
+        "first_air_date": "2021-08-06",
+        "softcore": false,
+        "name": "意外真相",
+        "vote_average": 6.899,
+        "vote_count": 134
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/u4YEGQIPhr9yN3Yo6qT1t7evcXO.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 76242,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "리턴",
+        "overview": "此劇講述萬年土湯匙律師崔慈惠和因丈夫成為殺人嫌疑犯導致工作中斷的律師琴娜拉，共同辯護而展開的法庭的故事。",
+        "popularity": 9.8019,
+        "poster_path": "/M15iqZae4suBMfdhuktXAze8CO.jpg",
+        "first_air_date": "2018-01-17",
+        "softcore": false,
+        "name": "名流真相",
+        "vote_average": 4.6,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7SX9D9lTsULUiyLVs9lIF3iY5BY.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 294247,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "真相半白",
+        "overview": "講述的是孟勝男的丈夫李俊松被病人所殺，為了給丈夫報仇，孟勝男設局將肖嘉麟，唐兆陽，許明普等坑害過李俊鬆的人全部作為復仇目標，將他們的不法之舉公之於眾，令其受到應有的制裁。",
+        "popularity": 4.1269,
+        "poster_path": "/54wQatwNyljlOjHdnKgpIFM7jwy.jpg",
+        "first_air_date": "2025-06-25",
+        "softcore": false,
+        "name": "真相半白",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mr8wTuLBbF4n6eGd3xHADUufo0c.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 98161,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Home Before Dark",
+        "overview": "這齣懸疑劇由《黑白魔后》編劇與《狂舞紐約》導演參與製作，講述小記者曉迪與家人搬回爸爸住過的小鎮，而她對追求真相的執着，讓連串驚人秘密得以曝光。",
+        "popularity": 13.3719,
+        "poster_path": "/hAybKyQhjVvoh9OupvwBT6fN9WS.jpg",
+        "first_air_date": "2020-04-03",
+        "softcore": false,
+        "name": "小記者・大真相",
+        "vote_average": 7.5,
+        "vote_count": 490
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          16
+        ],
+        "id": 34147,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ギャラリーフェイク",
+        "overview": "GALLERY FAKE 是一家專門出售贗品的奇怪畫廊，卻有傳言説它的背後與美術品黑市勾結……真品與贗品混雜在一起的美術世界，有著原現代美術館學員經驗的 Gallery feke 老闆藤田玲司介入了這些事件與糾紛之中，要把一切查個水落石出……本作改編自細野不二彥的同名漫畫，該漫畫曾於 1996 年獲得了小學館漫畫賞一般部門賞。",
+        "popularity": 10.3066,
+        "poster_path": "/rWLjX3YW65UThIF2jtiYZBjMHla.jpg",
+        "first_air_date": "2005-01-08",
+        "softcore": false,
+        "name": "真相之眼",
+        "vote_average": 6.1,
+        "vote_count": 7
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vViL0zBS4FDfhTNFQVSXGRi42OQ.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 69463,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "コールドケース ～真実の扉～",
+        "overview": "神奈川縣縣警察署搜查一課女性刑警石川百合重新發掘、分析證據，從案件檔案的細節中，找到懸案的背後真相偵破多年以前發生的種種懸而未破的罪案，將真兇繩之以法，還受害者及家屬以正義的故事，全劇共 10 集。",
+        "popularity": 19.941,
+        "poster_path": "/rw3LaG79BxW8R2kSEcVrs2b7Xx7.jpg",
+        "first_air_date": "2016-10-22",
+        "softcore": false,
+        "name": "鐵證懸案～真相之門～",
+        "vote_average": 8.2,
+        "vote_count": 15
+      }
+    ],
+    "total_pages": 5,
+    "total_results": 97
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mL5qHLgVWqeoH5bbj6Q1gdyldhM.jpg",
+    "created_by": [
+      {
+        "id": 1215373,
+        "credit_id": "52570536760ee3776a00e3be",
+        "name": "James Duff",
+        "original_name": "James Duff",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 112548,
+        "credit_id": "52570536760ee3776a00e3c4",
+        "name": "Michael M. Robin",
+        "original_name": "Michael M. Robin",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      46
+    ],
+    "first_air_date": "2005-06-13",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "http://www.tnt.tv/series/closer/",
+    "id": 1450,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2012-08-13",
+    "last_episode_to_air": {
+      "id": 67144,
+      "name": "第 21 集",
+      "overview": "",
+      "vote_average": 7.111,
+      "vote_count": 9,
+      "air_date": "2012-08-13",
+      "episode_number": 21,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 7,
+      "show_id": 1450,
+      "still_path": "/oVgdgopgWhQml6RBUTHGSQBen8l.jpg"
+    },
+    "name": "真相追擊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 41,
+        "logo_path": "/6ISsKwa2XUhSC6oBtHZjYf6xFqv.png",
+        "name": "TNT",
+        "origin_country": "US"
+      }
+    ],
+    "number_of_episodes": 109,
+    "number_of_seasons": 7,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Closer",
+    "overview": "這是電視圈近十年來最好的女性角色 Brenda Leigh Johnson (Kyra Sedgwick 飾演) 的最後一季。足以説明問題了吧！\n\n金發美女 Brenda Leigh Johnson 是一位從亞特蘭大調職到洛杉磯的警察局副局長。Brenda 所在的部門是 LAPD 主要處理一些引人注目非常敏感的謀殺案。在這個男性的領域，站在最高峯的 Brenda 會怎樣收服一群驍勇善戰的手下？又是怎樣讓這些驕傲的大男人在危急時刻站在她的身前替她説話？Brenda 的才能只有走進那間審訊室你才會體會到。不管你的嘴巴有多固若金湯，只要你有秘密，美麗的 Brenda 都會讓你滔滔不絕",
+    "popularity": 89.1697,
+    "poster_path": "/q6FhABXGf3TaYKoKNwzGAEzW7bt.jpg",
+    "production_companies": [
+      {
+        "id": 117172,
+        "logo_path": null,
+        "name": "The Shephard/Robin Company",
+        "origin_country": ""
+      },
+      {
+        "id": 159434,
+        "logo_path": null,
+        "name": "Walking Entropy",
+        "origin_country": "US"
+      },
+      {
+        "id": 1957,
+        "logo_path": "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+        "name": "Warner Bros. Television",
+        "origin_country": "US"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-06-13",
+        "episode_count": 13,
+        "id": 3887,
+        "name": "第 1 季",
+        "overview": "《罪案終結》第一季開篇，洛杉磯警察局（LAPD）新成立的優先兇案小組（PMS，後更名為優先兇案組 PHD），在副警長布倫達・莉・約翰遜的帶領下，著手調查一名科技天才的謀殺案。布倫達擁有多年執法經驗，曾任職於亞特蘭大警察局和華盛頓特區警察局，近期才加入洛杉磯警察局。劇情很快揭示，布倫達原籍為佐治亞州亞特蘭大，接受過中央情報局（CIA）培訓，由她的前已婚情人 —— 助理警長威爾・波普招募而來。\n\n在洛杉磯警察局內部，布倫達作為 “外來者” 遭到不少人排擠，搶劫兇殺組的泰勒警長更是將她視為對手。泰勒起初還勸説布倫達小組的成員集體申請調崗，試圖逼迫布倫達辭職，但這一計劃最終失敗。布倫達隨後用行動證明瞭自己為何被稱為 “結案高手”，不僅贏得了助手大衞・加布裏埃爾中士的認可，也讓小組其他成員勉強產生了敬佩之情，但她面臨的挑戰遠未結束。\n\n隨著賽季推進，盡管泰勒警長和安迪・弗林中尉不斷試圖削弱她的權威、阻礙她的調查，布倫達仍在努力樹立權威、贏得小組成員的尊重。她逐漸逐個爭取到團隊成員的支持，到第一季結尾時，已贏得所有人的忠誠 —— 即便對硬漢警探弗林也是如此。最終，眾人團結一致，挫敗了泰勒警長將布倫達趕出小組的最後一次企圖。",
+        "poster_path": "/9Lo754tWHiVdicHbdmLSrQMwLrZ.jpg",
+        "season_number": 1,
+        "vote_average": 8.4
+      },
+      {
+        "air_date": "2006-06-12",
+        "episode_count": 15,
+        "id": 3886,
+        "name": "第 2 季",
+        "overview": "如今布倫達已穩固確立優先兇案組（PHD）領導者的地位，團隊成員也堅定地支持著她。《罪案終結》第二季的核心主題是 “夥伴關係”，這一主題在開篇劇集就得以確立 —— 劇情圍繞洛杉磯警察局（LAPD）內部的合作關係，以及布倫達個人生活中的人際關係展開探索。\n\n這一主題在劇情中多線體現：弗林與普羅文紮的搭檔組合在季初成為核心焦點；布倫達與加布裏埃爾的關係逐步深化、癒發牢固；同時她還與泰勒指揮官建立了一段充滿張力的工作同盟。此外，布倫達與弗裏茨的戀情也逐漸走向認真，兩人開始探討是否應該同居。",
+        "poster_path": "/tK3rDT6pAEYrjDpmqzD9IYdStoh.jpg",
+        "season_number": 2,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "2007-06-18",
+        "episode_count": 15,
+        "id": 3888,
+        "name": "第 3 季",
+        "overview": "《罪案終結》第三季的核心主題是 “家庭”。此時的優先兇案組（PHD）已凝聚成一個團結的整體，劇情圍繞這個 “團隊家庭” 如何應對預算危機展開。本季劇集從多維度探索 “家庭” 相關議題：以一樁重婚案開篇，最終以兩個 “家庭內部對立” 的故事收尾；同時還深入探討了美國家庭生活的特質、家庭隱藏的秘密，以及家庭必須面對的可怕困境。在布倫達的個人生活中，觀眾首次看到她的父親與弗裏茨見面，這段互動產生了一些有趣的結果；此外，盡管她與弗裏茨的關係取得了重大進展，布倫達卻遭遇了一場個人健康危機。",
+        "poster_path": "/sNhyCYqV8GZostAo6WO3zOc9CBs.jpg",
+        "season_number": 3,
+        "vote_average": 8.5
+      },
+      {
+        "air_date": "2008-07-14",
+        "episode_count": 15,
+        "id": 3889,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": "/1YldKp67H9SCsRrPAQJPmd5LAzn.jpg",
+        "season_number": 4,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "2009-06-08",
+        "episode_count": 15,
+        "id": 3890,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": "/76aaHx896JeLAJqs7wHrEoSqIdG.jpg",
+        "season_number": 5,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "2010-07-12",
+        "episode_count": 15,
+        "id": 3891,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": "/ntapPt17YEriTTKPVDGYXusgvaI.jpg",
+        "season_number": 6,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "2011-07-11",
+        "episode_count": 21,
+        "id": 3893,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": "/gDy11qWKYLAm0fIQ0DLtrpgA0iw.jpg",
+        "season_number": 7,
+        "vote_average": 8.4
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 365,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 26467,
+          "known_for_department": "Acting",
+          "name": "姬娜·薛域",
+          "original_name": "Kyra Sedgwick",
+          "popularity": 2.5759,
+          "profile_path": "/cfpLVZWChElvkKegZopC0xDjEWk.jpg",
+          "character": "Brenda Leigh Johnson",
+          "credit_id": "52570535760ee3776a00e132",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 18999,
+          "known_for_department": "Acting",
+          "name": "J·K·西蒙斯",
+          "original_name": "J.K. Simmons",
+          "popularity": 7.696,
+          "profile_path": "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
+          "character": "Will Pope",
+          "credit_id": "52570535760ee3776a00e16c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 8694,
+          "known_for_department": "Acting",
+          "name": "Corey Reynolds",
+          "original_name": "Corey Reynolds",
+          "popularity": 1.7892,
+          "profile_path": "/bLtKPVOoWcdvilRGTiVGXDpbH7X.jpg",
+          "character": "David Gabriel",
+          "credit_id": "52570535760ee3776a00e1a8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 15251,
+          "known_for_department": "Acting",
+          "name": "羅伯特·戈塞特",
+          "original_name": "Robert Gossett",
+          "popularity": 1.3315,
+          "profile_path": "/gDrlbzqo3JQBOrL6U2dC78gfC4w.jpg",
+          "character": "Russell Taylor",
+          "credit_id": "52570535760ee3776a00e1ee",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 27237,
+          "known_for_department": "Acting",
+          "name": "G·W·貝利",
+          "original_name": "G.W. Bailey",
+          "popularity": 1.9472,
+          "profile_path": "/fdk52Gemw9Q0vXinJ7hbxdxzxJb.jpg",
+          "character": "Louie Provenza",
+          "credit_id": "52570535760ee3776a00e228",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 85154,
+          "known_for_department": "Acting",
+          "name": "安東尼·丹尼生",
+          "original_name": "Tony Denison",
+          "popularity": 1.5017,
+          "profile_path": "/yt3umgKk1UFRrrVJHhl92wX21RT.jpg",
+          "character": "Andy Flynn",
+          "credit_id": "52570535760ee3776a00e2d6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 17355,
+          "known_for_department": "Acting",
+          "name": "米高·保羅·陳",
+          "original_name": "Michael Paul Chan",
+          "popularity": 1.4411,
+          "profile_path": "/fb51LbRcqIsfgvrs5ZpwVyuDYU2.jpg",
+          "character": "Mike Tao",
+          "credit_id": "52570535760ee3776a00e262",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224689,
+          "known_for_department": "Acting",
+          "name": "Phillip P. Keene",
+          "original_name": "Phillip P. Keene",
+          "popularity": 0.8807,
+          "profile_path": "/axNwdHjlrfVo9CkzEVpChV3RbaB.jpg",
+          "character": "Officer Buzz Watson",
+          "credit_id": "52570535760ee3776a00e0f8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4602,
+          "known_for_department": "Acting",
+          "name": "喬恩·坦尼",
+          "original_name": "Jon Tenney",
+          "popularity": 1.9329,
+          "profile_path": "/ktb1RA23pHJKMdcFenQ2cosnCkp.jpg",
+          "character": "Special Agent Fritz Howard",
+          "credit_id": "52570535760ee3776a00e29c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 58650,
+          "known_for_department": "Acting",
+          "name": "韋文·古斯",
+          "original_name": "Raymond Cruz",
+          "popularity": 2.3966,
+          "profile_path": "/ndhc53yEQeeFn01QoOxtPa6GroU.jpg",
+          "character": "Julio Sanchez",
+          "credit_id": "52570536760ee3776a00e34a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1581,
+          "known_for_department": "Acting",
+          "name": "瑪莉·麥當妮",
+          "original_name": "Mary McDonnell",
+          "popularity": 4.5186,
+          "profile_path": "/qqdaaFLEPXbB8thVJJkYJ4WoAuj.jpg",
+          "character": "Captain Sharon Raydor",
+          "credit_id": "52570536760ee3776a00e384",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 42206,
+          "known_for_department": "Acting",
+          "name": "馬特·麥考伊",
+          "original_name": "Matt McCoy",
+          "popularity": 1.7182,
+          "profile_path": "/4VkRnRc7h4JatbBKZMEQV7n4w0R.jpg",
+          "character": "Kevin Adams",
+          "credit_id": "5defad03c5c1ef0017a077aa",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1214369,
+          "known_for_department": "Directing",
+          "name": "Rick Wallace",
+          "original_name": "Rick Wallace",
+          "popularity": 0.3721,
+          "profile_path": "/6plrea37ijTZJfFzKSuOmLtDfC7.jpg",
+          "credit_id": "5c2eb95cc3a3680b8ca1f791",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112548,
+          "known_for_department": "Production",
+          "name": "Michael M. Robin",
+          "original_name": "Michael M. Robin",
+          "popularity": 0.4581,
+          "profile_path": null,
+          "credit_id": "5c2eb890c3a3682919a63450",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1215373,
+          "known_for_department": "Writing",
+          "name": "James Duff",
+          "original_name": "James Duff",
+          "popularity": 0.6255,
+          "profile_path": null,
+          "credit_id": "5c2eb85b0e0a2611b8396ae4",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1224683,
+          "known_for_department": "Production",
+          "name": "Greer Shephard",
+          "original_name": "Greer Shephard",
+          "popularity": 0.3499,
+          "profile_path": null,
+          "credit_id": "5c2eb87792514165a66e04dd",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0458253",
+      "freebase_mid": "/m/072ls6",
+      "freebase_id": "/en/the_closer",
+      "tvdb_id": 74875,
+      "tvrage_id": null,
+      "wikidata_id": "Q948696",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BG",
+          "title": "Разобличаване",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "تمام‌کننده",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "12+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

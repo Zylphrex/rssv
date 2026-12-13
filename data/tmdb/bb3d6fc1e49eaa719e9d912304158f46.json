@@ -1,0 +1,330 @@
+{
+  "canonical_series_id": 866,
+  "title": "短暫的婚姻 加入收藏",
+  "english_title": "My Very Short Marriage",
+  "normalized_key": "短暫的婚姻加入收藏",
+  "md5": "bb3d6fc1e49eaa719e9d912304158f46",
+  "matched": true,
+  "query": "My Very Short Marriage",
+  "query_source": "english_title",
+  "tmdb_id": 74653,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xKNy37y4qJNnA2sx9LB40v5W1Ue.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 74653,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "短暫的婚姻",
+        "overview": "故事由一幢三層唐樓開始，住在頂樓的鰥夫 Galen（陳奕迅飾），結識了新搬來住在樓下的一家三口。Terry（Eric Kwok 飾）與太太 Melena（蔡思韻飾演）表面恩愛，背後卻藏著暗湧。Galen 的介入，令三人關係出現變化。同一個月光下，有人擁抱有人離異，有人以為故事經已完結，其實一切都是剛剛開始。",
+        "popularity": 2.2309,
+        "poster_path": "/vncJadxcWD8ODHocKgPN2X8wGQ1.jpg",
+        "first_air_date": "2017-10-09",
+        "softcore": false,
+        "name": "短暫的婚姻",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xKNy37y4qJNnA2sx9LB40v5W1Ue.jpg",
+    "created_by": [
+      {
+        "id": 1674431,
+        "credit_id": "59eeabba9251412a29028285",
+        "name": "陳志發",
+        "original_name": "Steve Chan Chi Fat",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 1911204,
+        "credit_id": "59eeabc9c3a3685204039f9e",
+        "name": "莊梅岩",
+        "original_name": "Candace Chong",
+        "gender": 0,
+        "profile_path": "/tVn5pKPG7aQ2VshakSrEykDvQ3L.jpg"
+      }
+    ],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2017-10-09",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://www.viu.tv/encore/my-very-short-marriage",
+    "id": 74653,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-10-13",
+    "last_episode_to_air": {
+      "id": 1383798,
+      "name": "在英倫遇見後，Galen 與 Malena 回到何文田，Terry 碰個正著，連接著三人之間，那條緊繃的線終於斷開，最後的抉擇，會令婚姻成為甚麼模樣？",
+      "overview": "在英倫遇見後，Galen 與 Malena 回到何文田，Terry 碰個正著，聯接著三人之間，那條緊繃的線終於斷開，最後的抉擇，會令婚姻成為甚麼模樣？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-10-13",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 74653,
+      "still_path": null
+    },
+    "name": "短暫的婚姻",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "短暫的婚姻",
+    "overview": "故事由一幢三層唐樓開始，住在頂樓的鰥夫 Galen（陳奕迅飾），結識了新搬來住在樓下的一家三口。Terry（Eric Kwok 飾）與太太 Melena（蔡思韻飾演）表面恩愛，背後卻藏著暗湧。Galen 的介入，令三人關係出現變化。同一個月光下，有人擁抱有人離異，有人以為故事經已完結，其實一切都是剛剛開始。",
+    "popularity": 2.2309,
+    "poster_path": "/vncJadxcWD8ODHocKgPN2X8wGQ1.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-10-09",
+        "episode_count": 5,
+        "id": 94338,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/fcU9scClp5RoFVi6F0EyNlLNdDH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87621,
+          "known_for_department": "Acting",
+          "name": "陳奕迅",
+          "original_name": "陳奕迅",
+          "popularity": 2.3986,
+          "profile_path": "/5YsJineA7klOboJPd2QKrL3Fzmd.jpg",
+          "character": "Galen",
+          "credit_id": "59eea712c3a36871bc037844",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1529401,
+          "known_for_department": "Acting",
+          "name": "蔡思韻",
+          "original_name": "Cecilia Choi",
+          "popularity": 0.8441,
+          "profile_path": "/gOCyKz6VaHf4E4qYk70Rf45lz0y.jpg",
+          "character": "Melena",
+          "credit_id": "59eea756925141366d02dd4d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1467341,
+          "known_for_department": "Acting",
+          "name": "郭偉亮",
+          "original_name": "郭偉亮",
+          "popularity": 0.9425,
+          "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg",
+          "character": "Terry",
+          "credit_id": "59eea77992514128e902aaa1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Cece",
+          "credit_id": "59eeac5bc3a368752f0331d0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1911206,
+          "known_for_department": "Acting",
+          "name": "Matthew Wong",
+          "original_name": "Matthew Wong",
+          "popularity": 0.4179,
+          "profile_path": "/rK6nOfrxUcn2HquRZx1cbOv1zqR.jpg",
+          "character": "Darren",
+          "credit_id": "59eead0bc3a3680ae901e760",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 544908,
+          "known_for_department": "Acting",
+          "name": "劉美君",
+          "original_name": "劉美君",
+          "popularity": 0.9223,
+          "profile_path": "/eRn37nkErr3aNMClXEw8YPTxUgO.jpg",
+          "character": "Amy",
+          "credit_id": "59eeaccf9251413db9020a89",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1674431,
+          "known_for_department": "Directing",
+          "name": "陳志發",
+          "original_name": "Steve Chan Chi Fat",
+          "popularity": 0.2648,
+          "profile_path": null,
+          "credit_id": "59eea50cc3a36828ee007efa",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1911204,
+          "known_for_department": "Writing",
+          "name": "莊梅岩",
+          "original_name": "Candace Chong",
+          "popularity": 0.2478,
+          "profile_path": "/tVn5pKPG7aQ2VshakSrEykDvQ3L.jpg",
+          "credit_id": "59eea579c3a3682edc038844",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5878364,
+          "known_for_department": "Lighting",
+          "name": "邵其昌",
+          "original_name": "Siu Ki Cheong",
+          "popularity": 0.1858,
+          "profile_path": null,
+          "credit_id": "693fd86cbaee2119d283ee00",
+          "department": "Lighting",
+          "job": "Assistant Gaffer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5758256,
+          "known_for_department": "Editing",
+          "name": "梁焯霖",
+          "original_name": "梁焯霖",
+          "popularity": 0.1124,
+          "profile_path": null,
+          "credit_id": "697154cde7fd8182def4b5fc",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3504117,
+          "known_for_department": "Editing",
+          "name": "鄭偉麟",
+          "original_name": "鄭偉麟",
+          "popularity": 0.3676,
+          "profile_path": "/3j3SEMjb2ABYE2TN6tmjlEcF7KI.jpg",
+          "credit_id": "697154daf85d6ebf3414d239",
+          "department": "Editing",
+          "job": "Editor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 336860,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "My Very Short Marriage",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "My Very Short Marriage"
+}

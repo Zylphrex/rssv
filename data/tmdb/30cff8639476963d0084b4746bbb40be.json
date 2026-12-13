@@ -1,0 +1,333 @@
+{
+  "canonical_series_id": 480,
+  "title": "地產仔",
+  "english_title": "Who Sells Bricks in Hong Kong",
+  "normalized_key": "地產仔",
+  "md5": "30cff8639476963d0084b4746bbb40be",
+  "matched": true,
+  "query": "地產仔",
+  "query_source": "title",
+  "tmdb_id": 106508,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/37tPrmAZWTLLgxAuMXu4HWyKwDb.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 106508,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "地產仔",
+        "overview": "胸無大志的裝修工人令狐飛（吳肇軒）因為仰慕地產經紀欣豬（陳穎欣）而在陰差陽錯下加入馬王（鄭浩南）所創辦的「和聯興地産」，與自稱科創界才俊的盲雞（胡子彤）、銅牌運動員阿鹿（邱士縉）及痴情會計肥龜（徐浩昌）成為了見習「地產仔」，在女扮男裝的分店經理魚哥（廖子妤）帶領之下，打算在三個月內考取執業牌照、對抗唯利是圖的業界龍頭「龍星置業」，阻止權傾業界的阿公（鄭雪兒）、怪獸家長Cat Lok( 余香凝)、鄧氏長子嫡孫鄧少（張文傑）的舊區重建逼遷計劃，保衛街坊家園。",
+        "popularity": 4.3927,
+        "poster_path": "/3Ed6UrCftuE3unI4gsCqZxKmDOO.jpg",
+        "first_air_date": "2020-06-29",
+        "softcore": false,
+        "name": "地產仔",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/37tPrmAZWTLLgxAuMXu4HWyKwDb.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2020-06-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/who-sells-bricks-in-hong-kong",
+    "id": 106508,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-07-24",
+    "last_episode_to_air": {
+      "id": 2366591,
+      "name": "獲得街坊們一致支持",
+      "overview": "和聯興眾人打算向May婆婆尋求協助，阻止收樓項目，最終雖May婆婆願意提供業權，幫助對抗收樓，然而May婆婆亦再三告誡眾人，必須想出更長遠更有建設性的方法…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-07-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 106508,
+      "still_path": null
+    },
+    "name": "地產仔",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "地產仔",
+    "overview": "胸無大志的裝修工人令狐飛（吳肇軒）因為仰慕地產經紀欣豬（陳穎欣）而在陰差陽錯下加入馬王（鄭浩南）所創辦的「和聯興地産」，與自稱科創界才俊的盲雞（胡子彤）、銅牌運動員阿鹿（邱士縉）及痴情會計肥龜（徐浩昌）成為了見習「地產仔」，在女扮男裝的分店經理魚哥（廖子妤）帶領之下，打算在三個月內考取執業牌照、對抗唯利是圖的業界龍頭「龍星置業」，阻止權傾業界的阿公（鄭雪兒）、怪獸家長Cat Lok( 余香凝)、鄧氏長子嫡孫鄧少（張文傑）的舊區重建逼遷計劃，保衛街坊家園。",
+    "popularity": 4.3927,
+    "poster_path": "/3Ed6UrCftuE3unI4gsCqZxKmDOO.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-06-29",
+        "episode_count": 20,
+        "id": 157359,
+        "name": "第 1 季",
+        "overview": "胸無大志的裝修工人令狐飛（吳肇軒）因為仰慕地產經紀欣豬（陳穎欣）而在陰差陽錯下加入馬王（鄭浩南）所創辦的「和聯興地産」，與自稱科創界才俊的盲雞（胡子彤）、銅牌運動員阿鹿（邱士縉）及痴情會計肥龜（徐浩昌）成為了見習「地產仔」，在女扮男裝的分店經理魚哥（廖子妤）帶領之下，打算在三個月內考取執業牌照、對抗唯利是圖的業界龍頭「龍星置業」，阻止權傾業界的阿公（鄭雪兒）、怪獸家長Cat Lok( 余香凝)、鄧氏長子嫡孫鄧少（張文傑）的舊區重建逼遷計劃，保衛街坊家園。",
+        "poster_path": "/3Ed6UrCftuE3unI4gsCqZxKmDOO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1536913,
+          "known_for_department": "Acting",
+          "name": "吳肇軒",
+          "original_name": "吳肇軒",
+          "popularity": 1.2872,
+          "profile_path": "/dGPwdI898uzQ2d4sM8lz6t2axDk.jpg",
+          "character": "",
+          "credit_id": "695a2b634396ac5e1b74de91",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1638505,
+          "known_for_department": "Acting",
+          "name": "廖子妤",
+          "original_name": "廖子妤",
+          "popularity": 1.7943,
+          "profile_path": "/5DdEQnAqSscHFbn3hlu0mna7Fwu.jpg",
+          "character": "",
+          "credit_id": "695a2b6d17cb2722bbd79155",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1674432,
+          "known_for_department": "Acting",
+          "name": "胡子彤",
+          "original_name": "胡子彤",
+          "popularity": 1.0923,
+          "profile_path": "/bWYyRg8eFxrOdsgzuC1guPtrLoO.jpg",
+          "character": "",
+          "credit_id": "695a2bb1aa308814184adb22",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3123632,
+          "known_for_department": "Acting",
+          "name": "邱士縉",
+          "original_name": "邱士縉",
+          "popularity": 1.3061,
+          "profile_path": "/rRlXvS7GeIFSG2hUZB9FZWRBTRq.jpg",
+          "character": "",
+          "credit_id": "695a2bbbc702ee9a62c376fd",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2165682,
+          "known_for_department": "Acting",
+          "name": "徐浩昌",
+          "original_name": "徐浩昌",
+          "popularity": 1.1434,
+          "profile_path": "/jtVTaw3HaLQx9H0pobtiAa4fRxZ.jpg",
+          "character": "",
+          "credit_id": "695a2bc7d81c52dae1c3a161",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1583614,
+          "known_for_department": "Acting",
+          "name": "陳穎欣",
+          "original_name": "陳穎欣",
+          "popularity": 0.5657,
+          "profile_path": "/2NUnPg910x153FLsYSaN8QGMRxE.jpg",
+          "character": "",
+          "credit_id": "695a2bd168d074f5107c7fcd",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1455929,
+          "known_for_department": "Acting",
+          "name": "張文傑",
+          "original_name": "張文傑",
+          "popularity": 3.3999,
+          "profile_path": "/yq29KpKUQUyyTYaz8JRxyoBKn5O.jpg",
+          "character": "",
+          "credit_id": "695a2bdc90b1567a4bc3a38a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413746,
+          "known_for_department": "Acting",
+          "name": "麥子樂",
+          "original_name": "麥子樂",
+          "popularity": 0.6416,
+          "profile_path": "/lIzA1lZvUlUUJwh34GCUFXUzzaZ.jpg",
+          "character": "",
+          "credit_id": "695a2be32ee8bf9f164ad739",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2902762,
+          "known_for_department": "Acting",
+          "name": "徐頴堃",
+          "original_name": "徐穎堃",
+          "popularity": 0.6086,
+          "profile_path": "/2nUR2VCTL4CslKILTpHgg4dzbv4.jpg",
+          "character": "",
+          "credit_id": "695a2bea68d074f5107c7fd4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "695a2bf15a6a0d3da8cbcc8b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65197,
+          "known_for_department": "Acting",
+          "name": "鄭浩南",
+          "original_name": "鄭浩南",
+          "popularity": 2.2524,
+          "profile_path": "/bBL0SIcLDoytkoLCoMAUH2aBEf.jpg",
+          "character": "",
+          "credit_id": "695a2bfabf538b7f4fd7c2a7",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064082,
+          "known_for_department": "Creator",
+          "name": "徐遇安",
+          "original_name": "徐遇安",
+          "popularity": 0.7427,
+          "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg",
+          "credit_id": "60151fdd976a23003ea268e4",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3323871,
+          "known_for_department": "Directing",
+          "name": "徐梓耀",
+          "original_name": "Keian Chui",
+          "popularity": 0.5168,
+          "profile_path": null,
+          "credit_id": "6768c3efad7eebcd755cdaa2",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 386068,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Who Sells Bricks in Hong Kong",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

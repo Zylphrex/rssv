@@ -1,0 +1,412 @@
+{
+  "canonical_series_id": 458,
+  "title": "欺詐劇團",
+  "english_title": "Fraudstars",
+  "normalized_key": "欺詐劇團",
+  "md5": "5cd6f33af47222f4f857acfccda58288",
+  "matched": true,
+  "query": "欺詐劇團",
+  "query_source": "title",
+  "tmdb_id": 124158,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9EWp57EA3xLkngZZk3WfpwYdcmY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 124158,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "欺詐劇團",
+        "overview": "最佳新導演陳志揚一意孤行，聯累他和劇組的主創受到業界封殺。十年後，志揚與監製 Herman、編劇李莎莎、武術指導文師傅、美術指導 Shell、女星樓家齡以及副導蔡子樂，為了拍出心目中最好的電影而再次聚首。投資者意外離世，眾人夢想破滅，更要面對巨額飯局的帳單！七人為求脱身，上演了一場疑幻似真的騙局。志揚及後帶領各人成立「欺詐劇團」。直到某天，一個真正的犯罪集團出現，威逼他們進行一場不能撤手的騙局……",
+        "popularity": 2.8608,
+        "poster_path": "/t9Z40cD5VgEMVbUcybL8l86L9n8.jpg",
+        "first_air_date": "2021-04-16",
+        "softcore": false,
+        "name": "欺詐劇團",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9EWp57EA3xLkngZZk3WfpwYdcmY.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-04-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/fraudstars_131624/Fraudstars-%28Complete%29/",
+    "id": 124158,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-04-27",
+    "last_episode_to_air": {
+      "id": 2903124,
+      "name": "志揚為同伴承擔所有罪名",
+      "overview": "(大結局) 欣欣捉了欺詐劇團眾人，逼他們獻計讓她得到 Brad。在子樂性命安危之下，劇團打算製造一場爆炸意外，炸死 Brad 的太太。其實，志揚等人只想製造一場虛假意外來欺騙欣欣，早已安排文師傅前往救走 Brad 的太太，怎料計劃出了岔子……劇團曾幹非法之事，志揚將所有罪名扛下，最終只有他被判入獄。兩年後，志揚出獄……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-04-27",
+      "episode_number": 8,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 50,
+      "season_number": 1,
+      "show_id": 124158,
+      "still_path": null
+    },
+    "name": "欺詐劇團",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "欺詐劇團",
+    "overview": "最佳新導演陳志揚一意孤行，聯累他和劇組的主創受到業界封殺。十年後，志揚與監製 Herman、編劇李莎莎、武術指導文師傅、美術指導 Shell、女星樓家齡以及副導蔡子樂，為了拍出心目中最好的電影而再次聚首。投資者意外離世，眾人夢想破滅，更要面對巨額飯局的帳單！七人為求脱身，上演了一場疑幻似真的騙局。志揚及後帶領各人成立「欺詐劇團」。直到某天，一個真正的犯罪集團出現，威逼他們進行一場不能撤手的騙局……",
+    "popularity": 2.8608,
+    "poster_path": "/t9Z40cD5VgEMVbUcybL8l86L9n8.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-04-16",
+        "episode_count": 8,
+        "id": 192172,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/kWWPYfiEtdaWTtYcd5tHd61nEIa.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 111298,
+          "known_for_department": "Acting",
+          "name": "鄭丹瑞",
+          "original_name": "鄭丹瑞",
+          "popularity": 1.4694,
+          "profile_path": "/d9F8HbTfkofQFS5CkS1cKykxrqa.jpg",
+          "character": "Herman",
+          "credit_id": "60852d6a2da846006e3d3128",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240871,
+          "known_for_department": "Acting",
+          "name": "敖嘉年",
+          "original_name": "敖嘉年",
+          "popularity": 1.1382,
+          "profile_path": "/cvFz4MA8jN7GXbfaIgjho1XYPCJ.jpg",
+          "character": "陳志揚",
+          "credit_id": "60852d78904f6d005878622a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "李莎莎",
+          "credit_id": "60852da7426ae800571c765e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2101011,
+          "known_for_department": "Acting",
+          "name": "張秀文",
+          "original_name": "張秀文",
+          "popularity": 0.7789,
+          "profile_path": "/v0hI4LQADrEQtp01p3sxEk35IPf.jpg",
+          "character": "樓家齡",
+          "credit_id": "60852dc92c6b7b0070eb6402",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007594,
+          "known_for_department": "Acting",
+          "name": "林秀怡",
+          "original_name": "林秀怡",
+          "popularity": 0.8658,
+          "profile_path": "/szcaHjlB62vP5OmCjbD3ag5A5AG.jpg",
+          "character": "Shell",
+          "credit_id": "60852ddf8c44b9005772c2bb",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "文師傅",
+          "credit_id": "60852df8bc2cb30077f3d3ee",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "",
+          "credit_id": "611d28062dc44e007e4d26b9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "",
+          "credit_id": "611d280fd1a893002dd7cc11",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "",
+          "credit_id": "643a076342f19f04f11e4021",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3853633,
+          "known_for_department": "Acting",
+          "name": "劉頌鵬",
+          "original_name": "劉頌鵬",
+          "popularity": 0.6446,
+          "profile_path": "/3I9TRCGZpPXyhhL44Ww4IhSktsp.jpg",
+          "character": "",
+          "credit_id": "643a0770b6c26404c03991f2",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "643a08a531234502ecd80c8d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "643a08ac8d22fc0466de87d7",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "643a08b2b6c2640442399320",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1524251,
+          "known_for_department": "Acting",
+          "name": "何啟南",
+          "original_name": "何啟南",
+          "popularity": 0.9354,
+          "profile_path": "/lOyr2DwSMtfHpYoLZ62JNmJP1Ij.jpg",
+          "character": "",
+          "credit_id": "643a08bc651fcf04b86ec895",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956927,
+          "known_for_department": "Acting",
+          "name": "袁鎮業",
+          "original_name": "袁鎮業",
+          "popularity": 0.3964,
+          "profile_path": "/3yFArPVCXiCwOyBH68TBndLPob0.jpg",
+          "character": "",
+          "credit_id": "643a08c242f19f04c71e410f",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "643a08c8651fcf056e6ec7ff",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3672154,
+          "known_for_department": "Acting",
+          "name": "王灝兒",
+          "original_name": "王灝兒",
+          "popularity": 0.5808,
+          "profile_path": "/xaq4cxw5DLHA1KZZXjHNVnQcNB3.jpg",
+          "character": "",
+          "credit_id": "643a08cee329430552f97dd2",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1282640,
+          "known_for_department": "Acting",
+          "name": "林德信",
+          "original_name": "Alex Lam Tak-Shun",
+          "popularity": 0.7476,
+          "profile_path": "/she3Gt5LTnD8mMtDiDEHunB80Ra.jpg",
+          "character": "",
+          "credit_id": "643a08d6e3294304f2f97dba",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 401290,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "荒诞剧团",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "欺诈剧团",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "欺詐劇團",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Fraudstars",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

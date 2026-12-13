@@ -1,0 +1,142 @@
+{
+  "canonical_series_id": 429,
+  "title": "我的驕傲",
+  "english_title": "My Pride",
+  "normalized_key": "我的驕傲",
+  "md5": "bf8e6fd55a48d0a0aa961cb85673f59b",
+  "matched": true,
+  "query": "My Pride",
+  "query_source": "english_title",
+  "tmdb_id": 280054,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lsbpJIUKYTuNPOxOQm9XapWiN9.jpg",
+        "genre_ids": [],
+        "id": 280054,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "My Pride",
+        "overview": "",
+        "popularity": 0.0533,
+        "poster_path": "/4BoA71DZ1Fh4rfZgSI05KsCeOK7.jpg",
+        "first_air_date": "2020-02-16",
+        "softcore": false,
+        "name": "My Pride",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 301656,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "傲慢与偏爱",
+        "overview": "",
+        "popularity": 0.4055,
+        "poster_path": "/wNmklfO4NGAPmjqaV9lHVhRWPTe.jpg",
+        "first_air_date": "2025-08-16",
+        "softcore": false,
+        "name": "傲慢与偏爱",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lsbpJIUKYTuNPOxOQm9XapWiN9.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-02-16",
+    "genres": [],
+    "homepage": "",
+    "id": 280054,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2021-02-28",
+    "last_episode_to_air": {
+      "id": 5849972,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-02-28",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 11,
+      "season_number": 1,
+      "show_id": 280054,
+      "still_path": null
+    },
+    "name": "My Pride",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "My Pride",
+    "overview": "",
+    "popularity": 0.0533,
+    "poster_path": "/4BoA71DZ1Fh4rfZgSI05KsCeOK7.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2020-02-16",
+        "episode_count": 10,
+        "id": 434288,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "My Pride"
+}

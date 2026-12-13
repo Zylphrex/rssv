@@ -1,0 +1,371 @@
+{
+  "canonical_series_id": 599,
+  "title": "雪山飛狐1999",
+  "english_title": "The Flying Fox of Snowy Mountain 1999",
+  "normalized_key": "雪山飛狐1999",
+  "md5": "bfd73a46141bc89d768121a59c5faf62",
+  "matched": true,
+  "query": "雪山飛狐1999",
+  "query_source": "title",
+  "tmdb_id": 97202,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7fIVhrOCp8oPkPccjkZiDHyc83R.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 97202,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "雪山飛狐",
+        "overview": "本劇改編自金庸的武俠小説《雪山飛狐》，李自成亡國後，他旗下的四大侍衞——胡、苗、範、田家開始了奪寶之爭，後來演化成四家的世代為仇。呼家後人胡一刀（黃日華 飾）想要找其餘三家和化解先前的誤會，但卻因田家後人田歸農（張兆輝 飾）暗中陷害誤喪於苗家後人苗人鳳（尹揚明 飾）之手，其妻子郎劍秋（邵美琪 飾）也沒能倖免於難，劍秋把獨生子胡斐（陳錦鴻 飾）托給了仆人平四（廖啓智 飾）照料。長大後的胡斐一心想要為父母報仇，並誤會了苗人鳳是罪魁禍首，當平四帶着胡斐一路追尋苗人鳳的蹤跡時，他遇上了女扮男裝的幺一一（劉曉彤 飾），邂逅了俠女聶桑青（滕麗名 飾），但她卻對紅花會舵主陳家洛（魏俊傑 飾）心有所屬。隨後胡斐又與苗人鳳之女苗若蘭（佘詩曼 飾）相識相知，可無奈江湖險惡，幾個年輕人背負着上一輩的恩怨自己也深陷其中。\n\n不同於其它改編自《雪山飛狐》的作品，本劇沒有太多涉及到《飛狐外傳》的內容，甚至沒有出現程靈素、袁紫衣等經典書中人物。",
+        "popularity": 7.4936,
+        "poster_path": "/myO9JdskXlGMPtrOlS2kb1RJxdQ.jpg",
+        "first_air_date": "1999-01-18",
+        "softcore": false,
+        "name": "雪山飛狐",
+        "vote_average": 6.5,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7fIVhrOCp8oPkPccjkZiDHyc83R.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "65981865a698cf26b743a0f6",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1999-01-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/flyingfoxofthesnowymountain1998the_124021/THE-FLYING-FOX-OF-THE-SNOWY-MOUNTAIN-1998/",
+    "id": 97202,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-03-12",
+    "last_episode_to_air": {
+      "id": 2037204,
+      "name": "乾隆下令討伐回疆",
+      "overview": "蘭決定出家，斐絕望下自斷經脈，幸得神秘人無嗔大師所救，暫保性命，後經蘭一番努力，斐終從昏迷甦醒，無嗔更救回鳳，和他一起雲遊四海。乾龍下令討伐回彊，洛捉著福要脅乾龍簽下百年和約。斐終於完成一切事務，與蘭從此拋下俗世繁華，逍遙世外。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-03-12",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 97202,
+      "still_path": null
+    },
+    "name": "雪山飛狐",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "雪山飛狐",
+    "overview": "本劇改編自金庸的武俠小説《雪山飛狐》，李自成亡國後，他旗下的四大侍衞——胡、苗、範、田家開始了奪寶之爭，後來演化成四家的世代為仇。呼家後人胡一刀（黃日華 飾）想要找其餘三家和化解先前的誤會，但卻因田家後人田歸農（張兆輝 飾）暗中陷害誤喪於苗家後人苗人鳳（尹揚明 飾）之手，其妻子郎劍秋（邵美琪 飾）也沒能倖免於難，劍秋把獨生子胡斐（陳錦鴻 飾）托給了仆人平四（廖啓智 飾）照料。長大後的胡斐一心想要為父母報仇，並誤會了苗人鳳是罪魁禍首，當平四帶着胡斐一路追尋苗人鳳的蹤跡時，他遇上了女扮男裝的幺一一（劉曉彤 飾），邂逅了俠女聶桑青（滕麗名 飾），但她卻對紅花會舵主陳家洛（魏俊傑 飾）心有所屬。隨後胡斐又與苗人鳳之女苗若蘭（佘詩曼 飾）相識相知，可無奈江湖險惡，幾個年輕人背負着上一輩的恩怨自己也深陷其中。\n\n不同於其它改編自《雪山飛狐》的作品，本劇沒有太多涉及到《飛狐外傳》的內容，甚至沒有出現程靈素、袁紫衣等經典書中人物。",
+    "popularity": 7.4936,
+    "poster_path": "/myO9JdskXlGMPtrOlS2kb1RJxdQ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-01-18",
+        "episode_count": 40,
+        "id": 139751,
+        "name": "雪山飛狐",
+        "overview": "",
+        "poster_path": "/wxzGN4mM1ZTUh3bWUK2266aruM6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "Nie Sang Qing",
+          "credit_id": "5e10867f6f43ec00175a6ce5",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "Lang Jian Qiu",
+          "credit_id": "5e1086b9663b87001381aca5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "Hu Yi Dao",
+          "credit_id": "5e1086996f43ec00175a6d31",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Miao Ruo Lan",
+          "credit_id": "5e1085db6f43ec00175a6adf",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "Hu Fei",
+          "credit_id": "5e1085ac663b87001581996d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "无嗔大师",
+          "credit_id": "621b361a2973380042987be1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2040656,
+          "known_for_department": "Acting",
+          "name": "馮曉文",
+          "original_name": "馮曉文",
+          "popularity": 0.8992,
+          "profile_path": "/sXr0bsBhsTlXaVwAKdNVXfqNuOu.jpg",
+          "character": "骆冰",
+          "credit_id": "628f4c432495ab540cbf7d8f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92833,
+          "known_for_department": "Acting",
+          "name": "尹揚明",
+          "original_name": "尹揚明",
+          "popularity": 1.089,
+          "profile_path": "/8agLdueNkpvOvwXVthDbuaO0bEW.jpg",
+          "character": "",
+          "credit_id": "642d0a140d2f5300778d1bda",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "642d0a1c2dc44e00beaff080",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "642d0a24cca7de00bdd9a92d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1182786,
+          "known_for_department": "Acting",
+          "name": "劉曉彤",
+          "original_name": "劉曉彤",
+          "popularity": 0.7978,
+          "profile_path": "/8zy4ZXjEGfG1s2BVL4gGVnroUlO.jpg",
+          "character": "",
+          "credit_id": "642d0a3364765400771b286d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "",
+          "credit_id": "642d0a7b0d2f530113610b0f",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67218,
+          "known_for_department": "Writing",
+          "name": "金庸",
+          "original_name": "金庸",
+          "popularity": 1.6139,
+          "profile_path": "/7zpS5byvvwtKYqDrfirFThofhS3.jpg",
+          "credit_id": "5e1084a458361b0012c1f55b",
+          "department": "Writing",
+          "job": "Novel"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "5e10871f6f43ec00175a6dd3",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0860268",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 279995,
+      "tvrage_id": null,
+      "wikidata_id": "Q14476396",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "KR",
+          "title": "설산비호",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Flying Fox of the Swony Mountain",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,777 @@
+{
+  "canonical_series_id": 726,
+  "title": "大家族",
+  "english_title": "Big Family",
+  "normalized_key": "大家族",
+  "md5": "6192b0e3cebdb9274fe7205259a3a16d",
+  "matched": true,
+  "query": "大家族",
+  "query_source": "title",
+  "tmdb_id": 110011,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r8jXg5nm8v3bIw4IM3fOBSEzXls.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 110011,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大家族",
+        "overview": "這是一部綿延二十年之久的家族恩仇錄。永業淡江銀行創辦人蔣承天（關海山 飾）當年與長子蔣文山（曾江 飾）爭奪同一個女人雪梅。後雪梅避往大馬，為文山產下一子蔣進（萬梓良 飾）。長大後的蔣進在永業大馬分行任職，適逢叔父文傑（朱江 飾）視察分行工作，叔侄相見甚歡。文傑賞識侄兒才幹，委以重任，並將其帶回總部。\n\n然豪門深似海，輝煌一時的蔣家看似風光無限，內部卻危機重重。蔣承天的老婆惠珠與一班外戚圖謀家業，另有蔣文山以其父貌合神離，蔣進的到來更加激化這些矛盾。蔣進因父親備受牽聯，最終文山入獄。而文傑勞心勞力，遽然而逝。\n\n父一輩成過眼雲煙，繼承並壯大永業的任務便落在子一輩身上。蔣進進入繼承人的候選名單，而在這爭名逐利的過程中，他的心態也開始發生變化……",
+        "popularity": 5.849,
+        "poster_path": "/A7SMz6N0n4n9K4zIYvGsq6l9wmK.jpg",
+        "first_air_date": "1991-10-28",
+        "softcore": false,
+        "name": "大家族",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10765,
+          35,
+          16
+        ],
+        "id": 20016,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "怪奇大家族",
+        "overview": "",
+        "popularity": 5.3638,
+        "poster_path": "/mWIpFBckupl1VbzBs7CuPl41ZE4.jpg",
+        "first_air_date": "2004-10-03",
+        "softcore": false,
+        "name": "怪奇大家族",
+        "vote_average": 5.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/15qbcjDWhqWS9L5XFUPUm2Jd6DX.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 300243,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "大家族",
+        "overview": "",
+        "popularity": 2.1103,
+        "poster_path": "/jus2ibXg5rMr6ym2FdSSsn58bcD.jpg",
+        "first_air_date": "1997-01-01",
+        "softcore": false,
+        "name": "大家族",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 197858,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "大家族",
+        "overview": "",
+        "popularity": 1.1561,
+        "poster_path": "/oUNoTy374SwJ8KHxiIlGvDWH1Zb.jpg",
+        "first_air_date": "1984-10-12",
+        "softcore": false,
+        "name": "大家族",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f8KbeX1vXxU08LALYUTZvfqBvg5.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 112747,
+        "origin_country": [
+          "FR"
+        ],
+        "original_language": "fr",
+        "original_name": "L'Agence - L'immobilier de luxe en famille",
+        "overview": "本實境節目以凱茲家族和他們的奢華房地產事業為主角，看他們如何幫客戶在法國及海外買賣高檔住宅。",
+        "popularity": 4.9181,
+        "poster_path": "/vLng5ndpeKnH1HO7XLlbsx7RREW.jpg",
+        "first_air_date": "2020-09-24",
+        "softcore": false,
+        "name": "地產家族：大熱豪宅",
+        "vote_average": 7.071,
+        "vote_count": 21
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5hhHJCDwYGU0kjZpglRtgJQbqS.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 156043,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "家族の基礎～大道寺家の人々～",
+        "overview": "",
+        "popularity": 2.0334,
+        "poster_path": "/egErpkJlrtBHBEoLE42nnUtp8GV.jpg",
+        "first_air_date": "2016-09-21",
+        "softcore": false,
+        "name": "家族的基礎：大道寺家的人們",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jZESvzW64Ar1wmxQz85XG2YOYGu.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 60130,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "東京バンドワゴン～下町大家族物語",
+        "overview": "該劇的原作是小路幸也的短篇推理小説系列 《東京 bandwagon》（全 8 作），物語講述經營古書和咖啡店的獨特的四代大家庭遵從發生變化的家訓的前提下，解決不可思議的案件……。因為兼具温暖和華麗的氣質，而在年輕人間博得人氣。劇本由曾推出了同局的聯續劇《My boss My Hero》的大森美香擔當。\n\n據悉，大森在以原作為中心軸的基礎上，創作一個反映龜梨人品的主人公角色。龜梨演的是堀田家的次男青，盡管是父親和情人所生的孩子，卻從小就和哥哥（正房的孩子）生活在同一屋簷下，現在的職業是導遊。這個角色在原作中是一個以輕薄的言行和憂鬱的表情形成強烈反差而吸引女生的 MOTE 男（受女生歡迎），大森把其更改為一個更富人情味和正義感的男人角色。在原作刻畫的青和父親的不合之餘，加上青對家族的愛的描述。",
+        "popularity": 4.7248,
+        "poster_path": "/eoGyL9gn4cjNod4RmFOocJtTacY.jpg",
+        "first_air_date": "2013-10-12",
+        "softcore": false,
+        "name": "東京下町古書店",
+        "vote_average": 7.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pGGfpAmNT3Ru2opCFPjUdOnohyi.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 260843,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Wise Guy: David Chase and The Sopranos",
+        "overview": "透過與大衞雀斯的深入訪談，探索經典影集。",
+        "popularity": 5.6433,
+        "poster_path": "/s6YjdHqqSVo9rKuLFVVyoM7rUmd.jpg",
+        "first_air_date": "2024-09-07",
+        "softcore": false,
+        "name": "智者：大衞雀斯與黑道家族",
+        "vote_average": 8.233,
+        "vote_count": 45
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/24PdLgOSJ9YKbQOxqn5KqeWUCCE.jpg",
+        "genre_ids": [
+          16,
+          10762
+        ],
+        "id": 216817,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "大脚丫恐龙家族",
+        "overview": "",
+        "popularity": 0.0831,
+        "poster_path": "/ri9n1rF26L09N0gr0t7vRMvfYqV.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "大脚丫恐龙家族",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vB7HwJNhlRA9tPViK32bK0hVCmb.jpg",
+        "genre_ids": [
+          16,
+          35,
+          18,
+          10765
+        ],
+        "id": 24835,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "CLANNAD",
+        "overview": "故事發生在一個小鎮上，岡崎朋也是光坂高中在校生，因為家庭原因他一直過著渾渾噩噩的生活。他不參加任何社團活動，唯一的朋友是春原陽平。某天的上學途中，在櫻花飛舞的坡道上，他邂逅了一名少女——古河渚，從此他的生活發生改變。渚因病休學一年，重返校園的她對周圍環境感到相當不適應。她想加入戲劇部，然而戲劇部早已休部。朋也決定幫助她一起開展戲劇部的活動，二人關係變得越發親密。隨後不久朋也在圖書館中結識了一名天才少女一之瀨琴美。",
+        "popularity": 47.7353,
+        "poster_path": "/cfhHgzzcpYjBzDGfiJJ3y6QBaUA.jpg",
+        "first_air_date": "2007-10-05",
+        "softcore": false,
+        "name": "CLANNAD",
+        "vote_average": 8.3,
+        "vote_count": 503
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 309350,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "私の家族はまさかの大富豪だった",
+        "overview": "",
+        "popularity": 0.182,
+        "poster_path": "/vhboeneTfVljl58B6wyumpMEzR2.jpg",
+        "first_air_date": "2025-06-11",
+        "softcore": false,
+        "name": "私の家族はまさかの大富豪だった",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/drWH0B3gmxvhnVEnWzdf1dCkwNY.jpg",
+        "genre_ids": [
+          10762,
+          16,
+          35
+        ],
+        "id": 67324,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "クレヨンしんちゃん外伝",
+        "overview": "為了慶祝《蠟筆小新》電視動畫 25 週年而製作的外傳動畫。\n\n這四部動畫影集都有獨特的設定和超乎想像的情節，與野原家的日常生活非常不同。\n\n驚悚刺激的外太空歷險？有怪獸和玩具的黑暗幻想？\n\n除了《蠟筆小新》的粉絲之外，第一次收看的觀眾和大人也一定都會喜歡這個加強版的《蠟筆小新》動畫。",
+        "popularity": 18.6761,
+        "poster_path": "/xh1De5r8wVfNxxey2huJAIRQORx.jpg",
+        "first_air_date": "2016-08-03",
+        "softcore": false,
+        "name": "蠟筆小新外傳",
+        "vote_average": 7.7,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/odVW4O0tsMCUdWiDJABHlnSEtCt.jpg",
+        "genre_ids": [
+          16,
+          10762,
+          10751,
+          35,
+          10759
+        ],
+        "id": 74381,
+        "origin_country": [
+          "US",
+          "JP",
+          "CH"
+        ],
+        "original_language": "ja",
+        "original_name": "Pingu in the City",
+        "overview": "企鵝 Pingu 一家人居住在南極洲，好奇心百倍的 Pingu 每天都過得很新鮮，不管是上學、玩遊戲、和妹妹吵架等日常生活小事，Pingu 總是差點闖禍，還好都可以在惹上麻煩前化險為夷，而 Pingu 招牌的「企鵝語」更是跨越了語言隔閡，以豐富又可愛的肢體動作帶領小朋友欣賞生活裏單純的小幸福。",
+        "popularity": 9.452,
+        "poster_path": "/w64h379kW9IcsVuO1VUNJkHGAoz.jpg",
+        "first_air_date": "2017-10-07",
+        "softcore": false,
+        "name": "新企鵝家族",
+        "vote_average": 7.6,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3q4C0QTGU6NoqcW5SV64a21Nn2o.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 15571,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Holocaust",
+        "overview": "1935 年，德國柏林。猶太畫家卡爾 - 魏斯（Karl Weiss）和女基督徒英格 - 赫爾姆斯（Inga Helms）結婚的那一天，他們和魏斯全家都被捲入了納粹政權的漩渦、第二次世界大戰的風暴以及罪惡的 “最終解決方案”、大屠殺、納粹浩劫的恐怖之中；而雄心勃勃的律師埃里克 - 多夫（Erik Dorf）則在陰險的萊因哈特 - 海德裏希（Reinhard Heydrich）手中墮入地獄。",
+        "popularity": 7.8321,
+        "poster_path": "/gK1gnzIOwZWuTqp4HGEPmjTMijg.jpg",
+        "first_air_date": "1978-04-16",
+        "softcore": false,
+        "name": "大屠殺",
+        "vote_average": 7.3,
+        "vote_count": 77
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hbap2L6SQAOSPKPCXT9CsjUFQm.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 89785,
+        "origin_country": [
+          "FR"
+        ],
+        "original_language": "fr",
+        "original_name": "Family Business",
+        "overview": "大麻在法國即將合法化，一位諸事不順的創業家及其家人一得知此消息，就聯忙將他們的肉舖改為大麻咖啡館。",
+        "popularity": 7.6524,
+        "poster_path": "/hKm6ZZLvA2QGcFbQe6uaxxkvlo.jpg",
+        "first_air_date": "2019-06-28",
+        "softcore": false,
+        "name": "大麻咖啡館",
+        "vote_average": 7.151,
+        "vote_count": 159
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9Z1aHf2hURZqzCyqMr24kSzgaVo.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 91505,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Family",
+        "overview": "謎樣的保守派基督教團體「家族」，在華盛頓特區施展龐大的影響力，力圖稱霸全球。",
+        "popularity": 6.0534,
+        "poster_path": "/gEXv1KVtlw2VJDJxcQPwd2G65Vl.jpg",
+        "first_air_date": "2019-08-09",
+        "softcore": false,
+        "name": "原教一族",
+        "vote_average": 6.7,
+        "vote_count": 95
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pQytlW40VQoyNKjEnObZUUzhhXn.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 63058,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Andrew Marr's Great Scots: The Writers Who Shaped a Nation",
+        "overview": "",
+        "popularity": 1.1547,
+        "poster_path": "/mji2rf0gTLK3qK1spwhvRB6u33L.jpg",
+        "first_air_date": "2014-08-16",
+        "softcore": false,
+        "name": "Andrew Marr's Great Scots: The Writers Who Shaped a Nation",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/muwfLhJcgdDqGnrXlkMk2JHYdNa.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 78139,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Big Cats: An Amazing Animal Family",
+        "overview": "貓科動物都是神經質的美人，本片講述了一千多萬年的貓科進化史，各種大小喵全體開掛，既有神級技能，又萌得無以復加。\n\n在紀錄片《貓科動物：奇妙的動物家族》中生物學家 Patrick Aryee 環球親密接觸各種大貓小喵，泰國雲豹、南美獅子、西伯利亞虎、非洲獰貓、婆羅洲金貓、加拿大猞猁和貝里斯虎貓等，講述貓科動物如何在嚴酷環境中進化生存，以及喵星人如何佔領藍星人的家。",
+        "popularity": 1.2525,
+        "poster_path": "/9IJf0rlN67VHZsM0CK8HqldUJoz.jpg",
+        "first_air_date": "2015-08-30",
+        "softcore": false,
+        "name": "貓科動物：奇妙的動物家族",
+        "vote_average": 7.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/arimCLL7pJ4WrcM99l78Tu4NKjz.jpg",
+        "genre_ids": [
+          10762
+        ],
+        "id": 246050,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Large Family",
+        "overview": "",
+        "popularity": 0.2166,
+        "poster_path": "/gpJNxH94fcCsDEgCRvf1pMJCunr.jpg",
+        "first_air_date": "2007-10-15",
+        "softcore": false,
+        "name": "The Large Family",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10762
+        ],
+        "id": 210960,
+        "origin_country": [],
+        "original_language": "ko",
+        "original_name": "뒤죽박죽섬의 빅풋패밀리",
+        "overview": "",
+        "popularity": 0.0869,
+        "poster_path": "/vrQgihsS1B0k7qVznd29O2fwbHi.jpg",
+        "first_air_date": "2022-08-31",
+        "softcore": false,
+        "name": "뒤죽박죽섬의 빅풋패밀리",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 20
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/r8jXg5nm8v3bIw4IM3fOBSEzXls.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1991-10-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bigfamilytvbonair_117289/BIG-FAMILY-(TVB-ON-AIR)/",
+    "id": 110011,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1991-12-06",
+    "last_episode_to_air": {
+      "id": 2497984,
+      "name": "文山鎗傷蔣進",
+      "overview": "蔣進接獲惠珠死訊，悲痛欲絕，決與文山鬥爭到底，當眾講出與文山之關係，並揭穿他洗黑錢及辣手奪產之事，眾股東半信半疑，時舒亭趕至，請大股東鄧翁指證文山，鄧翁聞悉惠珠死訊，亦不值文山所為，指證文山，眾股東嘩然，終投反對票，文山功虧一簣。\n\n蔣進接管永業，警方對文山洗黑錢案展開調查，文山怨恨蔣進，將他痛打一頓。\n\n蔣進舉行慶功宴，席間進、亭成為焦點人物，滿枝睹狀，更認為進、亭才是匹配的一對，決定讓愛而退出，不辭而別，蔣進見滿枝失蹤，大為緊張，卻遍尋不獲伊人芳蹤。\n\n蔣進獲邀在宴會演講，文山鎗傷蔣進，蔣進送入醫院搶救。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1991-12-06",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 49,
+      "season_number": 1,
+      "show_id": 110011,
+      "still_path": null
+    },
+    "name": "大家族",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大家族",
+    "overview": "這是一部綿延二十年之久的家族恩仇錄。永業淡江銀行創辦人蔣承天（關海山 飾）當年與長子蔣文山（曾江 飾）爭奪同一個女人雪梅。後雪梅避往大馬，為文山產下一子蔣進（萬梓良 飾）。長大後的蔣進在永業大馬分行任職，適逢叔父文傑（朱江 飾）視察分行工作，叔侄相見甚歡。文傑賞識侄兒才幹，委以重任，並將其帶回總部。\n\n然豪門深似海，輝煌一時的蔣家看似風光無限，內部卻危機重重。蔣承天的老婆惠珠與一班外戚圖謀家業，另有蔣文山以其父貌合神離，蔣進的到來更加激化這些矛盾。蔣進因父親備受牽聯，最終文山入獄。而文傑勞心勞力，遽然而逝。\n\n父一輩成過眼雲煙，繼承並壯大永業的任務便落在子一輩身上。蔣進進入繼承人的候選名單，而在這爭名逐利的過程中，他的心態也開始發生變化……",
+    "popularity": 5.849,
+    "poster_path": "/A7SMz6N0n4n9K4zIYvGsq6l9wmK.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1991-10-28",
+        "episode_count": 30,
+        "id": 163017,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vXduT7rayK62UtPZjwQY7ei7lVU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148886,
+          "known_for_department": "Acting",
+          "name": "萬梓良",
+          "original_name": "萬梓良",
+          "popularity": 2.4022,
+          "profile_path": "/jY5DKV1oioxxhD2xZdjBJPqVa8.jpg",
+          "character": "Jiang jin",
+          "credit_id": "5fa65df19ac535003fb553a5",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "Jiang wen shan",
+          "credit_id": "5fa65e07a579f9003d76cd81",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 115610,
+          "known_for_department": "Acting",
+          "name": "恬妞",
+          "original_name": "恬妞",
+          "popularity": 2.9452,
+          "profile_path": "/6MxBj1REjW2pwKnglAcli1w08F.jpg",
+          "character": "ye man zhi",
+          "credit_id": "6136f4d52cde980089de194e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "进山职员",
+          "credit_id": "62204b49001bbd00435cf975",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556802,
+          "known_for_department": "Acting",
+          "name": "林穎嫻",
+          "original_name": "林穎嫻",
+          "popularity": 1.3586,
+          "profile_path": "/kqNqz5PGJiLSv5s41N1YSkSCabR.jpg",
+          "character": "",
+          "credit_id": "64253439c0442901e815f0fe",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 121709,
+          "known_for_department": "Acting",
+          "name": "李美鳳",
+          "original_name": "李美鳳",
+          "popularity": 1.4144,
+          "profile_path": "/s2cNlxhNZoLj9utkkmqRzM5guy1.jpg",
+          "character": "",
+          "credit_id": "642e50220d2f5300778da72b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1118407,
+          "known_for_department": "Acting",
+          "name": "劉錫明",
+          "original_name": "劉錫明",
+          "popularity": 1.5194,
+          "profile_path": "/8W7DzkYAK75tdTevSvY15pd3RZe.jpg",
+          "character": "",
+          "credit_id": "642e50420d2f5300778da73c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67047,
+          "known_for_department": "Acting",
+          "name": "朱江",
+          "original_name": "朱江",
+          "popularity": 5.7531,
+          "profile_path": "/z1JRz62xX4LoM6r5nOkt2hWS6Bo.jpg",
+          "character": "",
+          "credit_id": "642e5057a6a4c1011355380a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "642e50602dc44e0104e34ee2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "642e506a0d2f5301136192be",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "642e507458361b0077b8bcb9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "642e507c2dc44e009b115e8a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "642e5086a6a4c1011355381f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "",
+          "credit_id": "642e508e0d2f530097379b99",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "642e50bf58361b009501b088",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "642e50d5c9dbf900d50cdebd",
+          "order": 15
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

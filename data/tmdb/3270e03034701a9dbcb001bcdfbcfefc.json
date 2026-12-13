@@ -1,0 +1,322 @@
+{
+  "canonical_series_id": 290,
+  "title": "異空感應",
+  "english_title": "Call Of Destiny (2024)",
+  "normalized_key": "異空感應",
+  "md5": "3270e03034701a9dbcb001bcdfbcfefc",
+  "matched": true,
+  "query": "異空感應",
+  "query_source": "title",
+  "tmdb_id": 276222,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xT8mC4dhysQXexDusGeRM3UbpEj.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 276222,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "異空感應",
+        "overview": "犯罪側寫專家方日進收到離奇求助電話，來電者竟來自未來，預告多宗殘暴兇案即將發生！日進夥同女幹探邢可嵐、法醫助理莊定勤，力圖阻止命案，兇徒卻早著先機下手……日進終於知悉來電者的真正身份，並得知可嵐將身陷危機，以及自己的最終命運！然而，日進與未來來電者失去聯繫，殺手正向他們步步進逼！死亡的時鐘開始倒數，一宗又一宗難以破解的兇案接聯發生，日進要跟時間競賽，盡快捉拿殺手，改變未來……",
+        "popularity": 5.5202,
+        "poster_path": "/zSyLWtSHud2j6MWquwg4OkXjfer.jpg",
+        "first_air_date": "2024-11-25",
+        "softcore": false,
+        "name": "異空感應",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xT8mC4dhysQXexDusGeRM3UbpEj.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-11-25",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/callofdestiny_142141",
+    "id": 276222,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-12-27",
+    "last_episode_to_air": {
+      "id": 5773052,
+      "name": "灰衣男身份終於揭盅",
+      "overview": "(大結局) 日進終見成功引出真兇，真兇身份竟然是一個已死之人…可嵐得知日進為投入聯環殺手思維而失蹤，遂重回當日的廢棄舊屋單位嘗試模仿日進的做法。突然，她聽到天井傳出求救聲，救出被困於天井的人，發現那人竟是失蹤 25 年的正昌…日進預視到可嵐遇險，設法逃走趕往學校救人，他成功擊倒正昌，但自己亦身受重傷。此時，兇手尋至，大開殺戒，先殺死正昌再追殺日進、可嵐！日進著可嵐離開，打算獨自挑戰真正的聯現殺手，因日進知道自己必會死在此地…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-12-27",
+      "episode_number": 25,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 276222,
+      "still_path": "/Ak4aqWCxHXSwRBKGvEwv9bdGZo9.jpg"
+    },
+    "name": "異空感應",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "異空感應",
+    "overview": "犯罪側寫專家方日進收到離奇求助電話，來電者竟來自未來，預告多宗殘暴兇案即將發生！日進夥同女幹探邢可嵐、法醫助理莊定勤，力圖阻止命案，兇徒卻早著先機下手……日進終於知悉來電者的真正身份，並得知可嵐將身陷危機，以及自己的最終命運！然而，日進與未來來電者失去聯繫，殺手正向他們步步進逼！死亡的時鐘開始倒數，一宗又一宗難以破解的兇案接聯發生，日進要跟時間競賽，盡快捉拿殺手，改變未來……",
+    "popularity": 5.5202,
+    "poster_path": "/zSyLWtSHud2j6MWquwg4OkXjfer.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-11-25",
+        "episode_count": 25,
+        "id": 427132,
+        "name": "第 1 季",
+        "overview": "犯罪側寫專家方日進收到離奇求助電話，來電者竟來自未來，預告多宗殘暴兇案即將發生！日進夥同女幹探邢可嵐、法醫助理莊定勤，力圖阻止命案，兇徒卻早著先機下手……日進終於知悉來電者的真正身份，並得知可嵐將身陷危機，以及自己的最終命運！然而，日進與未來來電者失去聯繫，殺手正向他們步步進逼！死亡的時鍾開始倒數，一宗又一宗難以破解的兇案接聯發生，日進要跟時間競賽，盡快捉拿殺手，改變未來……",
+        "poster_path": "/zSyLWtSHud2j6MWquwg4OkXjfer.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "Fong Yat-chun",
+          "credit_id": "672d3841ebe21def08c8e119",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Ying Ho-lam",
+          "credit_id": "672d384aebe21def08c8e12b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "Chong Ding-kan",
+          "credit_id": "672d3854de511ed7da6a5f67",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "Chiu Zi-hung",
+          "credit_id": "672d385d898d18e690961308",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2232032,
+          "known_for_department": "Acting",
+          "name": "何遠東",
+          "original_name": "何遠東",
+          "popularity": 0.5794,
+          "profile_path": "/6d2YCLciLrJPfBnj3w7mVJsdTHb.jpg",
+          "character": "Tao Siu-bo",
+          "credit_id": "6743be45aab722bfa7c92b3c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "Fong Yi-shun",
+          "credit_id": "6743be5bfb58d769bdbbed8f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "Fong Chan Mei-yuen",
+          "credit_id": "6743be714d50ccd7da48c122",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Ho Suk-kuen",
+          "credit_id": "6743be85aab722bfa7c92b58",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "Ying Yau-shan",
+          "credit_id": "6743beb44d50ccd7da48c131",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3955461,
+          "known_for_department": "Acting",
+          "name": "彭翔翎",
+          "original_name": "彭翔翎",
+          "popularity": 0.38,
+          "profile_path": "/92jDSf4H2cFzFewUABAgQvJ2G7G.jpg",
+          "character": "Ying Ho-yu",
+          "credit_id": "6743becb4d50ccd7da48c137",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "672d3822de511ed7da6a5f3c",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt34754235",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 457096,
+      "tvrage_id": null,
+      "wikidata_id": "Q131310417",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "异空感应",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Call Of Destiny",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "異空感應",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "canonical_series_id": 902,
+  "title": "十兄弟",
+  "english_title": "Ten Brothers",
+  "normalized_key": "十兄弟",
+  "md5": "57b52af70e1e45433582dfa4b73249a9",
+  "matched": true,
+  "query": "十兄弟",
+  "query_source": "title",
+  "tmdb_id": 3790,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kT2B6noPvy0uZkwHLxDYV02DsUB.jpg",
+        "genre_ids": [
+          35,
+          10765
+        ],
+        "id": 3790,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十兄弟",
+        "overview": "陳大蝦（林文龍 飾）從小就是去了父母，是無依無靠的孤兒，以賣糖水為業，勉強能夠餬口。某日，陳大蝦偶然遇見了名為季巧兒（郭可盈 飾）的富家千金小姐，美麗端莊的季巧兒吸引了陳大蝦的注意，使他墜入情網，然而，陳大蝦深知他們兩人幾乎是兩個世界的人，不會有任何交集，於是選擇將這份感情埋藏在心底。\n\n一次偶然中，陳大蝦意外獲得了十顆神秘的晶石，而季巧兒又在誤打誤撞之中吞下了它們，令兩人沒有想到的是，尚未出閣的季巧兒竟然懷孕了，鬧得季家上下雞犬不寧。十個月後，季巧兒竟然誕下了十個孩子，令陳大蝦深感不妙，然而，陳大蝦還是不離不棄的陪伴在母子十一人的身旁。",
+        "popularity": 6.6516,
+        "poster_path": "/zWf7uN3lLfbCdDJmlsvXdQLAGOV.jpg",
+        "first_air_date": "2007-02-12",
+        "softcore": false,
+        "name": "十兄弟",
+        "vote_average": 5.25,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ow4SNfskAl21AC3H8DxZ9GqBrrE.jpg",
+        "genre_ids": [],
+        "id": 35030,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十兄弟",
+        "overview": "民國初年，正值軍閥割據，加之惡勢力橫行，官盜勾結，百姓生活清苦，老農夫程氏夫婦，克勤節儉，本來生活無憂，奈何卻育有十個兒子，程氏夫婦半世勞碌，終將十兄弟撫養成人，幸十兄弟天生孝順，令程氏夫婦老懷安慰！十兄弟為人正直，樂於助人，深得村中上下愛戴，而十兄弟更在無意之間，發現到自己具有一種異乎常人的特長，大哥具千裏眼，老二順風耳，老三力大無窮，老四銅皮鐵骨，刀槍不入，老五能飛於天，老六銅頭，無堅不摧，老七腳可伸長，老八能遁入土，老九口大，能千裏傳音，老十哭起來如黃河決堤，不可收拾。十兄弟本來已熱衷助人，加上天生特長，更成為村中上下心中的菩薩，有什麼困難，皆找十兄弟幫忙解決。",
+        "popularity": 2.8596,
+        "poster_path": "/9RI0bwVox46Uiq6lsaH8FAvt8Eu.jpg",
+        "first_air_date": "1985-08-12",
+        "softcore": false,
+        "name": "十兄弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 270516,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十兄弟",
+        "overview": "",
+        "popularity": 0.0272,
+        "poster_path": "/8Owj7PxtU8d16G18I9o8zocABfA.jpg",
+        "first_air_date": "1995-12-23",
+        "softcore": false,
+        "name": "十兄弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/w4QufJQCFdHw3OF82uMLptDwGjW.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 342582,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "生死兄弟",
+        "overview": "",
+        "popularity": 1.3075,
+        "poster_path": "/ppzNCnC7MbT86nltvgxfM6O9VXN.jpg",
+        "first_air_date": "2006-01-01",
+        "softcore": false,
+        "name": "生死兄弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kT2B6noPvy0uZkwHLxDYV02DsUB.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2007-02-12",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tenbrotherstvbdrama_109076/TEN-BROTHERS/",
+    "id": 3790,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-03-09",
+    "last_episode_to_air": {
+      "id": 1962413,
+      "name": "阿大小蘭冰釋前嫌",
+      "overview": "小蘭被阿大迫走，跟隨大隊到湖南表演雜技，阿九知道小蘭將離開，用千裏傳音加以阻止。而小蘭最後亦明白阿大迫她離開的苦衷，兩人冰釋前嫌。巧兒和大蝦得知十子必須離開，向奇人求情，惜奇人堅持要帶走他們。\n\n離去在即，阿大用千裏眼，讓小蘭看見其生父的樣，令其完成心願。而阿三則相約彤彤到海邊，將訂情信物給豫她。至於其他兄弟，則幫手將糖水店加以粉飾，又親自造了兩張木椅豫巧兒和大蝦。而巧兒和大蝦亦縫製帽及鞋送給十兄弟。\n\n中秋當晚，巧兒和大蝦與十兄弟吃過晚飯，依依不捨送別十兄弟。十兄弟前往奇人指定相約的地點，其間阿十突然大哭…\n\n眾人見阿十大哭，估計巧兒遇上意外，哀求奇人給他們見巧兒，但奇人拒絕。十兄弟和奇人比併，混亂間跌進海中，而奇人竟變成一條魚，將十兄弟吞進肚內。另一方面，巧兒的手腳突然漸漸消失，苦不堪言…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-03-09",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 3790,
+      "still_path": null
+    },
+    "name": "十兄弟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十兄弟",
+    "overview": "陳大蝦（林文龍 飾）從小就是去了父母，是無依無靠的孤兒，以賣糖水為業，勉強能夠餬口。某日，陳大蝦偶然遇見了名為季巧兒（郭可盈 飾）的富家千金小姐，美麗端莊的季巧兒吸引了陳大蝦的注意，使他墜入情網，然而，陳大蝦深知他們兩人幾乎是兩個世界的人，不會有任何交集，於是選擇將這份感情埋藏在心底。\n\n一次偶然中，陳大蝦意外獲得了十顆神秘的晶石，而季巧兒又在誤打誤撞之中吞下了它們，令兩人沒有想到的是，尚未出閣的季巧兒竟然懷孕了，鬧得季家上下雞犬不寧。十個月後，季巧兒竟然誕下了十個孩子，令陳大蝦深感不妙，然而，陳大蝦還是不離不棄的陪伴在母子十一人的身旁。",
+    "popularity": 6.6516,
+    "poster_path": "/zWf7uN3lLfbCdDJmlsvXdQLAGOV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-02-12",
+        "episode_count": 20,
+        "id": 134632,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/15mcQ79HO9ifvLCT7XPppLRWpeq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.25,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "Chan Dai Ha",
+          "credit_id": "5db17774cb30840013ad13d2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222248,
+          "known_for_department": "Acting",
+          "name": "郭可盈",
+          "original_name": "郭可盈",
+          "popularity": 1.735,
+          "profile_path": "/aHAGGlVjwNPZ82Log9xPKY4d99Z.jpg",
+          "character": "Gei Hau Yee",
+          "credit_id": "5db1777ed9554b0014e0fea1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "Hong Siu Lan",
+          "credit_id": "5db177eecb30840013ad15ea",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234856,
+          "known_for_department": "Acting",
+          "name": "胡定欣",
+          "original_name": "胡定欣",
+          "popularity": 1.8304,
+          "profile_path": "/9HPuplvtWO5ODGX0IhNaZsssIi4.jpg",
+          "character": "Yuen Tung Tung",
+          "credit_id": "5db1780ed9554b0012e15268",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Ah Dai / Chin Lei Ngan",
+          "credit_id": "5db1778e629b2c00182d6ba1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349374,
+          "known_for_department": "Acting",
+          "name": "林遠迎",
+          "original_name": "林遠迎",
+          "popularity": 0.2939,
+          "profile_path": "/9uwT5T9sE0jR5ktPde8eDmgP1GI.jpg",
+          "character": "Ah Yee / Sun Fung Yee",
+          "credit_id": "5db177aa629b2c00182d6c97",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "Ah Sam / Dai Lik Sam",
+          "credit_id": "5db177c55be00e0015960bf6",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218825,
+          "known_for_department": "Acting",
+          "name": "李逸朗",
+          "original_name": "李逸朗",
+          "popularity": 0.806,
+          "profile_path": "/tljJUjxjcUazc6IuM1WadhProWY.jpg",
+          "character": "Ah Sei /Ngun Pei Say",
+          "credit_id": "5db177d6cb30840013ad1588",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "Fa Siu Hung",
+          "credit_id": "5db177fa5be00e0015960c70",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "Man Sai Hung",
+          "credit_id": "5db178055be00e0015960c91",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1380235,
+          "known_for_department": "Acting",
+          "name": "潘芳芳",
+          "original_name": "潘芳芳",
+          "popularity": 0.7877,
+          "profile_path": "/433fu3KCKLLnaiOhwGw91ZN9KQ1.jpg",
+          "character": "Jiu Mei Han",
+          "credit_id": "5db178335be00e0015960cde",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "Cheui Lou Baan",
+          "credit_id": "5db17847cb30840011acf145",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2131041,
+          "known_for_department": "Acting",
+          "name": "黃瑩",
+          "original_name": "黃瑩",
+          "popularity": 1.1748,
+          "profile_path": "/pkQ0My4Se34w9e0FZ4Nw6IxeKAe.jpg",
+          "character": "Chui Giu",
+          "credit_id": "5db2695bd40d4c0014f67b00",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "62fb20bf839d930082307c83",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "",
+          "credit_id": "644244a6fcec2e04e9d96635",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1429202,
+          "known_for_department": "Acting",
+          "name": "羅貫峰",
+          "original_name": "羅貫峰",
+          "popularity": 0.3292,
+          "profile_path": "/tuJrcf5FJcu9WTKB9xdXiFjBDwE.jpg",
+          "character": "",
+          "credit_id": "64424513b3f6f502fc9ddd09",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "",
+          "credit_id": "644245a8651fcf04889c79dd",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1645037,
+          "known_for_department": "Acting",
+          "name": "王樹熹",
+          "original_name": "王樹熹",
+          "popularity": 0.4163,
+          "profile_path": "/bhA3AAbcIAAE3opWFseVJ3hDTod.jpg",
+          "character": "",
+          "credit_id": "644245b0651fcf02fb9c7886",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3358003,
+          "known_for_department": "Acting",
+          "name": "魯文傑",
+          "original_name": "魯文傑",
+          "popularity": 1.0679,
+          "profile_path": "/uSVtHNWPggSUf9mUp40DDrDvGVZ.jpg",
+          "character": "",
+          "credit_id": "644245b9d35dea0505fad93d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224028,
+          "known_for_department": "Acting",
+          "name": "李焯寧",
+          "original_name": "李焯寧",
+          "popularity": 0.9082,
+          "profile_path": "/yZeMDOFrtNeaKvWIMprvjYmP7qU.jpg",
+          "character": "",
+          "credit_id": "644245c0b3f6f504c89de113",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3551986,
+          "known_for_department": "Acting",
+          "name": "招石文",
+          "original_name": "招石文",
+          "popularity": 0.4249,
+          "profile_path": "/uSV2UJIphpAy3nnTlCKcbgMWVuY.jpg",
+          "character": "",
+          "credit_id": "644245cdd35dea04d9fadbdc",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "644245d3d35dea02fcfad466",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "644245dee2bca8048b4344eb",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "644245e3cee2f604f335ecfd",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "",
+          "credit_id": "644245f3d35dea0481fadcdb",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "",
+          "credit_id": "644245fe651fcf05069c7a66",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64424605fcec2e0491d96b92",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "6442460dd35dea0505fad969",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "64424619fcec2e04bdd96afc",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394856,
+          "known_for_department": "Acting",
+          "name": "葉暐",
+          "original_name": "葉暐",
+          "popularity": 0.5391,
+          "profile_path": "/e5lOt40UAP3J5POqaKtMPZJY6Wt.jpg",
+          "character": "",
+          "credit_id": "64424640cee2f6049f35e194",
+          "order": 29
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0988053",
+      "freebase_mid": "/m/02p_xy6",
+      "freebase_id": "/en/ten_brothers",
+      "tvdb_id": 273953,
+      "tvrage_id": null,
+      "wikidata_id": "Q7699162",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Ten Brothers",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "NR"
+        }
+      ]
+    }
+  }
+}

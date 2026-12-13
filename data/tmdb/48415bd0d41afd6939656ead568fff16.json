@@ -1,0 +1,335 @@
+{
+  "canonical_series_id": 814,
+  "title": "最美麗的第七天",
+  "english_title": "The Seventh Day",
+  "normalized_key": "最美麗的第七天",
+  "md5": "48415bd0d41afd6939656ead568fff16",
+  "matched": true,
+  "query": "最美麗的第七天",
+  "query_source": "title",
+  "tmdb_id": 15914,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sXVTi2zCfrHpLnyZcQgXdgJnXVx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 15914,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "最美麗的第七天",
+        "overview": "遊志穎（鄭嘉穎飾）和許懷仁（黃宗澤飾）同樣生於八月的第七天，但是他們對愛情的態度完全不同：志穎是不輕易承擔愛情的人，而懷仁卻是眼中只有金錢，視談戀愛為扶搖直上的途徑。八月七日那一天，志穎和懷仁分別在一個離島屋苑上遇上了他們生命中的那個她；志穎在離島當救生員，偶然認識在寵物店工作的淩加恩（周勵淇飾），被她樂天積極的個性深深吸引……另一方面，在咖啡店工作的懷仁誤以為愛情漫畫作家王芷君（唐詩詠飾）家境富裕，向她展開追求，自命精於計算的他懵然跌入了她的愛情陷阱……",
+        "popularity": 5.5491,
+        "poster_path": "/z5Q4kTPqcMOO5BAbWDBkGm1tiPc.jpg",
+        "first_air_date": "2008-02-18",
+        "softcore": false,
+        "name": "最美麗的第七天",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sXVTi2zCfrHpLnyZcQgXdgJnXVx.jpg",
+    "created_by": [
+      {
+        "id": 2405698,
+        "credit_id": "5ddf7c740cd4460014315949",
+        "name": "王心慰",
+        "original_name": "王心慰",
+        "gender": 1,
+        "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2008-02-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theseventhday0004_129217/The-Seventh-Day/",
+    "id": 15914,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-03-14",
+    "last_episode_to_air": {
+      "id": 2491363,
+      "name": "第 20 集",
+      "overview": "Don 回到香港後立即與 Jessie 分手，但 Sasa 卻搬離日本的居所後失去消息，令 Don 失落非常。幸 Don 得 Ella 鼓勵，更從瑞嫻處得知 Sasa 並沒有退學，於是 Don 再次出發到金澤的藝術學校找尋 Sasa。加恩懷孕後突然發羊吊，逸朗驗出加恩又再患上腦腫瘤，並提出要替加恩人工流產。可是加恩卻堅持誕下志穎的孩子，令志穎既感動又心痛。Don 到藝術學院找到 Sasa，Sasa 卻稱自己有新的日本男友，並得知 Sasa 已懷有身孕。Don 大怒欲出手教訓 Sasa 的男友，但卻被打倒並被人用日文教訓一頓，Don 無奈致電向友人説出此事，Martin 卻推斷 Don 才是 Sasa 嬰兒的父親，Don 大喜並跟 Sasa 回港養胎。Don 追回香港，Sasa 大怒指責 Don 時忽然作動，Don 大急送 Sasa 入院。剛巧，加恩的病情日漸反覆，逸朗提議立即讓加恩剖腹產子，Don 及志穎在醫院不期而遇，並同時榮升人父。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-03-14",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15914,
+      "still_path": null
+    },
+    "name": "最美麗的第七天",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "最美麗的第七天",
+    "overview": "遊志穎（鄭嘉穎飾）和許懷仁（黃宗澤飾）同樣生於八月的第七天，但是他們對愛情的態度完全不同：志穎是不輕易承擔愛情的人，而懷仁卻是眼中只有金錢，視談戀愛為扶搖直上的途徑。八月七日那一天，志穎和懷仁分別在一個離島屋苑上遇上了他們生命中的那個她；志穎在離島當救生員，偶然認識在寵物店工作的淩加恩（周勵淇飾），被她樂天積極的個性深深吸引……另一方面，在咖啡店工作的懷仁誤以為愛情漫畫作家王芷君（唐詩詠飾）家境富裕，向她展開追求，自命精於計算的他懵然跌入了她的愛情陷阱……",
+    "popularity": 5.5491,
+    "poster_path": "/z5Q4kTPqcMOO5BAbWDBkGm1tiPc.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-02-18",
+        "episode_count": 20,
+        "id": 72489,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/yy1pCxcp7Fb8TAuOVzJoS9eo4X.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 944553,
+          "known_for_department": "Acting",
+          "name": "周勵淇",
+          "original_name": "周勵淇",
+          "popularity": 1.6389,
+          "profile_path": "/5ob370nwmfNJQYMft7yl9VruNzZ.jpg",
+          "character": "Ling Ka-Yan (Niki)",
+          "credit_id": "56637e54c3a3682bd20059b0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Yau Chi-Wing (Wayne)",
+          "credit_id": "56637e479251412d7b005804",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Hui Wai-Yan (Don)",
+          "credit_id": "56637e61c3a3682be9005ccc",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Wong Chi-Kwan (Sasa)",
+          "credit_id": "56637e72c3a3682bde005351",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Yeung Hau-Yee (Jade)",
+          "credit_id": "5ddf7ca863e6fb001444635d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Yuen Ching (Miko)",
+          "credit_id": "5ddf7cce6e3b680018656224",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240091,
+          "known_for_department": "Acting",
+          "name": "李思欣",
+          "original_name": "李思欣",
+          "popularity": 0.6204,
+          "profile_path": "/jSAD534Mg8ZZmuZB16e9LWJkCpo.jpg",
+          "character": "Wong Wai (Jessie)",
+          "credit_id": "5ddf7cde4f58010016fc7a45",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Ma Tin-Fuk (Martin)",
+          "credit_id": "5ddf7cec4f5801000ffc1501",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "Ling Bo-Tze",
+          "credit_id": "5ddf7cf56e3b680015657483",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1350166,
+          "known_for_department": "Acting",
+          "name": "李雨陽",
+          "original_name": "李雨陽",
+          "popularity": 0.7766,
+          "profile_path": "/bpWfitEbW8haXDU2a2eNWj1DjZ9.jpg",
+          "character": "Li Kin-Kwok (KK)",
+          "credit_id": "5ddf7d0a0cd446001231d44b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370811,
+          "known_for_department": "Acting",
+          "name": "陳宇琛",
+          "original_name": "陳宇琛",
+          "popularity": 0.7107,
+          "profile_path": "/AkTqzBL33GHXE0aGvvyAjQGHnuP.jpg",
+          "character": "Shek Ka-Wing (Dino)",
+          "credit_id": "5ddf7d1563e6fb001244738f",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "5ddf7c7f4f5801000ffc1400",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/02w0j6f",
+      "freebase_id": null,
+      "tvdb_id": 81458,
+      "tvrage_id": null,
+      "wikidata_id": "Q19358368",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "The Seventh Day",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "canonical_series_id": 544,
+  "title": "仇老爺爺",
+  "english_title": "Haters Gonna Stay",
+  "normalized_key": "仇老爺爺",
+  "md5": "a0b05ffa05ddc1227b328f64b4c28323",
+  "matched": true,
+  "query": "仇老爺爺",
+  "query_source": "title",
+  "tmdb_id": 110273,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kaM3y18wIkiLIpDcQib6cMh5lHQ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 110273,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "仇老爺爺",
+        "overview": "特約演員仇樂秋片場失意，唯一的希望是由他主演的文藝電影《一臉茫然》能令他一朝得志。情場上，秋與女友恩妮感情還好，但自卑的他總是擔心恩妮會離他而去。一天，秋的爺爺仇海凡突然出現，凡生性搗蛋麻煩，令秋的日子過得難上加難。",
+        "popularity": 3.5134,
+        "poster_path": "/VMEL0Kw2mQSUW111GkpEqO5xyX.jpg",
+        "first_air_date": "2019-07-08",
+        "softcore": false,
+        "name": "仇老爺爺",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kaM3y18wIkiLIpDcQib6cMh5lHQ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2019-07-08",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/haters-gonna-stay",
+    "id": 110273,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-08-02",
+    "last_episode_to_air": {
+      "id": 3200644,
+      "name": "勝利雙手創",
+      "overview": "秋看著 Youtube 上一聯串凡的影片，記錄著凡、秋、欣三人的感情，既好笑又温馨。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-08-02",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 110273,
+      "still_path": null
+    },
+    "name": "仇老爺爺",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "仇老爺爺",
+    "overview": "特約演員仇樂秋片場失意，唯一的希望是由他主演的文藝電影《一臉茫然》能令他一朝得志。情場上，秋與女友恩妮感情還好，但自卑的他總是擔心恩妮會離他而去。一天，秋的爺爺仇海凡突然出現，凡生性搗蛋麻煩，令秋的日子過得難上加難。",
+    "popularity": 3.5134,
+    "poster_path": "/VMEL0Kw2mQSUW111GkpEqO5xyX.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-07-08",
+        "episode_count": 20,
+        "id": 163382,
+        "name": "第 1 季",
+        "overview": "特約演員仇樂秋片場失意，唯一的希望是由他主演的文藝電影《一臉茫然》能令他一朝得志。情場上，秋與女友恩妮感情還好，但自卑的他總是擔心恩妮會離他而去。一天，秋的爺爺仇海凡突然出現，凡生性搗蛋麻煩，令秋的日子過得難上加難。",
+        "poster_path": "/VMEL0Kw2mQSUW111GkpEqO5xyX.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809911,
+          "known_for_department": "Acting",
+          "name": "游學修",
+          "original_name": "游學修",
+          "popularity": 1.0433,
+          "profile_path": "/uoyHHtSNdoxMxsb507OMniYKN8e.jpg",
+          "character": "",
+          "credit_id": "68ff539a42da8c109227629b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "",
+          "credit_id": "68ff53a8f9ca7fc67ffb72a0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1583614,
+          "known_for_department": "Acting",
+          "name": "陳穎欣",
+          "original_name": "陳穎欣",
+          "popularity": 0.5657,
+          "profile_path": "/2NUnPg910x153FLsYSaN8QGMRxE.jpg",
+          "character": "",
+          "credit_id": "68ff53b10a458563e5da02f9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3059058,
+          "known_for_department": "Acting",
+          "name": "盧慧敏",
+          "original_name": "盧慧敏",
+          "popularity": 0.9091,
+          "profile_path": "/oE3bFvCBQcdN4JgWl0AW7zMHCnv.jpg",
+          "character": "",
+          "credit_id": "68ff53bbda74cc2954da0219",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 576415,
+          "known_for_department": "Acting",
+          "name": "盧巧音",
+          "original_name": "Candy Lo",
+          "popularity": 0.6917,
+          "profile_path": "/i60hVdWIEnfKXgOVOpNn3ts05DC.jpg",
+          "character": "",
+          "credit_id": "68ff53c2476972682b2763c1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "",
+          "credit_id": "68ff53cc9927659bc3bbf6ce",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118742,
+          "known_for_department": "Acting",
+          "name": "杜汶澤",
+          "original_name": "杜汶澤",
+          "popularity": 2.2947,
+          "profile_path": "/deb2iBGpzwvkEwlTvLA3rX2HOiY.jpg",
+          "character": "",
+          "credit_id": "6920067f669258848a058bcf",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "",
+          "credit_id": "692006c847264971ea5d6026",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2067022,
+          "known_for_department": "Acting",
+          "name": "余香凝",
+          "original_name": "余香凝",
+          "popularity": 0.9974,
+          "profile_path": "/xCHEHTNBy8frk4w5riDpm2IodCp.jpg",
+          "character": "",
+          "credit_id": "692006e19a2e1b434821a97a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1992420,
+          "known_for_department": "Acting",
+          "name": "梁雍婷",
+          "original_name": "梁雍婷",
+          "popularity": 0.9877,
+          "profile_path": "/frTVaV1U4KqPeHwSnoeB1JorUtw.jpg",
+          "character": "",
+          "credit_id": "692006e9910795ad2b0588d5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175813,
+          "known_for_department": "Acting",
+          "name": "火火",
+          "original_name": "火火",
+          "popularity": 0.8785,
+          "profile_path": "/zCk09z7l4P6FJhir78ezOELPg6x.jpg",
+          "character": "",
+          "credit_id": "692007003bd62e4537058ab7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1674433,
+          "known_for_department": "Acting",
+          "name": "談善言",
+          "original_name": "談善言",
+          "popularity": 0.8782,
+          "profile_path": "/ynHaIWDDZ9saWz7xC7QG78XUCEJ.jpg",
+          "character": "",
+          "credit_id": "692007202b92d38310eb6b2c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240161,
+          "known_for_department": "Acting",
+          "name": "林建明",
+          "original_name": "林建明",
+          "popularity": 1.4263,
+          "profile_path": "/gHevGZ8fGmuCcjoF7Ri6RsVrCio.jpg",
+          "character": "",
+          "credit_id": "6920075c86e83188e85d6042",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1813253,
+          "known_for_department": "Acting",
+          "name": "袁澧林",
+          "original_name": "袁澧林",
+          "popularity": 1.2034,
+          "profile_path": "/4o51gDx9AG8TFhCmw3RwlCGJlE8.jpg",
+          "character": "",
+          "credit_id": "69200772cf7273b104adc1c8",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "",
+          "credit_id": "6920078b82e176b77b5d5f0e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 231732,
+          "known_for_department": "Directing",
+          "name": "黃修平",
+          "original_name": "Adam Wong",
+          "popularity": 0.2626,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "692007b48a7ba2e274c2d439",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421219,
+          "known_for_department": "Acting",
+          "name": "何啟華",
+          "original_name": "何啟華",
+          "popularity": 0.713,
+          "profile_path": "/pkXoMwUfLF8f8dmbLjigWNHjo9G.jpg",
+          "character": "",
+          "credit_id": "692007d047ec0a40f64a2d86",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1261743,
+          "known_for_department": "Acting",
+          "name": "鬼塚",
+          "original_name": "鬼塚",
+          "popularity": 0.8192,
+          "profile_path": "/xaWVWQ5XqppPNS1K9xHQ8WKgyP5.jpg",
+          "character": "",
+          "credit_id": "692007f90331e653fb21ab5b",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954517,
+          "known_for_department": "Editing",
+          "name": "林志盛",
+          "original_name": "林志盛",
+          "popularity": 0.0621,
+          "profile_path": null,
+          "credit_id": "697156c67bb462abc5f4b37c",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5954427,
+          "known_for_department": "Editing",
+          "name": "陸志灝",
+          "original_name": "陸志灝",
+          "popularity": 0.1417,
+          "profile_path": null,
+          "credit_id": "697156d272a4283b1994da81",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3196189,
+          "known_for_department": "Acting",
+          "name": "許賢",
+          "original_name": "Hui Yin",
+          "popularity": 0.1764,
+          "profile_path": "/A1msnwOxa5E4uMNlizLoQfZpEoS.jpg",
+          "credit_id": "697156fdf8e201933d774561",
+          "department": "Editing",
+          "job": "Assistant Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3196190,
+          "known_for_department": "Acting",
+          "name": "蘇致豪",
+          "original_name": "So Chi Ho",
+          "popularity": 0.203,
+          "profile_path": "/gJG8t71WcdKEhlYkImw9VA6vFgI.jpg",
+          "credit_id": "69715726c222a7debd94d998",
+          "department": "Editing",
+          "job": "Assistant Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5679287,
+          "known_for_department": "Camera",
+          "name": "黃殷俊",
+          "original_name": "黃殷俊",
+          "popularity": 0.2229,
+          "profile_path": null,
+          "credit_id": "6971573aaab64f4e82de523a",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809911,
+          "known_for_department": "Acting",
+          "name": "游學修",
+          "original_name": "游學修",
+          "popularity": 1.0433,
+          "profile_path": "/uoyHHtSNdoxMxsb507OMniYKN8e.jpg",
+          "credit_id": "6971574c7c2d00a77f14d20e",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809911,
+          "known_for_department": "Acting",
+          "name": "游學修",
+          "original_name": "游學修",
+          "popularity": 1.0433,
+          "profile_path": "/uoyHHtSNdoxMxsb507OMniYKN8e.jpg",
+          "credit_id": "6971575a375bd63365de520e",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5954522,
+          "known_for_department": "Writing",
+          "name": "林衍朗",
+          "original_name": "林衍朗",
+          "popularity": 0.0755,
+          "profile_path": null,
+          "credit_id": "697157686cc3419cbb997005",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954523,
+          "known_for_department": "Editing",
+          "name": "鄺梓駿",
+          "original_name": "鄺梓駿",
+          "popularity": 0.0719,
+          "profile_path": null,
+          "credit_id": "6971577ebc58759edc08dc9b",
+          "department": "Editing",
+          "job": "Colorist"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt35304066",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 460321,
+      "tvrage_id": null,
+      "wikidata_id": "Q55718257",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

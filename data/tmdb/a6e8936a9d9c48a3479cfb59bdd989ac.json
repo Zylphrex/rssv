@@ -1,0 +1,509 @@
+{
+  "canonical_series_id": 896,
+  "title": "大刺客",
+  "english_title": "The Hitman Chronicles",
+  "normalized_key": "大刺客",
+  "md5": "a6e8936a9d9c48a3479cfb59bdd989ac",
+  "matched": true,
+  "query": "大刺客",
+  "query_source": "title",
+  "tmdb_id": 109442,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/apSAiR1QIdqRuNx4ajSRGnJqxZm.jpg",
+        "genre_ids": [],
+        "id": 109442,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大刺客",
+        "overview": "風蕭蕭兮易水寒，壯士一去兮不復還，問世間有幾個可捨命成仁，以身殉義？無線古裝武俠劇《大刺客》，講述幾段可歌可泣，家喻戶曉的英雄故事。故事引人入勝。《大刺客》演員陣容強大，有鄭則士飾演的（魚腸劍）中的專諸；錢小豪飾演（刺馬）中的張文祥；徐錦江飾演（荊珂）中的荊珂；劉雅麗飾演（呂四娘）中的呂四娘；古天樂飾演（煙花殺手）中的煙花；樊少皇飾演（豫讓擊衣）中的豫讓；而梁小冰則在（聶隱娘）中一人分飾聶瑩及聶隱娘兩角。《大刺客》透過 通過七個單元故事，記載中國古代令人敬仰的刺客，將一幕幕鮮為人知，精心策劃的刺殺行動重現觀眾眼前，再現了一個個改寫歷史的傳奇英雄！",
+        "popularity": 7.6845,
+        "poster_path": "/ivOzYmGBoZGOlk2b18OElUyX7MM.jpg",
+        "first_air_date": "1997-04-28",
+        "softcore": false,
+        "name": "大刺客",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bcUZK8ftG9CBrB6Ayum344J8vE5.jpg",
+        "genre_ids": [],
+        "id": 222272,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十大刺客",
+        "overview": "《十大刺客》（英語：The Ten Assassinations）是香港麗的電視制作的電視單元劇，電視台以野史加上原創編出十個刺客故事，每個單元五集，合共 50 集，由鍾景輝監制，本劇首播於 1976 年 8 月 30 日。",
+        "popularity": 7.4276,
+        "poster_path": "/1mdk1SouPU4Y1X5BX7AGIdjA6Ma.jpg",
+        "first_air_date": "1976-08-30",
+        "softcore": false,
+        "name": "十大刺客",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x3XEQ3Wey8enS7mMjo3eUJp8Myi.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 155533,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Manhunt",
+        "overview": "這部陰謀驚悚劇探索史上最廣為人知但最滿佈懸疑的驚天罪案。故事講述林肯總統遇刺後，舉國追捕莊韋克斯布思，同時美國的前景命懸一線。",
+        "popularity": 15.6713,
+        "poster_path": "/rXl7wKJsS3paVQcC6vezIbspKOQ.jpg",
+        "first_air_date": "2024-03-14",
+        "softcore": false,
+        "name": "刺客大追捕",
+        "vote_average": 6.9,
+        "vote_count": 105
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1gajPADcRyzmYvfAefbJwhCy4bk.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10759
+        ],
+        "id": 72710,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Continental: From the World of John Wick",
+        "overview": "影集《刺客旅館》講述了《殺神 John Wick》宇宙中著名的為刺客殺手提供庇護之飯店的暴力起源，背景設定在 1970 年代的紐約市，為瞭解決哥哥對大陸飯店出手帶來的麻煩，温斯頓史考特必須組織一支團隊，揭開不為人知的龐大陰謀。這充滿暴力的動作劇情影集將探討親情、命運與復仇之間的利害衝突。",
+        "popularity": 12.3121,
+        "poster_path": "/nFTo0VJbV97aFuIoZrhfLdeCike.jpg",
+        "first_air_date": "2023-09-22",
+        "softcore": false,
+        "name": "刺客旅館：捍衞任務世界",
+        "vote_average": 7.368,
+        "vote_count": 749
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vGilLlhXjJDu0Nr2OtfCJKyfMto.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 252323,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "烽影燃梅香",
+        "overview": "講述了一體雙魂的古怪少女 — 梅久為尋失蹤母親，決定加入控鶴軍，一路闖關中，安久遇身負沉重秘密的少年將軍楚定江，共歷生死並肩作戰；梅久遇見對自己痴心一片的翩翩公子華容簡。期間梅久也遇到各具特色的特工小夥伴們，如傲氣驕矜的梅家長女梅亭瑗、醫學天才莫思歸、揹負家族仇恨樓明月等，眾人一起家仇國恨與兒女情長中共同成長蜕變。",
+        "popularity": 2.1723,
+        "poster_path": "/qWpvwIHAg3S912P2QAshk8nrTmm.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "烽影燃梅香",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 273660,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "拐个大侠当夫君",
+        "overview": "講述了憧憬江湖行俠仗義生活的大小姐聞瀾，與刺客組織高手遊若龍相遇，在拜師學藝的過程中，一段牽涉到遊若龍身世的真相逐漸浮出水面，兩人也在此過程中相知相愛結為夫妻的故事。",
+        "popularity": 0.7503,
+        "poster_path": "/k4ae58Lt9SzBACZ1rJPynMBEV9X.jpg",
+        "first_air_date": "2024-10-07",
+        "softcore": false,
+        "name": "拐個大俠當夫君",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/apSAiR1QIdqRuNx4ajSRGnJqxZm.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      46
+    ],
+    "first_air_date": "1997-04-28",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/hitmanchroniclesthe0002_132483/THE-HITMAN-CHRONICLES/",
+    "id": 109442,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-06-13",
+    "last_episode_to_air": {
+      "id": 3192269,
+      "name": "呂四娘：雍正被四娘刺殺",
+      "overview": "雍正登基後，囚禁十四皇子。八皇子派人暗殺他，卻被四娘等救了他一命，但四娘等不肯受官位，只求雍正做個好皇帝。雍正後來更因年羹堯功高蓋主，找機會殺死年；雍正之後又殺死助他登基的隆科多，將朝中異己盡數殺死。\n\n雍正其後得到了因的血滴子隊伍之助，殺了天地會總陀主，平了天地會。之後雍正又用了因的血滴子隊殺了白泰官及甘鳳池，捉了四娘。了因卻又在立了大功後被雍正毒殺。四娘假裝瘋癲，多年後終得以逃出禁苑，得以接近雍正，最後終得以將雍正殺死。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-06-13",
+      "episode_number": 35,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109442,
+      "still_path": null
+    },
+    "name": "大刺客",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 35,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大刺客",
+    "overview": "風蕭蕭兮易水寒，壯士一去兮不復還，問世間有幾個可捨命成仁，以身殉義？無線古裝武俠劇《大刺客》，講述幾段可歌可泣，家喻戶曉的英雄故事。故事引人入勝。《大刺客》演員陣容強大，有鄭則士飾演的（魚腸劍）中的專諸；錢小豪飾演（刺馬）中的張文祥；徐錦江飾演（荊珂）中的荊珂；劉雅麗飾演（呂四娘）中的呂四娘；古天樂飾演（煙花殺手）中的煙花；樊少皇飾演（豫讓擊衣）中的豫讓；而梁小冰則在（聶隱娘）中一人分飾聶瑩及聶隱娘兩角。《大刺客》透過 通過七個單元故事，記載中國古代令人敬仰的刺客，將一幕幕鮮為人知，精心策劃的刺殺行動重現觀眾眼前，再現了一個個改寫歷史的傳奇英雄！",
+    "popularity": 7.6845,
+    "poster_path": "/ivOzYmGBoZGOlk2b18OElUyX7MM.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-04-28",
+        "episode_count": 35,
+        "id": 162216,
+        "name": "第 1 季",
+        "overview": "本劇以中國正史、野史及小説所記載或塑造的七位令人敬仰的古代刺客——專諸、荊軻、張文祥、煙花、聶隱娘、豫讓、呂四孃的故事為藍本，透過講述他們鮮為人知、精心策劃的刺殺行動，讓觀眾重新瞭解這幾位歷史一代英雄，讓觀眾明白，看似颯爽帥氣的刺客背後的另一個人生。",
+        "poster_path": "/xUfP74AZTfuKZYyOqJRJUzNULaX.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "烟花",
+          "credit_id": "6136215207a808008bda3151",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "专诸",
+          "credit_id": "613620b3da9ef20090c085f6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83631,
+          "known_for_department": "Acting",
+          "name": "徐錦江",
+          "original_name": "徐錦江",
+          "popularity": 4.4257,
+          "profile_path": "/cMz6Cnd16AQRSnYwVAW5KH6SKxb.jpg",
+          "character": "荆轲",
+          "credit_id": "613620f7b84f94002a4c0a73",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 544797,
+          "known_for_department": "Acting",
+          "name": "錢小豪",
+          "original_name": "錢小豪",
+          "popularity": 2.2362,
+          "profile_path": "/lkcHIZHB77yV1PZTcBGEpMY9fRl.jpg",
+          "character": "张文祥",
+          "credit_id": "6136212c2cde98002b68b6a5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130598,
+          "known_for_department": "Acting",
+          "name": "樊少皇",
+          "original_name": "樊少皇",
+          "popularity": 2.4094,
+          "profile_path": "/wXxYIpg161UavypgHEAxztK1LD8.jpg",
+          "character": "豫让",
+          "credit_id": "613621c81b72940065fd0a02",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "朱旭",
+          "credit_id": "621ae42f2a210c001bcb65ff",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "聂隐娘",
+          "credit_id": "621b20f995acf0001c324612",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135386,
+          "known_for_department": "Acting",
+          "name": "傅明憲",
+          "original_name": "傅明宪",
+          "popularity": 0.8273,
+          "profile_path": "/qe8fEAyxC7xFT9yukhWwNXBFyOg.jpg",
+          "character": "",
+          "credit_id": "64301ab86dea3a00d436e4fa",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277925,
+          "known_for_department": "Acting",
+          "name": "詹秉熙",
+          "original_name": "詹秉熙",
+          "popularity": 0.8531,
+          "profile_path": "/cZGWEXnFNnqIiVyYge1l5ZNJqIP.jpg",
+          "character": "",
+          "credit_id": "64301ac1e92d830097c4f6f4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "",
+          "credit_id": "64301ac91dbc8800971a671e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1253376,
+          "known_for_department": "Acting",
+          "name": "陳芷菁",
+          "original_name": "陳芷菁",
+          "popularity": 0.798,
+          "profile_path": "/w4UYEcGywNH2WBGk2c4yExHLp6o.jpg",
+          "character": "",
+          "credit_id": "64301ad2e92d83011306fed6",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "64301adc31032500e0dc55ce",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1371594,
+          "known_for_department": "Acting",
+          "name": "彭子晴",
+          "original_name": "彭子晴",
+          "popularity": 0.5621,
+          "profile_path": "/oKjLq78e7GvZ1TkKXOqbL4yx8ki.jpg",
+          "character": "",
+          "credit_id": "64301ae431032500bd55d487",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2080207,
+          "known_for_department": "Acting",
+          "name": "楊羚",
+          "original_name": "楊羚",
+          "popularity": 1.3744,
+          "profile_path": "/qMx3sI2bxdaTTcp4VSwVXQDHYf0.jpg",
+          "character": "",
+          "credit_id": "64301aeb9a64350666c6a88f",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 589746,
+          "known_for_department": "Acting",
+          "name": "陳珮珊",
+          "original_name": "陳珮珊",
+          "popularity": 0.9222,
+          "profile_path": "/hgNHUuRJRxSWC1ZIGdx0GyEuR2u.jpg",
+          "character": "",
+          "credit_id": "64301af295c0af00d5cb4097",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "64301af99a6435068947ab1f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "",
+          "credit_id": "64301b001dbc880113f72dc3",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1359902,
+          "known_for_department": "Acting",
+          "name": "劉雅麗",
+          "original_name": "劉雅麗",
+          "popularity": 1.0674,
+          "profile_path": "/1BaWJZ336qChlhDst3JBE4oX8n8.jpg",
+          "character": "",
+          "credit_id": "64301b076dea3a0112e3d806",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "64301b0e9a643506ab77f088",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "青史义侠",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

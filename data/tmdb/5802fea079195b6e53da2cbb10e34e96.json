@@ -1,0 +1,367 @@
+{
+  "canonical_series_id": 523,
+  "title": "牛下女高音",
+  "english_title": "Finding Her Voice",
+  "normalized_key": "牛下女高音",
+  "md5": "5802fea079195b6e53da2cbb10e34e96",
+  "matched": true,
+  "query": "牛下女高音",
+  "query_source": "title",
+  "tmdb_id": 94407,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5N0Kptvb5ePmk63FWDaF83smNf.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 94407,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "牛下女高音",
+        "overview": "從加國返港的退休校長白千歲（鍾景輝飾），為了尋找一把腦海中浮現的女高音，重返重建的牛頭角下邨。孫女白雪兒（黃心穎飾）答應他尋回昔日聖若望小學合唱團的舊生，在任職偵探社好友陸居男 Nam（張振朗飾），以及舊生戴展亮、甘靜怡夫婦幫助下，終把其他成員陳理璋、遊志雄、邵偉朝、邱德光、陸同、吳國亮找回來，重組合唱團。可是這幾位中佬，已變成對生命失去期盼的老油條。",
+        "popularity": 5.4261,
+        "poster_path": "/bKZ7QrkXYZzCgHInh3JBfXFSbGV.jpg",
+        "first_air_date": "2019-10-07",
+        "softcore": false,
+        "name": "牛下女高音",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5N0Kptvb5ePmk63FWDaF83smNf.jpg",
+    "created_by": [
+      {
+        "id": 1258381,
+        "credit_id": "5dfae38a26dac100145a9ef3",
+        "name": "黃偉聲",
+        "original_name": "黃偉聲",
+        "gender": 2,
+        "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg"
+      }
+    ],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2019-10-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/findinghervoice0003_123836/Finding-Her-Voice/",
+    "id": 94407,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-11-15",
+    "last_episode_to_air": {
+      "id": 1948470,
+      "name": "「牛下女高音」踏上舞台",
+      "overview": "(大結局) 一年間大家的轉變不少，愛侶重聚感情再進一步，父子重逢感情重新建立，亦有人事業上有新發展。眾人突然收到靜怡短訊，原來她安排了合唱團參加國內歌唱比賽節目，完成大爆踏上真正舞台心願，眾人興奮不已。Nam 看到眾人歸位，雪兒卻未見歸期，倍感孤單。此時傳來雪兒可能遇上大型災難惡耗，頓時心慌意亂。千辛萬苦終與雪兒聯絡上，Nam 將積壓已久的真情盡訴，可惜通話突然中斷……眾人北上參與演出，途中遇上阻滯……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-11-15",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 94407,
+      "still_path": null
+    },
+    "name": "牛下女高音",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "牛下女高音",
+    "overview": "從加國返港的退休校長白千歲（鍾景輝飾），為了尋找一把腦海中浮現的女高音，重返重建的牛頭角下邨。孫女白雪兒（黃心穎飾）答應他尋回昔日聖若望小學合唱團的舊生，在任職偵探社好友陸居男 Nam（張振朗飾），以及舊生戴展亮、甘靜怡夫婦幫助下，終把其他成員陳理璋、遊志雄、邵偉朝、邱德光、陸同、吳國亮找回來，重組合唱團。可是這幾位中佬，已變成對生命失去期盼的老油條。",
+    "popularity": 5.4261,
+    "poster_path": "/bKZ7QrkXYZzCgHInh3JBfXFSbGV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-10-07",
+        "episode_count": 30,
+        "id": 133778,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/xCxzHLoHtbU6NlcIsTBc5iSTRIO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "Pak Tsin-ngam",
+          "credit_id": "5d9c50086d675a0028f31449",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Nam",
+          "credit_id": "5d9c50a26d675a001df332b6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064573,
+          "known_for_department": "Acting",
+          "name": "黃心穎",
+          "original_name": "黃心穎",
+          "popularity": 0.8724,
+          "profile_path": "/u85jMNRQ57SKraD0fO3hDAkhexT.jpg",
+          "character": "Xuet",
+          "credit_id": "5d9c50c56d675a001df33300",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Dai Zhanliang",
+          "credit_id": "5d9c502c439be10028795521",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Gan Jingyi",
+          "credit_id": "5d9c50586d675a001df33220",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "Chen Lizhang",
+          "credit_id": "5d9c50f66b5fc20029d82657",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "5df9a0c526dac1001758245a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "5df9a0d2d1a89300127f5603",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1369272,
+          "known_for_department": "Acting",
+          "name": "曾航生",
+          "original_name": "曾航生",
+          "popularity": 0.8795,
+          "profile_path": "/kmhu8JIJ9FWY2C84ZkcjMxFZBb2.jpg",
+          "character": "",
+          "credit_id": "643a2429b6c2640496399fcb",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191926,
+          "known_for_department": "Acting",
+          "name": "鄭敬基",
+          "original_name": "鄭敬基",
+          "popularity": 1.0239,
+          "profile_path": "/zJNn1jh1T9Xy7DJvvgNCyvssZ6j.jpg",
+          "character": "",
+          "credit_id": "643a2431e8d0b405479dfeb4",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334856,
+          "known_for_department": "Acting",
+          "name": "羅冠蘭",
+          "original_name": "羅冠蘭",
+          "popularity": 1.5474,
+          "profile_path": "/ed9wfTluBR4ZgMj8HpvHeqHiGU0.jpg",
+          "character": "",
+          "credit_id": "643a243931234504eed81ae2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "",
+          "credit_id": "643a2440e8d0b402ec9dfd6c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2789015,
+          "known_for_department": "Acting",
+          "name": "何雁詩",
+          "original_name": "Stephanie Ho",
+          "popularity": 0.7166,
+          "profile_path": "/e6AOvLi8v8mlymyczeCKdyZoap3.jpg",
+          "character": "",
+          "credit_id": "643a2448e8d0b4049f9dffc2",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2428226,
+          "known_for_department": "Writing",
+          "name": "Loong Man-Hong",
+          "original_name": "Loong Man-Hong",
+          "popularity": 0.0307,
+          "profile_path": null,
+          "credit_id": "5d9c4fb5d388ae0033143adc",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258381,
+          "known_for_department": "Production",
+          "name": "黃偉聲",
+          "original_name": "黃偉聲",
+          "popularity": 1.0613,
+          "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg",
+          "credit_id": "5dfae37c5ed9620013e42c83",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 370379,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

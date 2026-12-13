@@ -1,0 +1,759 @@
+{
+  "canonical_series_id": 954,
+  "title": "大運河",
+  "english_title": "The Grand Canal",
+  "normalized_key": "大運河",
+  "md5": "1bf1350b00efc25274eb9c23edfcaef8",
+  "matched": true,
+  "query": "大運河",
+  "query_source": "title",
+  "tmdb_id": 99314,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wgq4bsvYeYiu8ARif3k0uVU6OjV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 99314,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大運河",
+        "overview": "「大運河」揉合歷史演義及武俠劇之特點，描繒出一段風雲變色的朝代交替歷程，場面偉大，山河壯麗，氣勢磅礡，難得一見。\n\n內容曲折傳奇，英雄人物間的恩怨編織成動人心魄的情節，牽引出蕩氣迴腸的愛情故事。\n\n演員方面，堪稱鑽石陣容，一時無倆，實不容錯過。\n\n隋朝文帝年間，虯髯客張三郎﹝梁朝偉﹞英明勇武，濟世扶危，世仇劉雄時欲加害，均被虯一一破解。\n\n文帝愛妾宣華夫人﹝陳秀珠﹞乃其紅顏知己，而虯之豪邁不凡更先後為蘭陵公主﹝陳玉蓮﹞、李湘兒﹝鄭艷鳳﹞及長孫無垢﹝曾華倩﹞所愛慕，從而展開一段難分難解的情緣。\n\n虯素有大志，機緣巧合下，相繼認識李靖﹝歐瑞偉﹞、紅拂女﹝王綺琴﹞、李世民﹝劉青雲﹞及李密﹝黃日華﹞等一班豪傑。時值楊廣﹝吳啟華﹞陰謀奪位，殘害忠良，並施行暴政，虯等群雄乘時而起，拯救萬民，但竟有人包藏禍心，因利忘義，由是產生聯串驚心動魄的故事。",
+        "popularity": 11.1933,
+        "poster_path": "/1oauXtKNfKKGwaL1hch6qQhT2qJ.jpg",
+        "first_air_date": "1987-03-09",
+        "softcore": false,
+        "name": "大運河",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o9SSVLfZjD4Sju2p9PXAIE8tFU2.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 279589,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "闪耀吧！大运河",
+        "overview": "2024 年是大運河成功申請世界遺產的第十年，為傳播千年大運河流淌至今的時代脈搏，擦亮中華文化名片，《閃耀吧！大運河》開啟大運河探訪紀實新篇章。來自不同領域的學者和年輕的新秀代表組成“走運團”，結伴踏上運河之旅，每集他們將匯聚在一座運河沿線城市。通過深入的實地探訪、極具地方特色的“閃耀夜”以及深度暢聊“開運會”，“走運團”將引領觀眾親歷運河的歷史與現代交融，為大家呈現源遠流長的文化精髓。",
+        "popularity": 1.4898,
+        "poster_path": "/tPh5fbOGC3OkekrbNWxU9h6E8sK.jpg",
+        "first_air_date": "2024-12-23",
+        "softcore": false,
+        "name": "閃耀吧！大運河",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 257742,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "启航！大运河",
+        "overview": "江蘇衞視沉浸式文化探索節目《啟航！大運河》最新一期播的是開封 單霽翔、西川、梁周洋、張謹、張鵬等文化嘉賓\n\n以《清明上河圖》、《東京夢華錄》打開北宋汴梁城的繁華熙攘 感受市井街巷的煙火氤氲",
+        "popularity": 0.077,
+        "poster_path": "/vAdnj7GxvpCRz6GgF3bqogHYucM.jpg",
+        "first_air_date": "2024-05-31",
+        "softcore": false,
+        "name": "啟航！大運河",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3Sv2GjW3B7n3fvGiAkz6YFTuNTj.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 86014,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "いだてん〜東京オリムピック噺〜",
+        "overview": "以金栗四三與田畑政治兩人生平事蹟為主軸，以「落語之神」古今亭志生作總綱，講述日本體育在大環境動盪下，52 年間（1912 年斯德哥爾摩奧運～1964 年東京奧運）的悲歡離合與興革。",
+        "popularity": 15.8774,
+        "poster_path": "/484KuSBKc2PzFq81tq2KMotjlcx.jpg",
+        "first_air_date": "2019-01-06",
+        "softcore": false,
+        "name": "韋駄天～東京奧運故事～",
+        "vote_average": 7.8,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fGj4BX0AHFQDk6rOXlkVcl40pnw.jpg",
+        "genre_ids": [
+          10759,
+          18,
+          10765
+        ],
+        "id": 153445,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ウルトラギャラクシーファイト 運命の衝突",
+        "overview": "超人聯盟的英雄們，為了營救尤莉安公主，宇宙警備隊和銀河救援隊紛紛開始行動。\n\n在此同時，阿布索留特迪亞波羅、阿布索留特泰坦也加入了阿布索留特塔爾塔羅斯的軍隊，加速了王國的侵略。宇宙危機當前，新世代英雄們再度集結！而神秘的戰士，超人雷古洛思又將會有什麼行動？決戰的時刻已迫在眼前！",
+        "popularity": 8.6624,
+        "poster_path": "/frMWjkHLz3B8yVo0qxpJwtT5UEz.jpg",
+        "first_air_date": "2022-04-29",
+        "softcore": false,
+        "name": "超級銀河格鬥：命運的衝突",
+        "vote_average": 7.7,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dXdNDzxBlOSVLcdrs3rn4lZ4gFf.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 200923,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "运河风流",
+        "overview": "山東濟寧，南臨微山，東轄曲阜，大運河穿城而過，得交通之便，浸孔孟之風，自古以來政要商賈雲集、文人雅士匯聚，是北方赫赫有名的水陸大碼頭，被冠以“運河之都”的美名。故事從民國初年講起，跨越近三十年風雲際會的歷史變遷，以為官剛正的黃子榮、俠義痴情的一片雲、誠信經商的宋魯生、教書寫史的楊春早等人物的故事為主線，以家風家訓、正氣節義為切入點，塑造了官、商、文、兵、匪等各色生動傳神、個性鮮明的運河兒女形象。劇中穿插歷史事件，點綴齊魯名人，通過描寫主人公跌宕起伏的個人與家族命運，謳歌了運河兒女追求大仁大義、大情大愛、大誠大信、大真大是的境界情懷。最終，書一段運河風情、風土、風韻，寫一方家風、家訓、家國、家人。",
+        "popularity": 4.5291,
+        "poster_path": "/A6YtYB1L1T9Pn2YOD1FANrY26oh.jpg",
+        "first_air_date": "2022-04-29",
+        "softcore": false,
+        "name": "運河風流",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wgq4bsvYeYiu8ARif3k0uVU6OjV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "1987-03-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/grandcanalthe_128241/THE-GRAND-CANAL/",
+    "id": 99314,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1987-05-29",
+    "last_episode_to_air": {
+      "id": 2553035,
+      "name": "虯髯客義助世民",
+      "overview": "突厥大軍氣勢如虹，直驅長安，唐軍因與虯髯客一役而元氣大傷，難以抵擋，建成元吉大驚，勸李淵棄城逃往洛陽，世民反對，要李淵留在城內激勵軍心，李淵答允。\n\n突厥大軍包圍長安，世民見兩軍勢力懸殊，知難以取勝，憂心如焚，無垢提出向虯髯客求助，世民因不欲拖累虯髯客而拒絕。\n\n無垢不理世民反對，私自趕往見虯髯客，哀求虯髯客出兵相助，虯髯客苦苦思量後，終答允出兵助大唐。\n\n虯髯客、世民兩軍相會，大敗突厥，突厥可汗提出和解，李密欲逃走，為虯髯客攔截，一場激戰後，虯髯客終殺死李密。\n\n李淵大封李靖夫婦、咬金、秦瓊及蘭陵等人，獨虯髯客拒絕封賞，李淵大為不悦，建成元吉勸李淵要除去虯髯客以絕後患，李淵同意，世民反對無效，唯作默許。\n\n到底虯髯客會否遭李淵所害？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1987-05-29",
+      "episode_number": 60,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 99314,
+      "still_path": null
+    },
+    "name": "大運河",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 60,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大運河",
+    "overview": "「大運河」揉合歷史演義及武俠劇之特點，描繒出一段風雲變色的朝代交替歷程，場面偉大，山河壯麗，氣勢磅礡，難得一見。\n\n內容曲折傳奇，英雄人物間的恩怨編織成動人心魄的情節，牽引出蕩氣迴腸的愛情故事。\n\n演員方面，堪稱鑽石陣容，一時無倆，實不容錯過。\n\n隋朝文帝年間，虯髯客張三郎﹝梁朝偉﹞英明勇武，濟世扶危，世仇劉雄時欲加害，均被虯一一破解。\n\n文帝愛妾宣華夫人﹝陳秀珠﹞乃其紅顏知己，而虯之豪邁不凡更先後為蘭陵公主﹝陳玉蓮﹞、李湘兒﹝鄭艷鳳﹞及長孫無垢﹝曾華倩﹞所愛慕，從而展開一段難分難解的情緣。\n\n虯素有大志，機緣巧合下，相繼認識李靖﹝歐瑞偉﹞、紅拂女﹝王綺琴﹞、李世民﹝劉青雲﹞及李密﹝黃日華﹞等一班豪傑。時值楊廣﹝吳啟華﹞陰謀奪位，殘害忠良，並施行暴政，虯等群雄乘時而起，拯救萬民，但竟有人包藏禍心，因利忘義，由是產生聯串驚心動魄的故事。",
+    "popularity": 11.1933,
+    "poster_path": "/1oauXtKNfKKGwaL1hch6qQhT2qJ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      },
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1987-03-09",
+        "episode_count": 60,
+        "id": 143173,
+        "name": "第 1 季",
+        "overview": "《大運河》，梁朝偉、劉青雲、曾華倩、陳玉蓮、黃日華、吳啟華等出演。共 58 集。TVB (無線電視台) 出品。以情節論，共分為三部：《風塵三俠》、《瓦崗英雄》、《逐鹿中原》。是 TVB 的大制作，為慶祝其 20 週年的台慶劇。\n\n反映的是隋朝建國到唐初的歷史風雲。取景在西安，先後動用演員一萬多名，其中有今天的影帝梁朝偉、劉青雲。還有黃日華，陳玉蓮等星級小生花旦。\n\n吳啟華作為新人，在裏面出演男二號隋煬帝。\n\n其實這個角色，原本是安排苗僑偉出演的，但那時由於合約問題，苗僑偉辭演，吳啟華初出茅廬，不負眾望，他飾演的隋煬帝英姿颯爽，風流藴籍，頗受好評。\n\n\"大運河”揉合歷史演義及武俠劇之特點，描繪出一段風雲變色的朝代交替歷程，場面宏大，情節曲折。演員方面，堪稱鑽石陣容。\n\n描述隋朝文帝年間，虯髯客張三郎﹝梁朝偉扮﹞英明勇武，濟世扶危，世仇劉雄時欲加害，均被虯一一破解。文帝愛妾宣華夫人﹝陳秀珠﹞乃其紅顏知己，而虯之豪邁不凡更先後為蘭陵公主﹝陳玉蓮﹞、李湘兒﹝鄭豔鳳﹞及長孫無垢﹝曾華倩﹞所愛慕，展開難分難解的情緣。虯素有大志，機緣巧合，相繼認識李靖﹝歐瑞偉﹞、紅拂女﹝王綺琴﹞、李世民﹝劉青雲﹞及李密﹝黃日華﹞等一班豪傑。時值楊廣﹝吳啟華﹞陰謀奪位，殘害忠良，並施行暴政，虯等群雄乘時而起，拯救萬民，但竟有人包藏禍心，假仁假義，由是產生聯串驚心動魄的故事。\n\n該史詩劇大概是無線 80 年代電視劇制作中耗資最巨的。它融史實與傳奇為一體，人物刻畫較一般港劇更為復雜，且懸念迭生，引人入勝。演員的服裝設計豪華亮麗，令觀者仿佛置身隋末唐初之喧囂浮世。\n\n恐怕劇中唯一虛構的主要角色，就是陳玉蓮飾演的蘭陵公主。如果説她在 83 神鵰劇中的成功部分得益於個人相似的氣質的話，在蘭陵公主這個人物的塑造上能看到一個演技日臻成熟的陳玉蓮：她舉手投足間既高貴優雅又乾脆果決，性格剛強而內心情絲萬種。蘭陵公主和虯髯客之間的性格衝突以及感情發展透過 通過機智的言語交鋒和微妙的眼神體現無遺，兩位演員的配合十分默契。",
+        "poster_path": "/9Z9YLYb7SnYfPUJhYDskpGjqj0p.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "虬髯客",
+          "credit_id": "5e438ed40c2710001882c341",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 113797,
+          "known_for_department": "Acting",
+          "name": "陳玉蓮",
+          "original_name": "陳玉蓮",
+          "popularity": 1.5715,
+          "profile_path": "/liZlwiw6EmeKgpcElQDE6cGRcnK.jpg",
+          "character": "",
+          "credit_id": "5e438ede0c2710001882c34d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5e438f329603310017f26d47",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 940339,
+          "known_for_department": "Acting",
+          "name": "劉青雲",
+          "original_name": "劉青雲",
+          "popularity": 3.6513,
+          "profile_path": "/ecxJyPA6EPDG2AXomVJORaN4qLZ.jpg",
+          "character": "",
+          "credit_id": "5e438ee641465c001ad15ed2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174084,
+          "known_for_department": "Acting",
+          "name": "曾華倩",
+          "original_name": "曾華倩",
+          "popularity": 1.3489,
+          "profile_path": "/Ai8aHTmCxoDpOUwFIChyJo50dlE.jpg",
+          "character": "",
+          "credit_id": "5e438f050c2710001882c3f3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "",
+          "credit_id": "5e438f5d3dd126001a58a84a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "",
+          "credit_id": "5e438f3f3dd126001a58a826",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "61ca20e98813e4001ce07bdf",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "徐世𪟝",
+          "credit_id": "621a28e6cee2f60042459210",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "隋文帝杨坚",
+          "credit_id": "621b4ed8fd6fa1001a37d499",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2536073,
+          "known_for_department": "Acting",
+          "name": "吳茜薇",
+          "original_name": "吳茜薇",
+          "popularity": 0.7758,
+          "profile_path": "/eKbBRlqlIuurWVPIWMTDyrsP5IH.jpg",
+          "character": "",
+          "credit_id": "621b54ead18572006afc7e0b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "64301f8a31032500bd55d65b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631739,
+          "known_for_department": "Acting",
+          "name": "王綺琴",
+          "original_name": "王綺琴",
+          "popularity": 1.0593,
+          "profile_path": "/6JmCeA7w2WslWVbo0pnnxBVaRSz.jpg",
+          "character": "",
+          "credit_id": "64301f95310325012696b976",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "64301fa21dbc880113f72f74",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "64301faa6dea3a00d436e6e8",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3998786,
+          "known_for_department": "Acting",
+          "name": "鄭豔鳳",
+          "original_name": "Cheng Yim-Fung",
+          "popularity": 0.3032,
+          "profile_path": "/tWFzOyarmsDaB3D3uafLakri2HV.jpg",
+          "character": "",
+          "credit_id": "64302028310325009a20deac",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148891,
+          "known_for_department": "Acting",
+          "name": "李香琴",
+          "original_name": "李香琴",
+          "popularity": 2.272,
+          "profile_path": "/op6w2CwSN7TcLXa9M1f8fs8j6Mf.jpg",
+          "character": "",
+          "credit_id": "643021331dbc880113f7300d",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "6430213fe92d830077f7a6ca",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109301,
+          "known_for_department": "Acting",
+          "name": "吳家麗",
+          "original_name": "吳家麗",
+          "popularity": 2.6136,
+          "profile_path": "/qLyGOZWhRCntGJDNYH9YErfPqec.jpg",
+          "character": "",
+          "credit_id": "6430214de92d8300f46c0f3f",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "6430215a95c0af00d5cb42c4",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "643021651f98d102a62a6b29",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109304,
+          "known_for_department": "Acting",
+          "name": "楊菁菁",
+          "original_name": "楊菁菁",
+          "popularity": 0.8093,
+          "profile_path": "/rVr3gddvFc53PGOO33J0MZl9JpJ.jpg",
+          "character": "",
+          "credit_id": "6430217e9a64350666c6aad6",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "643021871dbc8800b60ff836",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1576145,
+          "known_for_department": "Acting",
+          "name": "梁葆貞",
+          "original_name": "梁葆貞",
+          "popularity": 0.9279,
+          "profile_path": "/vkFhg53LQgWXQXi22p6DH2LmN5B.jpg",
+          "character": "",
+          "credit_id": "6430218f31032500e0dc57f1",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "",
+          "credit_id": "643021961f98d102a62a6b3a",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "6430219e9a643506cebc603c",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "643021a56dea3a0112e3daa4",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "643021ace92d8300f46c0f55",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "643021b31f98d1022220b9ec",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "643021bb31032500e0dc5803",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "643021c3e92d830113070171",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "643021cae92d8300d59c9107",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "643021d39a643506f1afcac9",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "",
+          "credit_id": "643021e16dea3a00b54e8c0d",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "643021eb31032501036e6a22",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "643021f51f98d1022220ba04",
+          "order": 35
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "VN",
+          "title": "Đại Vận Hà",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MY",
+          "rating": "U"
+        }
+      ]
+    }
+  }
+}

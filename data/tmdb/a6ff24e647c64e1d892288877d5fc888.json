@@ -1,0 +1,443 @@
+{
+  "canonical_series_id": 500,
+  "title": "分手100次",
+  "english_title": "Break Up 100",
+  "normalized_key": "分手100次",
+  "md5": "a6ff24e647c64e1d892288877d5fc888",
+  "matched": true,
+  "query": "Break Up 100",
+  "query_source": "english_title",
+  "tmdb_id": 319617,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hswTO5XyyxCVetVAjeZkn7Gk0WV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 319617,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "100日後に別れる僕と彼",
+        "overview": "",
+        "popularity": 2.9358,
+        "poster_path": "/kh27IA3R2sJQMzCi15PqfOXvZXU.jpg",
+        "first_air_date": "2026-05-26",
+        "softcore": false,
+        "name": "100日後に別れる僕と彼",
+        "vote_average": 7.2,
+        "vote_count": 8
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hswTO5XyyxCVetVAjeZkn7Gk0WV.jpg",
+    "created_by": [
+      {
+        "id": 2372554,
+        "credit_id": "6a094a150537981afa1e69bb",
+        "name": "三浦直之",
+        "original_name": "三浦直之",
+        "gender": 2,
+        "profile_path": "/yLuDXP6SWuiNuWldcizhPQKerC4.jpg"
+      }
+    ],
+    "episode_run_time": [
+      30
+    ],
+    "first_air_date": "2026-05-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mbs.jp/100kare/",
+    "id": 319617,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2026-06-30",
+    "last_episode_to_air": {
+      "id": 7282583,
+      "name": "第 6 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-30",
+      "episode_number": 6,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 319617,
+      "still_path": "/dBCrgcZ8DLciol3VaYjHrzyXcTw.jpg"
+    },
+    "name": "100日後に別れる僕と彼",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 94,
+        "logo_path": "/7RNXnyiMbjgqtPAjja13wchcrGI.png",
+        "name": "MBS",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "100日後に別れる僕と彼",
+    "overview": "",
+    "popularity": 2.9358,
+    "poster_path": "/kh27IA3R2sJQMzCi15PqfOXvZXU.jpg",
+    "production_companies": [
+      {
+        "id": 10764,
+        "logo_path": "/6HWsMwT6cNXzsDqeoBTezc7D4VA.png",
+        "name": "C&I entertainment",
+        "origin_country": "JP"
+      },
+      {
+        "id": 3363,
+        "logo_path": "/sj3vD7n63bTCih7bcf6GnWvRf1Q.png",
+        "name": "MBS",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "JP",
+        "name": "Japan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-05-26",
+        "episode_count": 6,
+        "id": 510756,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/kh27IA3R2sJQMzCi15PqfOXvZXU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.2,
+    "vote_count": 8,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1709947,
+          "known_for_department": "Acting",
+          "name": "伊藤健太郎",
+          "original_name": "伊藤健太郎",
+          "popularity": 2.0638,
+          "profile_path": "/shwioObyhviBeICYGXmDh6yxlN3.jpg",
+          "character": "Yuma Kasuga",
+          "credit_id": "69ddeef1b670db08ac9b8b3b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1893976,
+          "known_for_department": "Acting",
+          "name": "寬一郎",
+          "original_name": "寛一郎",
+          "popularity": 1.2867,
+          "profile_path": "/cqQgaDhudV9fEMh43UDQj1xukDn.jpg",
+          "character": "Itsuki Hasegawa",
+          "credit_id": "69ddef103239aae1e83593d2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3118980,
+          "known_for_department": "Acting",
+          "name": "鳴海唯",
+          "original_name": "鳴海唯",
+          "popularity": 1.3868,
+          "profile_path": "/bj22Nu7mg4AU63IRkeU9d6909q5.jpg",
+          "character": "Shiho Kayano",
+          "credit_id": "69ddef2ce532f691ded941b9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4832964,
+          "known_for_department": "Acting",
+          "name": "山田健人",
+          "original_name": "山田健人",
+          "popularity": 0.7982,
+          "profile_path": "/gkzu4WAcO31h6ijahAYgrC59f5j.jpg",
+          "character": "Yamada Kentaro",
+          "credit_id": "69fa9ee4212febbf52367c3b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1257072,
+          "known_for_department": "Acting",
+          "name": "野村麻純",
+          "original_name": "野村麻純",
+          "popularity": 1.0489,
+          "profile_path": "/126vNfsbWo3iNi54p05wEVWgPbE.jpg",
+          "character": "Mori Naomi",
+          "credit_id": "69fa9e2c39cf538b90cd0aa2",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1256892,
+          "known_for_department": "Acting",
+          "name": "光宗薰",
+          "original_name": "光宗薫",
+          "popularity": 0.6125,
+          "profile_path": "/r1laO3Vi1O6SUiacdmWIkGGfTsN.jpg",
+          "character": "Katagiri Asuna",
+          "credit_id": "69fa9e4821abeed007367c75",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1496231,
+          "known_for_department": "Acting",
+          "name": "工藤阿須加",
+          "original_name": "工藤阿須加",
+          "popularity": 2.2991,
+          "profile_path": "/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg",
+          "character": "Kubota Shinya",
+          "credit_id": "69fa9e8fd73631b224b9a7ac",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 68704,
+          "known_for_department": "Acting",
+          "name": "竹中直人",
+          "original_name": "竹中直人",
+          "popularity": 4.5416,
+          "profile_path": "/4adcQdMnaqOnl1rtOVUqGp1flvo.jpg",
+          "character": "Hinode Isao",
+          "credit_id": "69fa9ea092ebd13dbeb9a79a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4439220,
+          "known_for_department": "Acting",
+          "name": "阿佐辰美",
+          "original_name": "阿佐辰美",
+          "popularity": 0.7019,
+          "profile_path": "/1J9TXtxtATUZVz1IkweY8vfeLl7.jpg",
+          "character": "Shibazaki",
+          "credit_id": "6a13f1ac6037290729db6390",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 934113,
+          "known_for_department": "Acting",
+          "name": "戶田昌宏",
+          "original_name": "戸田昌宏",
+          "popularity": 1.0199,
+          "profile_path": "/iqRNCGESIoFgg68VdJVBYu6uuOX.jpg",
+          "character": "Yuma's Father",
+          "credit_id": "6a13f3c0827936725448e1e6",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3003944,
+          "known_for_department": "Writing",
+          "name": "浅原ナオト",
+          "original_name": "浅原ナオト",
+          "popularity": 0.217,
+          "profile_path": "/3VYAPwenvl0WY7mi1nm1tPrDWqg.jpg",
+          "credit_id": "69ddf209c30846db0470aff1",
+          "department": "Writing",
+          "job": "Original Story"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1776727,
+          "known_for_department": "Directing",
+          "name": "草野翔吾",
+          "original_name": "草野翔吾",
+          "popularity": 0.8889,
+          "profile_path": "/gA4GQWCZblWKX42tSY9JkBJGkvg.jpg",
+          "credit_id": "69ddff6da22b8256fa374243",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2372554,
+          "known_for_department": "Writing",
+          "name": "三浦直之",
+          "original_name": "三浦直之",
+          "popularity": 0.427,
+          "profile_path": "/yLuDXP6SWuiNuWldcizhPQKerC4.jpg",
+          "credit_id": "69ddff9299a8271f57c7436f",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5103290,
+          "known_for_department": "Editing",
+          "name": "北山夢人",
+          "original_name": "北山夢人",
+          "popularity": 0.4706,
+          "profile_path": null,
+          "credit_id": "6b0e445336afc139d711f68b",
+          "department": "Editing",
+          "job": "Color Grading"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415121,
+          "known_for_department": "Editing",
+          "name": "鈴木真一",
+          "original_name": "鈴木真一",
+          "popularity": 0.2892,
+          "profile_path": null,
+          "credit_id": "6b0e44708f08f5e84a11f4e4",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2070129,
+          "known_for_department": "Sound",
+          "name": "伊豆田廉明",
+          "original_name": "伊豆田廉明",
+          "popularity": 0.3145,
+          "profile_path": null,
+          "credit_id": "6b0e448fead42d3508f80958",
+          "department": "Sound",
+          "job": "Sound Recordist"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4470842,
+          "known_for_department": "Lighting",
+          "name": "水瀨貴寬",
+          "original_name": "水瀬貴寛",
+          "popularity": 0.2442,
+          "profile_path": null,
+          "credit_id": "6b0e44a0dfc8d844e8f808ab",
+          "department": "Lighting",
+          "job": "Gaffer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3082666,
+          "known_for_department": "Directing",
+          "name": "篠田知典",
+          "original_name": "篠田知典",
+          "popularity": 0.0491,
+          "profile_path": null,
+          "credit_id": "6b0e44c195eef277e18fc819",
+          "department": "Production",
+          "job": "Line Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4948658,
+          "known_for_department": "Production",
+          "name": "尹楊會",
+          "original_name": "尹楊会",
+          "popularity": 0.3565,
+          "profile_path": null,
+          "credit_id": "6b0e44cb65143962a3e88127",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt41764389",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 476741,
+      "tvrage_id": null,
+      "wikidata_id": "Q140440610",
+      "facebook_id": null,
+      "instagram_id": "dramaism2_mbs",
+      "twitter_id": "dramaism2_mbs"
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "100 Nichi Go Ni Wakareru Boku to Kare",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Hyakunichigo ni Wakareru Boku to Kare",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "100 Days Until We Break Up",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "19"
+        }
+      ]
+    }
+  },
+  "fallback_query": "Break Up 100"
+}

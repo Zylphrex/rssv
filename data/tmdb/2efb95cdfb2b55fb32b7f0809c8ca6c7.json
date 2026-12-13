@@ -1,0 +1,352 @@
+{
+  "canonical_series_id": 861,
+  "title": "少年四大名捕",
+  "english_title": "The Four",
+  "normalized_key": "少年四大名捕",
+  "md5": "2efb95cdfb2b55fb32b7f0809c8ca6c7",
+  "matched": true,
+  "query": "少年四大名捕",
+  "query_source": "title",
+  "tmdb_id": 83905,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uzcbw23R08uR9P7Lw2FV1iQKATP.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 83905,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "少年四大名捕",
+        "overview": "《少年四大名捕》是由歡瑞世紀、光線傳媒聯合出品的古裝武俠劇，改編自温瑞安所著小説“四大名捕”系列，由黃俊文、梁勝權執導 ，張翰、楊洋、何晟銘、陳偉霆、茅子俊、張鈞甯、郝澤嘉 、賈青、吳映潔 、黎一萱等主演。\n\n該劇改編自温瑞安武俠小説《四大名捕》系列之《四大名捕鬥將軍》，該系列小説又名《少年四大名捕》，該系列還包括《少年冷血》《少年追命》《少年鐵手》《少年無情》。\n\n故事背景發生在明朝，講述了四大名捕冷血、無情、追命、鐵手四人為護衞京城，與安世耿展開了一場殊死較量。該劇於 2015 年 3 月 17 日登陸湖南衞視《鑽石獨播劇場》首播。",
+        "popularity": 9.6505,
+        "poster_path": "/19ks9HPU4X4UvOqMXyBiBqeYKCW.jpg",
+        "first_air_date": "2015-03-17",
+        "softcore": false,
+        "name": "少年四大名捕",
+        "vote_average": 7.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zW1n5KfmFNVdPLa5f2YRVBPqOM.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 7682,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "少年四大名捕",
+        "overview": "北宋末年，奸臣當道，民不聊生。曾為神捕司統領的諸葛正我（林嘉華飾）是朝廷中的正義力量，卻多年鬱鬱不得志。他希望能重掌神捕司儆惡懲奸以整頓法紀，於是他召集天下英才伸張正義，組成各懷絕技的“武林四大名捕”：被譽為“暗器之王”而獨步天下的大師兄無情（林峯飾），積惡揚善練就一雙鐵掌的二師兄鐵手（馬國明飾），放浪不羈遊戲江湖的三師兄追命（陳鍵鋒飾）腿功驚人，追蹤術無人能及，以及看似冷酷實則重情重義，練就一劍封喉絕技的四師弟冷血（吳卓羲飾）。在諸葛正我的帶領下，四大捕快為民請命，破案無數，深得朝廷跟百姓的贊頌。從此江湖人稱“四大名捕”。",
+        "popularity": 8.1422,
+        "poster_path": "/gK0vTAYarm1KOTIqj0HDKWkiaUv.jpg",
+        "first_air_date": "2008-09-22",
+        "softcore": false,
+        "name": "少年四大名捕",
+        "vote_average": 6.5,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uzcbw23R08uR9P7Lw2FV1iQKATP.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2015-03-17",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "",
+    "id": 83905,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2015-06-03",
+    "last_episode_to_air": {
+      "id": 1719239,
+      "name": "第 48 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-06-03",
+      "episode_number": 48,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 83905,
+      "still_path": null
+    },
+    "name": "少年四大名捕",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 952,
+        "logo_path": "/zJQHSCwHcIGNQlHptJRZpUX88Ro.png",
+        "name": "Hunan Television",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 48,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "少年四大名捕",
+    "overview": "《少年四大名捕》是由歡瑞世紀、光線傳媒聯合出品的古裝武俠劇，改編自温瑞安所著小説“四大名捕”系列，由黃俊文、梁勝權執導 ，張翰、楊洋、何晟銘、陳偉霆、茅子俊、張鈞甯、郝澤嘉 、賈青、吳映潔 、黎一萱等主演。\n\n該劇改編自温瑞安武俠小説《四大名捕》系列之《四大名捕鬥將軍》，該系列小説又名《少年四大名捕》，該系列還包括《少年冷血》《少年追命》《少年鐵手》《少年無情》。\n\n故事背景發生在明朝，講述了四大名捕冷血、無情、追命、鐵手四人為護衞京城，與安世耿展開了一場殊死較量。該劇於 2015 年 3 月 17 日登陸湖南衞視《鑽石獨播劇場》首播。",
+    "popularity": 9.6505,
+    "poster_path": "/19ks9HPU4X4UvOqMXyBiBqeYKCW.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-03-17",
+        "episode_count": 48,
+        "id": 112303,
+        "name": "第 1 季",
+        "overview": "故事發生在大明王朝中期，閹宦權傾朝野，特務四布，野心勃勃的王爺蠢蠢欲動，圖謀不軌，更有四大兇徒為非作歹，鬧得民不聊生。話説當年神侯府總管諸葛正我（黃文豪 飾）將四大兇徒唐仇（周牧茵 飾）、屠晚（馬文龍 飾）、燕趙（錢泳辰 飾）、趙好（程誠 飾）抓獲，囚禁在天山死牢。誰知道高一尺，魔高一丈，四兇十多年後從死牢逃出，在閹宦的聳動下發誓要和諸葛及其親手調教出來的四大名捕冷血（張翰 飾）、追命（陳偉霆 飾）、無情（楊洋 飾）、鐵手（茅子俊 飾）一決雌雄。\n\n波譎雲詭，暗流涌動，巍巍京城內殺氣騰騰。在各種陰謀的包圍下，四大名捕全力守護京城的黎民百姓……",
+        "poster_path": "/19ks9HPU4X4UvOqMXyBiBqeYKCW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1176004,
+          "known_for_department": "Acting",
+          "name": "茅子俊",
+          "original_name": "茅子俊",
+          "popularity": 1.7397,
+          "profile_path": "/cqugMweL96ERGdE98D2z3Cza5JY.jpg",
+          "character": "Tie Shou / Iron Hand",
+          "credit_id": "5be683890e0a263c0a00b448",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1635792,
+          "known_for_department": "Acting",
+          "name": "楊洋",
+          "original_name": "杨洋",
+          "popularity": 2.9368,
+          "profile_path": "/lEBuoN1XItYMLpgsMmtORrEx1BY.jpg",
+          "character": "Wu Qing / Ruthless",
+          "credit_id": "5be683c3c3a368174a00a80d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127268,
+          "known_for_department": "Acting",
+          "name": "陳偉霆",
+          "original_name": "陳偉霆",
+          "popularity": 3.4721,
+          "profile_path": "/mHunqWHguLuD0CEW8vLIrERdegN.jpg",
+          "character": "Zhui Ming / Chaser",
+          "credit_id": "5c7b8a1c925141664d4980e3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539662,
+          "known_for_department": "Acting",
+          "name": "張翰",
+          "original_name": "张翰",
+          "popularity": 2.4538,
+          "profile_path": "/d7jfyPwUBEPpp3siCclNEPy5IgX.jpg",
+          "character": "Leng Xue / Cold Blood",
+          "credit_id": "5c7b8a58c3a36844d41d6a62",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 564891,
+          "known_for_department": "Acting",
+          "name": "張鈞甯",
+          "original_name": "張鈞甯",
+          "popularity": 3.7719,
+          "profile_path": "/xNov6ffJ8dZCPUxO6g1nWnmdXM2.jpg",
+          "character": "Chu Li Mo",
+          "credit_id": "5c7b8a89c3a36819321aa480",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1518226,
+          "known_for_department": "Acting",
+          "name": "韓棟",
+          "original_name": "韩栋",
+          "popularity": 2.3474,
+          "profile_path": "/85yojZHWpgEpOb8sE3VqTeuXrNq.jpg",
+          "character": "Zhang Sheng",
+          "credit_id": "5c7b8ab8c3a36844d41d6b1e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784502,
+          "known_for_department": "Acting",
+          "name": "應昊茗",
+          "original_name": "应昊茗",
+          "popularity": 1.4031,
+          "profile_path": "/3j02iTQnCLugc9gFoXsYK6Fi929.jpg",
+          "character": "Mo Er Chi",
+          "credit_id": "5c7b8aa00e0a2611e113b1a8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1358410,
+          "known_for_department": "Acting",
+          "name": "吳映潔",
+          "original_name": "Emma Wu",
+          "popularity": 0.6876,
+          "profile_path": "/6fD0sTK8MdvTGOrJdo67ZTUT4Gb.jpg",
+          "character": "",
+          "credit_id": "5be6843d92514143e0009d8f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2533393,
+          "known_for_department": "Acting",
+          "name": "岳躍利",
+          "original_name": "岳跃利",
+          "popularity": 2.0039,
+          "profile_path": "/xjSyJB0uEM7vWuLRyO6IZnnxy42.jpg",
+          "character": "",
+          "credit_id": "5fec7f61aa659e003bee6c91",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2676397,
+          "known_for_department": "Acting",
+          "name": "劉鑫",
+          "original_name": "Liu Xin",
+          "popularity": 0.2589,
+          "profile_path": "/5rCoyqoly5HmkhZbh1NaeuT7cbg.jpg",
+          "character": "刘春萍",
+          "credit_id": "6524fd7307216645b51bd65e",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2650102,
+          "known_for_department": "Creator",
+          "name": "温瑞安",
+          "original_name": "温瑞安",
+          "popularity": 0.135,
+          "profile_path": null,
+          "credit_id": "631c64168566d2007a5a87c2",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3159727,
+          "known_for_department": "Directing",
+          "name": "黃俊文",
+          "original_name": "Wong Chun-Man",
+          "popularity": 0.1883,
+          "profile_path": "/7W4wjUU6IEae26ygiIqYtiBkPcB.jpg",
+          "credit_id": "6509110d8a88b2013cfb06c5",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt6979188",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 293810,
+      "tvrage_id": null,
+      "wikidata_id": "Q11036371",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "四大名捕",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "소년사대명포: 사대명포",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "소년사대명포",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        }
+      ]
+    }
+  }
+}

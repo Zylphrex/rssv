@@ -1,0 +1,393 @@
+{
+  "canonical_series_id": 42,
+  "title": "烟灰",
+  "english_title": "Ash",
+  "normalized_key": "烟灰",
+  "md5": "2f4f68ebbc596f8d504b381fcc065ceb",
+  "matched": true,
+  "query": "烟灰",
+  "query_source": "title",
+  "tmdb_id": 1180,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hwc6yz1XyYviF1T91GrtGsIaUyD.jpg",
+        "genre_ids": [
+          80,
+          10765,
+          10759,
+          18
+        ],
+        "id": 1180,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Ashes to Ashes",
+        "overview": "",
+        "popularity": 15.0733,
+        "poster_path": "/ky35fNxJQkO9bCwB010pB4brTL3.jpg",
+        "first_air_date": "2008-02-07",
+        "softcore": false,
+        "name": "新超時空警探",
+        "vote_average": 7.675,
+        "vote_count": 126
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k1IZq7CnvBL3p8AgcCzoFXITwJf.jpg",
+        "genre_ids": [
+          18,
+          80,
+          10759
+        ],
+        "id": 317314,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "煙灰",
+        "overview": "",
+        "popularity": 3.3054,
+        "poster_path": "/fwCzHbxVuS4hyAdsY9if5zd91AO.jpg",
+        "first_air_date": "2026-08-14",
+        "softcore": false,
+        "name": "煙灰",
+        "vote_average": 8.1,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hwc6yz1XyYviF1T91GrtGsIaUyD.jpg",
+    "created_by": [
+      {
+        "id": 150546,
+        "credit_id": "5254177419c2957940386359",
+        "name": "Ashley Pharoah",
+        "original_name": "Ashley Pharoah",
+        "gender": 2,
+        "profile_path": "/hW1DCy64ubGcNRo6jaGhGAs0koK.jpg"
+      },
+      {
+        "id": 1213831,
+        "credit_id": "5254177419c295794038635f",
+        "name": "Matthew Graham",
+        "original_name": "Matthew Graham",
+        "gender": 2,
+        "profile_path": "/gCnEZr19KQGMtjl88F0rln8xOn.jpg"
+      }
+    ],
+    "episode_run_time": [
+      60,
+      55
+    ],
+    "first_air_date": "2008-02-07",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.bbc.co.uk/ashestoashes/",
+    "id": 1180,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2010-05-21",
+    "last_episode_to_air": {
+      "id": 57550,
+      "name": "第 8 集",
+      "overview": "",
+      "vote_average": 7.25,
+      "vote_count": 4,
+      "air_date": "2010-05-21",
+      "episode_number": 8,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 60,
+      "season_number": 3,
+      "show_id": 1180,
+      "still_path": "/6Af9YkgAUxUZht96d2BAI3U8r2u.jpg"
+    },
+    "name": "新超時空警探",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 4,
+        "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+        "name": "BBC One",
+        "origin_country": "GB"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Ashes to Ashes",
+    "overview": "",
+    "popularity": 15.0733,
+    "poster_path": "/ky35fNxJQkO9bCwB010pB4brTL3.jpg",
+    "production_companies": [
+      {
+        "id": 3324,
+        "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+        "name": "BBC",
+        "origin_country": "GB"
+      },
+      {
+        "id": 72851,
+        "logo_path": null,
+        "name": "Monastic Productions",
+        "origin_country": ""
+      },
+      {
+        "id": 4762,
+        "logo_path": "/igWZmjr5Zhbnxf7DinSOLoiggLU.png",
+        "name": "BBC Cymru Wales",
+        "origin_country": "GB"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "GB",
+        "name": "United Kingdom"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-11-17",
+        "episode_count": 10,
+        "id": 3214,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/4qwvfuVHPSVqOKEz4JJxBxN4ZOv.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2008-02-07",
+        "episode_count": 8,
+        "id": 3211,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/131lLFrPui3JnQlDAEBBb413jjM.jpg",
+        "season_number": 1,
+        "vote_average": 6.9
+      },
+      {
+        "air_date": "2009-04-20",
+        "episode_count": 8,
+        "id": 3212,
+        "name": "第 2 季",
+        "overview": "本季，艾萊士·甄帶我們進入 1982 年，倫敦警察廳似乎籠罩在巨大的陰影下。她能找到回家之路嗎？在 21 世紀有人發現她中彈了嗎？到底她是否真的只是中槍了幾秒鐘？她和吉恩·亨特總督察之間的關係又有何進展？探員克里斯和女警員莎芝是否能有情人終成眷屬？",
+        "poster_path": "/oqbj75Wyjgy7hiXuHbowkkMNAfX.jpg",
+        "season_number": 2,
+        "vote_average": 7.3
+      },
+      {
+        "air_date": "2010-04-02",
+        "episode_count": 8,
+        "id": 3213,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/meQ4Hx4R7SXkqNcxiVvjWSH09kW.jpg",
+        "season_number": 3,
+        "vote_average": 7.2
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.675,
+    "vote_count": 126,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 22809,
+          "known_for_department": "Acting",
+          "name": "姬莉·候斯",
+          "original_name": "Keeley Hawes",
+          "popularity": 3.848,
+          "profile_path": "/9Zt8IHLR1PGso3fSV155LZ1jPCE.jpg",
+          "character": "Alex Drake",
+          "credit_id": "5254177319c29579403862b3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 55689,
+          "known_for_department": "Acting",
+          "name": "Philip Glenister",
+          "original_name": "Philip Glenister",
+          "popularity": 1.3066,
+          "profile_path": "/6JCHlKKJnKyBjJxvITnBOSTKSSq.jpg",
+          "character": "Gene Hunt",
+          "credit_id": "5254177319c295794038624d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 58693,
+          "known_for_department": "Acting",
+          "name": "Dean Andrews",
+          "original_name": "Dean Andrews",
+          "popularity": 1.1672,
+          "profile_path": "/cVWN8uzUBs7fMWzqNNZEHDEhGsQ.jpg",
+          "character": "Ray Carling",
+          "credit_id": "5254177319c295794038626f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1216098,
+          "known_for_department": "Acting",
+          "name": "Marshall Lancaster",
+          "original_name": "Marshall Lancaster",
+          "popularity": 0.639,
+          "profile_path": "/6piKjyiA6THShs3tZbeiKUmSg2V.jpg",
+          "character": "Chris Skelton",
+          "credit_id": "5254177319c2957940386291",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 118035,
+          "known_for_department": "Acting",
+          "name": "Montserrat Lombard",
+          "original_name": "Montserrat Lombard",
+          "popularity": 0.7681,
+          "profile_path": "/6gc7lPDFSPmlby9UAE4D0XjAeqH.jpg",
+          "character": "Shaz Granger",
+          "credit_id": "5254177319c29579403862db",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1670,
+          "known_for_department": "Acting",
+          "name": "丹尼爾·梅斯",
+          "original_name": "Daniel Mays",
+          "popularity": 2.6117,
+          "profile_path": "/nJMTSoRZeUCpSTQu1xf8wqhvLwC.jpg",
+          "character": "Jim Keats",
+          "credit_id": "5254177419c2957940386325",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1213448,
+          "known_for_department": "Production",
+          "name": "Beth Willis",
+          "original_name": "Beth Willis",
+          "popularity": 0.2487,
+          "profile_path": null,
+          "credit_id": "5254177519c295794038638d",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1008108",
+      "freebase_mid": "/m/02qj8r2",
+      "freebase_id": null,
+      "tvdb_id": 81253,
+      "tvrage_id": null,
+      "wikidata_id": "Q725195",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "M"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IT",
+          "rating": "T"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "canonical_series_id": 463,
+  "title": "愛美麗狂想曲",
+  "english_title": "Beauty And The Boss",
+  "normalized_key": "愛美麗狂想曲",
+  "md5": "5f6a054a533cf5a24a628b54e910684b",
+  "matched": true,
+  "query": "愛美麗狂想曲",
+  "query_source": "title",
+  "tmdb_id": 114724,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3caY64SbBjAVqLNE3Dp6m6XWOWh.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 114724,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛美麗狂想曲",
+        "overview": "主婦王麗美結婚十年，重投職場，在麥子風的公關公司任職，及後卻發覺青春錯付丈夫，決定離婚。子風與蘇澤基、唐仁、蔡思琪是好拍檔；而麗美和思琪是閨密，在公司還認識到李小勇、何雨欣，這羣花樣男女，經歷暗戀、明戀、姊弟戀、不倫戀，情場裏跌跌碰碰，各自精彩！姊妹們各有追尋，在事業上互相角力的同時建立深厚情誼，在情海衝擊中互相扶持。究竟女人的幸福是甚麼？經過日子的洗練，麗美終於明白，幸福已經握在掌心……",
+        "popularity": 5.9919,
+        "poster_path": "/aIE6rdSxWsKHdBUo5Dg24uRTsMP.jpg",
+        "first_air_date": "2020-12-14",
+        "softcore": false,
+        "name": "愛美麗狂想曲",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3caY64SbBjAVqLNE3Dp6m6XWOWh.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2020-12-14",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/beautyandtheboss0003/",
+    "id": 114724,
+    "in_production": false,
+    "languages": [
+      "en",
+      "cn"
+    ],
+    "last_air_date": "2021-01-18",
+    "last_episode_to_air": {
+      "id": 2562579,
+      "name": "- 眾人各自尋覓理想",
+      "overview": "(大結局) 子風竟放手讓麗美接受鄭宇的提議，讓她走遍全球拍照及寫書，此時麗美收到澤基從醫院逃走的消息。眾人在公司找到澤基，同時小勇責罵唐仁藏起藝術學校的入學信……眾人各散東西，尋覓理想。一年後，小勇來到澳門參加麗美的簽書會，唐仁竟抱著小孩和另一女伴迎接她！子風的單車遊亦將完結，眾人在終點等候，卻遲遲不見其蹤影。鄭宇在簽書會上向麗美求婚，子風趕到時，麗美卻已與鄭宇離去……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-01-18",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 114724,
+      "still_path": null
+    },
+    "name": "愛美麗狂想曲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛美麗狂想曲",
+    "overview": "主婦王麗美結婚十年，重投職場，在麥子風的公關公司任職，及後卻發覺青春錯付丈夫，決定離婚。子風與蘇澤基、唐仁、蔡思琪是好拍檔；而麗美和思琪是閨密，在公司還認識到李小勇、何雨欣，這羣花樣男女，經歷暗戀、明戀、姊弟戀、不倫戀，情場裏跌跌碰碰，各自精彩！姊妹們各有追尋，在事業上互相角力的同時建立深厚情誼，在情海衝擊中互相扶持。究竟女人的幸福是甚麼？經過日子的洗練，麗美終於明白，幸福已經握在掌心……",
+    "popularity": 5.9919,
+    "poster_path": "/aIE6rdSxWsKHdBUo5Dg24uRTsMP.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      },
+      {
+        "iso_3166_1": "CA",
+        "name": "Canada"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-12-14",
+        "episode_count": 30,
+        "id": 172357,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/aIE6rdSxWsKHdBUo5Dg24uRTsMP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      },
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "",
+          "credit_id": "5fd9d6fdcf4b8b003f9d2bd6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "",
+          "credit_id": "5fd9d71deb14fa003ff95166",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "",
+          "credit_id": "5fd9d755a127e5003f154f02",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "5fd9d761283ed900401dbd49",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "",
+          "credit_id": "5fd9d78fa127e5003f154f16",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "",
+          "credit_id": "5fd9d7b0c9dbf9003a7c90f8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1549891,
+          "known_for_department": "Acting",
+          "name": "楊詩敏",
+          "original_name": "楊詩敏",
+          "popularity": 0.9106,
+          "profile_path": "/9OTADxfadxurA78eZPSfxL0LL6j.jpg",
+          "character": "",
+          "credit_id": "5fd9d7cd385202003ef573c9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "643a2319651fcf04b86ed5fa",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3883716,
+          "known_for_department": "Acting",
+          "name": "朱智賢",
+          "original_name": "朱智賢",
+          "popularity": 0.4088,
+          "profile_path": "/r6PPzxDW7fl9sA2be4NIyWvVAPQ.jpg",
+          "character": "",
+          "credit_id": "643a2320091e62047b5df0ab",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "",
+          "credit_id": "6a325e429c2746fd8995de33",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3787033,
+          "known_for_department": "Acting",
+          "name": "劉温馨",
+          "original_name": "劉温馨",
+          "popularity": 0.4153,
+          "profile_path": "/lk6etjLc9lKTiphgwq1akvtEunt.jpg",
+          "character": "",
+          "credit_id": "643a2328e8d0b4051d9dfe82",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3562150,
+          "known_for_department": "Acting",
+          "name": "余思霆",
+          "original_name": "余思霆",
+          "popularity": 0.4138,
+          "profile_path": "/x6GbqUKe6oxKdFdofBsCl5aNwmn.jpg",
+          "character": "",
+          "credit_id": "643a233de329430580f98b23",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3085138,
+          "known_for_department": "Acting",
+          "name": "于淼海",
+          "original_name": "于淼海",
+          "popularity": 0.1926,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643a234431234504c4d81a6a",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3228587,
+          "known_for_department": "Acting",
+          "name": "胡㻗",
+          "original_name": "Fei Wu",
+          "popularity": 0.1272,
+          "profile_path": "/9WwsdocGDwssIyxyh1O8ldwMxSH.jpg",
+          "character": "",
+          "credit_id": "643a234bb6c264044239a0b6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "",
+          "credit_id": "643a235be8d0b4049f9dff65",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 393473,
+      "tvrage_id": null,
+      "wikidata_id": "Q65057214",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "爱美丽狂想曲",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Amelia's Rhapsody",
+          "type": "working title"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "愛美麗狂想曲",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

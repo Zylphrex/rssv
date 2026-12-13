@@ -1,0 +1,184 @@
+{
+  "canonical_series_id": 1418,
+  "title": "抗戰勝利80周年",
+  "english_title": "The 80th Anniversary of The Victory",
+  "normalized_key": "抗戰勝利80周年",
+  "md5": "a04b21bc7dbd95bfb0663dfbe8190af5",
+  "matched": true,
+  "query": "抗戰勝利80周年",
+  "query_source": "title",
+  "tmdb_id": 296137,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 296137,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "cn",
+        "original_name": "抗戰勝利80週年",
+        "overview": "",
+        "popularity": 0.1773,
+        "poster_path": "/nvMjYWKrz3AVot3w27Ze8avqBNT.jpg",
+        "first_air_date": "2025-06-29",
+        "softcore": false,
+        "name": "抗戰勝利80週年",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2025-06-29",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/the80thanniversaryofthevictory_143595/%E6%8A%97%E6%88%B0%E5%8B%9D%E5%88%A980%E5%91%A8%E5%B9%B4/",
+    "id": 296137,
+    "in_production": false,
+    "languages": [
+      "zh",
+      "ja",
+      "cn"
+    ],
+    "last_air_date": "2025-07-20",
+    "last_episode_to_air": {
+      "id": 6387626,
+      "name": "第 4 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-07-20",
+      "episode_number": 4,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 296137,
+      "still_path": null
+    },
+    "name": "抗戰勝利80週年",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "cn",
+    "original_name": "抗戰勝利80週年",
+    "overview": "",
+    "popularity": 0.1773,
+    "poster_path": "/nvMjYWKrz3AVot3w27Ze8avqBNT.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-06-29",
+        "episode_count": 4,
+        "id": 465683,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/nvMjYWKrz3AVot3w27Ze8avqBNT.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 465700,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      },
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      },
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The 80th Anniversary Of The Victory",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

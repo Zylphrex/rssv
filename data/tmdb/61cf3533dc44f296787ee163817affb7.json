@@ -1,0 +1,226 @@
+{
+  "canonical_series_id": 1332,
+  "title": "趁而家去台灣偷食...譜!",
+  "english_title": "Stolen Taste of Formosa",
+  "normalized_key": "趁而家去台灣偷食譜",
+  "md5": "61cf3533dc44f296787ee163817affb7",
+  "matched": true,
+  "query": "趁而家去台灣偷食...譜!",
+  "query_source": "title",
+  "tmdb_id": 204267,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dYr1y37lz1rb148PY3yTBFWPSIe.jpg",
+        "genre_ids": [
+          10764,
+          99
+        ],
+        "id": 204267,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "趁而家去台灣偷食…譜！",
+        "overview": "台灣四處都是佳餚美食，不少隨走隨吃的夜市特色小食享負盛名。適合三五知己聚餐的熱炒料理，更可反映寶島的飲食文化。極具風味的麻辣鴨血、地芋肥腸、鳳梨蝦球、三杯雞等，令人想起都食指大動。節目第二輯由林映暉、伍韻婷帶隊「偷食譜」，訪尋台灣老饕推介的餐廳，品嚐招牌菜之餘，還趁機向食店老闆取經，並會請教飲食達人、廚藝高手，神還原地道的台式美饌，讓觀眾在家也可煮出好滋味。",
+        "popularity": 1.7575,
+        "poster_path": "/xV504i36Zo6winvPYwUwuYqxKlV.jpg",
+        "first_air_date": "2022-05-09",
+        "softcore": false,
+        "name": "趁而家去台灣偷食…譜！",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dYr1y37lz1rb148PY3yTBFWPSIe.jpg",
+    "created_by": [
+      {
+        "id": 2273260,
+        "credit_id": "6491455bc2ff3d0139afbfe6",
+        "name": "周永基",
+        "original_name": "周永基",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-05-09",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      },
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/stealrecipesintaiwanworkingtitle_135153/Stolen-Taste-of-Formosa/",
+    "id": 204267,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-03-17",
+    "last_episode_to_air": {
+      "id": 4316237,
+      "name": "台式Fusion菜",
+      "overview": "這集，暉哥、韻婷決定要尋覓台灣菜結合西式料理併發出的美食新創意。當台式剝皮辣椒雞湯遇上意大利燉飯，帶微辣的滋味將韻婷深深吸引。\n\n另一餐廳的大廚擅長把南北貨以法式料理呈現，味道鹹香的烏魚子是寶島地道特產，與芝士、果乾一同入饌做小食，原來非常匹配！\n\n導師示範用剝皮辣椒煮意粉，首個步驟竟是把紅椒、黃椒燒至外皮焦黑？白醬是是法國菜的基本醬汁，加入烏魚子調味提鮮，淋在蒸鱸魚上享用，讓暉哥幻想自己變成美人魚。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-03-17",
+      "episode_number": 15,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 2,
+      "show_id": 204267,
+      "still_path": null
+    },
+    "name": "趁而家去台灣偷食…譜！",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 33,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "趁而家去台灣偷食…譜！",
+    "overview": "台灣四處都是佳餚美食，不少隨走隨吃的夜市特色小食享負盛名。適合三五知己聚餐的熱炒料理，更可反映寶島的飲食文化。極具風味的麻辣鴨血、地芋肥腸、鳳梨蝦球、三杯雞等，令人想起都食指大動。節目第二輯由林映暉、伍韻婷帶隊「偷食譜」，訪尋台灣老饕推介的餐廳，品嚐招牌菜之餘，還趁機向食店老闆取經，並會請教飲食達人、廚藝高手，神還原地道的台式美饌，讓觀眾在家也可煮出好滋味。",
+    "popularity": 1.7575,
+    "poster_path": "/xV504i36Zo6winvPYwUwuYqxKlV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-05-09",
+        "episode_count": 18,
+        "id": 297777,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/xV504i36Zo6winvPYwUwuYqxKlV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2023-02-27",
+        "episode_count": 15,
+        "id": 333855,
+        "name": "第2季",
+        "overview": "台灣四處都是佳餚美食，不少隨走隨吃的夜市特色小食享負盛名。適合三五知己聚餐的熱炒料理，更可反映寶島的飲食文化。極具風味的麻辣鴨血、地芋肥腸、鳳梨蝦球、三杯雞等，令人想起都食指大動。節目第二輯由林映暉、伍韻婷帶隊「偷食譜」，訪尋台灣老饕推介的餐廳，品嚐招牌菜之餘，還趁機向食店老闆取經，並會請教飲食達人、廚藝高手，神還原地道的台式美饌，讓觀眾在家也可煮出好滋味。",
+        "poster_path": "/3XLdhT7NcKS4xMYPSJk9V6F7jnv.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3658094,
+          "known_for_department": "Acting",
+          "name": "伍韻婷",
+          "original_name": "Juliana Ng",
+          "popularity": 0.1315,
+          "profile_path": "/p971i3JhTWak2D0ocFWv1oa97hs.jpg",
+          "character": "",
+          "credit_id": "641d034d8de0ae00839a473d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3976665,
+          "known_for_department": "Acting",
+          "name": "林映暉",
+          "original_name": "林映暉",
+          "popularity": 0.3484,
+          "profile_path": "/cG67W0idFyL7bgm2ujeD3Wx63nj.jpg",
+          "character": "",
+          "credit_id": "641d0356344a8e00d9e4216d",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "趁而家去台湾偷食...谱！",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "趁而家去台灣偷食譜",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MO",
+          "title": "趁而家去台湾偷食...谱！",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Stolen Taste of Formosa",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

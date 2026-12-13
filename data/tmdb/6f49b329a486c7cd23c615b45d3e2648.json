@@ -1,0 +1,202 @@
+{
+  "canonical_series_id": 1295,
+  "title": "尋味行",
+  "english_title": "Tasty Trails",
+  "normalized_key": "尋味行",
+  "md5": "6f49b329a486c7cd23c615b45d3e2648",
+  "matched": true,
+  "query": "尋味行",
+  "query_source": "title",
+  "tmdb_id": 208238,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mcUwfkWHFDLFt1ypSZ6ZPZT1HJ1.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 208238,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "尋味行",
+        "overview": "",
+        "popularity": 0.3989,
+        "poster_path": "/sItJneUMlhyAGOfgTVk8Ndrx9IR.jpg",
+        "first_air_date": "2021-01-08",
+        "softcore": false,
+        "name": "尋味行",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mcUwfkWHFDLFt1ypSZ6ZPZT1HJ1.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2021-01-08",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/tastytrails_130376/Tasty-Trails/e/543283/",
+    "id": 208238,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-04-09",
+    "last_episode_to_air": {
+      "id": 4439948,
+      "name": "尋找終極好味道",
+      "overview": "終極好味道！彰化獨有的檸香鱸魚，與生俱來便帶有天然風味！凱晴、婭彤窺探飼料的秘密，再即席品嚐帶有淡淡清香的魚湯，煎香魚內臟亦有驚喜。\n\n到農場搜羅最新鮮的番石榴，一睹世界冠軍果醬的製作過程。將甜美果香完美散發在果醬中，水果切法都是關鍵。以果醬來搭配不同餐點，令果香昇華！\n\n接着往雲林尋找「會深吸的生菜」，這種「活生菜」對種植環境要求講究，當然不忘即摘即食，品嚐生菜最新鮮的一刻，順道炮製鮮嫩爽口的蔬菜大餐。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-04-09",
+      "episode_number": 14,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 1,
+      "show_id": 208238,
+      "still_path": null
+    },
+    "name": "尋味行",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "尋味行",
+    "overview": "",
+    "popularity": 0.3989,
+    "poster_path": "/sItJneUMlhyAGOfgTVk8Ndrx9IR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-01-08",
+        "episode_count": 14,
+        "id": 304812,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6OJG9gVPRgkIQNzpN14OO6x9FpO.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4024395,
+          "known_for_department": "Acting",
+          "name": "宋婭彤",
+          "original_name": "Chelsea Ng",
+          "popularity": 0.0923,
+          "profile_path": "/tqSN52mlilYOwWonnREDyTFNP99.jpg",
+          "character": "",
+          "credit_id": "6447103b397df004e84b9290",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4027221,
+          "known_for_department": "Acting",
+          "name": "Veronica Shiu",
+          "original_name": "Veronica Shiu",
+          "popularity": 0.0169,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64471087397df002fb4b928d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4027222,
+          "known_for_department": "Acting",
+          "name": "梁凱晴",
+          "original_name": "梁凱晴",
+          "popularity": 0.3738,
+          "profile_path": "/kwWuAIPLVgcPyq8zQkWl72viZ5m.jpg",
+          "character": "",
+          "credit_id": "644710f6397df004944b92ba",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Tasty Trails",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

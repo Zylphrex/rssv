@@ -1,0 +1,378 @@
+{
+  "canonical_series_id": 277,
+  "title": "太陽星辰",
+  "english_title": "See Her Again",
+  "normalized_key": "太陽星辰",
+  "md5": "f0660d8ed9a5ac001c486a7b17d993df",
+  "matched": true,
+  "query": "太陽星辰",
+  "query_source": "title",
+  "tmdb_id": 260794,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jDgjHO9qenh6MtQBbcigrXNU0WL.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 260794,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "cn",
+        "original_name": "太陽星辰",
+        "overview": "一樁跨時空緝兇罪案，一場人性黑、白、灰的激烈博弈。講述 1990 年一場樓宇大火引發系列兇殺案件，香港警察楊光耀透過二十五年錯位時空追尋兇手，守護親情，勘破案件真相，捍衞正義。",
+        "popularity": 5.3246,
+        "poster_path": "/v3ZlIJTRN7fiPpznldPFanmwSqX.jpg",
+        "first_air_date": "2024-11-20",
+        "softcore": false,
+        "name": "太陽星辰",
+        "vote_average": 9.0,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5EzzCBJXWU7lpi8rPrhHDC4KkWj.jpg",
+        "genre_ids": [
+          16,
+          35,
+          18
+        ],
+        "id": 283818,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "太陽よりも眩しい星",
+        "overview": "擁有《俺物語》《俏妞出招》《老師！》眾多跨媒體化作品的河原和音推出最新力作。比均標稍微再結實一點的女孩岩田朔英，與瘦弱男孩神城光輝。小學時朔英看到神城的笑臉便一見鍾情，但瘦小的神城升上國中後，就長成了爽朗的帥哥，成為一個有距離感的存在。此時，兩人在國中最後的運動會一起合作，讓朔英內心深藏的初戀破土萌芽。不論距離多遙遠，我眼中耀眼的星辰一直都是你。閃耀的初戀物語即將展開。",
+        "popularity": 14.0133,
+        "poster_path": "/aJTLdXEKpflcWBAzYIFhp3yC2mi.jpg",
+        "first_air_date": "2025-10-02",
+        "softcore": false,
+        "name": "星辰光輝更勝太陽",
+        "vote_average": 7.5,
+        "vote_count": 20
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jDgjHO9qenh6MtQBbcigrXNU0WL.jpg",
+    "created_by": [
+      {
+        "id": 3217018,
+        "credit_id": "6a99d8881e94bbe3e07ade10",
+        "name": "唐耀良",
+        "original_name": "唐耀良",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-11-20",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc00200kousrxe.html",
+    "id": 260794,
+    "in_production": false,
+    "languages": [
+      "cn",
+      "zh"
+    ],
+    "last_air_date": "2024-11-27",
+    "last_episode_to_air": {
+      "id": 5752099,
+      "name": "聯環兇案終落幕，刑警力挽狂瀾救眾人",
+      "overview": "凱晴臨終前，對光耀表示，已經記起自己是星遙，光耀痛心不已。光耀將凱晴死亡的消息告訴羈押中的陳法醫，夫婦二人心痛懺悔，一心報仇卻換來女兒死亡的結局。曼儀本想自殺謝罪，最終被救下。曼儀躺在病牀上，讀者陳法醫和凱晴給她寫的信，陳法醫在信中悔悟他們不應該為了報仇而誤入歧途；凱晴亦在信中表達她對曼儀所作所為的理解和惋惜。曼儀讀完信後，悔恨不已。光耀探望強妻，將天明抓到當年殺父兇手的消息告訴強妻，強妻終於了卻多年心願。天明在記者招待會上宣佈聯環殺人案和景順大廈大火案的正式結案，並將案情如實交待給媒體。案件告破後，光耀終於返回 93 年醫院與佩潔、星遙團聚。緊接著，他又回到警署約偉滔和葉警官聚餐，拿出景順大廈大火案件的匿名舉報信，勸葉警官回頭是岸，又暗中將警方重啟調查大火案的新聞告知麥志鴻、曼儀、陳法醫三人，成功阻止了後續悲劇的發生。經歷生離死別的光耀，更加珍惜和家人在一起的時光，想拋棄員警職業，認為家人更重要。但妻子佩潔和女兒星遙卻鼓勵他繼續當一個好員警，在妻女的鼓勵下，光耀決定繼續朝著這條路堅定地走下去。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-11-27",
+      "episode_number": 18,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 260794,
+      "still_path": "/6efc8nZ4YHOLugeF8vjmSvwyLCt.jpg"
+    },
+    "name": "太陽星辰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "cn",
+    "original_name": "太陽星辰",
+    "overview": "一樁跨時空緝兇罪案，一場人性黑、白、灰的激烈博弈。講述 1990 年一場樓宇大火引發系列兇殺案件，香港警察楊光耀透過二十五年錯位時空追尋兇手，守護親情，勘破案件真相，捍衞正義。",
+    "popularity": 5.3246,
+    "poster_path": "/v3ZlIJTRN7fiPpznldPFanmwSqX.jpg",
+    "production_companies": [
+      {
+        "id": 235575,
+        "logo_path": null,
+        "name": "Drama Apple",
+        "origin_country": "CN"
+      },
+      {
+        "id": 74457,
+        "logo_path": "/mPsCbXC5k20bpKErrbOQd1fG0L7.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-11-20",
+        "episode_count": 18,
+        "id": 405146,
+        "name": "第 1 季",
+        "overview": "一樁跨時空緝兇罪案，一場人性黑、白、灰的激烈博弈。講述 1990 年一場樓宇大火引發系列兇殺案件，香港警察楊光耀（陳偉霆 飾）透過 通過二十五年錯位時空追尋兇手，守護親情，勘破案件真相，捍衞正義。",
+        "poster_path": "/7miWORJXrISDys3fHjWqHBGkVQr.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      },
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 8,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127268,
+          "known_for_department": "Acting",
+          "name": "陳偉霆",
+          "original_name": "陳偉霆",
+          "popularity": 3.4721,
+          "profile_path": "/mHunqWHguLuD0CEW8vLIrERdegN.jpg",
+          "character": "Yeung Kwong-yiu",
+          "credit_id": "66af1bb7aa0a7ce5365b3d48",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1397017,
+          "known_for_department": "Acting",
+          "name": "劉雅瑟",
+          "original_name": "劉雅瑟",
+          "popularity": 1.5723,
+          "profile_path": "/mXqRGF0wccfzpdPDS0dnndoMmo7.jpg",
+          "character": "Chan Hoi-ching",
+          "credit_id": "66af1bcd59bab78db70b9581",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74192,
+          "known_for_department": "Acting",
+          "name": "馮德倫",
+          "original_name": "馮德倫",
+          "popularity": 1.5159,
+          "profile_path": "/dAA4KsQEg5tBpwZsAVSQqWNlGqt.jpg",
+          "character": "Chan Tsz-tsun",
+          "credit_id": "66af1bdd1411db4b983a02ec",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 931254,
+          "known_for_department": "Acting",
+          "name": "謝君豪",
+          "original_name": "謝君豪",
+          "popularity": 2.1255,
+          "profile_path": "/SYQGPfPjfsMKaMcTvB3WjuAT0Q.jpg",
+          "character": "Yip Sing",
+          "credit_id": "66af1c01d006f791ff5b78c4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 944553,
+          "known_for_department": "Acting",
+          "name": "周勵淇",
+          "original_name": "周勵淇",
+          "popularity": 1.6389,
+          "profile_path": "/5ob370nwmfNJQYMft7yl9VruNzZ.jpg",
+          "character": "Chow Man-yi",
+          "credit_id": "66af1c0e9e04dda0f2653207",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2163709,
+          "known_for_department": "Acting",
+          "name": "朱鑑然",
+          "original_name": "朱鑑然",
+          "popularity": 1.5756,
+          "profile_path": "/cOGqlL930ErSCfoezdYnR7qPnCw.jpg",
+          "character": "Cheung Tin-ming",
+          "credit_id": "66af1c1c893063dd8d39f516",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "Lau Wai-to",
+          "credit_id": "66af1c27d460769a343a04c1",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1976503,
+          "known_for_department": "Acting",
+          "name": "淩文龍",
+          "original_name": "淩文龍",
+          "popularity": 0.5942,
+          "profile_path": "/9QdaYqA1mVFXDHx9xh5Ea5X1xn4.jpg",
+          "character": "Mak Chi-hung",
+          "credit_id": "66af1c3231cb05a339dc2e00",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1089632,
+          "known_for_department": "Acting",
+          "name": "何杜娟",
+          "original_name": "He Dujuan",
+          "popularity": 0.8462,
+          "profile_path": "/qZPZkGFcqdMZv2XX0t8vPEUKrgw.jpg",
+          "character": "Ho Pui-kit",
+          "credit_id": "66af1c47a3fbd5ac410cb113",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2350581,
+          "known_for_department": "Acting",
+          "name": "蘇偉泉",
+          "original_name": "蘇偉泉",
+          "popularity": 0.5242,
+          "profile_path": "/unPemOz6464jdASv7ct5QBofbEi.jpg",
+          "character": "Ah Fu",
+          "credit_id": "674821a2d43b4d11cd4bd17a",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3217018,
+          "known_for_department": "Writing",
+          "name": "唐耀良",
+          "original_name": "唐耀良",
+          "popularity": 0.4094,
+          "profile_path": null,
+          "credit_id": "66af1a5120a237a7e5a0eeac",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1939300,
+          "known_for_department": "Directing",
+          "name": "黃國強",
+          "original_name": "黃國強",
+          "popularity": 0.3268,
+          "profile_path": null,
+          "credit_id": "6944a89586c6d003b67ab1f5",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt32741625",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 451524,
+      "tvrage_id": null,
+      "wikidata_id": "Q127273550",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BR",
+          "title": "Protegendo o passado",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "See Her Again",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "NC16"
+        }
+      ]
+    }
+  }
+}

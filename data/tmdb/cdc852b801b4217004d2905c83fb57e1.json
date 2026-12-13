@@ -1,0 +1,393 @@
+{
+  "canonical_series_id": 616,
+  "title": "撲水冤家",
+  "english_title": "Back to Square One",
+  "normalized_key": "撲水冤家",
+  "md5": "cdc852b801b4217004d2905c83fb57e1",
+  "matched": true,
+  "query": "撲水冤家",
+  "query_source": "title",
+  "tmdb_id": 108245,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AtgdnaM7PVaONKnsQCeaPE7LtIc.jpg",
+        "genre_ids": [],
+        "id": 108245,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "撲水冤家",
+        "overview": "常浩琛、殷善美夫妻是一個典型香港中產家庭，有車有樓也有一對聰明可愛小朋友，十分令人羨慕。琛經營電腦生意，努力賺錢，把心力時間都押在生意之上。而美一方面擔當賢妻良母的角色，另一方面則背著琛又炒樓，又搞美容生意，投資有道。可惜好景不常，經過金融風暴、科網爆破、911 事件等令琛與美的生意一落千丈，但琛因為不想美擔心，竟半句也不説，獨自死撐下去。而美亦一心想撐至最後底才告訴丈夫，結果一天，雙方的經濟危機同時爆破！\n\n美在經濟困難的日子曾向契媽嬌借錢，破產後，嬌的女兒尹小玲認為母親的血汗錢被美所騙，對琛夫婦恨之入骨，誓替母親討回舊債。玲是一名女 CID，性格豪爽，表面上是男人頭差婆，但骨子裏恨嫁非常，直至玲遇上了風流倜儻的律師─伍文昌。\n\n當破產的日子開始後，琛一家人需重新適應新生活，首先大屋搬細屋，接著是琛去重新打工。琛赫然發覺人浮於事，且不乏大學生、碩士之流，琛.",
+        "popularity": 4.4855,
+        "poster_path": "/vgrXhQZaNWa9fQ0ByKCGeMEpP5P.jpg",
+        "first_air_date": "2003-05-05",
+        "softcore": false,
+        "name": "撲水冤家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/AtgdnaM7PVaONKnsQCeaPE7LtIc.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2003-05-05",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/backtosquareone0001_117958/BACK-TO-SQUARE-ONE/",
+    "id": 108245,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2003-05-30",
+    "last_episode_to_air": {
+      "id": 3195031,
+      "name": "善美罪名成立入獄",
+      "overview": "善美得知將被起訴，落寞回家，見父母為慧晴與浩仁相戀一事，喋喋不休，煩躁地告知二人自己即將坐監，父母愕然。小玲聯續九日收到文昌所送的幸運星，卻仍指文昌未夠誠意，文昌頓感洩氣。小玲第十日收不到文昌的幸運星，惱怒之際，遭一賊人在警署脅持逃走，文昌路過見狀奮不顧身相救受傷。文昌在病牀上送上第十樽幸運星給小玲，二人終和好如初。\n\nRuby 取得電腦代理權後，生意漸入佳境，不料此時竟證實患上乳癌，Ruby 對人生頓感失望，自暴自棄不願意接受治療，浩琛開解她，並答應會陪伴她左右來支持她。浩琛得知善美遭破產處起訴，忙替她找文昌幫忙，善美大喜。文昌為善美開夜研究其個案，認為勝算不大。浩琛送善美回家，安頓睡後接 Ruby 電話，便匆匆離開，善美面色一沉。\n\n浩琛為了陪 Ruby 做手術，趕不及到法庭聽審，善美大感失望，並被判即時入獄。世良以火慶造型製搪膠公仔，生意奇佳，火慶感安慰。三個月後，眾人來接善美出獄，獨不見浩琛蹤影，善美悶悶不樂，住政見狀，悔不當初，向她道歉，父女抱頭痛哭。\n\n善美出席慧晴的婚宴，得悉浩琛外遊未及出席，大感失落。浩琛出現，帶善美參觀其新居，善美大受打擊，以為他要與 Ruby 結婚，向自己示威，浩琛遂將真相告知，善美破涕而笑。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-05-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 108245,
+      "still_path": null
+    },
+    "name": "撲水冤家",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "撲水冤家",
+    "overview": "常浩琛、殷善美夫妻是一個典型香港中產家庭，有車有樓也有一對聰明可愛小朋友，十分令人羨慕。琛經營電腦生意，努力賺錢，把心力時間都押在生意之上。而美一方面擔當賢妻良母的角色，另一方面則背著琛又炒樓，又搞美容生意，投資有道。可惜好景不常，經過金融風暴、科網爆破、911 事件等令琛與美的生意一落千丈，但琛因為不想美擔心，竟半句也不説，獨自死撐下去。而美亦一心想撐至最後底才告訴丈夫，結果一天，雙方的經濟危機同時爆破！\n\n美在經濟困難的日子曾向契媽嬌借錢，破產後，嬌的女兒尹小玲認為母親的血汗錢被美所騙，對琛夫婦恨之入骨，誓替母親討回舊債。玲是一名女 CID，性格豪爽，表面上是男人頭差婆，但骨子裏恨嫁非常，直至玲遇上了風流倜儻的律師─伍文昌。\n\n當破產的日子開始後，琛一家人需重新適應新生活，首先大屋搬細屋，接著是琛去重新打工。琛赫然發覺人浮於事，且不乏大學生、碩士之流，琛.",
+    "popularity": 4.4855,
+    "poster_path": "/vgrXhQZaNWa9fQ0ByKCGeMEpP5P.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-05-05",
+        "episode_count": 20,
+        "id": 160386,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vgrXhQZaNWa9fQ0ByKCGeMEpP5P.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "",
+          "credit_id": "643c02432ea6b9048551615a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83696,
+          "known_for_department": "Acting",
+          "name": "葉童",
+          "original_name": "葉童",
+          "popularity": 2.7554,
+          "profile_path": "/10iQp4s5JUWG9ACpvHwOjFieV4Q.jpg",
+          "character": "",
+          "credit_id": "643c02492ea6b90546516445",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "",
+          "credit_id": "643c025146aed404c84fa12c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25252,
+          "known_for_department": "Acting",
+          "name": "黃卓玲",
+          "original_name": "黃卓玲",
+          "popularity": 1.303,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643c02602ea6b90546516460",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139041,
+          "known_for_department": "Acting",
+          "name": "蘇志威",
+          "original_name": "蘇志威",
+          "popularity": 0.8827,
+          "profile_path": "/t4E8bPDbaVNiC16v8g0ZoW5RX7j.jpg",
+          "character": "",
+          "credit_id": "643c02e44d67910469d7a705",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227806,
+          "known_for_department": "Acting",
+          "name": "吳毅將",
+          "original_name": "吳毅將",
+          "popularity": 1.6874,
+          "profile_path": "/pLrwuLaPMjatIERpdsxEr0DsCS6.jpg",
+          "character": "",
+          "credit_id": "643c02f6da10f01b8764cf07",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 138494,
+          "known_for_department": "Acting",
+          "name": "湯寶如",
+          "original_name": "湯寶如",
+          "popularity": 0.8949,
+          "profile_path": "/wSDVzSso8cBioNS6mhMYQ28aY5Y.jpg",
+          "character": "",
+          "credit_id": "643c02fe46aed404c84fa16d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63588,
+          "known_for_department": "Acting",
+          "name": "鄧健泓",
+          "original_name": "鄧健泓",
+          "popularity": 0.9823,
+          "profile_path": "/ics5Pode6UQsbUEqigmj3Fw7TJ0.jpg",
+          "character": "",
+          "credit_id": "643c0305da10f01bff64cb7a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1814609,
+          "known_for_department": "Acting",
+          "name": "歐倩怡",
+          "original_name": "歐倩怡",
+          "popularity": 0.8274,
+          "profile_path": "/p4U4kN3U42LsB2p5eRSkm2Dtx8V.jpg",
+          "character": "",
+          "credit_id": "643c030c8ec4ab02ebaef39d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "",
+          "credit_id": "643c03144d679104c1d7a564",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136440,
+          "known_for_department": "Acting",
+          "name": "周驄",
+          "original_name": "周驄",
+          "popularity": 0.985,
+          "profile_path": "/pedXZwYQH9HeZ5AJokavNmmbmrn.jpg",
+          "character": "",
+          "credit_id": "643c031b3780620492160667",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "643c032537806205101604aa",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "643c032c8ec4ab04c4aef4c2",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "643c03322ea6b905465164e6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1642269,
+          "known_for_department": "Acting",
+          "name": "曹眾",
+          "original_name": "曹眾",
+          "popularity": 0.6672,
+          "profile_path": "/z9GfKfoidH5pi52fnAyMndYDjiA.jpg",
+          "character": "",
+          "credit_id": "643c033a2ea6b904c7516be7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "643c03414d67910521d7aa68",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "643c03472ea6b905465164ee",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1516594,
+          "known_for_department": "Acting",
+          "name": "朱健鈞",
+          "original_name": "朱健鈞",
+          "popularity": 0.7209,
+          "profile_path": "/4vm06xagPZZpVn8aLFSf0K8GrJQ.jpg",
+          "character": "",
+          "credit_id": "643c034e8ec4ab049aaef42b",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "回到未发时",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Số Kiếp Oan Gia",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

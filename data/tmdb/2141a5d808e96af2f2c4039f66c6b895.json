@@ -1,0 +1,656 @@
+{
+  "canonical_series_id": 769,
+  "title": "輪流傳",
+  "english_title": "Five Easy Pieces",
+  "normalized_key": "輪流傳",
+  "md5": "2141a5d808e96af2f2c4039f66c6b895",
+  "matched": true,
+  "query": "輪流傳",
+  "query_source": "title",
+  "tmdb_id": 109999,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o3nzva9o47m3IDjp4H8EXbam8uv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109999,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "輪流傳",
+        "overview": "《輪流傳》(英文：Five Easy Pieces），香港無線電視劇集，於 1980 年 8 月 4 日首播，由甘國亮編導，杜琪峯是首五集的編導，徐遇安是第六至第十集的編導，王家衞是他的助理編導，岸西則是劇集統籌，原定是 80 集長劇，但卻在播至第 15 集因收視不敵麗的於同時間播放的《大地恩情》而被搬到星期六播放，及至第 22 集劇中女角黃影霞與她的第一任丈夫結婚後腰斬，是無線首套被腰斬的電視劇。然而，由顧嘉輝作曲，黃霑填詞，鄭少秋主唱的同名主題曲卻膾炙人口，而且獲選香港電台 1980 年的第三屆十大中文金曲之一。\n\n故事大綱\n\n原定的故事大綱，是講述五位女性從年青到老年的社會變遷。但結果劇集到黃影霞結婚時被腰斬。\n\n根據劇集播映時在無視的電視雜志刊登的內容提及：原來的故事還講述後來黃影霞與丈夫離婚，並遇見由林嘉華飾演的警察，但後來對方卻因為當時的廉政風暴而要遠走加拿大，而剩下黃影霞一人在香港。故事講述了 1960 年代香港貧富懸殊的一面、1970 年代的經濟起飛，以及 1980 年代面對移民潮及前景未明的擔憂。故事亦有提及在時代的轉變裏，女性在這個新時代所擔當的角色轉變。",
+        "popularity": 6.333,
+        "poster_path": "/oL0EUs2ymgALfUISFKtxlOKz9Qb.jpg",
+        "first_air_date": "1980-08-04",
+        "softcore": false,
+        "name": "輪流傳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/o3nzva9o47m3IDjp4H8EXbam8uv.jpg",
+    "created_by": [
+      {
+        "id": 931173,
+        "credit_id": "65987b31bd588b01a956b22c",
+        "name": "甘國亮",
+        "original_name": "甘國亮",
+        "gender": 2,
+        "profile_path": "/1zt5v92DicmmMfs8qnVgDTjMXXa.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1980-08-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/fiveeasypieces0001_116191/FIVE-EASY-PIECES/",
+    "id": 109999,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1980-09-10",
+    "last_episode_to_air": {
+      "id": 2489934,
+      "name": "第 28 集",
+      "overview": "盧正往找影霞，遇白姑娘，白姑娘悉正駕白牌，遂叫正接其上工，正允之。時影霞回，與正再次談及文意之事，兩人不歡而散。\n\n尚躍室接穎兒放工，世滔見狀，失望離去。躍室與穎兒之感情漸有進展。正往接白上工時，遇世昌接影霞，正見兩人親熱狀，傷心欲絕。當晚，正請白代約影霞出，欲勸影霞對婚姻之事應慎重考慮，影霞謂自有分數，離去。影霞終答應下嫁世昌，世昌大喜，但謂不欲註冊，影霞漸覺世昌不夠誠意。\n\n影霞告婉嫻結婚之事，婉嫻初大喜，但悉影霞不註冊，暗為其擔心。影霞訪正家探望盧母，正悉影霞與世昌結婚，晴天霹靂，盧母亦感可惜。影霞結婚之日，氣氛平淡，黃母勸影霞三思，不要為榮華富貴而斷送一生，影霞始知母之苦心，大感安慰，時世昌至，與影霞離去。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1980-09-10",
+      "episode_number": 28,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 54,
+      "season_number": 1,
+      "show_id": 109999,
+      "still_path": null
+    },
+    "name": "輪流傳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 28,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "輪流傳",
+    "overview": "《輪流傳》(英文：Five Easy Pieces），香港無線電視劇集，於 1980 年 8 月 4 日首播，由甘國亮編導，杜琪峯是首五集的編導，徐遇安是第六至第十集的編導，王家衞是他的助理編導，岸西則是劇集統籌，原定是 80 集長劇，但卻在播至第 15 集因收視不敵麗的於同時間播放的《大地恩情》而被搬到星期六播放，及至第 22 集劇中女角黃影霞與她的第一任丈夫結婚後腰斬，是無線首套被腰斬的電視劇。然而，由顧嘉輝作曲，黃霑填詞，鄭少秋主唱的同名主題曲卻膾炙人口，而且獲選香港電台 1980 年的第三屆十大中文金曲之一。\n\n故事大綱\n\n原定的故事大綱，是講述五位女性從年青到老年的社會變遷。但結果劇集到黃影霞結婚時被腰斬。\n\n根據劇集播映時在無視的電視雜志刊登的內容提及：原來的故事還講述後來黃影霞與丈夫離婚，並遇見由林嘉華飾演的警察，但後來對方卻因為當時的廉政風暴而要遠走加拿大，而剩下黃影霞一人在香港。故事講述了 1960 年代香港貧富懸殊的一面、1970 年代的經濟起飛，以及 1980 年代面對移民潮及前景未明的擔憂。故事亦有提及在時代的轉變裏，女性在這個新時代所擔當的角色轉變。",
+    "popularity": 6.333,
+    "poster_path": "/oL0EUs2ymgALfUISFKtxlOKz9Qb.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-08-04",
+        "episode_count": 28,
+        "id": 163005,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/oL0EUs2ymgALfUISFKtxlOKz9Qb.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "",
+          "credit_id": "644369c2d35dea0481fb5e21",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227778,
+          "known_for_department": "Acting",
+          "name": "鄭裕玲",
+          "original_name": "鄭裕玲",
+          "popularity": 2.9991,
+          "profile_path": "/fnbJTW1jf93T8pexvjWNjOxW3gq.jpg",
+          "character": "",
+          "credit_id": "644369c805822404e93276c0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1587473,
+          "known_for_department": "Acting",
+          "name": "李司棋",
+          "original_name": "李司棋",
+          "popularity": 1.4205,
+          "profile_path": "/7Dki1pg8IeMGCqdnTW4MLViN1u5.jpg",
+          "character": "",
+          "credit_id": "644369cea06efe036fa45426",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "",
+          "credit_id": "644369d7a06efe02fba45467",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3969995,
+          "known_for_department": "Acting",
+          "name": "森森",
+          "original_name": "Sylvia Lai",
+          "popularity": 0.3819,
+          "profile_path": "/2ijXI87u8vENcs3MXZavmXKCMcp.jpg",
+          "character": "",
+          "credit_id": "64436a0605822405133276f3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 239977,
+          "known_for_department": "Acting",
+          "name": "李琳琳",
+          "original_name": "李琳琳",
+          "popularity": 1.382,
+          "profile_path": "/3aNVa4MRrLz9s1x3PMFSOKE0hWI.jpg",
+          "character": "",
+          "credit_id": "64436a4e0582240513327721",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 592328,
+          "known_for_department": "Acting",
+          "name": "黃韻詩",
+          "original_name": "黄韵诗",
+          "popularity": 0.9123,
+          "profile_path": "/swTSmlg30cGRwMWEdro8vpypkYK.jpg",
+          "character": "",
+          "credit_id": "64436a56d35dea04adfb694c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "",
+          "credit_id": "64436a62a06efe036fa4549d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26786,
+          "known_for_department": "Acting",
+          "name": "黃錦燊",
+          "original_name": "黃錦燊",
+          "popularity": 1.7935,
+          "profile_path": "/miusigvb9jQtHxsony2jlfzw1NT.jpg",
+          "character": "",
+          "credit_id": "64436a68cee2f6049f36655c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26744,
+          "known_for_department": "Acting",
+          "name": "林子祥",
+          "original_name": "林子祥",
+          "popularity": 1.6944,
+          "profile_path": "/z79xTcEYa7ECWem7TQTZNP3pXi6.jpg",
+          "character": "",
+          "credit_id": "64436a6fcee2f604c93676cd",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224930,
+          "known_for_department": "Acting",
+          "name": "陳百強",
+          "original_name": "Danny Chan Bak-Keung",
+          "popularity": 0.6181,
+          "profile_path": "/ocT3rFEHYoPzirBYVI1a05jnYG9.jpg",
+          "character": "",
+          "credit_id": "64436a75cee2f602fb366e82",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148891,
+          "known_for_department": "Acting",
+          "name": "李香琴",
+          "original_name": "李香琴",
+          "popularity": 2.272,
+          "profile_path": "/op6w2CwSN7TcLXa9M1f8fs8j6Mf.jpg",
+          "character": "",
+          "credit_id": "64436a7bd35dea0455fb5c8b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1193723,
+          "known_for_department": "Acting",
+          "name": "鄭孟霞",
+          "original_name": "鄭孟霞",
+          "popularity": 1.1317,
+          "profile_path": "/nh6lsFVunVFyfI3Jnp2gBL3kW7N.jpg",
+          "character": "",
+          "credit_id": "64436a82b3f6f5055a9e5411",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "64436a89651fcf04889cf784",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1265950,
+          "known_for_department": "Acting",
+          "name": "羅浩楷",
+          "original_name": "羅浩楷",
+          "popularity": 1.1084,
+          "profile_path": "/brhtbbHnIcPQ0YpQjT0LZJp0Z3q.jpg",
+          "character": "",
+          "credit_id": "64436a9ecee2f60475366778",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "64436aa5a06efe036fa454c5",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1330192,
+          "known_for_department": "Acting",
+          "name": "黃曼梨",
+          "original_name": "Wong Man-Lei",
+          "popularity": 0.5021,
+          "profile_path": "/oOfxQRztyjFSIdEgdkEXedg2RFH.jpg",
+          "character": "",
+          "credit_id": "64436aac058224053d327630",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "64436ab2a06efe0320a45494",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132614,
+          "known_for_department": "Acting",
+          "name": "譚炳文",
+          "original_name": "譚炳文",
+          "popularity": 1.1566,
+          "profile_path": "/vMkyWN2xBSrbxTedO1fwcgwBxxe.jpg",
+          "character": "",
+          "credit_id": "64436ac1b3f6f505269e540d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1285082,
+          "known_for_department": "Acting",
+          "name": "南紅",
+          "original_name": "南紅",
+          "popularity": 1.423,
+          "profile_path": "/qhFqUwlupveSWi8KOpJqwQLiGZD.jpg",
+          "character": "",
+          "credit_id": "64436ac8b3f6f5055a9e5433",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "64436acfcee2f602fb366ea7",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "64436ad8fcec2e04bdd9ef9d",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "64436adfcee2f604f3367496",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "64436ae605822404bf327668",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415248,
+          "known_for_department": "Acting",
+          "name": "上官玉",
+          "original_name": "上官玉",
+          "popularity": 0.8853,
+          "profile_path": "/qkEC5JoYGQDrKjIa66Q2qMz9xRl.jpg",
+          "character": "",
+          "credit_id": "64436aeca06efe0358a454a5",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2147724,
+          "known_for_department": "Acting",
+          "name": "韋以茵",
+          "original_name": "韋以茵",
+          "popularity": 0.6869,
+          "profile_path": "/vUiWNiMooml0prg113rnzJ5smKO.jpg",
+          "character": "",
+          "credit_id": "64436af4fcec2e0465d9f266",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1567583,
+          "known_for_department": "Acting",
+          "name": "鄭麗芳",
+          "original_name": "Cheng Lai-Fong",
+          "popularity": 0.3801,
+          "profile_path": "/jLJStHxvx64z2H21T485fHqdFhM.jpg",
+          "character": "",
+          "credit_id": "64436afcd35dea04d9fb5c3c",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87840,
+          "known_for_department": "Acting",
+          "name": "葉德嫻",
+          "original_name": "葉德嫻",
+          "popularity": 1.7073,
+          "profile_path": "/cbLmEQf2bzjEB4tOcoCPOVTZLeb.jpg",
+          "character": "",
+          "credit_id": "64436b02ad87f7046dccbb9c",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "",
+          "credit_id": "64436b09b3f6f504c89e59aa",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415775,
+          "known_for_department": "Acting",
+          "name": "莊文清",
+          "original_name": "莊文清",
+          "popularity": 0.7624,
+          "profile_path": "/3ZaopDcvWVuw06R6FRZ4HLkJIXB.jpg",
+          "character": "",
+          "credit_id": "64436b0fb3f6f502fc9e52f3",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "64436b15cee2f604f33674af",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415778,
+          "known_for_department": "Acting",
+          "name": "梁愛",
+          "original_name": "梁愛",
+          "popularity": 0.7552,
+          "profile_path": "/7HnTDBqovuPraCEcFIrzLhJ9tNN.jpg",
+          "character": "",
+          "credit_id": "64436b1ca06efe0320a454ea",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587044,
+          "known_for_department": "Acting",
+          "name": "駱恭",
+          "original_name": "Lok Gung",
+          "popularity": 0.4968,
+          "profile_path": "/3h61BZw1UmKWBxJaOyfc6wecHxF.jpg",
+          "character": "",
+          "credit_id": "64436b22fcec2e0491d9f06a",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "64436b2ead87f70497ccbb04",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415790,
+          "known_for_department": "Acting",
+          "name": "文潔雲",
+          "original_name": "文潔雲",
+          "popularity": 0.5473,
+          "profile_path": "/dBwoFWcYH1rJNOpZxUf0khACPFV.jpg",
+          "character": "",
+          "credit_id": "64436b35cee2f602fb366ee1",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "64436b3ccee2f6049f3665bf",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3971206,
+          "known_for_department": "Acting",
+          "name": "梁潔華",
+          "original_name": "Kit-wah Leung",
+          "popularity": 0.5598,
+          "profile_path": "/40FpOBZTXP8g0lhujARoZNZr4Iv.jpg",
+          "character": "",
+          "credit_id": "64436b44b3f6f504c89e59c8",
+          "order": 36
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Five Easy Pieces",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Five Easy Pieces",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "canonical_series_id": 1231,
+  "title": "香港有場世界盃",
+  "english_title": "Hong Kong World Football",
+  "normalized_key": "香港有場世界盃",
+  "md5": "1579b2b0b6fe69a9bb7e67d51a13ce6d",
+  "matched": true,
+  "query": "香港有場世界盃",
+  "query_source": "title",
+  "tmdb_id": 325120,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hfpor779ZvtItc8bMIqOWT7WGQA.jpg",
+        "genre_ids": [],
+        "id": 325120,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港有場世界盃",
+        "overview": "即將迎來世界盃，今屆世界盃決賽周共有48支球隊入圍，歷屆之冠。其中有些球隊風格獨特，香港人較不熟悉。節目由Alton與Candy分別擔任球隊班主及經理人，於香港召集入選今屆世界盃決賽周的不同國籍足球員，組成一支全新的無國界足球隊（Baller Without Borders）。一方面了解這些外國人在香港的生活及其母國文化。最後會舉行一場友誼賽，無國界球隊與以公司藝人為骨幹的足球隊（99 United）各自練兵，在足球場上對壘。",
+        "popularity": 0.442,
+        "poster_path": null,
+        "first_air_date": "2026-06-08",
+        "softcore": false,
+        "name": "香港有場世界盃",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hfpor779ZvtItc8bMIqOWT7WGQA.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-06-08",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/hong-kong-world-football",
+    "id": 325120,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-12",
+    "last_episode_to_air": {
+      "id": 7382813,
+      "name": "友誼賽",
+      "overview": "比賽日終於到來，雙方都有很強的好勝心，各不相讓。本來以為是強弱懸殊的對賽，但99 United在強大援軍的幫助下「愈踢愈有態」，眾人一心，認真投入踢一場好波。BWB的球員亦在場上盡情施展球技、表現自己，踢出快樂的進攻足球。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-12",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 325120,
+      "still_path": "/xHYoNUbHE27sEIEbjKIh89ulF4e.jpg"
+    },
+    "name": "香港有場世界盃",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港有場世界盃",
+    "overview": "即將迎來世界盃，今屆世界盃決賽周共有48支球隊入圍，歷屆之冠。其中有些球隊風格獨特，香港人較不熟悉。節目由Alton與Candy分別擔任球隊班主及經理人，於香港召集入選今屆世界盃決賽周的不同國籍足球員，組成一支全新的無國界足球隊（Baller Without Borders）。一方面了解這些外國人在香港的生活及其母國文化。最後會舉行一場友誼賽，無國界球隊與以公司藝人為骨幹的足球隊（99 United）各自練兵，在足球場上對壘。",
+    "popularity": 0.442,
+    "poster_path": null,
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-06-08",
+        "episode_count": 5,
+        "id": 521703,
+        "name": "第 1 季",
+        "overview": "即將迎來世界盃，今屆世界盃決賽周共有48支球隊入圍，歷屆之冠。其中有些球隊風格獨特，香港人較不熟悉。節目由Alton與Candy分別擔任球隊班主及經理人，於香港召集入選今屆世界盃決賽周的不同國籍足球員，組成一支全新的無國界足球隊（Baller Without Borders）。一方面了解這些外國人在香港的生活及其母國文化。最後會舉行一場友誼賽，無國界球隊與以公司藝人為骨幹的足球隊（99 United）各自練兵，在足球場上對壘。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4211938,
+          "known_for_department": "Acting",
+          "name": "王智德",
+          "original_name": "王智德",
+          "popularity": 0.5736,
+          "profile_path": "/smon73YFMUjUGxzQuzRnLd2kQXw.jpg",
+          "character": "",
+          "credit_id": "6aef5f0b0508ca13681a2884",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4272699,
+          "known_for_department": "Acting",
+          "name": "王家晴",
+          "original_name": "王家晴",
+          "popularity": 0.4855,
+          "profile_path": "/f4TcUOyCjqsuytpqx2Gk7D3DqHd.jpg",
+          "character": "",
+          "credit_id": "6aef5f13a9d54ef52934f566",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "香港有場世界盃",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Hong Kong World Football",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "canonical_series_id": 135,
+  "title": "日落下的彩虹",
+  "english_title": "Under the Rainbow (2026)",
+  "normalized_key": "日落下的彩虹",
+  "md5": "ca0d14ee352c6b364669aaea4bdefa61",
+  "matched": true,
+  "query": "日落下的彩虹",
+  "query_source": "title",
+  "tmdb_id": 306672,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oLG0Smu4GB4OBVmydd2qxejDF82.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 306672,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "日落下的彩虹",
+        "overview": "政府宣佈即將重建彩虹邨──這條超過60年的名牌屋邨，滿載香港情懷，是幾代人的成長與回憶。劇集以七個發生在彩虹之下、細膩動人的小故事，編寫各種情感與遺憾，建構香港人的屋邨情懷，當中由不同人物串連不同故事，阡陌交錯，並在當中穿插彩虹邨進入倒數的命運，引發現實共鳴。彩虹邨有期限，人與人的關係也有期限，但因為有了期限，我們才更加珍惜；地方會改變，但當中的人情卻永留心中。",
+        "popularity": 4.4045,
+        "poster_path": "/iUPoETbPm67hEBG0vqnrVZKH7eo.jpg",
+        "first_air_date": "2026-07-29",
+        "softcore": false,
+        "name": "日落下的彩虹",
+        "vote_average": 7.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oLG0Smu4GB4OBVmydd2qxejDF82.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-07-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/under-the-rainbow",
+    "id": 306672,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-08-19",
+    "last_episode_to_air": {
+      "id": 7673293,
+      "name": "彩虹邨的最後一戰",
+      "overview": "彩虹邨的清拆日子已經悄然來到，強記關門，理髮廳結業，街坊聯會拉閘，一個時代即將終結──但在聯會的門外，卻來了一張不速之客的邀請，原來是華富邨發出屋邨籃球爭霸最後一戰。一眾街坊眾志成城練波，要為彩虹邨留下最後勝利！大鈞在家中發生意外，引發火燭，子柏冒險回到家中救父。驚險過後，大鈞安靜地伏在子柏身上，子柏真正感受到彼此恩怨已經過去，笑中有淚……。籃球比賽當天，男士們都落場盡力一搏，女士們都在旁打氣！打到黃昏時分，日落下，天空出現彩虹，結果是勝是負再不重要，他們在這裡有過的回憶，如汗水一樣，閃閃發亮，亦將永留心中。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-08-19",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 306672,
+      "still_path": "/tPMgivEnzZh9osc0RSXanGRSi9V.jpg"
+    },
+    "name": "日落下的彩虹",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "日落下的彩虹",
+    "overview": "政府宣佈即將重建彩虹邨──這條超過60年的名牌屋邨，滿載香港情懷，是幾代人的成長與回憶。劇集以七個發生在彩虹之下、細膩動人的小故事，編寫各種情感與遺憾，建構香港人的屋邨情懷，當中由不同人物串連不同故事，阡陌交錯，並在當中穿插彩虹邨進入倒數的命運，引發現實共鳴。彩虹邨有期限，人與人的關係也有期限，但因為有了期限，我們才更加珍惜；地方會改變，但當中的人情卻永留心中。",
+    "popularity": 4.4045,
+    "poster_path": "/iUPoETbPm67hEBG0vqnrVZKH7eo.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-07-29",
+        "episode_count": 15,
+        "id": 486543,
+        "name": "第 1 季",
+        "overview": "政府宣佈即將重建彩虹邨──這條超過60年的名牌屋邨，滿載香港情懷，是幾代人的成長與回憶。劇集以七個發生在彩虹之下、細膩動人的小故事，編寫各種情感與遺憾，建構香港人的屋邨情懷，當中由不同人物串連不同故事，阡陌交錯，並在當中穿插彩虹邨進入倒數的命運，引發現實共鳴。彩虹邨有期限，人與人的關係也有期限，但因為有了期限，我們才更加珍惜；地方會改變，但當中的人情卻永留心中。",
+        "poster_path": "/iUPoETbPm67hEBG0vqnrVZKH7eo.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "Lo Siu Kit",
+          "credit_id": "69516288aee9f647a474e177",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3123632,
+          "known_for_department": "Acting",
+          "name": "邱士縉",
+          "original_name": "邱士縉",
+          "popularity": 1.3061,
+          "profile_path": "/rRlXvS7GeIFSG2hUZB9FZWRBTRq.jpg",
+          "character": "Li Zi Pak",
+          "credit_id": "69516279f26925855d88db26",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "Alice Au",
+          "credit_id": "695162aa3afd2674bc70f4fb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4993683,
+          "known_for_department": "Acting",
+          "name": "許軼",
+          "original_name": "許軼",
+          "popularity": 0.6141,
+          "profile_path": "/2DKq8RPpMOLKoM4PepiEV8LXS9k.jpg",
+          "character": "Windy Ceoi",
+          "credit_id": "6951628066cca98c6a88dc2e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "Ceoi Wai Ban",
+          "credit_id": "6951626a5e13fdf58dcbd12c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Ma Lai Gwan",
+          "credit_id": "69516272c0e3129520c37723",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417961,
+          "known_for_department": "Acting",
+          "name": "張雷",
+          "original_name": "張雷",
+          "popularity": 1.5982,
+          "profile_path": "/qSYj6r8lExfXCu6woOLjToewifN.jpg",
+          "character": "Keong Kei",
+          "credit_id": "6a7ae07a75b6a364af2a39ab",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "6951629131339b66b570f6a8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4439716,
+          "known_for_department": "Acting",
+          "name": "何洛瑤",
+          "original_name": "何洛瑤",
+          "popularity": 0.3217,
+          "profile_path": null,
+          "character": "Sunnie",
+          "credit_id": "695162d51c52822d3bcbd2d6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4271891,
+          "known_for_department": "Acting",
+          "name": "葛綽瑤",
+          "original_name": "Yoyo Kot",
+          "popularity": 0.3286,
+          "profile_path": "/ePUogOlsHgGGfMOcINba24u3nkp.jpg",
+          "character": "Moon",
+          "credit_id": "695162cd9b27631412cbcfe7",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421215,
+          "known_for_department": "Acting",
+          "name": "梁業",
+          "original_name": "梁業",
+          "popularity": 1.1313,
+          "profile_path": "/3Tg9QiRYf9Ti9pN8rQORTwHzFBW.jpg",
+          "character": "Au Ka Cai",
+          "credit_id": "695162b06ff20316ce70f477",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "Li Ka Yan",
+          "credit_id": "6a7adf87c408d58e5af8f1ea",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2182993,
+          "known_for_department": "Acting",
+          "name": "栢天男",
+          "original_name": "栢天男",
+          "popularity": 1.0299,
+          "profile_path": "/l4ECrPBAFqfGK4TSQJTmggbdtUI.jpg",
+          "character": "Tony",
+          "credit_id": "695162b6aee9f647a474e17e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201403,
+          "known_for_department": "Acting",
+          "name": "吳浣儀",
+          "original_name": "吳浣儀",
+          "popularity": 1.3392,
+          "profile_path": "/c5VycQpsANoFGUH0yVjnCHzatgo.jpg",
+          "character": "",
+          "credit_id": "695162996ff20316ce70f472",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92824,
+          "known_for_department": "Acting",
+          "name": "張錦程",
+          "original_name": "張錦程",
+          "popularity": 1.9176,
+          "profile_path": "/mpdggPFe4lDkLpFWiRrOlb0MfgA.jpg",
+          "character": "",
+          "credit_id": "6a7de88f1f6221c21fc7a731",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4996999,
+          "known_for_department": "Acting",
+          "name": "蘇文濤",
+          "original_name": "蘇文濤",
+          "popularity": 0.3307,
+          "profile_path": "/iKIrAOplvnJOzHcvVbGVNePtinG.jpg",
+          "character": "",
+          "credit_id": "695162dca993119b6de41059",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3035681,
+          "known_for_department": "Acting",
+          "name": "許博文",
+          "original_name": "許博文",
+          "popularity": 1.0133,
+          "profile_path": "/g9zoUtQBIRgYonast0N5cbMmU3v.jpg",
+          "character": "Benson Au",
+          "credit_id": "695162a3df21a1bbb4cbd0b1",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007595,
+          "known_for_department": "Acting",
+          "name": "陳欣妍",
+          "original_name": "陳欣妍",
+          "popularity": 0.8234,
+          "profile_path": "/1zDXj0xiqJZAdaFXnATDwWHl4Wo.jpg",
+          "character": "Lo Mei Yin",
+          "credit_id": "695162c640194d572a4ad130",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6420633,
+          "known_for_department": "Acting",
+          "name": "尹倬嵐",
+          "original_name": "尹倬嵐",
+          "popularity": 0.027,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6a8472aa2f1445d83f438c41",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4517427,
+          "known_for_department": "Acting",
+          "name": "黃奕晨",
+          "original_name": "黃奕晨",
+          "popularity": 0.3274,
+          "profile_path": "/8lgdEpLzQRvkJRd7Kg8fBDytvcR.jpg",
+          "character": "Sou Wa Sang",
+          "credit_id": "695162bf466cfd1c8a7c6f1f",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4752084,
+          "known_for_department": "Acting",
+          "name": "樊沛珈",
+          "original_name": "樊沛珈",
+          "popularity": 0.3794,
+          "profile_path": "/pPTtRZ2l4LonGJvWH73A2tqDdCQ.jpg",
+          "character": "Caca",
+          "credit_id": "6a71e54f6bb151697c46b436",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3864114,
+          "known_for_department": "Acting",
+          "name": "范麒智",
+          "original_name": "Kenji Fan",
+          "popularity": 0.2034,
+          "profile_path": "/ancsVeSDB6Dh0yuxOX57g6Oy0o3.jpg",
+          "character": "Eddie",
+          "credit_id": "6a7dbb1c4354c874d55f83d3",
+          "order": 21
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6529136,
+          "known_for_department": "Writing",
+          "name": "Bonnie Lo Lok-Yung",
+          "original_name": "Bonnie Lo Lok-Yung",
+          "popularity": 0.1748,
+          "profile_path": null,
+          "credit_id": "6ac4a5c78c85d32faff267ea",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3631453,
+          "known_for_department": "Writing",
+          "name": "黃天城",
+          "original_name": "Wong Tin-shing",
+          "popularity": 0.1323,
+          "profile_path": null,
+          "credit_id": "6ac4a5d36e75a6b0de95cacb",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt39164674",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 480933,
+      "tvrage_id": null,
+      "wikidata_id": "Q140698463",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

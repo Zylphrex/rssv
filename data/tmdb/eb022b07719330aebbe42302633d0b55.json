@@ -1,0 +1,529 @@
+{
+  "canonical_series_id": 420,
+  "title": "痞子殿下",
+  "english_title": "Your Highness",
+  "normalized_key": "痞子殿下",
+  "md5": "eb022b07719330aebbe42302633d0b55",
+  "matched": true,
+  "query": "痞子殿下",
+  "query_source": "title",
+  "tmdb_id": 207179,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5KMBNJTEv26GrCKqXME6gyCvRi3.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 207179,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "痞子殿下",
+        "overview": "皇子落難，歷盡艱險，力轉乾坤。百勝國失寵四皇子紀威，遵父命赴歌蓮神國迎娶公主納克温柔，途中遇襲，雙雙墮湖失憶，流落三不管地帶首振鎮。鎮內龍蛇混雜，各幫派覬覦鎮首之位。紀威、温柔得奕風鏢局大當家裘勇、二當家霍青山好心收留，和鏢師裘千刀、霍小妹結為好友。憑藉機智與善心，紀威屢助鏢局化解內外難關。遭謀朝篡位，皇帝紀炯流落首振鎮，大軍壓境，鎮民負隅頑抗，紀威和温柔可否化險為夷？",
+        "popularity": 4.0859,
+        "poster_path": "/1dset6YCYtOWipHmou2BaX5QdhI.jpg",
+        "first_air_date": "2022-08-01",
+        "softcore": false,
+        "name": "痞子殿下",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gfL0pcQfBXjVNaNQhIMCZRQgbdB.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 283593,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "痞子無間道",
+        "overview": "費仁與義妹高強為工錢當上魯仁縣衙門捕快，新任捕長黃佘派遣費仁深入三不管地帶壹將宮城，尋覓失聯細作。般隆門話事人般鬥手下慕容恭梓誤打誤撞，將費仁帶入壹將宮城。城內表面一片繁華，四大門派卻暗裏爭鬥。已故門主曾承諾誰能拔出寶劍，徐意門大家姐符玲就嫁誰；費仁與恭梓糊裏糊塗一同把寶劍拔出，成為兩大候選姑爺！四派互相搞局，幕後主腦陰謀不絕，細作身分謎團重重，費仁要做候選姑爺，衙門細作亦要繼續尋找，禍福難料……",
+        "popularity": 3.4859,
+        "poster_path": "/amb68YRhcQhz17CLYL1TuUzowES.jpg",
+        "first_air_date": "2025-02-10",
+        "softcore": false,
+        "name": "痞子無間道",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5KMBNJTEv26GrCKqXME6gyCvRi3.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-08-01",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/yourhighness",
+    "id": 207179,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-09-02",
+    "last_episode_to_air": {
+      "id": 3863725,
+      "name": "- 紀威舉行登基大典",
+      "overview": "(大結局) 紀威宣佈要紀炯傳皇位給自己，目的是想鬨騙謀反者踏入首振鎮。大戰前夕，紀威為保護温柔，藉詞要温柔出外找援兵將她送走。士兵受命要先殺掉壯龍，怎料婉娟突然殺出拼命相救。紀威舉行登基大典，謀反者帶兵入鎮，中了紀威設下的圈套，引發雙方混戰。謀反者發信號通知城外大軍，此時温柔突然出現……千尋與千刀為爭奪身軀控制權，左右身體互搏。紀威被定國痛毆，身陷險境，決定使出裘勇教他的自殺一招……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-09-02",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 207179,
+      "still_path": null
+    },
+    "name": "痞子殿下",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "痞子殿下",
+    "overview": "皇子落難，歷盡艱險，力轉乾坤。百勝國失寵四皇子紀威，遵父命赴歌蓮神國迎娶公主納克温柔，途中遇襲，雙雙墮湖失憶，流落三不管地帶首振鎮。鎮內龍蛇混雜，各幫派覬覦鎮首之位。紀威、温柔得奕風鏢局大當家裘勇、二當家霍青山好心收留，和鏢師裘千刀、霍小妹結為好友。憑藉機智與善心，紀威屢助鏢局化解內外難關。遭謀朝篡位，皇帝紀炯流落首振鎮，大軍壓境，鎮民負隅頑抗，紀威和温柔可否化險為夷？",
+    "popularity": 4.0859,
+    "poster_path": "/1dset6YCYtOWipHmou2BaX5QdhI.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-08-01",
+        "episode_count": 25,
+        "id": 302981,
+        "name": "第 1 季",
+        "overview": "不善武力但才智過人的四皇子紀威受父命迎娶霸道公主納克温柔 (陳瀅飾), 不料婚禮當日兩人遇襲, 雙雙墮河失憶。意外之間他們來到了龍蛇混雜的首振鎮, 結識一眾擅長武功的夥伴們, 眾人聯合對抗鎮中各大勢力, 上演爆笑詼諧的“互鬥”時刻。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Kei Wai",
+          "credit_id": "62e718a92b113d005b23e4ad",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Nap-hak Won-yau",
+          "credit_id": "62e718cc357c000058d49e9d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Kau Yung",
+          "credit_id": "62e718e0678259005d04b347",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Fok Ching-shan",
+          "credit_id": "62e718ec3927120059b062c2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Kau Chin-dou",
+          "credit_id": "62e718faf1b5710059569263",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3672154,
+          "known_for_department": "Acting",
+          "name": "王灝兒",
+          "original_name": "王灝兒",
+          "popularity": 0.5808,
+          "profile_path": "/xaq4cxw5DLHA1KZZXjHNVnQcNB3.jpg",
+          "character": "Fok Siu-mui",
+          "credit_id": "6302714a839d93007e4c90d2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196016,
+          "known_for_department": "Acting",
+          "name": "麥美恩",
+          "original_name": "麥美恩",
+          "popularity": 0.9706,
+          "profile_path": "/zhx0RbFuAB3NpsShaNwDts9PcdW.jpg",
+          "character": "",
+          "credit_id": "642e65bc54a8ac0ac23d9f7f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "642e65c52dc44e00e1eaf9a5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "642e65d654a8ac0b114e6b3a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "",
+          "credit_id": "642e65df0d2f5300d5dae490",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "642e65e7c9dbf9007709952d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "642e65f058361b0077b8c7f1",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "642e65f92dc44e0104e35993",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1629653,
+          "known_for_department": "Acting",
+          "name": "陳嘉佳",
+          "original_name": "陈嘉佳",
+          "popularity": 0.8025,
+          "profile_path": "/wxQOtUQ4tHTAALMDt8nRU8hlWEG.jpg",
+          "character": "",
+          "credit_id": "642e667a58361b00f2f104f6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "642e6682158c8501031fee3d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "642e668b58361b009501bae2",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "642e669254a8ac0aba602a85",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "642e669d158c8500e0b85209",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617315,
+          "known_for_department": "Acting",
+          "name": "何沛珈",
+          "original_name": "何沛珈",
+          "popularity": 0.672,
+          "profile_path": "/rIBR7ZZuMqe5rSQ3l18tOqrEybV.jpg",
+          "character": "",
+          "credit_id": "642e66a554a8ac0ac23da00e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377746,
+          "known_for_department": "Acting",
+          "name": "安德尊",
+          "original_name": "安德尊",
+          "popularity": 0.7379,
+          "profile_path": "/u0kO6tQR8ytweUk4Z37jKesZx6I.jpg",
+          "character": "",
+          "credit_id": "642e66b154a8ac0b3484f6b9",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "642e66ba58361b009501bafc",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448352,
+          "known_for_department": "Acting",
+          "name": "吳嘉儀",
+          "original_name": "吳嘉儀",
+          "popularity": 0.5199,
+          "profile_path": "/EjAuMZrFO7xzAUXD0JKvYjOBJI.jpg",
+          "character": "",
+          "credit_id": "642e670058361b00b4c05dd0",
+          "order": 21
+        },
+        {
+          "adult": true,
+          "gender": 1,
+          "id": 2824022,
+          "known_for_department": "Acting",
+          "name": "吳綺珊",
+          "original_name": "吳綺珊",
+          "popularity": 0.0,
+          "profile_path": "/jFvlR5RP69DMbMNAMzvprK5KAaC.jpg",
+          "character": "",
+          "credit_id": "642e670958361b00f2f10540",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671078,
+          "known_for_department": "Acting",
+          "name": "蘇麗明",
+          "original_name": "蘇麗明",
+          "popularity": 0.4635,
+          "profile_path": "/abdxeCYJhgmA1N6yW1bkVyatxul.jpg",
+          "character": "",
+          "credit_id": "642e67110d2f530113619e0d",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6188949,
+          "known_for_department": "Acting",
+          "name": "黃婧靈",
+          "original_name": "黃婧靈",
+          "popularity": 0.4811,
+          "profile_path": "/6s9bZJzZlgtDoLuAW6gDudPXbCo.jpg",
+          "character": "藍紗",
+          "credit_id": "69f8b729a0edbe96895094c3",
+          "order": 24
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 422956,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Jade Your Highness",
+          "type": "PT"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Your Highness",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "痞子殿下",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "اعلی‌حضرت",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

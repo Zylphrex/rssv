@@ -1,0 +1,401 @@
+{
+  "canonical_series_id": 604,
+  "title": "魔刀俠情",
+  "english_title": "All About Tin",
+  "normalized_key": "魔刀俠情",
+  "md5": "a40b21db57f15925c0a80a0f1de76db5",
+  "matched": true,
+  "query": "魔刀俠情",
+  "query_source": "title",
+  "tmdb_id": 109419,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ofjncsboAqZuRMq8h78i7CvxfJD.jpg",
+        "genre_ids": [],
+        "id": 109419,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "魔刀俠情",
+        "overview": "聶抗天的父母因寶藏而在抗天出生不久遭曲忍所殺。逆天唯我以摯友的身份救他至古霜霜處醫療胎毒，霜有一對孿生女兒曲蘭陵與古雪。后被曲忍搶去其一，抗天趁機逃出移天神宮。二十年後，抗天與蘭陵及古雪若下一段三角情緣；另一方面曲忍正展開消滅八大門派之計劃。抗天機緣之下終練成天人刀法，負起保衞武林之責",
+        "popularity": 5.3096,
+        "poster_path": "/uyNCu0ieN3pLASblsV62HeuhS9Y.jpg",
+        "first_air_date": "1993-09-09",
+        "softcore": false,
+        "name": "魔刀俠情",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ofjncsboAqZuRMq8h78i7CvxfJD.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1993-09-09",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/allabouttintvbonair_120646/ALL-ABOUT-TIN-%28TVB-ON-AIR%29/",
+    "id": 109419,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-09-16",
+    "last_episode_to_air": {
+      "id": 3195331,
+      "name": "聶雲闖少林寺",
+      "overview": "曲忍以族人之性命迫聶雲就範，聶雲無奈依從，曲忍要他先到少林寺搶法輪。聶雲不忍奴兒陪他送死，要她留下，奴兒不肯，誓死相隨，聶雲被感動，加上發現奴兒有孕，聶對她加倍照顧，二人途上遇龍卷風，幸得苦心大師及歐陽讚相助，二人才安然度過。聶雲夫婦到清涼寺歇宿，遇逆天唯我向主持挑戰，大開殺戒，聶雲不忿，挺身與唯我惡鬥，將他打敗，唯我大感愕然，自此跟著聶雲夫婦，要再與他決鬥，聶雲不理會他。唯我知聶雲欲斬斷奴兒的鎖鏈，助他尋得一寶劍，但依然斬不斷鎖鏈，但聶雲對唯我感激，與他再次比武，再打敗他。聶雲闖少林寺，奪走法輪，苦心大師立即通知六大派掌門，追捕聶雲。\n\n奴兒接到命令，命她立即對聶雲下手，聶雲悉穿奴兒身份，靜觀她如何行動。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-09-16",
+      "episode_number": 2,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109419,
+      "still_path": null
+    },
+    "name": "魔刀俠情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "魔刀俠情",
+    "overview": "聶抗天的父母因寶藏而在抗天出生不久遭曲忍所殺。逆天唯我以摯友的身份救他至古霜霜處醫療胎毒，霜有一對孿生女兒曲蘭陵與古雪。后被曲忍搶去其一，抗天趁機逃出移天神宮。二十年後，抗天與蘭陵及古雪若下一段三角情緣；另一方面曲忍正展開消滅八大門派之計劃。抗天機緣之下終練成天人刀法，負起保衞武林之責",
+    "popularity": 5.3096,
+    "poster_path": "/uyNCu0ieN3pLASblsV62HeuhS9Y.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-09-09",
+        "episode_count": 18,
+        "id": 162193,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/2tb9u3SFqXFdDjyMt9Fre7wZvGH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94077,
+          "known_for_department": "Acting",
+          "name": "洪欣",
+          "original_name": "Catherine Hung Yan",
+          "popularity": 0.9897,
+          "profile_path": "/aEd49qxf0k1I6Zi3C7JjtLRo1Db.jpg",
+          "character": "曲兰陵",
+          "credit_id": "6359137ba1353300797cdf17",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "古雪",
+          "credit_id": "63591392e894a600796ee214",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797506,
+          "known_for_department": "Acting",
+          "name": "崔加寶",
+          "original_name": "崔加寶",
+          "popularity": 0.8273,
+          "profile_path": "/klORe2aqulLZjlZ5ddxhIXrWnAz.jpg",
+          "character": "古霜霜",
+          "credit_id": "6359139f15959f007a584c2b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "逆天唯我",
+          "credit_id": "635913a92cefc20098642366",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090949,
+          "known_for_department": "Acting",
+          "name": "溫兆倫",
+          "original_name": "溫兆倫",
+          "popularity": 1.9585,
+          "profile_path": "/8G36AAt6fAS4CupaFKYnDNFsBtX.jpg",
+          "character": "聂抗天",
+          "credit_id": "635913b763d937009b12614a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "6443a5a1cee2f6044b369e39",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "6443a5a7b3f6f505269e79e9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2775186,
+          "known_for_department": "Acting",
+          "name": "楊得時",
+          "original_name": "Yeung Tak-Si",
+          "popularity": 0.3715,
+          "profile_path": "/nYox0ivA0e1cUpJAu6fij7jeDNa.jpg",
+          "character": "",
+          "credit_id": "6443a5b2d35dea0505fb8571",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568763,
+          "known_for_department": "Acting",
+          "name": "葉玉萍",
+          "original_name": "Yip Yuk-Ping",
+          "popularity": 0.5055,
+          "profile_path": "/ieub5chQDkbGkpjYxLwAWHxh21Z.jpg",
+          "character": "",
+          "credit_id": "6443a5e0a06efe059ea479b5",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "",
+          "credit_id": "6443a5e6058224053d329c77",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "6443a5f005822402fb329e48",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415790,
+          "known_for_department": "Acting",
+          "name": "文潔雲",
+          "original_name": "文潔雲",
+          "popularity": 0.5473,
+          "profile_path": "/dBwoFWcYH1rJNOpZxUf0khACPFV.jpg",
+          "character": "",
+          "credit_id": "6443a5f70582240495329edd",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6443a5fdd35dea04adfb9271",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240174,
+          "known_for_department": "Acting",
+          "name": "王龍威",
+          "original_name": "王龙威",
+          "popularity": 1.3767,
+          "profile_path": "/7UQv8ANa55XRMoA1eYlzPZ4drGY.jpg",
+          "character": "",
+          "credit_id": "6443a6020582240495329ee9",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240169,
+          "known_for_department": "Acting",
+          "name": "李麗麗",
+          "original_name": "李麗麗",
+          "popularity": 1.9013,
+          "profile_path": "/85kJkwgqnzsY9n5bpBAKp3C3MRf.jpg",
+          "character": "",
+          "credit_id": "6443a60da06efe0537a47be0",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "6443a612651fcf04dc9d1cd6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6443a618a06efe05c4a47a10",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "6443a61e0582240513329f1c",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134508,
+          "known_for_department": "Acting",
+          "name": "于楓",
+          "original_name": "于楓",
+          "popularity": 0.8601,
+          "profile_path": "/pS0NbE4lE7FkwKSuRTtZYpUrFJq.jpg",
+          "character": "",
+          "credit_id": "67e2b243a63bcc4997dc707f",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "All About Tin",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

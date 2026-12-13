@@ -1,0 +1,575 @@
+{
+  "canonical_series_id": 653,
+  "title": "建築有情天",
+  "english_title": "The Building Blocks of Life",
+  "normalized_key": "建築有情天",
+  "md5": "a1ebfb345d335486af988aacefe42285",
+  "matched": true,
+  "query": "建築有情天",
+  "query_source": "title",
+  "tmdb_id": 109633,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w5OfguVjBHRo0MA5jAsbHZTdW4W.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109633,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "建築有情天",
+        "overview": "鍾國強（方中信 飾）早年經營裝修設計公司，也是名工程師江承宇（鍾景輝 飾）的高徒。因為工作上的挫折，鍾國強的鬥志頓時下挫，與相戀多年的女友慧儀（伍詠薇 飾）過著平淡入水的生活。\n\n多年後國強再次回到承宇的公司，認識了同事阿 da（楊怡 飾）。阿 da 知道國強是個有能之人，一直極力鼓勵國強再次崛起。兩人在工作上的合作，讓阿 da 漸漸喜歡上了國強，但面對與阿 da 同是朋友的慧儀，da 只好默默把自己的感情收藏起來。沒想到鍾國強即將與慧儀結婚前跟 da 發生了關係，深感內疚的國強想跟 da 表露心跡，竟讓慧儀得知了真相。慧儀竟錯手撞傷了阿 da，使阿 da 昏迷。\n\n國強承蒙承宇的賞識，受到了公司另一名傑出工程師 Brain（陳國邦 飾）的眼紅，多次出手陷害國強。\n\n面對感情的瓜葛，事業的糾紛，國強會將如何面對？",
+        "popularity": 5.8492,
+        "poster_path": "/zBN59N6HtXWMySlV1a0PUJK5u6S.jpg",
+        "first_air_date": "2007-12-03",
+        "softcore": false,
+        "name": "建築有情天",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/w5OfguVjBHRo0MA5jAsbHZTdW4W.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "659863ea89b56100efc60bf4",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2007-12-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thebuildingblocksoflife0001_119355/The-Building-Blocks-Of-Life/",
+    "id": 109633,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-12-28",
+    "last_episode_to_air": {
+      "id": 2446896,
+      "name": "第 20 集",
+      "overview": "慧儀回港立即往找國強，除對他説出見過文政外，並説已放下與他的恩怨，令國強深感欣慰。國強往見詠湘途中，遇上頹然的承宇，忍不住向詠湘説出子軒的害人不淺，卻因此被安蕎聽進耳內，安蕎立下決心搬回江家。子軒遷怒國強破壞他的婚姻，立即瘋了般追打國強。國強被子軒打傷了右手，但國強卻表示不會拋棄海南項目，要繼續修改圖則。然而，志賢卻説出蔡主席即將與子軒簽約。國強失落得失蹤，幸得文政突然回港，終協助國強成功修改圖則。起初，蔡主席不肯聽國強的計劃，但承宇卻突然出現，助國強説服蔡主席接受國強的計劃。海南項目最終落入國強手中，而承宇亦決定將公司放盤，到警局自首與子軒一拍兩散，而子軒更驗出患上胃癌，幸得安蕎的不離不棄，終康復離港另覓發展。而慧儀亦另覓新歡。但在海南項目的奠基禮上，國強收到一張文政的錄像光碟。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-12-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109633,
+      "still_path": null
+    },
+    "name": "建築有情天",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "建築有情天",
+    "overview": "鍾國強（方中信 飾）早年經營裝修設計公司，也是名工程師江承宇（鍾景輝 飾）的高徒。因為工作上的挫折，鍾國強的鬥志頓時下挫，與相戀多年的女友慧儀（伍詠薇 飾）過著平淡入水的生活。\n\n多年後國強再次回到承宇的公司，認識了同事阿 da（楊怡 飾）。阿 da 知道國強是個有能之人，一直極力鼓勵國強再次崛起。兩人在工作上的合作，讓阿 da 漸漸喜歡上了國強，但面對與阿 da 同是朋友的慧儀，da 只好默默把自己的感情收藏起來。沒想到鍾國強即將與慧儀結婚前跟 da 發生了關係，深感內疚的國強想跟 da 表露心跡，竟讓慧儀得知了真相。慧儀竟錯手撞傷了阿 da，使阿 da 昏迷。\n\n國強承蒙承宇的賞識，受到了公司另一名傑出工程師 Brain（陳國邦 飾）的眼紅，多次出手陷害國強。\n\n面對感情的瓜葛，事業的糾紛，國強會將如何面對？",
+    "popularity": 5.8492,
+    "poster_path": "/zBN59N6HtXWMySlV1a0PUJK5u6S.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-12-03",
+        "episode_count": 20,
+        "id": 162501,
+        "name": "第 1 季",
+        "overview": "鍾國強（方中信 飾）早年經營裝修設計公司，也是名工程師江承宇（鍾景輝 飾）的高徒。因為工作上的挫折，鍾國強的鬥志頓時下挫，與相戀多年的女友慧儀（伍詠薇 飾）過著平淡入水的生活。\n\n多年後國強再次回到承宇的公司，認識了同事阿 da（楊怡 飾）。阿 da 知道國強是個有能之人，一直極力鼓勵國強再次崛起。兩人在工作上的合作，讓阿 da 漸漸喜歡上了國強，但面對與阿 da 同是朋友的慧儀，da 只好默默把自己的感情收藏起來。沒想到鍾國強即將與慧儀結婚前跟 da 發生了關係，深感內疚的國強想跟 da 表露心跡，竟讓慧儀得知了真相。慧儀竟錯手撞傷了阿 da，使阿 da 昏迷。\n\n國強承蒙承宇的賞識，受到了公司另一名傑出工程師 Brain（陳國邦 飾）的眼紅，多次出手陷害國強。\n\n面對感情的瓜葛，事業的糾紛，國強會將如何面對？",
+        "poster_path": "/v2uAokfBqWO6KHSW6djqNMF0pr4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "钟国强",
+          "credit_id": "5f728d2cd55e4d003588b151",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222259,
+          "known_for_department": "Acting",
+          "name": "楊茜堯",
+          "original_name": "楊茜堯",
+          "popularity": 1.6153,
+          "profile_path": "/tuvy2JTxuYPzkS6YqYJ0RvOlPlE.jpg",
+          "character": "张文政",
+          "credit_id": "5f728d35e4b5760036ebe3ea",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "程慧仪",
+          "credit_id": "5f728d49ef48890036f95a7d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "蔡志贤",
+          "credit_id": "5f728d6235039800349177ee",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "",
+          "credit_id": "642c30079cc67b05796cca44",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "642c300e9cc67b05796cca49",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "",
+          "credit_id": "643d5eaf4d679102ecd86021",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 986480,
+          "known_for_department": "Acting",
+          "name": "洪天明",
+          "original_name": "洪天明",
+          "popularity": 1.6433,
+          "profile_path": "/93SewU7wmWmYijuthNEfuscfvhx.jpg",
+          "character": "",
+          "credit_id": "643d5eb52ea6b9048d5226f2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "",
+          "credit_id": "643d5ebd8ec4ab02ebafaf16",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "643d5f234d67910495d86462",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "643d5f2a8ec4ab04c4afafd7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370811,
+          "known_for_department": "Acting",
+          "name": "陳宇琛",
+          "original_name": "陳宇琛",
+          "popularity": 0.7107,
+          "profile_path": "/AkTqzBL33GHXE0aGvvyAjQGHnuP.jpg",
+          "character": "",
+          "credit_id": "643d5f30d7a70a04f91734ed",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "643d5f3646aed40474505b39",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2062684,
+          "known_for_department": "Acting",
+          "name": "簡慕華",
+          "original_name": "簡慕華",
+          "popularity": 1.0218,
+          "profile_path": "/wIGOeKIKHl4OWEWsngzKO4Uwl3a.jpg",
+          "character": "",
+          "credit_id": "643d5f3b41ad8d11f32cc689",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "643d5f4546aed4051c505f3c",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "643d5f4bd7a70a04a517312b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "643d5f52d7a70a047b1730a6",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "643d5f588ec4ab02ebafaf79",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "643d5f5ed7a70a02eb1724ab",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "643d5f652ea6b904ef521ff9",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "",
+          "credit_id": "643d5f6b4d679102ecd86099",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176160,
+          "known_for_department": "Acting",
+          "name": "李亞男",
+          "original_name": "李亞男",
+          "popularity": 0.8861,
+          "profile_path": "/5aSXe7VdzqJx2iteLQTj1sOWB6H.jpg",
+          "character": "",
+          "credit_id": "643d5f732ea6b90546522197",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "",
+          "credit_id": "643d5f79d7a70a04f9173516",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "643d5f7f46aed402eb505840",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "",
+          "credit_id": "643d5f8546aed404c8506057",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "",
+          "credit_id": "643d5f8c46aed404f2505c49",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394649,
+          "known_for_department": "Acting",
+          "name": "鄺佐輝",
+          "original_name": "鄺佐輝",
+          "popularity": 0.5292,
+          "profile_path": "/td075GZbYbWJVNxOJfNfk1nm6rP.jpg",
+          "character": "",
+          "credit_id": "643d5f922ea6b904c75226f3",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2338482,
+          "known_for_department": "Acting",
+          "name": "楊婉儀",
+          "original_name": "楊婉儀",
+          "popularity": 0.8383,
+          "profile_path": "/oyixHxQcDS8o8gTu7eNSu32iNI3.jpg",
+          "character": "",
+          "credit_id": "643d5f984d679104f3d86756",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "643d5fa241ad8d110c023fbe",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "643d5fa74d67910521d8647d",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "643d5fadd7a70a04cf1732e2",
+          "order": 30
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 84409,
+      "tvrage_id": null,
+      "wikidata_id": "Q3482743",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Building Blocks of Life",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

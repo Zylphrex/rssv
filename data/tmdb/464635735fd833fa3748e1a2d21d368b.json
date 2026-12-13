@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 105,
+  "title": "新紮師兄1988",
+  "english_title": "Police Cadet '88",
+  "normalized_key": "新紮師兄1988",
+  "md5": "464635735fd833fa3748e1a2d21d368b",
+  "matched": true,
+  "query": "新紮師兄1988",
+  "query_source": "title",
+  "tmdb_id": 261893,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 261893,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新扎师兄1988",
+        "overview": "《新紮師兄 1988》是由香港無線電視制作出品，蕭顯輝監制，梁朝偉、邱淑貞、曾華倩、鄧萃雯、劉嘉玲、高雄、呂方等主演的時裝警匪劇，於 1987 年 11 月 23 日在香港翡翠台首播。\n\n該劇講述了在警界服務多年的張偉傑在辦案時認識了退隱江湖的車房老闆邊城，兩人惺惺相惜成為知己，後邊城逼於情勢而重投黑社會，與傑為敵的故事 。",
+        "popularity": 6.5998,
+        "poster_path": "/d9zd0r8Fs2AaeHUYPNNrq4kCNzZ.jpg",
+        "first_air_date": "1987-11-23",
+        "softcore": false,
+        "name": "新紮師兄 1988",
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [
+      {
+        "id": 2564009,
+        "credit_id": "6a3b935a3b0fc079e78fbf4c",
+        "name": "蕭顯輝",
+        "original_name": "蕭顯輝",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1987-11-23",
+    "genres": [],
+    "homepage": "",
+    "id": 261893,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "1988-08-22",
+    "last_episode_to_air": {
+      "id": 5537004,
+      "name": "第 40 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1988-08-22",
+      "episode_number": 40,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 261893,
+      "still_path": null
+    },
+    "name": "新紮師兄 1988",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "新扎师兄1988",
+    "overview": "《新紮師兄 1988》是由香港無線電視制作出品，蕭顯輝監制，梁朝偉、邱淑貞、曾華倩、鄧萃雯、劉嘉玲、高雄、呂方等主演的時裝警匪劇，於 1987 年 11 月 23 日在香港翡翠台首播。\n\n該劇講述了在警界服務多年的張偉傑在辦案時認識了退隱江湖的車房老闆邊城，兩人惺惺相惜成為知己，後邊城逼於情勢而重投黑社會，與傑為敵的故事 。",
+    "popularity": 6.5998,
+    "poster_path": "/d9zd0r8Fs2AaeHUYPNNrq4kCNzZ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1987-11-23",
+        "episode_count": 40,
+        "id": 406967,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "张伟杰",
+          "credit_id": "66c2944d63dddf93b2da0872",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1174084,
+          "known_for_department": "Acting",
+          "name": "曾華倩",
+          "original_name": "曾華倩",
+          "popularity": 1.3489,
+          "profile_path": "/Ai8aHTmCxoDpOUwFIChyJo50dlE.jpg",
+          "character": "叶巧宜",
+          "credit_id": "66c2945fa195242cd1924481",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "程月如",
+          "credit_id": "66c2946fb0f5eadfc5d556c5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67222,
+          "known_for_department": "Acting",
+          "name": "邱淑貞",
+          "original_name": "邱淑貞",
+          "popularity": 2.7591,
+          "profile_path": "/8ZEk4Yc0GlC1xcF6U7cO8GUKPAl.jpg",
+          "character": "方敏盈",
+          "credit_id": "66c2947ccd7312eb4abf8d9e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "边城",
+          "credit_id": "66c2948de5050946d11a9d0f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "张嘉汶",
+          "credit_id": "66c2949d63dddf93b2da0891",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 940339,
+          "known_for_department": "Acting",
+          "name": "劉青雲",
+          "original_name": "劉青雲",
+          "popularity": 3.6513,
+          "profile_path": "/ecxJyPA6EPDG2AXomVJORaN4qLZ.jpg",
+          "character": "倪峰",
+          "credit_id": "66c294ac2cef37a54d21a22a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "程君泽",
+          "credit_id": "66c294b8f560c0099cd555e1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "张福成",
+          "credit_id": "66c294c746dc927c7dd0d4fe",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "许秋萍",
+          "credit_id": "66c294d44b12fbe89cad8f42",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109301,
+          "known_for_department": "Acting",
+          "name": "吳家麗",
+          "original_name": "吳家麗",
+          "popularity": 2.6136,
+          "profile_path": "/qLyGOZWhRCntGJDNYH9YErfPqec.jpg",
+          "character": "洪曼慧",
+          "credit_id": "66c294e95e9943b828c85509",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "许兆冬",
+          "credit_id": "6a3b92667430ed52d9ec47b6",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0485450",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 294338,
+      "tvrage_id": null,
+      "wikidata_id": "Q11084105",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

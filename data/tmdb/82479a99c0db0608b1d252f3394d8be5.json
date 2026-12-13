@@ -1,0 +1,400 @@
+{
+  "canonical_series_id": 3,
+  "title": "難兄難弟",
+  "english_title": "Old Time Buddy",
+  "normalized_key": "難兄難弟",
+  "md5": "82479a99c0db0608b1d252f3394d8be5",
+  "matched": true,
+  "query": "難兄難弟",
+  "query_source": "title",
+  "tmdb_id": 45331,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6HrrVSDaPYahxrXhA75HTyGMRHX.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 45331,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "難兄難弟",
+        "overview": "落難的李奇在窮途末路時遇到了小學同學謝源，謝源誤以為李奇輕生要跳海而出手相救，李奇便自此留在了謝源家中。剛好的鄰居馮仁昆介紹他們到片場當臨時演員，也認識了當紅的影星邵芳芳、程寶珠，四人更從歡喜冤家變成了恩愛無比的戀人，一起面臨了不少人生關卡……",
+        "popularity": 6.9005,
+        "poster_path": "/9zHh62TkkZGj9fkhfRQBHmTD4KS.jpg",
+        "first_air_date": "1997-06-23",
+        "softcore": false,
+        "name": "難兄難弟",
+        "vote_average": 9.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7wDnNGbi4K7kVG2V5o8Wa2D9Xoc.jpg",
+        "genre_ids": [],
+        "id": 109801,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "難兄難弟",
+        "overview": "司馬森（馮淬帆）和司馬祥（鄭少秋）年前喪父，兄弟倆接手經營亡父遺下的運輸業務。哥哥森負責九龍區的生意，他辛勤工作，加上營運有方，結果成績不俗；弟弟祥負責港島區的業務，但他愛理不理，令公司虧損累累，反正他志不在此，只一心當專業馬評人及專欄作家。森、祥跟姑母（李香琴）和姑母的小兒子一同居住，他們和頑皮的小侄兒常常跟姑母鬥氣，又喜歡以她為取樂的對象，惹來笑話聯篇。森為人率直，快人快語，常常固執己見，甚至有點粗獷橫蠻，對任職護士長的女友亦潔（陳嘉儀）則又畏又怕；祥生性風流，總抱著逢場作戲的心態結交女朋友，情人可謂多不勝數，有時也會惹起哥哥的妒忌。森和祥雖為同胞兄弟，但性格各異，待人接物的態度也大相逕庭，常常各執一詞、互相鬥嘴。究竟這對難兄難弟會鬧出什麼笑料。",
+        "popularity": 1.3996,
+        "poster_path": "/fiYOVe8He64yDpFquZTQoIrDdtQ.jpg",
+        "first_air_date": "1979-07-16",
+        "softcore": false,
+        "name": "難兄難弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8vCeOIcO1p1uRUTSzurI5O0bGQk.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 93350,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "難兄難弟之神探李奇",
+        "overview": "李奇因為不願同警長雷勁同流合汙而遭到了後者的排擠和刁難，然而李奇機敏聰慧，屢屢憑藉自己的力量破獲奇案，雷勁因此也奈何不了他。羅幫辦是一手教導李奇成才的師傅，他告訴李奇，如果能夠破解二十年前的女飛賊黑玫瑰之懸案，或許就能夠徹底扳倒雷勁，李奇摩拳擦掌，鬥志昂揚。\n\n為了調查案件，李奇來到了麗池夜總會，卻在這裏偶然撞見了遇到了麻煩的舊日好友謝四，不僅被捲入了黑道的紛爭之中，還失去了唯一的住所。於是，李奇住進了謝四的叔叔家中，由此結識了美麗善良的程寶珠。李奇並不知道的是，他一心想要追捕的黑玫瑰，其實就潛伏在他的身邊。",
+        "popularity": 5.4617,
+        "poster_path": "/oGVjeR3LY8MvOPkRStMJ9Nh8Ku.jpg",
+        "first_air_date": "1998-08-03",
+        "softcore": false,
+        "name": "難兄難弟之神探李奇",
+        "vote_average": 8.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6HrrVSDaPYahxrXhA75HTyGMRHX.jpg",
+    "created_by": [
+      {
+        "id": 1026359,
+        "credit_id": "5c8cdb209251410ff49e7ffd",
+        "name": "鍾澍佳",
+        "original_name": "鍾澍佳",
+        "gender": 2,
+        "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1997-06-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/oldtimebuddy0005_129514/OLD-TIME-BUDDY/",
+    "id": 45331,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-07-25",
+    "last_episode_to_air": {
+      "id": 1728784,
+      "name": "一對冤家點樣收科好？",
+      "overview": "李奇要與寶珠來個了斷，她捧著當年留給她的九十六張生日咭，並聯同她每年寫給李奇的生日咭一次過還給他。李奇大受感動，決定與寶珠不再分開。謝源帶奇見「兄弟生果店」老闆謝文武，揭出二人在春風裏買蛇果時，令頭獎馬票陰差陽錯落在謝文武手上。雖然李奇知道真相，卻未見歡顏，反而急急腳離開搭巴士，謝源追著巴士，央求他在星期日晚上出席頒獎典禮。在頒獎禮前，源向奇解釋當年「馬票失蹤」的來龍去脈，並苦苦相求他出席頒獎禮。奇出現在頒獎禮，親手將獎頒給源，源和奇到大為感動，二人冰釋前嫌。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-07-25",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 45331,
+      "still_path": null
+    },
+    "name": "難兄難弟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "難兄難弟",
+    "overview": "落難的李奇在窮途末路時遇到了小學同學謝源，謝源誤以為李奇輕生要跳海而出手相救，李奇便自此留在了謝源家中。剛好的鄰居馮仁昆介紹他們到片場當臨時演員，也認識了當紅的影星邵芳芳、程寶珠，四人更從歡喜冤家變成了恩愛無比的戀人，一起面臨了不少人生關卡……",
+    "popularity": 6.9005,
+    "poster_path": "/9zHh62TkkZGj9fkhfRQBHmTD4KS.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-06-23",
+        "episode_count": 25,
+        "id": 120542,
+        "name": "第一部",
+        "overview": "落難的李奇（羅嘉良 飾）在窮途末路時遇到了小學同學謝源（吳鎮宇 飾），謝源誤以為李奇輕生要跳海而出手相救，李奇便自此留在了謝源家中。剛好的鄰居馮仁昆（黎彼得 飾）介紹他們到片場當臨時演員，也認識了當紅的影星邵芳芳（宣萱 飾）、程寶珠（張可頤 飾），四人更從歡喜冤家變成了恩愛無比的戀人，一起面臨了不少人生關卡……",
+        "poster_path": "/9zHh62TkkZGj9fkhfRQBHmTD4KS.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.5,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "李奇 / Lee Kei",
+          "credit_id": "5d89c7d9d9f4a600184e9d88",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "谢源 / Tse Yuen",
+          "credit_id": "5c8cdd84c3a368612248a331",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "程宝珠 / Cheng Po-chu",
+          "credit_id": "5c8cdd900e0a26130252fe15",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "邵芳芳(高秀萍) / Siu Fong-fong",
+          "credit_id": "5c8cdd979251410fef9e73a6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553201,
+          "known_for_department": "Acting",
+          "name": "林曉峰",
+          "original_name": "林曉峰",
+          "popularity": 1.7305,
+          "profile_path": "/3WZd6N5SEYtk5sZdg4cm8qPJf4D.jpg",
+          "character": "乔峰 / Kiu Fung",
+          "credit_id": "5c8cdd9e0e0a2612fc52f1db",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "阿珍 / Chan Yuk-chun",
+          "credit_id": "5c8cdda492514144a79e42d4",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2131041,
+          "known_for_department": "Acting",
+          "name": "黃瑩",
+          "original_name": "黃瑩",
+          "popularity": 1.1748,
+          "profile_path": "/pkQ0My4Se34w9e0FZ4Nw6IxeKAe.jpg",
+          "character": "谢飞燕 / Tse Fei-yin",
+          "credit_id": "5d89c81979b3d4002783b715",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "谢信 / Tse Suen",
+          "credit_id": "5d89c824172d7f00174d35c4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "狄华",
+          "credit_id": "642a944e01b1ca00e3ab6220",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "曾小东",
+          "credit_id": "6964f320f1e079a35f90d779",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2266259,
+          "known_for_department": "Editing",
+          "name": "Jing-Yung Chiu",
+          "original_name": "Jing-Yung Chiu",
+          "popularity": 0.0517,
+          "profile_path": null,
+          "credit_id": "5c8cddda0e0a2612f152fae3",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2266260,
+          "known_for_department": "Editing",
+          "name": "Sai-Keung Fong",
+          "original_name": "Sai-Keung Fong",
+          "popularity": 0.0407,
+          "profile_path": null,
+          "credit_id": "5c8cdde29251410ff69e7692",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2266261,
+          "known_for_department": "Editing",
+          "name": "Po Wah Tsang",
+          "original_name": "Po Wah Tsang",
+          "popularity": 0.0312,
+          "profile_path": null,
+          "credit_id": "5c8cddf19251410ff69e76a0",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2266262,
+          "known_for_department": "Editing",
+          "name": "Tak-Kwong Dai",
+          "original_name": "Tak-Kwong Dai",
+          "popularity": 0.07,
+          "profile_path": null,
+          "credit_id": "5c8cddffc3a368611f489dd6",
+          "department": "Editing",
+          "job": "Editor"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0445130",
+      "freebase_mid": "/m/0lzxqb6",
+      "freebase_id": null,
+      "tvdb_id": 121831,
+      "tvrage_id": null,
+      "wikidata_id": "Q11659505",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Old Time Buddy",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

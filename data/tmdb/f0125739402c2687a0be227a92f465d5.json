@@ -1,0 +1,281 @@
+{
+  "canonical_series_id": 360,
+  "title": "有營主婦",
+  "english_title": "The Stew of Life",
+  "normalized_key": "有營主婦",
+  "md5": "f0125739402c2687a0be227a92f465d5",
+  "matched": true,
+  "query": "The Stew of Life",
+  "query_source": "english_title",
+  "tmdb_id": 30945,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bIXzi6SIUdZbjaF2qya0txCHf8D.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          35
+        ],
+        "id": 30945,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "有營煮婦",
+        "overview": "吳敏德（鍾景輝）和妻子魯小麗（李司棋 ）結婚多年，兩人感情十分要好。吳敏德是漁護署的顧問，魯小麗則在身為家庭主婦的同時亦是烹飪學校的教師，兩人一個主外一個主內，將家中大大小小的事物平衡的幾近完美，魯小麗也因此得到了女兒吳彩妮（陳法拉）的敬佩，被其稱為家中的“皇后”。然而，一場意料之外的旅行改變了家中的格局，亦打破了辛苦建立的平衡，吳敏德提前退休，魯小麗則憑借著自己的廚藝得到了一份不錯的工作，兩人的身份地位霎時對調，這讓一向當家做主慣了的吳敏德感到很不喜歡，遂即惹出了一對的麻煩，也鬧了不少的笑話。",
+        "popularity": 4.8352,
+        "poster_path": "/faNlU4knvpxmhkLqcAkiEBfFbV0.jpg",
+        "first_air_date": "2009-09-07",
+        "softcore": false,
+        "name": "有營煮婦",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bIXzi6SIUdZbjaF2qya0txCHf8D.jpg",
+    "created_by": [
+      {
+        "id": 2405698,
+        "credit_id": "6594dc40992fe64ad31e6d13",
+        "name": "王心慰",
+        "original_name": "王心慰",
+        "gender": 1,
+        "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2009-09-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thestewoflife0001_116812/The-Stew-Of-Life/",
+    "id": 30945,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2009-10-16",
+    "last_episode_to_air": {
+      "id": 748799,
+      "name": "手術波折 情歸何處",
+      "overview": "小麗開刀\n\n眾人擔心 小麗被安排在翌日進行手術，眾人暗感不安；達人到醫院探望小麗，敏德要求與他單獨對話，採妮與小美離開時，卻剛好聽到達人與敏德説自己不可能與採妮繼續下去，不禁傷心。晚上眾人努力裝作平靜，但心中仍忐忑不安。小美雖與遊佳分手，但她仍堅持經營網上花店及決定每天寫電郵給他。\n\n達人辭職\n\n採妮後悔 敏德過分擔心妻子，竟發了惡夢…… 當眾人在手術室前等候小麗手術結果時，採妮突然收到同事來電，説達人辭職不幹，採妮大感驚訝及失落。因敏德往醫院照顧小麗，因此採妮與小美嘗試分擔家務，終發現小麗的付出是多麼重要及偉大。採妮為了家人而振作，更因此愛上了烹飪；受到家人鼓勵，採妮決定與達人重修舊好，更想出復合的方法是主動上達人家替他煮飯。達人對採妮突然到自己家中煮飯初感不滿，但終被降服在採妮的美食之下；另一方面，敏德亦被舊下屬邀請擔任園藝顧問。\n\n小美明白\n\n自己心意 小美遇到遊怡，她更向小美説將不再租住樓上，而遊佳將會與素娥回加拿大，小美聽後失落不已。在小麗出院回家當天 Ken 到訪，他向小美求婚；但想不到她竟在眾人前拒絕。達人在影樓開張當天，當眾向採妮求婚。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-10-16",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 30945,
+      "still_path": null
+    },
+    "name": "有營煮婦",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "有營煮婦",
+    "overview": "吳敏德（鍾景輝）和妻子魯小麗（李司棋 ）結婚多年，兩人感情十分要好。吳敏德是漁護署的顧問，魯小麗則在身為家庭主婦的同時亦是烹飪學校的教師，兩人一個主外一個主內，將家中大大小小的事物平衡的幾近完美，魯小麗也因此得到了女兒吳彩妮（陳法拉）的敬佩，被其稱為家中的“皇后”。然而，一場意料之外的旅行改變了家中的格局，亦打破了辛苦建立的平衡，吳敏德提前退休，魯小麗則憑借著自己的廚藝得到了一份不錯的工作，兩人的身份地位霎時對調，這讓一向當家做主慣了的吳敏德感到很不喜歡，遂即惹出了一對的麻煩，也鬧了不少的笑話。",
+    "popularity": 4.8352,
+    "poster_path": "/faNlU4knvpxmhkLqcAkiEBfFbV0.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2009-09-07",
+        "episode_count": 30,
+        "id": 42478,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/yJxHgp7OprjtxnvgAaSHaaDIyMZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "",
+          "credit_id": "52589b0f760ee346615eb7c0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "",
+          "credit_id": "52589b0f760ee346615eb7e0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123701,
+          "known_for_department": "Acting",
+          "name": "陳法拉",
+          "original_name": "陳法拉",
+          "popularity": 2.1083,
+          "profile_path": "/nsucfzPlPHeYVXhIS2b8ZtKr4wJ.jpg",
+          "character": "Ng Choi Nei (Charlie)",
+          "credit_id": "5d2ac2ffa294f00010309d59",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 986480,
+          "known_for_department": "Acting",
+          "name": "洪天明",
+          "original_name": "洪天明",
+          "popularity": 1.6433,
+          "profile_path": "/93SewU7wmWmYijuthNEfuscfvhx.jpg",
+          "character": "",
+          "credit_id": "621a4ae09c24fc006be1ce82",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1587473,
+          "known_for_department": "Acting",
+          "name": "李司棋",
+          "original_name": "李司棋",
+          "popularity": 1.4205,
+          "profile_path": "/7Dki1pg8IeMGCqdnTW4MLViN1u5.jpg",
+          "character": "",
+          "credit_id": "6594dded9661fc42a679946f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "",
+          "credit_id": "6594ddf4992fe673231e6bfa",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "",
+          "credit_id": "6594ddfd0e64af60b78c1955",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 138498,
+          "known_for_department": "Acting",
+          "name": "王合喜",
+          "original_name": "王合喜",
+          "popularity": 1.149,
+          "profile_path": "/19UTnRgFtrn9OawhD6Lb4wHyugu.jpg",
+          "character": "",
+          "credit_id": "6594de035907de5cd463bf23",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/07s7w6w",
+      "freebase_id": "/en/the_stew_of_life",
+      "tvdb_id": 112241,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "The Stew of Life"
+}

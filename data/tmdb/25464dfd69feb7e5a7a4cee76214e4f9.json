@@ -1,0 +1,477 @@
+{
+  "canonical_series_id": 1144,
+  "title": "拜託了冰箱",
+  "english_title": "Chef & My Fridge",
+  "normalized_key": "拜託了冰箱",
+  "md5": "25464dfd69feb7e5a7a4cee76214e4f9",
+  "matched": true,
+  "query": "拜託了冰箱",
+  "query_source": "title",
+  "tmdb_id": 73036,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uBp9d5J58yzjafKiWsz7cdctmIY.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 73036,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "냉장고를 부탁해",
+        "overview": "你有想過，冰箱裏看似普通的食材，竟能化身頂級美味嗎？\n\n明星嘉賓帶來自家冰箱，兩位廚神用有限食材進行 15 分鐘料理大比拼。創意無極限、笑料不停歇，每道料理都能讓你驚呼連連！\n\n不只能看到廚師展現神級手藝，還能學到剩菜大變身和廚房小撇步。主持人機智調侃和嘉賓真實的反應更是笑點滿滿，既飽眼福又飽口福！\n\n無論你是美食控還是廚藝小白，《拜託了冰箱》絕對讓你大開眼界，還可能激發你去挖掘冰箱的無限潛力！",
+        "popularity": 109.6435,
+        "poster_path": "/mWg0dGe1a2lQIMFmgQ1kGb6g4TE.jpg",
+        "first_air_date": "2014-11-17",
+        "softcore": false,
+        "name": "拜託了冰箱",
+        "vote_average": 8.7,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6RiMMIyQUxV23zsbVqi4IvUSZML.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 89587,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "拜托了冰箱",
+        "overview": "《拜託了冰箱》是騰訊視頻獨家版權引進韓國 JTBC 電視台的一檔明星美食棟篤笑節目。節目由何炅與韓國 got7 組合成員王嘉爾一起擔任主持，每期 2 位明星大咖和自己的冰箱一起來到節目現場，通過揭秘冰箱來與 6 位性格各異的主廚暢聊美食生活、八卦趣事，每期 2 位主廚利用明星冰箱食材進行 15 分鐘創意料理對決。",
+        "popularity": 15.7414,
+        "poster_path": "/w1hlEFGT3bx29IunJSiZHsryBAr.jpg",
+        "first_air_date": "2015-12-03",
+        "softcore": false,
+        "name": "拜託了冰箱",
+        "vote_average": 7.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uBp9d5J58yzjafKiWsz7cdctmIY.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      90
+    ],
+    "first_air_date": "2014-11-17",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "http://tv.jtbc.joins.com/janggo/",
+    "id": 73036,
+    "in_production": true,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2026-10-25",
+    "last_episode_to_air": {
+      "id": 8193505,
+      "name": "第 100 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-06",
+      "episode_number": 100,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 93,
+      "season_number": 2,
+      "show_id": 73036,
+      "still_path": "/2jXvmkkUvyHOaRxHugkzGkbwVee.jpg"
+    },
+    "name": "拜託了冰箱",
+    "next_episode_to_air": {
+      "id": 8226782,
+      "name": "第 101 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 101,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 73036,
+      "still_path": null
+    },
+    "networks": [
+      {
+        "id": 885,
+        "logo_path": "/44I4aVlasm8Blb8WPGXTkMYuZJF.png",
+        "name": "JTBC",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 350,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "냉장고를 부탁해",
+    "overview": "你有想過，冰箱裏看似普通的食材，竟能化身頂級美味嗎？\n\n明星嘉賓帶來自家冰箱，兩位廚神用有限食材進行 15 分鐘料理大比拼。創意無極限、笑料不停歇，每道料理都能讓你驚呼連連！\n\n不只能看到廚師展現神級手藝，還能學到剩菜大變身和廚房小撇步。主持人機智調侃和嘉賓真實的反應更是笑點滿滿，既飽眼福又飽口福！\n\n無論你是美食控還是廚藝小白，《拜託了冰箱》絕對讓你大開眼界，還可能激發你去挖掘冰箱的無限潛力！",
+    "popularity": 109.6435,
+    "poster_path": "/mWg0dGe1a2lQIMFmgQ1kGb6g4TE.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-06-18",
+        "episode_count": 5,
+        "id": 428952,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2014-11-17",
+        "episode_count": 254,
+        "id": 90866,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/8CDte0s5Y2f07rxgbq6yLHRGY2X.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-12-15",
+        "episode_count": 101,
+        "id": 433062,
+        "name": "第 2 季",
+        "overview": "請來菜系不同、各有特色的韓國頂級廚師們展開「15 分鐘的限時料理對決」，必須把出演嘉賓最真實的冰箱內食材昇華成美味菜餚，挑戰個主廚的手藝與創意極限，本季睽違 5 年重出江湖！",
+        "poster_path": "/mWg0dGe1a2lQIMFmgQ1kGb6g4TE.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 8.7,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1644622,
+          "known_for_department": "Acting",
+          "name": "金聖柱",
+          "original_name": "김성주",
+          "popularity": 1.6427,
+          "profile_path": "/3C1Hkef7umuLjbboSQvJtFudmpE.jpg",
+          "character": "Self",
+          "credit_id": "5c8670289251415c69196c46",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1644623,
+          "known_for_department": "Acting",
+          "name": "安貞煥",
+          "original_name": "안정환",
+          "popularity": 1.0862,
+          "profile_path": "/kK1NVab6cXPIyabFeNfd7v3ePxg.jpg",
+          "character": "Self",
+          "credit_id": "675cf7529046f73f3af1972d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2139767,
+          "known_for_department": "Acting",
+          "name": "李連福",
+          "original_name": "이연복",
+          "popularity": 1.0436,
+          "profile_path": "/hfScBZ76Ll8Qw10f8ulYqDjzrsY.jpg",
+          "character": "Self",
+          "credit_id": "5bbc3391c3a368590a00fb04",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2475009,
+          "known_for_department": "Acting",
+          "name": "金風",
+          "original_name": "김풍",
+          "popularity": 1.5485,
+          "profile_path": "/5ZkcGu2803bwTai12uOduo80Tqn.jpg",
+          "character": "Self",
+          "credit_id": "60dbc290b686b90046df5c03",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3135712,
+          "known_for_department": "Acting",
+          "name": "崔鉉碩",
+          "original_name": "최현석",
+          "popularity": 1.0172,
+          "profile_path": "/aDijjlpmq67qv9PvLVbf2Axhjwz.jpg",
+          "character": "Self",
+          "credit_id": "60dbc2c632489b0081cf48b9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3135714,
+          "known_for_department": "Acting",
+          "name": "정호영",
+          "original_name": "정호영",
+          "popularity": 0.6913,
+          "profile_path": "/rnIqz4YCs4WO7pQCYuHiauKDAS3.jpg",
+          "character": "Self",
+          "credit_id": "675d34b269a10f54a55a2934",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3254025,
+          "known_for_department": "Acting",
+          "name": "愛德華李",
+          "original_name": "Edward Lee",
+          "popularity": 0.2321,
+          "profile_path": "/xZ9VaBt7aEG6j0Ga0J0sdYWyW8I.jpg",
+          "character": "Self",
+          "credit_id": "675d34b8018dc8e7bbd1796a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5118319,
+          "known_for_department": "Acting",
+          "name": "李美英",
+          "original_name": "이미영",
+          "popularity": 0.1765,
+          "profile_path": null,
+          "character": "Self",
+          "credit_id": "675d34c42487d142d3044f17",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4988171,
+          "known_for_department": "Acting",
+          "name": "崔康祿",
+          "original_name": "최강록",
+          "popularity": 0.4932,
+          "profile_path": "/to2lGYVuviMCLzgdeMdT1s1WpWr.jpg",
+          "character": "Self",
+          "credit_id": "675d34cb018dc8e7bbd17976",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4988209,
+          "known_for_department": "Acting",
+          "name": "尹男老",
+          "original_name": "윤남노",
+          "popularity": 1.1095,
+          "profile_path": "/scemDFlWIx6virls4Fjpf90TP7m.jpg",
+          "character": "Self",
+          "credit_id": "675d34d0018dc8e7bbd1797d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5118321,
+          "known_for_department": "Acting",
+          "name": "樸恩影",
+          "original_name": "박은영",
+          "popularity": 0.5141,
+          "profile_path": "/oESMGzDDtLQEmrV0w6HiY8YEsuu.jpg",
+          "character": "Self",
+          "credit_id": "675d34da69a10f54a55a2941",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4988208,
+          "known_for_department": "Acting",
+          "name": "權聖晙",
+          "original_name": "권성준",
+          "popularity": 0.7304,
+          "profile_path": "/sSoISFOFDSVNay7XIQfWDIBIDui.jpg",
+          "character": "Self",
+          "credit_id": "694d4038bf0f25e1bf2fb5cc",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4988135,
+          "known_for_department": "Acting",
+          "name": "鄭智善",
+          "original_name": "정지선",
+          "popularity": 0.583,
+          "profile_path": "/ws9eU9PxLBYYnjkf5jxUjzXAxzJ.jpg",
+          "character": "Self",
+          "credit_id": "694d4040bf0f25e1bf2fb5da",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5897637,
+          "known_for_department": "Acting",
+          "name": "손종원",
+          "original_name": "손종원",
+          "popularity": 0.2721,
+          "profile_path": "/sPTe1FhN5vYUxK2vNmfw6HxjOBo.jpg",
+          "character": "Self",
+          "credit_id": "694d40476a1ffd7db0b1bf13",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5142900,
+          "known_for_department": "Acting",
+          "name": "林泰勳",
+          "original_name": "임태훈",
+          "popularity": 0.4355,
+          "profile_path": "/lwfczRKKCqING1Yh2KxGLUxUomo.jpg",
+          "character": "Self",
+          "credit_id": "694d40634d76ebf5f215486b",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2774806,
+          "known_for_department": "Acting",
+          "name": "法布里齊奧·法拉利",
+          "original_name": "Fabrizio Ferrari",
+          "popularity": 0.381,
+          "profile_path": "/efDGnxOzHqNVMbonh17GyEkVK2.jpg",
+          "character": "Self",
+          "credit_id": "694d406fdffc3ed07d8ead56",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2646053,
+          "known_for_department": "Acting",
+          "name": "샘 킴",
+          "original_name": "샘 킴",
+          "popularity": 0.6299,
+          "profile_path": "/ihWVZpWbO9tFGy4RAlFg2ssJDB2.jpg",
+          "character": "Self",
+          "credit_id": "694d45938b7248534b7ab60b",
+          "order": 20
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3135706,
+          "known_for_department": "Directing",
+          "name": "Lee Chang-woo",
+          "original_name": "Lee Chang-woo",
+          "popularity": 0.2661,
+          "profile_path": null,
+          "credit_id": "675d343472f58b3629a2ab1b",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt4546444",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 290827,
+      "tvrage_id": null,
+      "wikidata_id": "Q18604987",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "KR",
+          "title": "냉장고를 부탁해",
+          "type": "season 2 - since 2014"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Please Take Care of My Refrigerator",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Chef and My Fridge",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Take Good Care of the Fridge SINCE 2014",
+          "type": "OnDemandKorea title"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Take Good Care of the Fridge",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "PG"
+        }
+      ]
+    }
+  }
+}

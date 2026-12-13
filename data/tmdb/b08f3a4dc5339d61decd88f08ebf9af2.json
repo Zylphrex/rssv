@@ -1,0 +1,531 @@
+{
+  "canonical_series_id": 498,
+  "title": "B+偵探",
+  "english_title": "The Detective 2",
+  "normalized_key": "b偵探",
+  "md5": "b08f3a4dc5339d61decd88f08ebf9af2",
+  "matched": true,
+  "query": "B+偵探",
+  "query_source": "title",
+  "tmdb_id": 72748,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 72748,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Strike",
+        "overview": "改編自 J.K. 羅琳以筆名羅勃蓋布瑞斯（Robert Galbraith）發表的私家偵探史崔克系列小説。  第一部《杜鵑的呼喚》私生活混亂的超級名模露拉蘭德裏被人發現陳屍於倫敦自家的門外，露拉的養兄約翰布里斯多質疑警方對妹妹死於自殺的説詞，因而找上由退役老兵改行當偵探的科默朗史崔克。史崔克派臨時秘書蘿蘋艾拉康特對此案做背景調查，她反倒發現史崔克輝煌卻風波不斷的過往。此時，史崔克追蹤負責偵辦此案的艾瑞克瓦德警探以及那些在露拉死前幾天可能見過她的人，包括她富有的鄰居坦絲貝斯提格利、知名饒舌歌手狄比麥克、設計師蓋沙梅與露拉最好的朋友蘿雪兒。  第二部《抽絲剝繭》頗具煽動性的作家歐文昆恩的妻子李奧諾拉來找史崔克協助調查丈夫的失蹤案。史崔克在查問過與歐文最接近的關係人 - 經紀人莉茲泰索、作家安德魯芬克特、出版商丹尼爾查德以及編輯傑瑞沃德葛雷夫後，被引導到一個出自昆恩下一本書手稿中的可怕的犯罪現場。  第三部《邪惡事業》辦公室中的包裹有著少女凱西普雷特被割斷的一隻腳。史崔克認為殺害女孩的兇手正在向他傳遞訊息，於是著手調查每個與自己有過嫌隙的嫌犯。  第四部《致命之白》一名叫做比利的年輕男子前往史崔克的辦公室請求幫助。他表示自己在孩童時期目睹了一樁犯罪案件，想請史崔克展開調查。但由於飽受心理疾病的困擾，比利已記不太清楚許多細節，就在史崔克想進一步詢問案件時，比利突然奪門而出…為了查清事件的原委，史崔克與蘿蘋再次搭檔。  第五部《孽血》史崔克回到故鄉康瓦爾探望親戚，並因緣際會接下一樁塵封 40 年的懸案調查。1974 年，當地的醫生瑪格．班布蘿（Margot Bamborough）下班後，決定到附近的酒吧和朋友小酌，卻從此消失，她的女兒四處查訪母親下落未果，直至遇上史崔克及蘿蘋這對搭檔。史崔克從沒接過這種懸案，而在抽絲剝繭的查案過程中，他和蘿蘋各自面對的人生困境，以及他們之間撲朔迷離的關係，再度無可避免緊緊糾纏，這又會將他們帶往何方？",
+        "popularity": 50.4418,
+        "poster_path": "/s4f6uj11YFnBiL1kgeuzwYkdF90.jpg",
+        "first_air_date": "2017-08-27",
+        "softcore": false,
+        "name": "私家偵探史崔克",
+        "vote_average": 7.2,
+        "vote_count": 296
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+    "created_by": [
+      {
+        "id": 10966,
+        "credit_id": "656b4f6f4a4bf600c501fcf0",
+        "name": "J·K·羅琳",
+        "original_name": "J.K. Rowling",
+        "gender": 1,
+        "profile_path": "/8VDx3K8NBGJDEWr4KdsGsuT8wuj.jpg"
+      },
+      {
+        "id": 1235286,
+        "credit_id": "656b4f81fcadb400c8dcd9c9",
+        "name": "Ben Richards",
+        "original_name": "Ben Richards",
+        "gender": 2,
+        "profile_path": "/hurMZX4mczS1MrXvpIvxxcYwlbf.jpg"
+      },
+      {
+        "id": 1466234,
+        "credit_id": "656b4f9156846300cdb84324",
+        "name": "湯姆·埃奇",
+        "original_name": "Tom Edge",
+        "gender": 2,
+        "profile_path": "/3dHJwo0dDBw2HI0X407XsUET4jV.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2017-08-27",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "http://www.bbc.co.uk/programmes/b093ypxy",
+    "id": 72748,
+    "in_production": true,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2026-12-07",
+    "last_episode_to_air": {
+      "id": 8150474,
+      "name": "第 2 集",
+      "overview": "",
+      "vote_average": 8.0,
+      "vote_count": 1,
+      "air_date": "2026-12-07",
+      "episode_number": 2,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 58,
+      "season_number": 7,
+      "show_id": 72748,
+      "still_path": "/190ARZdNYpwiQkZ7QsGo5QDM6kb.jpg"
+    },
+    "name": "私家偵探史崔克",
+    "next_episode_to_air": {
+      "id": 8172783,
+      "name": "第 3 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 3,
+      "episode_type": "standard",
+      "production_code": null,
+      "runtime": 58,
+      "season_number": 7,
+      "show_id": 72748,
+      "still_path": "/w1rVoAXI16OpNFsamLosc0LzMaQ.jpg"
+    },
+    "networks": [
+      {
+        "id": 4,
+        "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+        "name": "BBC One",
+        "origin_country": "GB"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 7,
+    "origin_country": [
+      "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Strike",
+    "overview": "改編自 J.K. 羅琳以筆名羅勃蓋布瑞斯（Robert Galbraith）發表的私家偵探史崔克系列小説。  第一部《杜鵑的呼喚》私生活混亂的超級名模露拉蘭德裏被人發現陳屍於倫敦自家的門外，露拉的養兄約翰布里斯多質疑警方對妹妹死於自殺的説詞，因而找上由退役老兵改行當偵探的科默朗史崔克。史崔克派臨時秘書蘿蘋艾拉康特對此案做背景調查，她反倒發現史崔克輝煌卻風波不斷的過往。此時，史崔克追蹤負責偵辦此案的艾瑞克瓦德警探以及那些在露拉死前幾天可能見過她的人，包括她富有的鄰居坦絲貝斯提格利、知名饒舌歌手狄比麥克、設計師蓋沙梅與露拉最好的朋友蘿雪兒。  第二部《抽絲剝繭》頗具煽動性的作家歐文昆恩的妻子李奧諾拉來找史崔克協助調查丈夫的失蹤案。史崔克在查問過與歐文最接近的關係人 - 經紀人莉茲泰索、作家安德魯芬克特、出版商丹尼爾查德以及編輯傑瑞沃德葛雷夫後，被引導到一個出自昆恩下一本書手稿中的可怕的犯罪現場。  第三部《邪惡事業》辦公室中的包裹有著少女凱西普雷特被割斷的一隻腳。史崔克認為殺害女孩的兇手正在向他傳遞訊息，於是著手調查每個與自己有過嫌隙的嫌犯。  第四部《致命之白》一名叫做比利的年輕男子前往史崔克的辦公室請求幫助。他表示自己在孩童時期目睹了一樁犯罪案件，想請史崔克展開調查。但由於飽受心理疾病的困擾，比利已記不太清楚許多細節，就在史崔克想進一步詢問案件時，比利突然奪門而出…為了查清事件的原委，史崔克與蘿蘋再次搭檔。  第五部《孽血》史崔克回到故鄉康瓦爾探望親戚，並因緣際會接下一樁塵封 40 年的懸案調查。1974 年，當地的醫生瑪格．班布蘿（Margot Bamborough）下班後，決定到附近的酒吧和朋友小酌，卻從此消失，她的女兒四處查訪母親下落未果，直至遇上史崔克及蘿蘋這對搭檔。史崔克從沒接過這種懸案，而在抽絲剝繭的查案過程中，他和蘿蘋各自面對的人生困境，以及他們之間撲朔迷離的關係，再度無可避免緊緊糾纏，這又會將他們帶往何方？",
+    "popularity": 50.4418,
+    "poster_path": "/s4f6uj11YFnBiL1kgeuzwYkdF90.jpg",
+    "production_companies": [
+      {
+        "id": 44826,
+        "logo_path": null,
+        "name": "Brontë Film & TV",
+        "origin_country": "GB"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "GB",
+        "name": "United Kingdom"
+      },
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-08-27",
+        "episode_count": 3,
+        "id": 90294,
+        "name": "杜鵑的呼喚",
+        "overview": "私生活混亂的超級名模露拉蘭德裏被人發現陳屍於倫敦自家的門外，露拉的養兄約翰布里斯多質疑警方對妹妹死於自殺的説詞，因而找上由退役老兵改行當偵探的科默朗史崔克。史崔克派臨時秘書蘿蘋艾拉康特對此案做背景調查，她反倒發現史崔克輝煌卻風波不斷的過往。此時，史崔克追蹤負責偵辦此案的艾瑞克瓦德警探以及那些在露拉死前幾天可能見過她的人，包括她富有的鄰居坦絲貝斯提格利、知名饒舌歌手狄比麥克、設計師蓋沙梅與露拉最好的朋友蘿雪兒。",
+        "poster_path": "/uJXE0Xdt9CkFsF9gK3oaeKWRrDh.jpg",
+        "season_number": 1,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2017-09-10",
+        "episode_count": 2,
+        "id": 92290,
+        "name": "抽絲剝繭",
+        "overview": "頗具煽動性的作家歐文昆恩的妻子李奧諾拉來找史崔克協助調查丈夫的失蹤案。史崔克在查問過與歐文最接近的關係人 - 經紀人莉茲泰索、作家安德魯芬克特、出版商丹尼爾查德以及編輯傑瑞沃德葛雷夫後，被引導到一個出自昆恩下一本書手稿中的可怕的犯罪現場。",
+        "poster_path": "/A4K7T2F4AwntbOFE6Wdf1B0CnuL.jpg",
+        "season_number": 2,
+        "vote_average": 8.0
+      },
+      {
+        "air_date": "2018-02-25",
+        "episode_count": 2,
+        "id": 99449,
+        "name": "邪惡事業",
+        "overview": "辦公室中的包裹有著少女凱西普雷特被割斷的一隻腳。史崔克認為殺害女孩的兇手正在向他傳遞訊息，於是著手調查每個與自己有過嫌隙的嫌犯。",
+        "poster_path": "/yK7nymxXIkn1V9NNLuOnYiVy3gh.jpg",
+        "season_number": 3,
+        "vote_average": 7.4
+      },
+      {
+        "air_date": "2020-08-30",
+        "episode_count": 4,
+        "id": 159787,
+        "name": "致命之白",
+        "overview": "一名叫做比利的年輕男子前往史崔克的辦公室請求幫助。他表示自己在孩童時期目睹了一樁犯罪案件，想請史崔克展開調查。但由於飽受心理疾病的困擾，比利已記不太清楚許多細節，就在史崔克想進一步詢問案件時，比利突然奪門而出…為了查清事件的原委，史崔克與蘿蘋再次搭檔。",
+        "poster_path": "/4N01JXnYAf6exXf62s0NEgyoJHj.jpg",
+        "season_number": 4,
+        "vote_average": 8.1
+      },
+      {
+        "air_date": "2022-12-11",
+        "episode_count": 4,
+        "id": 318039,
+        "name": "孽血",
+        "overview": "史崔克回到故鄉康瓦爾探望親戚，並因緣際會接下一樁塵封 40 年的懸案調查。1974 年，當地的醫生瑪格．班布蘿（Margot Bamborough）下班後，決定到附近的酒吧和朋友小酌，卻從此消失，她的女兒四處查訪母親下落未果，直至遇上史崔克及蘿蘋這對搭檔。史崔克從沒接過這種懸案，而在抽絲剝繭的查案過程中，他和蘿蘋各自面對的人生困境，以及他們之間撲朔迷離的關係，再度無可避免緊緊糾纏，這又會將他們帶往何方？",
+        "poster_path": "/yVNfI6elzLfGYbEcbUYbKD0zi78.jpg",
+        "season_number": 5,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2024-12-16",
+        "episode_count": 4,
+        "id": 335102,
+        "name": "墨黑之心",
+        "overview": "本劇改編自原著“科莫蘭·斯特萊克”系列的第六本《The Ink Black Heart》。\n\n當衣冠不整又瘋狂的 Edie Ledwell 出現在辦公室裏，懇求能與她談談時，私家偵探 Robin Ellacott 不知道該如何應對。Edie 是熱門漫畫《墨黑心》的聯合創作者，她正受到一個化名為 Anomie 的神秘網絡人物的迫害。Edie 迫切希望揭開 Anomie 的真實身份。\n\nRobin 認為事務所對此幫不上忙，也就沒再多想。直到幾天后，她讀到一則令人震驚的新聞：Edie 在《墨黑心》的故事發生地海格特公墓遭遇電擊並被殺害。\n\nRobin 和她的商業夥伴 Cormoran Strike 由此開始探尋 Anomie 的真實身份。但是面對一個由網絡化名、商業利益和家庭衝突組成的復雜網絡，Strike 和 Robin 發現自己被捲入了一個把他們逼近極限的案件裏。",
+        "poster_path": "/s4f6uj11YFnBiL1kgeuzwYkdF90.jpg",
+        "season_number": 6,
+        "vote_average": 6.1
+      },
+      {
+        "air_date": "2026-12-06",
+        "episode_count": 5,
+        "id": 558930,
+        "name": "墓影之下",
+        "overview": "",
+        "poster_path": "/gIESRwfS7AxNWm1wK1ary4Zq4n9.jpg",
+        "season_number": 7,
+        "vote_average": 8.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.2,
+    "vote_count": 296,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 52891,
+          "known_for_department": "Acting",
+          "name": "湯姆·伯克",
+          "original_name": "Tom Burke",
+          "popularity": 3.9012,
+          "profile_path": "/4IHlAZ9bJ82VAd6HUOWFgo81SDq.jpg",
+          "character": "Cormoran Strike",
+          "credit_id": "5962554392514122510b9ed7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 302165,
+          "known_for_department": "Acting",
+          "name": "霍利迪·格蘭傑",
+          "original_name": "Holliday Grainger",
+          "popularity": 4.3381,
+          "profile_path": "/fHveeGXgEfTZ9slB5OvHDG4LAPw.jpg",
+          "character": "Robin Ellacott",
+          "credit_id": "5962556dc3a36828fc0c5698",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt4276618",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 319742,
+      "tvrage_id": null,
+      "wikidata_id": "Q28443753",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BR",
+          "title": "C.B Strike",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "神探斯特莱克",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "斯特莱克探案集",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "伦敦神探",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "神探科莫兰",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "ES",
+          "title": "Cormoran Strike",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Cormoran Strike",
+          "type": "working title"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: The Cuckoo's Calling",
+          "type": "series 1"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: The Silkworm",
+          "type": "series 2"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: Career of Evil",
+          "type": "series 3"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "The Strike Series",
+          "type": "poster"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: Lethal White",
+          "type": "series 4"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: Troubled Blood",
+          "type": "series 5"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: The Ink Black Heart",
+          "type": "series 6"
+        },
+        {
+          "iso_3166_1": "GB",
+          "title": "Strike: The Running Grave",
+          "type": "series 7"
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "스트라이크 미스터리",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "C.B 스트라이크: 트러블드 블러드",
+          "type": "Season 5"
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "스트라이크 미스터리: 하얀죽음",
+          "type": "Season 4"
+        },
+        {
+          "iso_3166_1": "RO",
+          "title": "C.B. Strike: Alb letal",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "C.B. Strike",
+          "type": "Cinemax / HBO"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "C.B. Strike: Lethal White",
+          "type": "season 2"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "C.B. Strike: Troubled Blood",
+          "type": "season 3"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "C.B. Strike: The Ink Black Heart",
+          "type": "season 4"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "C.B. Strike: The Running Grave",
+          "type": "season 5"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-MA"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "M18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "D"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IN",
+          "rating": "U/A 16+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NO",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SE",
+          "rating": "Från 15 år"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FI",
+          "rating": "K16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "18+"
+        }
+      ]
+    }
+  }
+}

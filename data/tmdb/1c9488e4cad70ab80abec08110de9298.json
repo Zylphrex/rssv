@@ -1,0 +1,220 @@
+{
+  "canonical_series_id": 659,
+  "title": "迷失假期",
+  "english_title": "Lost in Shell",
+  "normalized_key": "迷失假期",
+  "md5": "1c9488e4cad70ab80abec08110de9298",
+  "matched": true,
+  "query": "迷失假期",
+  "query_source": "title",
+  "tmdb_id": 102647,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5nSnsDBDHMe5JZpDSLsiiZ3RpqB.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 102647,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "迷失假期",
+        "overview": "英國少女卡拉自小與母親在英國小鎮相依為命。她一直怨恨為何自己沒有父親，更埋怨母親當年的自私。一天，母親突然過世，留下的只有一本寫滿思念和回憶的筆記本。為瞭解開一直懸在她心中的迷團，她變買了家中所有的財物，背起行囊及母親生前留下的旅遊日記來到香港，此行，希望能找到素未謀面的父親，也是完成母親的心願。可惜十年人事幾番新，香港已經物是人非。由於迷路，她險些露宿街頭，在她窘迫之際，被“蝸囊酒店”的員工阿星拉到酒店入住。在蝸囊酒店，她遇到了，患有思覺失調、情緖起伏很大的賢，韓國運動健將金仔，烏克蘭青年瓦尼亞等。他們的背景、國籍、經歷等等不盡相同，各自都帶著不同的情愫來到香港這個蛋丸之地，朝夕相處之下，卡拉與這羣來自五湖四海的朋友建立了深厚的友誼，在交往中，她認識了香港，也慢慢找回母親當年在這裏留下的遺憾之情，在大家的耐心幫助下，她不但尋回身世，更找到屬於自己的緣分。一次跨越過萬公里、八個時區、相隔二十五年的迷失與尋找，你想要的，遠在咫尺，近在眼前。",
+        "popularity": 1.9395,
+        "poster_path": "/zltqyoWZFNQRt4MHKaeyWG12tGH.jpg",
+        "first_air_date": "2018-10-22",
+        "softcore": false,
+        "name": "迷失假期",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5nSnsDBDHMe5JZpDSLsiiZ3RpqB.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2018-10-22",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 102647,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-11-16",
+    "last_episode_to_air": {
+      "id": 3020618,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-11-16",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 102647,
+      "still_path": null
+    },
+    "name": "迷失假期",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "迷失假期",
+    "overview": "英國少女卡拉自小與母親在英國小鎮相依為命。她一直怨恨為何自己沒有父親，更埋怨母親當年的自私。一天，母親突然過世，留下的只有一本寫滿思念和回憶的筆記本。為瞭解開一直懸在她心中的迷團，她變買了家中所有的財物，背起行囊及母親生前留下的旅遊日記來到香港，此行，希望能找到素未謀面的父親，也是完成母親的心願。可惜十年人事幾番新，香港已經物是人非。由於迷路，她險些露宿街頭，在她窘迫之際，被“蝸囊酒店”的員工阿星拉到酒店入住。在蝸囊酒店，她遇到了，患有思覺失調、情緖起伏很大的賢，韓國運動健將金仔，烏克蘭青年瓦尼亞等。他們的背景、國籍、經歷等等不盡相同，各自都帶著不同的情愫來到香港這個蛋丸之地，朝夕相處之下，卡拉與這羣來自五湖四海的朋友建立了深厚的友誼，在交往中，她認識了香港，也慢慢找回母親當年在這裏留下的遺憾之情，在大家的耐心幫助下，她不但尋回身世，更找到屬於自己的緣分。一次跨越過萬公里、八個時區、相隔二十五年的迷失與尋找，你想要的，遠在咫尺，近在眼前。",
+    "popularity": 1.9395,
+    "poster_path": "/zltqyoWZFNQRt4MHKaeyWG12tGH.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-10-22",
+        "episode_count": 20,
+        "id": 149220,
+        "name": "第 1 季",
+        "overview": "英國少女卡拉自小與母親在英國小鎮相依為命。她一直怨恨為何自己沒有父親，更埋怨母親當年的自私。一天，母親突然過世，留下的只有一本寫滿思念和回憶的筆記本。為瞭解開一直懸在她心中的迷團，她變買了家中所有的財物，背起行囊及母親生前留下的旅遊日記來到香港，此行，希望能找到素未謀面的父親，也是完成母親的心願。可惜十年人事幾番新，香港已經物是人非。由於迷路，她險些露宿街頭，在她窘迫之際，被“蝸囊酒店”的員工阿星拉到酒店入住。在蝸囊酒店，她遇到了，患有思覺失調、情緖起伏很大的賢，韓國運動健將金仔，烏克蘭青年瓦尼亞等。他們的背景、國籍、經歷等等不盡相同，各自都帶著不同的情愫來到香港這個蛋丸之地，朝夕相處之下，卡拉與這羣來自五湖四海的朋友建立了深厚的友誼，在交往中，她認識了香港，也慢慢找回母親當年在這裏留下的遺憾之情，在大家的耐心幫助下，她不但尋回身世，更找到屬於自己的緣分。一次跨越過萬公里、八個時區、相隔二十五年的迷失與尋找，你想要的，遠在咫尺，近在眼前。",
+        "poster_path": "/zltqyoWZFNQRt4MHKaeyWG12tGH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "",
+          "credit_id": "60c4bafbc3514c0056756f67",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127410,
+          "known_for_department": "Acting",
+          "name": "余安安",
+          "original_name": "余安安",
+          "popularity": 1.659,
+          "profile_path": "/3k3q31QUY7uvvY28end5Pl1jBF5.jpg",
+          "character": "",
+          "credit_id": "60c4bb0893828e00286ab59e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1176155,
+          "known_for_department": "Acting",
+          "name": "陳保元",
+          "original_name": "陳保元",
+          "popularity": 0.6817,
+          "profile_path": "/h1eJXyiJPG2DAQWGhbrW2V2tHSd.jpg",
+          "character": "",
+          "credit_id": "60c4bb2699259c002a1347e5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247368,
+          "known_for_department": "Acting",
+          "name": "劉錫賢",
+          "original_name": "劉錫賢",
+          "popularity": 1.1912,
+          "profile_path": "/bCAtnebGs08MwBLlEWKS4f0FsCr.jpg",
+          "character": "",
+          "credit_id": "60c4bb3748333a0057551259",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 377284,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "迷失假期",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Lost In Shell",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

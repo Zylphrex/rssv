@@ -1,0 +1,386 @@
+{
+  "canonical_series_id": 341,
+  "title": "你好,我的大夫",
+  "english_title": "Let Me Take Your Pulse",
+  "normalized_key": "你好我的大夫",
+  "md5": "3fe33b0e33346d8525fe27cdbd6e9ee9",
+  "matched": true,
+  "query": "你好,我的大夫",
+  "query_source": "title",
+  "tmdb_id": 233863,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qcIpy5EdYbHILHhNbaXfpOvJhcB.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 233863,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "你好，我的大夫",
+        "overview": "程嘉應、辜清勁本是情侶兼同屆中醫系畢業生，清勁當年選擇繼續進修醫術引致兩人分手。十年後再見，嘉應已為公營中醫診所的中醫服務主任；清勁縱是中醫博士，卻只可應徵當進修中醫師，成為嘉應的下屬。雖然二人常因自身理念產生磨擦，但都抱著醫者仁心，希望用一身醫術幫助更多病患。即使醫療制度對中醫有不少限制，但他們聯手帶領新晉醫師路遠志、袁絲絲、唐韶光和彭晴望，一起打造眾人心目中的理想診所，披荊斬棘地踏上仁醫之路。",
+        "popularity": 4.5496,
+        "poster_path": "/pRp0wpF2YSeYyFAwILOwmMuQiMU.jpg",
+        "first_air_date": "2023-09-11",
+        "softcore": false,
+        "name": "你好，我的大夫",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qcIpy5EdYbHILHhNbaXfpOvJhcB.jpg",
+    "created_by": [
+      {
+        "id": 2463792,
+        "credit_id": "64f1aa34caa50800e9522d98",
+        "name": "方駿釗",
+        "original_name": "方駿釗",
+        "gender": 2,
+        "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-09-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/letmetakeyourpulse_139332",
+    "id": 233863,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-10-13",
+    "last_episode_to_air": {
+      "id": 4696058,
+      "name": "清勁找出嘉應多年心結",
+      "overview": "(大結局) 死因聆訊當日，清勁到嘉應家，竟發現她昏睡不醒……玉麟和杏湖發現遠志壓力過大，憶起當年遠志之父因不想承繼醫館而離家出走。兩老如今想放遠志自由，遠志大驚；遠志及後醒悟傳承路林醫館的方法，懇求杏湖和玉麟再給他一次機會，兩老首肯。清勁從嘉應的錄音瞭解到她一直承受的壓力與痛苦，清勁帶嘉應到安生行山出事地點，要她面對心結……嘉應出席死因庭聆訊，家屬猛烈指責，情況對嘉應不利，嘉應選擇親自盤問證人……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-10-13",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 233863,
+      "still_path": "/5MhZpD85aqJwzSu16NSM8MGM4g0.jpg"
+    },
+    "name": "你好，我的大夫",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "你好，我的大夫",
+    "overview": "程嘉應、辜清勁本是情侶兼同屆中醫系畢業生，清勁當年選擇繼續進修醫術引致兩人分手。十年後再見，嘉應已為公營中醫診所的中醫服務主任；清勁縱是中醫博士，卻只可應徵當進修中醫師，成為嘉應的下屬。雖然二人常因自身理念產生磨擦，但都抱著醫者仁心，希望用一身醫術幫助更多病患。即使醫療制度對中醫有不少限制，但他們聯手帶領新晉醫師路遠志、袁絲絲、唐韶光和彭晴望，一起打造眾人心目中的理想診所，披荊斬棘地踏上仁醫之路。",
+    "popularity": 4.5496,
+    "poster_path": "/pRp0wpF2YSeYyFAwILOwmMuQiMU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-09-11",
+        "episode_count": 25,
+        "id": 355068,
+        "name": "第 1 季",
+        "overview": "中醫系畢業的程嘉應（蔡思貝飾）執業以來表現出色，是每月最多病人的醫師榜首，能將緊細的資源發揮其最大的性能。應晉升為高級中醫師管理診所，亦開始參與培訓初級中醫師。新入職的初級中醫師中，竟包括她的青梅竹馬、同屆中醫同學兼前度男友辜清勁（何廣沛飾）。多年前二人因為性格及價值觀問題而分手，如今重遇成為上司及下屬，矛盾不斷、衝突聯聯。不過兩人擁有醫者仁心，始終以病人利益為依歸。\n\n勁到醫院進行中西醫協作治療時受到不公平對待，最終應與一眾初級中醫師離開政府診所。眾人齊心壯志開設私人中醫診所，面對不同的病人和奇難雜症，除了醫術有進步，對人生亦有不同體會。應和勁舊情復熾，卻因現實問題、經營方針和理念不同，不時衝突，最終勁退出診所，成為遊牧醫師。二人在各自的路上繼續自己的醫療理念，直到應患上紅斑狼瘡症，勁參與應的中西結合治療，在生關死劫下，二人才發現理想與現實是每個人終身學習的課題。",
+        "poster_path": "/e8zLMbhS7v8uGlbYzEjZkhgN4tV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Ching Ka-ying",
+          "credit_id": "64f1a1c4dbbb42011b712206",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Koo Ching-king",
+          "credit_id": "64f1a1ca97a4e600ac3ec5e4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "Lo Yuen-chi",
+          "credit_id": "64f1a1d5dbbb4200c4ea96a0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "Tong Siu-kwong",
+          "credit_id": "64f1a1e7dbbb42013a233cf3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3234987,
+          "known_for_department": "Acting",
+          "name": "陳嘉慧",
+          "original_name": "陳嘉慧",
+          "popularity": 0.7504,
+          "profile_path": "/d1iZ0wBzuQaSlj6zZtl4UOqdeYZ.jpg",
+          "character": "Yuen Si-si",
+          "credit_id": "64f1a1ffcaa50800e9522a0d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386077,
+          "known_for_department": "Acting",
+          "name": "孔德賢",
+          "original_name": "Danny Hung",
+          "popularity": 0.4912,
+          "profile_path": "/zqhLL1tF4QlQDfvOE3Mb4PFvzNF.jpg",
+          "character": "Pang Ching-mong",
+          "credit_id": "64f1a298dbbb4200e162fc29",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "64f1a4aee0ca7f014f6ab2ff",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1274608,
+          "known_for_department": "Acting",
+          "name": "謝雪心",
+          "original_name": "謝雪心",
+          "popularity": 1.2867,
+          "profile_path": "/4K66G20ntTiQX3hPD9tHIaTHLE2.jpg",
+          "character": "",
+          "credit_id": "64f1a4c177d23b00cb866b92",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4100796,
+          "known_for_department": "Acting",
+          "name": "關楓馨",
+          "original_name": "關楓馨",
+          "popularity": 0.3334,
+          "profile_path": "/4lfk9IuIjDwiQAh5IadySVm7Vqx.jpg",
+          "character": "",
+          "credit_id": "64f1a4cfebb99d011d5b0d9b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "64f1a4da97a4e600fea90d37",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1369272,
+          "known_for_department": "Acting",
+          "name": "曾航生",
+          "original_name": "曾航生",
+          "popularity": 0.8795,
+          "profile_path": "/kmhu8JIJ9FWY2C84ZkcjMxFZBb2.jpg",
+          "character": "",
+          "credit_id": "64f1a4e897a4e600fea90d3f",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1169410,
+          "known_for_department": "Acting",
+          "name": "黎燕珊",
+          "original_name": "黎燕珊",
+          "popularity": 0.9015,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64f1a529e0ca7f00cbe4eba2",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 551898,
+          "known_for_department": "Acting",
+          "name": "楊玉梅",
+          "original_name": "楊玉梅",
+          "popularity": 1.9802,
+          "profile_path": "/qYe4jZdOkHnNINlSNC7wXaD6m7V.jpg",
+          "character": "",
+          "credit_id": "64f1a5455f2b8d00abc982c1",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619790,
+          "known_for_department": "Acting",
+          "name": "張武孝",
+          "original_name": "張武孝",
+          "popularity": 0.6703,
+          "profile_path": "/tAJtLw0OiJRr5O2OeQX9uapkmmG.jpg",
+          "character": "",
+          "credit_id": "64f1a55e97a4e6011bafefa1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "64f1a59d5f2b8d00c43223e8",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2463792,
+          "known_for_department": "Creator",
+          "name": "方駿釗",
+          "original_name": "方駿釗",
+          "popularity": 0.5128,
+          "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg",
+          "credit_id": "64f1a6a6caa50800e9522c0a",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 439351,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Let Me Take Your Pulse",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "你好，我的大夫",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

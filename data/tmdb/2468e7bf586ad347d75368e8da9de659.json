@@ -1,0 +1,398 @@
+{
+  "canonical_series_id": 1060,
+  "title": "選戰",
+  "english_title": "The Election",
+  "normalized_key": "選戰",
+  "md5": "2468e7bf586ad347d75368e8da9de659",
+  "matched": true,
+  "query": "選戰",
+  "query_source": "title",
+  "tmdb_id": 89581,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wH8SSZ0Tzjoa9ek3mzv2OaXnhiN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 89581,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "選戰",
+        "overview": "《選戰》是一齣社會實況劇。\n\n社會的各階層有其掙紮和爭鬥，人性、權力、利益，糾纏不清。女主角李心潔背負丈夫的使命，秉承無私、追求公平的理念參選特首；可惜，社會現實將她捲入複雜的困局，一方面面對內部競爭，一方面面對對手廖啟智的攻擊。經歷重重阻繞，卻發現敵我難分。角色之間的愛恨交織，人性和私利的糾纏，正是社會現實的縮影。",
+        "popularity": 2.7918,
+        "poster_path": "/yiT5JSe3HA58wpYJitmHHPWJvcZ.jpg",
+        "first_air_date": "2014-11-19",
+        "softcore": false,
+        "name": "選戰",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f7OXN4qXVRDYDg7XCzxdSSqvMKi.jpg",
+        "genre_ids": [
+          9648,
+          16,
+          18
+        ],
+        "id": 60816,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "セレクター インフェクテッド ウィクロス",
+        "overview": "描述被卡片精靈選上的少女們，為了實現自己的願望而開始互相戰鬥. . . 。",
+        "popularity": 12.182,
+        "poster_path": "/fZ3pPGNts57Ygi2FM7sQb6PUyoM.jpg",
+        "first_air_date": "2014-04-04",
+        "softcore": false,
+        "name": "戰鬥少女選擇者",
+        "vote_average": 5.7,
+        "vote_count": 25
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/769V0tZ6u2ngymnAelX3AgDdkGY.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 246682,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "대학체전 : 소년선수촌",
+        "overview": "現在的流行趨勢是娃娃臉和肌肉發達的身材！\n\n代表各大學的青少年明星之間的對決！來自各大學的隊伍將進行生存對抗！這是一場從未有過的體能生存節目， 將展現大學生青春、激（肌? ）情、精神的生存競賽真人秀節目，預計將帶來另一種樂趣！",
+        "popularity": 1.1346,
+        "poster_path": "/uYQb6M0ojlP6JNSuJo8WWyRgCY9.jpg",
+        "first_air_date": "2024-02-18",
+        "softcore": false,
+        "name": "大學體戰：少年選手村",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yOcNDSOVgImo0uBEPVReE9dLMO9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 90290,
+        "origin_country": [
+          "BR"
+        ],
+        "original_language": "pt",
+        "original_name": "O Escolhido",
+        "overview": "三位醫生決心要把茲卡病毒疫苗帶到偏遠的潘特納爾，他們和一位信仰治療者起了衝突，還深陷他的邪教疑雲中。\n\n此節目改編自墨西哥影集《Niño Santo》，由《Dragons of Ether》的作者拉斐爾·德拉空與著有《Keeping Up with Magic》的卡羅麗娜·芒霍斯，兩人聯手改寫。",
+        "popularity": 3.7518,
+        "poster_path": "/kbAheGTyuU0vCWOjzeFkd24bPuJ.jpg",
+        "first_air_date": "2019-06-28",
+        "softcore": false,
+        "name": "疫戰神人",
+        "vote_average": 6.7,
+        "vote_count": 14
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/wH8SSZ0Tzjoa9ek3mzv2OaXnhiN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      55
+    ],
+    "first_air_date": "2014-11-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 89581,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2014-12-09",
+    "last_episode_to_air": {
+      "id": 1794593,
+      "name": "二零二二年，第六屆香港特別行政區行政長官選舉，隨著一幕幕聳人聽聞的醜聞落幕、一張張匪而所思的人性陰暗面曝光，這場將人性的醜惡和光輝推至極端的博奕終於來到尾聲。",
+      "overview": "二零二二年，第六屆香港特別行政區行政長官選舉，隨著一幕幕聳人聽聞的醜聞落幕、一張張匪而所思的人性陰暗面曝光，這場將人性的醜惡和光輝推至極端的博奕終於來到尾聲。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2014-12-09",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 89581,
+      "still_path": null
+    },
+    "name": "選戰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "選戰",
+    "overview": "《選戰》是一齣社會實況劇。\n\n社會的各階層有其掙紮和爭鬥，人性、權力、利益，糾纏不清。女主角李心潔背負丈夫的使命，秉承無私、追求公平的理念參選特首；可惜，社會現實將她捲入複雜的困局，一方面面對內部競爭，一方面面對對手廖啟智的攻擊。經歷重重阻繞，卻發現敵我難分。角色之間的愛恨交織，人性和私利的糾纏，正是社會現實的縮影。",
+    "popularity": 2.7918,
+    "poster_path": "/yiT5JSe3HA58wpYJitmHHPWJvcZ.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2014-11-19",
+        "episode_count": 15,
+        "id": 124534,
+        "name": "第 1 季",
+        "overview": "《選戰》是一齣社會實況劇。\n\n社會的各階層有其掙紮和爭鬥，人性、權力、利益，糾纏不清。女主角李心潔背負丈夫的使命，秉承無私、追求公平的理念參選特首；可惜，社會現實將她捲入複雜的困局，一方面面對內部競爭，一方面面對對手廖啟智的攻擊。經歷重重阻繞，卻發現敵我難分。角色之間的愛恨交織，人性和私利的糾纏，正是社會現實的縮影。",
+        "poster_path": "/yiT5JSe3HA58wpYJitmHHPWJvcZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 65261,
+          "known_for_department": "Acting",
+          "name": "李心潔",
+          "original_name": "李心潔",
+          "popularity": 1.8055,
+          "profile_path": "/16cJQcCZ7gPAGFlRkmKdvSXppuf.jpg",
+          "character": "叶晴 Yip Ching",
+          "credit_id": "5ce3657d9251412cecbe6254",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "宋漫山 Sung Man-san",
+          "credit_id": "5ce365a79251414aefb85340",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132644,
+          "known_for_department": "Acting",
+          "name": "王宗堯",
+          "original_name": "王宗堯",
+          "popularity": 1.0645,
+          "profile_path": "/n4XDAqFOwdpQcOcIv0ZwkHzQcV8.jpg",
+          "character": "张癸龙 Cheung Gwai-lung",
+          "credit_id": "60602a66f056d500529c542e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "何松柏 Ho Chung-bak",
+          "credit_id": "627faea6dcf875334cb1d845",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 238842,
+          "known_for_department": "Acting",
+          "name": "李影",
+          "original_name": "Violet Lee Ying",
+          "popularity": 0.7256,
+          "profile_path": "/g4UC2sA8BM1qPThHvy0aQSXZxC8.jpg",
+          "character": "岑雪丽 Sam Suet-lai",
+          "credit_id": "627faf34caa50813cd675658",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "李芷君 Lee Tsz-kwan",
+          "credit_id": "627fb1716d1bb259246cdbb6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1801828,
+          "known_for_department": "Acting",
+          "name": "陳逸寧",
+          "original_name": "陳逸寧",
+          "popularity": 1.1159,
+          "profile_path": "/cmYHWZlXWZuaqsIiN4Pxa5jT3Rt.jpg",
+          "character": "纪文慧 Kei Man-wai",
+          "credit_id": "60602a85eb14fa0028d18706",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3549255,
+          "known_for_department": "Acting",
+          "name": "何詠堤",
+          "original_name": "Eunice Ho Wing-Man",
+          "popularity": 0.2551,
+          "profile_path": "/uqNjOV1XsRvxJUR4x33pJmCdL3C.jpg",
+          "character": "潘子韵 Poon Chi-wan",
+          "credit_id": "627fb26bfd140b569c8baa85",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "苏俊光 CK",
+          "credit_id": "627fb418caa50813ce8b4c61",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "陆伟陶 Luk Wai-tou",
+          "credit_id": "627fb4340d5d85070513d09b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2108324,
+          "known_for_department": "Acting",
+          "name": "楊英偉",
+          "original_name": "楊英偉",
+          "popularity": 1.0777,
+          "profile_path": "/22gUMyvs4BzOfs513pEUZuTHzNm.jpg",
+          "character": "江日东 Kong Yat-dung",
+          "credit_id": "627fb49ccee48100665f47ab",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "方启钊 Fong Kai-chiu",
+          "credit_id": "627fb58f20e6a555ae5b4814",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1939300,
+          "known_for_department": "Directing",
+          "name": "黃國強",
+          "original_name": "黃國強",
+          "popularity": 0.3268,
+          "profile_path": null,
+          "credit_id": "5ce36375c3a368652b1df671",
+          "department": "Art",
+          "job": "Decorator"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 288397,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Election",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

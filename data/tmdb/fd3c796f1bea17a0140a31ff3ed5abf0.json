@@ -1,0 +1,310 @@
+{
+  "canonical_series_id": 453,
+  "title": "寶寶大過天",
+  "english_title": "Plan “B”",
+  "normalized_key": "寶寶大過天",
+  "md5": "fd3c796f1bea17a0140a31ff3ed5abf0",
+  "matched": true,
+  "query": "寶寶大過天",
+  "query_source": "title",
+  "tmdb_id": 127242,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z55vHqkfBXtmJwxvuAbiAwpj33o.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 127242,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "寶寶大過天",
+        "overview": "全職媽媽康雅悠跟丈夫遊在山育有兩歲女兒遊日童，一家跟雅悠父母康樂與方楚翹同住，備受壓力。在山密謀脱離楚翹操控，但父母遊大浪與金美歡不停製造麻煩，令在山每每理虧。雅悠、在山就親職分工問題，磨擦不斷，雅悠更堅決出外工作……同時，「四大長老」之間的新仇舊恨此起彼落，而在山的弟弟遊在風跟其妻張碧姿、雅悠的表姐葉帆與其夫關志淙，也面對種種育兒生活上的矛盾與難關，箇中都突顯孩子原是父母終身學習、成長的契機。",
+        "popularity": 5.6838,
+        "poster_path": "/jf96FBejwbxRYqnSYSkmaaAvTZg.jpg",
+        "first_air_date": "2021-06-14",
+        "softcore": false,
+        "name": "寶寶大過天",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/z55vHqkfBXtmJwxvuAbiAwpj33o.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-06-14",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/planb/",
+    "id": 127242,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-07-16",
+    "last_episode_to_air": {
+      "id": 3019680,
+      "name": "- 雅悠緊急剖腹垂危",
+      "overview": "(大結局) 楚翹為葉帆解開心結，葉帆終跟自己和解，與志淙攜手面對苦痛。在山努力修補與雅悠的關係，獲楚翹讚賞。美歡雖然緊張，但為了不負於楚翹，仍獨自面對投資者，幸得大浪為美歡打氣。卓媛為了女兒，暫時放下工作，更以自身經歷開解雅悠。雅悠胎兒有異狀，需要緊急剖腹。在山、康樂心焦如焚，大浪助二人發洩焦慮。雅悠垂危之際，在幻境明白到母愛不會隨生命而消逝，而是世代延續……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-07-16",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 127242,
+      "still_path": null
+    },
+    "name": "寶寶大過天",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "寶寶大過天",
+    "overview": "全職媽媽康雅悠跟丈夫遊在山育有兩歲女兒遊日童，一家跟雅悠父母康樂與方楚翹同住，備受壓力。在山密謀脱離楚翹操控，但父母遊大浪與金美歡不停製造麻煩，令在山每每理虧。雅悠、在山就親職分工問題，磨擦不斷，雅悠更堅決出外工作……同時，「四大長老」之間的新仇舊恨此起彼落，而在山的弟弟遊在風跟其妻張碧姿、雅悠的表姐葉帆與其夫關志淙，也面對種種育兒生活上的矛盾與難關，箇中都突顯孩子原是父母終身學習、成長的契機。",
+    "popularity": 5.6838,
+    "poster_path": "/jf96FBejwbxRYqnSYSkmaaAvTZg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-06-14",
+        "episode_count": 25,
+        "id": 198677,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ng2Eti43PZAlbfGLEbBvDGB6Zab.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Yau Tsoi-shan",
+          "credit_id": "60c111835ab81a006d5f123f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1688880,
+          "known_for_department": "Acting",
+          "name": "岑麗香",
+          "original_name": "岑麗香",
+          "popularity": 1.1578,
+          "profile_path": "/cBjklXUuITK69b75HaEVltOdwnC.jpg",
+          "character": "Hong Nga-yau",
+          "credit_id": "60c111955ab81a003f8ab676",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "Hong Lok",
+          "credit_id": "60c3ddaaa284eb0040676757",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Fong Chor-kiu",
+          "credit_id": "60c3ddc35b370d0028f0a299",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Yau Tai-long",
+          "credit_id": "60c3dde38c3159003f291aee",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "Kam Mei-foon",
+          "credit_id": "60c3ddfae24e3a0040b388b4",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Yau Tsoi-fung",
+          "credit_id": "60c3de585b370d00565788f0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Ip Fan",
+          "credit_id": "60c3dfb2dc1cb400579804d2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "Kwan Chi-chung",
+          "credit_id": "60c3dff6e24e3a0040b38bf6",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 404540,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "寶寶大過天",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Plan “B”",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Plan 「B」",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Plan \"B\"",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "BB來了2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "BB大曬",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

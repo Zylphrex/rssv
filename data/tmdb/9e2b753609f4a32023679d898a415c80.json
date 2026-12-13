@@ -1,0 +1,221 @@
+{
+  "canonical_series_id": 1403,
+  "title": "奇情谷",
+  "english_title": "Mystery Files",
+  "normalized_key": "奇情谷",
+  "md5": "9e2b753609f4a32023679d898a415c80",
+  "matched": true,
+  "query": "奇情谷",
+  "query_source": "title",
+  "tmdb_id": 288136,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gPogvvu39DFxzcmcEbb9hDvCvP2.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 288136,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "奇情谷",
+        "overview": "",
+        "popularity": 0.7705,
+        "poster_path": "/hI2ooSFcBTuEk7nxbCKreWJWSFF.jpg",
+        "first_air_date": "2025-03-31",
+        "softcore": false,
+        "name": "奇情谷",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kfwP9X8dMCPqCMFvlT3HO7Y746Y.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 94547,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "Bangkok รัก Stories ตอน เรื่องที่ขอจากฟ้า",
+        "overview": "曼谷唐人街一名活潑熱情的數位行銷專家愛上盲人算命師，但兩人的愛情注定以災難告終。",
+        "popularity": 2.4367,
+        "poster_path": "/At1EN42bI4Odyzu1ZYrxBQBoKc.jpg",
+        "first_air_date": "2019-02-13",
+        "softcore": false,
+        "name": "愛在曼谷：愛不信命",
+        "vote_average": 6.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gPogvvu39DFxzcmcEbb9hDvCvP2.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-03-31",
+    "genres": [
+      {
+        "id": 10767,
+        "name": "脱口秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/mysteryfiles0004_142917/%E5%A5%87%E6%83%85%E8%B0%B7",
+    "id": 288136,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-03-31",
+    "last_episode_to_air": {
+      "id": 6093903,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-03-31",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 288136,
+      "still_path": null
+    },
+    "name": "奇情谷",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 7692,
+        "logo_path": null,
+        "name": "TVB Plus",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "奇情谷",
+    "overview": "",
+    "popularity": 0.7705,
+    "poster_path": "/hI2ooSFcBTuEk7nxbCKreWJWSFF.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-03-31",
+        "episode_count": 1,
+        "id": 449628,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/7mS0M3CYQ71wGORpPMu0Kwi0bOT.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1263928,
+          "known_for_department": "Acting",
+          "name": "吳若希",
+          "original_name": "吳若希",
+          "popularity": 1.2315,
+          "profile_path": "/tTmNIuXf4DP2yxv4ZPeDUPtMWGa.jpg",
+          "character": "Self",
+          "credit_id": "67f6c8726c3583c97599dc43",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175813,
+          "known_for_department": "Acting",
+          "name": "火火",
+          "original_name": "火火",
+          "popularity": 0.8785,
+          "profile_path": "/zCk09z7l4P6FJhir78ezOELPg6x.jpg",
+          "character": "Self",
+          "credit_id": "67f6c884d3ab7d7a8bad1603",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3522780,
+          "known_for_department": "Acting",
+          "name": "曾展望",
+          "original_name": "曾展望",
+          "popularity": 0.4152,
+          "profile_path": "/8RORHH0XaPn5HGDatCkHD6jqBhH.jpg",
+          "character": "Self",
+          "credit_id": "67f6c88ed3ab7d7a8bad1608",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Mystery Files",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

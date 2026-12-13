@@ -1,0 +1,126 @@
+{
+  "canonical_series_id": 1214,
+  "title": "ZPOT 新丁企劃",
+  "english_title": "ZPOT Lights You Up",
+  "normalized_key": "zpot新丁企劃",
+  "md5": "8a2bd0b0625282a169f3e7963fbd21eb",
+  "matched": true,
+  "query": "ZPOT 新丁企劃",
+  "query_source": "title",
+  "tmdb_id": 340021,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 340021,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "ZPOT 新丁企划",
+        "overview": "",
+        "popularity": 0.0855,
+        "poster_path": "/tMWyG1yr089OOBmRAYrZv9oooZs.jpg",
+        "first_air_date": "2026-07-06",
+        "softcore": false,
+        "name": "ZPOT 新丁企划",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-07-06",
+    "genres": [],
+    "homepage": "",
+    "id": 340021,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-07-06",
+    "last_episode_to_air": {
+      "id": 8017045,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-07-06",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 340021,
+      "still_path": null
+    },
+    "name": "ZPOT 新丁企划",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "ZPOT 新丁企划",
+    "overview": "",
+    "popularity": 0.0855,
+    "poster_path": "/tMWyG1yr089OOBmRAYrZv9oooZs.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-07-06",
+        "episode_count": 1,
+        "id": 553254,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "ZPOT 新丁企劃",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

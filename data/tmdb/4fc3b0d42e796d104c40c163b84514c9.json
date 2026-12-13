@@ -1,0 +1,444 @@
+{
+  "canonical_series_id": 631,
+  "title": "楚漢驕雄",
+  "english_title": "The Conqueror's Story",
+  "normalized_key": "楚漢驕雄",
+  "md5": "4fc3b0d42e796d104c40c163b84514c9",
+  "matched": true,
+  "query": "楚漢驕雄",
+  "query_source": "title",
+  "tmdb_id": 32154,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/85R1K2pCd2kSb6SGPYO1AAMNBw.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 32154,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "楚漢驕雄",
+        "overview": "秦朝末年，苛捐雜税重如山，民不聊生。富家千金呂雉雖為女兒身，卻胸懷大志，女扮男裝外出尋找有誌之士。她發現了時任泗水亭長劉邦宅心仁厚，對他漸漸生出好感。項羽密謀起義，為了招攬黥面賊英布，單槍匹馬闖入秦軍軍中將英布的仇人將領趙常斬殺，終於將英布收到帳下。劉邦發現了項羽的秘密。項羽本來想殺他滅口，但劉邦卻對他表現得十分敬畏，哭訴了暴秦令人民生活淒苦，因此願為他效力推翻暴君。於是項羽被感動了，決定招攬他，兩人更以兄弟相稱。隨後，呂雉主動嫁給了劉邦，她知道自己將會輔助劉邦成就大業。\n\n秦始皇病逝，趙高扶立秦二世，秦二世荒淫無度，更引得天下大亂，羣雄並起。項羽時勢造英雄，終於揭竿起義了！",
+        "popularity": 10.0306,
+        "poster_path": "/t4UyEG1GZ37qc8Gitxsr2tLK6hT.jpg",
+        "first_air_date": "2004-10-25",
+        "softcore": false,
+        "name": "楚漢驕雄",
+        "vote_average": 8.3,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/85R1K2pCd2kSb6SGPYO1AAMNBw.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "648d15b0559d220139bd065c",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2004-10-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theconquerorsstory_102579/THE-CONQUEROR%27S-STORY/",
+    "id": 32154,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-12-03",
+    "last_episode_to_air": {
+      "id": 2499227,
+      "name": "項羽霸王別姬，烏江自刎",
+      "overview": "項羽軍隊四散，形勢險惡，為免虞姬安危，項羽勸她投靠劉邦，以其美色及才藝，必得厚待，虞姬拒絕，更要求當晚與他成婚，以示生死相隨。項羽和虞姬在亂世中結成夫婦，洞房花燭後，虞姬為項羽獻上最後一舞，即自刎而死。虞姬之死，項羽傷心欲絕，但因了無後顧之憂，決意與韓信和劉邦決一死戰。項羽神勇，以廿八精兵，突破韓信重重包圍，離開垓下，韓信大怒，下令漢軍全力追殺項羽。項羽帶兵欲返回江東，沿途遇上一老翁，向他詢問往渡口的路，老翁恨項羽殘暴，竟故意教他行錯路。\n\n項羽幾經轉折，終抵烏江，但餘下人馬非死即傷，雖有亭長協助渡江，但項羽心灰意冷，認為天意亡楚，更無面目見江東父老，在烏江自刎身亡。\n\n劉邦接獲項羽死訊，既傷感又安心，張良留下多冊治國謀略，掛冠求去，劉邦無從挽留。劉邦稱帝是為漢高祖，劉邦恨韓信害死項羽，對他加以貶抑，韓信不服劉邦無視其功勞，決意造反。\n\n蕭何約見韓信，謂劉邦身處險境，懇求他回朝共商朝政，韓信念昔日蕭何提拔之恩，答應回朝。韓信回朝，劉邦以重兵圍捕他，君臣互相斥責，劉邦面對功臣，會否格殺勿論？\n\n呂雉以薄姬與韓信曾私通為名，欲殺她，這次劉邦會否就範？另外，呂雉一心要成為皇后，對於掌權她是志在必得，但她一介女流，憑甚麼可以專政？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-12-03",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 32154,
+      "still_path": null
+    },
+    "name": "楚漢驕雄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "楚漢驕雄",
+    "overview": "秦朝末年，苛捐雜税重如山，民不聊生。富家千金呂雉雖為女兒身，卻胸懷大志，女扮男裝外出尋找有誌之士。她發現了時任泗水亭長劉邦宅心仁厚，對他漸漸生出好感。項羽密謀起義，為了招攬黥面賊英布，單槍匹馬闖入秦軍軍中將英布的仇人將領趙常斬殺，終於將英布收到帳下。劉邦發現了項羽的秘密。項羽本來想殺他滅口，但劉邦卻對他表現得十分敬畏，哭訴了暴秦令人民生活淒苦，因此願為他效力推翻暴君。於是項羽被感動了，決定招攬他，兩人更以兄弟相稱。隨後，呂雉主動嫁給了劉邦，她知道自己將會輔助劉邦成就大業。\n\n秦始皇病逝，趙高扶立秦二世，秦二世荒淫無度，更引得天下大亂，羣雄並起。項羽時勢造英雄，終於揭竿起義了！",
+    "popularity": 10.0306,
+    "poster_path": "/t4UyEG1GZ37qc8Gitxsr2tLK6hT.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 261123,
+        "logo_path": null,
+        "name": "香港无线电视台",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-10-25",
+        "episode_count": 30,
+        "id": 161895,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/50pIlU9Rk3roweAICi5ImqmMAi1.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "刘邦 Lau Bong",
+          "credit_id": "5fa742b31b7294003c93ecc9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "项羽 Hong Yu",
+          "credit_id": "5fa742bbffc9de003e8914ce",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "吕雉 Lui Chi",
+          "credit_id": "5f8a7f0ba1353300361527aa",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "虞姬 Consort Yu",
+          "credit_id": "606432be0e64af002961fd22",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "韩信 Hon Sun",
+          "credit_id": "6064328df056d500282ebaf7",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1241250,
+          "known_for_department": "Acting",
+          "name": "嘉碧儀",
+          "original_name": "Cerina da Graça",
+          "popularity": 0.4153,
+          "profile_path": "/8pfNZb2xTQjHY69CUqhlXdlenNc.jpg",
+          "character": "戚夫人",
+          "credit_id": "67b5e0b09e32f72b4d88df05",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "张良 Cheung Leung",
+          "credit_id": "627f19e45aadc41362ea5f69",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "范增 Fan Tsang",
+          "credit_id": "627f1b6cad59b5133e8d6d06",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "萧何 Siu Ho",
+          "credit_id": "627f1d7d2dc9dc0066ca04fd",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "英布 Ying Bo",
+          "credit_id": "627f1c24d8f44e006708a67a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2001374,
+          "known_for_department": "Acting",
+          "name": "江漢",
+          "original_name": "江漢",
+          "popularity": 1.4055,
+          "profile_path": "/tGxYI09wHW5VGlW0QUIiQIlWByi.jpg",
+          "character": "项梁 Hung Leung",
+          "credit_id": "627f1c8adcf87500a2f9b689",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "项伯 Hung Bak",
+          "credit_id": "627f1cb5c92c5d0068ad7a10",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626046,
+          "known_for_department": "Acting",
+          "name": "余子明",
+          "original_name": "余子明",
+          "popularity": 1.0169,
+          "profile_path": "/zBUAccv2b7KLFUjU91NA8J7J7KD.jpg",
+          "character": "郦食其 Lik Yik-kei",
+          "credit_id": "627f1dd1873f000066c4e3f2",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "樊哙 Fan Fai",
+          "credit_id": "627f1d4a0d5d850066006324",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "雍齿 Yung Chi",
+          "credit_id": "627f1ea4387651009bfa538c",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "项庄 Hung Chong",
+          "credit_id": "627f1bd90d5d850050a3c8e0",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "赵高 Chiu Ko",
+          "credit_id": "621adae9f96a390069708716",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "陈平",
+          "credit_id": "6877d064f6f34a1e39cf1730",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "62d635252afb25004c17e6b9",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1704168,
+          "known_for_department": "Directing",
+          "name": "高子彬",
+          "original_name": "高子彬",
+          "popularity": 0.478,
+          "profile_path": "/z18It4aEZoQrOt9SEOtCIRdpxIM.jpg",
+          "credit_id": "64679cc52bcf67011bf297e9",
+          "department": "Production",
+          "job": "Production Assistant"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1247478",
+      "freebase_mid": "/m/0b76v60",
+      "freebase_id": "/en/the_conquerors_story",
+      "tvdb_id": 249390,
+      "tvrage_id": null,
+      "wikidata_id": "Q7727381",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

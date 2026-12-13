@@ -1,0 +1,252 @@
+{
+  "canonical_series_id": 1274,
+  "title": "細事都被你看透",
+  "english_title": "See Through The Little World",
+  "normalized_key": "細事都被你看透",
+  "md5": "bc18ff9bfc184d338d92ac719d48a02b",
+  "matched": true,
+  "query": "細事都被你看透",
+  "query_source": "title",
+  "tmdb_id": 322387,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1PfKL0j8xAulAaTJuU0BnTeqWqg.jpg",
+        "genre_ids": [],
+        "id": 322387,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "細事都被你看透",
+        "overview": "網上熱話無奇不有，而且浮現了奇異現象；事件即使雞毛蒜皮，談論總是樂此不疲，題材趣怪貼地，回應自然舖天蓋地，隨時比大新聞更轟動。全新訪談節目，將會透過不同藝人、專家及講者，從多角度分析每日最hit話題，娛樂民生，衣食住行，無所不談。話題看似事不關己，實際影響其實殺到埋身！未雨绸缪，不再食花生，捍衛立場，舌劍唇槍，一於「小題大做」！",
+        "popularity": 2.2987,
+        "poster_path": "/pOm0jcVzU4zeapcyrZsXVKCjLkR.jpg",
+        "first_air_date": "2025-12-15",
+        "softcore": false,
+        "name": "細事都被你看透",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1PfKL0j8xAulAaTJuU0BnTeqWqg.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-15",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/see-through-the-little-world",
+    "id": 322387,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-03-06",
+    "last_episode_to_air": {
+      "id": 7267248,
+      "name": "細事都被你看透",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-06",
+      "episode_number": 57,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 322387,
+      "still_path": "/1PfKL0j8xAulAaTJuU0BnTeqWqg.jpg"
+    },
+    "name": "細事都被你看透",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 37,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "細事都被你看透",
+    "overview": "網上熱話無奇不有，而且浮現了奇異現象；事件即使雞毛蒜皮，談論總是樂此不疲，題材趣怪貼地，回應自然舖天蓋地，隨時比大新聞更轟動。全新訪談節目，將會透過不同藝人、專家及講者，從多角度分析每日最hit話題，娛樂民生，衣食住行，無所不談。話題看似事不關己，實際影響其實殺到埋身！未雨绸缪，不再食花生，捍衛立場，舌劍唇槍，一於「小題大做」！",
+    "popularity": 2.2987,
+    "poster_path": "/pOm0jcVzU4zeapcyrZsXVKCjLkR.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-12-15",
+        "episode_count": 37,
+        "id": 516206,
+        "name": "第 1 季",
+        "overview": "網上熱話無奇不有，而且浮現了奇異現象；事件即使雞毛蒜皮，談論總是樂此不疲，題材趣怪貼地，回應自然舖天蓋地，隨時比大新聞更轟動。全新訪談節目，將會透過不同藝人、專家及講者，從多角度分析每日最hit話題，娛樂民生，衣食住行，無所不談。話題看似事不關己，實際影響其實殺到埋身！未雨绸缪，不再食花生，捍衛立場，舌劍唇槍，一於「小題大做」！",
+        "poster_path": "/pOm0jcVzU4zeapcyrZsXVKCjLkR.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4719846,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.408,
+          "profile_path": "/yG6venn5dAKOcvMawFt2IwoHBjH.jpg",
+          "character": "self",
+          "credit_id": "6a03f99858a98d1a5a377944",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "self",
+          "credit_id": "6a03f9ac94c9bbc0d364e38b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3631434,
+          "known_for_department": "Acting",
+          "name": "沈殷怡",
+          "original_name": "沈殷怡",
+          "popularity": 0.5169,
+          "profile_path": "/jfeJUkjVMMXP1wuomEpbCrSSDoI.jpg",
+          "character": "self",
+          "credit_id": "6a03f9ba9843ec61482d0812",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3421221,
+          "known_for_department": "Acting",
+          "name": "吳保錡",
+          "original_name": "Ng Po-Ki",
+          "popularity": 0.2161,
+          "profile_path": "/2ZIwzCqWUdcPw0wrvOTzUBzn1NB.jpg",
+          "character": "self",
+          "credit_id": "6a03f9c7a3f244c7bc2d06fb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6209574,
+          "known_for_department": "Acting",
+          "name": "王心兒",
+          "original_name": "王心兒",
+          "popularity": 0.0873,
+          "profile_path": "/xPHYmw79pGPQeMdk3R4iefV09eW.jpg",
+          "character": "self",
+          "credit_id": "6a03f9e02586d2e04891aa2e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4517424,
+          "known_for_department": "Acting",
+          "name": "米露迪",
+          "original_name": "米露迪",
+          "popularity": 0.2637,
+          "profile_path": "/9re6yAfVsmqEH0RGiVWGiqaXrNm.jpg",
+          "character": "self",
+          "credit_id": "6a03faa0eb7a1354fe69b50b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4752084,
+          "known_for_department": "Acting",
+          "name": "樊沛珈",
+          "original_name": "樊沛珈",
+          "popularity": 0.3794,
+          "profile_path": "/pPTtRZ2l4LonGJvWH73A2tqDdCQ.jpg",
+          "character": "self",
+          "credit_id": "6a03fab0e97eb10aaea4652f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4066991,
+          "known_for_department": "Acting",
+          "name": "李昭南",
+          "original_name": "Mishy Fish",
+          "popularity": 0.2962,
+          "profile_path": "/w0JvM0yfEqejNBwg06mETFLF7uO.jpg",
+          "character": "self",
+          "credit_id": "6a03fac6f49eab75c8a4646d",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "canonical_series_id": 935,
+  "title": "廉政行動 2004",
+  "english_title": "The ICAC Investigators 2004",
+  "normalized_key": "廉政行動2004",
+  "md5": "26f7f67fba1f8e9dbacaa7f7879cc779",
+  "matched": true,
+  "query": "廉政行動 2004",
+  "query_source": "title",
+  "tmdb_id": 109541,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 109541,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "廉政行动2004",
+        "overview": "繼續展現 ICAC 如何鍥而不捨，打擊層出不窮的貪汙舞弊罪行，不讓繁榮穩定的香港因一小撮人而負上沉重的代價。《廉政行動二○○四》分為五個單元劇，分別是由販賣外國護照改編的“終極鬥智”、由解款車走私案改編的“不一樣的賭注”、改編自首宗因身為公職人員行為不當而犯罪的“以權謀私”、廉署同一時間調查兩宗涉及税務貪汙案件的“獵戶天龍”，以及綜合所有公營房屋短樁案而成的“短樁”。",
+        "popularity": 1.8174,
+        "poster_path": "/4kBIGFGFx79L1zWDa0o39tlK4H8.jpg",
+        "first_air_date": "2004-04-18",
+        "softcore": false,
+        "name": "廉政行動 2004",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2004-04-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 109541,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2004-05-16",
+    "last_episode_to_air": {
+      "id": 2445220,
+      "name": "《短樁》（建築工程短樁案）",
+      "overview": "為了趕及在合約期內完工以避免鉅額罰款，建築公司工程人員與樓宇承建商勾結並偷工減料，又用“神仙尺”偽造樁柱長度，瞞天過海，結果導致地盤內九成樁柱出現問題；工程監督發現後向任職的顧問公司報告，相關負責人因而逃亡到澳洲以避開追緝。廉署接獲舉報後決定全力追查，最終將一眾涉案人士繩之於法。事件中一名承建商工程師因為遭人誤導，墮入貪汙陷阱及隱瞞有問題的樁柱，結果付出相當沉重的代價。\n\n（本單元改編自機鐵香港站國際金融中心商場地盤短樁案）\n\n導演：章國明",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-05-16",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109541,
+      "still_path": null
+    },
+    "name": "廉政行動 2004",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 4146,
+        "logo_path": "/yljY1UI9F95Su9YLKNGqy0WIiyc.png",
+        "name": "gotv",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [],
+    "original_language": "zh",
+    "original_name": "廉政行动2004",
+    "overview": "繼續展現 ICAC 如何鍥而不捨，打擊層出不窮的貪汙舞弊罪行，不讓繁榮穩定的香港因一小撮人而負上沉重的代價。《廉政行動二○○四》分為五個單元劇，分別是由販賣外國護照改編的“終極鬥智”、由解款車走私案改編的“不一樣的賭注”、改編自首宗因身為公職人員行為不當而犯罪的“以權謀私”、廉署同一時間調查兩宗涉及税務貪汙案件的“獵戶天龍”，以及綜合所有公營房屋短樁案而成的“短樁”。",
+    "popularity": 1.8174,
+    "poster_path": "/4kBIGFGFx79L1zWDa0o39tlK4H8.jpg",
+    "production_companies": [
+      {
+        "id": 139995,
+        "logo_path": "/yljY1UI9F95Su9YLKNGqy0WIiyc.png",
+        "name": "gotv",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "SG",
+        "name": "Singapore"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-04-18",
+        "episode_count": 5,
+        "id": 162357,
+        "name": "第 1 季",
+        "overview": "繼續展現 ICAC 如何鍥而不捨，打擊層出不窮的貪汙舞弊罪行，不讓繁榮穩定的香港因一小撮人而負上沉重的代價。《廉政行動二○○四》分為五個單元劇，分別是由販賣外國護照改編的“終極鬥智”、由解款車走私案改編的“不一樣的賭注”、改編自首宗因身為公職人員行為不當而犯罪的“以權謀私”、廉署同一時間調查兩宗涉及税務貪汙案件的“獵戶天龍”，以及綜合所有公營房屋短樁案而成的“短樁”。",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "",
+          "credit_id": "5f71a9ffef48890037f3ec6c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "",
+          "credit_id": "5f71a9f1435abd0037046322",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "",
+          "credit_id": "5f71a9faef48890037f3ec66",
+          "order": 2
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "6457b7cf6c849201625f6c74",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 92832,
+          "known_for_department": "Writing",
+          "name": "秋婷",
+          "original_name": "秋婷",
+          "popularity": 0.7533,
+          "profile_path": "/aon5tY7kdoHL72A4YHoVQigIbhj.jpg",
+          "credit_id": "6457b7c377d23b0170369974",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q16321453",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

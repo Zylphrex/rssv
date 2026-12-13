@@ -1,0 +1,326 @@
+{
+  "canonical_series_id": 532,
+  "title": "街坊財爺",
+  "english_title": "My Life As Loan Shark",
+  "normalized_key": "街坊財爺",
+  "md5": "f9cef2a87e05c086138369a87d67900f",
+  "matched": true,
+  "query": "街坊財爺",
+  "query_source": "title",
+  "tmdb_id": 93203,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v0AqQ8lvD7c38bToiS4Ck1Ym2YV.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 93203,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "街坊財爺",
+        "overview": "「貴利王」戴金仔一直用江湖手法，經營財務放數，用不良手法追債，縱有妻朱露絲屢勸金盤洗手，仍不知悔改。金仔經營手法及追債過程中，惹來一直虎視在側的神探程宇森注視，宇森正義凜然，疾惡如仇，誓要入刀山……某天，金仔被上天感召天打雷劈，從此放下屠刀，以財力回饋社會，變成派錢的「街坊財爺」……",
+        "popularity": 3.7055,
+        "poster_path": "/pUzaZlIx2ONanEkaAmIteRY4ObX.jpg",
+        "first_air_date": "2019-09-02",
+        "softcore": false,
+        "name": "街坊財爺",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/v0AqQ8lvD7c38bToiS4Ck1Ym2YV.jpg",
+    "created_by": [
+      {
+        "id": 2407913,
+        "credit_id": "5dec66db0d9f5a001325ed1f",
+        "name": "梁材遠",
+        "original_name": "梁材遠",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-09-02",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/mylifeasloanshark0001_123249/My-Life-As-Loan-Shark/",
+    "id": 93203,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-10-04",
+    "last_episode_to_air": {
+      "id": 1925790,
+      "name": "行健擄走露絲、瑪莉",
+      "overview": "(大結局) 宇森擒獲 Joey，耀宗出現，原來二人合作讓 Joey 中計，順利救出蔣嬌。行健準備與山東企業簽約，金仔出現，揭穿宇森、俊軒合作佈局讓行健露出狐狸尾巴，蔣嬌更現身頂證行健。行健原來早有準備，乘機脅持蔣嬌，手下隨即投擲煙霧彈，救走行健。露絲洗脱罪名，準備離開羈留所，卻被行健擄走。與此同時，宇森得悉行健擄走瑪莉，趕往營救，宇森帶瑪莉逃走時，炸彈爆炸。行健要脅金仔獨自前來救露絲，兩雄相遇……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-10-04",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 93203,
+      "still_path": null
+    },
+    "name": "街坊財爺",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "街坊財爺",
+    "overview": "「貴利王」戴金仔一直用江湖手法，經營財務放數，用不良手法追債，縱有妻朱露絲屢勸金盤洗手，仍不知悔改。金仔經營手法及追債過程中，惹來一直虎視在側的神探程宇森注視，宇森正義凜然，疾惡如仇，誓要入刀山……某天，金仔被上天感召天打雷劈，從此放下屠刀，以財力回饋社會，變成派錢的「街坊財爺」……",
+    "popularity": 3.7055,
+    "poster_path": "/pUzaZlIx2ONanEkaAmIteRY4ObX.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-09-02",
+        "episode_count": 25,
+        "id": 131587,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/rrpdUYvojeD6AMzYVekqzyDYduj.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65966,
+          "known_for_department": "Acting",
+          "name": "鄭則仕",
+          "original_name": "鄭則仕",
+          "popularity": 3.839,
+          "profile_path": "/Ar8WIBVC8uCzd7QR6Jzrw6uIxoc.jpg",
+          "character": "Dai Kamchai",
+          "credit_id": "5d6ea2735cc11d00109d41dd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Ben Sir",
+          "credit_id": "5d6ea3015cc11d000f9d409c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "Keung Kiu",
+          "credit_id": "5d7735e839549a0011962528",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "Rose",
+          "credit_id": "5d7736ae39549a00119625c7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Duncan",
+          "credit_id": "5d6ea2a9a284eb4733346b7a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Mary",
+          "credit_id": "5d6ea2baa284eb01c03469b8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1558965,
+          "known_for_department": "Acting",
+          "name": "姜麗文",
+          "original_name": "姜麗文",
+          "popularity": 0.5694,
+          "profile_path": "/6bsyBnxXAnImuVY7n4P4gyapkFN.jpg",
+          "character": "Janet",
+          "credit_id": "5d6ea32d5cc11d00139d4053",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "Dennis",
+          "credit_id": "5d7737f2069f0e000e31ac0d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2407904,
+          "known_for_department": "Acting",
+          "name": "許家傑",
+          "original_name": "許家傑",
+          "popularity": 0.5216,
+          "profile_path": "/lKHM5WICpp0Xl4prtCRyvTdQOIq.jpg",
+          "character": "Ho Yiuchong",
+          "credit_id": "5d7738245907de00122c2bf8",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064567,
+          "known_for_department": "Writing",
+          "name": "林少枝",
+          "original_name": "林少枝",
+          "popularity": 0.2089,
+          "profile_path": null,
+          "credit_id": "5d773ac3069f0e000d31ab1a",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2407913,
+          "known_for_department": "Creator",
+          "name": "梁材遠",
+          "original_name": "梁材遠",
+          "popularity": 0.5777,
+          "profile_path": null,
+          "credit_id": "5dec66f76905fb001a14ce6a",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 368896,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "反转贵利王",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "My Life As Loan Shark",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

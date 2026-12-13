@@ -1,0 +1,192 @@
+{
+  "canonical_series_id": 1210,
+  "title": "跳祭少女放飛假期",
+  "english_title": "Part time travellers Matsuri Go!",
+  "normalized_key": "跳祭少女放飛假期",
+  "md5": "fc826bef10b1a004cba07c8eeab6a6c3",
+  "matched": true,
+  "query": "跳祭少女放飛假期",
+  "query_source": "title",
+  "tmdb_id": 330304,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yL74kK0OEN6vRNJd8YlqN8asWSO.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 330304,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "跳祭少女放飛假期",
+        "overview": "兩位對日本傳統祭典充滿憧憬嘅少女，踏上一場走訪廣島同石川縣嘅熱血修行之旅！佢哋要贏取職人手中嘅「認可證」，先有機會參與當地盛大祭典。今次佢哋唔止做觀眾，仲會落手落腳成為主辦方一份子，同當地人一齊抬橋、一齊整祭典飯盒！佢哋仲會喺現場「偷師」，親眼直擊當地人點樣由零開始搭建同籌辦一個祭典，完美解構背後嘅心血。兩位少女平時最鍾意放飛自我，個人勁「甩轆」又勁多搞作。雖然一路上鬧出唔少令人笑到噴飯嘅日常，但佢哋憑住無厘頭嘅熱血，一樣可以同當地村民打成一片。一場燃燒青春、有汗水有笑料嘅熱血旅遊節目，即將震撼登場！",
+        "popularity": 0.4206,
+        "poster_path": "/ghrTS58OgXYObX6H4R83rFw0Vqn.jpg",
+        "first_air_date": "2026-07-27",
+        "softcore": false,
+        "name": "跳祭少女放飛假期",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yL74kK0OEN6vRNJd8YlqN8asWSO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-07-27",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/part-time-travellers-matsuri-go",
+    "id": 330304,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-08-07",
+    "last_episode_to_air": {
+      "id": 7655331,
+      "name": "大聖寺十萬石祭・石川",
+      "overview": "兩位跳祭少女終於圓夢，正式踏上石川縣「大聖寺十萬石祭」的夢幻舞台。她們全方位深度參與：白天直擊當地最震撼的傳統表演，並親身加入祈福活動。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-08-07",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 330304,
+      "still_path": "/4GWezPKn0Jjjc8PKCyzkch5gkMv.jpg"
+    },
+    "name": "跳祭少女放飛假期",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "跳祭少女放飛假期",
+    "overview": "兩位對日本傳統祭典充滿憧憬嘅少女，踏上一場走訪廣島同石川縣嘅熱血修行之旅！佢哋要贏取職人手中嘅「認可證」，先有機會參與當地盛大祭典。今次佢哋唔止做觀眾，仲會落手落腳成為主辦方一份子，同當地人一齊抬橋、一齊整祭典飯盒！佢哋仲會喺現場「偷師」，親眼直擊當地人點樣由零開始搭建同籌辦一個祭典，完美解構背後嘅心血。兩位少女平時最鍾意放飛自我，個人勁「甩轆」又勁多搞作。雖然一路上鬧出唔少令人笑到噴飯嘅日常，但佢哋憑住無厘頭嘅熱血，一樣可以同當地村民打成一片。一場燃燒青春、有汗水有笑料嘅熱血旅遊節目，即將震撼登場！",
+    "popularity": 0.4206,
+    "poster_path": "/ghrTS58OgXYObX6H4R83rFw0Vqn.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-07-27",
+        "episode_count": 10,
+        "id": 533439,
+        "name": "第 1 季",
+        "overview": "兩位對日本傳統祭典充滿憧憬嘅少女，踏上一場走訪廣島同石川縣嘅熱血修行之旅！佢哋要贏取職人手中嘅「認可證」，先有機會參與當地盛大祭典。今次佢哋唔止做觀眾，仲會落手落腳成為主辦方一份子，同當地人一齊抬橋、一齊整祭典飯盒！佢哋仲會喺現場「偷師」，親眼直擊當地人點樣由零開始搭建同籌辦一個祭典，完美解構背後嘅心血。兩位少女平時最鍾意放飛自我，個人勁「甩轆」又勁多搞作。雖然一路上鬧出唔少令人笑到噴飯嘅日常，但佢哋憑住無厘頭嘅熱血，一樣可以同當地村民打成一片。一場燃燒青春、有汗水有笑料嘅熱血旅遊節目，即將震撼登場！",
+        "poster_path": "/ghrTS58OgXYObX6H4R83rFw0Vqn.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4439716,
+          "known_for_department": "Acting",
+          "name": "何洛瑤",
+          "original_name": "何洛瑤",
+          "popularity": 0.3217,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6a6b3c877435a5bc129a3884",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2646188,
+          "known_for_department": "Acting",
+          "name": "陳海寧",
+          "original_name": "陳海寧",
+          "popularity": 0.5043,
+          "profile_path": "/bE1BvCMSZF9OWfUGsQNMGV5aIg.jpg",
+          "character": "",
+          "credit_id": "6a6b3c9c1b76f1382a4afb6c",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "跳祭少女放飞假期",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "跳祭少女放飛假期",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Part Time Travellers Matsuri Go",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "canonical_series_id": 352,
+  "title": "爭分奪秒",
+  "english_title": "Split Second",
+  "normalized_key": "爭分奪秒",
+  "md5": "1572493ad498eaa19fc4e014702552ec",
+  "matched": true,
+  "query": "爭分奪秒",
+  "query_source": "title",
+  "tmdb_id": 4705,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tetzfH5XBe0Bd5o78dulgnOe79s.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 4705,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "爭分奪秒",
+        "overview": "二零零四年四月一日，西九龍重案組警長馮志偉（方中信飾）、卧底探員楊啟東（譚耀文飾）、刑事情報科（CIB）高級督察黃家輝（鄭嘉穎飾），三個本來各不相幹的人，於這一天開始至四月三十日內，要搗破香港最大的黑幫集團，更要阻止一項暗殺候任警務處處長王振揚（高雄飾）的大陰謀。三人就在這三十日內，將香港作為一個困獸鬥的大舞台，用最接近事實的角度，與匪徒作最鬥智鬥力的競賽。",
+        "popularity": 8.2226,
+        "poster_path": "/zHa0S8fCZSBANcdqJgcmWQ7C9C6.jpg",
+        "first_air_date": "2004-10-04",
+        "softcore": false,
+        "name": "爭分奪秒",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tetzfH5XBe0Bd5o78dulgnOe79s.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "5dd51fe82634620016b75054",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2004-10-04",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/splitsecond/",
+    "id": 4705,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-11-12",
+    "last_episode_to_air": {
+      "id": 1990959,
+      "name": "家輝赴泰引渡鄭坤回港受審",
+      "overview": "啟東帶鄭坤返泰國欲交給 Sam，希望他能勸鄭坤放棄指控振揚。志偉發現遭警方埋伏，遂著彭慧一起突圍逃亡。啟東苦候多時仍未見 Sam 出現，鄭坤閲報得知 Sam 遇害，哀痛。家輝經搶救後，蘇醒過來，偉晴探望他，家輝卻指自己只是迴光返照。鄭坤接二連三痛失至親，心中充滿仇恨，往找龍王晦氣，龍王竟著啟東交手槍豫鄭坤，讓他殺自己化解仇恨，鄭坤憤然接過手槍，其後，龍王竟引導鄭坤自我了結…….\n\n鄭坤終拋開了心中的怨恨，願意回港還振揚清白，並向香港警方交代一切。鄭坤特別要求家輝前往泰國引渡自己回港受審，家輝願意接受任命。啟東往找志偉，告知曾見彭慧，並勸他回港自首；與此同時，Rita 在外邊，部署拘捕志偉。家輝終抵泰國，惜發現鄭坤已逝世。啟東苦勸志偉回頭是岸，並指是彭慧報警供出他藏身之處，志偉難以相信，發現屋外警察，更以為啟東出賣自己，竟向他開槍。\n\n家輝趕來親自跟志偉交涉，啟東又勸他為了自己警察身分走回正路，令志偉苦惱。家輝扶著重傷的啟東離開，Rita 見狀，驚訝。志偉反覆思考啟東的偈語，終放下手槍束手就擒，啟東亦被送上救護車。家輝功成身退，致電偉晴，著她前往接機。啟東為履行對詠琪的諾言，在救護車上掙紮下車，Rita 欲勸無從，惟有扶著他走回小屋。志偉抵警署時，瞥見彭慧身影，不顧一切追出。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-11-12",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 4705,
+      "still_path": null
+    },
+    "name": "爭分奪秒",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "爭分奪秒",
+    "overview": "二零零四年四月一日，西九龍重案組警長馮志偉（方中信飾）、卧底探員楊啟東（譚耀文飾）、刑事情報科（CIB）高級督察黃家輝（鄭嘉穎飾），三個本來各不相幹的人，於這一天開始至四月三十日內，要搗破香港最大的黑幫集團，更要阻止一項暗殺候任警務處處長王振揚（高雄飾）的大陰謀。三人就在這三十日內，將香港作為一個困獸鬥的大舞台，用最接近事實的角度，與匪徒作最鬥智鬥力的競賽。",
+    "popularity": 8.2226,
+    "poster_path": "/zHa0S8fCZSBANcdqJgcmWQ7C9C6.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2004-10-04",
+        "episode_count": 30,
+        "id": 136185,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21914,
+          "known_for_department": "Acting",
+          "name": "方中信",
+          "original_name": "方中信",
+          "popularity": 2.6048,
+          "profile_path": "/qQKB910E3e2YLOQs4WdaouJiFJE.jpg",
+          "character": "Fung Chi Wai",
+          "credit_id": "5dd5ddcd7f1d830013610246",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25248,
+          "known_for_department": "Acting",
+          "name": "蒙嘉慧",
+          "original_name": "蒙嘉慧",
+          "popularity": 1.9554,
+          "profile_path": "/2PDxWwabY352CKmNul2CVZN0UEI.jpg",
+          "character": "Pang Wai",
+          "credit_id": "5dd5ddfc3faba00015f56a0c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Wong Ka Fai",
+          "credit_id": "5dd5ddda2634620010b82f61",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "Hau Man Wah",
+          "credit_id": "5dd5ddf22634620016b87e42",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "Yeung Kai Tung",
+          "credit_id": "5dd5dde728723c18ad4f6404",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201809,
+          "known_for_department": "Acting",
+          "name": "Sririta Jensen",
+          "original_name": "Sririta Jensen",
+          "popularity": 0.4875,
+          "profile_path": "/g9UBfPWgFxh6pwVxVGsuRM3Ktpo.jpg",
+          "character": "Rita Artavan",
+          "credit_id": "68ee62b85b1a7c393e5eeef8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227708,
+          "known_for_department": "Acting",
+          "name": "ฉัตรชัย เปล่งพานิช",
+          "original_name": "ฉัตรชัย เปล่งพานิช",
+          "popularity": 1.521,
+          "profile_path": "/bVbKHjCvXONhLJBMaZzrggcK0wK.jpg",
+          "character": "Sam",
+          "credit_id": "68ee63601f506d6760d698be",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "Chu Wing Kei",
+          "credit_id": "68ee60f87fce8e6ce45eedd0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4021841,
+          "known_for_department": "Acting",
+          "name": "曹敏莉",
+          "original_name": "曹敏莉",
+          "popularity": 0.6192,
+          "profile_path": "/jmxqZQhtTVMXcCgnaFfu8PUwDQO.jpg",
+          "character": "Tang Wai Ching",
+          "credit_id": "68ee60b683dde0a7ded69737",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Li Man Hou / Cheng Kwan",
+          "credit_id": "68ee61af8c3c90444f9df325",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Luk Yiu Gwok",
+          "credit_id": "69521cfbf79bd0c6b674e40a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "Kam Yuet Loi",
+          "credit_id": "68ee6132c7372bb96aa21c46",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541260,
+          "known_for_department": "Acting",
+          "name": "袁彩雲",
+          "original_name": "袁彩雲",
+          "popularity": 0.6898,
+          "profile_path": "/pOqKEcuFeXVxHWiUDI2KovBVqnC.jpg",
+          "character": "Law Sau Ling",
+          "credit_id": "68ee611be7fd3f315af1240f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 56864,
+          "known_for_department": "Acting",
+          "name": "楊愛瑾",
+          "original_name": "楊愛瑾",
+          "popularity": 0.8371,
+          "profile_path": "/bJPCYsHwR1jER7qwemucnAgcuQr.jpg",
+          "character": "Fung Mei Yan",
+          "credit_id": "68ee6304c774a7f94d5eed8a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 612216,
+          "known_for_department": "Acting",
+          "name": "高雄",
+          "original_name": "高雄",
+          "popularity": 4.6028,
+          "profile_path": "/1Zsn0zSmo5AS5p527XDaZvD0i3y.jpg",
+          "character": "Wong Chan Yeung",
+          "credit_id": "68ee6219e7fd3f315af1242a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "Hau Man Wooi",
+          "credit_id": "68ee6159ff818a3bbf282aca",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1395297,
+          "known_for_department": "Acting",
+          "name": "駱達華",
+          "original_name": "駱達華",
+          "popularity": 1.6453,
+          "profile_path": "/j1omPKdvfWNnDEoRc8Or7e8Zw1J.jpg",
+          "character": "Hau Man Ying",
+          "credit_id": "68ee616aff818a3bbf282ad1",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "Tang Wing",
+          "credit_id": "68ee6274ec6c79b578282a21",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Lam Yau Wai",
+          "credit_id": "68ee62c800210eb078a21d0b",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1642269,
+          "known_for_department": "Acting",
+          "name": "曹眾",
+          "original_name": "曹眾",
+          "popularity": 0.6672,
+          "profile_path": "/z9GfKfoidH5pi52fnAyMndYDjiA.jpg",
+          "character": "Cho Sook Fong",
+          "credit_id": "68ee631cfbb01f2b6ad69622",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Au Kin Fung",
+          "credit_id": "68ee60d5517948a33d9df190",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834337,
+          "known_for_department": "Acting",
+          "name": "郭耀明",
+          "original_name": "郭耀明",
+          "popularity": 0.9488,
+          "profile_path": "/p5nQfmbAA1QIm8vH1lFh4FKg1y2.jpg",
+          "character": "Hung Pui Kei",
+          "credit_id": "68ee617b88bb0e7875282c1e",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1733672,
+          "known_for_department": "Acting",
+          "name": "李天翔",
+          "original_name": "李天翔",
+          "popularity": 0.6289,
+          "profile_path": "/nqMqZzPimjPq9e7oBg9VcUXZJWj.jpg",
+          "character": "Yip Tin Seng",
+          "credit_id": "68ee62d87aaf6866a7a21d09",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "Wan Ding",
+          "credit_id": "68ee62919c85080017282afb",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "Fit Wing",
+          "credit_id": "68ee629c8c5bc9cb92785720",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "Choi San",
+          "credit_id": "68ee6280f8bbb7f6770d8225",
+          "order": 25
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "5dd5e78baf85de00157cc530",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "61d58cc6c15f890040c3d582",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2852798,
+          "known_for_department": "Writing",
+          "name": "黃偉強",
+          "original_name": "黃偉強",
+          "popularity": 0.2673,
+          "profile_path": "/mrULrqVS6dYvcLJiBoX2jv9CoaP.jpg",
+          "credit_id": "6a129dc8e3e8b607a3d49787",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0865408",
+      "freebase_mid": "/m/0271xgm",
+      "freebase_id": null,
+      "tvdb_id": 313670,
+      "tvrage_id": null,
+      "wikidata_id": "Q839461",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Split Second",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Ba Mươi Ngày Điều Tra",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

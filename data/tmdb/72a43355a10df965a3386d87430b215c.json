@@ -1,0 +1,536 @@
+{
+  "canonical_series_id": 457,
+  "title": "逆天奇案",
+  "english_title": "Sinister Beings",
+  "normalized_key": "逆天奇案",
+  "md5": "72a43355a10df965a3386d87430b215c",
+  "matched": true,
+  "query": "逆天奇案",
+  "query_source": "title",
+  "tmdb_id": 124727,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3Xtc2iqCBXoXFmD8GhVdYaIY111.jpg",
+        "genre_ids": [
+          80,
+          10759,
+          18
+        ],
+        "id": 124727,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "逆天奇案",
+        "overview": "許浚森是 O 記精英幹探，勇武能幹，深受上司器重及同袍欣賞，但他最終夢想卻是加入飛虎隊。另一名 O 記精英幹探沈韋力，有著精明頭腦及豐富經驗。二人處事方式雖截然不同，但惺惺相惜，彼此互補不足。警隊遭匪徒埋伏，傷亡慘重，為了找出幕後黑手，浚森拋棄夢想留在 O 記。除此之外，浚森、韋力亦要面對一系列曲折詭秘，刁鑽莫測的逆天奇案！二人利用逆向思考、心理博奕、縝密分析，解構罪犯思維動機！天網恢恢，絕不遺漏！",
+        "popularity": 14.3983,
+        "poster_path": "/o8ygqy0d7xrW1Qhpc3Fdaio7Y2d.jpg",
+        "first_air_date": "2021-05-03",
+        "softcore": false,
+        "name": "逆天奇案",
+        "vote_average": 8.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 292978,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "逆天奇案2",
+        "overview": "",
+        "popularity": 0.3349,
+        "poster_path": "/h1iBURfzJw5YRs4fHqRdvQC2hhL.jpg",
+        "first_air_date": "2024-04-01",
+        "softcore": false,
+        "name": "逆天奇案2",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/3Xtc2iqCBXoXFmD8GhVdYaIY111.jpg",
+    "created_by": [
+      {
+        "id": 1643639,
+        "credit_id": "66439dddb181cb921ac1d4c4",
+        "name": "劉家豪",
+        "original_name": "劉家豪",
+        "gender": 2,
+        "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg"
+      },
+      {
+        "id": 4714074,
+        "credit_id": "66439df88a968ce5215a1601",
+        "name": "Chi Kong Chan",
+        "original_name": "Chi Kong Chan",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 2900017,
+        "credit_id": "66439e173a8f7fbcc877f818",
+        "name": "岑國榮",
+        "original_name": "Sham Kwok Wing",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2021-05-03",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/sinisterbeings",
+    "id": 124727,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-05-10",
+    "last_episode_to_air": {
+      "id": 5250459,
+      "name": "浚森、韋力決定以身犯險",
+      "overview": "(大結局) 浚森、韋力設立指揮點，封鎖天台，讓專家到天台辦事。恐襲策劃者的短片令市民陷入恐慌，警方要將區內市民撤走。嘉瑜得知韋力身在放有炸彈的大樓中，竟不顧危險走向大樓……專家在天台上努力尋找拆彈方法，但所受的輻射量太大，竟當場斃命！計時炸彈快要倒數完畢，正當大家一籌莫展之際，張喜於暗網找出拆彈方法，或可阻止炸彈爆炸。浚森、韋力得知仍有機會拯救整個地方，竟決定以身犯險……形勢急速轉變，炸彈計時器不斷倒數，一分一秒地過去，眾人命運會如何？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-05-10",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 2,
+      "show_id": 124727,
+      "still_path": "/iMAwxhQ77Iy9Qg6HYYWXIj2Hy4E.jpg"
+    },
+    "name": "逆天奇案",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 60,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "逆天奇案",
+    "overview": "許浚森是 O 記精英幹探，勇武能幹，深受上司器重及同袍欣賞，但他最終夢想卻是加入飛虎隊。另一名 O 記精英幹探沈韋力，有著精明頭腦及豐富經驗。二人處事方式雖截然不同，但惺惺相惜，彼此互補不足。警隊遭匪徒埋伏，傷亡慘重，為了找出幕後黑手，浚森拋棄夢想留在 O 記。除此之外，浚森、韋力亦要面對一系列曲折詭秘，刁鑽莫測的逆天奇案！二人利用逆向思考、心理博奕、縝密分析，解構罪犯思維動機！天網恢恢，絕不遺漏！",
+    "popularity": 14.3983,
+    "poster_path": "/o8ygqy0d7xrW1Qhpc3Fdaio7Y2d.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-05-03",
+        "episode_count": 30,
+        "id": 193280,
+        "name": "逆天奇案",
+        "overview": "許浚森是 O 記精英幹探，勇武能幹，深受上司器重及戰友欣賞，但他最終夢想卻是加入飛虎隊。另一名 O 記精英幹探沉韋力，有著精明頭腦及豐富經驗。二人處事方式雖截然不同，但惺惺相惜，彼此互補不足。不料警隊適匪徒埋伏，傷亡慘重，為了找出幕後黑手，森放棄夢想留在 O 記。\n\n除此之外，森、力二人亦要面對一系列曲折詭秘，刁鑽莫測的逆天奇案！\n\n二人利用逆向思考、心理博奕、縝密分析，解構罪犯思維動機！\n\n天網恢恢，絕不遺漏！",
+        "poster_path": "/9j4ceUT6etHJ5mz1cXxCqooPK5Y.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-04-01",
+        "episode_count": 30,
+        "id": 386353,
+        "name": "逆天奇案 2",
+        "overview": "O 記幹探許浚森、沈韋力奉命調查跨國罪案期間，得悉「殺虎案」幕後黑手魏子樂落網前，曾將神秘訊息發送至暗網，並匯出巨額加密貨幣。不久有神秘人策動恐襲，浚森與韋力縱於天才教授唐冠峯協助下破案，卻驚覺子樂背後藏著更大陰謀！他們要竭力阻止子樂的同時，也遇到龍頭棍風暴、空屋藏白骨、重犯越獄等奇案，能否一一掃除險阻？工作上面對的危機升級，感情亦遇挑戰，浚森望跟前女友馬穎思復合，但困難重重令二人關係出現變數……",
+        "poster_path": "/5MSTzb8CJq2vSYdtzOZZTNHS031.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.3,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Ma Wing Sze / \"Wing\"",
+          "credit_id": "608f0e7aa06efe004141ed84",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070449,
+          "known_for_department": "Acting",
+          "name": "馮盈盈",
+          "original_name": "馮盈盈",
+          "popularity": 1.2363,
+          "profile_path": "/gXuY9TOeS0CP7hrq2pzg3rTnkT4.jpg",
+          "character": "Shum Wai Lik / \"Nic Sir\"",
+          "credit_id": "608f0e8a629b2c0077058738",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Yau Lai / \"Rachel\"",
+          "credit_id": "608f0eb1fb52990056757b91",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "Ngai Chi Lok / \"Marco\"",
+          "credit_id": "608f0ebe38469a004085fbca",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "Chung Ka Yu / \"Hazel\"",
+          "credit_id": "608f0ec736390900782abd56",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "",
+          "credit_id": "661b8cedf5c824016e5df77c",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545283,
+          "known_for_department": "Acting",
+          "name": "方力申",
+          "original_name": "方力申",
+          "popularity": 1.2016,
+          "profile_path": "/8Q64snS8ruOPW1jdA59DzkZVCMQ.jpg",
+          "character": "",
+          "credit_id": "661b8d01091e62016348c65c",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "Shum Wai Lik / \"Nic Sir\"",
+          "credit_id": "661b8d1c0fb39801858a0e39",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240854,
+          "known_for_department": "Acting",
+          "name": "高鈞賢",
+          "original_name": "高鈞賢",
+          "popularity": 0.817,
+          "profile_path": "/ve3Aa62QmWrEuTAIwdNJ0h6OZZt.jpg",
+          "character": "Kiu Tin Cho / \"Daniel\"",
+          "credit_id": "661b8d549a3c49018593f614",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "",
+          "credit_id": "661b8d5f9a3c4900e393cb88",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "王珊珊",
+          "credit_id": "661b8d6f0fb39801858a0e75",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "马家强",
+          "credit_id": "661b8d77091e6200c848b122",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090339,
+          "known_for_department": "Acting",
+          "name": "孫耀威",
+          "original_name": "孫耀威",
+          "popularity": 1.1739,
+          "profile_path": "/yg4Dzipw5Gh40TgQnhFTScS3AHv.jpg",
+          "character": "",
+          "credit_id": "661b8da9a4af8f01633697e8",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "",
+          "credit_id": "661b8db0091e62016348c697",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "661b8dba0fb39801858a0ea6",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417961,
+          "known_for_department": "Acting",
+          "name": "張雷",
+          "original_name": "張雷",
+          "popularity": 1.5982,
+          "profile_path": "/qSYj6r8lExfXCu6woOLjToewifN.jpg",
+          "character": "",
+          "credit_id": "661b8dc2091e6200c848b138",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "",
+          "credit_id": "661b8dca29c626016365c1c7",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "character": "Ma Wing Sze [Young]",
+          "credit_id": "6b02d76d288255be215966a8",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4948526,
+          "known_for_department": "Acting",
+          "name": "姚宏遠",
+          "original_name": "姚宏遠",
+          "popularity": 0.3047,
+          "profile_path": "/cD8lIOakP49ZEPOl4CKsxMgWv1y.jpg",
+          "character": "新仔晨",
+          "credit_id": "6b02d784b5ccfb553d595bd0",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "Mok Chun Pong / \"Mok Si\"",
+          "credit_id": "6b02d7a8076579b1f28fbfc1",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5734803,
+          "known_for_department": "Acting",
+          "name": "菊梓喬",
+          "original_name": "Hana Kuk",
+          "popularity": 0.0843,
+          "profile_path": "/gTU4ojSLbOGSwbU5F5V82WSv1Ca.jpg",
+          "character": "恩",
+          "credit_id": "6b0d47ba683c01f90d482f2e",
+          "order": 36
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "661b8c24a4af8f017c36aea6",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt14614752",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 402072,
+      "tvrage_id": null,
+      "wikidata_id": "Q67936175",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Sinister Beings",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "逆天奇案",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Sinister.Beings",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "canonical_series_id": 137,
+  "title": "俠女游龍",
+  "english_title": "The Last Conquest (1994)",
+  "normalized_key": "俠女游龍",
+  "md5": "8db9248c8f5168a750c267f96c382d0d",
+  "matched": true,
+  "query": "俠女游龍",
+  "query_source": "title",
+  "tmdb_id": 109255,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uCEf4a9KxuMKsvAOn8okhh0hPMN.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 109255,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "俠女遊龍",
+        "overview": "故事敍述明太祖朱元璋建國之初，殺功臣、除明教，將協助自己取得天下的夥伴一一誅滅。為保江山，免除武林中人叛變，他更收盡天下秘籍，編成一部絕世武學奇書，聯同一對龍鳳寶劍，藏於深宮中，自此武林各大門派乃一蹶不振。\n\n明孝宗及位，因鍾情一民女，佞臣為取皇帝歡心，竟擅自作主，強搶民女入宮，並殺其愛人；雖然孝宗對其寵愛有加，封其為後，但太後其實懷恨在心，誓言推翻朱姓王朝。\n\n孝宗在病危時，終識破太後野心，於是將秘籍陪葬，並殺工匠以滅口。\n\n正德皇帝長大成人，太後欲以親信曹公公之女曹文珠許配皇上，但正德與珠毫無感情且話不投機，只好負氣微服下江南散心。\n\n正德後投宿龍鳳酒店，覺女侍鳳姐與女俠身形相投，多多次求證皆無所獲，但兩人已建立良好印象，感情漸生。\n\n此時，武林各大門派均聚集龍鳳酒店，欲取再現江胡之武功秘籍，正德捲入其中。西域明教餘眾，圖謀推翻明朝，於是派教主女兒柏木兒來. . .",
+        "popularity": 5.4805,
+        "poster_path": "/jZWac8S2bFQD7yMEwnpBdd7T93d.jpg",
+        "first_air_date": "1994-01-03",
+        "softcore": false,
+        "name": "俠女遊龍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uCEf4a9KxuMKsvAOn8okhh0hPMN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1994-01-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/lastconquestthe_120643/THE-LAST-CONQUEST/",
+    "id": 109255,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-01-28",
+    "last_episode_to_air": {
+      "id": 3124483,
+      "name": "正德冒險練功報仇",
+      "overview": "文珠獲悉太後練成「月秘笈」武功，恐傷及正德，求太後放過他。太後怒，文珠乘亂冒傷搶劍交給正德，至見其面時才衰竭而死。\n\n正德冒走火入魔之險，鍛練鳳劍內功心法，時李鳳魔性發作，正德分心，幸得宏、娘合力相助，二人性命得保。\n\n李鳳自知康復無望，不想聯累正德，欲以鳳劍自刎，幸正德趕至制止，混亂中現出「日秘笈」秘密，二人喜出望外。\n\n李鳳想到陵墓中有練武啟示，著正德等往修煉，怎料馬力加挾持蘇媚至，向正德宣戰。\n\n宏、娘助正德退敵，無辜犧牲，臨死前救醒蘇媚。她獲悉自己親手殺死守忠，內疚不已，自殺謝罪。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-01-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109255,
+      "still_path": null
+    },
+    "name": "俠女遊龍",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "俠女遊龍",
+    "overview": "故事敍述明太祖朱元璋建國之初，殺功臣、除明教，將協助自己取得天下的夥伴一一誅滅。為保江山，免除武林中人叛變，他更收盡天下秘籍，編成一部絕世武學奇書，聯同一對龍鳳寶劍，藏於深宮中，自此武林各大門派乃一蹶不振。\n\n明孝宗及位，因鍾情一民女，佞臣為取皇帝歡心，竟擅自作主，強搶民女入宮，並殺其愛人；雖然孝宗對其寵愛有加，封其為後，但太後其實懷恨在心，誓言推翻朱姓王朝。\n\n孝宗在病危時，終識破太後野心，於是將秘籍陪葬，並殺工匠以滅口。\n\n正德皇帝長大成人，太後欲以親信曹公公之女曹文珠許配皇上，但正德與珠毫無感情且話不投機，只好負氣微服下江南散心。\n\n正德後投宿龍鳳酒店，覺女侍鳳姐與女俠身形相投，多多次求證皆無所獲，但兩人已建立良好印象，感情漸生。\n\n此時，武林各大門派均聚集龍鳳酒店，欲取再現江胡之武功秘籍，正德捲入其中。西域明教餘眾，圖謀推翻明朝，於是派教主女兒柏木兒來. . .",
+    "popularity": 5.4805,
+    "poster_path": "/jZWac8S2bFQD7yMEwnpBdd7T93d.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-01-03",
+        "episode_count": 20,
+        "id": 161940,
+        "name": "第 1 季",
+        "overview": "故事敍述明太祖朱元璋建國之初，殺功臣、除明教，將協助自己取得天下的夥伴一一誅滅。為保江山，免除武林中人叛變，他更收盡天下秘籍，編成一部絕世武學奇書，聯同一對龍鳳寶劍，藏於深宮中，自此武林各大門派乃一蹶不振。\n\n明孝宗及位，因鍾情一民女，佞臣為取皇帝歡心，竟擅自作主，強搶民女入宮，並殺其愛人；雖然孝宗對其寵愛有加，封其為後，但太後其實懷恨在心，誓言推翻朱姓王朝。\n\n孝宗在病危時，終識破太後野心，於是將秘籍陪葬，並殺工匠以滅口。\n\n正德皇帝長大成人，太後欲以親信曹公公之女曹文珠許配皇上，但正德與珠毫無感情且話不投機，只好負氣微服下江南散心。\n\n正德後投宿龍鳳酒店，覺女侍鳳姐與女俠身形相投，多多次求證皆無所獲，但兩人已建立良好印象，感情漸生。\n\n此時，武林各大門派均聚集龍鳳酒店，欲取再現江胡之武功秘籍，正德捲入其中。西域明教餘眾，圖謀推翻明朝，於是派教主女兒柏木兒來. . .",
+        "poster_path": "/20nAzpyyL3RA5T9oLDuqGsuL2Nd.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "",
+          "credit_id": "615031b972d85500633d91c1",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135177,
+          "known_for_department": "Acting",
+          "name": "李麗珍",
+          "original_name": "李麗珍",
+          "popularity": 3.8645,
+          "profile_path": "/mhPz4rSKuTYiGYHOQpptdNkVnmM.jpg",
+          "character": "",
+          "credit_id": "615031c2158c850061ba72e0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "615031ce2d8ef3002a9b9e2c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "615031e1e8a3e10043fb7c8e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "",
+          "credit_id": "621b3b10f29d6600691f706f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1374622,
+          "known_for_department": "Acting",
+          "name": "吳詠紅",
+          "original_name": "吳詠紅",
+          "popularity": 1.0579,
+          "profile_path": "/91j4W8sKUjxl5khiFsAFFOYOKTr.jpg",
+          "character": "",
+          "credit_id": "642fa0526dea3a00f396dc72",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548052,
+          "known_for_department": "Acting",
+          "name": "鍾淑慧",
+          "original_name": "鐘淑慧",
+          "popularity": 2.1796,
+          "profile_path": "/8L5ekJlMXx29hDQLxvTVEIJTaZR.jpg",
+          "character": "",
+          "credit_id": "642fa05b9a643500d57568f0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "642fa0e7310325007727b308",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "642fa0f067203d007785cadc",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "642fa0f8b2681f009786d930",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642fa1011f98d101d36eadb7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "642fa10895c0af00d5cb11d6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415784,
+          "known_for_department": "Acting",
+          "name": "廖駿雄",
+          "original_name": "廖駿雄",
+          "popularity": 0.8427,
+          "profile_path": "/bLtpSLTjnrkmV5ZKSfsChfuNYwU.jpg",
+          "character": "",
+          "credit_id": "642fa10fb2681f00775362f1",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "642fa11b9a643500979c4e90",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "642fa121e92d830097c4c7c7",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "642fa1286dea3a00d436b38f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "642fa12fe92d8300b6e400a2",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "642fa135b2681f00b6d48bfa",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "642fa13c6dea3a00b54e5ab5",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "642fa143b2681f00d56b2fce",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173212,
+          "known_for_department": "Acting",
+          "name": "陳勉良",
+          "original_name": "陳勉良",
+          "popularity": 0.8786,
+          "profile_path": "/jAYnw8Irm5T3TYMw8Z4OFxhDg23.jpg",
+          "character": "",
+          "credit_id": "642fa1541f98d102222089f3",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "642fa15b9a6435007722f7bf",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642fa163b2681f00d56b2fdb",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3444331,
+          "known_for_department": "Acting",
+          "name": "戴少民",
+          "original_name": "戴少民",
+          "popularity": 0.8145,
+          "profile_path": "/nXvUU1WBIdlT5tXOPfwHeUSkDJL.jpg",
+          "character": "",
+          "credit_id": "642fa16a95c0af00d5cb11f0",
+          "order": 23
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "武侠江山美人",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Last Conquest",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "canonical_series_id": 733,
+  "title": "鳳舞香羅",
+  "english_title": "Riches And Stitches",
+  "normalized_key": "鳳舞香羅",
+  "md5": "255810f2fb2deb49871bb415b75dc6d5",
+  "matched": true,
+  "query": "鳳舞香羅",
+  "query_source": "title",
+  "tmdb_id": 40031,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oR0sDrnOosL0Ru8DWcnNBg9hhlL.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 40031,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "鳳舞香羅",
+        "overview": "邵晉鏗（陳豪 飾）為深深愛慕的前清朝格格寶翠瓏（向海嵐 飾）制作了一件旗袍，這件精美絕倫的旗袍使得邵晉鏗的名氣於業內迅速躥紅，他亦因此開始了他注定不會順風順水的事業。\n\n寶翠瓏是鳳舞台老闆榮昊東（江華 飾）的秘書，在她的牽線搭橋之下，邵晉鏗結識了歌舞團台柱冷香冷（吳美珩 飾）。然而，最後，邵晉鏗的事業卻走入了瓶頸，並如此，邵晉鏗那不學無術的弟弟晉鏘（唐文龍 飾）更是惹事聯聯，麻煩不斷，令邵晉鏗本就艱難的處境雪上加霜。就在邵晉鏗陷入絕望之際，是善良的歌女海棠（黎姿 飾）不離不棄的陪伴在他的身邊，海棠是如此深愛著邵晉鏗，情願與他同生死，共患難。",
+        "popularity": 4.7985,
+        "poster_path": "/4lCHGK6scbE4ZlYtQyWZBrC6yD0.jpg",
+        "first_air_date": "2005-06-27",
+        "softcore": false,
+        "name": "鳳舞香羅",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oR0sDrnOosL0Ru8DWcnNBg9hhlL.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-06-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://www.tvbs.com.tw/TVBS_G/t_g_a/dress1101/index.htm",
+    "id": 40031,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2005-08-05",
+    "last_episode_to_air": {
+      "id": 2026617,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-08-05",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 40031,
+      "still_path": null
+    },
+    "name": "鳳舞香羅",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "鳳舞香羅",
+    "overview": "邵晉鏗（陳豪 飾）為深深愛慕的前清朝格格寶翠瓏（向海嵐 飾）制作了一件旗袍，這件精美絕倫的旗袍使得邵晉鏗的名氣於業內迅速躥紅，他亦因此開始了他注定不會順風順水的事業。\n\n寶翠瓏是鳳舞台老闆榮昊東（江華 飾）的秘書，在她的牽線搭橋之下，邵晉鏗結識了歌舞團台柱冷香冷（吳美珩 飾）。然而，最後，邵晉鏗的事業卻走入了瓶頸，並如此，邵晉鏗那不學無術的弟弟晉鏘（唐文龍 飾）更是惹事聯聯，麻煩不斷，令邵晉鏗本就艱難的處境雪上加霜。就在邵晉鏗陷入絕望之際，是善良的歌女海棠（黎姿 飾）不離不棄的陪伴在他的身邊，海棠是如此深愛著邵晉鏗，情願與他同生死，共患難。",
+    "popularity": 4.7985,
+    "poster_path": "/4lCHGK6scbE4ZlYtQyWZBrC6yD0.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      },
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-06-27",
+        "episode_count": 30,
+        "id": 138905,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Siu Chun-hang",
+          "credit_id": "5e007d1365686e001596d944",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "Po Chui-lung",
+          "credit_id": "5e007d260284200019ae7fc5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "Wing Ho-tung",
+          "credit_id": "5e007d4cd236e6001690e146",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "Miu Hoi-tong",
+          "credit_id": "5e007d4075110d0011d7872f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "Lang Heung-ling",
+          "credit_id": "5e007d3575110d0013d74ed7",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "Koon Chung-sing",
+          "credit_id": "5e007d570284200014ae7a6d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254990,
+          "known_for_department": "Acting",
+          "name": "唐文龍",
+          "original_name": "唐文龍",
+          "popularity": 1.4638,
+          "profile_path": "/1oPPOKKrsrSlAIF3nddfeKnQFSs.jpg",
+          "character": "Siu Chun-cheung",
+          "credit_id": "5e007d6cd1a89300128b702e",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0h1f6s8",
+      "freebase_id": null,
+      "tvdb_id": 81448,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "NR"
+        }
+      ]
+    }
+  }
+}

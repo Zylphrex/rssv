@@ -1,0 +1,207 @@
+{
+  "canonical_series_id": 937,
+  "title": "廉政行動 1994",
+  "english_title": "ICAC Investegation 1994",
+  "normalized_key": "廉政行動1994",
+  "md5": "dd0063f3c8b6b39d023f12e0b6040ca4",
+  "matched": true,
+  "query": "廉政行動 1994",
+  "query_source": "title",
+  "tmdb_id": 248074,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oFdrc5kiojGf4OLa0PdaQ8b9oHe.jpg",
+        "genre_ids": [],
+        "id": 248074,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "廉政行動1994",
+        "overview": "「廉政行動」由五個單元故事組成，描述廉政公署執法人員如何揭發各種貪汙罪行：\n\n《黑白道》- 廉政公署國際執法機構聯手掃毒和緝拿貪汙的海關執法人員；\n\n《俄羅斯輪盤》- 警務人員知法犯法，缺下貴利巨債，更與貴利集團同流合汙；最後，廉署人員揭發事件，將他拘捕；\n\n《人肉速遞》- 廉署人員追查移民局內貪汙黑手，搗破偷運妓女入境的賣淫集團；\n\n《珠芒》- 描寫廉署的前線工作者在工作上遭遇的矛盾和衝突，幾經掙紮最終仍肩負起肅貪倡廉的使命；\n\n《我是車王》- 香港犯罪集團以高科技偽造信用卡，四出撞騙，廉署人員勇破美國地下組織，擒拿幕後天才主腦。",
+        "popularity": 2.4105,
+        "poster_path": "/ktbevuGGPlDXhrdtjFUwL2tgRvw.jpg",
+        "first_air_date": "1994-01-02",
+        "softcore": false,
+        "name": "廉政行動 1994",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oFdrc5kiojGf4OLa0PdaQ8b9oHe.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1994-01-02",
+    "genres": [],
+    "homepage": "",
+    "id": 248074,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-01-02",
+    "last_episode_to_air": {
+      "id": 5190796,
+      "name": "我是車王",
+      "overview": "(大結局) 廉署李天等人調查用假卡行動，李天等查出假咭集團與基斯域酒店有關，發現酒店夜班經理盜取客戶個人資料，交豫 Mabel，但卻查不到 Mabel 再將資料交了給誰。調查員成功拘捕一用假咭之騙徒，得知與阿 Ben 有關。Ben 四出招攬商戶及騙徒；另方面，Victor 則繼續利用 Mabel 偷取資料。Ma Chai 從泰國帶造好之假咭到港與 Victor 交易，被廉署人員拘捕，Victor 逃脱。銀行部門主管 Brenda 被上司責罵，她查到偽卡集團在瑞士瘋狂購物，決與廉署展開行動。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-01-02",
+      "episode_number": 5,
+      "episode_type": "mid_season",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 248074,
+      "still_path": "/hPcF43WJM7bbzGtjG89Os89aW8W.jpg"
+    },
+    "name": "廉政行動 1994",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "廉政行動1994",
+    "overview": "「廉政行動」由五個單元故事組成，描述廉政公署執法人員如何揭發各種貪汙罪行：\n\n《黑白道》- 廉政公署國際執法機構聯手掃毒和緝拿貪汙的海關執法人員；\n\n《俄羅斯輪盤》- 警務人員知法犯法，缺下貴利巨債，更與貴利集團同流合汙；最後，廉署人員揭發事件，將他拘捕；\n\n《人肉速遞》- 廉署人員追查移民局內貪汙黑手，搗破偷運妓女入境的賣淫集團；\n\n《珠芒》- 描寫廉署的前線工作者在工作上遭遇的矛盾和衝突，幾經掙紮最終仍肩負起肅貪倡廉的使命；\n\n《我是車王》- 香港犯罪集團以高科技偽造信用卡，四出撞騙，廉署人員勇破美國地下組織，擒拿幕後天才主腦。",
+    "popularity": 2.4105,
+    "poster_path": "/ktbevuGGPlDXhrdtjFUwL2tgRvw.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "1994-01-02",
+        "episode_count": 5,
+        "id": 382065,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "",
+          "credit_id": "65e564fff706de0186c9a29d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "",
+          "credit_id": "65e56514278d8a0185c2bdf1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "",
+          "credit_id": "65e5652d9451e701875c36cb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "",
+          "credit_id": "65e5653a278d8a0185c2be85",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1006596,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "张国强",
+          "popularity": 1.4176,
+          "profile_path": "/ako7Cv49GuZfl4ew6sWOvBUqBug.jpg",
+          "character": "",
+          "credit_id": "65e5654744a424018611fba7",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "65e56557a672540185ad1fc6",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

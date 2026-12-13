@@ -1,0 +1,147 @@
+{
+  "canonical_series_id": 1252,
+  "title": "本周快閃人口",
+  "english_title": "Flash Trip Travelers",
+  "normalized_key": "本周快閃人口",
+  "md5": "5ae39e0ba54f8bc14db40f3b443776ca",
+  "matched": true,
+  "query": "本周快閃人口",
+  "query_source": "title",
+  "tmdb_id": 323693,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y4aWa9NfKQeuZVASmqvymwhriNu.jpg",
+        "genre_ids": [],
+        "id": 323693,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "本周快閃人口",
+        "overview": "「本周快閃人口」是一個讓觀眾感受一個另類旅遊的節目，我們將跟隨不同身份的人一同度過一個非凡的周末。這些人包括寵物店的買手、劍擊運動員的家長等等，他們每個人都有自己獨特的放假方式。他們的周末有別於一般人留在香港，而是選擇到海外渡過，當中有人因為偶像，也有人因為減壓而飛到外地。我將跟隨受訪者的「快閃」假期機會深入了解他們，並體驗他們所經歷的獨特周末。每個受訪者以兩集為單位透過主持人的視角，感受到不同人的生活方式觀察他們的在「快閃」當中的苦樂。同時受訪者也會帶領主持人去一些平日常去的地方，例如他們喜歡的咖啡店、偶像應援活動、比賽活動等。",
+        "popularity": 0.1752,
+        "poster_path": "/gOXoPQ4q0dCU6rLmYCV4b7FM9KY.jpg",
+        "first_air_date": "2025-01-31",
+        "softcore": false,
+        "name": "本周快閃人口",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/y4aWa9NfKQeuZVASmqvymwhriNu.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-31",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/flash-trip-travelers",
+    "id": 323693,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-04-25",
+    "last_episode_to_air": {
+      "id": 7313397,
+      "name": "日本快閃婚攝：神戶終章",
+      "overview": "《本周快閃人口》日本快閃婚攝三集企劃，喺第十三集迎接尾聲。Ranya 同婚禮攝影師 Zero 一齊去咗神戶睇景，順便當作旅行般探索城市。佢哋先去異人館感受異國風情，再到生田神社散步於周邊街道，感受神戶特有嘅浪漫氛圍。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-04-25",
+      "episode_number": 13,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 323693,
+      "still_path": "/pHUUgPHG8vRRudoplAqgDvA9bWH.jpg"
+    },
+    "name": "本周快閃人口",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "本周快閃人口",
+    "overview": "「本周快閃人口」是一個讓觀眾感受一個另類旅遊的節目，我們將跟隨不同身份的人一同度過一個非凡的周末。這些人包括寵物店的買手、劍擊運動員的家長等等，他們每個人都有自己獨特的放假方式。他們的周末有別於一般人留在香港，而是選擇到海外渡過，當中有人因為偶像，也有人因為減壓而飛到外地。我將跟隨受訪者的「快閃」假期機會深入了解他們，並體驗他們所經歷的獨特周末。每個受訪者以兩集為單位透過主持人的視角，感受到不同人的生活方式觀察他們的在「快閃」當中的苦樂。同時受訪者也會帶領主持人去一些平日常去的地方，例如他們喜歡的咖啡店、偶像應援活動、比賽活動等。",
+    "popularity": 0.1752,
+    "poster_path": "/gOXoPQ4q0dCU6rLmYCV4b7FM9KY.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-01-31",
+        "episode_count": 13,
+        "id": 518600,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/gOXoPQ4q0dCU6rLmYCV4b7FM9KY.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

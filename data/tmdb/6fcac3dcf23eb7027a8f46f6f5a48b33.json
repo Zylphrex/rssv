@@ -1,0 +1,249 @@
+{
+  "canonical_series_id": 636,
+  "title": "阳关道",
+  "english_title": "Demon's Path",
+  "normalized_key": "阳关道",
+  "md5": "6fcac3dcf23eb7027a8f46f6f5a48b33",
+  "matched": true,
+  "query": "阳关道",
+  "query_source": "title",
+  "tmdb_id": 88483,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ehoIaBNgisKRYh0EcbBob4hnGXf.jpg",
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 88483,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "陽關道",
+        "overview": "一念癲狂，一念地獄，三個互不相識，各走各路的殺人魔頭 - 劉帆（艾威）、程雲新（陳國邦）以及葛叔（詹瑞文），原以為可以隱姓埋名逃過法律制裁，豈料遇上一個能夠透過特殊裝置而可以看見死者臨終前 30 秒畫面的法醫何非（王貽興）、一個深諳茅山術數的道士周處基（劉翁）以及一班不懈輯兇的警探包括上司 Madam Kok（江若琳）、老探長馬叔（樓南光）、姐弟餘亦欣（楊淇）和餘亦琛（岑珈其）等，一眾捉魔特工抽絲剝繭聯手跨界追查真兇。這三個各懷鬼胎的兇手，為了阻止他們查出兇桉真相，竟站在同一陣線並再動殺機，掀起最血腥的正邪惡鬥。",
+        "popularity": 1.9055,
+        "poster_path": "/esucGUvwvpQqLrwhcU8w5sSqwiF.jpg",
+        "first_air_date": "2018-08-11",
+        "softcore": false,
+        "name": "陽關道",
+        "vote_average": 6.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ehoIaBNgisKRYh0EcbBob4hnGXf.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      25
+    ],
+    "first_air_date": "2018-08-11",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "",
+    "id": 88483,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-11-03",
+    "last_episode_to_air": {
+      "id": 1760315,
+      "name": "第 13 集",
+      "overview": "",
+      "vote_average": 7.0,
+      "vote_count": 1,
+      "air_date": "2018-11-03",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 25,
+      "season_number": 1,
+      "show_id": 88483,
+      "still_path": "/6kZEYEAf1yO4LA2NE24yVh126WG.jpg"
+    },
+    "name": "陽關道",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 213,
+        "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+        "name": "Netflix",
+        "origin_country": ""
+      },
+      {
+        "id": 4198,
+        "logo_path": "/7AvGS1q9vYjUs2GkVKnoypLC0nv.png",
+        "name": "Astro AEC",
+        "origin_country": "MY"
+      }
+    ],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "陽關道",
+    "overview": "一念癲狂，一念地獄，三個互不相識，各走各路的殺人魔頭 - 劉帆（艾威）、程雲新（陳國邦）以及葛叔（詹瑞文），原以為可以隱姓埋名逃過法律制裁，豈料遇上一個能夠透過特殊裝置而可以看見死者臨終前 30 秒畫面的法醫何非（王貽興）、一個深諳茅山術數的道士周處基（劉翁）以及一班不懈輯兇的警探包括上司 Madam Kok（江若琳）、老探長馬叔（樓南光）、姐弟餘亦欣（楊淇）和餘亦琛（岑珈其）等，一眾捉魔特工抽絲剝繭聯手跨界追查真兇。這三個各懷鬼胎的兇手，為了阻止他們查出兇桉真相，竟站在同一陣線並再動殺機，掀起最血腥的正邪惡鬥。",
+    "popularity": 1.9055,
+    "poster_path": "/esucGUvwvpQqLrwhcU8w5sSqwiF.jpg",
+    "production_companies": [
+      {
+        "id": 32823,
+        "logo_path": "/1IUZxCxM6iY6KZTJNfxhWjqHekS.png",
+        "name": "Astro",
+        "origin_country": "MY"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-08-11",
+        "episode_count": 13,
+        "id": 122295,
+        "name": "第 1 季",
+        "overview": "一念癲狂，一念地獄，三個互不相識，各走各路的殺人魔頭 - 劉帆（艾威）、程雲新（陳國邦）以及葛叔（詹瑞文），原以為可以隱姓埋名逃過法律制裁，豈料遇上一個能夠透過特殊裝置而可以看見死者臨終前 30 秒畫面的法醫何非（王貽興）、一個深諳茅山術數的道士周處基（劉翁）以及一班不懈輯兇的警探包括上司 Madam Kok（江若琳）、老探長馬叔（樓南光）、姐弟餘亦欣（楊淇）和餘亦琛（岑珈其）等，一眾捉魔特工抽絲剝繭聯手跨界追查真兇。這三個各懷鬼胎的兇手，為了阻止他們查出兇桉真相，竟站在同一陣線並再動殺機，掀起最血腥的正邪惡鬥。",
+        "poster_path": "/sm3ImpY2s6gtWl9chZbP6Y6LMB2.jpg",
+        "season_number": 1,
+        "vote_average": 7.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64441,
+          "known_for_department": "Acting",
+          "name": "詹瑞文",
+          "original_name": "詹瑞文",
+          "popularity": 1.0036,
+          "profile_path": "/hIsSzLZsOkBAbKcvSv6yCdMhpJ3.jpg",
+          "character": "",
+          "credit_id": "662716a1197de4017d2d0ddb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "662716cdcb6db50186b185a6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66010,
+          "known_for_department": "Acting",
+          "name": "陳國邦",
+          "original_name": "陳國邦",
+          "popularity": 2.0194,
+          "profile_path": "/o5wZEj3oS527cE4g1JdfVledphb.jpg",
+          "character": "",
+          "credit_id": "662716e6197de4017d2d0e7b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 118741,
+          "known_for_department": "Acting",
+          "name": "江若琳",
+          "original_name": "江若琳",
+          "popularity": 1.1815,
+          "profile_path": "/n4Lg27FNmDQBQperBHdJWIM4Yxr.jpg",
+          "character": "Madam Kwok",
+          "credit_id": "6627170c63d937014a71cf7c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 115495,
+          "known_for_department": "Acting",
+          "name": "楊淇",
+          "original_name": "楊淇",
+          "popularity": 1.3451,
+          "profile_path": "/dFhENeLfmDd3dmAnQmBe5t3lQFo.jpg",
+          "character": "",
+          "credit_id": "66271729258823017d936d56",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt9395448",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 360707,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "M18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        }
+      ]
+    }
+  }
+}

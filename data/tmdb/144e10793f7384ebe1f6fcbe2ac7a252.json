@@ -1,0 +1,367 @@
+{
+  "canonical_series_id": 1094,
+  "title": "京華春夢",
+  "english_title": "Yesterday's Glitter",
+  "normalized_key": "京華春夢",
+  "md5": "144e10793f7384ebe1f6fcbe2ac7a252",
+  "matched": true,
+  "query": "京華春夢",
+  "query_source": "title",
+  "tmdb_id": 109647,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kWbQ4ulEkMj9yXktGEeWVEcF7xA.jpg",
+        "genre_ids": [],
+        "id": 109647,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "京華春夢",
+        "overview": "金粉世家，亂世中愛恨皆轟轟烈烈。國務總理金鵬生有四子，其中以小兒子振西（劉松仁 飾）最為風流倜儻，靈氣逼人，又得金家上下寵愛有加。同時，振西的婚事在大家心中亦暗暗有打算。大軍閥之女洪麗珠（韓馬利 飾）和振西是眾人認定的天生一對。然而振西卻不買這位刁蠻大小姐的帳，與其屢屢爭執。真正讓振西傾心的，卻是純情平民女學生燕秋（汪明荃 飾）。\n\n燕秋雖出身貧寒，卻也不失傲骨，前去洪家求售名畫時遭到麗珠的百般挑剔。振西為了接近燕秋，搬到她的隔壁住下，只求與佳人能朝夕相見，伺機接近。燕秋終被其誠意打動，排除萬難進入了金家。不料，振西與燕秋感情的考驗才剛剛開始，門第之懸殊，貧富之落差，人心之險惡，均讓燕秋在金家中步步為艱，不知與振西情歸何處。\n\n©豆瓣",
+        "popularity": 5.8518,
+        "poster_path": "/nBqmtBy7ahZeROtsiwZfMh9DITb.jpg",
+        "first_air_date": "1980-05-26",
+        "softcore": false,
+        "name": "京華春夢",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 158747,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "vi",
+        "original_name": "京華春夢",
+        "overview": "",
+        "popularity": 0.1056,
+        "poster_path": "/aJfp61on3M9Xa2cwG5nunITL5st.jpg",
+        "first_air_date": "1980-03-05",
+        "softcore": false,
+        "name": "京華春夢",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kWbQ4ulEkMj9yXktGEeWVEcF7xA.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1980-05-26",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/yesterdaysglitter_102952/YESTERDAY'S-GLITTER/",
+    "id": 109647,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1980-06-27",
+    "last_episode_to_air": {
+      "id": 2491741,
+      "name": "第 25 集",
+      "overview": "振西暫寄身破窰中，冀能與維維相處幾天，燕秋硬著心腸不往看顧，但也常暗中使維維送食物與他。\n\n天氣驟變，振西瑟縮一角，雙目深陷，顯然病情沉重，在夢囈中他不斷呼喚著燕秋及維維的名字。\n\n江學舟與可兒接得振西來信，聯同賀母、金福齊來勸解燕秋，述説振西已覺悟前非，為尋找他們母子下落，已吃盡苦頭，希望燕秋原諒他的過錯，重新建立幸福家庭。\n\n眾往看望振西，燕秋堅不同往，學舟語重深長的對她説：自尊雖是重要，但如果獲得自尊的代價是無窮盡的痛苦，那是否值得呢？燕秋惘然望向窗外，痛苦矛盾。\n\n以後，劇情發展下去，燕秋與振西能否復合？\n\n振西會否被捕，判以殺人罪，他的病是否有危險呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1980-06-27",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 109647,
+      "still_path": null
+    },
+    "name": "京華春夢",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "京華春夢",
+    "overview": "金粉世家，亂世中愛恨皆轟轟烈烈。國務總理金鵬生有四子，其中以小兒子振西（劉松仁 飾）最為風流倜儻，靈氣逼人，又得金家上下寵愛有加。同時，振西的婚事在大家心中亦暗暗有打算。大軍閥之女洪麗珠（韓馬利 飾）和振西是眾人認定的天生一對。然而振西卻不買這位刁蠻大小姐的帳，與其屢屢爭執。真正讓振西傾心的，卻是純情平民女學生燕秋（汪明荃 飾）。\n\n燕秋雖出身貧寒，卻也不失傲骨，前去洪家求售名畫時遭到麗珠的百般挑剔。振西為了接近燕秋，搬到她的隔壁住下，只求與佳人能朝夕相見，伺機接近。燕秋終被其誠意打動，排除萬難進入了金家。不料，振西與燕秋感情的考驗才剛剛開始，門第之懸殊，貧富之落差，人心之險惡，均讓燕秋在金家中步步為艱，不知與振西情歸何處。\n\n©豆瓣",
+    "popularity": 5.8518,
+    "poster_path": "/nBqmtBy7ahZeROtsiwZfMh9DITb.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1980-05-26",
+        "episode_count": 25,
+        "id": 162516,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1UU63lWQIf1j0LQ8QrjzfNUT5Wy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "",
+          "credit_id": "5fa22a345a5ed000394d6753",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "",
+          "credit_id": "5fa22a470c1255003a2984b5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "金鹏",
+          "credit_id": "621b2f28176a9400438f3249",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132614,
+          "known_for_department": "Acting",
+          "name": "譚炳文",
+          "original_name": "譚炳文",
+          "popularity": 1.1566,
+          "profile_path": "/vMkyWN2xBSrbxTedO1fwcgwBxxe.jpg",
+          "character": "",
+          "credit_id": "642f95699a643500b6ce6414",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "642f957131032500e0dc23f5",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 998678,
+          "known_for_department": "Acting",
+          "name": "廖偉雄",
+          "original_name": "廖偉雄",
+          "popularity": 1.7992,
+          "profile_path": "/ardsrPTdd2qQsm0tW5WqEDu0hNl.jpg",
+          "character": "",
+          "credit_id": "642f959367203d0103d2c01f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "",
+          "credit_id": "642f95a16dea3a00d436afa6",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1199358,
+          "known_for_department": "Acting",
+          "name": "鄧碧雲",
+          "original_name": "鄧碧雲",
+          "popularity": 1.5136,
+          "profile_path": "/ll0IeCRUWagLZBlLcjIaSJd5vcW.jpg",
+          "character": "",
+          "credit_id": "642f95a895c0af01137077fc",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "642f95af3103250126968384",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415248,
+          "known_for_department": "Acting",
+          "name": "上官玉",
+          "original_name": "上官玉",
+          "popularity": 0.8853,
+          "profile_path": "/qkEC5JoYGQDrKjIa66Q2qMz9xRl.jpg",
+          "character": "",
+          "credit_id": "642f95bde92d830077f7734d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1285082,
+          "known_for_department": "Acting",
+          "name": "南紅",
+          "original_name": "南紅",
+          "popularity": 1.423,
+          "profile_path": "/qhFqUwlupveSWi8KOpJqwQLiGZD.jpg",
+          "character": "",
+          "credit_id": "642f95fa6dea3a0076bc5106",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "642f96261f98d101d36eaa5e",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "642f962d9a643500979c4ae1",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "",
+          "credit_id": "642f96399a643500b6ce6457",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a5d52de6b0a509210415",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

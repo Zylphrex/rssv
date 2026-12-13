@@ -1,0 +1,468 @@
+{
+  "canonical_series_id": 481,
+  "title": "飛虎之雷霆極戰",
+  "english_title": "Flying Tiger II",
+  "normalized_key": "飛虎之雷霆極戰",
+  "md5": "63a728ac33f01970754cc83a6df65bac",
+  "matched": true,
+  "query": "飛虎之雷霆極戰",
+  "query_source": "title",
+  "tmdb_id": 108969,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d7m18nolWTJRA8blzcpsPtCi7Ci.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 108969,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "飛虎之雷霆極戰",
+        "overview": "《飛虎之雷霆極戰》由樂易玲、查傳誼監制，查傳誼、鄧衍成、李惠民聯合執導，苗僑偉、黃宗澤、吳卓羲、LeePace、馬國明、吳啟華、汪明荃、蒙嘉慧、梁競徽、王敏德、姜大衞、陳山聰、張曦雯、蔡潔、苟藝慧、餘香凝、林嘉華、陳秀珠主演。該劇講述了面對生死血拼、聯場激戰，飛虎隊這班無畏英雄永遠都戰鬥在生死的最前線，不畏艱險，逐一擊破大型軍火交易、地下網絡交易、虛擬貨幣等案件，拼命保障市民安全的熱血故事. . . . . .",
+        "popularity": 8.7503,
+        "poster_path": "/y09xBaUBkXfVrKRiO8ka46m9Jts.jpg",
+        "first_air_date": "2019-09-06",
+        "softcore": false,
+        "name": "飛虎之雷霆極戰",
+        "vote_average": 8.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/d7m18nolWTJRA8blzcpsPtCi7Ci.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-09-06",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/flyingtiger20001_126889/Flying-Tiger-2/",
+    "id": 108969,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-10-17",
+    "last_episode_to_air": {
+      "id": 2416030,
+      "name": "第 30 集",
+      "overview": "家成希望獲特首授權到領事館進行交涉保護志斌，特首顧全人類安全而答應。朱議員和温海利用浩然的妹妹獲得證據打擊警隊特別小組，特首要求解散Ａ隊。家成安排志斌拍片公開一切，接著志斌被抓走，而要抓他的人竟然是…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-10-17",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 108969,
+      "still_path": null
+    },
+    "name": "飛虎之雷霆極戰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "飛虎之雷霆極戰",
+    "overview": "《飛虎之雷霆極戰》由樂易玲、查傳誼監制，查傳誼、鄧衍成、李惠民聯合執導，苗僑偉、黃宗澤、吳卓羲、LeePace、馬國明、吳啟華、汪明荃、蒙嘉慧、梁競徽、王敏德、姜大衞、陳山聰、張曦雯、蔡潔、苟藝慧、餘香凝、林嘉華、陳秀珠主演。該劇講述了面對生死血拼、聯場激戰，飛虎隊這班無畏英雄永遠都戰鬥在生死的最前線，不畏艱險，逐一擊破大型軍火交易、地下網絡交易、虛擬貨幣等案件，拼命保障市民安全的熱血故事. . . . . .",
+    "popularity": 8.7503,
+    "poster_path": "/y09xBaUBkXfVrKRiO8ka46m9Jts.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-09-06",
+        "episode_count": 30,
+        "id": 161562,
+        "name": "第 1 季",
+        "overview": "《飛虎之雷霆極戰》由樂易玲、查傳誼監制，查傳誼、鄧衍成、李惠民聯合執導，苗僑偉、黃宗澤、吳卓羲、LeePace、馬國明、吳啟華、汪明荃、蒙嘉慧、梁競徽、王敏德、姜大衞、陳山聰、張曦雯、蔡潔、苟藝慧、餘香凝、林嘉華、陳秀珠主演。該劇講述了面對生死血拼、聯場激戰，飛虎隊這班無畏英雄永遠都戰鬥在生死的最前線，不畏艱險，逐一擊破大型軍火交易、地下網絡交易、虛擬貨幣等案件，拼命保障市民安全的熱血故事. . . . . .",
+        "poster_path": "/xMwWyTB7qAW2tgBU6UpR88sapF6.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "Lok Ka Sing",
+          "credit_id": "61e04fbcc175b2008a6cfabc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Eddie Wong Gwok Dong",
+          "credit_id": "61e04fc3ffd44d001c0221f2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "Cheung Man Long",
+          "credit_id": "61e04fcaa0b6b50041a20dea",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Ting Ho Yin",
+          "credit_id": "61e04fd0cb30840098d83214",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Mo Yat Man",
+          "credit_id": "643a6447e3294302ebf9a979",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Jean Yau Ho Yuet / \"Agent J\"",
+          "credit_id": "643a642a8d22fc043cdeb321",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2067022,
+          "known_for_department": "Acting",
+          "name": "余香凝",
+          "original_name": "余香凝",
+          "popularity": 0.9974,
+          "profile_path": "/xCHEHTNBy8frk4w5riDpm2IodCp.jpg",
+          "character": "Yiu Ka Nam",
+          "credit_id": "61e04fe115dea00097a5a6bf",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25248,
+          "known_for_department": "Acting",
+          "name": "蒙嘉慧",
+          "original_name": "蒙嘉慧",
+          "popularity": 1.9554,
+          "profile_path": "/2PDxWwabY352CKmNul2CVZN0UEI.jpg",
+          "character": "Au Yeung Man Yi",
+          "credit_id": "61e04fd8cb30840098d8321e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Ho Chun",
+          "credit_id": "643a6424e8d0b41075cd7c4b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72095,
+          "known_for_department": "Acting",
+          "name": "李·佩斯",
+          "original_name": "Lee Pace",
+          "popularity": 3.7173,
+          "profile_path": "/eeTc0d2AX1vFYVxZ6Qw7qZpg4Tz.jpg",
+          "character": "Sam Collin / \"Agent S\"",
+          "credit_id": "69b138b9e2022bb54b84ac76",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175810,
+          "known_for_department": "Acting",
+          "name": "林嘉華",
+          "original_name": "林嘉華",
+          "popularity": 1.4483,
+          "profile_path": "/6NFvzxw3PXJj2QQ1ivzbbrYQ3fl.jpg",
+          "character": "Au Yeung Ching",
+          "credit_id": "643a646ce8d0b4100ccd7c3e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "Paul Poon",
+          "credit_id": "643a641ee3294304c8f9aafa",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173599,
+          "known_for_department": "Acting",
+          "name": "苟藝慧",
+          "original_name": "苟藝慧",
+          "popularity": 1.0943,
+          "profile_path": "/wRncXGJo3uTIh25vu0CTKuSHJ0P.jpg",
+          "character": "Yan Ting [wife of Ting Ho Yin]",
+          "credit_id": "643a644d091e6205335e0e16",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "Tong Wing Fei",
+          "credit_id": "643a646142f19f051b1e6c07",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "Or Man Ying",
+          "credit_id": "69b10b2d8ac6895634094106",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64896,
+          "known_for_department": "Acting",
+          "name": "王敏德",
+          "original_name": "王敏德",
+          "popularity": 1.9454,
+          "profile_path": "/k3iH4zPZ8faWEF5uJeiq7fTtg7p.jpg",
+          "character": "Brown",
+          "credit_id": "643a64308d22fc02ebdeb552",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Wong Chi Bun / \"Ben\"",
+          "credit_id": "69c7e7687760188baf0746d9",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "Wan Hoi",
+          "credit_id": "69b12e35f974e44f1784ac8b",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Wong Kwok Keung",
+          "credit_id": "643a646642f19f04c71e6d64",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "Lam Wai",
+          "credit_id": "643a647d42f19f049d1e6d06",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "Lee Chong Sing",
+          "credit_id": "643a6472e329430552f9a897",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "Tsui Wang Yip",
+          "credit_id": "643a6477e8d0b41047cd7cb2",
+          "order": 21
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3418588,
+          "known_for_department": "Camera",
+          "name": "黃瑋霖",
+          "original_name": "黃瑋霖",
+          "popularity": 0.3511,
+          "profile_path": "/pM2PWlAzNHO7CoDD5HyaNlVDCvY.jpg",
+          "credit_id": "6ade2f99b810fc9a6c865ad1",
+          "department": "Camera",
+          "job": "Assistant Camera"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 369228,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "飞虎之雷霆极战",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Flying Tiger II",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

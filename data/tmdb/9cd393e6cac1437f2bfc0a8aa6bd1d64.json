@@ -1,0 +1,609 @@
+{
+  "canonical_series_id": 995,
+  "title": "聊齋",
+  "english_title": "Dark Tales",
+  "normalized_key": "聊齋",
+  "md5": "9cd393e6cac1437f2bfc0a8aa6bd1d64",
+  "matched": true,
+  "query": "聊齋",
+  "query_source": "title",
+  "tmdb_id": 68678,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1hUFdErHlAT53F0QVgvrF97zkdN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 68678,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "聊齋",
+        "overview": "《聊齋》 （英文：Dark Tales），香港電視廣播有限公司古裝劇集，由港台兩地演員合演，於 1996 年 3 月 18 日至 5 月 3 日晚上 7:05 首播以國粵雙語播放，分六個單元，共 35 集，監制劉仕裕、周令剛，為無線電視首套於所有集數首播時配上中文字幕的劇集，總制作費超過 5000 萬港元，是當時有史以來最大投資的港劇，本劇曾於 1998 年 8 月 7 日在明珠台作首次重播，逢星期五晚上 8:30 播放一集，並以粵英雙語播放，及後於 2003 年、2008 年、2009 年、2012 年重播部分單元。\n\n《聊齋（貳）》（英語：Dark Tales II），香港無線電視翡翠台古裝劇集，於 1998 年 3 月 9 日首播，分八個單元，共 40 集，監制劉仕裕。2003 年，在翡翠台重播所有單元。2004 年才在中國內地以國語播放。及後於 2010 年和 2011 年，翡翠台重播本劇部分單元。",
+        "popularity": 17.0464,
+        "poster_path": "/znTYV42gAEvU1T279sYO0O5UvGg.jpg",
+        "first_air_date": "1996-03-18",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cPFRSZAa31OfrNYf9rtnXuS15Sx.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 98704,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋",
+        "overview": "山野荒郊，月隱星稀。一宅昏黃的燈籠自遠而今，冷寂的青燈下，幾多詭異離奇的故事悄然上演。樂善好施的美麗狐女辛十四娘、笑聲朗朗令人一見忘憂的嬰寧、為求得美人阿寶而砍斷六指的書生孫子楚、因無心的邀請而和猙獰的陸判交上朋友更換了心肝的朱兒旦、知恩圖報揮金如土的神異八大王、偷吃他人的鴨子渾身長滿鴨毛的懶漢、喜好杯中之物而和水鬼交上朋友的漁夫。一段段傳奇故事相繼上演，妖魔鬼怪、狐仙精靈，分不清説的究竟是人是怪。箇中深意，只留待看官品咂玩味……\n\n本片根據蒲松齡撰寫的文言文小説《聊齋志異》改編，擷取書中 47 個故事拍攝而成",
+        "popularity": 15.334,
+        "poster_path": "/eFqj5qV6fDcClsY0PGKPAARo9e2.jpg",
+        "first_air_date": "1987-01-01",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 9.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fgnkqPlBSI7QFk6JXtaU3fOK9uT.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 48361,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋志异",
+        "overview": "‌《聊齋志異系列》‌改編自蒲松齡的經典名著《聊齋志異》，通過一系列奇幻故事展現了人鬼之間的情感糾葛和奇幻冒險。《聊齋志異系列》以其奇幻的故事情節和深刻的情感描寫受到了觀眾的喜愛。該劇不僅再現了蒲松齡筆下的經典故事，還通過現代化的拍攝手法和演員的精彩表演，讓這些古老的故事煥發了新的生命力。",
+        "popularity": 19.2256,
+        "poster_path": "/rSFOuz06fZ3oz8YdlIeRgBkCXuc.jpg",
+        "first_air_date": "2005-02-05",
+        "softcore": false,
+        "name": "聊齋誌異",
+        "vote_average": 8.7,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 284200,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新聊斋",
+        "overview": "市井民間，奇詭異現。人妖神鬼通世故，花木鳥獸皆有靈。人有妖性，妖生人心。東方怪談經典再現，一卷《聊齋》，斷陰陽善惡，繪世間百態。",
+        "popularity": 5.6654,
+        "poster_path": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+        "first_air_date": "2026-12-16",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 9.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/saIEkPZAhOV9F5FxgSWjYTnO7Jf.jpg",
+        "genre_ids": [],
+        "id": 111305,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "聊齋志異",
+        "overview": "本劇分為五輯推出，故事均摘取自小説家蒲松齡膾炙人口之作「聊齋志異」的精華部份。這五輯故事包括有：畫皮、花姑子、三生、姬生及伍秋月等。故事借鬼異事件諷諭人性、 描述宿世恩怨、以及揭開宮廷鬥爭內幕。",
+        "popularity": 2.2954,
+        "poster_path": "/hmzfhMSlQOjiye0LOWJbWVfMZz7.jpg",
+        "first_air_date": "1988-01-04",
+        "softcore": false,
+        "name": "聊齋志異",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/250nawGm00KnmxpuVYkEWa0Ikij.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 122697,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋新编",
+        "overview": "《聊齋新編》是由黃祖權、藍志偉、麥炳華、譚朗昌共同執導，韓雪、陳龍、喬振宇、柯佳嬿、王燦、李金銘、林佑威、胡可、李宗翰、白歆惠領銜主演的古裝神話電視劇。\n\n本劇取材自蒲松齡的短篇小説集《聊齋誌異》，由六個獨立成篇的單元組成，《陸判》中陶嶽明愛逾生死舉行冥婚，《乾坤》中謝靈兒攜手忻方平衝破魔域，《恆娘》中被妖蠱惑的恆娘因愛成恨，《聯鎖》中女鬼聯鎖為愛香消玉殞，《葉生》中貓妖皇后冒天下大不韙保愛人血脈，《綠衣女》中於璟愛上美豔螳螂綠珠。",
+        "popularity": 7.7251,
+        "poster_path": "/rMLwnL1Zvf5vzmCgWiGFdhLSoYl.jpg",
+        "first_air_date": "2015-05-05",
+        "softcore": false,
+        "name": "聊齋新編",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 262496,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋贰",
+        "overview": "《聊齋（貳）》（英語：Dark Tales II），香港無線電視翡翠台古裝劇集，於 1998 年 3 月 9 日首播，分八個單元，共 40 集，監制劉仕裕。2004 年才在中國內地以普通話播放。及後於 2010 年和 2011 年，翡翠台重播本劇部分單元。劇集分為八個詭異動人的人鬼狐仙故事，寫盡世情變幻無常，包括：描寫世人信誓旦旦之愛情經不起考驗的「綠野飛仙」；講述狐鬼鬥法、正邪難辨的「魅影靈狐」；警惕世人平凡是福的「陸判奇譚」；闡述人、仙相戀、不離不棄的「花醉紅塵」；導出好心有好報的「陰差陽錯」；描寫母慈子孝、倫理親情的「鬼母痴兒」；寓意驕兵必敗的「斬妖神劍」；及細味浪漫愛情的「隔世追情」等",
+        "popularity": 3.8189,
+        "poster_path": "/9n5IzPxN2KLYx2FrcUBOk4ikCb8.jpg",
+        "first_air_date": "1998-03-09",
+        "softcore": false,
+        "name": "聊齋貳",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uhzU5pLgY0iiHo9KSA2bdtKcuiH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 41907,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋奇女子",
+        "overview": "本劇集分為《聯城》、《俠女》、《辛十四娘》、《宦娘》四個篇章組成，通過幾位奇女子富有傳奇色彩的命運，講述了四段悽美動人的奇幻故事。《聯城》講述書香世家之後聯城與窮書生喬生之間的悽美愛情故事；《俠女》講述俠女與顧相如間的愛恨情仇；《辛十四娘》則講述了一段狐仙辛十四娘與凡人馮生間感天動地的人狐之戀；《宦娘》講述千金小姐趙宦娘與當紅小生温如春因父母不同意而決定雙雙殉情的悲情故事。",
+        "popularity": 5.7558,
+        "poster_path": "/s4yKly5IzI8ROwG7BOCgptFQMAe.jpg",
+        "first_air_date": "2007-07-17",
+        "softcore": false,
+        "name": "聊齋奇女子",
+        "vote_average": 6.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/35GJxXbCHc87ZOzrHVDvAdongHs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 124485,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "情陷聊斋·倩女幽魂",
+        "overview": "《情陷聊齋》是由晶藝電影事業有限公司、霍爾果斯環星影視傳媒有限公司出品，王晶擔任監製、編劇，羅俊偉執導，邱意濃、何浩文、劉騰遠、林子聰、葉項明、甄琪、雲千千主演系列網劇，於 2021 年 4 月 28 日在優酷全網獨播。",
+        "popularity": 2.4332,
+        "poster_path": "/5ZRUIqdB4EJKSm77npRBGhY6own.jpg",
+        "first_air_date": "2021-04-28",
+        "softcore": false,
+        "name": "情陷聊齋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 253922,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊齋",
+        "overview": "",
+        "popularity": 0.3933,
+        "poster_path": "/8C5c69v40g7YatWCqGUggCFuHL6.jpg",
+        "first_air_date": "1988-01-01",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nhP7UPL059QGqe0uJgAyj0hnDNN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107749,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "花姑子",
+        "overview": "三百年的修行換取一年的人間真愛，人鬼殊途的悲劇，蕩氣回腸的情緣，跨越陰陽兩界的青紗幔影。安幼輿是個心地善良的窮書生。一日，他在山上採擷奇花異草時，突然遇到縣太爺之子熊大成等人為取麝香。正在圍捕三只香獐子。安幼輿力勸放生未果，竟不惜以身相護。這遇險的三只獐子，正是修煉成精的花姑子一家。花姑子從此對安幼輿留下了深刻的印象。好友馬子才見安幼輿所繪富家千金鍾素秋的仕女圖栩栩如生，告知安幼輿如去參加鍾素秋之父──鍾雲山所舉辦的詩畫選婿，絕對技壓群雄。安幼輿以無法高攀為由推拒。沒想到，那幅畫裏的素秋竟活生生地從畫上消失。漸漸地，素秋的手上、頸背上多了幾塊瘀青。誰都想不到，這竟是畫中素秋在街上遊蕩遭無賴糾纏，與人大打出手的緣故。安幼輿為救小獐子再次與熊大成對峙。不巧又遇上牛肝、朱肺等強盜來襲。花姑子用計寫了一封給縣太爺的勒贖信交給他們，並為了不使謊言被拆穿。施法讓熊大成變成豬，暫時待在豬圈裏。最後花姑子安排安幼輿逃跑，沒想到安幼輿在逃跑前還不忘要救小獐子。花姑子深受感動。安幼輿好不容易逃出寶箱寨，卻又遇上蛇精水三娘。花姑子趁水三娘不注意，偷取蛇精的元丹。熊大成一身狼狽地回到熊府，縣令熊雄將所有壞事歸諸在安幼輿身上，將他押入大牢。花姑子從章叟和陶醉的對話偷聽到安幼輿被關的消息，急忙要陶醉幫忙，並告知這些事都是因她而起。花姑子路見不平，和畫中素秋遇上寶箱寨的那幫強盜，兩人將強盜們收歸為手下，打劫官餉濟弱扶貧。隊官向熊雄一口咬定犯人就是鍾素秋。公堂誤判，鍾素秋也被押入大牢！花姑子回家，章叟和陶醉對她興師問罪，這才知道自己闖下大禍，也才知道原來畫中素秋是安幼輿的傑作。陶醉因而質問安幼輿，為何所畫的人物竟會成真，安幼輿丈二金剛摸不著頭腦，面對陶醉的指控，只有自責自己的畫竟然害了鍾素秋。安幼輿將被行刑，花姑子和陶醉在最後一刻趕到。陶醉使用“傀儡大法”藉熊雄之口解除安幼輿的死刑。",
+        "popularity": 3.7283,
+        "poster_path": "/q5xV45HuvlaWYNoiYpo8eawkZUg.jpg",
+        "first_air_date": "2004-04-04",
+        "softcore": false,
+        "name": "聊齋之花姑子",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9ziYs66EQwWEyNejckMEeRJSRJa.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 123462,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋先生",
+        "overview": "該劇再現了蒲松齡坎坷曲折的人生軌跡與《聊齋志異》的創作過程。\n\n該劇以蒲松齡的苦樂人生為縱軸主線，以他的精神生活為橫向鋪墊，將家中賢妻劉五可與夢中情人傅雪倩交替其中，大千世界各色人等與鬼狐靈界一一攝入，百態神韻，個性鮮明。除蒲松齡之奇異神採之外，還有賢妻之賢，情人之美，紅蓮之豔，燕子之烈，女狐之情，華妖之媚，以及學台的清明，安察使的荒唐，縣令的愚蠢，經承的狡詐，紛紛交織在蒲氏的坎坷命運之中。",
+        "popularity": 2.7912,
+        "poster_path": "/kY0xIgSBTjo3bNlLkWn8wJC4TGi.jpg",
+        "first_air_date": "1998-01-01",
+        "softcore": false,
+        "name": "聊齋先生",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bUZ0w4Jeo7aSdmC2yxRrTAUpIjJ.jpg",
+        "genre_ids": [],
+        "id": 251030,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋",
+        "overview": "《聊齋電視系列片》又名《聊齋》，是中國內地的一部大型古裝電視系列劇，由福建電視台編劇李棟於 1987 年初提出設想（注：長期以來流傳的“1986 版”説法錯誤），得到台長俞月亭批准，之後成立錄製總部，並由福建電視台和南昌影視創作研究所於 1987 年下半年正式開始拍攝，1988 年 9 月第一批劇集播出，邊拍邊播，到 1990 年 10 月拍攝結束。劇集以蒲松齡的小説《聊齋志異》為題材，薈萃了廣為流傳、膾炙人口的 50 個左右生動故事",
+        "popularity": 0.4101,
+        "poster_path": "/eDG1bn1Y3WuDMJ1fqYyyfdtGhnI.jpg",
+        "first_air_date": "1988-09-01",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 123458,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋之龙飞相公",
+        "overview": "龍飛相公, 本名戴潛，生就一副眉清目秀的娃娃臉，武藝高強，是武林奇人童無忌的愛徒，為人忠義仁厚，一身俠氣天，本可以成為受人敬重的一代豪俠。只是當時天理國奸臣當道、國將不國，為了國家利益，他不得不捨小義成大仁，甘受忍辱負重之痛，在師傅的密切安排下混入黑道武林，與師傅一明一暗保衞朝廷，一生的命運也因此有了翻天覆地的改變。他無法再堂堂正正地做個行俠仗義的英雄，既然卧底黑道就得有個黑道人的風格，要想立足保命建立聲望就得付出血的代價，於湖上又多了個殺人如麻的江洋大盜。他自然成為正義白道的眼中釘，尤其被黑禁衣衞都衞關山嶽所不容；而邪惡的黑道卻把他當傳奇人物般對待，可是又有誰知道這令不少人聞風喪膽的大魔頭內心的煎熬與痛楚。只有他自己最清楚，那些成為他劍下亡魂的人表面看似道貌岸然，實則都是背地裏作奸犯科的偽君子，他們身處白道心卻暗無天日，都是天理不容之人，自然該殺！可他呢，盡管身處黑道地獄，一顆正義心卻如皓月皎潔，做的是正義之事為的是精忠國家，卻不得不背上一世罵名。孰黑孰白，又豈是真有條涇渭分明的界線呢？可國賊一日不除，他就一日無法還原清白之身，這條路走得再艱辛也得走到國家撥開陰霾見陽光的那天……",
+        "popularity": 3.8384,
+        "poster_path": "/hdYh4dQ9qOblBUujKodHsToYYpI.jpg",
+        "first_air_date": "2004-09-01",
+        "softcore": false,
+        "name": "聊齋之龍飛相公",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 244208,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋",
+        "overview": "聊齋。。。。。。。。。。。。。。。。",
+        "popularity": 0.0222,
+        "poster_path": null,
+        "first_air_date": "1991-03-01",
+        "softcore": false,
+        "name": "聊齋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/t2k3DzNlFd8BC61DGtRs8wVzbDF.jpg",
+        "genre_ids": [],
+        "id": 220038,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新三味聊斋",
+        "overview": "2018 騰訊視頻新三味聊齋",
+        "popularity": 1.1297,
+        "poster_path": "/3DJIpI6S83yq2XFbQco1akkobNW.jpg",
+        "first_air_date": "2018-05-19",
+        "softcore": false,
+        "name": "新三味聊齋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 115859,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋喜剧系列",
+        "overview": "《聊齋志異》中有許多歌頌性喜劇，蒲松齡在傳承傳統的基礎上，突破了以前歌頌性喜劇的內容、主題和藝術手法的限制，將我國的歌頌性喜劇藝術向前推薦了一大步。電視劇《聊齋喜劇系列》拍攝於 94 年, 選取了其中 9 篇故事進行改編拍攝。",
+        "popularity": 1.0617,
+        "poster_path": "/uIccZR7DuM0qRRMG43fQHSoT4B2.jpg",
+        "first_air_date": "1994-10-05",
+        "softcore": false,
+        "name": "聊齋喜劇系列",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rtOgH1ZPbih9XQldekNaQC1Ccbs.jpg",
+        "genre_ids": [
+          10765
+        ],
+        "id": 135983,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "情陷聊斋·画皮",
+        "overview": "王生與夫人蓉殷佳偶天成，人人稱羨。城中發生多起兇殺案，屍骨皆被撕去人皮。王生奉命追查，救下受傷少女小靈，並帶至家中。不料小靈卻是妖後練危手下的狐妖，想以美色引誘王生，進而盜取千年琥珀，以稱霸人間。然而小靈生性善良，不願傷害王生夫妻。練危奪去小靈皮囊，扮成小靈攪亂王家。王生與蓉殷關係受到嚴峻考驗…",
+        "popularity": 1.3925,
+        "poster_path": "/xMOwpHA0yXhmuP8VAqGMrVvdqWU.jpg",
+        "first_air_date": "2021-05-05",
+        "softcore": false,
+        "name": "情陷聊齋·畫皮",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nFDkML0kX1lw4zKyYgysayJq0Wz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 122301,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "鄉野傳奇之大黑蛾",
+        "overview": "相傳大黑蛾纏著鄔家長子，令他們患上蛾喉症而死。柳如湄父親為傳言反對如湄與鄔家齊成婚不果，父女關係決裂。駱孟梵大夫表面關愛仁慈，背裏卻策劃對付鄔家的復仇大計，加上他暗戀如湄多年，遂趁如湄兒子的滿月宴時，要求愛他的虎妞施法操控大黑蛾來襲擊鄔家。事後，鄔母將孫兒送走，逃避大黑蛾的纏擾。孟梵誓要拆散如湄與家齊，豈料虎妞查出孟梵的真正身分及其母與鄔家結怨的真相，可惜孟梵執迷不悟，終釀成不可挽救的結局。",
+        "popularity": 1.3368,
+        "poster_path": "/tsj1ycwtSnkT8Simvw5psdZwHzn.jpg",
+        "first_air_date": "1998-01-01",
+        "softcore": false,
+        "name": "鄉野傳奇之大黑蛾",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 48246,
+        "origin_country": [],
+        "original_language": "en",
+        "original_name": "Liao Zhai 3",
+        "overview": "",
+        "popularity": 0.0197,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "Liao Zhai 3",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 20
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1hUFdErHlAT53F0QVgvrF97zkdN.jpg",
+    "created_by": [
+      {
+        "id": 117751,
+        "credit_id": "6556417267b61345cb4e4e59",
+        "name": "蒲松齡",
+        "original_name": "蒲松龄",
+        "gender": 2,
+        "profile_path": "/4hKJ9qjEJUrywBqRHnmTM4mf9Ed.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1996-03-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/darktales_102592/Dark-Tales/",
+    "id": 68678,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1998-05-01",
+    "last_episode_to_air": {
+      "id": 2015334,
+      "name": "斬妖神劍（5）",
+      "overview": "晶知被兩識穿身分，設計調走陽，伺機殺兩。子引陽到花家莊，雷神以為子乃晶假扮，道出二人合謀對付陽，晶趕至，子露出狐尾，陽帶晶離去。雷神欲汙辱子，兩拚死阻止，幸爺爺們合力救子。\n\n晶假扮被狐妖所傷，陽以神劍上的神珠相救，神劍如廢鐵，晶現出原形，欲殺陽，子至，惜不敵晶，子爺爺們拚盡全力，神珠彈回神劍上，晶變成子，陽不知如何下手，子抱住晶撲向神劍，二人同歸於盡，陽後悔莫及。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1998-05-01",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 2,
+      "show_id": 68678,
+      "still_path": "/3q3ivr6ZFyMen7gb6EKvlh35ier.jpg"
+    },
+    "name": "聊齋",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 75,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "聊齋",
+    "overview": "《聊齋》 （英文：Dark Tales），香港電視廣播有限公司古裝劇集，由港台兩地演員合演，於 1996 年 3 月 18 日至 5 月 3 日晚上 7:05 首播以國粵雙語播放，分六個單元，共 35 集，監制劉仕裕、周令剛，為無線電視首套於所有集數首播時配上中文字幕的劇集，總制作費超過 5000 萬港元，是當時有史以來最大投資的港劇，本劇曾於 1998 年 8 月 7 日在明珠台作首次重播，逢星期五晚上 8:30 播放一集，並以粵英雙語播放，及後於 2003 年、2008 年、2009 年、2012 年重播部分單元。\n\n《聊齋（貳）》（英語：Dark Tales II），香港無線電視翡翠台古裝劇集，於 1998 年 3 月 9 日首播，分八個單元，共 40 集，監制劉仕裕。2003 年，在翡翠台重播所有單元。2004 年才在中國內地以國語播放。及後於 2010 年和 2011 年，翡翠台重播本劇部分單元。",
+    "popularity": 17.0464,
+    "poster_path": "/znTYV42gAEvU1T279sYO0O5UvGg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-03-18",
+        "episode_count": 35,
+        "id": 81952,
+        "name": "第 1 季",
+        "overview": "聊齋之流光情劫（魯公女）\n\n聊齋之俠女田郎（田七郎）\n\n聊齋之翁婿鬥法（長亭）\n\n聊齋之秋月還陽（伍秋月）\n\n聊齋之狐仙報恩（小翠）\n\n聊齋之古劍幽靈（金生色）",
+        "poster_path": "/uI5XES2T13MC8DN9WqmMUEy4rmw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1998-03-09",
+        "episode_count": 40,
+        "id": 130854,
+        "name": "第 2 季",
+        "overview": "八個詭異動人的人鬼狐仙故事，寫盡世情變幻無常，包括：描寫世人信誓旦旦之愛情經不起考驗的「綠野飛仙」；講述狐鬼鬥法、正邪難辨的「魅影靈狐」；警惕世人平凡是福的「陸判奇譚」；闡述人、仙相戀、不離不棄的「花醉紅塵」；導出好心有好報的「陰差陽錯」；描寫母慈子孝、倫理親情的「鬼母痴兒」；寓意驕兵必敗的「斬妖神劍」；及細味浪漫愛情的「隔世追情」等",
+        "poster_path": "/1hvurQiBRJ1RiQy6WgJllwBicVt.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1642960,
+          "known_for_department": "Writing",
+          "name": "梁劍豪",
+          "original_name": "梁劍豪",
+          "popularity": 0.2061,
+          "profile_path": null,
+          "credit_id": "65564404d051d900e329b809",
+          "department": "Writing",
+          "job": "Story Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1498965,
+          "known_for_department": "Writing",
+          "name": "梁詠梅",
+          "original_name": "梁詠梅",
+          "popularity": 0.2856,
+          "profile_path": "/hDWuUI1Dfczc74DcX1gnVo8Fcx0.jpg",
+          "credit_id": "65564292b5400214d27b6056",
+          "department": "Writing",
+          "job": "Story Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1188920,
+          "known_for_department": "Directing",
+          "name": "劉仕裕",
+          "original_name": "劉仕裕",
+          "popularity": 0.6204,
+          "profile_path": "/vUr3F0MjGvdJLD0RWTSd4N7XJL3.jpg",
+          "credit_id": "6556450953866e00ff076aab",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "聊齋",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

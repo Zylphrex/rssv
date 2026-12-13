@@ -1,0 +1,327 @@
+{
+  "canonical_series_id": 587,
+  "title": "心冤",
+  "english_title": "Stained",
+  "normalized_key": "心冤",
+  "md5": "a9003c137b9715c3d03072edde737ce1",
+  "matched": true,
+  "query": "心冤",
+  "query_source": "title",
+  "tmdb_id": 88448,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gcy9iiA0XTZ8VIdxQyKOeA0pnO7.jpg",
+        "genre_ids": [
+          80,
+          10759,
+          18,
+          9648
+        ],
+        "id": 88448,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "心冤",
+        "overview": "失蹤督察劉偉義最近被捲入幾宗黑警事件，留下他的妻子寶督察應對負責調查的警官祁督察。與此同時，香港發生了多宗怪異殘暴的罪案，引二人不知不覺中踏入黑警組織設下的高超陷阱。",
+        "popularity": 2.1287,
+        "poster_path": "/wbaf2Y5pa7NT9KD54blI08ik7Ae.jpg",
+        "first_air_date": "2019-01-07",
+        "softcore": false,
+        "name": "心冤",
+        "vote_average": 5.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cO465Q9k6upxpXbZAYLTKE0Vl9L.jpg",
+        "genre_ids": [
+          10766,
+          18
+        ],
+        "id": 52858,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "ปิ่นอนงค์",
+        "overview": "冰娜儂（皮查雅·瓦塔那蒙迪裏 Pechaya Wattanamontri 飾）是身份低微的廚孃的女兒，母女兩人生活在蘇的家中，受盡了這位苛刻又刻薄的女主人的欺侮和壓迫。因為寄人籬下的尷尬身份，冰娜儂從來都沒有反抗過蘇。很快，蘇便結婚了，她嫁給了一名富有的農場主，過上了養尊處優的優渥生活。蘇將冰娜儂和她的母親帶到了新家，並指派冰娜儂成為了自己的侄子亞的傭人。很久之前，亞就深深的愛上了單純善良的冰娜儂，這次重逢讓兩人之間的感情再度升級。可是，亞即將出國深造，面對註定的分離，冰娜儂決定守在家中，等待亞的學成歸來。哪知道，這僅僅是一切的開始",
+        "popularity": 2.97,
+        "poster_path": "/wTAe83jbQvkdTiCuERsGdaT9BV9.jpg",
+        "first_air_date": "2012-06-15",
+        "softcore": false,
+        "name": "偷心俏冤家",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f16DxUHa4blV9XPvE6TD0lpQYs4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 15279,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "學警雄心",
+        "overview": "鍾立文和韋柏翹同期考入警校，二人一個性格衝動一個固執，不可能成為朋友的二人因為都對教官李文升反感而站在統一陣線。文升對學員要求嚴格，學員怨聲載天。然而隨著大家的進步，漸漸明白文升是為自己好。立文遇上女賊阿花，對她產生好感，阿花全家做賊，雖然自己認為這是不對的也仍然難以啟齒。柏翹與同學 fiona 互生情愫，而 fiona 家境優渥，柏翹的自尊心讓二人關係忽冷忽熱。這時柏翹發現文升原來是自己的親生父親，就是二十年前拋棄自己母子的人，打擊甚大。\n\n這些年輕人都要承受生活的考驗，才能在警校和人生的道路上，順利畢業。",
+        "popularity": 23.4831,
+        "poster_path": "/4LCwiwmWFMAJdLlgeaFcJN5UZr5.jpg",
+        "first_air_date": "2005-04-11",
+        "softcore": false,
+        "name": "學警雄心",
+        "vote_average": 8.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/loQXf6omNULNmMbILdFf2ydNpPS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 298917,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "ปิ่นอนงค์",
+        "overview": "",
+        "popularity": 1.8436,
+        "poster_path": "/n1LC9gJG2Lcuw4D980mIpnbtLjo.jpg",
+        "first_air_date": "2026-03-06",
+        "softcore": false,
+        "name": "ปิ่นอนงค์",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 4
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gcy9iiA0XTZ8VIdxQyKOeA0pnO7.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2019-01-07",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.disneyplus.com/zh-hans/series/stained/4mNdo2XPHV4n",
+    "id": 88448,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-03-04",
+    "last_episode_to_air": {
+      "id": 2634266,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-03-04",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 90,
+      "season_number": 1,
+      "show_id": 88448,
+      "still_path": null
+    },
+    "name": "心冤",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 791,
+        "logo_path": "/vdDLFYlbeQmrQpvxbIroRyYuIrJ.png",
+        "name": "STAR Chinese Channel",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "心冤",
+    "overview": "失蹤督察劉偉義最近被捲入幾宗黑警事件，留下他的妻子寶督察應對負責調查的警官祁督察。與此同時，香港發生了多宗怪異殘暴的罪案，引二人不知不覺中踏入黑警組織設下的高超陷阱。",
+    "popularity": 2.1287,
+    "poster_path": "/wbaf2Y5pa7NT9KD54blI08ik7Ae.jpg",
+    "production_companies": [
+      {
+        "id": 48198,
+        "logo_path": null,
+        "name": "FIC (Hong Kong)",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-01-07",
+        "episode_count": 10,
+        "id": 122235,
+        "name": "第 1 季",
+        "overview": "失蹤督察劉偉義最近被捲入幾宗黑警事件。",
+        "poster_path": "/il7ftHHDeSTfR8F7rlszvQPl63s.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 5.5,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "Lau Wai Yi",
+          "credit_id": "5cb355610e0a2626cec8b122",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 84205,
+          "known_for_department": "Acting",
+          "name": "惠英紅",
+          "original_name": "惠英紅",
+          "popularity": 4.4689,
+          "profile_path": "/38Z4n6fkNme4hbcbpIGk1pdBzYt.jpg",
+          "character": "Bo Fei Fung",
+          "credit_id": "5cb3551e9251411ed62190f5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 931254,
+          "known_for_department": "Acting",
+          "name": "謝君豪",
+          "original_name": "謝君豪",
+          "popularity": 2.1255,
+          "profile_path": "/SYQGPfPjfsMKaMcTvB3WjuAT0Q.jpg",
+          "character": "Kei Tak Sing",
+          "credit_id": "5cb3553cc3a3683c26b01f1c",
+          "order": 2
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146083,
+          "known_for_department": "Writing",
+          "name": "葉念琛",
+          "original_name": "葉念琛",
+          "popularity": 0.9477,
+          "profile_path": "/us6xkotkMTR1KlUcqqXMisGsCXz.jpg",
+          "credit_id": "5cb354f39251412fad279879",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146083,
+          "known_for_department": "Writing",
+          "name": "葉念琛",
+          "original_name": "葉念琛",
+          "popularity": 0.9477,
+          "profile_path": "/us6xkotkMTR1KlUcqqXMisGsCXz.jpg",
+          "credit_id": "63283c38dcb6a3007dd9f135",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3418588,
+          "known_for_department": "Camera",
+          "name": "黃瑋霖",
+          "original_name": "黃瑋霖",
+          "popularity": 0.3511,
+          "profile_path": "/pM2PWlAzNHO7CoDD5HyaNlVDCvY.jpg",
+          "credit_id": "6ade2f64ef03e2e49365c605",
+          "department": "Camera",
+          "job": "Digital Imaging Technician"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10351872",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 348979,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "心冤",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-MA"
+        }
+      ]
+    }
+  }
+}

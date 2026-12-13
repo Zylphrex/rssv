@@ -1,0 +1,246 @@
+{
+  "canonical_series_id": 1394,
+  "title": "傾家‧入宅",
+  "english_title": "Can I Follow You Home?",
+  "normalized_key": "傾家入宅",
+  "md5": "b9b6167f351a51867fd5b4cece935a89",
+  "matched": true,
+  "query": "傾家‧入宅",
+  "query_source": "title",
+  "tmdb_id": 325588,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yq0VmtS2tCTYodzpsuzx0cgzB71.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 325588,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "傾家‧入宅",
+        "overview": "",
+        "popularity": 0.5931,
+        "poster_path": "/pYKsFvUz4VnTGbw45L7318ziiJl.jpg",
+        "first_air_date": "2025-08-25",
+        "softcore": false,
+        "name": "傾家‧入宅",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yq0VmtS2tCTYodzpsuzx0cgzB71.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-08-25",
+    "genres": [
+      {
+        "id": 10767,
+        "name": "脱口秀"
+      }
+    ],
+    "homepage": "",
+    "id": 325588,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-15",
+    "last_episode_to_air": {
+      "id": 7391195,
+      "name": "第 4 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-15",
+      "episode_number": 4,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 325588,
+      "still_path": null
+    },
+    "name": "傾家‧入宅",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 7692,
+        "logo_path": null,
+        "name": "TVB Plus",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "傾家‧入宅",
+    "overview": "",
+    "popularity": 0.5931,
+    "poster_path": "/pYKsFvUz4VnTGbw45L7318ziiJl.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-08-25",
+        "episode_count": 4,
+        "id": 522717,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4cKSpxvyFZqJYIgbzzagjW9PbLx.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025329,
+          "known_for_department": "Acting",
+          "name": "陳若思",
+          "original_name": "陳若思",
+          "popularity": 0.493,
+          "profile_path": "/bRABLEkn3ZwVVpieb1NhpWPN7rj.jpg",
+          "character": "",
+          "credit_id": "6a310103d83d5fec2abbfc40",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025333,
+          "known_for_department": "Acting",
+          "name": "廖慧儀",
+          "original_name": "廖慧儀",
+          "popularity": 0.5082,
+          "profile_path": "/cGW2Fhszz6lIj6mIBFjI3RrcNMw.jpg",
+          "character": "",
+          "credit_id": "6a31031166ed45695a743dfd",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025336,
+          "known_for_department": "Acting",
+          "name": "胡美貽",
+          "original_name": "胡美貽",
+          "popularity": 0.4887,
+          "profile_path": "/gDn8hnx7eiyVIxAasY2idmWcOfI.jpg",
+          "character": "",
+          "credit_id": "6a310329f29c426850744021",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196136,
+          "known_for_department": "Acting",
+          "name": "何泳芍",
+          "original_name": "何泳芍",
+          "popularity": 0.4588,
+          "profile_path": "/hebijgeuSkJzOlFSu1nq0FgGmg.jpg",
+          "character": "",
+          "credit_id": "6a31033d92bbdaeb9fcf013b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3616693,
+          "known_for_department": "Acting",
+          "name": "莊韻澄",
+          "original_name": "莊韻澄",
+          "popularity": 0.2673,
+          "profile_path": "/klMjerlBPofcktYRd3YSEzDzhhr.jpg",
+          "character": "",
+          "credit_id": "6a3103c7fcc5d539b8ff891d",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "倾家·入宅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "倾家入宅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "傾家·入宅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "傾家入宅",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Can I Follow You Home",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

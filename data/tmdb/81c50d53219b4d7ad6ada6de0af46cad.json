@@ -1,0 +1,151 @@
+{
+  "canonical_series_id": 230,
+  "title": "被出軌的人",
+  "english_title": "Trick Or Cheat",
+  "normalized_key": "被出軌的人",
+  "md5": "81c50d53219b4d7ad6ada6de0af46cad",
+  "matched": true,
+  "query": "被出軌的人",
+  "query_source": "title",
+  "tmdb_id": 311866,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gzG5WO0hy6SimyP8oQmDNqPpKVD.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 311866,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "cn",
+        "original_name": "被出軌的人",
+        "overview": "TVB A.I.生成短劇：設計師NICOLE婚姻失色，卻在丈夫GEORGE出軌同事EMILY後冷靜離婚，眾人以為她是受害者。直到她搬入新的公寓，真相才浮現——原來一切早已是她精心佈局。耳環、香水、聚會，全是誘餌。她真的是被背叛的人，還是操控命運的獵人?",
+        "popularity": 0.2088,
+        "poster_path": "/wgiVjVU08KmBKNFDQ6Ab1Q2i3UR.jpg",
+        "first_air_date": "2026-01-19",
+        "softcore": false,
+        "name": "被出軌的人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gzG5WO0hy6SimyP8oQmDNqPpKVD.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-01-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/trickorcheat0002_145385/%E8%A2%AB%E5%87%BA%E8%BB%8C%E7%9A%84%E4%BA%BA/",
+    "id": 311866,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-02-05",
+    "last_episode_to_air": {
+      "id": 6888659,
+      "name": "第 11 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-02-05",
+      "episode_number": 11,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 1,
+      "season_number": 1,
+      "show_id": 311866,
+      "still_path": null
+    },
+    "name": "被出軌的人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 11,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "cn",
+    "original_name": "被出軌的人",
+    "overview": "TVB A.I.生成短劇：設計師NICOLE婚姻失色，卻在丈夫GEORGE出軌同事EMILY後冷靜離婚，眾人以為她是受害者。直到她搬入新的公寓，真相才浮現——原來一切早已是她精心佈局。耳環、香水、聚會，全是誘餌。她真的是被背叛的人，還是操控命運的獵人?",
+    "popularity": 0.2088,
+    "poster_path": "/wgiVjVU08KmBKNFDQ6Ab1Q2i3UR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-01-19",
+        "episode_count": 11,
+        "id": 496208,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/dDE7GhJaIZPOBYhdqZKrUGlYT2A.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

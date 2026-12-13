@@ -1,0 +1,279 @@
+{
+  "canonical_series_id": 25,
+  "title": "地獄大狀",
+  "english_title": "Hell Barrister",
+  "normalized_key": "地獄大狀",
+  "md5": "b9583eeecdc9681497af1841f767388c",
+  "matched": true,
+  "query": "地獄大狀",
+  "query_source": "title",
+  "tmdb_id": 304862,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zK09u5Fp5vg0FWxRz2JGdkfUFZ6.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 304862,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "地獄大狀",
+        "overview": "仇人多過親人的大狀邱蔭蔭突然被襲暈倒，醒來時發現自己已在陰間之中。閰羅王宣佈她做事太陰騭，折壽四十年，以三十歲之齡香消玉殞！罪孽甚重的她被拉去地獄受刑之際，居然遇上已死富翁石松向閰王買起蔭蔭，讓她重返陽間當其律師，確保其遺產依照遺願分配！  死過翻生的蔭蔭化身「地獄大狀」，除了被鬼上身外，還不斷穿梭陰陽兩界，以死者角度見證爭產的光怪陸離，親歷活人把死人激到「從棺材彈起」的荒謬情景，到底遺產的意義，是祝福，或是詛咒？  除了要幫鬼打官司外，蔭蔭亦要找出殺她的兇手，努力化解以前累積的孽障，以換取留在陽間更多時間。向來嗜財如命，與人關係疏離，把所有感情都變成交易的蔭蔭，經歷各種追悔莫及的生死相隔後，也想重新好好做人，好好戀愛，可惜發現自己已時間無多…",
+        "popularity": 3.0909,
+        "poster_path": "/wve1eExQDvT6ZyoNJHzseqvgc2J.jpg",
+        "first_air_date": "2026-10-05",
+        "softcore": false,
+        "name": "地獄大狀",
+        "vote_average": 6.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zK09u5Fp5vg0FWxRz2JGdkfUFZ6.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/hell-barrister",
+    "id": 304862,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-22",
+    "last_episode_to_air": {
+      "id": 7951494,
+      "name": "地獄大狀",
+      "overview": "蔭蔭與閰王合作成功，賢斌的努力亦沒有白費，蔭蔭重返陽間保護姨媽，二人終於冰釋前嫌，繼續留在陽間當「地獄大狀」…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-10-22",
+      "episode_number": 14,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 304862,
+      "still_path": "/581T69xsGTRAW3WLpT0Sae7oopj.jpg"
+    },
+    "name": "地獄大狀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "地獄大狀",
+    "overview": "仇人多過親人的大狀邱蔭蔭突然被襲暈倒，醒來時發現自己已在陰間之中。閰羅王宣佈她做事太陰騭，折壽四十年，以三十歲之齡香消玉殞！罪孽甚重的她被拉去地獄受刑之際，居然遇上已死富翁石松向閰王買起蔭蔭，讓她重返陽間當其律師，確保其遺產依照遺願分配！  死過翻生的蔭蔭化身「地獄大狀」，除了被鬼上身外，還不斷穿梭陰陽兩界，以死者角度見證爭產的光怪陸離，親歷活人把死人激到「從棺材彈起」的荒謬情景，到底遺產的意義，是祝福，或是詛咒？  除了要幫鬼打官司外，蔭蔭亦要找出殺她的兇手，努力化解以前累積的孽障，以換取留在陽間更多時間。向來嗜財如命，與人關係疏離，把所有感情都變成交易的蔭蔭，經歷各種追悔莫及的生死相隔後，也想重新好好做人，好好戀愛，可惜發現自己已時間無多…",
+    "popularity": 3.0909,
+    "poster_path": "/wve1eExQDvT6ZyoNJHzseqvgc2J.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      },
+      {
+        "id": 2135,
+        "logo_path": "/jGaDO6Tl9OWWlcPCbIQC98NmiyQ.png",
+        "name": "Milkyway Image",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-10-05",
+        "episode_count": 14,
+        "id": 483300,
+        "name": "第 1 季",
+        "overview": "仇人多過親人的大律師邱蔭蔭突然遇襲，彌留之間，遇上已死富翁，受委託重返陽間當他的律師處理遺產！蔭蔭死過翻生幫鬼打官司，見證爭產的光怪陸離，親歷活人把死人激到「從棺材彈起」的荒謬情景，遺產的意義，到底是祝福，或是詛咒？",
+        "poster_path": "/aTKfKmNyjQmUd3QOcWFY06oxu8a.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3006564,
+          "known_for_department": "Acting",
+          "name": "林愷鈴",
+          "original_name": "林愷鈴",
+          "popularity": 0.6915,
+          "profile_path": null,
+          "character": "Yau Yam-yam",
+          "credit_id": "6909ca5fcb9cc8db12f5fdd7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3630519,
+          "known_for_department": "Acting",
+          "name": "魏浚笙",
+          "original_name": "魏浚笙",
+          "popularity": 0.7208,
+          "profile_path": "/grk6LRFpGoQ4pO6psukuuKdjgWB.jpg",
+          "character": "Kam jin-ban",
+          "credit_id": "6909ca6db0c552006082ac83",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "Yamara ja",
+          "credit_id": "6909ca82af70aed7db70c98e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2862160,
+          "known_for_department": "Acting",
+          "name": "伍詠詩",
+          "original_name": "伍詠詩",
+          "popularity": 1.1683,
+          "profile_path": "/k0amUCr6Sj1eK5dnaOJmL4A4tv0.jpg",
+          "character": "Ma si-ming",
+          "credit_id": "6909ca942c4209b66482adc1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1616010,
+          "known_for_department": "Acting",
+          "name": "潘燦良",
+          "original_name": "潘燦良",
+          "popularity": 0.7256,
+          "profile_path": "/82ZXp6V6KSPFhS83HiwqccipoDC.jpg",
+          "character": "Ma gwan-hou",
+          "credit_id": "6909caa0fa428086054137ef",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "Sek sung",
+          "credit_id": "6acad6c83234ea67edbc8875",
+          "order": 5
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3528736,
+          "known_for_department": "Production",
+          "name": "朱淑儀",
+          "original_name": "朱淑儀",
+          "popularity": 0.3493,
+          "profile_path": "/2Mq0u5LOiwe9X8pBcmMomxHf5N.jpg",
+          "credit_id": "6955e913ea3d701aabcbe24c",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5305389,
+          "known_for_department": "Writing",
+          "name": "何靜怡",
+          "original_name": "何靜怡",
+          "popularity": 0.2804,
+          "profile_path": null,
+          "credit_id": "6955e91b8a85ab385774f708",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5305389,
+          "known_for_department": "Writing",
+          "name": "何靜怡",
+          "original_name": "何靜怡",
+          "popularity": 0.2804,
+          "profile_path": null,
+          "credit_id": "6afabd34d83752215b6d0c3f",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt39309884",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

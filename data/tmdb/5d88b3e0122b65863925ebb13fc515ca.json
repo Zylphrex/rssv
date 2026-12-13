@@ -1,0 +1,186 @@
+{
+  "canonical_series_id": 1262,
+  "title": "趁而家去東京偷食...譜!",
+  "english_title": "Stolen Taste Of Tokyo",
+  "normalized_key": "趁而家去東京偷食譜",
+  "md5": "5d88b3e0122b65863925ebb13fc515ca",
+  "matched": true,
+  "query": "趁而家去東京偷食...譜!",
+  "query_source": "title",
+  "tmdb_id": 227323,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bSsVzvwZWK7NfFZ0yODPCc1Tq3D.jpg",
+        "genre_ids": [
+          10764,
+          99
+        ],
+        "id": 227323,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "趁而家去東京偷食...譜！",
+        "overview": "東京堪稱美食天堂！國民美食炸豬扒、港人最愛的鰻魚飯、日式唐揚炸雞……選擇多不勝數！\n\n主持胡美貽 (Nicole)、陳若思 (Amber) 每集介紹一款東京在地美食，走訪在食物選材或烹調方式上各具特色的「人氣」食店，「偷取」師傅的美味秘笈！\n\n炮製鰻魚飯，關東的「蒸燒」與關西的「地燒」風味有何不同？炸雞要金黃香脆而不油膩，有什麼竅門？帶出選食材、烹調技巧以至調味的要點，讓一眾「日本控」在家亦能炮製出正宗日本菜！",
+        "popularity": 0.5964,
+        "poster_path": "/obJgoA6VWEERFMEnsDwLQjv2XD4.jpg",
+        "first_air_date": "2023-05-22",
+        "softcore": false,
+        "name": "趁而家去東京偷食. . . 譜！",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bSsVzvwZWK7NfFZ0yODPCc1Tq3D.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-05-22",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      },
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/stolentasteoftokyo_138529/",
+    "id": 227323,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-05-31",
+    "last_episode_to_air": {
+      "id": 4498731,
+      "name": "茶碗蒸",
+      "overview": "熱騰騰的茶碗蒸給人幸福感覺，是日式料理不可或缺的前菜！兩位主持先到高級料理餐廳品嚐又甜又滑的茶碗蒸，每一口都嚐到高湯的鮮味！用昆布、鰹魚熬煮的高湯慢慢加入蛋汁中，1 比 1 的完美比例可令雞蛋更水嫩，再加入豆皮則滑上加滑；蒸的時候鋪上紙巾，可防止倒汗水滴進茶碗影響味道！另一間店的招牌菜是鮮味十足的松葉蟹茶碗蒸，用鰹魚粉煮成高湯後，切記要先放於冰上降温才加進蛋汁；高湯還可與蟹肉一起熬煮芡汁，增加蟹肉鮮味！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-05-31",
+      "episode_number": 8,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 227323,
+      "still_path": null
+    },
+    "name": "趁而家去東京偷食. . . 譜！",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "趁而家去東京偷食...譜！",
+    "overview": "東京堪稱美食天堂！國民美食炸豬扒、港人最愛的鰻魚飯、日式唐揚炸雞……選擇多不勝數！\n\n主持胡美貽 (Nicole)、陳若思 (Amber) 每集介紹一款東京在地美食，走訪在食物選材或烹調方式上各具特色的「人氣」食店，「偷取」師傅的美味秘笈！\n\n炮製鰻魚飯，關東的「蒸燒」與關西的「地燒」風味有何不同？炸雞要金黃香脆而不油膩，有什麼竅門？帶出選食材、烹調技巧以至調味的要點，讓一眾「日本控」在家亦能炮製出正宗日本菜！",
+    "popularity": 0.5964,
+    "poster_path": "/obJgoA6VWEERFMEnsDwLQjv2XD4.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-05-22",
+        "episode_count": 8,
+        "id": 342742,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/obJgoA6VWEERFMEnsDwLQjv2XD4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025336,
+          "known_for_department": "Acting",
+          "name": "胡美貽",
+          "original_name": "胡美貽",
+          "popularity": 0.4887,
+          "profile_path": "/gDn8hnx7eiyVIxAasY2idmWcOfI.jpg",
+          "character": "",
+          "credit_id": "6472fa2d9ae6130146681388",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4025329,
+          "known_for_department": "Acting",
+          "name": "陳若思",
+          "original_name": "陳若思",
+          "popularity": 0.493,
+          "profile_path": "/bRABLEkn3ZwVVpieb1NhpWPN7rj.jpg",
+          "character": "",
+          "credit_id": "6472fa33a199a60116c75cc8",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "canonical_series_id": 408,
+  "title": "超能使者",
+  "english_title": "I've Got The Power",
+  "normalized_key": "超能使者",
+  "md5": "15a4e9cdded54f4fa6a5965f62d02f9b",
+  "matched": true,
+  "query": "超能使者",
+  "query_source": "title",
+  "tmdb_id": 213236,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dBg7GCEBWHsUBE3p5LRwRFzBBAH.jpg",
+        "genre_ids": [
+          10765,
+          10759
+        ],
+        "id": 213236,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "超能使者",
+        "overview": "鍾孝年、喬若嵐，與高勇互不相識，一場車禍，劫後餘生的他們竟獲得了神奇的異能！\n\n孝年與丁淑敏是對恩愛小夫妻，孝年本打算用異能為自己謀福利，但被正義感十足的若嵐影響，懂得利用異能幫助他人，卻因此得罪了犯罪頭目賀慶隆，更禍及身邊好友柯翠屏、高守和契爺袁家富。\n\n雖然遇上重重危機，幸得身份神秘的韋瑞琦出手相救。孝年等人為了正義，聯同瑞琦面對慶隆這個大敵，展開聯番惡鬥，卻無奈地把好友張健威拉進漩渦之中，更惹來殺身之禍！\n\n異能讓平凡的人變成不平凡，是恩賜？還是魔咒？抑或是上天刻意的安排，讓他們成為正義的使者？",
+        "popularity": 6.5717,
+        "poster_path": "/2HeKfb9o2jQJbUBbALPAPH2uHWb.jpg",
+        "first_air_date": "2022-10-31",
+        "softcore": false,
+        "name": "超能使者",
+        "vote_average": 7.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dJ1yXMxNnYUEBEPoJBK7bmtewmL.jpg",
+        "genre_ids": [
+          16,
+          10762
+        ],
+        "id": 34766,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "魔動王グランゾート",
+        "overview": "2050 年，一隻怪獸進入月球後使月球有空氣，從此地球上的部分人類移居到月球。2100 年，一位名為遙大地的少年，在抽獎中贏得前往月球旅行的機票。遊覽月球時，偶遇「長耳族人」的魔法師婆婆及其孫女，幫忙組合魔動器期間被幻母發現是傳説中挑選駕駛「地隱俠」的「大地與炎之魔動戰士」而開始旅程。\n\n踏上命運般的旅途，尋找另外兩位魔動戰士，分別為駕駛「風飄俠」的「風之魔動戰士」加士，以及駕駛「水捲俠」的「水之魔動戰士」拉比。一同為了打倒「邪動族」拯救月底世界「勒倫魔地」而戰的冒險故事就此展開。",
+        "popularity": 17.6785,
+        "poster_path": "/lz9RyzVytKWmB06i4MYt7Ee3aqr.jpg",
+        "first_air_date": "1989-04-07",
+        "softcore": false,
+        "name": "魔動王",
+        "vote_average": 8.6,
+        "vote_count": 14
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dBg7GCEBWHsUBE3p5LRwRFzBBAH.jpg",
+    "created_by": [
+      {
+        "id": 1680238,
+        "credit_id": "63592e7f665408007e0bef79",
+        "name": "文偉鴻",
+        "original_name": "文偉鴻",
+        "gender": 2,
+        "profile_path": "/1sg3ACbMe8G9R3FS8qtJP0h11TT.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-10-31",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/ivegotthepower_136935/I've-Got-The-Power/",
+    "id": 213236,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-12-02",
+    "last_episode_to_air": {
+      "id": 4033303,
+      "name": "- 異能人陷險境命懸一線",
+      "overview": "(大結局) 慶隆偷襲孝年等人，幸得援兵及時出手制止。若嵐入院，孝年趁機求婚。大戰過後，眾人早已筋疲力盡……另一邊廂，瑞琦的情況依舊，健威感到無力之際，及後竟閃過孝年會在袁叔飯堂遇險的畫面！原來慶隆發現一事，用以脅逼孝年等人就範……異能人再次陷於險境，健威匆匆趕至欲救眾人，但孝年與高勇的狀況已不復當年勇，異能失效，命懸一線……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-12-02",
+      "episode_number": 25,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 213236,
+      "still_path": "/g5iSGBgieei1v5sTHeWeQ96oCHg.jpg"
+    },
+    "name": "超能使者",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "超能使者",
+    "overview": "鍾孝年、喬若嵐，與高勇互不相識，一場車禍，劫後餘生的他們竟獲得了神奇的異能！\n\n孝年與丁淑敏是對恩愛小夫妻，孝年本打算用異能為自己謀福利，但被正義感十足的若嵐影響，懂得利用異能幫助他人，卻因此得罪了犯罪頭目賀慶隆，更禍及身邊好友柯翠屏、高守和契爺袁家富。\n\n雖然遇上重重危機，幸得身份神秘的韋瑞琦出手相救。孝年等人為了正義，聯同瑞琦面對慶隆這個大敵，展開聯番惡鬥，卻無奈地把好友張健威拉進漩渦之中，更惹來殺身之禍！\n\n異能讓平凡的人變成不平凡，是恩賜？還是魔咒？抑或是上天刻意的安排，讓他們成為正義的使者？",
+    "popularity": 6.5717,
+    "poster_path": "/2HeKfb9o2jQJbUBbALPAPH2uHWb.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-10-31",
+        "episode_count": 25,
+        "id": 314110,
+        "name": "第 1 季",
+        "overview": "鍾孝年 (陳展鵬飾)、喬若嵐 (唐詩詠飾)，與高勇 (陳山聰飾) 互不相識， 一場車禍，劫後餘生的他們竟獲得了神奇的異能！\n\n孝年與丁淑敏 (劉佩玥飾) 是對恩愛小夫妻，孝年本打算用異能為自己謀福利，但被正義感十足的若嵐影響，懂得利用異能幫助他人，卻因此得罪了犯罪頭目賀慶隆 (歐瑞偉飾)，更禍及身邊好友柯翠屏 (劉穎鏇飾)、高守 (林子善飾) 和契爺袁家富 (張國強飾)。\n\n雖然遇上重重危機，幸得身份神秘的韋瑞琦 (王君馨飾) 出手相救。孝年等人為了正義，聯同瑞琦面對慶隆這個大敵，展開聯番惡鬥，卻無奈地把好友張健威 (沈震軒飾) 拉進漩渦之中，更惹來殺身之禍！\n\n異能讓平凡的人變成不平凡，是恩賜？還是魔咒？抑或是上天刻意的安排，讓他們成為正義的使者？",
+        "poster_path": "/2HeKfb9o2jQJbUBbALPAPH2uHWb.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Kiu Yeuk-lam",
+          "credit_id": "63592ce9ea7b0e007a408bc2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Chung Hau-nin",
+          "credit_id": "63592cf963d937009b126aa2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "Wai Shui-kei",
+          "credit_id": "63592d1b15959f007a5859b5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Ko Yung",
+          "credit_id": "63592d5a308131008498dee2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "Or Tsui-ping /  \"Open\"",
+          "credit_id": "63592d7ea13533008184ce19",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "Ko Shau",
+          "credit_id": "636fac0021621b00b49ebad2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "Cheung Kin Wai",
+          "credit_id": "6900f29588566afd952768e2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Ding Shuk-man",
+          "credit_id": "63592d6831644b007a1c2d0b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Wai Ka-ho",
+          "credit_id": "636fac351684f70077367f33",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386073,
+          "known_for_department": "Acting",
+          "name": "伍樂怡",
+          "original_name": "Kelly Ng",
+          "popularity": 0.105,
+          "profile_path": "/8HQyZz0S60nPEZi93aNhRWsyGYi.jpg",
+          "character": "Tan Yuk Kuen / \"Ah Qi\"",
+          "credit_id": "68f868bcaf588915afd3b9b5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "Ho Hing Lung",
+          "credit_id": "6900eef7d13717ce402ab3d0",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1680238,
+          "known_for_department": "Directing",
+          "name": "文偉鴻",
+          "original_name": "文偉鴻",
+          "popularity": 0.6741,
+          "profile_path": "/1sg3ACbMe8G9R3FS8qtJP0h11TT.jpg",
+          "credit_id": "63592dd3e894a6007e23fc92",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 426644,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "超能使者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "I've Got The Power",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

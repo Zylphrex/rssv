@@ -1,0 +1,388 @@
+{
+  "canonical_series_id": 692,
+  "title": "一切從失踪開始",
+  "english_title": "The Unexpected",
+  "normalized_key": "一切從失踪開始",
+  "md5": "d3c95fd2961125d7d1e3c20180a4c479",
+  "matched": true,
+  "query": "一切從失踪開始",
+  "query_source": "title",
+  "tmdb_id": 109961,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/faYSdpH4bYmT7jlZgupTR9xni2A.jpg",
+        "genre_ids": [],
+        "id": 109961,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "一切從失蹤開始",
+        "overview": "警匪推理劇《一切從失蹤開始》，故事懸疑緊張，劇情佈局巧妙，引人入勝！陳冬晴（陳美琪）在無意間撞破一宗驚人的謀殺案，從此離奇失蹤。其夫張偉聰（劉松仁）為追查愛妻下落，因而揭發了一宗又一宗的驚人謀殺案件. . . . . .",
+        "popularity": 4.3917,
+        "poster_path": "/enBXDzCfIATuoqWsqtgH0NasB3b.jpg",
+        "first_air_date": "1995-10-16",
+        "softcore": false,
+        "name": "一切從失蹤開始",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/faYSdpH4bYmT7jlZgupTR9xni2A.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1995-10-16",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/unexpectedthe_117590/THE-UNEXPECTED/",
+    "id": 109961,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1995-11-10",
+    "last_episode_to_air": {
+      "id": 3176767,
+      "name": "第 20 集",
+      "overview": "兇徒挾持聰，生無奈投降。方被扣留，但仍死口不認。生翻看錄影帶，見慧放一些東西入花盆內，生尋得電腦磁碟，正式拘捕泰。泰通知牛，牛殺聰後趕到警署救泰，生拚命追趕至一船廠，生寡不敵眾，幸聰及時出現，泰束手就擒。蘭、清無罪釋放。泰被控多項罪名，但仍絕不言悔。泰吊頸自殺，蘭趕到醫院探望，坦言原諒父親一切罪過。聰、清有情人終成眷屬，一起到美生活。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1995-11-10",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109961,
+      "still_path": null
+    },
+    "name": "一切從失蹤開始",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "一切從失蹤開始",
+    "overview": "警匪推理劇《一切從失蹤開始》，故事懸疑緊張，劇情佈局巧妙，引人入勝！陳冬晴（陳美琪）在無意間撞破一宗驚人的謀殺案，從此離奇失蹤。其夫張偉聰（劉松仁）為追查愛妻下落，因而揭發了一宗又一宗的驚人謀殺案件. . . . . .",
+    "popularity": 4.3917,
+    "poster_path": "/enBXDzCfIATuoqWsqtgH0NasB3b.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-10-16",
+        "episode_count": 20,
+        "id": 162963,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/x3AiXVvRuPTeAtbb1FVBn6vq7AQ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "",
+          "credit_id": "642f0f11724de101118d2f43",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 979045,
+          "known_for_department": "Acting",
+          "name": "關詠荷",
+          "original_name": "關詠荷",
+          "popularity": 1.4553,
+          "profile_path": "/43nk9kqjGHOD0itdrYsNY67ee08.jpg",
+          "character": "",
+          "credit_id": "642f0f1dd036b600bd293720",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "",
+          "credit_id": "642f0f259661fc01131b5340",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "",
+          "credit_id": "642f0f2d4544af009a5d8821",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "642f0f3ad036b60126920043",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "642f0f420e597b00e2e5e3d7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407528,
+          "known_for_department": "Acting",
+          "name": "梁榮忠",
+          "original_name": "梁榮忠",
+          "popularity": 1.7394,
+          "profile_path": "/c1zeeZX5wUbpccJARI6Tx81HaxC.jpg",
+          "character": "",
+          "credit_id": "642f0f50894ed600e82f75f4",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1365929,
+          "known_for_department": "Acting",
+          "name": "陳美琪",
+          "original_name": "陳美琪",
+          "popularity": 1.3456,
+          "profile_path": "/v1D3ivMbCKcLr5Md2XclhtCZnAu.jpg",
+          "character": "",
+          "credit_id": "642f0f5f0e597b00e2e5e3e0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1374622,
+          "known_for_department": "Acting",
+          "name": "吳詠紅",
+          "original_name": "吳詠紅",
+          "popularity": 1.0579,
+          "profile_path": "/91j4W8sKUjxl5khiFsAFFOYOKTr.jpg",
+          "character": "",
+          "credit_id": "642f0f9b4544af00bdabd0c2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "",
+          "credit_id": "642f0fa3d036b600bd29376c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "642f0fab9661fc00f4575f59",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 96546,
+          "known_for_department": "Directing",
+          "name": "楚原",
+          "original_name": "楚原",
+          "popularity": 2.0925,
+          "profile_path": "/bmIprwCgrGQPU07oBpBu5Yt9emw.jpg",
+          "character": "",
+          "credit_id": "642f0fb49661fc0097104e80",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "642f0fbb12425c00b79a3a32",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3547534,
+          "known_for_department": "Acting",
+          "name": "伍文生",
+          "original_name": "伍文生",
+          "popularity": 0.4698,
+          "profile_path": "/tL7Ls5uwqnJplzaEmTm2tIeAZMH.jpg",
+          "character": "",
+          "credit_id": "642f0fc3d036b6010390765d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "642f0fcf9661fc01131b5387",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671097,
+          "known_for_department": "Acting",
+          "name": "黃成想",
+          "original_name": "黃成想",
+          "popularity": 0.6117,
+          "profile_path": "/tSLxGdqRsHBFErCJjZcF5JqDCCN.jpg",
+          "character": "",
+          "credit_id": "642f0fd90e597b0105e4d9a9",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "642f0fe4d036b60098b0fe8f",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1629651,
+          "known_for_department": "Acting",
+          "name": "戴耀明",
+          "original_name": "戴耀明",
+          "popularity": 0.7499,
+          "profile_path": "/ku4p1yclQIXzhKFhy2UkLk5b45e.jpg",
+          "character": "",
+          "credit_id": "642f0fef9661fc01131b5399",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Unexpected",
+          "type": "Drama"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

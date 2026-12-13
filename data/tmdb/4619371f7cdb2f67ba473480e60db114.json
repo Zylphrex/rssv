@@ -1,0 +1,257 @@
+{
+  "canonical_series_id": 1131,
+  "title": "Hands Up",
+  "english_title": "",
+  "normalized_key": "handsup",
+  "md5": "4619371f7cdb2f67ba473480e60db114",
+  "matched": true,
+  "query": "Hands Up",
+  "query_source": "title",
+  "tmdb_id": 290930,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10764
+        ],
+        "id": 290930,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "Apink: Put Your Hands Up",
+        "overview": "",
+        "popularity": 2.5967,
+        "poster_path": "/dzj8SmiBV82NZh1lB9hK2UfKcTF.jpg",
+        "first_air_date": "2017-09-15",
+        "softcore": false,
+        "name": "Apink: Put Your Hands Up",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10762
+        ],
+        "id": 306506,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "Hands Up",
+        "overview": "",
+        "popularity": 0.0582,
+        "poster_path": "/zJAIKH1Vsji0BOiCkBvIfO2Xb0l.jpg",
+        "first_air_date": "2021-08-13",
+        "softcore": false,
+        "name": "Hands Up",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2017-09-15",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 290930,
+    "in_production": true,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2017-11-10",
+    "last_episode_to_air": {
+      "id": 6217901,
+      "name": "第 9 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-11-10",
+      "episode_number": 9,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 15,
+      "season_number": 1,
+      "show_id": 290930,
+      "still_path": null
+    },
+    "name": "Apink: Put Your Hands Up",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2433,
+        "logo_path": "/3QgR8CpG0bA7PzXw3qcvWOSpKZD.png",
+        "name": "V LIVE",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "Apink: Put Your Hands Up",
+    "overview": "",
+    "popularity": 2.5967,
+    "poster_path": "/dzj8SmiBV82NZh1lB9hK2UfKcTF.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-03-23",
+        "episode_count": 1,
+        "id": 455420,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-09-15",
+        "episode_count": 9,
+        "id": 455417,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/dzj8SmiBV82NZh1lB9hK2UfKcTF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1528085,
+          "known_for_department": "Acting",
+          "name": "尹普美",
+          "original_name": "윤보미",
+          "popularity": 1.4606,
+          "profile_path": "/aKAh22ZATJn4uFTaAVoqpcjjM6L.jpg",
+          "character": "Self",
+          "credit_id": "681cab9155e00b37e488c268",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1528091,
+          "known_for_department": "Acting",
+          "name": "吳夏榮",
+          "original_name": "오하영",
+          "popularity": 1.2105,
+          "profile_path": "/9WZ17ye26cZ9hMhbZ7PwWRvQR4K.jpg",
+          "character": "Self",
+          "credit_id": "681cab9e15cf8a210c0b2a35",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1257603,
+          "known_for_department": "Acting",
+          "name": "鄭恩地",
+          "original_name": "정은지",
+          "popularity": 2.3786,
+          "profile_path": "/omS5dArrZFSj6mFy0FfbhHzHMGi.jpg",
+          "character": "Self",
+          "credit_id": "681caba7561ec31a5c01e954",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1528090,
+          "known_for_department": "Acting",
+          "name": "金南珠",
+          "original_name": "김남주",
+          "popularity": 1.0199,
+          "profile_path": "/pJ5qOYzapFDqyeA774vj5wuWc39.jpg",
+          "character": "Self",
+          "credit_id": "681cabb041c91d7b2f88c21a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398347,
+          "known_for_department": "Acting",
+          "name": "樸初瓏",
+          "original_name": "박초롱",
+          "popularity": 1.287,
+          "profile_path": "/rh0eSheVzeCPBmHIJY1jHGKxMWB.jpg",
+          "character": "Self",
+          "credit_id": "681cabb88fd3cdb1cdc1db84",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1493897,
+          "known_for_department": "Acting",
+          "name": "孫娜恩",
+          "original_name": "손나은",
+          "popularity": 2.1443,
+          "profile_path": "/sc27bY7VuG90lH0IqMn0BmHPgjO.jpg",
+          "character": "Self",
+          "credit_id": "681cabc111dbb86f3eb1c969",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

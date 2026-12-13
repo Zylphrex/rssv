@@ -1,0 +1,460 @@
+{
+  "canonical_series_id": 601,
+  "title": "十三妹",
+  "english_title": "The Legend Of The Unknowns",
+  "normalized_key": "十三妹",
+  "md5": "61858ac308a8a2927484dfda3c29f3b5",
+  "matched": true,
+  "query": "十三妹",
+  "query_source": "title",
+  "tmdb_id": 109864,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ddQSwcWtKskeqMb8gtkPhWYrKjS.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 109864,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十三妹",
+        "overview": "故事背景是明未清初，根據野史及民間傳説改編而成，大致以反清復明為故事骨幹。講述十三妹原名何玉鳳 (黃杏秀)，自被朝廷抄家之後，經歷禍患，一改以往的佻皮性格，處事果斷。一次劫法場，聯傷十三斧手，但終不敵受傷，被九難師太 (李琳琳) 救走，因此被稱為十三妹。另一忠臣安大人 (陳有後) 也遭抄家，只有其子安龍飛 (湯鎮業) 逃出生天。十三妹與安龍飛是青梅竹馬，終結伴逃亡。眾人路上巧遇逃婚雙格格 (翁美玲)，九難師太洞悉雙格格乃康熙之胞妹，欲藉行剌康熙，雙格格不懂世情，身份已被悉破。",
+        "popularity": 6.0578,
+        "poster_path": "/40rhhZadgw7HfE98qRDhbwrt8Cy.jpg",
+        "first_air_date": "1982-06-07",
+        "softcore": false,
+        "name": "十三妹",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/umsuuZO2o2DgNQsOT22ThxElUS5.jpg",
+        "genre_ids": [],
+        "id": 109691,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "民間傳奇",
+        "overview": "《民間傳奇》把大量中國古代流傳下來近百個著名章回小説、戲曲故事、神話傳説，如「梁山伯與祝英台」、「嫦娥奔月」等等搬上螢光幕，常描寫古代百姓的悲歡離合、人生百態，堪稱電視史上中國民間故事的集大成者。劇情大多包含警世意義，儘管故事的結局不一定大團圓，大致上歌頌人間的真善美，唾棄邪惡無義的行徑，奸惡之徒多數惡有惡報，每每大快人心！過去每逢過年過節都會抽出應景的故事播出，是至今仍未被超越的經典之作。",
+        "popularity": 27.8805,
+        "poster_path": "/yg6vIhkazFq1ac6993Taw1TQ3eI.jpg",
+        "first_air_date": "1974-11-04",
+        "softcore": false,
+        "name": "民間傳奇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ddQSwcWtKskeqMb8gtkPhWYrKjS.jpg",
+    "created_by": [
+      {
+        "id": 1186247,
+        "credit_id": "659896780d11f2014979cc00",
+        "name": "蕭笙",
+        "original_name": "蕭笙",
+        "gender": 2,
+        "profile_path": "/sdE7CnZq9BVIwrPBqMgVWgHY7uB.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1982-06-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/legendoftheunknownsthe0001_121982/The-Legend-of-the-unknowns/",
+    "id": 109864,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1982-07-02",
+    "last_episode_to_air": {
+      "id": 2497668,
+      "name": "第 20 集",
+      "overview": "神尼潛入宮中欲殺康熙，方知康熙乃當日相救之九門提督，危急之際，即掩護康熙，杞獻唐見勢色不對，飛身遁去，此時神尼即反攻康熙，玉鳳與雙雙聯忙阻止，神尼不忍下手。神尼為明康熙何以多次相救，康熙道明原委，但神尼難忘家仇國恨，一時難於下手，且見書房內牆上掛著當年長平公主畫像，更明康熙多年來一直對己牢記於心，無奈拋棄殺康熙之念，並願替之誅除杞獻唐。杞獻唐匿藏府中地牢，神尼早有所料，不久，杞獻唐果然出現，並用金較剪將神尼鐵袖、塵拂剪斷，神尼頓失所依，慌忙逃去，杞獻唐亦不敢久留，在啞僕安排下，由水路潛出京師，以率五省大軍攻入京城。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1982-07-02",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 109864,
+      "still_path": null
+    },
+    "name": "十三妹",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 403,
+        "logo_path": "/volHUxY1MHjSPI4ju7j36EdhR2m.png",
+        "name": "CTV",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "十三妹",
+    "overview": "故事背景是明未清初，根據野史及民間傳説改編而成，大致以反清復明為故事骨幹。講述十三妹原名何玉鳳 (黃杏秀)，自被朝廷抄家之後，經歷禍患，一改以往的佻皮性格，處事果斷。一次劫法場，聯傷十三斧手，但終不敵受傷，被九難師太 (李琳琳) 救走，因此被稱為十三妹。另一忠臣安大人 (陳有後) 也遭抄家，只有其子安龍飛 (湯鎮業) 逃出生天。十三妹與安龍飛是青梅竹馬，終結伴逃亡。眾人路上巧遇逃婚雙格格 (翁美玲)，九難師太洞悉雙格格乃康熙之胞妹，欲藉行剌康熙，雙格格不懂世情，身份已被悉破。",
+    "popularity": 6.0578,
+    "poster_path": "/40rhhZadgw7HfE98qRDhbwrt8Cy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1982-06-07",
+        "episode_count": 20,
+        "id": 162804,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/qmxCfH1mYS3bCXP8DrEay2DIQQ8.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1112421,
+          "known_for_department": "Acting",
+          "name": "黃杏秀",
+          "original_name": "黃杏秀",
+          "popularity": 1.6154,
+          "profile_path": "/mtPzNDdFidQ6biIN4or2AdxjcaK.jpg",
+          "character": "",
+          "credit_id": "628f34667d5db510a7273520",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "",
+          "credit_id": "5fa64f666e3deb004046b9b7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1825038,
+          "known_for_department": "Acting",
+          "name": "翁美玲",
+          "original_name": "Barbara Yung",
+          "popularity": 0.5858,
+          "profile_path": "/q3NEIzuOSobJFo1HzcKO2JMW6Ll.jpg",
+          "character": "双格格",
+          "credit_id": "5fa64f75211ce5003e81a37d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "",
+          "credit_id": "5fa64f88813831003e986995",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 576413,
+          "known_for_department": "Acting",
+          "name": "楊盼盼",
+          "original_name": "楊盼盼",
+          "popularity": 1.4639,
+          "profile_path": "/85NmVCvbyWMPgn6UrKyVJzklXNc.jpg",
+          "character": "",
+          "credit_id": "643c3d0fd7a70a04cf169105",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 239977,
+          "known_for_department": "Acting",
+          "name": "李琳琳",
+          "original_name": "李琳琳",
+          "popularity": 1.382,
+          "profile_path": "/3aNVa4MRrLz9s1x3PMFSOKE0hWI.jpg",
+          "character": "",
+          "credit_id": "643c3d2125b9550476f719fb",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140550,
+          "known_for_department": "Acting",
+          "name": "楊澤霖",
+          "original_name": "楊澤霖",
+          "popularity": 1.8625,
+          "profile_path": "/qcRuGyA38BDCPMzv0O6dXp8aXsm.jpg",
+          "character": "",
+          "credit_id": "643c3d27da10f01baf64e93e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "643c3d2d8ec4ab02ebaf1096",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "643c3d33a0f1a2050fd626d5",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1015037,
+          "known_for_department": "Acting",
+          "name": "陳有後",
+          "original_name": "陳有後",
+          "popularity": 1.0588,
+          "profile_path": "/y1ZlEqEYBieUpv4MZHPxxVdlWz4.jpg",
+          "character": "",
+          "credit_id": "643c3d39da10f01bff64e660",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "643c3d3f25b955044cf71a07",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1675350,
+          "known_for_department": "Acting",
+          "name": "高妙思",
+          "original_name": "Ronna Ko",
+          "popularity": 0.8019,
+          "profile_path": "/6LlY3uf9XL3tfNzrtSh277KOKLs.jpg",
+          "character": "",
+          "credit_id": "643c3d4546aed4049e4fbfde",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135160,
+          "known_for_department": "Acting",
+          "name": "黃敏儀",
+          "original_name": "黃敏儀",
+          "popularity": 1.3247,
+          "profile_path": "/ld1wCznlHabwSayZymm1Ir29CoL.jpg",
+          "character": "",
+          "credit_id": "643c3d768ec4ab02ebaf10b7",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643c3d7c2ea6b904c7518728",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "643c3d83da10f01baf64e95a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2547328,
+          "known_for_department": "Acting",
+          "name": "馬宗德",
+          "original_name": "馬宗德",
+          "popularity": 0.9671,
+          "profile_path": "/3racvCC0BoyP5eRZwvYbsRs2gkH.jpg",
+          "character": "",
+          "credit_id": "643c3d893780620492162364",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123218,
+          "known_for_department": "Directing",
+          "name": "葉天行",
+          "original_name": "葉天行",
+          "popularity": 0.8628,
+          "profile_path": "/g0fPTWl1k4sw8iE1aecfZKKIvaw.jpg",
+          "character": "",
+          "credit_id": "643c3d90d7a70a04cf169133",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2326860,
+          "known_for_department": "Acting",
+          "name": "何廣倫",
+          "original_name": "Hoh Gong-Lun",
+          "popularity": 0.2448,
+          "profile_path": "/u4ddfCiazhFHvqM75fIRLnxNHY5.jpg",
+          "character": "",
+          "credit_id": "643c3d9625b95504caf71a39",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228586,
+          "known_for_department": "Acting",
+          "name": "劉國誠",
+          "original_name": "劉國誠",
+          "popularity": 0.7478,
+          "profile_path": "/4fPzOjsgKNBoLkrpEP6UJ8NZ7Gk.jpg",
+          "character": "",
+          "credit_id": "643c3d9ca0f1a204bbd628eb",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "643c3daa4d67910495d7c5c2",
+          "order": 19
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Legend of the Unknowns",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

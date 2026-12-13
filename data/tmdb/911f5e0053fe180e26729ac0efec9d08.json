@@ -1,0 +1,179 @@
+{
+  "canonical_series_id": 1132,
+  "title": "晚吹 - 怨女俱樂部",
+  "english_title": "Talker - Club MURMUR",
+  "normalized_key": "晚吹怨女俱樂部",
+  "md5": "911f5e0053fe180e26729ac0efec9d08",
+  "matched": true,
+  "query": "晚吹 - 怨女俱樂部",
+  "query_source": "title",
+  "tmdb_id": 317180,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sAlOKpbEwxzsToHWhdJUVuzgXil.jpg",
+        "genre_ids": [],
+        "id": 317180,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "晚吹 - 怨女俱樂部",
+        "overview": "女人經常被指怨呢樣怨嗰樣；唔公平！最衰都係佢！點解咁對我？總之，咩都怨一餐。「怨女」們即使跟閨蜜傾訴，行街睇戲，內心怨氣依然難以全消，Chok住Chok住。晚吹為天下怨女送上喜訊；充滿Chill氣、格調優閒的《怨女俱樂部》正式開張，只要是怨氣的女性，一律歡迎入場，費用全免。",
+        "popularity": 0.9206,
+        "poster_path": "/pqsRzB3oSTMsT73Vsxe1SO8ntBc.jpg",
+        "first_air_date": "2025-04-14",
+        "softcore": false,
+        "name": "晚吹 - 怨女俱樂部",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sAlOKpbEwxzsToHWhdJUVuzgXil.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-04-14",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/talker-club-murmur",
+    "id": 317180,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-14",
+    "last_episode_to_air": {
+      "id": 7807657,
+      "name": "監獄式戀愛",
+      "overview": "獨裁男友對嘉賓絕對「呵護」悉心「照顧」；大熱著長袖禁止露臂、終止大學路以免媾仔，變態性要求增進關係。嘉賓四年勞役形如坐監，覺得自己慘過是零，情人節狠心反撲，才得以重見光明。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-14",
+      "episode_number": 71,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 2,
+      "show_id": 317180,
+      "still_path": "/lw9dfSbt2BkBOoJFmaAYkh9xWwn.jpg"
+    },
+    "name": "晚吹 - 怨女俱樂部",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 71,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "晚吹 - 怨女俱樂部",
+    "overview": "女人經常被指怨呢樣怨嗰樣；唔公平！最衰都係佢！點解咁對我？總之，咩都怨一餐。「怨女」們即使跟閨蜜傾訴，行街睇戲，內心怨氣依然難以全消，Chok住Chok住。晚吹為天下怨女送上喜訊；充滿Chill氣、格調優閒的《怨女俱樂部》正式開張，只要是怨氣的女性，一律歡迎入場，費用全免。",
+    "popularity": 0.9206,
+    "poster_path": "/pqsRzB3oSTMsT73Vsxe1SO8ntBc.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-04-14",
+        "episode_count": 52,
+        "id": 506404,
+        "name": "第 1 季",
+        "overview": "女人經常被指怨呢樣怨嗰樣；唔公平！最衰都係佢！點解咁對我？總之，咩都怨一餐。「怨女」們即使跟閨蜜傾訴，行街睇戲，內心怨氣依然難以全消，Chok住Chok住。晚吹為天下怨女送上喜訊；充滿Chill氣、格調優閒的《怨女俱樂部》正式開張，只要是怨氣的女性，一律歡迎入場，費用全免。",
+        "poster_path": "/pqsRzB3oSTMsT73Vsxe1SO8ntBc.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 19,
+        "id": 516284,
+        "name": "第 2 季",
+        "overview": "女人經常被指怨呢樣怨嗰樣；唔公平！最衰都係佢！點解咁對我？總之，咩都怨一餐。「怨女」們即使跟閨蜜傾訴，行街睇戲，內心怨氣依然難以全消，Chok住Chok住。晚吹為天下怨女送上喜訊；充滿Chill氣、格調優閒的《怨女俱樂部》正式開張，只要是怨氣的女性，一律歡迎入場，費用全免。",
+        "poster_path": "/crmVdAbxCTSnXbtHG26sXfIXztN.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6210656,
+          "known_for_department": "Acting",
+          "name": "陳樂庭",
+          "original_name": "陳樂庭",
+          "popularity": 0.0632,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a049e48eba28a685199ff8d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6210657,
+          "known_for_department": "Acting",
+          "name": "羅子熙",
+          "original_name": "羅子熙",
+          "popularity": 0.081,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a049e63da60d5943e37788e",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

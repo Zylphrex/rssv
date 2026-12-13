@@ -1,0 +1,295 @@
+{
+  "canonical_series_id": 407,
+  "title": "法证先锋5",
+  "english_title": "Forensic Heroes 5",
+  "normalized_key": "法证先锋5",
+  "md5": "70c8597431099c1509ea3aab3efa2a20",
+  "matched": true,
+  "query": "法证先锋5",
+  "query_source": "title",
+  "tmdb_id": 137600,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qDKsDnY4K4eMDI5IG230hRPvX9.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 137600,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "法證先鋒V",
+        "overview": "人心，是一門深奧科學。人會犯罪，皆因被貪婪、憤怒、嫉妒等情緖支配。法證事務部高級化驗師餘星柏以精闢方法找出證據，受熱血女警霍寶英傾慕，譜出一段無法以科學計算的愛情。法醫科高級醫生範佩清冷靜睿智，得流氓醫生秦克男默默守護，衝破困境。重案組高級督察井浩然不眠不休，與斜槓女子譚倩雯互相扶持，追尋真相。面對消失的證據、迷失的困局、狡猾的兇手，法證團隊要還生者公道，替死者雪冤。",
+        "popularity": 7.5631,
+        "poster_path": "/6i9WZOJfnWN5bhYz37FxETPapgt.jpg",
+        "first_air_date": "2022-10-26",
+        "softcore": false,
+        "name": "法證先鋒V",
+        "vote_average": 7.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qDKsDnY4K4eMDI5IG230hRPvX9.jpg",
+    "created_by": [
+      {
+        "id": 3553210,
+        "credit_id": "6300a8301da7a6007db067d8",
+        "name": "洪朝豐",
+        "original_name": "洪朝豐",
+        "gender": 2,
+        "profile_path": "/nUrH4CWcrFdGPNhYr8MquSw3xAi.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-10-26",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://so.youku.com/search_video/q_法证先锋V?spm=a2hbt.13141534.c_righttitle.d_righttitle",
+    "id": 137600,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-11-30",
+    "last_episode_to_air": {
+      "id": 4027717,
+      "name": "- 星柏為救寶英與時間競賽",
+      "overview": "(大結局) 星柏趕回法證部，綁匪寄來一個包裹，星柏用包裹內的電話聯絡到寶英，寶英指自己被困貨櫃內，氧氣越來越少。星柏、佩清化驗包裹內的東西，希望找到寶英被困位置。星柏跟時間競賽，卻懷疑綁匪故意誤導……綁匪及後約星柏見面，不斷煽動星柏為寶英報仇，星柏終於……案件似告一段落，星柏、佩清、浩然等各自展開新生活。另一方面，有更多案件疑與綁架寶英的人有關，星柏希望對方提供資料，不料對方卻提出「交易」條件……",
+      "vote_average": 10.0,
+      "vote_count": 1,
+      "air_date": "2022-11-30",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 137600,
+      "still_path": "/ksWtw1DwPjkINZrLN0Ncpv9kMEs.jpg"
+    },
+    "name": "法證先鋒V",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "法證先鋒V",
+    "overview": "人心，是一門深奧科學。人會犯罪，皆因被貪婪、憤怒、嫉妒等情緖支配。法證事務部高級化驗師餘星柏以精闢方法找出證據，受熱血女警霍寶英傾慕，譜出一段無法以科學計算的愛情。法醫科高級醫生範佩清冷靜睿智，得流氓醫生秦克男默默守護，衝破困境。重案組高級督察井浩然不眠不休，與斜槓女子譚倩雯互相扶持，追尋真相。面對消失的證據、迷失的困局、狡猾的兇手，法證團隊要還生者公道，替死者雪冤。",
+    "popularity": 7.5631,
+    "poster_path": "/6i9WZOJfnWN5bhYz37FxETPapgt.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-10-26",
+        "episode_count": 30,
+        "id": 217738,
+        "name": "法證先鋒 5",
+        "overview": "離奇命案，重重謎團。法證鐵三角堅守初心，破解終極之謎，還生者公道，替死者雪冤。",
+        "poster_path": "/6i9WZOJfnWN5bhYz37FxETPapgt.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Yu Sing-pak",
+          "credit_id": "617e1d2fbe2d490045c1ac2b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Tam Sin-man",
+          "credit_id": "617e1d745294e71f0613eaa0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Fan Pui-ching",
+          "credit_id": "6300a67933a376008235c566",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Fok Bo-ying",
+          "credit_id": "6300a74f33a376007f86fb8a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Tseng Ho-yin",
+          "credit_id": "6300a76f33a376008235c5ad",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240854,
+          "known_for_department": "Acting",
+          "name": "高鈞賢",
+          "original_name": "高鈞賢",
+          "popularity": 0.817,
+          "profile_path": "/ve3Aa62QmWrEuTAIwdNJ0h6OZZt.jpg",
+          "character": "Cheung Sai-hei",
+          "credit_id": "617e1d68e741460043803fbc",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Chin Hak-nam",
+          "credit_id": "637b1983156cc7007f5086d2",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 426473,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋V",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "法證先鋒V",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Forensic Heroes 5",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Forensic Heroes V",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

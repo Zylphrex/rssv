@@ -1,0 +1,983 @@
+{
+  "canonical_series_id": 778,
+  "title": "愛.回家",
+  "english_title": "Come Home Love",
+  "normalized_key": "愛回家",
+  "md5": "70ce64777671da12a7d63debd386fb5a",
+  "matched": true,
+  "query": "愛.回家",
+  "query_source": "title",
+  "tmdb_id": 84791,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cXdgnKWFwhEreRW9k6tZhyIVEqq.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 84791,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家",
+        "overview": "任職懲教署多年的馬虎（劉丹飾）退休後搬回與兒子同住，因馬虎仍沿用看守監犯的法則管治家庭及各人，令小兒子馬壯（黎諾懿飾）回家猶如坐牢，就聯他在律師樓的工作也經常受老爸幹涉，兩父子爭拗日多，夾在中間的二哥馬強（徐榮飾）和妻子勞麗嫦（林漪娸飾）除了經常充當調解者，更要背負撫養大哥遺下一 對子女的重擔，加上一個十三點的姑姐馬柔（郭少藝飾）；馬家三代同堂，因著不同的際遇、經歷及價值觀，令原來温馨的小家庭裏埋伏著莫名的芥蒂，到底用什麼才可真正填補各人心中的罅隙……",
+        "popularity": 122.7383,
+        "poster_path": "/nQwKCmgbpjb3wIf816t4WNgxzcR.jpg",
+        "first_air_date": "2012-05-14",
+        "softcore": false,
+        "name": "愛·回家",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dyFTt1a9ZpFdKE96kPlE9fQvXOJ.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          18
+        ],
+        "id": 91759,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家之開心速遞",
+        "overview": "熊樹根是小型運輸公司東主，為人慳儉，與次女若水、三女心如，以及長女的兒子金城安同住舊樓，惟心如與若水經常為瑣碎事爭吵不休，教樹根哭笑不得。樹根無視眾人反對，力邀不修邊幅的親弟樹仁搬來同住，怎料樹仁竟無意間招惹了因交通意外身亡的鬼魂龍璟風，令熊家出現翻天覆地的轉變！與此同時，若水在百貨公司工作多年，以為可如願獲晉升，卻見高栢菲空降成為其上司，戰火一觸即發；而栢菲原來更與樹仁有段耐人尋味的往事……",
+        "popularity": 190.9403,
+        "poster_path": "/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg",
+        "first_air_date": "2017-02-20",
+        "softcore": false,
+        "name": "愛·回家之開心速遞",
+        "vote_average": 5.4,
+        "vote_count": 48
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2ym67ScNgpZrk3aYtvWPu3F9nqi.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          35
+        ],
+        "id": 93983,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家之八時入席",
+        "overview": "古曉臣任職的電視台正值多事之秋，管理層空降雲飛飛出任總經理進行大革新，曉臣負責監制的婦女節目首當其衝，新節目首天即遇意外，曉臣隨機應變，指派剛從會計部調來的秘書林小小上場頂替缺席的星級大廚，小小口才兼廚藝了得令節目爆紅，曉臣威逼小小繼續兼任節目主持，小小討價還價，以不解僱其發型師好友趙麗虹及固定上下班時間為交換條件，皆因小小有比她年輕的孻叔林以默要照顧，準時開飯是她的天職，工種轉變後，這個女人仔耍盡法寶應付諸多要求的曉臣。相對事業正處於樽頸位的曉臣，步步為營，恐防飛飛對他耍花樣。一位化妝 妝間小助理林禾，介入曉臣與老爸古力行的平靜生活，帶來了無法想像的衝擊……",
+        "popularity": 30.5703,
+        "poster_path": "/2tVfZs2s1zciGUsV6eZIsiTzQsy.jpg",
+        "first_air_date": "2016-04-04",
+        "softcore": false,
+        "name": "愛回家之八時入席",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hKKLhUTEyFSgdyJ4d0BPTbI1gUk.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 331026,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "愛·回家之三代同糖",
+        "overview": "公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……",
+        "popularity": 12.2306,
+        "poster_path": "/qdWZcK1cmAOPqzxfA1SR4WfYQkz.jpg",
+        "first_air_date": "2026-08-10",
+        "softcore": false,
+        "name": "愛·回家之三代同糖",
+        "vote_average": 4.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 259447,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "把爱带回家",
+        "overview": "同樣擁有姣好面容的夏以沫（潘時七 飾）和金元滿（沈夢辰 飾），卻儼然是天上地下有著巨大差距的天使和醜小鴨。夏以沫自幼在富庶的家庭成長起來，現為某出版社資深編輯，名牌衣服和包包配上超凡脱俗的氣質，讓她成為所有女人欣羨和嫉妒的對象。反觀金元滿，父親負債累累，其本人空洞無味卻又覺得愛情最上，結果在愛情道路上受盡挫折。對人生極度絕望的金，意外發現當初父母報錯了孩子，而另一個被抱錯的偏偏是她最討厭的夏以沫。順利實現人生大逆轉的金堂而皇之來到隸屬夏家的出版社上班，並想方設法排擠夏，試圖討得英俊主編何岸（俞灝明 飾）的歡心。\n\n而同樣遭受打擊的夏以沫，則只有咬緊牙關，再度活出屬於自己的精彩人生……",
+        "popularity": 4.8529,
+        "poster_path": "/8FRyGLNGHrgT9cINstqErdVsrqT.jpg",
+        "first_air_date": "2014-09-21",
+        "softcore": false,
+        "name": "把愛帶回家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/b2z5aF56JhlcIKaevkEcLTMorZo.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 156360,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "等爱回家",
+        "overview": "崔世心有慘痛的童年記憶，9 歲時因她貪圖玩耍導致 4 歲的妹妹崔夢蕾被拐。為找妹妹，她確定了當警察打拐的人生目標。20 年近乎絕望的找尋，讓崔世心一家異常煎熬，她和醫生婁群的戀情也苦楚壓抑。神秘女孩華蘿闖進了. . .",
+        "popularity": 0.8974,
+        "poster_path": "/aQQkQz7KFWZb6mXkQ90zVdCRsS3.jpg",
+        "first_air_date": "2016-09-27",
+        "softcore": false,
+        "name": "等愛回家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 136862,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "亲爱的，回家",
+        "overview": "該據由台灣編劇方泓仁執筆，呼籲在快節奏的都市生活中正視親情、友情、愛情的重要性。講述”自我救贖與自我毀滅、報復與寬恕的至愛真情故事”，對人性進行了一次透徹的剖析。",
+        "popularity": 0.588,
+        "poster_path": "/rqktV06jCRTKi7Op4XWvy2PMncT.jpg",
+        "first_air_date": "2012-02-25",
+        "softcore": false,
+        "name": "親愛的，回家",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 276427,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "不谈恋爱，回家继承亿万家产",
+        "overview": "傅遠川的父母因為公司破產而雙雙跳樓自殺，而七歲的傅遠川則把這一切的錯都歸結突然從傅家撤資的“叛徒”寧天羽。傅遠川從孤兒院帶走了寧天羽的女兒寧夢夢，一直養在身邊。十三年過去，兩人對彼此都產生了感情，尤其是季蔓在傅遠川蠱惑下陷得越來越深，並同意做了他的情人。只是她未曾料到，一面與自己保持親密關係的傅遠川，轉頭又跟寧家養女寧子妍訂了婚，當與傅遠川的戀情曝露時，季蔓也被理所當然地當成了小三，受盡欺辱。她不堪折辱，一直想方設法地準備逃，也一直在尋找自己的親生父母。",
+        "popularity": 0.0301,
+        "poster_path": "/9etyql82dZ0LYDxltuznSU5WOJ0.jpg",
+        "first_air_date": "2024-08-12",
+        "softcore": false,
+        "name": "不談戀愛，回家繼承億萬家產",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cXdgnKWFwhEreRW9k6tZhyIVEqq.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2012-05-14",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/comehomelove701804_106665/Come-Home-Love-%28%23701-804%29/",
+    "id": 84791,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2016-03-28",
+    "last_episode_to_air": {
+      "id": 4432755,
+      "name": "愛回家大結局：今夜‧回家‧愛在念掛",
+      "overview": "（大結局）家好失蹤，子妮和冬豪取消蜜月旅行；立信、樂兒和伯寬同往酒店搜尋；尚好、尚友帶攝製隊到達，提議馬家拍片上網呼籲。昆哥召集江湖人馬尋人，曹總和超人分別償金百萬……此時子仁隱約聽到家好的哭叫聲……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2016-03-28",
+      "episode_number": 191,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": 23,
+      "season_number": 2,
+      "show_id": 84791,
+      "still_path": null
+    },
+    "name": "愛·回家",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 995,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "愛·回家",
+    "overview": "任職懲教署多年的馬虎（劉丹飾）退休後搬回與兒子同住，因馬虎仍沿用看守監犯的法則管治家庭及各人，令小兒子馬壯（黎諾懿飾）回家猶如坐牢，就聯他在律師樓的工作也經常受老爸幹涉，兩父子爭拗日多，夾在中間的二哥馬強（徐榮飾）和妻子勞麗嫦（林漪娸飾）除了經常充當調解者，更要背負撫養大哥遺下一 對子女的重擔，加上一個十三點的姑姐馬柔（郭少藝飾）；馬家三代同堂，因著不同的際遇、經歷及價值觀，令原來温馨的小家庭裏埋伏著莫名的芥蒂，到底用什麼才可真正填補各人心中的罅隙……",
+    "popularity": 122.7383,
+    "poster_path": "/nQwKCmgbpjb3wIf816t4WNgxzcR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2012-05-14",
+        "episode_count": 804,
+        "id": 114068,
+        "name": "第一輯",
+        "overview": "本劇主要圍繞「馬氏一家」在家中的生活點滴，並靠著馬家各人的工作地方從而延伸出律師樓、演藝圈等等的地點；敍述各人的生活繁忙，有家歸不得。",
+        "poster_path": "/uvcKsDpFzXFPypM0d89Umwgth0Q.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2015-07-06",
+        "episode_count": 191,
+        "id": 208031,
+        "name": "愛·回家 延·新愛",
+        "overview": "本劇為 2012 年首播的處境喜劇《愛．回家》的全新故事，部份演員是該劇的原班人馬，並與舊故事擁有共同世界，因此集數是由上一輯累積下來，但部份演員（如張振朗、馬海倫、龔嘉欣、陳潔玲、謝可逸、何君誠）在兩輯中分別飾演不同角色",
+        "poster_path": "/Dx6RcQLAkyhPcNMdewtcufCrNB.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3214793,
+          "known_for_department": "Acting",
+          "name": "何君誠",
+          "original_name": "何君誠",
+          "popularity": 0.4023,
+          "profile_path": "/jNnsVsdr0w9avxLuyLmgBggmKPw.jpg",
+          "character": "方嘉尚",
+          "credit_id": "6129e0ad5ed9620065347306",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1202564,
+          "known_for_department": "Acting",
+          "name": "張繼聰",
+          "original_name": "張繼聰",
+          "popularity": 1.6141,
+          "profile_path": "/fbx7dSzTzJnKibucDfdV3C5836u.jpg",
+          "character": "常健新",
+          "credit_id": "6129df4981140f004325eb32",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "溫詩詩",
+          "credit_id": "6129dfcd5ed9620092eae75d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "倫立信",
+          "credit_id": "6129e042223e20002fd7a828",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "利樂童",
+          "credit_id": "6129e1e5126ec3008d38f68e",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "利樂兒",
+          "credit_id": "6129e1faf8e98200621976e2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "倫伯寬",
+          "credit_id": "6129e2181bf876002a61ecba",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119630,
+          "known_for_department": "Acting",
+          "name": "李楓",
+          "original_name": "李楓",
+          "popularity": 0.9795,
+          "profile_path": "/5fMfq78YP6HIxlVp2zJLRP38Z7w.jpg",
+          "character": "倫靜雯",
+          "credit_id": "6129e23d2c6b7b00435708a7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "文惠蘭",
+          "credit_id": "6129e25d957ce50029946015",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "645e3dd2d6c300018c880e72",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "",
+          "credit_id": "645e3ddad6c300018c880e78",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "645e3de188b148017566effe",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "",
+          "credit_id": "645e3df388b1480158f2daea",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "645e3dfcaafebd0144a42483",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "",
+          "credit_id": "645e3e04d6c3000103d7db57",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "",
+          "credit_id": "645e3e0e88b148017566f013",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "",
+          "credit_id": "645e3e17aafebd01232088f6",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "",
+          "credit_id": "645e3e20aafebd01232088f9",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3849856,
+          "known_for_department": "Acting",
+          "name": "劉一飛",
+          "original_name": "Lau Yat Fei",
+          "popularity": 0.2717,
+          "profile_path": "/AoonWYtZMpvBUWbR83CyqU4jJGC.jpg",
+          "character": "",
+          "credit_id": "645e3e2def8b3200fe7990cf",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1641148,
+          "known_for_department": "Acting",
+          "name": "温裕紅",
+          "original_name": "温裕紅",
+          "popularity": 0.505,
+          "profile_path": "/g3EtY9mTgzfD88VCQd6X458YR8e.jpg",
+          "character": "",
+          "credit_id": "645e3ed4d6c3000103d7db9c",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3787033,
+          "known_for_department": "Acting",
+          "name": "劉温馨",
+          "original_name": "劉温馨",
+          "popularity": 0.4153,
+          "profile_path": "/lk6etjLc9lKTiphgwq1akvtEunt.jpg",
+          "character": "",
+          "credit_id": "645e3edcf90b1900fe104870",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394863,
+          "known_for_department": "Acting",
+          "name": "梁珈詠",
+          "original_name": "梁珈詠",
+          "popularity": 0.6906,
+          "profile_path": "/yWtDyXlGHqFxmxMCcDBCMOpWaGK.jpg",
+          "character": "",
+          "credit_id": "645e3ee79590e3018afe5c95",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1626085,
+          "known_for_department": "Acting",
+          "name": "鄭健樂",
+          "original_name": "鄭健樂",
+          "popularity": 0.5958,
+          "profile_path": "/bR69ZLMNoE1tl5gPH9WhFh2zH34.jpg",
+          "character": "",
+          "credit_id": "645e3eee9590e3018afe5c99",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1441110,
+          "known_for_department": "Acting",
+          "name": "陳志健",
+          "original_name": "陳志健",
+          "popularity": 0.4026,
+          "profile_path": "/oC3UVyMghqRQym9Q4BHWUg701rI.jpg",
+          "character": "",
+          "credit_id": "645e3ef9d6c300014addc699",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3007599,
+          "known_for_department": "Acting",
+          "name": "謝可逸",
+          "original_name": "謝可逸",
+          "popularity": 0.4902,
+          "profile_path": "/i2ijfdvqae2TRPCXiKNDGD46LKd.jpg",
+          "character": "",
+          "credit_id": "645e3f1baafebd0102bc690f",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "645e3f35d6c300016bbfb772",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "645e3f3eaafebd016af8c2fc",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4040692,
+          "known_for_department": "Acting",
+          "name": "沈愛琳",
+          "original_name": "沈愛琳",
+          "popularity": 0.2219,
+          "profile_path": "/xTihRTWtPvNVYNyRP1d2v9LCqqF.jpg",
+          "character": "",
+          "credit_id": "645e3f4a88b148017566f0ae",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4040703,
+          "known_for_department": "Acting",
+          "name": "譚真一",
+          "original_name": "Obe Tam Chun-Yat",
+          "popularity": 0.1145,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "645e3f5bd6c300018c880f11",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3953814,
+          "known_for_department": "Acting",
+          "name": "姚亦澧",
+          "original_name": "姚亦澧",
+          "popularity": 0.3497,
+          "profile_path": "/gcI5wg8Or7WlTRMQsgUU2ozfgeL.jpg",
+          "character": "",
+          "credit_id": "645e3f67d6c300016bbfb798",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "645e3f70d6c3000103d7dbf4",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1132172,
+          "known_for_department": "Acting",
+          "name": "樊奕敏",
+          "original_name": "樊奕敏",
+          "popularity": 1.286,
+          "profile_path": "/wvKQcymCS4MaHwpfIdq1CauXij1.jpg",
+          "character": "",
+          "credit_id": "645e3f87ef8b320155e5ad74",
+          "order": 41
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1384854,
+          "known_for_department": "Acting",
+          "name": "喬寶寶",
+          "original_name": "喬寶寶",
+          "popularity": 0.8287,
+          "profile_path": "/cZoMrOKuATutJJ5RuKbrmbDugv9.jpg",
+          "character": "",
+          "credit_id": "645e3f959590e300e3a2b3b4",
+          "order": 42
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "645e3fa988b1480158f2dbde",
+          "order": 43
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2165679,
+          "known_for_department": "Acting",
+          "name": "簡淑兒",
+          "original_name": "簡淑兒",
+          "popularity": 0.6572,
+          "profile_path": "/hhpFepjAl8YDSojSZbOuCiOh0c1.jpg",
+          "character": "",
+          "credit_id": "645e3fb1d6c3000103d7dc11",
+          "order": 44
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2464058,
+          "known_for_department": "Acting",
+          "name": "關宛珊",
+          "original_name": "Kimmy Kwan",
+          "popularity": 0.2409,
+          "profile_path": "/aanqqTvRBgDtLig64ycHOrc6b6V.jpg",
+          "character": "",
+          "credit_id": "645e3fbcaafebd01232089d4",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "645e3fd19590e301222861e3",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "645e3fd8f90b1900e4c7a36f",
+          "order": 47
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692794,
+          "known_for_department": "Acting",
+          "name": "阮兒",
+          "original_name": "阮兒",
+          "popularity": 0.7112,
+          "profile_path": "/8tgwwp6O2SV2k78K0Uq6Uch1AQ1.jpg",
+          "character": "",
+          "credit_id": "645e3fded6c3000103d7dc27",
+          "order": 48
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "645e3fec88b148017566f11a",
+          "order": 49
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3849725,
+          "known_for_department": "Acting",
+          "name": "李霖恩",
+          "original_name": "李霖恩",
+          "popularity": 0.7108,
+          "profile_path": "/eXd05BzVt8I4V8QlUVBGQQh7Csm.jpg",
+          "character": "",
+          "credit_id": "645e3ff3aafebd00e39e81fd",
+          "order": 50
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556835,
+          "known_for_department": "Acting",
+          "name": "莊鍶敏",
+          "original_name": "莊鍶敏",
+          "popularity": 1.2859,
+          "profile_path": "/6t2DvN0IqdXwhG6d1iV5KZyzi1N.jpg",
+          "character": "",
+          "credit_id": "645e40019590e3018afe5d28",
+          "order": 51
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3035875,
+          "known_for_department": "Acting",
+          "name": "朱匯林",
+          "original_name": "朱匯林",
+          "popularity": 0.4001,
+          "profile_path": "/51iCOiGstdZ5cRMG6Sb0e23Xq9f.jpg",
+          "character": "",
+          "credit_id": "645e4008f90b1900e4c7a384",
+          "order": 52
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "",
+          "credit_id": "645e4010f90b1900e4c7a38a",
+          "order": 53
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "645e401bef8b320138232e52",
+          "order": 54
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238101,
+          "known_for_department": "Acting",
+          "name": "羅利期",
+          "original_name": "Joe Junior",
+          "popularity": 0.779,
+          "profile_path": "/cSCFbdJwRK7mTqA1nNxfn7YEIXg.jpg",
+          "character": "",
+          "credit_id": "645e403aef8b320138232e5e",
+          "order": 55
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "",
+          "credit_id": "645e4056aafebd018b692a2f",
+          "order": 56
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5408245,
+          "known_for_department": "Acting",
+          "name": "徐玟晴",
+          "original_name": "徐玟晴",
+          "popularity": 0.4247,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "681331a0a547c1edab47453e",
+          "order": 57
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 259041,
+      "tvrage_id": null,
+      "wikidata_id": "Q143969",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "爱·回家",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "愛·回家",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Come Home Love",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "NR"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MY",
+          "rating": "U"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        }
+      ]
+    }
+  }
+}

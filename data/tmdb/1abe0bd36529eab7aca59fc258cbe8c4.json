@@ -1,0 +1,19 @@
+{
+  "canonical_series_id": 1202,
+  "title": "公司!我要打Pickleball",
+  "english_title": "Let's Dink!",
+  "normalized_key": "公司我要打pickleball",
+  "md5": "1abe0bd36529eab7aca59fc258cbe8c4",
+  "matched": false,
+  "query": "公司!我要打Pickleball",
+  "query_source": "title",
+  "tmdb_id": null,
+  "search": {
+    "page": 1,
+    "results": [],
+    "total_pages": 1,
+    "total_results": 0
+  },
+  "details": null,
+  "fallback_query": "Let's Dink!"
+}

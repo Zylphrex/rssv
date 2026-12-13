@@ -1,0 +1,168 @@
+{
+  "canonical_series_id": 1127,
+  "title": "晚吹 - 男人亂講嘢",
+  "english_title": "Talker - Mansplaining: Patched",
+  "normalized_key": "晚吹男人亂講嘢",
+  "md5": "6cf239c0cb93f1b45e7dfa0e3ec0ed53",
+  "matched": true,
+  "query": "晚吹 - 男人亂講嘢",
+  "query_source": "title",
+  "tmdb_id": 322005,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lPvPOL8EUCjgVuiRxPA0sZunldl.jpg",
+        "genre_ids": [],
+        "id": 322005,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "晚吹 - 男人亂講嘢",
+        "overview": "世界覺醒（WOKE）了，每天都變得更像彩虹更有活力！從來以為自己是世界中心的男人卻呆站原地，眼光光看著日換星移宇宙萬變，看似固步自封但其實是有心無力！為舒緩廣大香港男士因為社會價值急速變化產生的焦慮和不安，三字頭的193（郭嘉駿）、四字頭的阿Thor（駱振偉）、以及五字頭的灘叔（鄒凱光）每星期都會圍爐亂講一通︰講男人求偶、男人私怨、男人包袱、男人浪漫、男人衰嘢、男人保健、男人蠢事——女觀眾或會恥笑，但男觀眾一定會感動大笑！就此召喚迷途的新時代男性，同《男人亂講嘢》一齊尋找當下世界觀，刷新固有價值觀，重塑男人三十、四十、五十路的人生觀！今次唔係要話人知男人曾經有幾威，而係要探討宜家男人有幾閉翳！",
+        "popularity": 1.7535,
+        "poster_path": "/n7EKqI5p6fidrqPDPHKZExtjyqM.jpg",
+        "first_air_date": "2025-10-07",
+        "softcore": false,
+        "name": "晚吹 - 男人亂講嘢",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lPvPOL8EUCjgVuiRxPA0sZunldl.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-10-07",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/talker-mansplaining-patched",
+    "id": 322005,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-08",
+    "last_episode_to_air": {
+      "id": 7807666,
+      "name": "我只是一個司機",
+      "overview": "我只係個職業揸的，何解市民苦苦相逼？的士大佬投稿述職，優質服務盡心盡力，可惜不被旁人賞識，無知世人視佢爲敵！日常屢屢碰壁，上訪樹窿只因委屈到極，屈到極！懇請主持收收力，收收力！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-08",
+      "episode_number": 47,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 322005,
+      "still_path": "/gP7ih1q2poRS29oSbaK3JWPmFtl.jpg"
+    },
+    "name": "晚吹 - 男人亂講嘢",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 47,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "晚吹 - 男人亂講嘢",
+    "overview": "世界覺醒（WOKE）了，每天都變得更像彩虹更有活力！從來以為自己是世界中心的男人卻呆站原地，眼光光看著日換星移宇宙萬變，看似固步自封但其實是有心無力！為舒緩廣大香港男士因為社會價值急速變化產生的焦慮和不安，三字頭的193（郭嘉駿）、四字頭的阿Thor（駱振偉）、以及五字頭的灘叔（鄒凱光）每星期都會圍爐亂講一通︰講男人求偶、男人私怨、男人包袱、男人浪漫、男人衰嘢、男人保健、男人蠢事——女觀眾或會恥笑，但男觀眾一定會感動大笑！就此召喚迷途的新時代男性，同《男人亂講嘢》一齊尋找當下世界觀，刷新固有價值觀，重塑男人三十、四十、五十路的人生觀！今次唔係要話人知男人曾經有幾威，而係要探討宜家男人有幾閉翳！",
+    "popularity": 1.7535,
+    "poster_path": "/n7EKqI5p6fidrqPDPHKZExtjyqM.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-10-07",
+        "episode_count": 47,
+        "id": 515539,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/n7EKqI5p6fidrqPDPHKZExtjyqM.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "self",
+          "credit_id": "6a000b3210afc042256308fd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6202889,
+          "known_for_department": "Acting",
+          "name": "鄒凱光",
+          "original_name": "鄒凱光",
+          "popularity": 0.0607,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a002c83e737490cc9ce3261",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3387311,
+          "known_for_department": "Acting",
+          "name": "譚凱倫",
+          "original_name": "Helen Tam",
+          "popularity": 0.3896,
+          "profile_path": "/q4johzv11GQUBdprexy1F1st7L5.jpg",
+          "character": "self",
+          "credit_id": "6a002c9a7deaf1bcbff8816b",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

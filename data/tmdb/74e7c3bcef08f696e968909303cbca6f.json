@@ -1,0 +1,588 @@
+{
+  "canonical_series_id": 777,
+  "title": "繾綣仙凡間",
+  "english_title": "In The Realm Of Fancy",
+  "normalized_key": "繾綣仙凡間",
+  "md5": "74e7c3bcef08f696e968909303cbca6f",
+  "matched": true,
+  "query": "繾綣仙凡間",
+  "query_source": "title",
+  "tmdb_id": 97087,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gG3sjrwIs1QT7AN4edZ7DcAm4Qu.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 97087,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "繾綣仙凡間",
+        "overview": "李玄（江華 飾）是出身豪門的千金少爺，從來不相信怪力亂神之説。而他的好友程咬金（樊少皇 飾）卻是一個徹頭徹尾的神棍，每天都在神神叨叨，經不住朋友日復一日的洗腦，再加上一些科學無法解釋的現象屢屢發生，李玄漸漸也入了魔。\n\n李玄自幼和名為翡翠雲（楊思琦 飾）的千金小姐定了娃娃親，兩人之間的感情一直都十分要好。就在他們決定成親的前夕，李玄為了嘗一嘗靈魂出竅的滋味而施展了禁術。果不其然，他的魂魄來到了仙界，然而天上一日地上十年，當李玄再度返回人間後，已經是七年之後的景象了。幸運的是，翡翠雲和程咬金一直保護著李玄的肉身不受侵害。",
+        "popularity": 5.0981,
+        "poster_path": "/dNgANztD1xxzWf4ibNiNNeYKKB5.jpg",
+        "first_air_date": "2003-05-05",
+        "softcore": false,
+        "name": "繾綣仙凡間",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gG3sjrwIs1QT7AN4edZ7DcAm4Qu.jpg",
+    "created_by": [
+      {
+        "id": 2277993,
+        "credit_id": "65949a2e0e64af09c88c0ee5",
+        "name": "徐正康",
+        "original_name": "徐正康",
+        "gender": 2,
+        "profile_path": "/w4783j9dq5gQLcQeik0RzSS6cLM.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2003-05-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/intherealmoffancy0003_129036/IN-THE-REALM-OF-FANCY/",
+    "id": 97087,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2003-05-30",
+    "last_episode_to_air": {
+      "id": 3194879,
+      "name": "咬金為翠雲挑戰楊宗（大結局）",
+      "overview": "咬金將風鈴送給洪水，洪水知咬金心意，勸他向翠雲表白。咬金替翠雲收拾行裝，翠雲感激咬金七年來為自己所做一切，二人述説往事，不捨之情溢於言表。沈元突接聖旨要領兵平西，以擂台比武招募先鋒將軍，楊宗知因割地一事令突厥再度犯境，率先報名。咬金知道沈元答允讓楊宗在上陣前跟翠雲成親，心酸，找洪水傾訴，洪水鼓勵咬金上擂台爭做先鋒，建功立業。\n\n洪水心臟病發，臨終前見李玄，向他説出遺言，李玄遂借他屍身還魂，望能點化咬金。擂台上，楊宗所向披靡，咬金見狀，退到林中劈柴發洩。李玄施法以風鈴聲引翠雲到林中，向她透露咬金的心意；另一方面，李玄激勵咬金發揮潛能，著他爭取幸福。咬金上擂台挑戰楊宗，楊宗竊笑，咬金鼓起勇氣表示要為所愛的人而戰，沈元本拒絕接受，卻遭五子反對並為他説項，更與翠雲一起跪求沈元，希望他能給咬金一個機會，沈元無奈。\n\n楊宗接受咬金挑戰，咬金本處於下風，後得李玄從旁鼓勵，令他癒戰癒勇，雖只得三度板斧，且屢次中楊宗圈套，仍大方上前扶助楊宗，楊宗終服輸。咬金終與翠雲成親，大娘因突然做新奶奶，不知所措，喜極而泣。李玄送上《玄天經》給咬金與翠雲做賀禮後，自稱「鐵枴李」，駕雲而去。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-05-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 97087,
+      "still_path": null
+    },
+    "name": "繾綣仙凡間",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "繾綣仙凡間",
+    "overview": "李玄（江華 飾）是出身豪門的千金少爺，從來不相信怪力亂神之説。而他的好友程咬金（樊少皇 飾）卻是一個徹頭徹尾的神棍，每天都在神神叨叨，經不住朋友日復一日的洗腦，再加上一些科學無法解釋的現象屢屢發生，李玄漸漸也入了魔。\n\n李玄自幼和名為翡翠雲（楊思琦 飾）的千金小姐定了娃娃親，兩人之間的感情一直都十分要好。就在他們決定成親的前夕，李玄為了嘗一嘗靈魂出竅的滋味而施展了禁術。果不其然，他的魂魄來到了仙界，然而天上一日地上十年，當李玄再度返回人間後，已經是七年之後的景象了。幸運的是，翡翠雲和程咬金一直保護著李玄的肉身不受侵害。",
+    "popularity": 5.0981,
+    "poster_path": "/dNgANztD1xxzWf4ibNiNNeYKKB5.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-05-05",
+        "episode_count": 20,
+        "id": 139552,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/xeZ57DdrLY7GzXgPT4PZqvcVJDX.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "李玄",
+          "credit_id": "63e897559512e100e3d0e919",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233366,
+          "known_for_department": "Acting",
+          "name": "楊思琦",
+          "original_name": "楊思琦",
+          "popularity": 1.2843,
+          "profile_path": "/xAZ36bayNij4diOzIm4HAkLcBMz.jpg",
+          "character": "裴翠云",
+          "credit_id": "63e89767d388ae0094c498b2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 130598,
+          "known_for_department": "Acting",
+          "name": "樊少皇",
+          "original_name": "樊少皇",
+          "popularity": 2.4094,
+          "profile_path": "/wXxYIpg161UavypgHEAxztK1LD8.jpg",
+          "character": "程咬金",
+          "credit_id": "63e8977d1277780079f23bba",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254989,
+          "known_for_department": "Acting",
+          "name": "魏駿傑",
+          "original_name": "魏駿傑",
+          "popularity": 1.3576,
+          "profile_path": "/drjfCl58eQB3gGLEds5qRBnjRNh.jpg",
+          "character": "杨宗",
+          "credit_id": "63e8978d12777800931dbf24",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834337,
+          "known_for_department": "Acting",
+          "name": "郭耀明",
+          "original_name": "郭耀明",
+          "popularity": 0.9488,
+          "profile_path": "/p5nQfmbAA1QIm8vH1lFh4FKg1y2.jpg",
+          "character": "",
+          "credit_id": "64318a256dea3a00f3978a4d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2338482,
+          "known_for_department": "Acting",
+          "name": "楊婉儀",
+          "original_name": "楊婉儀",
+          "popularity": 0.8383,
+          "profile_path": "/oyixHxQcDS8o8gTu7eNSu32iNI3.jpg",
+          "character": "",
+          "credit_id": "64318a2c1f98d101d36f5118",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "",
+          "credit_id": "64318a32e92d8300d59d11d0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "",
+          "credit_id": "64318a381f98d10222213055",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "",
+          "credit_id": "64318a3f6dea3a0112e4571e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "64318a456dea3a00b54f0491",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "64318a4c1f98d102a62ae3fe",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "64318a52e92d8300b6e4ab48",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2111260,
+          "known_for_department": "Acting",
+          "name": "傅楚惠",
+          "original_name": "傅楚惠",
+          "popularity": 0.4192,
+          "profile_path": "/dcbwvcu2ALXYIYgCSjMntHtkkqp.jpg",
+          "character": "",
+          "credit_id": "64318a58253fab011315f743",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "64318a5f1b729400b325f084",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "",
+          "credit_id": "64318a661b729400b325f088",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25252,
+          "known_for_department": "Acting",
+          "name": "黃卓玲",
+          "original_name": "黃卓玲",
+          "popularity": 1.303,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64318a6c1b729400f1e25228",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "",
+          "credit_id": "64318a729a6435068948274c",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "64318a781f98d101d36f512c",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "64318a7e1b7294007658ddf7",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "64318a8b1b729400f1e25233",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "64318aa131032500e0dccf50",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 102884,
+          "known_for_department": "Acting",
+          "name": "唐寧",
+          "original_name": "唐寧",
+          "popularity": 1.8415,
+          "profile_path": "/tQWWpHIWP9gW1uu2Zv4aErQiDYY.jpg",
+          "character": "",
+          "credit_id": "64318aa81f98d1022221308a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349373,
+          "known_for_department": "Acting",
+          "name": "黃文標",
+          "original_name": "黃文標",
+          "popularity": 1.3933,
+          "profile_path": "/cenwxSBOyjVmtL0dnV0pOjyD1cE.jpg",
+          "character": "",
+          "credit_id": "64318ab09a643506ab78700a",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "",
+          "credit_id": "64318ab71f98d101d36f513f",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "64318abe6dea3a0096dc1c02",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "64318ac4310325009a215608",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1182786,
+          "known_for_department": "Acting",
+          "name": "劉曉彤",
+          "original_name": "劉曉彤",
+          "popularity": 0.7978,
+          "profile_path": "/8zy4ZXjEGfG1s2BVL4gGVnroUlO.jpg",
+          "character": "",
+          "credit_id": "64318acc9a6435065ead7959",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "64318aec1b7294007658de12",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "64318af56dea3a0076bcf7f0",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176775,
+          "known_for_department": "Acting",
+          "name": "陳琪",
+          "original_name": "陳琪",
+          "popularity": 0.8385,
+          "profile_path": "/PTgOuKLLIIPNqbemqZGXWmGDwR.jpg",
+          "character": "",
+          "credit_id": "64318b1b1f98d102222130a8",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "64318b29253fab00f47e94ae",
+          "order": 30
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "In.the.Realm.of.fancy",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "In The Realm Of Fancy",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Xứ Thần Tiên",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

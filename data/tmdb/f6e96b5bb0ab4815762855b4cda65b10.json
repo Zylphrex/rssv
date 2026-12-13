@@ -1,0 +1,662 @@
+{
+  "canonical_series_id": 829,
+  "title": "寵物情緣",
+  "english_title": "Man's Best Friend",
+  "normalized_key": "寵物情緣",
+  "md5": "f6e96b5bb0ab4815762855b4cda65b10",
+  "matched": true,
+  "query": "寵物情緣",
+  "query_source": "title",
+  "tmdb_id": 56667,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/evenDb8MVczgtzcHw13ajtM2Z2Y.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 56667,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "寵物情緣",
+        "overview": "警員戴展碩（古天樂 飾）做事吊兒郎當，毫無責任感，使警犬 Rocky 十分鄙視，有靈性的 Rocky 故意處處刁難展碩。後來 Rocky 於一次行動中受重傷而不得在工作，展碩於心不忍，決定收養 Rocky。\n\n碩仔的鄰居阿文（宣萱 飾）也是愛狗之人，卻與展碩水火不容，阿文更認定是因為 Rocky 的關係讓自己的愛犬東東失蹤了。自來狗豆豆的出現慰藉了阿文的心靈。但 Rocky 與豆豆很快墜入了愛河，使身為主人的展碩與阿文十分頭疼。阿文的好友子珊（鄭秀文 飾）是展碩的房東，因為阿文的關係，與展碩之間的關係並不是很融洽。但在子珊失業失戀後，得到展碩的鼓勵，兩人不知不覺愛上了對方。\n\n此間展碩的上司小敏（李珊珊 飾）對展碩也有了好感，令戀愛中的展碩十分苦惱。得知好友鐵男（林曉峯 飾）喜歡小敏時，展碩極力鼓勵鐵男進行追求。\n\n子珊是個事業心重的女孩，後來跟展碩分手了也是因為工作的原因。展碩在子珊離開香港進修後，與阿文共同研究寵物經驗而日久生情。子珊學成歸來，阿文無意中發現子珊對展碩餘情未了，感覺自己搶了自己好友的男友，內心矛盾……",
+        "popularity": 7.9607,
+        "poster_path": "/9iTJHbE9zhecCWzPjMNdF5jnx7b.jpg",
+        "first_air_date": "1999-02-01",
+        "softcore": false,
+        "name": "寵物情緣",
+        "vote_average": 7.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/evenDb8MVczgtzcHw13ajtM2Z2Y.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "1999-02-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/mansbestfriend_106899/MAN'S-BEST-FRIEND/",
+    "id": 56667,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-02-26",
+    "last_episode_to_air": {
+      "id": 2001440,
+      "name": "第 20 集",
+      "overview": "男送敏回家，期間敏失蹤，男的緊張態度令敏知道已找到真愛，二人最終成眷侶。仁對一女子陳琪認真起來，朗替仁高興，至於珊則幾經辛苦，買回碩心愛之風帆，期間遇仁與女子狀甚親密，審問下才知朗為自己作出了犧性，心下有所決定。翌日黃昏，珊安排碩與朗見面解釋一切，Rocky 與豆豆也主動幫忙，碩終實現夢想，與朗及珊一起揚帆出海，Rocky 與豆豆亦完成任務，温馨地依偎在一起。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-02-26",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 56667,
+      "still_path": "/wOVxJBcU1R4EHAgVjuv7avNLFg5.jpg"
+    },
+    "name": "寵物情緣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "寵物情緣",
+    "overview": "警員戴展碩（古天樂 飾）做事吊兒郎當，毫無責任感，使警犬 Rocky 十分鄙視，有靈性的 Rocky 故意處處刁難展碩。後來 Rocky 於一次行動中受重傷而不得在工作，展碩於心不忍，決定收養 Rocky。\n\n碩仔的鄰居阿文（宣萱 飾）也是愛狗之人，卻與展碩水火不容，阿文更認定是因為 Rocky 的關係讓自己的愛犬東東失蹤了。自來狗豆豆的出現慰藉了阿文的心靈。但 Rocky 與豆豆很快墜入了愛河，使身為主人的展碩與阿文十分頭疼。阿文的好友子珊（鄭秀文 飾）是展碩的房東，因為阿文的關係，與展碩之間的關係並不是很融洽。但在子珊失業失戀後，得到展碩的鼓勵，兩人不知不覺愛上了對方。\n\n此間展碩的上司小敏（李珊珊 飾）對展碩也有了好感，令戀愛中的展碩十分苦惱。得知好友鐵男（林曉峯 飾）喜歡小敏時，展碩極力鼓勵鐵男進行追求。\n\n子珊是個事業心重的女孩，後來跟展碩分手了也是因為工作的原因。展碩在子珊離開香港進修後，與阿文共同研究寵物經驗而日久生情。子珊學成歸來，阿文無意中發現子珊對展碩餘情未了，感覺自己搶了自己好友的男友，內心矛盾……",
+    "popularity": 7.9607,
+    "poster_path": "/9iTJHbE9zhecCWzPjMNdF5jnx7b.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-02-01",
+        "episode_count": 20,
+        "id": 136337,
+        "name": "第 1 季",
+        "overview": "警員戴展碩（古天樂 飾）做事吊兒郎當，毫無責任感，使警犬 Rocky 十分鄙視，有靈性的 Rocky 故意處處刁難展碩。後來 Rocky 於一次行動中受重傷而不得在工作，展碩於心不忍，決定收養 Rocky。\n\n碩仔的鄰居阿文（宣萱 飾）也是愛狗之人，卻與展碩水火不容，阿文更認定是因為 Rocky 的關係讓自己的愛犬東東失蹤了。自來狗豆豆的出現慰藉了阿文的心靈。但 Rocky 與豆豆很快墜入了愛河，使身為主人的展碩與阿文十分頭疼。阿文的好友子珊（鄭秀文 飾）是展碩的房東，因為阿文的關係，與展碩之間的關係並不是很融洽。但在子珊失業失戀後，得到展碩的鼓勵，兩人不知不覺愛上了對方。\n\n此間展碩的上司小敏（李珊珊 飾）對展碩也有了好感，令戀愛中的展碩十分苦惱。得知好友鐵男（林曉峯 飾）喜歡小敏時，展碩極力鼓勵鐵男進行追求。\n\n子珊是個事業心重的女孩，後來跟展碩分手了也是因為工作的原因。展碩在子珊離開香港進修後，與阿文共同研究寵物經驗而日久生情。子珊學成歸來，阿文無意中發現子珊對展碩餘情未了，感覺自己搶了自己好友的男友，內心矛盾…",
+        "poster_path": "/jqo6w0o62O2wOi3Jr6c8r0GHbFF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "Tai Jin-sek",
+          "credit_id": "5dd9588f0cd4460012276e98",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "Man Wing-long (Wing)",
+          "credit_id": "5dd9592b28723c0014579872",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 86318,
+          "known_for_department": "Acting",
+          "name": "鄭秀文",
+          "original_name": "鄭秀文",
+          "popularity": 2.3021,
+          "profile_path": "/fecOHFVJC0R16aSraJmULaHV6hx.jpg",
+          "character": "Au Ji-san (Susan)",
+          "credit_id": "5dd9590628723c0014579857",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Man Hok-yan (Sam)",
+          "credit_id": "5dd959413faba00019fbe11a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553201,
+          "known_for_department": "Acting",
+          "name": "林曉峰",
+          "original_name": "林曉峰",
+          "popularity": 1.7305,
+          "profile_path": "/3WZd6N5SEYtk5sZdg4cm8qPJf4D.jpg",
+          "character": "Hong Siu-man",
+          "credit_id": "5dd9598a28723c00125615a4",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224058,
+          "known_for_department": "Acting",
+          "name": "李珊珊",
+          "original_name": "李珊珊",
+          "popularity": 1.0209,
+          "profile_path": "/ylKSYtOtk8uH5qKmWuegf4mhf9v.jpg",
+          "character": "Chu Tit-nam",
+          "credit_id": "5dd959ae12aabc00139166aa",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "Lee Pak-sam",
+          "credit_id": "5dd95d338e2e000015ee0d1f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1359092,
+          "known_for_department": "Acting",
+          "name": "程小龍",
+          "original_name": "程小龍",
+          "popularity": 1.01,
+          "profile_path": "/ipXqD5gEJnq9UBvVg2EQwQ1tKWR.jpg",
+          "character": "Hong Gam-sing",
+          "credit_id": "5dd95d4812aabc0013916c24",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "Chao Kwok-keung",
+          "credit_id": "5dd95dc928723c18ad5638a3",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "",
+          "credit_id": "642a975d9cc67b05bf6fdf18",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "",
+          "credit_id": "6440b30afcec2e02fcd89c21",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "6440b395cee2f602fb3517ed",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92824,
+          "known_for_department": "Acting",
+          "name": "張錦程",
+          "original_name": "張錦程",
+          "popularity": 1.9176,
+          "profile_path": "/mpdggPFe4lDkLpFWiRrOlb0MfgA.jpg",
+          "character": "",
+          "credit_id": "6440b39eb3f6f5055a9d21ad",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "6440b408fcec2e04bdd89bbb",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6440b40e17505102fba23c0e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175961,
+          "known_for_department": "Acting",
+          "name": "鄧一君",
+          "original_name": "鄧一君",
+          "popularity": 1.0655,
+          "profile_path": "/pPbWHlkZhjofhuH3I0BgjdVGBzA.jpg",
+          "character": "",
+          "credit_id": "6440b417cee2f602fb35182d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "",
+          "credit_id": "6440b435d35dea04d9fa0fa8",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3444331,
+          "known_for_department": "Acting",
+          "name": "戴少民",
+          "original_name": "戴少民",
+          "popularity": 0.8145,
+          "profile_path": "/nXvUU1WBIdlT5tXOPfwHeUSkDJL.jpg",
+          "character": "",
+          "credit_id": "6440b43ed35dea04adfa10bb",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "6440b444651fcf05069bb7df",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1634900,
+          "known_for_department": "Acting",
+          "name": "甘子正",
+          "original_name": "甘子正",
+          "popularity": 0.3566,
+          "profile_path": "/fBKU5FzbpAG5ZBhmYHXzVBQeEIf.jpg",
+          "character": "",
+          "credit_id": "6440b44ccee2f602fb351847",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "6440b4521750510459a23c69",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4898246,
+          "known_for_department": "Acting",
+          "name": "蔣克",
+          "original_name": "蔣克",
+          "popularity": 0.9967,
+          "profile_path": "/oZUsJsJOzPFYs0WfKbxUuMP6WY7.jpg",
+          "character": "",
+          "credit_id": "6440b459651fcf045e9bb869",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "6440b45f651fcf02fb9bb807",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356792,
+          "known_for_department": "Acting",
+          "name": "王俊棠",
+          "original_name": "王俊棠",
+          "popularity": 1.2894,
+          "profile_path": "/4Pk80ajgHnHvXEh7eCaP0ZtWfPT.jpg",
+          "character": "",
+          "credit_id": "6440b46517505104d7a23c5b",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "6440b46be2bca804b5428905",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "",
+          "credit_id": "6440b471651fcf04889bb7ff",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "6440b477e2bca802fc4289ce",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797906,
+          "known_for_department": "Acting",
+          "name": "郭卓樺",
+          "original_name": "郭卓樺",
+          "popularity": 0.6147,
+          "profile_path": "/i8Ot9cd5lWMZQdVEr1YiOV9Q4es.jpg",
+          "character": "",
+          "credit_id": "6440b47dfcec2e0439d89a0f",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581135,
+          "known_for_department": "Acting",
+          "name": "鄭家生",
+          "original_name": "鄭家生",
+          "popularity": 1.3689,
+          "profile_path": "/6e627B3stpREmznGvjji9Wj4tg5.jpg",
+          "character": "",
+          "credit_id": "6440b48463536a047e720401",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "6440b489d35dea0505fa0fb2",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "",
+          "credit_id": "6440b48f651fcf05069bb803",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1414033,
+          "known_for_department": "Acting",
+          "name": "施念慈",
+          "original_name": "施念慈",
+          "popularity": 0.5274,
+          "profile_path": "/orsZGSUWATaGcV1AuxwLyCWl3Wx.jpg",
+          "character": "",
+          "credit_id": "6440b49817505102fba23c48",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "6440b49fb3f6f502fc9d216c",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "6440b4a5b3f6f5049c9d22c3",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176775,
+          "known_for_department": "Acting",
+          "name": "陳琪",
+          "original_name": "陳琪",
+          "popularity": 0.8385,
+          "profile_path": "/PTgOuKLLIIPNqbemqZGXWmGDwR.jpg",
+          "character": "",
+          "credit_id": "6440b4acd35dea0455fa0fc6",
+          "order": 34
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1596646,
+          "known_for_department": "Acting",
+          "name": "古明華",
+          "original_name": "古明華",
+          "popularity": 1.0378,
+          "profile_path": "/1IY02WvVvY8nASkxg5oeainXhNk.jpg",
+          "character": "",
+          "credit_id": "6440b4bb1750510501a23c80",
+          "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "6440b4c117505104d7a23c6f",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013841,
+          "known_for_department": "Acting",
+          "name": "游飈",
+          "original_name": "游飈",
+          "popularity": 0.6542,
+          "profile_path": "/4qJzj2Ct4Sy2BxUD76l69eeHD9c.jpg",
+          "character": "",
+          "credit_id": "6440b4c7d35dea0455fa0fd0",
+          "order": 37
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0855327",
+      "freebase_mid": "",
+      "freebase_id": null,
+      "tvdb_id": 294463,
+      "tvrage_id": null,
+      "wikidata_id": "Q10956008",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Man's Best Friend",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

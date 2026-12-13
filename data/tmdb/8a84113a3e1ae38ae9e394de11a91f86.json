@@ -1,0 +1,382 @@
+{
+  "canonical_series_id": 736,
+  "title": "同事三分親",
+  "english_title": "Best Selling Secrets",
+  "normalized_key": "同事三分親",
+  "md5": "8a84113a3e1ae38ae9e394de11a91f86",
+  "matched": true,
+  "query": "同事三分親",
+  "query_source": "title",
+  "tmdb_id": 15903,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2GPe3jaXM1itSEXoPhGyPJlbZA6.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 15903,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "同事三分親",
+        "overview": "黃家嵐（關詠荷 飾）十多年前留下兒子，獨自出國深造。現在她又回到了闊別多年的香港。機緣巧合之下，家嵐進入了言氏集團下屬的形廣告公司任職，恰巧她的兒子陸哲（蔡淇俊 飾）也在這裏擔任攝影師。陸哲並不知道黃家嵐就是自己的母親，他自小由奶奶伍恆（金燕玲 飾）帶大，一直十分怨恨母親當年拋下自己不顧而去。形廣告公司各式各樣奇尼古怪的人俱有，同事們演繹了一齣十分多姿多彩的生活劇。",
+        "popularity": 51.5963,
+        "poster_path": "/hDhUREsTCsYzAxykh2CxpJVFzQf.jpg",
+        "first_air_date": "2007-03-12",
+        "softcore": false,
+        "name": "同事三分親",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2GPe3jaXM1itSEXoPhGyPJlbZA6.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      20
+    ],
+    "first_air_date": "2007-03-12",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/bestsellingsecrets0001_116952/Best-Selling-Secrets/",
+    "id": 15903,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-07-31",
+    "last_episode_to_air": {
+      "id": 543240,
+      "name": "開花結果（大結局）",
+      "overview": "光陰似箭，哲離開了香港兩年，但今天是個特別的日子，「形」的新舊同事將聚首於言氏飯堂。哲發現大家不論外貌事業有了不少改變，但友情卻依然如昔。本欲爭取與世界級酒店集團合作，卻發覺該集團竟與金早前收購了的「祖與佔」接洽；娜查出此次計劃的負責人亞太區總裁 Tony Ko 是華人。因金封鎖消息，娜只好用盡方法去搜集有關此人的資料；當娜到酒店尋覓 Tony Ko 最愛吃的焦糖蛋撻時，卻意外他就是俊。當眾同事分享俊努力的成就時，該酒店集團的主席更準備讓俊承繼該集團的一切，令他儼如成為酒店王國的「國王」。在眾人的祝福下，俊這位「國王」終於與「公主」娜步入教堂。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-07-31",
+      "episode_number": 364,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 15903,
+      "still_path": null
+    },
+    "name": "同事三分親",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 364,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "同事三分親",
+    "overview": "黃家嵐（關詠荷 飾）十多年前留下兒子，獨自出國深造。現在她又回到了闊別多年的香港。機緣巧合之下，家嵐進入了言氏集團下屬的形廣告公司任職，恰巧她的兒子陸哲（蔡淇俊 飾）也在這裏擔任攝影師。陸哲並不知道黃家嵐就是自己的母親，他自小由奶奶伍恆（金燕玲 飾）帶大，一直十分怨恨母親當年拋下自己不顧而去。形廣告公司各式各樣奇尼古怪的人俱有，同事們演繹了一齣十分多姿多彩的生活劇。",
+    "popularity": 51.5963,
+    "poster_path": "/hDhUREsTCsYzAxykh2CxpJVFzQf.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-03-12",
+        "episode_count": 364,
+        "id": 27339,
+        "name": "第 1 季",
+        "overview": "剛從外國迴流的家嵐，暫時家居在好友家中。機緣際遇下，家嵐遇見太極宗師伍恆和她的孫兒陸哲，陸哲與家嵐一見如故，還主動介紹她到自己任職攝影師的“形”廣告公司裏應徵。黃家嵐得到陸哲的友善幫忙，很快便被“創作及制作部”的同事接納，但公司的行政總裁戴安娜及她的助理裘進卻對創作部諸多壓逼！言為信是“言氏集團”第二代承繼人，他承繼了這個市值十多億的商業王國，“形”只是他王國內其中一個小項目。言為信把“形”安置在“言氏集團”大廈其中一層的一個中型單位。“形”日常的行政事宜言為信頗依仗戴安娜，除了他相信戴安娜的能力外，外人都猜測這關乎二人以往的戀人關係。雜志社 Trainee 何彤彤為了報復，偷了戴安娜之手機，可是陰差陽錯下，手機卻落在陸哲手上。戴安娜要追究手機失竊之事，陸哲不知如何是好，家嵐卻出人意表地將事件平息。原來，家嵐竟與言為信知交多年。廣告公司內傳出了黃家嵐是言為信另一位舊戀人的流言，偏偏言為信又在這關頭破格提升黃家嵐為“企業營運顧問”，職權上與戴安娜抗衡，這引起了戴安娜強烈的敵意，以為黃家嵐要與自己爭權奪位。自此公司便成為兩位各有千秋的女人們的角力場",
+        "poster_path": "/bFgQOKBjdzang8iuzrkUme8Vh16.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 979045,
+          "known_for_department": "Acting",
+          "name": "關詠荷",
+          "original_name": "關詠荷",
+          "popularity": 1.4553,
+          "profile_path": "/43nk9kqjGHOD0itdrYsNY67ee08.jpg",
+          "character": "Wong Ka Nam / Wong Fa",
+          "credit_id": "52583ba8760ee36aaa9a0252",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240064,
+          "known_for_department": "Acting",
+          "name": "蔡淇俊",
+          "original_name": "蔡淇俊",
+          "popularity": 0.5243,
+          "profile_path": "/11EzYYTM7DAsUZFzBfFjhKZg929.jpg",
+          "character": "Luk Chit",
+          "credit_id": "52583ba7760ee36aaa9a023f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "Mo Gei Yong",
+          "credit_id": "5db3e302d2c0c100180f7f5f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "Dai An Na",
+          "credit_id": "5db3e39ad40d4c0014f9c258",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "Ho Tung Tung (Kawaii)",
+          "credit_id": "52583ba6760ee36aaa9a021f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "Teen Joi San/ Teen Jeung Lo",
+          "credit_id": "52583ba6760ee36aaa9a022f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126807,
+          "known_for_department": "Acting",
+          "name": "王祖藍",
+          "original_name": "王祖藍",
+          "popularity": 2.335,
+          "profile_path": "/OtRzs4VUqcLlIJncm6SZ3UeI2d.jpg",
+          "character": "Lau Wah",
+          "credit_id": "52583ba9760ee36aaa9a0275",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 103598,
+          "known_for_department": "Acting",
+          "name": "金燕玲",
+          "original_name": "金燕玲",
+          "popularity": 1.9869,
+          "profile_path": "/i5CCFBhgntuaDSjbMdDYyzbO5jK.jpg",
+          "character": "Ng Hang",
+          "credit_id": "5db3e3d5d2c0c1001b0fb080",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "Yuen Man Cheung",
+          "credit_id": "5db3e3e1d40d4c0014f9c3c6",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "Ming Leung",
+          "credit_id": "5db3e356d2c0c100160f7eb3",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "Man Sing Gwun",
+          "credit_id": "5db3e370d40d4c0014f9c1be",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1245964,
+          "known_for_department": "Acting",
+          "name": "陳明恩",
+          "original_name": "陳明恩",
+          "popularity": 0.3304,
+          "profile_path": "/zDlkQf9altvHW07xzRMDDNL5Eih.jpg",
+          "character": "Nicole",
+          "credit_id": "52583ba9760ee36aaa9a0265",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "老关",
+          "credit_id": "621a40e1dd926a001b3aaae4",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "6457b8af1b70ae01260b948d",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4049742,
+          "known_for_department": "Directing",
+          "name": "曾麗珍",
+          "original_name": "Lai Chun Tsang",
+          "popularity": 0.2002,
+          "profile_path": "/1OaFt6WqqyLQ9ei17I4Am3QIq7K.jpg",
+          "credit_id": "6457b8846c849201625f6cb6",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1578535,
+          "known_for_department": "Writing",
+          "name": "Shum Lap-Keung",
+          "original_name": "Shum Lap-Keung",
+          "popularity": 0.1203,
+          "profile_path": null,
+          "credit_id": "6457b89b156cc700ffa67a60",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10111810",
+      "freebase_mid": "/m/02rpt44",
+      "freebase_id": "/en/best_selling_secrets",
+      "tvdb_id": 99551,
+      "tvrage_id": null,
+      "wikidata_id": "Q8423983",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "同事三分亲",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "嫲辣甜孫",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Hot, Sweet and Sour",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

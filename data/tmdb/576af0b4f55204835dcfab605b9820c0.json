@@ -1,0 +1,240 @@
+{
+  "canonical_series_id": 489,
+  "title": "我老婆唔夠秤",
+  "english_title": "My Wife is 18",
+  "normalized_key": "我老婆唔夠秤",
+  "md5": "576af0b4f55204835dcfab605b9820c0",
+  "matched": true,
+  "query": "My Wife is 18",
+  "query_source": "english_title",
+  "tmdb_id": 46073,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 46073,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "おくさまは18歳",
+        "overview": "",
+        "popularity": 1.756,
+        "poster_path": "/n00Vz6dySmMR2MTfkHp87kMGwGJ.jpg",
+        "first_air_date": "2011-03-27",
+        "softcore": false,
+        "name": "おくさまは18歳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [
+      {
+        "id": 2123500,
+        "credit_id": "69bbeecfbfd765812c57dcb8",
+        "name": "本村三四子",
+        "original_name": "本村三四子",
+        "gender": 1,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      90
+    ],
+    "first_air_date": "2011-03-27",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "",
+    "id": 46073,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2011-04-17",
+    "last_episode_to_air": {
+      "id": 7060083,
+      "name": "第 4 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2011-04-17",
+      "episode_number": 4,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 90,
+      "season_number": 1,
+      "show_id": 46073,
+      "still_path": null
+    },
+    "name": "おくさまは18歳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1,
+        "logo_path": "/4x4GsmRmSLLL0RVNKsoqAVH43tz.png",
+        "name": "Fuji TV",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "おくさまは18歳",
+    "overview": "",
+    "popularity": 1.756,
+    "poster_path": "/n00Vz6dySmMR2MTfkHp87kMGwGJ.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2011-03-27",
+        "episode_count": 4,
+        "id": 505957,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/n00Vz6dySmMR2MTfkHp87kMGwGJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247626,
+          "known_for_department": "Sound",
+          "name": "西川貴教",
+          "original_name": "西川貴教",
+          "popularity": 1.5678,
+          "profile_path": "/k3tIIMiXSMzIC5lgIjS95aHa738.jpg",
+          "character": "Takagi Tetsuya",
+          "credit_id": "69bbef1d2ce36f900aaafd2a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 225036,
+          "known_for_department": "Acting",
+          "name": "夏菜",
+          "original_name": "夏菜",
+          "popularity": 2.4685,
+          "profile_path": "/um727xaAJX1I8qBPwWAm6wRYhDK.jpg",
+          "character": "Takagi Asuka",
+          "credit_id": "69bbef24ad231f357ce134a3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 131107,
+          "known_for_department": "Acting",
+          "name": "宇梶剛士",
+          "original_name": "宇梶剛士",
+          "popularity": 2.0642,
+          "profile_path": "/lSiaVNyb5zpaJdva0iMHp6wWjRI.jpg",
+          "character": "Nakayama Katsunori [Asuka's dad]",
+          "credit_id": "69bbef3933a569034ba9887c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1716216,
+          "known_for_department": "Acting",
+          "name": "西村知美",
+          "original_name": "西村知美",
+          "popularity": 0.9329,
+          "profile_path": "/zbX5kaPfj0HXJIlxFbANuB4WVHt.jpg",
+          "character": "Nakayama Reiko [Asuka's mom]",
+          "credit_id": "69bbef4ab0993e926daafd30",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1942124,
+          "known_for_department": "Acting",
+          "name": "才川浩二",
+          "original_name": "才川コージ",
+          "popularity": 0.9199,
+          "profile_path": "/qoRxRRqVz49VW8Cwm5zNX0LoMxC.jpg",
+          "character": "",
+          "credit_id": "69bbef61eec1ee422c052866",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1637531,
+          "known_for_department": "Production",
+          "name": "高丸雅隆",
+          "original_name": "高丸雅隆",
+          "popularity": 0.5589,
+          "profile_path": null,
+          "credit_id": "69bbeedbc173874bf52c8ede",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0nfzphc",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Okusama wa 18 sai",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "My Wife is 18"
+}

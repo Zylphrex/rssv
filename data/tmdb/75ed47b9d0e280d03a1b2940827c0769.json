@@ -1,0 +1,375 @@
+{
+  "canonical_series_id": 465,
+  "title": "大步走",
+  "english_title": "The Runner",
+  "normalized_key": "大步走",
+  "md5": "75ed47b9d0e280d03a1b2940827c0769",
+  "matched": true,
+  "query": "大步走",
+  "query_source": "title",
+  "tmdb_id": 113232,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AlbL8FmeRNWvJw1OyhQ3CFvRRl0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 113232,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大步走",
+        "overview": "本劇以“跑步”為明線，貫穿起一羣背景各異的人物，講述他們通過運動走出人生困境、學會“斷捨離”並重建關係的勵志故事。\n\n網媒編輯何家欣（姚子羚 飾）為挖掘醜聞，奉命接近“競風田徑社”，由此結識了背負過往憾事、習慣與人保持距離的跑步教練袁力（陳山聰 飾）。兩人從最初互相試探，到逐漸理解，關係悄然拉近。與此同時，富商郭皇普（蔣志光 飾）的女兒郭貝兒（劉穎鏇 飾）帶著特殊目的加入競風社，皇普也成為社團贊助人，與袁力摩擦不斷。\n\n袁力的好友黎舜梵（張達倫 飾）因患病而自暴自棄，袁力受託照顧其子麥宇笙（楊凱博 飾），並幫助舜梵重拾鬥志。這段經歷也促使袁力反思自我，決心直面心結，重新站回跑道。眾人因跑步而相聚，在汗水與淚水中，他們學習放下負擔、清理“情感垃圾”，共同踏出人生新一步。",
+        "popularity": 4.5807,
+        "poster_path": "/bHbPSyGFntOFbbJVNc6szmrpPir.jpg",
+        "first_air_date": "2020-11-16",
+        "softcore": false,
+        "name": "大步走",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tuciO0PQXp58KSssjImJJ9MzUUT.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          18
+        ],
+        "id": 205441,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Best Foot Forward",
+        "overview": "祖舒杜彬很高興可以由家教轉到公立學校就讀。祖舒準備好面對的挑戰，是成為校內唯一使用義肢的學生。他慢慢在同學間爭取一席位的路途上，家人和朋友一直陪伴左右。",
+        "popularity": 4.2875,
+        "poster_path": "/vAp4HRDWunRGp8dqBimgkBjBZV6.jpg",
+        "first_air_date": "2022-07-21",
+        "softcore": false,
+        "name": "昂首大踏步",
+        "vote_average": 6.5,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/AlbL8FmeRNWvJw1OyhQ3CFvRRl0.jpg",
+    "created_by": [
+      {
+        "id": 1258381,
+        "credit_id": "6066e31503bf84005855eded",
+        "name": "黃偉聲",
+        "original_name": "黃偉聲",
+        "gender": 2,
+        "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2020-11-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/therunner0002",
+    "id": 113232,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-02-08",
+    "last_episode_to_air": {
+      "id": 2794508,
+      "name": "- 袁力負傷參加圍港跑",
+      "overview": "(大結局) 袁力領舜梵練跑，舜梵著袁力勿錯失追求家欣的機會。承祿、貝兒舉行婚禮，袁力、皇普爭著要陪伴貝兒行禮，家欣設法解決紛爭。袁力、皇普為一對新人致辭，場面温馨。婚禮之後，家欣送喝醉了的袁力回家，袁力向家欣許下承諾。袁力、家欣練跑兼拍片分享跑步貼士，袁力突然腳痛，原來當日尋找失犬時弄傷舊患，醫生建議他動手術，袁力卻堅持參加「圍港跑」。圍港跑舉行當天，袁力負傷上陣，誓要跑畢全程衝過終點……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-02-08",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 113232,
+      "still_path": null
+    },
+    "name": "大步走",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大步走",
+    "overview": "本劇以“跑步”為明線，貫穿起一羣背景各異的人物，講述他們通過運動走出人生困境、學會“斷捨離”並重建關係的勵志故事。\n\n網媒編輯何家欣（姚子羚 飾）為挖掘醜聞，奉命接近“競風田徑社”，由此結識了背負過往憾事、習慣與人保持距離的跑步教練袁力（陳山聰 飾）。兩人從最初互相試探，到逐漸理解，關係悄然拉近。與此同時，富商郭皇普（蔣志光 飾）的女兒郭貝兒（劉穎鏇 飾）帶著特殊目的加入競風社，皇普也成為社團贊助人，與袁力摩擦不斷。\n\n袁力的好友黎舜梵（張達倫 飾）因患病而自暴自棄，袁力受託照顧其子麥宇笙（楊凱博 飾），並幫助舜梵重拾鬥志。這段經歷也促使袁力反思自我，決心直面心結，重新站回跑道。眾人因跑步而相聚，在汗水與淚水中，他們學習放下負擔、清理“情感垃圾”，共同踏出人生新一步。",
+    "popularity": 4.5807,
+    "poster_path": "/bHbPSyGFntOFbbJVNc6szmrpPir.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-11-16",
+        "episode_count": 25,
+        "id": 168918,
+        "name": "第 1 季",
+        "overview": "網媒編輯何家欣 (姚子羚飾) 奉命接近「競風田徑社」挖掘醜聞，與跑步教練袁力 (陳山聰飾) 結識。袁力因過去的憾事，避免和人建立關係，但他屢與家欣交集，漸走漸近。富商郭皇普 (蔣志光飾) 之女郭貝兒 (劉穎旋飾) 懷著特殊目的，主動加入競風社；皇普卻成了競風社的贊助人，與袁力不斷角力。袁力受好友黎舜梵 (張達倫飾) 所託，照顧年少的兒子麥宇笙，二人逐步培養出師徒情誼，而舜梵與家欣原來曾有感情糾葛。舜梵及後因頑疾自暴自棄，袁力決意令他振作，同時亦審視自身，要重新踏上跑道………",
+        "poster_path": "/bHbPSyGFntOFbbJVNc6szmrpPir.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "郭贝儿",
+          "credit_id": "5fb2c2114a4bfc0042b92b27",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "袁力",
+          "credit_id": "5fb2c160229ae2003e42ead1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "何家欣",
+          "credit_id": "5fb2c170b6cff1003dc556ba",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "黎舜梵",
+          "credit_id": "5fb2c2961f027500405ab5fa",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "郭皇普",
+          "credit_id": "5fb2c2cbb6cff1003ac808cd",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "凌承禄",
+          "credit_id": "6066ef2febb99d0070260216",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "刑可栀",
+          "credit_id": "60672d190a94d40056fd4c3a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222315,
+          "known_for_department": "Acting",
+          "name": "胡諾言",
+          "original_name": "胡諾言",
+          "popularity": 1.0426,
+          "profile_path": "/8q1QdqHHQxzVFGuProbEgkP1qnh.jpg",
+          "character": "钱瞻",
+          "credit_id": "60672d8febb99d00598b7542",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448430,
+          "known_for_department": "Acting",
+          "name": "趙希洛",
+          "original_name": "趙希洛",
+          "popularity": 0.624,
+          "profile_path": "/kfDKGaIxvzfCPpvtiWXXrQyl1Rs.jpg",
+          "character": "何家玲",
+          "credit_id": "60672dbdebb99d002ada0e91",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "高安",
+          "credit_id": "60672f090a94d4006cb31934",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258381,
+          "known_for_department": "Production",
+          "name": "黃偉聲",
+          "original_name": "黃偉聲",
+          "popularity": 1.0613,
+          "profile_path": "/pfYSxdzvAJ0yP14rqVoVJbARKGq.jpg",
+          "credit_id": "6066e214ebb99d002ad9c48b",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3034816,
+          "known_for_department": "Directing",
+          "name": "盧美雲",
+          "original_name": "Mei-wan Lo",
+          "popularity": 0.1227,
+          "profile_path": null,
+          "credit_id": "606730749408ec00587c7369",
+          "department": "Directing",
+          "job": "Script Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6107569,
+          "known_for_department": "Directing",
+          "name": "何樂然",
+          "original_name": "Jennifer Ho",
+          "popularity": 0.1078,
+          "profile_path": null,
+          "credit_id": "69cb678b88a0daed1cb82ec9",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 391989,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "大步走",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "大步走",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Runner",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

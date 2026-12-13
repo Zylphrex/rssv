@@ -1,0 +1,294 @@
+{
+  "canonical_series_id": 958,
+  "title": "怒火街頭",
+  "english_title": "Ghetto Justice",
+  "normalized_key": "怒火街頭",
+  "md5": "0aef80cb62d217ad36b53d6158c1ba33",
+  "matched": true,
+  "query": "怒火街頭",
+  "query_source": "title",
+  "tmdb_id": 39595,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c4J5qV07SlMTOyf0lpXFqZ5DIYN.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 39595,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "怒火街頭",
+        "overview": "七年前羅力亞（鄭嘉穎 飾）是法律界傳奇，因自他執業以來，技術上未曾輸過一單官司。但利用法律為自己爭名逐利而受到良心的譴責，從法律界消聲匿跡。七年後，見盡人生百態的力亞，跟表弟米佐治（林子善 飾）及好友丁家富（李璨琛 飾）在深水埠成立了民間法律諮詢中心。他們因經常以出位手法協助草根階層爭取合法權益，成了深水埠的人民英雄，並一改法律只屬有錢人專利的想法。同樣是大律師的王思苦（胡杏兒 飾）本來十分仰慕當年戰無不勝的力亞，如今看見他淪落為地痞律師，做人態度吊兒郎當，每次碰面都對他嗤之以鼻，但二人經過數次在法庭上交手逐漸變得惺惺相惜，甚至萌生愛意。但思苦為爬上精英階層，設法靠攏城中擅於玩弄法律技巧的名牌大狀蔣柏奇（石修 飾），結果招致官非纏身，力亞為了護花竟以身試法. . . . . .",
+        "popularity": 9.1395,
+        "poster_path": "/y72gcK98j8hNbnltZ1HSKSpWXLn.jpg",
+        "first_air_date": "2011-05-30",
+        "softcore": false,
+        "name": "怒火街頭",
+        "vote_average": 8.4,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lDvGGJ7fiQ8crwQawNwGKVx8PSd.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 39851,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "怒火街頭II",
+        "overview": "羅力亞（鄭嘉穎 飾）為王思苦（胡杏兒 飾）而犯法入獄，思苦受力亞啟發拋棄名利，肩負起為弱勢社羣爭取法律公義的使命。思苦為街坊討回公道，不惜放下身段跑到街頭上抗爭，因而贏得“女 Law 霸”的稱號。而出獄後的力亞欣然當一個地踎師爺，成為思苦背後的男人，兩人雙劍合壁成了深水埗的“神鵰俠侶”，繼續為民請命，但力亞與思苦的處事態度和方法往往截然不同，因而產生不少磨擦。而力亞的前妻景伶俐（苟藝慧 飾）突然從美國歸來，令力亞與思苦的感情備受考驗。此際，他們因處理塌樓意外案件而惹來地產富商不滿，令力亞招致殺身之禍。死黨丁家富（李璨琛 飾）與米佐冶（林子善 飾），以及新落區的雜差梁包升（曹永廉 飾）同受牽聯，最終他們能否合力以法律彰顯公義，為弱勢市民討回公道？",
+        "popularity": 8.3857,
+        "poster_path": "/nizDZcxFiAsU0K6QVg0a9B3LDcA.jpg",
+        "first_air_date": "2012-07-30",
+        "softcore": false,
+        "name": "怒火街頭II",
+        "vote_average": 7.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/c4J5qV07SlMTOyf0lpXFqZ5DIYN.jpg",
+    "created_by": [
+      {
+        "id": 1155320,
+        "credit_id": "67312240633d5e2026ffb129",
+        "name": "唐基明",
+        "original_name": "唐基明",
+        "gender": 2,
+        "profile_path": "/njCWjoWBxp5s0KykxETUOsPCaFs.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2011-05-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/ghettojustice0001_109037/Ghetto-Justice/",
+    "id": 39595,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2012-08-27",
+    "last_episode_to_air": {
+      "id": 3322831,
+      "name": "超龍被殺思苦成疑犯",
+      "overview": "思苦為鼓勵昏迷了的伶俐甦醒，竟向她承諾，如果伶俐能堅強地甦醒過來，自己便會讓愛，自願退出這段三角關係。子千得悉伶俐被父親害至昏迷，內疚下到醫院探望伶俐，豈料卻與力亞撞個正著。力亞要求子千助他們蒐集超龍的犯罪證據，子千不想面對事實而拒絕幫忙。思苦辛苦地找出了超龍保鑣的藏身地，希望瞭解力亞與伶俐被撞的真相，但可惜超龍早著先機，已遊説了保鑣把所有罪名一力承擔，讓思苦撲了個空。\n\n子千揭示\n\n超龍罪證\n\n思源通知思苦有關小瓊失蹤一事，思苦與力亞急忙到醫院與思源會合。三人四出搜索卻毫無頭緖之際，竟驚見小瓊坐著輪椅自斜路上急衝而下，力亞看見小瓊嚇得驚呼狂叫，立即衝前把輸椅拉停。此時超龍的座駕駛過，超龍更向眾人露出一臉陰險的冷笑。子千受不了良心的責備，終找力亞見面。子千掏出手機，向力亞播出一段超龍與勇的對話與影像，力亞看後驚喜不已。\n\n迷暈力亞\n\n思苦犯險\n\n子千與力亞提出交易，要力亞利用此片段遊説超龍自首，向警方承認是塌樓意外的主謀。力亞奇怪子千為何不親自遊説父親自首，子千表示自己將與女朋友離開香港，永遠不再與超龍見面。力亞把與子千見面一事告知思苦，並打算以自己為餌引誘超龍對付自己，思苦得知後卻偷偷讓力亞服下了安眠藥。原來思苦決心替力亞完成計畫，親自帶同短片找超龍見面。\n\n盛怒超龍\n\n襲擊思苦\n\n力亞迷糊中得悉思苦的想法，掙紮起來企圖令自己清醒過來，之後更前往阻止她的妄行。超龍看過思苦播放的短片後大怒，掐著思苦的頸迫她説出子千的下落，思苦只有痛苦地拼命掙紮。力亞及時出現阻止超龍，但超龍以思苦的性命要脅，要力亞替自己聯絡子千，原來超龍早已派人綁架了小瓊，超龍更殘忍地表示要把小瓊虐待至死。\n\n思苦承認\n\n衝動殺人\n\n包升與眾警員接獲通知，趕往超龍的辦公室，竟發現超龍已倒卧在血泊之中，而力亞則暈倒在地上。包升看見思苦手執高球桿呆立一旁，更承認自己因一時衝動而殺死了超龍。當力亞甦醒過來時，發現自己身處在醫院之內，而頭部則曾遭擊傷。力亞沒法記起在超龍辦公室內所發生的事情，但力亞驚聞思苦殺死了超龍後，臉上不禁露出難以置信的神情。成皇因超龍加害女兒伶俐，決定擔任思苦的辯護律師……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2012-08-27",
+      "episode_number": 21,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 2,
+      "show_id": 39595,
+      "still_path": "/q3Fv7FLmiQVpQofIaeNmxmYksMt.jpg"
+    },
+    "name": "怒火街頭",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 41,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "怒火街頭",
+    "overview": "七年前羅力亞（鄭嘉穎 飾）是法律界傳奇，因自他執業以來，技術上未曾輸過一單官司。但利用法律為自己爭名逐利而受到良心的譴責，從法律界消聲匿跡。七年後，見盡人生百態的力亞，跟表弟米佐治（林子善 飾）及好友丁家富（李璨琛 飾）在深水埠成立了民間法律諮詢中心。他們因經常以出位手法協助草根階層爭取合法權益，成了深水埠的人民英雄，並一改法律只屬有錢人專利的想法。同樣是大律師的王思苦（胡杏兒 飾）本來十分仰慕當年戰無不勝的力亞，如今看見他淪落為地痞律師，做人態度吊兒郎當，每次碰面都對他嗤之以鼻，但二人經過數次在法庭上交手逐漸變得惺惺相惜，甚至萌生愛意。但思苦為爬上精英階層，設法靠攏城中擅於玩弄法律技巧的名牌大狀蔣柏奇（石修 飾），結果招致官非纏身，力亞為了護花竟以身試法. . . . . .",
+    "popularity": 9.1395,
+    "poster_path": "/y72gcK98j8hNbnltZ1HSKSpWXLn.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2011-05-30",
+        "episode_count": 20,
+        "id": 50950,
+        "name": "怒火街頭",
+        "overview": "Law 霸重出江湖為街訪請命 羅力亞在七年前是法律界的傳奇人物，打官司可以不問道德、不擇手段。因常周旋於名利追逐與良心的譴責之中，最終他心理失衡，在法律界銷聲匿跡。\n\n七年後，力亞重出江湖，選擇以法律維護公義來作為他從前埋沒良心的個人救贖，並在深水埗成立民間法律資詢中心，奔走於草根及夾心階層，為民請命、抱打不平。\n\n另一方面，名門大律師蔣柏奇擅於玩弄法律技巧，專門替富豪權貴打官司，似乎令法律變成了有錢人的專利。\n\n黑、白律師化敵為愛 當力亞認為法律專業與道德判斷無法相容時，他寧願不計名利地拋棄打官司。相比之下，為求改善生活、打進上流社會的王思苦大律師，則自信可以在追求名利與維護法律公正之間取得平衡，並一直朝這目標邁進。\n\n於是，兩人透過處理不同案件，身體力行實踐自己所堅信的理念，有時會打對台，引發強烈衝突；有時又會合作，互相欣賞，甚至發展出感情；但中間因兩人理念不同，思苦更為了名利把法律公正的天秤傾斜，此為力亞所不容，導致兩人感情破裂，從此水火不容。力亞為了拉思苦回頭，不惜與她為敵，並用以身試法、自我犧牲的方式來挽救她，結果兩人陷入了相愛而不能愛的結局。\n\n深水埗的一團火 流氓律師羅力亞為改變法律只是有錢人玩意的説法，與身任事務律師的表弟米佐治、社工丁家富及 CID 畢直，在龍蛇混雜的深水埗創辦法律諮詢中心，幫助貧苦大眾提供一切與法律有關的協助，替他們爭取法律權益，大快人心，而四子後來更被百姓尊稱為深水埗四大護法。\n\n師奶第五婷和被受歧視的妓女何利貞，也為生活和目標努力，最終亦爭回應有的尊嚴，自力更生，走出困境。",
+        "poster_path": "/kZegmrDnmTnUkPaTiS5eXaK40gX.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2012-07-30",
+        "episode_count": 21,
+        "id": 50951,
+        "name": "怒火街頭 2",
+        "overview": "羅力亞為王思苦而犯法入獄，思苦受力亞啟發拋棄名利，肩負起為弱勢社羣爭取法律公義的使命。思苦為街坊討回公道，不惜放下身段跑到街頭上抗爭，因而贏得「女 Law 霸」的稱號。而出獄後的力亞欣然當一個地踎師爺，成為思苦背後的男人。\n\n直至發生「無良顧主恃勢淩人」事件，義憤填膺的力亞誓要為弱勢社羣出頭討回公道，於是申請召開大律師公會紀律聆訊，並打動了委員會成員，得以恢復大律師身份和思苦雙劍合璧，繼續為民請命。",
+        "poster_path": "/iBKcajncQvxLso8ARReff8u7g2R.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.4,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Law Lik-ah / LA",
+          "credit_id": "5dcb35dca06efe0014df6e45",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "Wong Si-fu / Kris",
+          "credit_id": "52595a6b760ee3466190f2d5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "George Mike Jr. / MJ",
+          "credit_id": "6127508a32cc2b002a4413f1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74193,
+          "known_for_department": "Acting",
+          "name": "李燦森",
+          "original_name": "李燦森",
+          "popularity": 1.8904,
+          "profile_path": "/8bPqONKhCJkYKGPL0wKhdjR1Shv.jpg",
+          "character": "Ting Ka-fu",
+          "credit_id": "61274e9f32cc2b008c4b14ab",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Leung Pau Shing",
+          "credit_id": "61c9e789b6c264008ef5d744",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78254,
+          "known_for_department": "Acting",
+          "name": "賈曉晨",
+          "original_name": "賈曉晨",
+          "popularity": 1.1578,
+          "profile_path": "/dBN4UMzMubRZjqQ78efKwtdMrVr.jpg",
+          "character": "Chin Sum Sum",
+          "credit_id": "61c9e794f5f1c5001af4fb09",
+          "order": 10
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0gvtnwc",
+      "freebase_id": null,
+      "tvdb_id": 249092,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "怒火街头",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Ghetto Justice",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "斗智情缘",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

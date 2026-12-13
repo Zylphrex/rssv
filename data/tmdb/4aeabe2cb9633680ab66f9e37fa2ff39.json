@@ -1,0 +1,466 @@
+{
+  "canonical_series_id": 903,
+  "title": "玉面飛狐",
+  "english_title": "The Jade Fox",
+  "normalized_key": "玉面飛狐",
+  "md5": "4aeabe2cb9633680ab66f9e37fa2ff39",
+  "matched": true,
+  "query": "玉面飛狐",
+  "query_source": "title",
+  "tmdb_id": 108438,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ouPJ53eLLRcsoDnjCZexi85nYz.jpg",
+        "genre_ids": [],
+        "id": 108438,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "玉面飛狐",
+        "overview": "宋真宗年間秘密籌組的情報組織金龍門，門下高手如雲，卓不凡（吳岱融）、駱孤峯（歐瑞偉）及韓椎（李家聲）尤為佼佼者，三人出生入死屢建奇功。遼國二太子耶律修哲為達顛覆中原之目的，亦成立紫薇山莊，由展聘婷（羅慧娟）主持，婷利用凡之感情，介入凡與曲雲煙（李婉華）之間。其後凡發現婷之真實身份，依然斬情絲與之對抗，然婷與哲則因爭奪而明爭暗鬥. . . . . .",
+        "popularity": 4.4696,
+        "poster_path": "/boqkhEL84oqdgMKUjuTk9W91Rtf.jpg",
+        "first_air_date": "1989-02-01",
+        "softcore": false,
+        "name": "玉面飛狐",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8ouPJ53eLLRcsoDnjCZexi85nYz.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1989-02-01",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/jadefoxthe_110149/THE-JADE-FOX/",
+    "id": 108438,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-02-28",
+    "last_episode_to_air": {
+      "id": 3502483,
+      "name": "第 20 集",
+      "overview": "修哲佈下陷阱殺不凡等人，悟非自我犧牲，讓不凡等人逃出生天，娉婷悲憤萬分。\n\n玉堂找到寇準，由他親自向真宗解釋，真宗才下令放過眾人。不凡求得芊芊答允，用計逼文昌引修哲現身，修哲料敵先機，眾人徒勞無功，文昌亦遭殺害。\n\n雲浩假意嚮修哲投降，合力將孤峯擒拿，二人合施苦肉之計，終讓修哲在遼王承認一切罪行，遼王大怒，下令斬殺修哲。\n\n不凡眾等正慶幸大成告成之際，遼王不捨父子情而放過修哲，修哲迫殺眾人，雲浩慘死，孤峯為替金枝報仇，終與修哲同歸於盡。\n\n不凡拆穿一切俱是娉婷借刀殺人以圖奪位之陰謀，娉婷老羞成怒，脅持雲嫣逼不凡合作，不凡與娉婷展開生死決戰，另一方面，真宗為保與遼國關係，而下令殺眾人。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-02-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 108438,
+      "still_path": null
+    },
+    "name": "玉面飛狐",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "玉面飛狐",
+    "overview": "宋真宗年間秘密籌組的情報組織金龍門，門下高手如雲，卓不凡（吳岱融）、駱孤峯（歐瑞偉）及韓椎（李家聲）尤為佼佼者，三人出生入死屢建奇功。遼國二太子耶律修哲為達顛覆中原之目的，亦成立紫薇山莊，由展聘婷（羅慧娟）主持，婷利用凡之感情，介入凡與曲雲煙（李婉華）之間。其後凡發現婷之真實身份，依然斬情絲與之對抗，然婷與哲則因爭奪而明爭暗鬥. . . . . .",
+    "popularity": 4.4696,
+    "poster_path": "/boqkhEL84oqdgMKUjuTk9W91Rtf.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-02-01",
+        "episode_count": 20,
+        "id": 160752,
+        "name": "第 1 季",
+        "overview": "該劇描述了北宋真宗年間秘密情報組織“金龍門”三大高手（玉面飛狐卓不凡、無情劍客洛孤峯以及飛鼠韓追，三人為生死之交）俠肝義膽、保家衞國的故事，其中穿插了卓不凡與曲雲煙真摯動人的愛情。",
+        "poster_path": "/q5BpKO8LeBIiWeo804g00qgGBa5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "",
+          "credit_id": "62b91812229ae20b5b8d95b7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1171386,
+          "known_for_department": "Acting",
+          "name": "李婉華",
+          "original_name": "李婉華",
+          "popularity": 1.4125,
+          "profile_path": "/qhewnFSse7fTMzBfy3dOoN6sCDw.jpg",
+          "character": "",
+          "credit_id": "62b9181eb02f5e0053faa76e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134944,
+          "known_for_department": "Acting",
+          "name": "李家聲",
+          "original_name": "李家聲",
+          "popularity": 1.2363,
+          "profile_path": "/vqYmEyR72RyvkbOP14GeGCek4NU.jpg",
+          "character": "",
+          "credit_id": "62b9183e67203d0d3a12dd63",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1361817,
+          "known_for_department": "Acting",
+          "name": "羅慧娟",
+          "original_name": "羅慧娟",
+          "popularity": 1.5167,
+          "profile_path": "/uEZCTKgW4CTO0ALAhzAZUfKVgXt.jpg",
+          "character": "",
+          "credit_id": "62b918507ef3810436845845",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "62b918d4e1faed0b81178f1c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2786180,
+          "known_for_department": "Acting",
+          "name": "劉秀萍",
+          "original_name": "Lau Sau-Ping",
+          "popularity": 0.517,
+          "profile_path": "/qZifcgpk2SWhZdcyTTm564xzFjG.jpg",
+          "character": "",
+          "credit_id": "642c5018ac8e6b347703d2c9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "6433ef09391b9c114dbbd1d2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "6433ef101f98d101f646d57e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2030514,
+          "known_for_department": "Acting",
+          "name": "余家倫",
+          "original_name": "Alan Yu Ga-Lun",
+          "popularity": 0.436,
+          "profile_path": "/sKB9xSSRkJ5jMOXZcs9AHw6fYEW.jpg",
+          "character": "",
+          "credit_id": "6433ef16391b9c11e1491a0d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "6433ef1cec455200b581119e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "6433ef24ec455200b58111a3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "6433ef306dea3a00d4386bbd",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "6433ef376dea3a0076bde18f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "6433ef40391b9c114dbbd1e6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "6433ef4a6dea3a00b54ff1c9",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "6433ef5eec455200b58111b6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "",
+          "credit_id": "6433ef66ec4552009467d0d5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2547328,
+          "known_for_department": "Acting",
+          "name": "馬宗德",
+          "original_name": "馬宗德",
+          "popularity": 0.9671,
+          "profile_path": "/3racvCC0BoyP5eRZwvYbsRs2gkH.jpg",
+          "character": "",
+          "credit_id": "6433ef886dea3a00f398824a",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "6433ef9d391b9c114dbbd211",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "6433efa4e92d8300b6e59e9a",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123218,
+          "known_for_department": "Directing",
+          "name": "葉天行",
+          "original_name": "葉天行",
+          "popularity": 0.8628,
+          "profile_path": "/g0fPTWl1k4sw8iE1aecfZKKIvaw.jpg",
+          "character": "",
+          "credit_id": "6433eface92d8300f46d8392",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615354,
+          "known_for_department": "Acting",
+          "name": "李耀敬",
+          "original_name": "李耀敬",
+          "popularity": 0.7204,
+          "profile_path": "/cxT0uwf96a31jUp0bvF6uDZLsVO.jpg",
+          "character": "",
+          "credit_id": "6433efb231032500e0ddbc33",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "6433efb9ec455200b58111d5",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240620,
+          "known_for_department": "Acting",
+          "name": "梁少狄",
+          "original_name": "梁少狄",
+          "popularity": 0.6572,
+          "profile_path": "/bPXUfRf3PR0zME8v5mxGmQS7NKZ.jpg",
+          "character": "",
+          "credit_id": "6433efc5391b9c119b597272",
+          "order": 23
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Jade Fox",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "canonical_series_id": 317,
+  "title": "逆天奇案2",
+  "english_title": "Sinister Beings 2",
+  "normalized_key": "逆天奇案2",
+  "md5": "a7038803611d555c80528f6ce8771290",
+  "matched": true,
+  "query": "逆天奇案2",
+  "query_source": "title",
+  "tmdb_id": 292978,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 292978,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "逆天奇案2",
+        "overview": "",
+        "popularity": 0.3349,
+        "poster_path": "/h1iBURfzJw5YRs4fHqRdvQC2hhL.jpg",
+        "first_air_date": "2024-04-01",
+        "softcore": false,
+        "name": "逆天奇案2",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-04-01",
+    "genres": [],
+    "homepage": "",
+    "id": 292978,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2024-04-01",
+    "last_episode_to_air": {
+      "id": 6284161,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-04-01",
+      "episode_number": 30,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 292978,
+      "still_path": null
+    },
+    "name": "逆天奇案2",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "逆天奇案2",
+    "overview": "",
+    "popularity": 0.3349,
+    "poster_path": "/h1iBURfzJw5YRs4fHqRdvQC2hhL.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2024-04-01",
+        "episode_count": 1,
+        "id": 459231,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

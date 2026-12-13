@@ -1,0 +1,315 @@
+{
+  "canonical_series_id": 748,
+  "title": "金牙大狀",
+  "english_title": "Man of Wisdom",
+  "normalized_key": "金牙大狀",
+  "md5": "c284581971afb61a2f8ff30fae5a8b25",
+  "matched": true,
+  "query": "金牙大狀",
+  "query_source": "title",
+  "tmdb_id": 92284,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g9WtIPJGjP00XNldFD1SXs7Lpef.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 92284,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金牙大狀",
+        "overview": "「金牙大狀」是講述一個寂寂無名的狀師，憑其滔滔雄辯，終於一鳴驚人，成為「金牙大狀」。",
+        "popularity": 7.6848,
+        "poster_path": "/5Yy2z5HTmoLQX1MrWDsBdOlwXBG.jpg",
+        "first_air_date": "1993-06-21",
+        "softcore": false,
+        "name": "金牙大狀",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/g9WtIPJGjP00XNldFD1SXs7Lpef.jpg",
+    "created_by": [
+      {
+        "id": 2797491,
+        "credit_id": "5f74262c5c071b00367e564d",
+        "name": "蔡淑賢",
+        "original_name": "蔡淑賢",
+        "gender": 1,
+        "profile_path": null
+      },
+      {
+        "id": 2797492,
+        "credit_id": "5f742636d38b580038ef7f65",
+        "name": "阮一妍",
+        "original_name": "阮一妍",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 2797493,
+        "credit_id": "5f74263e1967570037981720",
+        "name": "薛家华",
+        "original_name": "薛家华",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 2797494,
+        "credit_id": "5f7426485c071b00377dd5cb",
+        "name": "陈倬贤",
+        "original_name": "陈倬贤",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 86319,
+        "credit_id": "5f7426523ff2df00384fc3da",
+        "name": "陳淑賢",
+        "original_name": "陳淑賢",
+        "gender": 1,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1993-06-21",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/manofwisdom_103000/Man-Of-Wisdom/",
+    "id": 92284,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1995-03-31",
+    "last_episode_to_air": {
+      "id": 1889076,
+      "name": "戴亞鬥因為穿起西裝後混身不自然未能在庭上發揮攦自如，並一度處於劣勢。亞鬥卻以一招反客為主要求方甜影以英語作供，方甜影唯有屈服讓亞鬥穿回大清服裝，亞鬥亦重奪優勢。可是慈禧卻忽然表示因為收到洋人的利益因此要把官司輸掉，戴亞鬥成功以順水推舟令愛面子的慈禧改變主意。來到結案陳詞階段，戴亞鬥向方甜影表明大家都是有共同目標志在為民拯命，亞鬥協助她在公眾面前辱罵慈禧，自此陳夢吉後人與方家冰釋前嫌。戴亞鬥決定不顧安危上京請罪，危急關頭日出用計逼令慈禧放過戴亞鬥，更賜封他為國寶免去後顧之憂。",
+      "overview": "戴亞鬥因為穿起西裝後混身不自然未能在庭上發揮攦自如，並一度處於劣勢。亞鬥卻以一招反客為主要求方甜影以英語作供，方甜影唯有屈服讓亞鬥穿回大清服裝，亞鬥亦重奪優勢。可是慈禧卻忽然表示因為收到洋人的利益因此要把官司輸掉，戴亞鬥成功以順水推舟令愛面子的慈禧改變主意。來到結案陳詞階段，戴亞鬥向方甜影表明大家都是有共同目標志在為民拯命，亞鬥協助她在公眾面前辱罵慈禧，自此陳夢吉後人與方家冰釋前嫌。戴亞鬥決定不顧安危上京請罪，危急關頭日出用計逼令慈禧放過戴亞鬥，更賜封他為國寶免去後顧之憂。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1995-03-31",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 2,
+      "show_id": 92284,
+      "still_path": null
+    },
+    "name": "金牙大狀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金牙大狀",
+    "overview": "「金牙大狀」是講述一個寂寂無名的狀師，憑其滔滔雄辯，終於一鳴驚人，成為「金牙大狀」。",
+    "popularity": 7.6848,
+    "poster_path": "/5Yy2z5HTmoLQX1MrWDsBdOlwXBG.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-06-21",
+        "episode_count": 20,
+        "id": 129812,
+        "name": "金牙大狀",
+        "overview": "二十集清裝喜劇「金牙大狀」是講述一個寂寂無名的狀師，憑其滔滔雄辯，終於一鳴驚人，成為「金牙大狀」。\n\n話説在一個貧窮的村落中，出現一個口才了得的狀師戴亞鬥〈鄭丹瑞〉，村內任何大小冤案申訴，村民均禮聘鬥作其狀師，因而聲名大躁。\n\n由於鬥出身狀師世家，在不知不覺間種下不少冤孽，其母恐其絕後，為鬥娶一童養媳梅羣娥〈崔嘉寶〉。然而，鬥卻對縣官商君綿〈黃新〉之女商湘〈蔡少芬〉情有獨鍾。\n\n太監和昆〈李家鼎〉位高權重，乃綿之親戚，後因貪汙而被抄家，綿亦被牽連在內。鬥與湘一同上京營救綿，欲邀請京中著名狀師卓一言〈曾偉權〉相助，惜被拒於門外。\n\n另一方面，鬥因緣結識京官伏劍豪〈劉江〉之女伏敏〈劉玉翠〉，敏被鬥之急才所吸引，並鍾情於他。\n\n鬥在陳夢吉〈關海山〉的指導下，以「鐵索連舟」之計，終於為綿洗脱罪名，獲慈禧禦賜金牙，成為金牙大狀。\n\n不久，鬥認識名妓伊靜〈鍾淑慧〉，靜雖對鬥生愛意，惜鬥不為所動，其後靜離奇被殺，鬥亦被捲入案中；追查之下，鬥發現真兇竟是好友倪鐵樑〈林嘉華〉，究竟鬥能否憑其才智洗脱罪名？真兇會否繩之於法？",
+        "poster_path": "/5Yy2z5HTmoLQX1MrWDsBdOlwXBG.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1995-03-06",
+        "episode_count": 20,
+        "id": 129813,
+        "name": "金牙大狀（貳）",
+        "overview": "金牙大狀戴亞鬥（鄭丹瑞）為人排難伸冤，譽滿京城。\n\n王日出（何寶生）無辜被捲入名妓施思（郭少藝）的謀殺案中，鬥為出提出訴訟，遇上「北鐵咀」田一農（張國強），二人展開激烈對辯。後鬥雖敗訴，但在過程中滔滔雄辯，大義凜然，令出願追隨他作入室弟子。\n\n鬥往赴陳夢吉（開海山）之封筆大典，卻在大典上遇唐冠石（伍詠薇）。吉被石誣陷入獄，鬥為救吉與石對抗，並揭穿石乃女子之身，為方唐鏡之女，二人遂成鬥氣冤家。在一宗英人強姦中國村婦案件中，鬥與石在公堂上更展開一場激烈對辯……",
+        "poster_path": "/ponxs2EtGdSNKSIVg6aHZhIeC6W.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 111298,
+          "known_for_department": "Acting",
+          "name": "鄭丹瑞",
+          "original_name": "鄭丹瑞",
+          "popularity": 1.4694,
+          "profile_path": "/d9F8HbTfkofQFS5CkS1cKykxrqa.jpg",
+          "character": "戴亚斗",
+          "credit_id": "5f74269335039800369e4ffb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797506,
+          "known_for_department": "Acting",
+          "name": "崔加寶",
+          "original_name": "崔加寶",
+          "popularity": 0.8273,
+          "profile_path": "/klORe2aqulLZjlZ5ddxhIXrWnAz.jpg",
+          "character": "梅群娥",
+          "credit_id": "5f7429573503980035922303",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "唐冠石",
+          "credit_id": "5f7428f921621b00352ce07b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 83689,
+          "known_for_department": "Acting",
+          "name": "伍詠薇",
+          "original_name": "伍詠薇",
+          "popularity": 2.0648,
+          "profile_path": "/m7ujgUulGumjhqyz5yoMpLYw6AQ.jpg",
+          "character": "方甜影",
+          "credit_id": "5f74291b5c071b00347da38c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "飞",
+          "credit_id": "5f742964d40d4c00396a081b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "袁灵芝",
+          "credit_id": "621b3f97297338001b1edd28",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "王日出",
+          "credit_id": "621b4020a5743d006b7de806",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 317606,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "金牙大状",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "金牙大狀",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Man of Wisdom",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

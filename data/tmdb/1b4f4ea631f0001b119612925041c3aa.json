@@ -1,0 +1,272 @@
+{
+  "canonical_series_id": 116,
+  "title": "使徒行者3",
+  "english_title": "Line Walker 3",
+  "normalized_key": "使徒行者3",
+  "md5": "1b4f4ea631f0001b119612925041c3aa",
+  "matched": true,
+  "query": "使徒行者3",
+  "query_source": "title",
+  "tmdb_id": 317477,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 317477,
+        "origin_country": [
+          "HK",
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "使徒行者3",
+        "overview": "　　臥底警員薛家強／爆Seed（林峯 飾）完成三年臥底任務後，選擇返回香港並開設了一家沐足店，以此作為繼續蒐集情報的基地。前臥底聯絡員卓凱（苗僑偉 飾）因槍傷黑幫主腦入獄三年，刑滿後開咖啡店度日。然而，刑事情報科的總督察章紀孜（黃智雯 飾）卻對卓凱（苗僑偉 飾）出獄後的行為產生了懷疑，認為他可能已投身黑道，因此對卓凱進行了全方位的監視。\n\n　　在此期間，家強和卓凱不慎被捲入了一起器官販賣案件。於是，他們聯手女臥底竇亞希（蔡思貝 飾）和保安局的調查官韋作榮（馬國明 飾），成功摧毀了這個涉案的犯罪集團。此後，保安局決定新成立一個安全情報機構，並力邀徐天堂（袁偉豪 飾）加入，由他來接管刑事情報科的相關工作。\n\n　　另一方面，覃歡喜（許紹雄 飾）在大難不死後，開始秘密地調查某個社團的隱秘。而這個神秘社團竟然是由長興已故首領魏德信（陳豪 飾）的弟弟魏德禮（馬國明 飾）所創立，他正精心策劃著一場陰謀，意圖對家強、卓凱等人實施報復。",
+        "popularity": 3.3139,
+        "poster_path": "/jmAsjYZZk95C5yg25FzJ3iqKXnD.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "使徒行者3",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "",
+    "id": 317477,
+    "in_production": false,
+    "languages": [
+      "zh",
+      "cn"
+    ],
+    "last_air_date": "2020-12-27",
+    "last_episode_to_air": {
+      "id": 7159720,
+      "name": "第 35 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-12-27",
+      "episode_number": 35,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 3,
+      "show_id": 317477,
+      "still_path": null
+    },
+    "name": "使徒行者3",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 35,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK",
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "使徒行者3",
+    "overview": "　　臥底警員薛家強／爆Seed（林峯 飾）完成三年臥底任務後，選擇返回香港並開設了一家沐足店，以此作為繼續蒐集情報的基地。前臥底聯絡員卓凱（苗僑偉 飾）因槍傷黑幫主腦入獄三年，刑滿後開咖啡店度日。然而，刑事情報科的總督察章紀孜（黃智雯 飾）卻對卓凱（苗僑偉 飾）出獄後的行為產生了懷疑，認為他可能已投身黑道，因此對卓凱進行了全方位的監視。\n\n　　在此期間，家強和卓凱不慎被捲入了一起器官販賣案件。於是，他們聯手女臥底竇亞希（蔡思貝 飾）和保安局的調查官韋作榮（馬國明 飾），成功摧毀了這個涉案的犯罪集團。此後，保安局決定新成立一個安全情報機構，並力邀徐天堂（袁偉豪 飾）加入，由他來接管刑事情報科的相關工作。\n\n　　另一方面，覃歡喜（許紹雄 飾）在大難不死後，開始秘密地調查某個社團的隱秘。而這個神秘社團竟然是由長興已故首領魏德信（陳豪 飾）的弟弟魏德禮（馬國明 飾）所創立，他正精心策劃著一場陰謀，意圖對家強、卓凱等人實施報復。",
+    "popularity": 3.3139,
+    "poster_path": "/jmAsjYZZk95C5yg25FzJ3iqKXnD.jpg",
+    "production_companies": [
+      {
+        "id": 84946,
+        "logo_path": "/8wrAXwrNZ5zHImKb0SyVLQbXkaM.png",
+        "name": "Tencent Penguin Pictures",
+        "origin_country": "CN"
+      },
+      {
+        "id": 261124,
+        "logo_path": null,
+        "name": "香港电视广播有限公司（TVB）",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2020-11-09",
+        "episode_count": 35,
+        "id": 506893,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      },
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 89409,
+          "known_for_department": "Acting",
+          "name": "林峯",
+          "original_name": "林峯",
+          "popularity": 3.5035,
+          "profile_path": "/lNISOqYpD3XplofEtrX7Y1E1f46.jpg",
+          "character": "薛家强",
+          "credit_id": "69c3c7e94bc9fb5bd64d073a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "卓凯",
+          "credit_id": "69c3c7fdbb9c9a278462eed9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "魏德礼、韦作荣",
+          "credit_id": "69c3c85c340f5afcc86ac380",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "徐天堂",
+          "credit_id": "69c3c875f1411d095ba25516",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "章纪孜",
+          "credit_id": "69c3c8997edceb36246ac381",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "郑淑梅",
+          "credit_id": "69c3c8b0a38c8f914e6ac3f0",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "窦亚希",
+          "credit_id": "69c3c8dbfb0082972cb60d84",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "庞浩洋",
+          "credit_id": "69c3c8f16de835431066571d",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt30428924",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 390003,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Line Walker: Bull Fight",
+          "type": "悬疑"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "canonical_series_id": 276,
+  "title": "痞子無間道",
+  "english_title": "Your Finesse",
+  "normalized_key": "痞子無間道",
+  "md5": "c8c6215a2baca51c734e50dc8c063722",
+  "matched": true,
+  "query": "痞子無間道",
+  "query_source": "title",
+  "tmdb_id": 283593,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gfL0pcQfBXjVNaNQhIMCZRQgbdB.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 283593,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "痞子無間道",
+        "overview": "費仁與義妹高強為工錢當上魯仁縣衙門捕快，新任捕長黃佘派遣費仁深入三不管地帶壹將宮城，尋覓失聯細作。般隆門話事人般鬥手下慕容恭梓誤打誤撞，將費仁帶入壹將宮城。城內表面一片繁華，四大門派卻暗裏爭鬥。已故門主曾承諾誰能拔出寶劍，徐意門大家姐符玲就嫁誰；費仁與恭梓糊裏糊塗一同把寶劍拔出，成為兩大候選姑爺！四派互相搞局，幕後主腦陰謀不絕，細作身分謎團重重，費仁要做候選姑爺，衙門細作亦要繼續尋找，禍福難料……",
+        "popularity": 3.4859,
+        "poster_path": "/amb68YRhcQhz17CLYL1TuUzowES.jpg",
+        "first_air_date": "2025-02-10",
+        "softcore": false,
+        "name": "痞子無間道",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gfL0pcQfBXjVNaNQhIMCZRQgbdB.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2025-02-10",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/yourfinesse_142593/%E7%97%9E%E5%AD%90%E7%84%A1%E9%96%93%E9%81%93",
+    "id": 283593,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-03-14",
+    "last_episode_to_air": {
+      "id": 5958793,
+      "name": "雨就要大開殺戒",
+      "overview": "(大結局) 兩大陣營終極一戰，宣告爆發！雨就準備了殺著，要大開殺戒！高強引領衙門救兵來到，闖進壹將宮城；費仁、符玲、恭梓、高強與雨就展開決戰，激戰中眾人處於下風，生命危在旦夕……而泰帥為保思朗及眾人安全，決心以身犯險……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-03-14",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 283593,
+      "still_path": null
+    },
+    "name": "痞子無間道",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "痞子無間道",
+    "overview": "費仁與義妹高強為工錢當上魯仁縣衙門捕快，新任捕長黃佘派遣費仁深入三不管地帶壹將宮城，尋覓失聯細作。般隆門話事人般鬥手下慕容恭梓誤打誤撞，將費仁帶入壹將宮城。城內表面一片繁華，四大門派卻暗裏爭鬥。已故門主曾承諾誰能拔出寶劍，徐意門大家姐符玲就嫁誰；費仁與恭梓糊裏糊塗一同把寶劍拔出，成為兩大候選姑爺！四派互相搞局，幕後主腦陰謀不絕，細作身分謎團重重，費仁要做候選姑爺，衙門細作亦要繼續尋找，禍福難料……",
+    "popularity": 3.4859,
+    "poster_path": "/amb68YRhcQhz17CLYL1TuUzowES.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-02-10",
+        "episode_count": 25,
+        "id": 440900,
+        "name": "第 1 季",
+        "overview": "費仁與義妹高強為工錢當上魯仁縣衙門捕快，新任捕長黃佘派遣費仁深入三不管地帶壹將宮城，尋覓失聯細作。般隆門話事人般鬥手下慕容恭梓誤打誤撞，將費仁帶入壹將宮城。城內表面一片繁華，四大門派卻暗裏爭鬥。已故門主曾承諾誰能拔出寶劍，徐意門大家姐符玲就嫁誰；費仁與恭梓糊裏糊塗一同把寶劍拔出，成為兩大候選姑爺！四派互相搞局，幕後主腦陰謀不絕，細作身分謎團重重，費仁要做候選姑爺，衙門細作亦要繼續尋找，禍福難料……",
+        "poster_path": "/xycdFIsA20I88bppwThC7Nrykjg.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Fai Yan",
+          "credit_id": "67a0a6cfe99df23a9f26769a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Fu Ling",
+          "credit_id": "67a0a6dd176fdb2244cba2b7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Moyung Gong-tsz",
+          "credit_id": "67a0a7026b609118d12620be",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3672154,
+          "known_for_department": "Acting",
+          "name": "王灝兒",
+          "original_name": "王灝兒",
+          "popularity": 0.5808,
+          "profile_path": "/xaq4cxw5DLHA1KZZXjHNVnQcNB3.jpg",
+          "character": "Ko Keung",
+          "credit_id": "67a0a7166b609118d12620dd",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196016,
+          "known_for_department": "Acting",
+          "name": "麥美恩",
+          "original_name": "麥美恩",
+          "popularity": 0.9706,
+          "profile_path": "/zhx0RbFuAB3NpsShaNwDts9PcdW.jpg",
+          "character": "Chun Sze-Long",
+          "credit_id": "67a0a7256b609118d12620ea",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2370809,
+          "known_for_department": "Acting",
+          "name": "黃子恆",
+          "original_name": "黃子恆",
+          "popularity": 1.4107,
+          "profile_path": "/gAIsL0FeiMSS1Ien1OaVYYassUv.jpg",
+          "character": "Fan Tai-Sui",
+          "credit_id": "67a0a732428fcc4a52952bdf",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Wong Se",
+          "credit_id": "67a0a74c176fdb2244cba2f0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617315,
+          "known_for_department": "Acting",
+          "name": "何沛珈",
+          "original_name": "何沛珈",
+          "popularity": 0.672,
+          "profile_path": "/rIBR7ZZuMqe5rSQ3l18tOqrEybV.jpg",
+          "character": "Aunt Git (Young)",
+          "credit_id": "67a0a75b601ebc9870cb48b7",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "Aunt Git",
+          "credit_id": "67a0a7760d19f30ac1959531",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "67a0a781176fdb2244cba30a",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "67a0a7a30d19f30ac1959544",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3359543,
+          "known_for_department": "Acting",
+          "name": "許俊豪",
+          "original_name": "許俊豪",
+          "popularity": 0.5048,
+          "profile_path": "/beUkzNpAi1BVjpbD7KnXN7Rc59e.jpg",
+          "character": "",
+          "credit_id": "67a0a7b40d19f30ac1959553",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "",
+          "credit_id": "67a0a7d46b609118d126212b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6188949,
+          "known_for_department": "Acting",
+          "name": "黃婧靈",
+          "original_name": "黃婧靈",
+          "popularity": 0.4811,
+          "profile_path": "/6s9bZJzZlgtDoLuAW6gDudPXbCo.jpg",
+          "character": "林渚",
+          "credit_id": "69f8b7d2d940783463327299",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "",
+          "credit_id": "6ad5bfbadf0dc5b3543dbf06",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462519,
+          "known_for_department": "Creator",
+          "name": "陳耀全",
+          "original_name": "Andy Yiu-Chuen Chan",
+          "popularity": 0.339,
+          "profile_path": null,
+          "credit_id": "67a39fc1aeee5c0e259fe913",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 460094,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "痞子殿下2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Your Highness 2",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

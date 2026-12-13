@@ -1,0 +1,406 @@
+{
+  "canonical_series_id": 540,
+  "title": "理想國",
+  "english_title": "The Republic",
+  "normalized_key": "理想國",
+  "md5": "55f250b3f9d2ed7ea7ba58bb6803b942",
+  "matched": true,
+  "query": "理想國",
+  "query_source": "title",
+  "tmdb_id": 108009,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/947FLrrlsliECMzSJbrib37cezV.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 108009,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "理想國",
+        "overview": "《理想國》是以反烏託邦題材為主的科幻單元劇，透過 13 個發生在香港的近未來故事，探討人性與科技、現實與虛擬世界之間的關係。",
+        "popularity": 1.9337,
+        "poster_path": "/6qU8oDOW2ZDREDlDE2GwLgKqxDl.jpg",
+        "first_air_date": "2019-08-05",
+        "softcore": false,
+        "name": "理想國",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gb5Jo3Y5H0LJ6iECGG8shQKrbj7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 124817,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "理想照耀中国",
+        "overview": "系列短劇以不同時期的 40 組人物和閃光故事，記錄中國共產黨誕生一百年以來團結和引領中國人民，高擎理想和信仰的炬火，謀求民族獨立、人民解放、國家富強，為實現中華民族復興中國夢不息奮鬥的動人征程。",
+        "popularity": 20.0825,
+        "poster_path": "/buxtlVnspf69B23lRzY8RDsSTgR.jpg",
+        "first_air_date": "2021-05-04",
+        "softcore": false,
+        "name": "理想照耀中國",
+        "vote_average": 8.4,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gBUAlZxkpDRJfkCNctigV39JkCY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 73175,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The State",
+        "overview": "本劇根據真實故事改編，主要講述四個英國人（有男有女）前往敘利亞加入 ISIS，在那裏，他們見證了一系列可怕的行徑，面對理想的破滅，他們做出了不同的選擇…",
+        "popularity": 5.3015,
+        "poster_path": "/yCmGOAOZ2ABfColjHIv9uffPfL6.jpg",
+        "first_air_date": "2017-08-20",
+        "softcore": false,
+        "name": "理想國",
+        "vote_average": 6.3,
+        "vote_count": 35
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/947FLrrlsliECMzSJbrib37cezV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-08-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "",
+    "id": 108009,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-08-21",
+    "last_episode_to_air": {
+      "id": 2399375,
+      "name": "《聲音監獄》— 編劇譚惠貞",
+      "overview": "由於社會資源錯配，就聯監獄都是由廁所改建，只有一部電梯般大小，由一個智能聲音系統管理。首次進入這種囚室的單立奇不時爆粗投訴，換來扣分的懲罰。一旦扣至負分，刑期即按年遞增。單立奇為此沮喪至極，直到一個沒有被扣分的夜晚，一把温柔的女聲出現，「依莉莎白」願意傾聽他的故事、他的辛酸，更幫他將分數追回去。但是沒料到，這一切，都是聲音監控系統的手段。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-08-21",
+      "episode_number": 13,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 108009,
+      "still_path": null
+    },
+    "name": "理想國",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "理想國",
+    "overview": "《理想國》是以反烏託邦題材為主的科幻單元劇，透過 13 個發生在香港的近未來故事，探討人性與科技、現實與虛擬世界之間的關係。",
+    "popularity": 1.9337,
+    "poster_path": "/6qU8oDOW2ZDREDlDE2GwLgKqxDl.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-08-05",
+        "episode_count": 13,
+        "id": 160033,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6qU8oDOW2ZDREDlDE2GwLgKqxDl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987249,
+          "known_for_department": "Acting",
+          "name": "林祖輝",
+          "original_name": "林祖辉",
+          "popularity": 0.8681,
+          "profile_path": "/3O6EgtULT9BhmSrOVcbtklvLhBK.jpg",
+          "character": "",
+          "credit_id": "603d96064d6791007a5cea0c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1401915,
+          "known_for_department": "Acting",
+          "name": "吳綺莉",
+          "original_name": "吳綺莉",
+          "popularity": 1.4978,
+          "profile_path": "/vpzJf3PA6eADQvK8WLls53XQJHs.jpg",
+          "character": "",
+          "credit_id": "603d961a2b531d005a5a4e0c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "",
+          "credit_id": "603d96245f4b730045a96fb2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1669589,
+          "known_for_department": "Acting",
+          "name": "麥芷誼",
+          "original_name": "麥芷誼",
+          "popularity": 0.5597,
+          "profile_path": "/2oEnJ5JZPNHgMkl6yn2oGyHBpyX.jpg",
+          "character": "",
+          "credit_id": "603d9632fd6fa1005a2244ac",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "",
+          "credit_id": "65720fc4dbcade0100c90698",
+          "order": 4
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1615896,
+          "known_for_department": "Writing",
+          "name": "譚惠貞",
+          "original_name": "譚惠貞",
+          "popularity": 0.5528,
+          "profile_path": "/fhJlDVO2C2cXy3rlbmVqxR7AO54.jpg",
+          "credit_id": "69715580d5db08f5c714d1db",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954513,
+          "known_for_department": "Editing",
+          "name": "葉愷婷",
+          "original_name": "葉愷婷",
+          "popularity": 0.0379,
+          "profile_path": null,
+          "credit_id": "697155b9ae9d7d1c5cde52a6",
+          "department": "Editing",
+          "job": "Assistant Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954514,
+          "known_for_department": "Editing",
+          "name": "孟韋賢",
+          "original_name": "孟韋賢",
+          "popularity": 0.0365,
+          "profile_path": null,
+          "credit_id": "697155cc7f29056ba9de528c",
+          "department": "Editing",
+          "job": "Assistant Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5954524,
+          "known_for_department": "Editing",
+          "name": "林登",
+          "original_name": "林登",
+          "popularity": 0.1368,
+          "profile_path": null,
+          "credit_id": "697157afc4fa32b705996fe2",
+          "department": "Editing",
+          "job": "Colorist"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4042712,
+          "known_for_department": "Directing",
+          "name": "Anson Chu Kin-On",
+          "original_name": "Anson Chu Kin-On",
+          "popularity": 0.1385,
+          "profile_path": null,
+          "credit_id": "69f3604fe0a873161aeac1fe",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5807566,
+          "known_for_department": "Writing",
+          "name": "Wan Shuk Han",
+          "original_name": "Wan Shuk Han",
+          "popularity": 0.0379,
+          "profile_path": null,
+          "credit_id": "6aed73d8d0bce5234f9a3bdd",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1615896,
+          "known_for_department": "Writing",
+          "name": "譚惠貞",
+          "original_name": "譚惠貞",
+          "popularity": 0.5528,
+          "profile_path": "/fhJlDVO2C2cXy3rlbmVqxR7AO54.jpg",
+          "credit_id": "6aed74399439d86a93e4e1d1",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1615896,
+          "known_for_department": "Writing",
+          "name": "譚惠貞",
+          "original_name": "譚惠貞",
+          "popularity": 0.5528,
+          "profile_path": "/fhJlDVO2C2cXy3rlbmVqxR7AO54.jpg",
+          "credit_id": "6aed744cf7ff8fde2b2fb7f2",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5929831,
+          "known_for_department": "Writing",
+          "name": "Mak Ho Nin",
+          "original_name": "Mak Ho Nin",
+          "popularity": 0.0422,
+          "profile_path": null,
+          "credit_id": "6b16755e12273dab28d0ef2c",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5929831,
+          "known_for_department": "Writing",
+          "name": "Mak Ho Nin",
+          "original_name": "Mak Ho Nin",
+          "popularity": 0.0422,
+          "profile_path": null,
+          "credit_id": "6b16756841d47bd9cbd14142",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 414906,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Republic",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

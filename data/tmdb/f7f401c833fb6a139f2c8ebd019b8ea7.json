@@ -1,0 +1,470 @@
+{
+  "canonical_series_id": 588,
+  "title": "金玉滿堂",
+  "english_title": "Happy Ever After",
+  "normalized_key": "金玉滿堂",
+  "md5": "f7f401c833fb6a139f2c8ebd019b8ea7",
+  "matched": true,
+  "query": "金玉滿堂",
+  "query_source": "title",
+  "tmdb_id": 98706,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t9SKkDaVDi9vsiIDE8tzxJs1Bgq.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 98706,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金玉滿堂",
+        "overview": "戴東官（歐陽震華 飾）經營著又父親用畢生精力創建的酒樓，自稱擁有“皇帝舌”的戴東官嘗盡了天下的美食，用心打理酒樓的生意。一天他遇到了一個聲稱要為父報仇的小小（陳妙瑛 飾），小小竟然出賣東官使東官不得不逃到了北京。不久小小得知東官是無辜後，主動前往認錯，兩人冰釋前嫌。\n\n東官有一好友勉良（郭晉安 飾）為了考取功名而日夜苦讀，幸好有翠花（梁藝齡 飾）周到照顧，當他與翠花成婚後也成功高中，但沒想到勉良竟與昔日愛人倩容（張慧儀 飾）舊情復燃，翠花忍氣吞聲顧全丈夫聲明，卻被倩容的貪念毀了勉良的前途。\n\n另一方面，東官成為了宮廷的禦廚，但卻受到了小小師兄的陷害。此時東官的紅顏知己心茹（陳松伶 飾）懷有了皇帝（江華 飾）的孩子，害怕太後不願接受，皇帝逼東官迎娶心茹。早已與小小結成伉儷的東官，面對愛吃酢的老婆小小，不止如何是好。不知情的小小甚至要告至公堂。",
+        "popularity": 8.9498,
+        "poster_path": "/bGUeytHly0o1eqQUPxH0AMbjj7S.jpg",
+        "first_air_date": "1999-03-15",
+        "softcore": false,
+        "name": "金玉滿堂",
+        "vote_average": 5.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 225118,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "金玉满堂",
+        "overview": "講述百年企業金玉堂的掌上明珠張涵雁 (胡杏兒 飾) 幼年時因受姐姐劉採凡 (穆婷婷 飾) 的妒忌而被遺棄。被養父母收留後，或許冥冥中自有定數，一切都因遇到失憶富二代王易南 (黃少祺 飾) 而改變，涵雁逐漸知曉了自己的身世. . . .",
+        "popularity": 0.2763,
+        "poster_path": "/7hnBLEtdmjoCvsWmkYRmoV0peHm.jpg",
+        "first_air_date": "2013-10-29",
+        "softcore": false,
+        "name": "金玉滿堂",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 225124,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "金玉满堂",
+        "overview": "“劉記酒鋪”歷經風雨，迎來百年店慶。劉家孫女劉採凡主持拍攝店慶宣傳片，意外與走失多年的劉家親女兒張涵雁相遇。為保住自己在劉家的地位，採凡想盡辦法阻止涵雁認祖歸宗。當年，涵雁走失被田英收留，恰巧田英是採凡的生母。原來，田英生下採凡後，怕整日酗酒的丈夫張武帶走採凡抵債，便把她送人。涵雁半工半讀與田英相依為命，生活艱難卻積極樂觀。涵雁的身份揭曉回到劉家後，備受寵愛，與張易南的感情更加穩定。而採凡卻因自己的過錯被趕出劉家，她一時妒火攻心，選擇與涵雁同歸於盡，卻自食惡果，身受重殘。涵雁摒棄前嫌，悉心照料採凡，所有人為涵雁的舉止感動，劉勁成和湯慧敏夫婦更是欣賞女兒的情懷，重新接納採凡。家和萬事興，“劉家酒鋪”迎來更加興隆的百年。",
+        "popularity": 0.0448,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "金玉滿堂",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/t9SKkDaVDi9vsiIDE8tzxJs1Bgq.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "65986a551d1bf401a8e4ca01",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1999-03-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/happyeveraftertvbdrama_127163/HAPPY-EVER-AFTER/",
+    "id": 98706,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-05-07",
+    "last_episode_to_air": {
+      "id": 2062546,
+      "name": "五味解藥救乾隆",
+      "overview": "小被官救出，如卻被捉，與後一起遭受軟禁。花死過返生，良知悉一切，向隆提議舉行滿漢美食比試。舒賜嘉改姓納蘭，代表滿族出賽，官就代表漢族，實則要將解藥放在五味有藥菜式中給隆吃。比賽當日，嘉以獼猴桃煙薰官，使官暈眩，牙用針封著官大穴，使他能繼續比賽。榮帶兵救出如及後，隆吃罷解藥，清醒過來，舒等被捉掉。官血脈閉阻太久暈倒，小以為官死去，飲毒酒自殺。官突然醒來，小卻不支倒地，到底小能否死去活來，與官再續夫妻緣份呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-05-07",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 98706,
+      "still_path": "/hvyFTUSlHtNXTVgMQPz0xwRdzik.jpg"
+    },
+    "name": "金玉滿堂",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金玉滿堂",
+    "overview": "戴東官（歐陽震華 飾）經營著又父親用畢生精力創建的酒樓，自稱擁有“皇帝舌”的戴東官嘗盡了天下的美食，用心打理酒樓的生意。一天他遇到了一個聲稱要為父報仇的小小（陳妙瑛 飾），小小竟然出賣東官使東官不得不逃到了北京。不久小小得知東官是無辜後，主動前往認錯，兩人冰釋前嫌。\n\n東官有一好友勉良（郭晉安 飾）為了考取功名而日夜苦讀，幸好有翠花（梁藝齡 飾）周到照顧，當他與翠花成婚後也成功高中，但沒想到勉良竟與昔日愛人倩容（張慧儀 飾）舊情復燃，翠花忍氣吞聲顧全丈夫聲明，卻被倩容的貪念毀了勉良的前途。\n\n另一方面，東官成為了宮廷的禦廚，但卻受到了小小師兄的陷害。此時東官的紅顏知己心茹（陳松伶 飾）懷有了皇帝（江華 飾）的孩子，害怕太後不願接受，皇帝逼東官迎娶心茹。早已與小小結成伉儷的東官，面對愛吃酢的老婆小小，不止如何是好。不知情的小小甚至要告至公堂。",
+    "popularity": 8.9498,
+    "poster_path": "/bGUeytHly0o1eqQUPxH0AMbjj7S.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-03-15",
+        "episode_count": 40,
+        "id": 142089,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/jEbh36UZtDCXk65eIPE9z8BpMhZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.8,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "戴东官",
+          "credit_id": "5e2d2f02532acb0015537d12",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "乾隆",
+          "credit_id": "602c925e0f36550040252bc6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "孙勉良",
+          "credit_id": "5e2d2f2d532acb0015537d71",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1136866,
+          "known_for_department": "Acting",
+          "name": "陳妙瑛",
+          "original_name": "陳妙瑛",
+          "popularity": 1.2116,
+          "profile_path": "/7QW89OCEpexB2SPGxr1yUrtKHGX.jpg",
+          "character": "辛小小",
+          "credit_id": "602c927444ea540041d41855",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "岳心如",
+          "credit_id": "602c9242d4b9d9003ed12f85",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "甘翠花",
+          "credit_id": "602c92b3a14bef003e6221f9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "纪倩蓉",
+          "credit_id": "602c9395a6ddcb003e5831d7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "洪十三",
+          "credit_id": "602c92d18e2ba6003d1382c0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "纳兰绮舒",
+          "credit_id": "602c933d8ac3d00040cb647c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1641300,
+          "known_for_department": "Acting",
+          "name": "容錦昌",
+          "original_name": "容錦昌",
+          "popularity": 0.8419,
+          "profile_path": "/i25AF9HIKMgMCPLgiuHAAn9Gnq8.jpg",
+          "character": "戴东贵",
+          "credit_id": "602c92ff223e2000409685ff",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123280,
+          "known_for_department": "Writing",
+          "name": "劉永健",
+          "original_name": "劉永健",
+          "popularity": 0.5582,
+          "profile_path": "/5KHdVVxFL5IddADl3oYLAaX8nuX.jpg",
+          "character": "戴东富",
+          "credit_id": "602c93130f3655003e253df4",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "蒋庆嘉",
+          "credit_id": "602c9327e33f830040dfb3c6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "曹德钟",
+          "credit_id": "602c934d8ac3d0003dcb4540",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "海望",
+          "credit_id": "602c9469223e2000409688c3",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "玉山",
+          "credit_id": "621af5413a48c5001cb6e7a0",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "岳钟麒",
+          "credit_id": "621af9da7b7b4d001bd62220",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "",
+          "credit_id": "621b3655fd6fa100624ff9fa",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3194704,
+          "known_for_department": "Acting",
+          "name": "林芷筠",
+          "original_name": "林芷筠",
+          "popularity": 0.8015,
+          "profile_path": "/A0oSRWTHGBGuS4aR7b7gEzwuODo.jpg",
+          "character": "",
+          "credit_id": "668e561531dbdc1bf232c466",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1704168,
+          "known_for_department": "Directing",
+          "name": "高子彬",
+          "original_name": "高子彬",
+          "popularity": 0.478,
+          "profile_path": "/z18It4aEZoQrOt9SEOtCIRdpxIM.jpg",
+          "credit_id": "64679d6ac3514c01745b4b27",
+          "department": "Production",
+          "job": "Production Assistant"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt3530464",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Happy Ever After",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Happy Ever After",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

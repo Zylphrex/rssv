@@ -1,0 +1,161 @@
+{
+  "canonical_series_id": 1152,
+  "title": "晚吹 - 講玄",
+  "english_title": "Talker - Superstitiously Correct",
+  "normalized_key": "晚吹講玄",
+  "md5": "b85e1129514b93bce9618d17cc7978b4",
+  "matched": true,
+  "query": "晚吹 - 講玄",
+  "query_source": "title",
+  "tmdb_id": 323236,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/scjaC88YZJ4Lt3IdQVDAyOWBlSz.jpg",
+        "genre_ids": [],
+        "id": 323236,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "晚吹 - 講玄",
+        "overview": "本節目將以全新方式探討玄學議題，旨在打破傳統框架，提供多元視角。主持 人達哥（林慧韡）、米露迪、Lucas T.（李進偉），從不同角度深入討論與玄學相關的主題。 每集將邀請不同領域的玄學家作為嘉賓，促進激烈且富有深度的觀點交流，在 理性數據分析的支持下，挑戰迷信並鼓勵觀眾獨立思考。不僅吸引對神秘學感興趣的 觀眾，亦針對喜愛邏輯分析與觀點辯論的人群，提供豐富的內容。 討論主題將緊貼都市熱話，易於引發社交媒體上的討論並激起大眾共鳴。透過 這樣的對話，節目旨在滿足觀眾的好奇心，並提供生活指引，幫助觀眾更加明智地面 對生活中的不確定性。",
+        "popularity": 0.5367,
+        "poster_path": "/54ur8Z224sikkvKG4TUQCwjPT6Y.jpg",
+        "first_air_date": "2026-05-21",
+        "softcore": false,
+        "name": "晚吹 - 講玄",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/scjaC88YZJ4Lt3IdQVDAyOWBlSz.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-21",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/talker-superstitiously-correct",
+    "id": 323236,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-10",
+    "last_episode_to_air": {
+      "id": 7810891,
+      "name": "解夢",
+      "overview": "睡夢中千奇百怪的夢境，竟隱藏了⽇常⽣活中無法察覺的煩惱？今集由嘉賓夢妮妲帶我們探索夢的學問，以及如何通過解夢協助⼈找到夢境背後的問題根源。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-10",
+      "episode_number": 17,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 323236,
+      "still_path": "/xRZSCglDUel5aMnH1ZGtXcWEeIR.jpg"
+    },
+    "name": "晚吹 - 講玄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 17,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "晚吹 - 講玄",
+    "overview": "本節目將以全新方式探討玄學議題，旨在打破傳統框架，提供多元視角。主持 人達哥（林慧韡）、米露迪、Lucas T.（李進偉），從不同角度深入討論與玄學相關的主題。 每集將邀請不同領域的玄學家作為嘉賓，促進激烈且富有深度的觀點交流，在 理性數據分析的支持下，挑戰迷信並鼓勵觀眾獨立思考。不僅吸引對神秘學感興趣的 觀眾，亦針對喜愛邏輯分析與觀點辯論的人群，提供豐富的內容。 討論主題將緊貼都市熱話，易於引發社交媒體上的討論並激起大眾共鳴。透過 這樣的對話，節目旨在滿足觀眾的好奇心，並提供生活指引，幫助觀眾更加明智地面 對生活中的不確定性。",
+    "popularity": 0.5367,
+    "poster_path": "/54ur8Z224sikkvKG4TUQCwjPT6Y.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-05-21",
+        "episode_count": 17,
+        "id": 517854,
+        "name": "第 1 季",
+        "overview": "本節目將以全新方式探討玄學議題，旨在打破傳統框架，提供多元視角。主持 人達哥（林慧韡）、米露迪、Lucas T.（李進偉），從不同角度深入討論與玄學相關的主題。 每集將邀請不同領域的玄學家作為嘉賓，促進激烈且富有深度的觀點交流，在 理性數據分析的支持下，挑戰迷信並鼓勵觀眾獨立思考。不僅吸引對神秘學感興趣的 觀眾，亦針對喜愛邏輯分析與觀點辯論的人群，提供豐富的內容。 討論主題將緊貼都市熱話，易於引發社交媒體上的討論並激起大眾共鳴。透過 這樣的對話，節目旨在滿足觀眾的好奇心，並提供生活指引，幫助觀眾更加明智地面 對生活中的不確定性。",
+        "poster_path": "/54ur8Z224sikkvKG4TUQCwjPT6Y.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Talk Show",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4517424,
+          "known_for_department": "Acting",
+          "name": "米露迪",
+          "original_name": "米露迪",
+          "popularity": 0.2637,
+          "profile_path": "/9re6yAfVsmqEH0RGiVWGiqaXrNm.jpg",
+          "character": "",
+          "credit_id": "6a31174c71891e9608ff87d0",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "canonical_series_id": 989,
+  "title": "阿Sir 早晨",
+  "english_title": "Class of Distinction",
+  "normalized_key": "阿sir早晨",
+  "md5": "2712ee8410efa3e6ebcaf517b728a847",
+  "matched": true,
+  "query": "阿Sir 早晨",
+  "query_source": "title",
+  "tmdb_id": 94916,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/F0OqqVbc6buDuywcc7L0tYUEhf.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 94916,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "阿SIR早晨",
+        "overview": "原來的廣告界精英大保（黎明 飾）因事業失敗加入了失業大軍，見他整日無所事事，好友心怡（宣萱 飾）介紹他到一所中學擔任代課老師。想想反正閒來無事，大保爽快答應了。學校裏青春爛漫的學生勾起了大保的青春回憶，充滿朝氣的校園更使他重新振作。在學校工作時大保認識了熱心的社工同心（李綺虹 飾）。在同心的感染下，大保對學生尤其是成績不好的學生更加用心，他的真誠和熱心漸漸獲得學生認可，成了學校了最受歡迎的老師之一。日久相處中，大保愛上了同心，可惜同心早已有了男友建材，大保只能在一旁默默的愛著她。其實，同心也漸漸愛上了熱忱善良的大保，兩人在微妙的感情中，最終何去何從？",
+        "popularity": 6.328,
+        "poster_path": "/y0Z3grtHbXypj7kSiywRu0soQo9.jpg",
+        "first_air_date": "1994-10-24",
+        "softcore": false,
+        "name": "阿 SIR 早晨",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/F0OqqVbc6buDuywcc7L0tYUEhf.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1994-10-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/classofdistinction_103492/CLASS-OF-DISTINCTION/",
+    "id": 94916,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-11-18",
+    "last_episode_to_air": {
+      "id": 1967956,
+      "name": "大保迴心轉意",
+      "overview": "(大結局) 大保得到寶珊幫助，寶珊願投資在華年的新戲，更自薦擔當女主角，華年得以渡過難關。另一方面，寶珊叫富豪何生收購廣告公司，邀請大保重新投入廣告界，大展拳腳，大保經過一番思想掙紮，終於答應。大保到遠找同心不獲，可惜同心有心避開大保。眾學生知大保要離開，依然不捨，極力挽留，可惜大保心意已決。學生搞告別旅行，邀大保參加；原來學生己暗中安排，大保終與同心重逢，兩人終可走在一起。大保被眾學生的熱情感動，師生間濃濃的感情，終令大保迴心轉意，決建重執教鞭。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-11-18",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 94916,
+      "still_path": "/3DLtwz1b3CM1Abo1QsMhe7VRLwd.jpg"
+    },
+    "name": "阿 SIR 早晨",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "阿SIR早晨",
+    "overview": "原來的廣告界精英大保（黎明 飾）因事業失敗加入了失業大軍，見他整日無所事事，好友心怡（宣萱 飾）介紹他到一所中學擔任代課老師。想想反正閒來無事，大保爽快答應了。學校裏青春爛漫的學生勾起了大保的青春回憶，充滿朝氣的校園更使他重新振作。在學校工作時大保認識了熱心的社工同心（李綺虹 飾）。在同心的感染下，大保對學生尤其是成績不好的學生更加用心，他的真誠和熱心漸漸獲得學生認可，成了學校了最受歡迎的老師之一。日久相處中，大保愛上了同心，可惜同心早已有了男友建材，大保只能在一旁默默的愛著她。其實，同心也漸漸愛上了熱忱善良的大保，兩人在微妙的感情中，最終何去何從？",
+    "popularity": 6.328,
+    "poster_path": "/y0Z3grtHbXypj7kSiywRu0soQo9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-10-24",
+        "episode_count": 20,
+        "id": 134774,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/77KKzMKZBxFhrr6ET86C2UCvXS1.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66761,
+          "known_for_department": "Acting",
+          "name": "黎明",
+          "original_name": "黎明",
+          "popularity": 2.533,
+          "profile_path": "/muGAHc7aIQZQ5HwldoJElqz4dZx.jpg",
+          "character": "祝大保",
+          "credit_id": "5db585973faba0001634c9c4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 172861,
+          "known_for_department": "Acting",
+          "name": "李綺虹",
+          "original_name": "李綺虹",
+          "popularity": 1.5368,
+          "profile_path": "/qQ4ninJLQcrWJAFiWxRZ5QCYBfB.jpg",
+          "character": "方同心",
+          "credit_id": "61db5d38d7f465004100b9cb",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "陸建材",
+          "credit_id": "5db585d3d1857200138b309b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "章心怡",
+          "credit_id": "5db585c2d40d4c0012fca46a",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56811,
+          "known_for_department": "Acting",
+          "name": "黃霑",
+          "original_name": "黃霑",
+          "popularity": 2.5804,
+          "profile_path": "/gmZZNrvwFIpo3kB9L51wQircqlH.jpg",
+          "character": "",
+          "credit_id": "61db5d7f05f9cf001daa561d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87944,
+          "known_for_department": "Acting",
+          "name": "羅家英",
+          "original_name": "羅家英",
+          "popularity": 2.2963,
+          "profile_path": "/7iyYjMjSzMSp5OMGVbbmIszpF9m.jpg",
+          "character": "",
+          "credit_id": "61db5e0bcffeed009209c2c7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "61db5d9612197e006a400368",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "",
+          "credit_id": "61db5e30d04d1a00411931c5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "61db5e7900508a00687775c0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "61db5e986c8492008da63dde",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "",
+          "credit_id": "61db5ea20bb07600674e8ef2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3194704,
+          "known_for_department": "Acting",
+          "name": "林芷筠",
+          "original_name": "林芷筠",
+          "popularity": 0.8015,
+          "profile_path": "/A0oSRWTHGBGuS4aR7b7gEzwuODo.jpg",
+          "character": "",
+          "credit_id": "61db5f1863a6950042de563d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "61db5f4323be4600a2797d17",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "",
+          "credit_id": "61db5fbe681888008fe3fbad",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 944021,
+          "known_for_department": "Acting",
+          "name": "雷宇揚",
+          "original_name": "雷宇揚",
+          "popularity": 2.6429,
+          "profile_path": "/AesaEnqIpO9e5buL5uCHhl33Iuq.jpg",
+          "character": "",
+          "credit_id": "61db5fd725cd850042b45f67",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2139040,
+          "known_for_department": "Acting",
+          "name": "羅文",
+          "original_name": "Roman Tam",
+          "popularity": 0.4477,
+          "profile_path": "/mcQQJ379n6EhxVNkXLuE7P3EaN5.jpg",
+          "character": "",
+          "credit_id": "61db607700508a0043637525",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "61db60a2efea7a0042651269",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1329775,
+          "known_for_department": "Acting",
+          "name": "黃一山",
+          "original_name": "黃一山",
+          "popularity": 1.4364,
+          "profile_path": "/e3om7myl5ZKXt1KaRbSYvAd0N35.jpg",
+          "character": "",
+          "credit_id": "61db60a9e19de900665278f2",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3377754,
+          "known_for_department": "Acting",
+          "name": "鄧英敏",
+          "original_name": "鄧英敏",
+          "popularity": 0.6721,
+          "profile_path": "/gqVkI0UfyNvIw4qyfZqrilxYsN6.jpg",
+          "character": "",
+          "credit_id": "61dd61a7b0040a0041ea037b",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "62fb1ae248333a0080427c64",
+          "order": 19
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

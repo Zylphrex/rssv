@@ -1,0 +1,250 @@
+{
+  "canonical_series_id": 981,
+  "title": "施公奇案",
+  "english_title": "A Pillow Case of Mystery",
+  "normalized_key": "施公奇案",
+  "md5": "8aa8e052d7b3a930d244d221a4dbd138",
+  "matched": true,
+  "query": "施公奇案",
+  "query_source": "title",
+  "tmdb_id": 107797,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qAFiDdxMp0IymdMgsNKnS4yKmmE.jpg",
+        "genre_ids": [],
+        "id": 107797,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "施公奇案",
+        "overview": "清朝康熙時代媲美宋朝包青天的清官施世綸一連串的辦案過程。",
+        "popularity": 11.5562,
+        "poster_path": "/6x6j40Ug30A5dvl7Do6EIiKZycD.jpg",
+        "first_air_date": "1997-05-07",
+        "softcore": false,
+        "name": "施公奇案",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yq1NSUmTUfTqCO9WnQB6ruj10L.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          35
+        ],
+        "id": 3017,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "施公奇案",
+        "overview": "施世綸幼時曾遭遇意外，無端失蹤三天後再度出現時竟對那三日的經歷全部遺忘，還摔斷了左手，思維也不如從前靈活。其母因此內疚不已，萬事都替兒子安排妥當，待到施世綸成年時就捐了一任縣令給兒子來當。在師爺的協助下，施世綸的官當得有聲有色，不久又帶著母親和三位夫人到江都縣任縣官。一次，施世綸在荒郊野嶺遭遇意外並昏迷，夢中有一個仙枕，還有一老頭與施世綸爭搶。這並非一般的夢，夢境亦幻亦真竟能為施世綸在現實生活中破案時指點迷津……在江都，施世綸還邂逅了蓉，兩人起初是一對冤家，卻在逐漸瞭解的過程中互生情愫……",
+        "popularity": 8.4553,
+        "poster_path": "/stxC9vcaBCSJmUkCogOjDGvQ53m.jpg",
+        "first_air_date": "2006-01-31",
+        "softcore": false,
+        "name": "施公奇案",
+        "vote_average": 6.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 239338,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "奇謀妙計施公案",
+        "overview": "",
+        "popularity": 0.0382,
+        "poster_path": null,
+        "first_air_date": "1978-06-13",
+        "softcore": false,
+        "name": "奇謀妙計施公案",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qAFiDdxMp0IymdMgsNKnS4yKmmE.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1997-05-07",
+    "genres": [],
+    "homepage": "",
+    "id": 107797,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "1998-01-29",
+    "last_episode_to_air": {
+      "id": 3467612,
+      "name": "日月雙璧 3",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1998-01-29",
+      "episode_number": 208,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 107797,
+      "still_path": null
+    },
+    "name": "施公奇案",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 401,
+        "logo_path": "/vYmVFpUIzodAYpVyUzkW62n9Dz.png",
+        "name": "CTS",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 272,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "TW"
+    ],
+    "original_language": "zh",
+    "original_name": "施公奇案",
+    "overview": "清朝康熙時代媲美宋朝包青天的清官施世綸一連串的辦案過程。",
+    "popularity": 11.5562,
+    "poster_path": "/6x6j40Ug30A5dvl7Do6EIiKZycD.jpg",
+    "production_companies": [],
+    "production_countries": [
+      {
+        "iso_3166_1": "TW",
+        "name": "Taiwan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-05-07",
+        "episode_count": 272,
+        "id": 159749,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/bU67V7REpm9fSnjei0RHpo6emMM.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 581877,
+          "known_for_department": "Acting",
+          "name": "廖峻",
+          "original_name": "廖峻",
+          "popularity": 0.7602,
+          "profile_path": "/q2UmNyEAnUtUNqw5fZIxqFDrhNO.jpg",
+          "character": "施世纶",
+          "credit_id": "65bfc87fb33903018797ccf4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1902308,
+          "known_for_department": "Acting",
+          "name": "崔浩然",
+          "original_name": "崔浩然",
+          "popularity": 0.3647,
+          "profile_path": "/zVt0kf3R0C8NbmtymOUYigIJE9c.jpg",
+          "character": "康熙帝",
+          "credit_id": "65bfc8ce031deb0183f1712d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 570502,
+          "known_for_department": "Acting",
+          "name": "焦恩俊",
+          "original_name": "焦恩俊",
+          "popularity": 1.1039,
+          "profile_path": "/1KMHW7ziw7cfpUxWNXdkAPIL410.jpg",
+          "character": "黃天霸",
+          "credit_id": "65bfc8fe1dbc8801301b9220",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 581939,
+          "known_for_department": "Acting",
+          "name": "季芹",
+          "original_name": "季芹",
+          "popularity": 1.1805,
+          "profile_path": "/rVUsCr7BR67dWXasHwLgbV2zwy6.jpg",
+          "character": "Xin Cui Lian",
+          "credit_id": "68d57b5ee98b8a855db77d92",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2040558,
+          "known_for_department": "Acting",
+          "name": "侯炳瑩",
+          "original_name": "April Hou",
+          "popularity": 0.4173,
+          "profile_path": "/AdWZYv3AvDWr8kOb6ntwXGyo6J8.jpg",
+          "character": "施小紅",
+          "credit_id": "699e3e286fba923a90b2f225",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

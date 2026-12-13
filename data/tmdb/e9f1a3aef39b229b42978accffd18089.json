@@ -1,0 +1,469 @@
+{
+  "canonical_series_id": 487,
+  "title": "打天下",
+  "english_title": "Warriors Within",
+  "normalized_key": "打天下",
+  "md5": "e9f1a3aef39b229b42978accffd18089",
+  "matched": true,
+  "query": "打天下",
+  "query_source": "title",
+  "tmdb_id": 103383,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4z77n6NayQZQ5KEF31mojH9RQt7.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 103383,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "打天下‬",
+        "overview": "二十年前，馬剛正（歐錦棠飾）年輕時學習空手道，而且得到師父賞識，更獲贈送一捲軸，但恰巧遭日裔同門師兄武田國全（張建聲飾）偷看，亦因此引起其嫉妒。隨著師父去世，剛正亦被師兄逐出師門，心灰意冷的剛正從此與空手道斷絕往來。直至二十年後的某天，一位新移民女學生淩小玥（葉麗娜飾）在公園被欺淩，恰巧性格剛正以及正在備戰 2020 年東京奧運的準空手道選手莊惠（談善言飾）路過，兩人毅然出手阻止打鬥卻雙雙被拉上警署，被拉伕上馬的小混混關志浩（江生飾）被捲入其中，豈料一眾鬧上警局而剛正亦因此重遇二十年無見、任職社工的學妹莫可麗（文頌嫻飾）。剛正與莊惠在警司警誡下，被逼當上了更新計劃導師，為一班小混混教授空手道以抵消檢控。可麗此舉，其實有意激勵師兄重拾對空手道的熱情。開始剛正只想胡混過關，與莊惠更是水火不容，後來二人從矛盾日深到最後惺惺相惜。在沒有任何資金支持下，剛正只好在天橋底以紙皮舖地作為道場，教導莊惠、小玥和志浩等人。「紙皮道場」的事跡越傳越廣，惹起國全眼紅，決意打擊剛正…",
+        "popularity": 9.4844,
+        "poster_path": "/oFEEkl06zGE0V9FQ0rmLuUfCT8S.jpg",
+        "first_air_date": "2020-04-13",
+        "softcore": false,
+        "name": "打天下‬",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 251450,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "皇子造反我打天下",
+        "overview": "",
+        "popularity": 0.0609,
+        "poster_path": "/xIUk6cjfUuTKjxU2dAKFA2Hdqpr.jpg",
+        "first_air_date": "2023-12-27",
+        "softcore": false,
+        "name": "皇子造反我打天下",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/4z77n6NayQZQ5KEF31mojH9RQt7.jpg",
+    "created_by": [
+      {
+        "id": 1395291,
+        "credit_id": "694c54d189e2aa8f550741ee",
+        "name": "高林豹",
+        "original_name": "高林豹",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2020-04-13",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/warriors-within",
+    "id": 103383,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-05-10",
+    "last_episode_to_air": {
+      "id": 5279031,
+      "name": "最後的一擊",
+      "overview": "到了決賽時刻，面對有如猛獸般強悍的如月，莊惠抱著必死的心態上場，她知道沒有可能取勝，甚至要接受更嚴重的後果，明知道唔夠打，仲打唔打？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-05-10",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 2,
+      "show_id": 103383,
+      "still_path": null
+    },
+    "name": "打天下‬",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "打天下‬",
+    "overview": "二十年前，馬剛正（歐錦棠飾）年輕時學習空手道，而且得到師父賞識，更獲贈送一捲軸，但恰巧遭日裔同門師兄武田國全（張建聲飾）偷看，亦因此引起其嫉妒。隨著師父去世，剛正亦被師兄逐出師門，心灰意冷的剛正從此與空手道斷絕往來。直至二十年後的某天，一位新移民女學生淩小玥（葉麗娜飾）在公園被欺淩，恰巧性格剛正以及正在備戰 2020 年東京奧運的準空手道選手莊惠（談善言飾）路過，兩人毅然出手阻止打鬥卻雙雙被拉上警署，被拉伕上馬的小混混關志浩（江生飾）被捲入其中，豈料一眾鬧上警局而剛正亦因此重遇二十年無見、任職社工的學妹莫可麗（文頌嫻飾）。剛正與莊惠在警司警誡下，被逼當上了更新計劃導師，為一班小混混教授空手道以抵消檢控。可麗此舉，其實有意激勵師兄重拾對空手道的熱情。開始剛正只想胡混過關，與莊惠更是水火不容，後來二人從矛盾日深到最後惺惺相惜。在沒有任何資金支持下，剛正只好在天橋底以紙皮舖地作為道場，教導莊惠、小玥和志浩等人。「紙皮道場」的事跡越傳越廣，惹起國全眼紅，決意打擊剛正…",
+    "popularity": 9.4844,
+    "poster_path": "/oFEEkl06zGE0V9FQ0rmLuUfCT8S.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-04-13",
+        "episode_count": 20,
+        "id": 150646,
+        "name": "第 1 季",
+        "overview": "二十年前，武田國全偷看到父親贈送一捲軸給師弟剛正，國全認定捲軸裏面是「武道秘技」，後來剛正被逐出師門，更與空手道界斷絕往來。某日，新移民小玥被欺淩，準奧運空手道選手莊惠出手，被拉伕上馬的小混混志浩被捲入其中，剛正路過制止打鬥，豈料一眾鬧上警局. . .",
+        "poster_path": "/nmNX3vBIJdJhpJeNyE6ey41gcIt.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-04-15",
+        "episode_count": 20,
+        "id": 388500,
+        "name": "第 2 季",
+        "overview": "落空奧運獎牌的莊惠（談善言），冀藉著參加全接觸空手道賽以挽回失落，豈料身受重創之餘更遭遇聯番打擊，一蹶不振…師傅馬剛正（歐錦棠）遇車禍昏迷，醒後人面全非，紙皮道場瓦解，徒兒四散。關志浩（江生@MIRROR) 被莊惠所拒，又被逼陷入格鬥賭局之中，更與莊惠決裂。日本空手狂女如月沙織（武田梨奈）來港追尋被苦纏多年的家族秘密和殺父之仇，竟掀起武術界各方追尋潛隱五十年的中日兩大宗師合著的所在；另方面，如月為追求空手道真義而視莊惠為目標，強弱懸殊，莊惠能否重新振作應戰？又如何面對毫無勝算的仗？「紙皮道場」眾人歷遍艱辛，最後命運如何？",
+        "poster_path": "/y23GhRXRyuhFuyw32ss6KM8fxcR.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2959425,
+          "known_for_department": "Acting",
+          "name": "江熚生",
+          "original_name": "江熚生",
+          "popularity": 0.9633,
+          "profile_path": "/u855FOXF78pF3uO91cVYDOyvVWS.jpg",
+          "character": "",
+          "credit_id": "661b89aa5e14e50162bb3b79",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "character": "",
+          "credit_id": "661b8a239a3c49018593f31d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1674433,
+          "known_for_department": "Acting",
+          "name": "談善言",
+          "original_name": "談善言",
+          "popularity": 0.8782,
+          "profile_path": "/ynHaIWDDZ9saWz7xC7QG78XUCEJ.jpg",
+          "character": "",
+          "credit_id": "661b8a2c0fb39801858a0bd1",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "661b8a3ba4af8f0163369706",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 120913,
+          "known_for_department": "Acting",
+          "name": "武田梨奈",
+          "original_name": "武田梨奈",
+          "popularity": 1.8852,
+          "profile_path": "/dWj5DoyND0HawY7QMsXrNmdIl56.jpg",
+          "character": "",
+          "credit_id": "661b8a45091e62017c48df51",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140477,
+          "known_for_department": "Acting",
+          "name": "鍾舒漫",
+          "original_name": "鍾舒漫",
+          "popularity": 0.3758,
+          "profile_path": "/zZczWoV9QpAA2Kp2rDBU7tocCgT.jpg",
+          "character": "",
+          "credit_id": "661b8a56a4af8f017c36acb7",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "",
+          "credit_id": "661b8a5df5c82401875e0b05",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1669588,
+          "known_for_department": "Acting",
+          "name": "郭奕芯",
+          "original_name": "郭奕芯",
+          "popularity": 0.7966,
+          "profile_path": "/mEaq3nc0ATT9qA5auGa58cqdwL2.jpg",
+          "character": "",
+          "credit_id": "661b8a6529c626016365c0b0",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4651970,
+          "known_for_department": "Acting",
+          "name": "王頌茵",
+          "original_name": "王颂茵",
+          "popularity": 0.4747,
+          "profile_path": "/o34flpUjMVZo4BB8OHtwtew1iVe.jpg",
+          "character": "",
+          "credit_id": "661b8a77f5c824016e5df6a5",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4619219,
+          "known_for_department": "Acting",
+          "name": "李潤祺",
+          "original_name": "李润祺",
+          "popularity": 0.1888,
+          "profile_path": "/btTxNaUgg8XFFG5tCuOIBe45tw3.jpg",
+          "character": "",
+          "credit_id": "661b8a859a3c4900e393cb2f",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "",
+          "credit_id": "661b8a90a4af8f016336972e",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "",
+          "credit_id": "661b8a990fb39801858a0c12",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3462890,
+          "known_for_department": "Acting",
+          "name": "曾偉明",
+          "original_name": "Bobby Tsang",
+          "popularity": 0.3336,
+          "profile_path": "/aitpZKNW6SL38aK2D8BUJyXL5j2.jpg",
+          "character": "",
+          "credit_id": "661b8aa65e14e50162bb3bf0",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26756,
+          "known_for_department": "Acting",
+          "name": "倉田保昭",
+          "original_name": "倉田保昭",
+          "popularity": 2.3922,
+          "profile_path": "/ma6hViQ2q2xce4t1Wp7HYm2GRR4.jpg",
+          "character": "",
+          "credit_id": "661b8aace18b9701631389b5",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6179100,
+          "known_for_department": "Acting",
+          "name": "Wayne Si Wai-Yin",
+          "original_name": "Wayne Si Wai-Yin",
+          "popularity": 0.1657,
+          "profile_path": null,
+          "character": "Put Lap Yan",
+          "credit_id": "69f35b3d7216ba8450d522af",
+          "order": 25
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4643132,
+          "known_for_department": "Directing",
+          "name": "黃偉傑",
+          "original_name": "黃偉傑",
+          "popularity": 0.6429,
+          "profile_path": "/2FAS73eShx8Vmcz4GdHTI92BNOk.jpg",
+          "credit_id": "661b8945e18b970184139efb",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "credit_id": "661b8b005e14e50148bb2ded",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6179100,
+          "known_for_department": "Acting",
+          "name": "Wayne Si Wai-Yin",
+          "original_name": "Wayne Si Wai-Yin",
+          "popularity": 0.1657,
+          "profile_path": null,
+          "credit_id": "69f35bbd865127630b766679",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 987587,
+          "known_for_department": "Acting",
+          "name": "歐錦棠",
+          "original_name": "歐錦棠",
+          "popularity": 1.0601,
+          "profile_path": "/jSONQ4UlIaC0nD9EDXfJvU8Njs0.jpg",
+          "credit_id": "62baa44c68b766006174c697",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt29406775",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 417657,
+      "tvrage_id": null,
+      "wikidata_id": "Q89642131",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Warriors Within",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "空手打天下",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "打天下2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Warriors Within 2",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "canonical_series_id": 848,
+  "title": "降魔的番外篇 - 首部曲",
+  "english_title": "The Taxorcist Sidequel - Chapter One",
+  "normalized_key": "降魔的番外篇首部曲",
+  "md5": "c3ca950b460817a85c232a4b20fb2c52",
+  "matched": true,
+  "query": "降魔的番外篇 - 首部曲",
+  "query_source": "title",
+  "tmdb_id": 258766,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sYFYueuzGzR7ZeqPwlbzbe6BUuI.jpg",
+        "genre_ids": [],
+        "id": 258766,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "降魔的番外篇 - 首部曲",
+        "overview": "",
+        "popularity": 1.5809,
+        "poster_path": "/d2vFYUcCY30nrJs0wP2lGNnDCxB.jpg",
+        "first_air_date": "2018-04-22",
+        "softcore": false,
+        "name": "降魔的番外篇 - 首部曲",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sYFYueuzGzR7ZeqPwlbzbe6BUuI.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2018-04-22",
+    "genres": [],
+    "homepage": "",
+    "id": 258766,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-07-08",
+    "last_episode_to_air": {
+      "id": 5466194,
+      "name": "第 12 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-07-08",
+      "episode_number": 12,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 8,
+      "season_number": 1,
+      "show_id": 258766,
+      "still_path": null
+    },
+    "name": "降魔的番外篇 - 首部曲",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "降魔的番外篇 - 首部曲",
+    "overview": "",
+    "popularity": 1.5809,
+    "poster_path": "/d2vFYUcCY30nrJs0wP2lGNnDCxB.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2018-04-22",
+        "episode_count": 1,
+        "id": 401465,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/d2vFYUcCY30nrJs0wP2lGNnDCxB.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-04-22",
+        "episode_count": 12,
+        "id": 401454,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ga6LO2DH4X0c0RkoLNOXxpgeFiK.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2566143,
+          "known_for_department": "Acting",
+          "name": "楊潮凱",
+          "original_name": "Chiu Hoi Yeung",
+          "popularity": 0.2916,
+          "profile_path": "/f864EzfuHEEQWq2B8lgKT33hF1Q.jpg",
+          "character": "Kiu Cho Zi / \"George\"",
+          "credit_id": "668d0109e1fa8fb16ceacb39",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "Ko Gu Ne",
+          "credit_id": "668d0137720af1f682799dc9",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1496386,
+          "known_for_department": "Acting",
+          "name": "鄧佩儀",
+          "original_name": "鄧佩儀",
+          "popularity": 1.2948,
+          "profile_path": "/uy8LUiXjSBVuabihsmz7H84BRKC.jpg",
+          "character": "Lo Dai / Siu Sam / \"Devil's Daughter\"",
+          "credit_id": "668d0167381eee5eb5f364fd",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Lo Ka",
+          "credit_id": "668d0191d45b152d2b0de7f3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Ma Kwai / Siu Ma [Taxi driver]",
+          "credit_id": "668d081121f529f4342bc256",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2232032,
+          "known_for_department": "Acting",
+          "name": "何遠東",
+          "original_name": "何遠東",
+          "popularity": 0.5794,
+          "profile_path": "/6d2YCLciLrJPfBnj3w7mVJsdTHb.jpg",
+          "character": "Long Mao",
+          "credit_id": "668d08988fe3d27950f41aad",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

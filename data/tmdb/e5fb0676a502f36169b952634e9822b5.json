@@ -1,0 +1,239 @@
+{
+  "canonical_series_id": 461,
+  "title": "失憶24小時",
+  "english_title": "The Forgotten Day",
+  "normalized_key": "失憶24小時",
+  "md5": "e5fb0676a502f36169b952634e9822b5",
+  "matched": true,
+  "query": "失憶24小時",
+  "query_source": "title",
+  "tmdb_id": 118777,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oTgoTZfUJkyWHk2IlzHFBmyBxaY.jpg",
+        "genre_ids": [
+          35,
+          18,
+          9648
+        ],
+        "id": 118777,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "失憶24小時",
+        "overview": "冰室侍應吳耀中與室內設計師蒙一言，因一宗綁架案、一單失憶事件、一名失蹤女子、一筆鉅款而碰上，建立起微妙友情。一言獲救後患上失憶症，忘記遭綁架之事，繳交贖金的太太遊菲兒更不知所蹤。一言欲靠耀中查明綁架案始末，並找出菲兒的下落；耀中卻想藉一言尋找消失的贖金，同時又要隱瞞自己涉案的秘密。在心理治療師藍海晴協助下，一言恢復零碎的記憶。然而，隨著失去的記憶片段漸漸被重組，出人意料的真相亦逐步揭示出來……",
+        "popularity": 3.0413,
+        "poster_path": "/xHJ8xBLFNvGXSV4XXsHVPnumcT3.jpg",
+        "first_air_date": "2021-02-15",
+        "softcore": false,
+        "name": "失憶 24 小時",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/oTgoTZfUJkyWHk2IlzHFBmyBxaY.jpg",
+    "created_by": [
+      {
+        "id": 2405698,
+        "credit_id": "602ebbd2d94035003e789c8d",
+        "name": "王心慰",
+        "original_name": "王心慰",
+        "gender": 1,
+        "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-02-15",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/theforgottenday_131093/The-Forgotten-Day/",
+    "id": 118777,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-03-22",
+    "last_episode_to_air": {
+      "id": 6662777,
+      "name": "大結局",
+      "overview": "失憶 24 小時",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-03-22",
+      "episode_number": 27,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 118777,
+      "still_path": null
+    },
+    "name": "失憶 24 小時",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 27,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "失憶24小時",
+    "overview": "冰室侍應吳耀中與室內設計師蒙一言，因一宗綁架案、一單失憶事件、一名失蹤女子、一筆鉅款而碰上，建立起微妙友情。一言獲救後患上失憶症，忘記遭綁架之事，繳交贖金的太太遊菲兒更不知所蹤。一言欲靠耀中查明綁架案始末，並找出菲兒的下落；耀中卻想藉一言尋找消失的贖金，同時又要隱瞞自己涉案的秘密。在心理治療師藍海晴協助下，一言恢復零碎的記憶。然而，隨著失去的記憶片段漸漸被重組，出人意料的真相亦逐步揭示出來……",
+    "popularity": 3.0413,
+    "poster_path": "/xHJ8xBLFNvGXSV4XXsHVPnumcT3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-02-15",
+        "episode_count": 27,
+        "id": 181501,
+        "name": "失憶 24 小時",
+        "overview": "",
+        "poster_path": "/n0vAOV9Nsa4hqQxoc2QdZWDSQ87.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "Ng Yiu-chung",
+          "credit_id": "6029c6b4d6d64d0040c5c35b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Meng Yat-yin",
+          "credit_id": "6029c6e9ca4f67003dd40518",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "Fei-yi",
+          "credit_id": "6029c70cfea0d7003e2da39e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "Lam Hoi-ching",
+          "credit_id": "6029c72f9d2b63004283f55d",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 396802,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "失憶24小時",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Forgotten Day",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

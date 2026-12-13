@@ -1,0 +1,208 @@
+{
+  "canonical_series_id": 1316,
+  "title": "四鏡大暴走",
+  "english_title": "MIRROR Gone Wild",
+  "normalized_key": "四鏡大暴走",
+  "md5": "b311882a7e7dac0a0fe31423229bdec7",
+  "matched": true,
+  "query": "四鏡大暴走",
+  "query_source": "title",
+  "tmdb_id": 308046,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qAzFnG8SKRRRy7DYw14fyZgrn6d.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 308046,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "四鏡大暴走",
+        "overview": "Ian、Jer、Tiger、Stanley 四人以「鷹小組」形式推出歌曲及演唱會後，首次拍攝小組綜藝。四人皆為土生土長的香港人，當然要回歸本土，穿梭香港不同地方角落，探索各式各樣的「香港製造」及「香港第一」，透過體驗、嘗試、創造，四子展現不一樣的面貌。",
+        "popularity": 0.9719,
+        "poster_path": "/7Gtc5ZY8DOMNHQFR3pBX2CCDVn7.jpg",
+        "first_air_date": "2025-12-15",
+        "softcore": false,
+        "name": "四鏡大暴走",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qAzFnG8SKRRRy7DYw14fyZgrn6d.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-15",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/mirror-gone-wild",
+    "id": 308046,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-01-09",
+    "last_episode_to_air": {
+      "id": 7091029,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-01-09",
+      "episode_number": 20,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 308046,
+      "still_path": null
+    },
+    "name": "四鏡大暴走",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "四鏡大暴走",
+    "overview": "Ian、Jer、Tiger、Stanley 四人以「鷹小組」形式推出歌曲及演唱會後，首次拍攝小組綜藝。四人皆為土生土長的香港人，當然要回歸本土，穿梭香港不同地方角落，探索各式各樣的「香港製造」及「香港第一」，透過體驗、嘗試、創造，四子展現不一樣的面貌。",
+    "popularity": 0.9719,
+    "poster_path": "/7Gtc5ZY8DOMNHQFR3pBX2CCDVn7.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-12-15",
+        "episode_count": 20,
+        "id": 489062,
+        "name": "第 1 季",
+        "overview": "Ian、Jer、Tiger、Stanley 四人以「鷹小組」形式推出歌曲及演唱會後，首次拍攝小組綜藝。四人皆為土生土長的香港人，當然要回歸本土，穿梭香港不同地方角落，探索各式各樣的「香港製造」及「香港第一」，透過體驗、嘗試、創造，四子展現不一樣的面貌。",
+        "poster_path": "/7Gtc5ZY8DOMNHQFR3pBX2CCDVn7.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3123632,
+          "known_for_department": "Acting",
+          "name": "邱士縉",
+          "original_name": "邱士縉",
+          "popularity": 1.3061,
+          "profile_path": "/rRlXvS7GeIFSG2hUZB9FZWRBTRq.jpg",
+          "character": "",
+          "credit_id": "693ff1438b3a74d4baf78ba6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "693ff14c1aba140c8083edb0",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3438780,
+          "known_for_department": "Acting",
+          "name": "柳應廷",
+          "original_name": "柳應廷",
+          "popularity": 0.7019,
+          "profile_path": "/wTF1J6boXkmLerjdmp5T3DrGKuU.jpg",
+          "character": "",
+          "credit_id": "693ff157e05845329622716b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3059056,
+          "known_for_department": "Acting",
+          "name": "陳卓賢",
+          "original_name": "Ian Chan",
+          "popularity": 0.3945,
+          "profile_path": "/wPgjIBKFJI2oHyNOPYbf7oiToFZ.jpg",
+          "character": "",
+          "credit_id": "693ff1603025a23d1a99f33c",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "MIRROR Gone Wild",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

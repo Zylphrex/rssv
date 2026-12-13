@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 1304,
+  "title": "風味人間",
+  "english_title": "Once Upon A Bite",
+  "normalized_key": "風味人間",
+  "md5": "634b6b7678c06beaeef94745766f2760",
+  "matched": true,
+  "query": "風味人間",
+  "query_source": "title",
+  "tmdb_id": 83670,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iwTN8EYAvPtV6Wsgyl3UUi8CxMT.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 83670,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "风味人间",
+        "overview": "在全球視野裏審視中國美食的獨特性，在歷史演化過程中探究中國美食的流變，深度討論中國人與食物的關係。這種立足於全球的視角，成就了一個多元的“美食探索紀錄片”。",
+        "popularity": 5.4158,
+        "poster_path": "/d6plBmVJfWLA5UD8tcIvI2QUrTN.jpg",
+        "first_air_date": "2018-10-28",
+        "softcore": false,
+        "name": "風味人間",
+        "vote_average": 8.9,
+        "vote_count": 18
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iwTN8EYAvPtV6Wsgyl3UUi8CxMT.jpg",
+    "created_by": [
+      {
+        "id": 1323172,
+        "credit_id": "5ea5e88bdb72c0001dbdb417",
+        "name": "陳曉卿",
+        "original_name": "陈晓卿",
+        "gender": 2,
+        "profile_path": "/7zGpfmSLWo5H5g9i9SBLqh8SCd0.jpg"
+      }
+    ],
+    "episode_run_time": [
+      50
+    ],
+    "first_air_date": "2018-10-28",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://v.qq.com/detail/m/mzc00200ps708z1.html",
+    "id": 83670,
+    "in_production": true,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2025-01-09",
+    "last_episode_to_air": {
+      "id": 5802651,
+      "name": "問香何處",
+      "overview": "對香料進行了總結和升華，回顧了整個香料之旅。展示了香料在全球化浪潮下的融合與創新，如各國廚師將不同的香料相互搭配，創造出新穎的美食。探討了香料對人類飲食文化的深遠影響，以及香料如何成為地域美食的個性標簽。展望了香料在未來美食世界中的發展趨勢，以及人類對香料的不斷探索和創新。",
+      "vote_average": 9.0,
+      "vote_count": 1,
+      "air_date": "2025-01-09",
+      "episode_number": 7,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 55,
+      "season_number": 5,
+      "show_id": 83670,
+      "still_path": "/wkdr031hwkEdChKctcB7mQPETYH.jpg"
+    },
+    "name": "風味人間",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 989,
+        "logo_path": "/wjsSZVTf5oQDZEnW62rJ3OVCn1L.png",
+        "name": "Zhejiang Television",
+        "origin_country": "CN"
+      },
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 37,
+    "number_of_seasons": 5,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "风味人间",
+    "overview": "在全球視野裏審視中國美食的獨特性，在歷史演化過程中探究中國美食的流變，深度討論中國人與食物的關係。這種立足於全球的視角，成就了一個多元的“美食探索紀錄片”。",
+    "popularity": 5.4158,
+    "poster_path": "/d6plBmVJfWLA5UD8tcIvI2QUrTN.jpg",
+    "production_companies": [
+      {
+        "id": 74457,
+        "logo_path": "/mPsCbXC5k20bpKErrbOQd1fG0L7.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-10-28",
+        "episode_count": 8,
+        "id": 113645,
+        "name": "第 1 季",
+        "overview": "講述全球範圍內以美食為線索的人文故事。在全球視野裏審視中國美食的獨特性，在歷史演化過程中探究中國美食的流變，深度討論中國人與食物的關係，並勾勒出恢弘的中華美食地圖，從美食中折射出中國人民族個性的側面。關注更加宏大的美食世界，觸及更廣泛人群的美食情結，在美食紀錄片領域樹立全新的標桿。總導演陳曉卿全心投入，帶領中國最優秀的紀錄片制作團隊，歷時四年，挖掘深度與廣度兼具的創作題材，將為觀眾呈現全新的視聽盛宴。",
+        "poster_path": "/yCIFoTXarjbsYtyJJ2zW6k0r43r.jpg",
+        "season_number": 1,
+        "vote_average": 9.0
+      },
+      {
+        "air_date": "2020-04-26",
+        "episode_count": 8,
+        "id": 149268,
+        "name": "第 2 季",
+        "overview": "山川依舊，風味不改，陳曉卿再次向你的味蕾發起挑戰！因為地理環境、文明歷程和物產豐厚程度不盡相同，人們對食物的處理時而天差地別。本季《風味人間 2》從全世界的角度出發，在特色鮮明的美食之中找出千絲萬縷的聯系，探究相同食材的不同做法、不同食材的相同做法、不同做法的相似味道。尋找新鮮、獵奇、少為人知的食材，提供趣味和知識，不斷創造意外之喜。拍攝鮮活靈動的影像、採用故事化的敘事、進行平實親切的講述，傳遞人間至味在身邊的温情。",
+        "poster_path": "/5xsbhvQqsO5lWAD2ZXemcQtjhhW.jpg",
+        "season_number": 2,
+        "vote_average": 9.1
+      },
+      {
+        "air_date": "2021-12-19",
+        "episode_count": 8,
+        "id": 236557,
+        "name": "第 3 季",
+        "overview": "本片為《風味人間》系列第 3 季，帶你從中國海洋與海鮮入手，用極致化的視聽語言，捕捉海中鮮物的獨特節拍與極致美味，多維度探索海洋美味，打造全國海鮮風味指南，滿足美食愛好者對海鮮食材的好奇心，顛覆觀眾對固有海鮮的想象。同時，360 度全景勾勒中國海的壯美遼闊，為觀眾呈現全新的視聽盛宴，講述最震撼人心的動人故事，刻畫一群依海而生的勞動人民，展現最真實的中國家庭，表達中國人對大海最深的依戀、敬畏與熱愛。美食背後有深情，食物中有大千世界，食物中亦有我們火熱的生活。",
+        "poster_path": "/pMhvcR3H3CS6bh5fsCOrPGSoQrW.jpg",
+        "season_number": 3,
+        "vote_average": 8.9
+      },
+      {
+        "air_date": "2022-11-24",
+        "episode_count": 6,
+        "id": 317594,
+        "name": "第 4 季",
+        "overview": "第四季以穀物為視角重新審視我們美味的星球，挖掘展現世界美食地圖，從美食中折射出世界各地的美食智慧與中國人個性的獨特側面。將以全人類的視角放眼整個地球，尋找世界範圍內正在發生的穀物與人類共生的故事、多樣美食與穀物之間的碰撞，透過這些故事我們可以窺見農業誕生至今的一萬年中，人類與食物之間相互塑造的傳奇。",
+        "poster_path": "/iD0NymbhorDOrX3YgYaCT9b6sXs.jpg",
+        "season_number": 4,
+        "vote_average": 8.7
+      },
+      {
+        "air_date": "2024-11-28",
+        "episode_count": 7,
+        "id": 429607,
+        "name": "第 5 季",
+        "overview": "《風味人間》第五季將視角聚集在香料身上，這些微不足道的小小香料卻是成就風味必不可少的英雄。\n\n香料的流轉、遷徙、征服、融合，從全球視野看中國飲食的獨特性，全球化浪潮下，香料如何影響烹飪，並成為地域美食的個性標簽。從香料的視角，看食物如何影響歷史並塑造了地域性格。\n\n探尋香料，本是由慾望而起，卻又如何改變了世界。人類的尋香之旅將去向何處，好奇心的故事又該如何演繹。",
+        "poster_path": "/mch3dtItl1qTsmpA544vuuS9HhC.jpg",
+        "season_number": 5,
+        "vote_average": 8.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 8.9,
+    "vote_count": 18,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1323174,
+          "known_for_department": "Acting",
+          "name": "李立宏",
+          "original_name": "李立宏",
+          "popularity": 0.7604,
+          "profile_path": "/5bpII4gfvO16hsaaFRM6DMtl8mf.jpg",
+          "character": "幕后解说员",
+          "credit_id": "61be90ebc7176d00425a4ac1",
+          "order": 1
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5141350,
+          "known_for_department": "Directing",
+          "name": "劉殊同",
+          "original_name": "刘殊同",
+          "popularity": 0.0493,
+          "profile_path": "/6eEc7BGBymf76G8vkCjhPPZQu04.jpg",
+          "credit_id": "676d4cb4d0b08f9718614168",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5141356,
+          "known_for_department": "Production",
+          "name": "朱樂賢",
+          "original_name": "朱乐贤",
+          "popularity": 0.0686,
+          "profile_path": "/54TeuouAPaHf0ZobdDkDl1taLfo.jpg",
+          "credit_id": "676d4cd5d0b08f9718614170",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1323172,
+          "known_for_department": "Directing",
+          "name": "陳曉卿",
+          "original_name": "陈晓卿",
+          "popularity": 0.9148,
+          "profile_path": "/7zGpfmSLWo5H5g9i9SBLqh8SCd0.jpg",
+          "credit_id": "5ea5e944db72c0001fbdbbfa",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5141351,
+          "known_for_department": "Production",
+          "name": "張平",
+          "original_name": "张平",
+          "popularity": 0.0993,
+          "profile_path": "/suyxjOaxNejA8Zb6tlkvsH7lAwy.jpg",
+          "credit_id": "676d4cc48258294bb8614195",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt9230400",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 356909,
+      "tvrage_id": null,
+      "wikidata_id": "Q97172878",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "feng wei ren jian",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "风味人间 2018",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Once Upon a Bite Laboratory",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Savouring China",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Once Upon a Bite",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "canonical_series_id": 334,
+  "title": "新聞女王",
+  "english_title": "The Queen of NEWS",
+  "normalized_key": "新聞女王",
+  "md5": "513316b3d3a85e8e52b4e509bc25c790",
+  "matched": true,
+  "query": "新聞女王",
+  "query_source": "title",
+  "tmdb_id": 226197,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/VHiGsZVvdwoTY4QUozztsVsLVJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 226197,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新聞女王",
+        "overview": "文慧心於多年之前憑報道賊王案聲名大噪，奠定「新聞女王」地位。另一黃金時段必然主播梁景仁與慧心各立派系，勢成水火！聯番明爭暗鬥，慧心終攀上管理層，騰出其主播寶座；只想做好新聞遠離權力爭鬥的張家妍、利用身材美貌爭上位的許詩晴、作為慧心左右手的徐曉薇，都是熱門接棒人選……慧心有意推行改革，卻被笑裏藏刀的電視部總監餘英飛牽制，加上新聞集團老闆娘方羅麗嫦一直暗中操控，不想一方獨大，令慧心行事困難重重……",
+        "popularity": 14.0442,
+        "poster_path": "/1YBr6kmVt9hnl57gblYZ0MpsNok.jpg",
+        "first_air_date": "2023-11-17",
+        "softcore": false,
+        "name": "新聞女王",
+        "vote_average": 7.9,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/VHiGsZVvdwoTY4QUozztsVsLVJ.jpg",
+    "created_by": [
+      {
+        "id": 1026359,
+        "credit_id": "65589208ea84c71096deb7be",
+        "name": "鍾澍佳",
+        "original_name": "鍾澍佳",
+        "gender": 2,
+        "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-11-17",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/thequeenofnews_139937/%E6%96%B0%E8%81%9E%E5%A5%B3%E7%8E%8B",
+    "id": 226197,
+    "in_production": false,
+    "languages": [
+      "cn",
+      "zh"
+    ],
+    "last_air_date": "2025-11-22",
+    "last_episode_to_air": {
+      "id": 6659235,
+      "name": "女王終極一搏",
+      "overview": "新計劃公佈後，SNK 股價異常飆升……慧心與公開平台聯手追查幕後操盤的富庾基金。志傲傳回神秘訊息，揭 3U 園與 SNK 有關！肇華推動的「原始股」掀熱潮，慧心在 SNK 直播訪問肇華時，竟稱要插播突發新聞。\n\n慧心與家妍聯手多家媒體，要揭穿富庾基金真面目。肇華仍想操控輿論，卻不知自己已捲入險局。關鍵時刻，一位神秘人物現身直播，以志傲性命要脅，要慧心讀稿挺富庾！慧心於直播鏡頭前放手一搏，如何改寫眾人命運？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-11-22",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 2,
+      "show_id": 226197,
+      "still_path": "/xGGPI691uSeUm0lLiKi1ZAbJ6ah.jpg"
+    },
+    "name": "新聞女王",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 51,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "新聞女王",
+    "overview": "文慧心於多年之前憑報道賊王案聲名大噪，奠定「新聞女王」地位。另一黃金時段必然主播梁景仁與慧心各立派系，勢成水火！聯番明爭暗鬥，慧心終攀上管理層，騰出其主播寶座；只想做好新聞遠離權力爭鬥的張家妍、利用身材美貌爭上位的許詩晴、作為慧心左右手的徐曉薇，都是熱門接棒人選……慧心有意推行改革，卻被笑裏藏刀的電視部總監餘英飛牽制，加上新聞集團老闆娘方羅麗嫦一直暗中操控，不想一方獨大，令慧心行事困難重重……",
+    "popularity": 14.0442,
+    "poster_path": "/1YBr6kmVt9hnl57gblYZ0MpsNok.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-11-17",
+        "episode_count": 26,
+        "id": 340311,
+        "name": "第 1 季",
+        "overview": "該劇講述了女主角文慧心於多年之前憑報道賊王案聲名大噪，奠定了“新聞女王”地位的故事。",
+        "poster_path": "/yizuNTQG2MCjJfOZwCj4vbtblPO.jpg",
+        "season_number": 1,
+        "vote_average": 8.0
+      },
+      {
+        "air_date": "2025-11-05",
+        "episode_count": 25,
+        "id": 426428,
+        "name": "第 2 季",
+        "overview": "文慧心 (佘詩曼 飾) 退隱新聞界半年，SNK 生巨變。市場管理出身的古肇華 (黃宗澤 飾) 空降總監一職，視新聞為賺錢工具；副總監張家妍 (李施嬅 飾) 取代了梁景仁 (馬國明 飾) 的地位，縱握大權卻難服眾。\n\n慧心以「新聞女王」姿態強勢回歸，收購劉豔 (王敏奕 飾) 創辦的網媒「公開平台」，向傳統主流媒體發起挑戰。KOL 唐芷瑤 (陳曉華 飾) 利用自媒體，對慧心展開惡意狙擊。政府新聞官員許詩晴 (高海寧 飾) 周旋於官場與新聞機構之間，以圖最大利益。\n\n新舊媒體交鋒再掀明爭暗鬥，肇華為當「國王」漠視新聞底線，女王反擊寸土不讓……",
+        "poster_path": "/aUJU49U3HZZgaX6C5EqDiU65IFJ.jpg",
+        "season_number": 2,
+        "vote_average": 7.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      },
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.9,
+    "vote_count": 17,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Man Wai-sum",
+          "credit_id": "64737e32a199a600f942bd1d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Koo Siu-wa (Kingston)",
+          "credit_id": "66c8aeb2445b393ad93ce200",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Leung King-yan (George)",
+          "credit_id": "64737e3ba894d601195ec1bb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Cheung Ka-yin (Alice)",
+          "credit_id": "64737e495cd16e00bf119d1e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Hui Sze-ching (Cathy)",
+          "credit_id": "64737e4f9408ec00e14ce3aa",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Lau Yim (Carrie)",
+          "credit_id": "64737e68be2d4900bf9e1534",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4715328,
+          "known_for_department": "Acting",
+          "name": "鄧智堅",
+          "original_name": "鄧智堅",
+          "popularity": 0.5214,
+          "profile_path": "/5jF2a6aCH90kfLGDzaMw9zs8AaA.jpg",
+          "character": "Yu Ying-fei",
+          "credit_id": "6817fbc12604300d478b6609",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173383,
+          "known_for_department": "Acting",
+          "name": "譚俊彥",
+          "original_name": "譚俊彥",
+          "popularity": 1.3585,
+          "profile_path": "/iFIuZ0AJznHAQ6C3fFJUlaCTIgQ.jpg",
+          "character": "Chan Zhi-git",
+          "credit_id": "64737e5ca894d600c260c1a7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 558825,
+          "known_for_department": "Acting",
+          "name": "夏文汐",
+          "original_name": "夏文汐",
+          "popularity": 1.8266,
+          "profile_path": "/jThmbTaRvJVMSmGwcTqjgVKBwgb.jpg",
+          "character": "Yuen Shuet-kwan",
+          "credit_id": "6902d753bc868572d56e88a3",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Poon Zhi-ou (Ivan)",
+          "credit_id": "64737e785cd16e00a6565fc2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1688662,
+          "known_for_department": "Acting",
+          "name": "吳業坤",
+          "original_name": "吳業坤",
+          "popularity": 0.7009,
+          "profile_path": "/anINDSBhEp3zieRtp5sRlTVRm2z.jpg",
+          "character": "Ma Ka-ming (PM)",
+          "credit_id": "64737e7edd731b2d7cd72226",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "Fang Luo Lai-seung",
+          "credit_id": "64737e84a199a600bf2a1312",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "Pak Shu-wan (Diana)",
+          "credit_id": "6902d77ab77766f1db1f8c43",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Tong Zi-yiu",
+          "credit_id": "64737ea75cd16e00f9af5c98",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1915393,
+          "known_for_department": "Acting",
+          "name": "路芙",
+          "original_name": "路芙",
+          "popularity": 0.2881,
+          "profile_path": "/oPk6kZsoxzUNbnqeGEDCocQ7fNw.jpg",
+          "character": "Raymond",
+          "credit_id": "6a1ac4e8f23c9757e0f9711a",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 583066,
+          "known_for_department": "Acting",
+          "name": "傅嘉莉",
+          "original_name": "傅嘉莉",
+          "popularity": 1.1817,
+          "profile_path": "/7SQ9FDNGDUW98o7lIQ2zp4ADn4Z.jpg",
+          "character": "Yeung Zhi Fei",
+          "credit_id": "6b00effd3bbdb08a133ddf80",
+          "order": 23
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4851443,
+          "known_for_department": "Production",
+          "name": "孟鈞",
+          "original_name": "孟钧",
+          "popularity": 0.9037,
+          "profile_path": "/uG0nghm8rWv821H4gqyelDHjN0.jpg",
+          "credit_id": "6902d895ea77b0fe50eab895",
+          "department": "Crew",
+          "job": "Presenter"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1173594,
+          "known_for_department": "Writing",
+          "name": "郭建樂",
+          "original_name": "Kwok Kin-Lok",
+          "popularity": 0.455,
+          "profile_path": null,
+          "credit_id": "690b4af3a8b9039e90934d3d",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5089109,
+          "known_for_department": "Production",
+          "name": "黃東花",
+          "original_name": "黃東花",
+          "popularity": 0.3471,
+          "profile_path": null,
+          "credit_id": "690b4b113c344aa5f1b693a4",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5076292,
+          "known_for_department": "Production",
+          "name": "权香兰",
+          "original_name": "权香兰",
+          "popularity": 0.121,
+          "profile_path": null,
+          "credit_id": "690b5de4a5aa36b59fd7320d",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3631453,
+          "known_for_department": "Writing",
+          "name": "黃天城",
+          "original_name": "Wong Tin-shing",
+          "popularity": 0.1323,
+          "profile_path": null,
+          "credit_id": "694a151afda98db1afb1d30a",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "6552e6dafb5299011d963a8c",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt29198100",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 441821,
+      "tvrage_id": null,
+      "wikidata_id": "Q123278341",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "新闻女王",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "新闻女王2",
+          "type": "season 2"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "The.Queen.of.NEWS",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "The QUEEN of News 2",
+          "type": "season 2"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Queen of NEWS",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "新聞女王",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "新聞女王Ⅱ",
+          "type": "season 2"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Queen of News",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "canonical_series_id": 417,
+  "title": "大都會",
+  "english_title": "Behind Silk Curtains",
+  "normalized_key": "大都會",
+  "md5": "9db43b422e3bacea8cdeafa7bc47b5e6",
+  "matched": true,
+  "query": "大都會",
+  "query_source": "title",
+  "tmdb_id": 108097,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mekeemKR0Kw35NwRjv0HGDdDtia.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 108097,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "大都會",
+        "overview": "大福百貨公司集團總裁淩顯光，因經營不善，公司面臨倒閉，其長女淩家敏勸他讓萬眾銀行董事長鄭世昌入股，顯光卻不認同，反而與從國美回港的次子淩家業共謀對策，可惜不久家業便撞車身亡，之後顯光被世昌壓逼，唯有宣佈破產。\n\n世昌與萬眾銀行老闆之女結婚，而她與前夫育有一子鄭浩然。世昌後來成為其小姨蔡宜珠和浩然的財產託管人，他一直為如何能得到大筆財富動腦筋，無可避免與其他銀行高層明爭暗鬥。世昌終利用其在銀行的決策大權從中取利。\n\n顯光之幼子淩家明娶宜珠為妻，世昌恐二人奪其財產，便與家明前女友 Maggie 合謀破壞二人感情。家明知悉世昌之陰謀，於是與世昌展開一場生死尤關的對決。",
+        "popularity": 3.3548,
+        "poster_path": "/nuYj547ksiS1mMfjRnvwBsswzYp.jpg",
+        "first_air_date": "1988-04-11",
+        "softcore": false,
+        "name": "大都會",
+        "vote_average": 8.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 201780,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "大都会 闘いの日々",
+        "overview": "由曾製作過無數日本電影的石原振興首次製作的傳奇大片電視電影系列。第 1 季“大城市戰鬥日”的中心是警視廳第四搜查課的刑警黑岩（渡哲也）和東洋新聞城西警察署的記者瀧川（石原裕次郎），他們是一個俱樂部東洋新聞的 cap 成員。從第 2 季開始，這是一部極具娛樂性的作品，加入了硬動作和幽默。偵探牧野（寺尾悟飾）和偵探虎太（星正人飾）在系列中最閃亮的第 2 季新加入“黑岩軍團”。",
+        "popularity": 11.5765,
+        "poster_path": "/wzh5jP7QR54BtT5v28qMHXy512U.jpg",
+        "first_air_date": "1976-11-29",
+        "softcore": false,
+        "name": "大都會",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wYO8Shc4w2FXsqGqSl1MSQtQT8U.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 113710,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "도시남녀의 사랑법",
+        "overview": "熱情的建築師在海邊邂逅一名自由奔放的女子，自此為她傾心。他尋尋覓覓，盼望在首爾街頭與她重逢。",
+        "popularity": 9.6246,
+        "poster_path": "/yA12uUYfAxJHsy0kQyyAzTiKNKf.jpg",
+        "first_air_date": "2020-12-22",
+        "softcore": false,
+        "name": "愛在大都會",
+        "vote_average": 7.7,
+        "vote_count": 179
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kq4IbjT5LRWVHEafDzLVZZEAf0O.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          10759
+        ],
+        "id": 114463,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Zootopia+",
+        "overview": "回到這個哺乳類動物大都會，深入瞭解一群有趣居民的生活。",
+        "popularity": 11.1761,
+        "poster_path": "/fpIkOqf32BKofh6c4sWvJFy8HOA.jpg",
+        "first_air_date": "2022-11-09",
+        "softcore": false,
+        "name": "優獸大都會+ Zootopia+",
+        "vote_average": 7.1,
+        "vote_count": 318
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oMn3pckjbrLg5nRlXiFOgF1lT7D.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10765
+        ],
+        "id": 207247,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "コンポラキッド",
+        "overview": "本作是由本橋正英的原作漫畫改編而來的 SF 學院喜劇作品，故事發生在人人都能擁有一台飛行機器的 21 世紀。距離地面數千米遠的空中有一個小學都朗德學園，而這個小學的校長兒子晴海大五郎·JR 雖然只有 8 歲但卻已經是家庭科的教師，並且負責 5 年級的學生，可是對於 8 歲的小孩子來説管理班級是個大事情，JR 努力地完成繁重的教師職務並藉此成長了起來。",
+        "popularity": 5.3295,
+        "poster_path": "/rIMoLyAcuBPevUYvU9mD9h1IyfO.jpg",
+        "first_air_date": "1985-06-03",
+        "softcore": false,
+        "name": "大都會小子",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 108639,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "大都會鄉里",
+        "overview": "",
+        "popularity": 0.0436,
+        "poster_path": "/kMj6TaOxh67OTTULZ046GthX1n8.jpg",
+        "first_air_date": "1991-09-09",
+        "softcore": false,
+        "name": "大都會鄉里",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sIE5oj3LhgG8b0SKNkuZ1WmDdLO.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 29492,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Great Performances at the Met",
+        "overview": "",
+        "popularity": 4.0202,
+        "poster_path": "/6BwNWgfbAskXWvnvJA0KcYedZW.jpg",
+        "first_air_date": "2007-01-24",
+        "softcore": false,
+        "name": "大都會歌劇院上演：偉大的表演藝術",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10759,
+          10762
+        ],
+        "id": 278527,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ドゲンジャーズ～メトロポリス～",
+        "overview": "對福岡英雄聯盟的活躍感到不滿的警察廳開發了特殊活動服 SP - 110Px，以對抗英雄們。剛剛加入福岡縣警的新警察白石循作為適合者被任命為“特務警察 Hyakutohban”。另一方面，反社會勢力押川組也不滿於惡之秘密結社的活躍，開發了特殊活動道具 Yuzuyuzu，但其暴走毀掉了押川組。失去主人的 Yuzuyuzu 在福岡的街上泡壞，玩弄福岡英雄聯盟和惡之秘密結社。",
+        "popularity": 1.9428,
+        "poster_path": "/sRKQHe5kMezCnNcPOiwU0iExjOz.jpg",
+        "first_air_date": "2024-04-09",
+        "softcore": false,
+        "name": "福岡英雄聯盟～大都會警察～",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3xdtxrlDSGixLc3CMAJLiOZfItm.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 207311,
+        "origin_country": [
+          "ES"
+        ],
+        "original_language": "es",
+        "original_name": "Tú también lo harías",
+        "overview": "巴士遭三名劫匪劫持，卻還沒來得及逃逸就魂斷於車上。乘客們異口同聲，說是一名兜帽男拯救了大家。隨著案件發展，英雄與罪犯的界線亦逐漸模糊。",
+        "popularity": 5.4418,
+        "poster_path": "/iM3PhOQx0oRMSOEAZ9vTavR1taP.jpg",
+        "first_air_date": "2023-04-26",
+        "softcore": false,
+        "name": "估你都敢做",
+        "vote_average": 7.42,
+        "vote_count": 75
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jApq3WfRvpbUtxsSlHyCANSg5c6.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 236956,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "대도시의 사랑법",
+        "overview": "作家高煐橫衝直撞地學習愛情和生活的十年時光，自由奔放的年輕一代如何面對愛情與離別。",
+        "popularity": 4.6649,
+        "poster_path": "/1WocYKH0666qDIkzc9NRUOoqHTt.jpg",
+        "first_air_date": "2024-10-21",
+        "softcore": false,
+        "name": "大都市的愛情法",
+        "vote_average": 8.9,
+        "vote_count": 51
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8S2OJwXYEbCic1gq1NIFPg0BFXw.jpg",
+        "genre_ids": [
+          99,
+          10767
+        ],
+        "id": 12695,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Wild Metropolis",
+        "overview": "",
+        "popularity": 0.1508,
+        "poster_path": "/cuUzwAPAPNaS7Y6f5rm9ZMoHPfA.jpg",
+        "first_air_date": "2019-10-02",
+        "softcore": false,
+        "name": "Wild Metropolis",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5oPrSfkwVIb7iOr6QdOAytGjdXB.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 124750,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Inside the Met",
+        "overview": "",
+        "popularity": 0.6993,
+        "poster_path": "/nFGoXKi6wWr19fcII7fD9sfSj5h.jpg",
+        "first_air_date": "2021-05-21",
+        "softcore": false,
+        "name": "Inside the Met",
+        "vote_average": 9.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tnOAuGe70OUGoM7nlfwkzHzz32m.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 77797,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Naturopolis",
+        "overview": "",
+        "popularity": 0.1867,
+        "poster_path": "/vaAoDSZKbxCB3vMfB8GGN4O3en2.jpg",
+        "first_air_date": "2013-01-01",
+        "softcore": false,
+        "name": "Naturopolis",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 13
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mekeemKR0Kw35NwRjv0HGDdDtia.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1988-04-11",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/behindsilkcurtains_103306/BEHIND-SILK-CURTAINS/",
+    "id": 108097,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1988-04-15",
+    "last_episode_to_air": {
+      "id": 2497902,
+      "name": "立基殺死杜明",
+      "overview": "正當世昌被警方調查得如火如荼之際，更被杜明乘危以其犯罪證據，向他勒索鉅款。二人談判之時，立基突出力將杜明推下海中浸死，並將其毀屍滅跡，淩敏被嚇得目瞪口呆。\n\n世昌打算盜走鉅款後，與立基潛離香港，淩敏聞訊後，乘機向他索取鉅款，與忠誠雙宿雙棲，從此過著寧靜的生活。世昌為息事寧人，終答允其要求。\n\n家明向浩然調查世昌底細，無意中洩露其父罪行，令他大感疑惑，向世昌試探內情，發現他正密謀遠走高飛，終拿走世昌與立基的護照，欲伺機將二人交豫警方。\n\n昌、基威迫浩然交出護照，浩然趁機逃脱，剛巧遇上宜珠，雙雙被世昌禁錮；幸家明聞訊趕至，為救出二人而放走世昌與立基。究竟二人能否逍遙法外呢？宜珠夫婦能否和好如初呢？淩敏、浩然等以後際遇如何呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1988-04-15",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 108097,
+      "still_path": null
+    },
+    "name": "大都會",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "大都會",
+    "overview": "大福百貨公司集團總裁淩顯光，因經營不善，公司面臨倒閉，其長女淩家敏勸他讓萬眾銀行董事長鄭世昌入股，顯光卻不認同，反而與從國美回港的次子淩家業共謀對策，可惜不久家業便撞車身亡，之後顯光被世昌壓逼，唯有宣佈破產。\n\n世昌與萬眾銀行老闆之女結婚，而她與前夫育有一子鄭浩然。世昌後來成為其小姨蔡宜珠和浩然的財產託管人，他一直為如何能得到大筆財富動腦筋，無可避免與其他銀行高層明爭暗鬥。世昌終利用其在銀行的決策大權從中取利。\n\n顯光之幼子淩家明娶宜珠為妻，世昌恐二人奪其財產，便與家明前女友 Maggie 合謀破壞二人感情。家明知悉世昌之陰謀，於是與世昌展開一場生死尤關的對決。",
+    "popularity": 3.3548,
+    "poster_path": "/nuYj547ksiS1mMfjRnvwBsswzYp.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1988-04-11",
+        "episode_count": 5,
+        "id": 160123,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/g4A30mEhGNTlVPa8MSXeTbG5kpw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "",
+          "credit_id": "5fa65ac0a579f9003d76c9dc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "",
+          "credit_id": "5fa65ace211ce5003c80f414",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "",
+          "credit_id": "5fa65ad8a579f9003d76c9fe",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5fa65ae41d820f0040c2aff1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1558964,
+          "known_for_department": "Acting",
+          "name": "邵仲衡",
+          "original_name": "邵仲衡",
+          "popularity": 0.9515,
+          "profile_path": "/9VNKWjo22ItlIYRbHYIykgTy8dU.jpg",
+          "character": "",
+          "credit_id": "6134aeb85e1200002de3f413",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57607,
+          "known_for_department": "Acting",
+          "name": "周星馳",
+          "original_name": "周星馳",
+          "popularity": 4.5349,
+          "profile_path": "/vCCyAspvQDFmOB2SJj0X7Wr2gil.jpg",
+          "character": "",
+          "credit_id": "627176b806f98400507b8d0d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556802,
+          "known_for_department": "Acting",
+          "name": "林穎嫻",
+          "original_name": "林穎嫻",
+          "popularity": 1.3586,
+          "profile_path": "/kqNqz5PGJiLSv5s41N1YSkSCabR.jpg",
+          "character": "",
+          "credit_id": "64253821a3e4ba011148e80c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 12672,
+          "known_for_department": "Acting",
+          "name": "劉嘉玲",
+          "original_name": "劉嘉玲",
+          "popularity": 3.119,
+          "profile_path": "/5Va4jk69gkdAcABtkTtcUz85RLA.jpg",
+          "character": "",
+          "credit_id": "643c764231d09b04741cb2d4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "",
+          "credit_id": "643c764841ad8d04996488cd",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67222,
+          "known_for_department": "Acting",
+          "name": "邱淑貞",
+          "original_name": "邱淑貞",
+          "popularity": 2.7591,
+          "profile_path": "/8ZEk4Yc0GlC1xcF6U7cO8GUKPAl.jpg",
+          "character": "",
+          "credit_id": "643c764e3780620492163036",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1275566,
+          "known_for_department": "Acting",
+          "name": "楊群",
+          "original_name": "杨群",
+          "popularity": 1.6956,
+          "profile_path": "/hCV7WHaFBilChWgiQhSGX8ugwZs.jpg",
+          "character": "",
+          "credit_id": "643c765546aed402eb4fc92b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1246123,
+          "known_for_department": "Acting",
+          "name": "戚美珍",
+          "original_name": "戚美珍",
+          "popularity": 1.3805,
+          "profile_path": "/oORwwMfGolApqrBktq2chLbr1Rz.jpg",
+          "character": "",
+          "credit_id": "643c765c41ad8d02eb6494ee",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1633798,
+          "known_for_department": "Acting",
+          "name": "梁思浩",
+          "original_name": "梁思浩",
+          "popularity": 1.2016,
+          "profile_path": "/84j9beVsPCSf31VvtlzjdvjAeli.jpg",
+          "character": "",
+          "credit_id": "643c76624d67910469d7cfcf",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230778,
+          "known_for_department": "Acting",
+          "name": "盧敏儀",
+          "original_name": "盧敏儀",
+          "popularity": 1.178,
+          "profile_path": "/uM1e7Blwlj394uqHMCp2uaaFY7y.jpg",
+          "character": "",
+          "credit_id": "643c76722ea6b904c75193e7",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78877,
+          "known_for_department": "Acting",
+          "name": "呂良偉",
+          "original_name": "呂良偉",
+          "popularity": 3.5729,
+          "profile_path": "/vAWHhBCWZwBKLsujgEKusfMLmCO.jpg",
+          "character": "",
+          "credit_id": "643c767dd7a70a0451169d0b",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Behind Silk Curtains",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

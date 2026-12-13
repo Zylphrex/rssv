@@ -1,0 +1,444 @@
+{
+  "canonical_series_id": 641,
+  "title": "鄭板橋",
+  "english_title": "Doomed to Oblivion",
+  "normalized_key": "鄭板橋",
+  "md5": "c845cb97780b37083fe61356be0abf9f",
+  "matched": true,
+  "query": "鄭板橋",
+  "query_source": "title",
+  "tmdb_id": 108235,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5E8vTYjLEMgPxneZm0BYYlruDk8.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 108235,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "鄭板橋",
+        "overview": "畫家鄭板橋（王喜 飾）懷揣著報效國家的遠大理想來到了揚州，期望自己能夠在此施展抱負，然而現實殘酷，等待著他的是不斷的挫折和失敗。終於，鄭板橋如願以償進入了官場，卻發現其中貪官汙吏橫流，完全不是他所想象的模樣。\n\n在揚州，鄭板橋邂逅了名為王一姐（黎姿 飾）的青樓女子，被其可憐的身世所打動，兩人墜入了情網，然而這段感情遭到了王一姐之母的反對和阻撓，最終，鄭板橋含恨娶了自己並不喜歡的徐氏（陳松伶 飾）為妻。在兩人朝夕相處的日子裏，善良温柔的徐氏漸漸獲得了鄭板橋的真心，可是，在一場意外中，徐氏為救鄭板橋而死，臨終前，她懇求鄭板橋同饒五妹（胡杏兒 飾）結為夫妻。",
+        "popularity": 6.005,
+        "poster_path": "/txMVymvfjZYFXEEplW8Szn6h9Tx.jpg",
+        "first_air_date": "2005-01-03",
+        "softcore": false,
+        "name": "鄭板橋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2Wc2v2ciVctAMigGSdUyB0JWWLe.jpg",
+        "genre_ids": [],
+        "id": 205328,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "糊涂县令郑板桥",
+        "overview": "清代乾隆年間，黃河岸邊兩個有名的窮困縣範縣、朝城境內黃河連年泛濫、朱三太子餘黨神出鬼沒、販賣私鹽異常猖獗，天災人禍，民不聊生，以至於官場內無人願意到這兩個縣出任知縣。朝廷任命 50 歲的候缺進士鄭板橋出任範縣縣令，同時兼理朝城縣。鄭板橋上任後，打擊私鹽、修堤救災、清剿朱三太子餘黨，體現出親民愛民、勤政廉政、愛民如子的品格。",
+        "popularity": 5.1191,
+        "poster_path": "/4KlDJxHPDqqWMzLySqqKOX9uGPb.jpg",
+        "first_air_date": "2016-11-16",
+        "softcore": false,
+        "name": "糊塗縣令鄭板橋",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5E8vTYjLEMgPxneZm0BYYlruDk8.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-01-03",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/doomedtooblivion0001_119350/DOOMED-TO-OBLIVION/",
+    "id": 108235,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-02-11",
+    "last_episode_to_air": {
+      "id": 3243786,
+      "name": "第 30 集",
+      "overview": "妹欲利用陳夫人揭一姐罪行，一姐並未中計，更説出陷害橋因由，慎替橋解釋，一姐開始存疑。聘不忿被一姐利用陷害橋，要將她送官究治，卻慘被王滅口。一姐要王説出真相，王坦言當天確是命隨從將橋打暈，然後搶去畫卷給俊。乾再給橋機會坦白，橋卻一意孤行。行刑之際，一姐出現自首。橋替一姐向乾求情，乾終免一姐死罪，而一姐亦看破紅塵，削髮為尼。乾望橋再為朝庭效力，橋卻心灰選擇告老歸田。此時妹卻自覺是橋負累，留書出走。橋向乾獻上一幅「難得糊塗」的字畫並奉還官印後，離開揚州尋妹而去。最後，橋與妹一起歸隱田園，共度餘生。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-02-11",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 108235,
+      "still_path": null
+    },
+    "name": "鄭板橋",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "鄭板橋",
+    "overview": "畫家鄭板橋（王喜 飾）懷揣著報效國家的遠大理想來到了揚州，期望自己能夠在此施展抱負，然而現實殘酷，等待著他的是不斷的挫折和失敗。終於，鄭板橋如願以償進入了官場，卻發現其中貪官汙吏橫流，完全不是他所想象的模樣。\n\n在揚州，鄭板橋邂逅了名為王一姐（黎姿 飾）的青樓女子，被其可憐的身世所打動，兩人墜入了情網，然而這段感情遭到了王一姐之母的反對和阻撓，最終，鄭板橋含恨娶了自己並不喜歡的徐氏（陳松伶 飾）為妻。在兩人朝夕相處的日子裏，善良温柔的徐氏漸漸獲得了鄭板橋的真心，可是，在一場意外中，徐氏為救鄭板橋而死，臨終前，她懇求鄭板橋同饒五妹（胡杏兒 飾）結為夫妻。",
+    "popularity": 6.005,
+    "poster_path": "/txMVymvfjZYFXEEplW8Szn6h9Tx.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-01-03",
+        "episode_count": 30,
+        "id": 160375,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/txMVymvfjZYFXEEplW8Szn6h9Tx.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1178563,
+          "known_for_department": "Acting",
+          "name": "王喜",
+          "original_name": "王喜",
+          "popularity": 1.3039,
+          "profile_path": "/hycF3GCcNTnPVRabdLEjyGFm9BJ.jpg",
+          "character": "郑板桥",
+          "credit_id": "63e8984063aad200a14c864c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "王一姐",
+          "credit_id": "63e898506c849200851afef4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "徐氏",
+          "credit_id": "63e898686c849200851afeff",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "黄慎",
+          "credit_id": "63e8987b63aad200a14c8664",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187925,
+          "known_for_department": "Acting",
+          "name": "莫家堯",
+          "original_name": "莫家堯",
+          "popularity": 0.9911,
+          "profile_path": "/mqxT6ZeRwleXsfsk44pA1a28uDf.jpg",
+          "character": "",
+          "credit_id": "64437b2805822404bf328179",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "64437b2e058224053d328159",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "",
+          "credit_id": "64437b34a06efe05c4a45d80",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "64437b3acee2f602fb367a90",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "",
+          "credit_id": "64437b3fcee2f602fb367a95",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Emperor Hong Hei",
+          "credit_id": "64437b45651fcf04dc9d01bc",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "",
+          "credit_id": "64437b4aa06efe059ea45db0",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1516594,
+          "known_for_department": "Acting",
+          "name": "朱健鈞",
+          "original_name": "朱健鈞",
+          "popularity": 0.7209,
+          "profile_path": "/4vm06xagPZZpVn8aLFSf0K8GrJQ.jpg",
+          "character": "",
+          "credit_id": "64437b50651fcf04b29d092f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "",
+          "credit_id": "64437b56cee2f6044b368148",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834337,
+          "known_for_department": "Acting",
+          "name": "郭耀明",
+          "original_name": "郭耀明",
+          "popularity": 0.9488,
+          "profile_path": "/p5nQfmbAA1QIm8vH1lFh4FKg1y2.jpg",
+          "character": "",
+          "credit_id": "64437b5bb3f6f505269e5ede",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "64437b62058224049532835e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238907,
+          "known_for_department": "Acting",
+          "name": "河國榮",
+          "original_name": "Gregory Charles Rivers",
+          "popularity": 0.6558,
+          "profile_path": "/vjDNeYDXJaEPAHQzLDHM2wmao4n.jpg",
+          "character": "",
+          "credit_id": "64437b67cee2f60475367314",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "64437b6dd35dea0505fb6739",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "64437b73058224053d32818a",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "64437b79b3f6f504c89e647c",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "难得煳涂 / Doomed To Oblivion",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "难得糊涂",
+          "type": "前名"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Doomed to Oblivion",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "canonical_series_id": 1276,
+  "title": "學界Create Like and Share",
+  "english_title": "Academia: Create Like and Share (Season 3)",
+  "normalized_key": "學界createlikeandshare",
+  "md5": "0d7ab0d5d2adc5fe2d55a9ae4bba55fd",
+  "matched": true,
+  "query": "學界Create Like and Share",
+  "query_source": "title",
+  "tmdb_id": 323158,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sjk1jw4ZOvHVVKfkUnOugZ3r2po.jpg",
+        "genre_ids": [],
+        "id": 323158,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "學界 Create, Like and Share",
+        "overview": "全新充滿創意與活力的節目《學界 Create, Like and Share》， 帶領觀眾深入探索香港各大學校的獨特魅力和多彩生活! 節目不僅聚焦學校的學術成就，更展現學生們的創意才華與日常趣事，讓觀眾感受到校園的創意與活力。每集節目中，校園導遊瑪姬邀請不同學校的學生團隊，展示他們的創意項目、藝術表演及社會服務，令觀眾更加了解學校！你可以透過這個節目一探學校的多樣性，發掘你未曾想過學校的有趣一面！",
+        "popularity": 0.2605,
+        "poster_path": "/vKe6XdBX6SaVGTuD9mW6DbB9mm3.jpg",
+        "first_air_date": "2025-11-02",
+        "softcore": false,
+        "name": "學界 Create, Like and Share",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sjk1jw4ZOvHVVKfkUnOugZ3r2po.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-11-02",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/academia-create-like-and-share-season-3",
+    "id": 323158,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-07-12",
+    "last_episode_to_air": {
+      "id": 7810881,
+      "name": "寶血會思源學校 / 保良局第一張永慶中學",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-07-12",
+      "episode_number": 6,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 24,
+      "season_number": 4,
+      "show_id": 323158,
+      "still_path": "/ybsb3fWBZxpDMxswtz6GwApksuu.jpg"
+    },
+    "name": "學界 Create, Like and Share",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 50,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "學界 Create, Like and Share",
+    "overview": "全新充滿創意與活力的節目《學界 Create, Like and Share》， 帶領觀眾深入探索香港各大學校的獨特魅力和多彩生活! 節目不僅聚焦學校的學術成就，更展現學生們的創意才華與日常趣事，讓觀眾感受到校園的創意與活力。每集節目中，校園導遊瑪姬邀請不同學校的學生團隊，展示他們的創意項目、藝術表演及社會服務，令觀眾更加了解學校！你可以透過這個節目一探學校的多樣性，發掘你未曾想過學校的有趣一面！",
+    "popularity": 0.2605,
+    "poster_path": "/vKe6XdBX6SaVGTuD9mW6DbB9mm3.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-11-02",
+        "episode_count": 16,
+        "id": 517589,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vKe6XdBX6SaVGTuD9mW6DbB9mm3.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2025-03-30",
+        "episode_count": 15,
+        "id": 517601,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/mNb7ISVCZlEVxp6wgfYCe5Z4z7p.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2025-11-02",
+        "episode_count": 13,
+        "id": 517604,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/xU0HcRH1tWO7R4rl3sEkv5DN1gQ.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-05-31",
+        "episode_count": 6,
+        "id": 521706,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

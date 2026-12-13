@@ -1,0 +1,169 @@
+{
+  "canonical_series_id": 1151,
+  "title": "跟風旅行團",
+  "english_title": "Seoul Follow Me!",
+  "normalized_key": "跟風旅行團",
+  "md5": "2079d23797a5c7757879f812747ef355",
+  "matched": true,
+  "query": "跟風旅行團",
+  "query_source": "title",
+  "tmdb_id": 342086,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yXvsgkOiVmdW5YvgvPd5zKVbvjn.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 342086,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "跟風旅行團",
+        "overview": "「跟風」，意謂跟隨一種風尚或潮流。主持杜如風看過網上平台的「百萬點擊影片」，百分百跟着片中人的蹤跡，逛遊韓國首爾的購物點、玩樂點，吃盡片內的餐廳、小店美食推介，到底百萬人看過的片段，是「呃Like」引人中伏，還是「值得一推」？如風化身「真人版鍵盤戰士」，留下超真實評語。除此之外，「跟風」亦可以有另一個意思，就是跟隨任性如風的私心推介，繼而自行創造獨特的旅程，讓觀眾也可名正言順地「跟『風』」！",
+        "popularity": 0.7782,
+        "poster_path": "/uJgfolNPRIf6ywnXwvdaf5WGGDD.jpg",
+        "first_air_date": "2026-11-16",
+        "softcore": false,
+        "name": "跟風旅行團",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yXvsgkOiVmdW5YvgvPd5zKVbvjn.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-16",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/seoulfollowme_147746/",
+    "id": 342086,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-12-04",
+    "last_episode_to_air": {
+      "id": 8238007,
+      "name": "跟爆GD風",
+      "overview": "為貼合追星主題，「狂粉」如風先往明星御用化妝室「改頭換面」，女團級妝髮配合自家訂造戰衣，出發跟偶像GD風！ 燒豬肉餐廳內展示了GD的親筆簽名，如風趁機在留言牆表白，並透過美食拉近與偶像的距離。另一主打泡菜創意料理的餐廳亦受GD力推，可找到甚麼浮誇美食？ 跟隨偶像的拍攝足跡，遊走露天二手市集、「GD巷」，找到以GD命名的復古服裝店。 如風還直擊GD住所樓下朝聖，狂熱發放愛的呼喚，竟成功獲得本尊「認證」？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-04",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 342086,
+      "still_path": "/3B7Ud4HGusOMkufT1qYTA0lzFwK.jpg"
+    },
+    "name": "跟風旅行團",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "跟風旅行團",
+    "overview": "「跟風」，意謂跟隨一種風尚或潮流。主持杜如風看過網上平台的「百萬點擊影片」，百分百跟着片中人的蹤跡，逛遊韓國首爾的購物點、玩樂點，吃盡片內的餐廳、小店美食推介，到底百萬人看過的片段，是「呃Like」引人中伏，還是「值得一推」？如風化身「真人版鍵盤戰士」，留下超真實評語。除此之外，「跟風」亦可以有另一個意思，就是跟隨任性如風的私心推介，繼而自行創造獨特的旅程，讓觀眾也可名正言順地「跟『風』」！",
+    "popularity": 0.7782,
+    "poster_path": "/uJgfolNPRIf6ywnXwvdaf5WGGDD.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-11-16",
+        "episode_count": 15,
+        "id": 557516,
+        "name": "第 1 季",
+        "overview": "「跟風」，意謂跟隨一種風尚或潮流。主持杜如風看過網上平台的「百萬點擊影片」，百分百跟着片中人的蹤跡，逛遊韓國首爾的購物點、玩樂點，吃盡片內的餐廳、小店美食推介，到底百萬人看過的片段，是「呃Like」引人中伏，還是「值得一推」？如風化身「真人版鍵盤戰士」，留下超真實評語。除此之外，「跟風」亦可以有另一個意思，就是跟隨任性如風的私心推介，繼而自行創造獨特的旅程，讓觀眾也可名正言順地「跟『風』」！",
+        "poster_path": "/uJgfolNPRIf6ywnXwvdaf5WGGDD.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2309923,
+          "known_for_department": "Acting",
+          "name": "杜如風",
+          "original_name": "杜如風",
+          "popularity": 0.4081,
+          "profile_path": "/uTVDF5V2hRmqJYARkKDAw4aQn7O.jpg",
+          "character": "",
+          "credit_id": "6af8ad3b67c59912cf642ea4",
+          "order": 0
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Seoul Follow Me!",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

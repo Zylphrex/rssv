@@ -1,0 +1,387 @@
+{
+  "canonical_series_id": 520,
+  "title": "雞龍仙女傳",
+  "english_title": "Mama Fairy and the Woodcutter",
+  "normalized_key": "雞龍仙女傳",
+  "md5": "b4757deb23b6345164a21e5ac7cbe003",
+  "matched": true,
+  "query": "雞龍仙女傳",
+  "query_source": "title",
+  "tmdb_id": 83140,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dpgO9CwT0mglxF5opNiW2P5t0Vi.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 83140,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "계룡선녀전",
+        "overview": "此劇圍繞一位歷經高麗、朝鮮時代生活至今的仙女展開，她為尋找轉世投胎的丈夫，在首爾開了一家咖啡廳，並隨之發現更多事情。",
+        "popularity": 4.1017,
+        "poster_path": "/RInMB3Z0LCImR3cQwcGle1IUOg.jpg",
+        "first_air_date": "2018-11-05",
+        "softcore": false,
+        "name": "雞龍仙女傳",
+        "vote_average": 7.0,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dpgO9CwT0mglxF5opNiW2P5t0Vi.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      70
+    ],
+    "first_air_date": "2018-11-05",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://program.tving.com/tvn/taleoffairy/",
+    "id": 83140,
+    "in_production": false,
+    "languages": [
+      "hi",
+      "ko"
+    ],
+    "last_air_date": "2018-12-25",
+    "last_episode_to_air": {
+      "id": 1638012,
+      "name": "第 16 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-12-25",
+      "episode_number": 16,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 70,
+      "season_number": 1,
+      "show_id": 83140,
+      "still_path": null
+    },
+    "name": "雞龍仙女傳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 866,
+        "logo_path": "/4iJILrndsUAvriueBVHe8u0nVqo.png",
+        "name": "tvN",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "계룡선녀전",
+    "overview": "此劇圍繞一位歷經高麗、朝鮮時代生活至今的仙女展開，她為尋找轉世投胎的丈夫，在首爾開了一家咖啡廳，並隨之發現更多事情。",
+    "popularity": 4.1017,
+    "poster_path": "/RInMB3Z0LCImR3cQwcGle1IUOg.jpg",
+    "production_companies": [
+      {
+        "id": 86418,
+        "logo_path": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+        "name": "Studio Dragon",
+        "origin_country": "KR"
+      },
+      {
+        "id": 29249,
+        "logo_path": null,
+        "name": "JS Pictures",
+        "origin_country": "KR"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-11-05",
+        "episode_count": 16,
+        "id": 110924,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tjOfJ1CfsaLKnjiIwP9478Lnd8D.jpg",
+        "season_number": 1,
+        "vote_average": 8.8
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Hindi",
+        "iso_639_1": "hi",
+        "name": "हिंदी"
+      },
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1248204,
+          "known_for_department": "Acting",
+          "name": "文彩元",
+          "original_name": "문채원",
+          "popularity": 1.8426,
+          "profile_path": "/x8kARXMszobY1YRcc3nbWczqyeZ.jpg",
+          "character": "Sun Ok-nam",
+          "credit_id": "5bc46a0892514179c4055a63",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 936000,
+          "known_for_department": "Acting",
+          "name": "高鬥心",
+          "original_name": "고두심",
+          "popularity": 2.391,
+          "profile_path": "/kp93ShpiupK6A9c0eLyQVmFHt2m.jpg",
+          "character": "Sun Ok-nam (old)",
+          "credit_id": "5bc46a1392514179c7058ee3",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1450900,
+          "known_for_department": "Acting",
+          "name": "尹賢旻",
+          "original_name": "윤현민",
+          "popularity": 0.9969,
+          "profile_path": "/mH5JOQWFy5XyR0AX61Pqz8dfGVl.jpg",
+          "character": "Jung Yi-hyun",
+          "credit_id": "5bc46a2492514179b6057325",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723485,
+          "known_for_department": "Acting",
+          "name": "徐志焄",
+          "original_name": "서지훈",
+          "popularity": 1.4947,
+          "profile_path": "/gTbWq42DYR92FRXfvsfQqGK6L2k.jpg",
+          "character": "Kim Geum",
+          "credit_id": "5bc46a31c3a3682d5905715f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1575015,
+          "known_for_department": "Acting",
+          "name": "全秀珍",
+          "original_name": "전수진",
+          "popularity": 1.5351,
+          "profile_path": "/6YJ6ytaBdXUrHqcoEq0f7mUW4ZO.jpg",
+          "character": "Lee Ham-sook",
+          "credit_id": "5bc46b7d0e0a266e5905c197",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1875646,
+          "known_for_department": "Acting",
+          "name": "康美娜",
+          "original_name": "강미나",
+          "popularity": 2.2951,
+          "profile_path": "/sIGBlUCXt8pBqZhjesm4PKthEIn.jpg",
+          "character": "Jeom-soon",
+          "credit_id": "5bc46a4292514179bc055c16",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1621353,
+          "known_for_department": "Acting",
+          "name": "안영미",
+          "original_name": "안영미",
+          "popularity": 1.1773,
+          "profile_path": "/vO40MBk2zqUko0OV25jBvt4Abli.jpg",
+          "character": "Jo Bong-dae",
+          "credit_id": "5be0f6909251414dfa00171e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 86329,
+          "known_for_department": "Acting",
+          "name": "安吉江",
+          "original_name": "안길강",
+          "popularity": 1.9493,
+          "profile_path": "/oxCE74vQ0HgN3Z4ChEEnqk1Dxve.jpg",
+          "character": "Teacher Goo",
+          "credit_id": "5bc46a6d0e0a266e5905c02d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2125943,
+          "known_for_department": "Acting",
+          "name": "高健漢",
+          "original_name": "고건한",
+          "popularity": 1.0096,
+          "profile_path": "/x9wPSUH71He1brPS4dsrcfN9flo.jpg",
+          "character": "Mountain God Park",
+          "credit_id": "5bc46b6ec3a3682d530556e8",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1574048,
+          "known_for_department": "Acting",
+          "name": "黃英熙",
+          "original_name": "Hwang Young-hee",
+          "popularity": 0.8258,
+          "profile_path": "/t6qR3LFv17ZsvlHPZUoODwtwxKa.jpg",
+          "character": "Fairy Oh",
+          "credit_id": "5bc46a7c0e0a266e5905c059",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3805009,
+          "known_for_department": "Acting",
+          "name": "Kim Esther",
+          "original_name": "Kim Esther",
+          "popularity": 0.5141,
+          "profile_path": "/4hYCXSW3uYgnmBh0YiRiFjHvilJ.jpg",
+          "character": "[High School student]",
+          "credit_id": "6383902ebf09d1007f24cd2c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2694431,
+          "known_for_department": "Acting",
+          "name": "金成賢",
+          "original_name": "김성현",
+          "popularity": 0.9267,
+          "profile_path": "/4efeMwqsVbDbpqkJJFQgLt9Lu8p.jpg",
+          "character": "Um Kyung-sul",
+          "credit_id": "680150782e8958f0f999530c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5709165,
+          "known_for_department": "Acting",
+          "name": "유아름",
+          "original_name": "유아름",
+          "popularity": 0.1132,
+          "profile_path": "/mehds7wgupapm0L5dPtvbtw5hdV.jpg",
+          "character": "Ahn Jeong-min",
+          "credit_id": "68d43128d9fa0d059a0e3e22",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1807514,
+          "known_for_department": "Directing",
+          "name": "金尹哲",
+          "original_name": "Kim Yun-cheol",
+          "popularity": 0.2449,
+          "profile_path": "/e1jN3mKfxjVcZ3LzutAAJE8X5RV.jpg",
+          "credit_id": "5bc4688ec3a3682d44060d8c",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3148868,
+          "known_for_department": "Writing",
+          "name": "유경선",
+          "original_name": "유경선",
+          "popularity": 0.0417,
+          "profile_path": null,
+          "credit_id": "60e57988d7cd0600460b6d1d",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt8523030",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 349003,
+      "tvrage_id": null,
+      "wikidata_id": "Q55074812",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Gyeryong Fairy Tale",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Tale of Gyeryong Fairy",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

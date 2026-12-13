@@ -1,0 +1,207 @@
+{
+  "canonical_series_id": 1124,
+  "title": "Chill Club 推介",
+  "english_title": "Chill Club Song Promotion",
+  "normalized_key": "chillclub推介",
+  "md5": "aaaa20e6cff56c729c83b03db0ee59e4",
+  "matched": true,
+  "query": "Chill Club 推介",
+  "query_source": "title",
+  "tmdb_id": 322649,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q4Z7mSe0uFRSg7NaZy3tVWa5eAx.jpg",
+        "genre_ids": [],
+        "id": 322649,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "CHILL CLUB 推介",
+        "overview": "Chill Club 為你帶來本地流行音樂，細聽港的歌聲。",
+        "popularity": 8.5334,
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "first_air_date": "2020-05-25",
+        "softcore": false,
+        "name": "CHILL CLUB 推介",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/q4Z7mSe0uFRSg7NaZy3tVWa5eAx.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-05-25",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/chill-club-song-promotion",
+    "id": 322649,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-09-14",
+    "last_episode_to_air": {
+      "id": 7807935,
+      "name": "2026-09-14",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-09-14",
+      "episode_number": 1634,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 7,
+      "show_id": 322649,
+      "still_path": "/nD6llaASqp14QP2y0O1XSIcRNgm.jpg"
+    },
+    "name": "CHILL CLUB 推介",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1633,
+    "number_of_seasons": 7,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "CHILL CLUB 推介",
+    "overview": "Chill Club 為你帶來本地流行音樂，細聽港的歌聲。",
+    "popularity": 8.5334,
+    "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-05-25",
+        "episode_count": 159,
+        "id": 516651,
+        "name": "2020",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 260,
+        "id": 516654,
+        "name": "2021",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 261,
+        "id": 516656,
+        "name": "2022",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 260,
+        "id": 516658,
+        "name": "2023",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 261,
+        "id": 516659,
+        "name": "2024",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 249,
+        "id": 516664,
+        "name": "2025",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 183,
+        "id": 516666,
+        "name": "2026",
+        "overview": "",
+        "poster_path": "/3n0cY8IQTtFf8JSGpVrYbfcR0Wa.jpg",
+        "season_number": 7,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

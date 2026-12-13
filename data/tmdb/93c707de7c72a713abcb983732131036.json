@@ -1,0 +1,202 @@
+{
+  "canonical_series_id": 1236,
+  "title": "煮個麵你食",
+  "english_title": "A Bowl of Comfort",
+  "normalized_key": "煮個麵你食",
+  "md5": "93c707de7c72a713abcb983732131036",
+  "matched": true,
+  "query": "煮個麵你食",
+  "query_source": "title",
+  "tmdb_id": 323140,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dOrK1kRC25rD3gEPQj11dVZ1O5T.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 323140,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "煮個麵你食",
+        "overview": "小時候，我們以為愛是抽象的、無形的；長大後卻發現，愛是當你有壓力、疲倦、失意時，有人默默為你煮的那碗麵。先喝一口熱騰騰的湯頭，是你最愛的香辣海鮮味，然後咬一口那塊特意兩面都煎香了才放進湯麵裡的午餐肉，胃和心在瞬間都暖了起來。接著「殊」一聲吸入麵條，是快煮3分鐘是軟硬度，這是你說過最喜歡的口感。啊！最後不要忘記吃那條為了讓你這餐營養均衡而加入的菜心...「煮個麵你吃」看似簡單，背後卻蘊含煮麵者對你無微不至的心思。也許正是因為一碗麵會隨著那份獨一無二的愛而產生變化，所以世界上才會有五花八門的麵食。3位還在學習如何表達愛的主持走訪台灣、馬來西亞、南韓品嚐各式各樣的麵，感受不同形狀的「愛」。",
+        "popularity": 1.2266,
+        "poster_path": "/rLPF4V1JinAebSqYo5s9sBuQLUz.jpg",
+        "first_air_date": "2026-05-18",
+        "softcore": false,
+        "name": "煮個麵你食",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dOrK1kRC25rD3gEPQj11dVZ1O5T.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-18",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/a-bowl-of-comfort",
+    "id": 323140,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-05",
+    "last_episode_to_air": {
+      "id": 7354158,
+      "name": "首爾篇－天然口味湯麵麵",
+      "overview": "韓國篇壓軸，Phoebus 同 Alice 放低辣椒，探索韓國麵食最溫柔嘅一面。先食香氣獨特嘅紫蘇籽湯刀切麵，再試濃郁滋潤嘅豆漿麵，最後以冬日暖心之選紅豆湯麵作結。三碗麵，三種天然食材，食出韓國麵嘅純粹同自然滋味，成為整個節目最療癒嘅 ending",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-05",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 323140,
+      "still_path": "/xszlHP1rXArD2oufedOxfDCvPem.jpg"
+    },
+    "name": "煮個麵你食",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "煮個麵你食",
+    "overview": "小時候，我們以為愛是抽象的、無形的；長大後卻發現，愛是當你有壓力、疲倦、失意時，有人默默為你煮的那碗麵。先喝一口熱騰騰的湯頭，是你最愛的香辣海鮮味，然後咬一口那塊特意兩面都煎香了才放進湯麵裡的午餐肉，胃和心在瞬間都暖了起來。接著「殊」一聲吸入麵條，是快煮3分鐘是軟硬度，這是你說過最喜歡的口感。啊！最後不要忘記吃那條為了讓你這餐營養均衡而加入的菜心...「煮個麵你吃」看似簡單，背後卻蘊含煮麵者對你無微不至的心思。也許正是因為一碗麵會隨著那份獨一無二的愛而產生變化，所以世界上才會有五花八門的麵食。3位還在學習如何表達愛的主持走訪台灣、馬來西亞、南韓品嚐各式各樣的麵，感受不同形狀的「愛」。",
+    "popularity": 1.2266,
+    "poster_path": "/rLPF4V1JinAebSqYo5s9sBuQLUz.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-05-18",
+        "episode_count": 15,
+        "id": 517552,
+        "name": "第 1 季",
+        "overview": "小時候，我們以為愛是抽象的、無形的；長大後卻發現，愛是當你有壓力、疲倦、失意時，有人默默為你煮的那碗麵。先喝一口熱騰騰的湯頭，是你最愛的香辣海鮮味，然後咬一口那塊特意兩面都煎香了才放進湯麵裡的午餐肉，胃和心在瞬間都暖了起來。接著「殊」一聲吸入麵條，是快煮3分鐘是軟硬度，這是你說過最喜歡的口感。啊！最後不要忘記吃那條為了讓你這餐營養均衡而加入的菜心...「煮個麵你吃」看似簡單，背後卻蘊含煮麵者對你無微不至的心思。也許正是因為一碗麵會隨著那份獨一無二的愛而產生變化，所以世界上才會有五花八門的麵食。3位還在學習如何表達愛的主持走訪台灣、馬來西亞、南韓品嚐各式各樣的麵，感受不同形狀的「愛」。",
+        "poster_path": "/rLPF4V1JinAebSqYo5s9sBuQLUz.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4863726,
+          "known_for_department": "Acting",
+          "name": "許寶恆",
+          "original_name": "許寶恆",
+          "popularity": 0.4465,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a0e5aed795ef1239aa95aae",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3571625,
+          "known_for_department": "Acting",
+          "name": "吳啟洋",
+          "original_name": "吳啟洋",
+          "popularity": 0.6162,
+          "profile_path": null,
+          "character": "self",
+          "credit_id": "6a0e5afab827f078248dd18c",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "煮个面你食",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "煮个面给你吃",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "煮個麵你食",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "A Bowl Of Comfort",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

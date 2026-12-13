@@ -1,0 +1,225 @@
+{
+  "canonical_series_id": 222,
+  "title": "霹靂神將",
+  "english_title": "Thunder Knight (1989)",
+  "normalized_key": "霹靂神將",
+  "md5": "4ef5d2cb3fc98e88669e193483ca6bab",
+  "matched": true,
+  "query": "霹靂神將",
+  "query_source": "title",
+  "tmdb_id": 109580,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/VDw6TTlierMGYWhqu6Ezewn2z8.jpg",
+        "genre_ids": [],
+        "id": 109580,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "霹靂神將",
+        "overview": "阿狸陀 (吳毅將) 武藝超卓，但遭師兄桑剎 (尹志強) 陷害，被迫帶著 十歲兒子浪跡天涯。\n\n途中，認識賣藝女子脱脱兒 (黃曼凝) 及武藝高 強布族兒，接著更發展一段三戀情。\n\n此外，金翅皇朝君主夫甫 (煒 烈) 因失去四件寶物，而變得蒼老衰弱，並遭桑剎軟禁; 夫甫唯託狸覓回寶物，一切激烈的武林鬥爭隨即展開，而最後夫甫竟自揭外星 人之身份……",
+        "popularity": 1.9055,
+        "poster_path": "/9Xl0tf8L8asGH8ETcthi4oSZuf6.jpg",
+        "first_air_date": "1989-09-11",
+        "softcore": false,
+        "name": "霹靂神將",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/VDw6TTlierMGYWhqu6Ezewn2z8.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1989-09-11",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/thunderknight_115173/Thunder-Knight/",
+    "id": 109580,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-10-06",
+    "last_episode_to_air": {
+      "id": 4418809,
+      "name": "第 20 集",
+      "overview": "（大結局）達多向施兒坦白是其親父，施兒厭倦一切，決與秋色離開金翅皇朝，過平淡日子，誰料秋色的同伴為達多殺光。秋色行刺達多不遂，為施兒所救，二人掉進地道。夫甫著狸陀帶同阿一來地道救自己。脱兒與日初、羽燕找到地道，彭古留給脱兒的玉珮還變成金翅軸。秋色在地道死去；達多被地道的巨石壓死。夫甫道出身分及狸陀他們的身世，施兒來到，死於金翅軸光芒下。夫甫要帶阿一坐飛船離開，狸陀把寶劍投向飛船令其爆炸，父子團圓。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-10-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 109580,
+      "still_path": null
+    },
+    "name": "霹靂神將",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      },
+      {
+        "id": 4146,
+        "logo_path": "/yljY1UI9F95Su9YLKNGqy0WIiyc.png",
+        "name": "gotv",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "霹靂神將",
+    "overview": "阿狸陀 (吳毅將) 武藝超卓，但遭師兄桑剎 (尹志強) 陷害，被迫帶著 十歲兒子浪跡天涯。\n\n途中，認識賣藝女子脱脱兒 (黃曼凝) 及武藝高 強布族兒，接著更發展一段三戀情。\n\n此外，金翅皇朝君主夫甫 (煒 烈) 因失去四件寶物，而變得蒼老衰弱，並遭桑剎軟禁; 夫甫唯託狸覓回寶物，一切激烈的武林鬥爭隨即展開，而最後夫甫竟自揭外星 人之身份……",
+    "popularity": 1.9055,
+    "poster_path": "/9Xl0tf8L8asGH8ETcthi4oSZuf6.jpg",
+    "production_companies": [
+      {
+        "id": 139995,
+        "logo_path": "/yljY1UI9F95Su9YLKNGqy0WIiyc.png",
+        "name": "gotv",
+        "origin_country": "HK"
+      },
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-09-11",
+        "episode_count": 20,
+        "id": 162396,
+        "name": "第 1 季",
+        "overview": "一個被人遺忘了的故事，發生在中國邊陲一個小部落--蠍夷族。蠍夷族立國在一塊富蔗的土地上，物埠民豐，有一天，一羣不知從何而來的黑武士把蠍夷族皇族殺盡，建立了金翅皇朝，金翅皇朝君主夫甫彌勒身份充滿神秘色彩，坐上了君主之位，在人民心目中，他不是人，他是神，修羅監主鞠鵬對於夫甫長生不死之事，充滿了好奇，他發現了金翅皇朝的權力像徵——金翅軸，於是鞠把金翅軸偷走，另一方面，他把監主之位傳給狸陀，狸陀娶桑剎妹桑嬰，得一子阿一。狸陀為人灑脱不羈，武藝超羣，故甚得鞠鵬器重，並取得藏有金翅軸的寶劍。桑剎一邊暗地裏求狸陀讓位豫他，一邊密謀殺鞠鵬，並嫁禍到狸陀身上，狸百詞莫辯，乃攜妻兒欲逃出金翅皇朝，狸陀與阿一流落中原，一精靈跳脱的女魔術師脱脱兒，對狸一見鍾情，狸對脱有好感，但礙於自己有妻室。桑剎自坐上監主之位後，勤練武藝，廣集勢力，一直不把夫甫放在眼內，大有挾天子以令諸侯之勢。夫甫對狸陀説出桑剎謀反之事，若桑剎篡位成功，誓必生靈塗炭，民不聊生，狸為大義，乃背負尋找四件傳説能令金翅皇朝復興的法寶，桑剎知狸尋寶一事，乃派人追截狸陀，危急關頭脱脱兒用超能力退敵。夫甫得回四大法寶，乘金翅船離開地球….",
+        "poster_path": "/3AQ6i9pZwApfCxRUYiA0EIeGVG3.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227806,
+          "known_for_department": "Acting",
+          "name": "吳毅將",
+          "original_name": "吳毅將",
+          "popularity": 1.6874,
+          "profile_path": "/pLrwuLaPMjatIERpdsxEr0DsCS6.jpg",
+          "character": "",
+          "credit_id": "643590ef06f9840076953de1",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417961,
+          "known_for_department": "Acting",
+          "name": "張雷",
+          "original_name": "張雷",
+          "popularity": 1.5982,
+          "profile_path": "/qSYj6r8lExfXCu6woOLjToewifN.jpg",
+          "character": "",
+          "credit_id": "6435910892e55b00d518a1be",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1000109,
+          "known_for_department": "Acting",
+          "name": "尹志強",
+          "original_name": "尹志強",
+          "popularity": 0.7336,
+          "profile_path": "/8ECcEnUSyfcJ9NvAF9SpEWdOwLn.jpg",
+          "character": "",
+          "credit_id": "6435911706f98400d238b47e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3800237,
+          "known_for_department": "Acting",
+          "name": "煒烈",
+          "original_name": "煒烈",
+          "popularity": 1.0398,
+          "profile_path": "/46esYCOmgfjrVYCBbajDzgufSNv.jpg",
+          "character": "",
+          "credit_id": "64359122ec8a4302192687e0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797529,
+          "known_for_department": "Acting",
+          "name": "蔡倩兒",
+          "original_name": "Choi Sin-Ngai",
+          "popularity": 0.3693,
+          "profile_path": "/idgJ22mNrXNLSLmdSud7gGfoO18.jpg",
+          "character": "",
+          "credit_id": "6435912906f9840076953df2",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

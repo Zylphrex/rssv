@@ -1,0 +1,565 @@
+{
+  "canonical_series_id": 448,
+  "title": "把關者們",
+  "english_title": "The Line Watchers",
+  "normalized_key": "把關者們",
+  "md5": "3fa897264a63c16435c74dcb03d73a0d",
+  "matched": true,
+  "query": "把關者們",
+  "query_source": "title",
+  "tmdb_id": 133307,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jL4NCUREK04tpfGr0mfEjpbWGvr.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 133307,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "把關者們",
+        "overview": "這是一個講述香港海關的故事，透過版權及商標調查科高級監督海鋒、貿易管制處總貿易管制主任關佩欣、海關毒品調查課監督温芷祺，三人帶領一眾海關菁英及年青新晉，包括有見習督察陳家興，由雞蛋管到原子彈、由奶粉管到白粉，海陸空全天候，展示出智慧海關的新面貌。這一羣人，在自身的逆境裏，也能夠跨越難關，秉持「護法守關、專業承擔」的宗旨，為本地社會的穩定與繁榮作出貢獻. . .",
+        "popularity": 5.8614,
+        "poster_path": "/7ENNBMWL1WsAUBtXRmkTzxan5Rq.jpg",
+        "first_air_date": "2021-09-13",
+        "softcore": false,
+        "name": "把關者們",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jL4NCUREK04tpfGr0mfEjpbWGvr.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-09-13",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thelinewatchers0001_133105/The-Line-Watchers/",
+    "id": 133307,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-10-18",
+    "last_episode_to_air": {
+      "id": 3207155,
+      "name": "佩欣提出離婚",
+      "overview": "(大結局) 海關毒品調查課進入作戰狀態，晴朗率隊員到應輝的公司拘捕應輝與偉業，卻中了調虎離山計。一始料未及之人出現，揚言要殺死應輝及偉業……芷祺於拘捕行動後有所領悟，向海鋒道明心意，隨後發現佩欣已回港。佩欣向海鋒提出離婚，海鋒縱不願仍黯然點頭。競安以為卓嵐背叛庭菲，怒不可遏……玉蓮誤墮消費陷阱，徬徨之際得家興相助。佩欣到律師樓簽紙離婚，心裏頓感惆悵，及後意外看到海鋒真情剖白，終有決定……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-10-18",
+      "episode_number": 26,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 86,
+      "season_number": 1,
+      "show_id": 133307,
+      "still_path": null
+    },
+    "name": "把關者們",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 27,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "把關者們",
+    "overview": "這是一個講述香港海關的故事，透過版權及商標調查科高級監督海鋒、貿易管制處總貿易管制主任關佩欣、海關毒品調查課監督温芷祺，三人帶領一眾海關菁英及年青新晉，包括有見習督察陳家興，由雞蛋管到原子彈、由奶粉管到白粉，海陸空全天候，展示出智慧海關的新面貌。這一羣人，在自身的逆境裏，也能夠跨越難關，秉持「護法守關、專業承擔」的宗旨，為本地社會的穩定與繁榮作出貢獻. . .",
+    "popularity": 5.8614,
+    "poster_path": "/7ENNBMWL1WsAUBtXRmkTzxan5Rq.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-09-13",
+        "episode_count": 27,
+        "id": 210439,
+        "name": "第 1 季",
+        "overview": "《把關者們》是一個講述香港海關的故事，透過版權及商標調查科高級監督海鋒（袁偉豪飾）、貿易管制處總貿易管制主任關佩欣（黃智雯飾）、海關毒品調查課監督温芷祺（王敏奕飾），帶領一眾海關菁英及年青新晉，由雞蛋管到原子彈、由奶粉管到白粉，海陸空全天候，展示出智慧海關的新面貌。這一羣人，在自身的逆境裏，也能跨越難關，秉持“護法守關、專業承擔”的宗旨，為社會穩定及繁榮作出貢獻，是香港人引以為傲的“把關者們”。",
+        "poster_path": "/dfdYp6c8Owp9Td1Prde7c9x7P44.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "",
+          "credit_id": "613bf2efd7107e002a9e988a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Hoi Fung",
+          "credit_id": "613be8a208cf8700620a3f67",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Kwan Pui-yan",
+          "credit_id": "613be8bd60c7510062d7ec38",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "Chan Ka-hing",
+          "credit_id": "613be8e79653f60093caa02c",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Wan Tsz-ki",
+          "credit_id": "613be8f9a6ddcb0061beea57",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "",
+          "credit_id": "613bf23fe8999b0026c2eb63",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1240092,
+          "known_for_department": "Acting",
+          "name": "陳自瑤",
+          "original_name": "陳自瑤",
+          "popularity": 1.875,
+          "profile_path": "/nMUK7mGsqmxnHJIWtOOrBynV5QG.jpg",
+          "character": "",
+          "credit_id": "613bf24baaf897002af852a0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "",
+          "credit_id": "613bf2675258ae0065a5a9de",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2858847,
+          "known_for_department": "Acting",
+          "name": "劉穎鏇",
+          "original_name": "劉穎鏇",
+          "popularity": 1.2703,
+          "profile_path": "/po1xFwhloEw04VM0QJs09JAtal4.jpg",
+          "character": "",
+          "credit_id": "613bf395fe5c91006005d093",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3666795,
+          "known_for_department": "Acting",
+          "name": "黃嘉雯",
+          "original_name": "Carmaney Wong",
+          "popularity": 0.6746,
+          "profile_path": "/4eQUlgYtCC6plycyLm4ALQPCp3e.jpg",
+          "character": "",
+          "credit_id": "64390c2437b3a900f32ba668",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3539732,
+          "known_for_department": "Acting",
+          "name": "黃庭鋒",
+          "original_name": "黃庭鋒",
+          "popularity": 0.8591,
+          "profile_path": "/wPWe00yzkYvwPwnIfNAyKKTLZW.jpg",
+          "character": "",
+          "credit_id": "64390c2aab684901033691ba",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "",
+          "credit_id": "64390d391d53860077a4d177",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3580150,
+          "known_for_department": "Acting",
+          "name": "區永權",
+          "original_name": "區永權",
+          "popularity": 0.3473,
+          "profile_path": "/jL3mJaukcpJNLq4rDhnnADfryDm.jpg",
+          "character": "",
+          "credit_id": "64390d414a52f8009739514d",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1578533,
+          "known_for_department": "Acting",
+          "name": "蔡國威",
+          "original_name": "蔡國威",
+          "popularity": 0.5085,
+          "profile_path": "/mMrnZLTczUqyalGTH5MJWFORT6t.jpg",
+          "character": "",
+          "credit_id": "64390d471d538600b6ce70cd",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136400,
+          "known_for_department": "Acting",
+          "name": "鄭詩君",
+          "original_name": "鄭詩君",
+          "popularity": 1.0194,
+          "profile_path": "/lO0Xj0q6EZKgBjE53cPfaPuXxXm.jpg",
+          "character": "",
+          "credit_id": "64390d574a52f8009739515d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "",
+          "credit_id": "64390d6637b3a900b5e6f3c7",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692794,
+          "known_for_department": "Acting",
+          "name": "阮兒",
+          "original_name": "阮兒",
+          "popularity": 0.7112,
+          "profile_path": "/8tgwwp6O2SV2k78K0Uq6Uch1AQ1.jpg",
+          "character": "",
+          "credit_id": "64390d784a52f80097395175",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3955461,
+          "known_for_department": "Acting",
+          "name": "彭翔翎",
+          "original_name": "彭翔翎",
+          "popularity": 0.38,
+          "profile_path": "/92jDSf4H2cFzFewUABAgQvJ2G7G.jpg",
+          "character": "",
+          "credit_id": "64390df137b3a9011202d6c9",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3580172,
+          "known_for_department": "Acting",
+          "name": "林溥來",
+          "original_name": "林溥來",
+          "popularity": 0.4197,
+          "profile_path": "/sgU9YL2vk43TIsYPjm9U6tuECoR.jpg",
+          "character": "",
+          "credit_id": "64390e011d53860097259fbf",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "",
+          "credit_id": "64390e0bab684900e01b5c5f",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3370379,
+          "known_for_department": "Acting",
+          "name": "鄧永健",
+          "original_name": "鄧永健",
+          "popularity": 0.4871,
+          "profile_path": "/gOXqztHZxc4hVUdzdodWuKSJnNO.jpg",
+          "character": "",
+          "credit_id": "64390e1c81a7fc012771a92e",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228587,
+          "known_for_department": "Acting",
+          "name": "林敬剛",
+          "original_name": "林敬剛",
+          "popularity": 1.1875,
+          "profile_path": "/9tDdqjQv4kEgkfmwC7gwgJhdYZT.jpg",
+          "character": "",
+          "credit_id": "64390e24ab68490098260f35",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "64390e3037b3a900949dddf1",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 108831,
+          "known_for_department": "Acting",
+          "name": "海俊傑",
+          "original_name": "海俊傑",
+          "popularity": 1.075,
+          "profile_path": "/tdmYExDYvgtSnHVChV6NXYqmEwQ.jpg",
+          "character": "",
+          "credit_id": "64390e4637b3a900949dddfc",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553881,
+          "known_for_department": "Acting",
+          "name": "黃柏文",
+          "original_name": "黃柏文",
+          "popularity": 1.4965,
+          "profile_path": "/tYgmuuA4iNK1eecRgMGGcVGub9Y.jpg",
+          "character": "",
+          "credit_id": "64390e50c267960103383548",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "",
+          "credit_id": "64390e564a52f801138cfe87",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "",
+          "credit_id": "64390e5c1d538600b6ce7136",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "",
+          "credit_id": "64390e684a52f800f4f7bdcb",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "64390e731d53860097259fe9",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232772,
+          "known_for_department": "Acting",
+          "name": "彭懷安",
+          "original_name": "彭懷安",
+          "popularity": 0.5472,
+          "profile_path": "/aj4FMRwXCu5L5QC7GwHf0MCvNoS.jpg",
+          "character": "",
+          "credit_id": "64390e894a52f80077b94eca",
+          "order": 29
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 409841,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "把關者們",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Line Watchers",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

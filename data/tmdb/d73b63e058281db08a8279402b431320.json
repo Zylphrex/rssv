@@ -1,0 +1,338 @@
+{
+  "canonical_series_id": 336,
+  "title": "羅密歐與祝英台",
+  "english_title": "Romeo And His Butterfly Lover",
+  "normalized_key": "羅密歐與祝英台",
+  "md5": "d73b63e058281db08a8279402b431320",
+  "matched": true,
+  "query": "羅密歐與祝英台",
+  "query_source": "title",
+  "tmdb_id": 236287,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bzIJmmOvGhmZ8WX0uZPz049o49s.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 236287,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "羅密歐與祝英台",
+        "overview": "在遙遠的某個國度，羅、祝兩大家族爭鬥百年，勢成水火。一次邂逅，羅家四少爺羅密歐與祝家話事人祝英喬的表妹茱麗葉一見鍾情，愛得義無反顧。麗葉已有未婚夫，若婚事最終未能成事，將影響英喬主席之位。英喬卻因自己的往事，毅然作出放生麗葉的抉擇，也埋下兩家大戰的伏線……另邊廂，梁山伯以萬事通之名在羅家範圍的海北市生活，為逃避追殺而先後前往祝家的天南市，以及神秘的第八區，並重遇疑似和他有段過去的兩個女子……",
+        "popularity": 4.3541,
+        "poster_path": "/2RGWmpxETnRoIoLVz2lMrfhQoxE.jpg",
+        "first_air_date": "2023-10-16",
+        "softcore": false,
+        "name": "羅密歐與祝英台",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bzIJmmOvGhmZ8WX0uZPz049o49s.jpg",
+    "created_by": [
+      {
+        "id": 4308309,
+        "credit_id": "652022ae07216600e2d94a1f",
+        "name": "陳維冠",
+        "original_name": "Joe Chan",
+        "gender": 2,
+        "profile_path": "/gk4DlpX0JZ0SQBTjdiJWiqtx8IE.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-10-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/romeoandhisbutterflylover_139590/%E7%BE%85%E5%AF%86%E6%AD%90%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "id": 236287,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-11-17",
+    "last_episode_to_air": {
+      "id": 4782320,
+      "name": "英台、密歐親自決鬥",
+      "overview": "(大結局) 山伯跟密歐前往羅家營救密林，與杜拉決戰……英台得知消息，有所打算。密林與密田商量後，決定將羅家主席之位交豫密歐，方便他籌辦與麗葉的婚事。另邊廂，麗葉親自找四大家族話事人洽談結婚之事，此時英台出現，怒摑麗葉。英台要與密歐親身決鬥，才可讓麗葉嫁給他，還把祝家所有土地押上做賭注，密歐毅然答應！原來英台已早有盤算，並做好一切賽前的準備。羅、祝兩家歷來最後一場決鬥，一觸即發……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-11-17",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 236287,
+      "still_path": "/t8l063hUy2It1FAoae5qIX53xeW.jpg"
+    },
+    "name": "羅密歐與祝英台",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "羅密歐與祝英台",
+    "overview": "在遙遠的某個國度，羅、祝兩大家族爭鬥百年，勢成水火。一次邂逅，羅家四少爺羅密歐與祝家話事人祝英喬的表妹茱麗葉一見鍾情，愛得義無反顧。麗葉已有未婚夫，若婚事最終未能成事，將影響英喬主席之位。英喬卻因自己的往事，毅然作出放生麗葉的抉擇，也埋下兩家大戰的伏線……另邊廂，梁山伯以萬事通之名在羅家範圍的海北市生活，為逃避追殺而先後前往祝家的天南市，以及神秘的第八區，並重遇疑似和他有段過去的兩個女子……",
+    "popularity": 4.3541,
+    "poster_path": "/2RGWmpxETnRoIoLVz2lMrfhQoxE.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-10-16",
+        "episode_count": 25,
+        "id": 359393,
+        "name": "第 1 季",
+        "overview": "在遙遠的某個國度，羅、祝兩大家族爭鬥百年，勢成水火。一次邂逅，羅家四少爺羅密歐與祝家話事人祝英喬的表妹茱麗葉一見鍾情，愛得義無返顧。麗葉已有未婚夫，若婚事最終未能成事，將影響英喬主席之位。英喬卻因自己的往事，毅然作出放生麗葉的抉擇，也埋下兩家大戰的伏線……另邊廂，梁山伯以萬事通之名在羅家範圍的海北市生活，為逃避追殺而先後前往祝家的天南市，以及神秘的第八區，並重遇疑似和他有段過去的兩個女子……",
+        "poster_path": "/2RGWmpxETnRoIoLVz2lMrfhQoxE.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "Leung Shan-pak",
+          "credit_id": "651b89a3ea84c700aeeaffb6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1566076,
+          "known_for_department": "Acting",
+          "name": "陳茵媺",
+          "original_name": "陳茵媺",
+          "popularity": 0.942,
+          "profile_path": "/gyPt1TdOTOb6EPlhyL0APZ6U6yG.jpg",
+          "character": "Chuk Ying-kiu",
+          "credit_id": "651b89b3223a8b013df66555",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988172,
+          "known_for_department": "Acting",
+          "name": "周嘉洛",
+          "original_name": "周嘉洛",
+          "popularity": 1.5514,
+          "profile_path": "/aVoKtpX69jMAJ0sgvBtbSp0bAWR.jpg",
+          "character": "Law Mak-au",
+          "credit_id": "651b89cf74507d011c0e877b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "Chu Lai-yip",
+          "credit_id": "651b89e76728a8010125c4f1",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "",
+          "credit_id": "651b8a0ec50ad200c91c928d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236194,
+          "known_for_department": "Acting",
+          "name": "蔣祖曼",
+          "original_name": "蔣祖曼",
+          "popularity": 1.2496,
+          "profile_path": "/dxQGRuJja5fgqCjZ5wqKOg25n6L.jpg",
+          "character": "",
+          "credit_id": "651b8a3e9d592c0142622509",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "651b8a4e223a8b00e1fb0e94",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3956973,
+          "known_for_department": "Acting",
+          "name": "吳子冲",
+          "original_name": "吳子冲",
+          "popularity": 0.4638,
+          "profile_path": "/fIxMXLbN8aW3LFJT0se2hs9jFSs.jpg",
+          "character": "",
+          "credit_id": "651b8a99223a8b00ab3cfd52",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3189902,
+          "known_for_department": "Acting",
+          "name": "鄺潔楹",
+          "original_name": "鄺潔楹",
+          "popularity": 1.088,
+          "profile_path": "/b2jV64vAqbFAv8LWLh2HS4Pw7Wi.jpg",
+          "character": "",
+          "credit_id": "651b8aaac50ad200eabf7eab",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "651b8ab8223a8b00e1fb0ef0",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3491924,
+          "known_for_department": "Acting",
+          "name": "李爾晨",
+          "original_name": "Kyle Lee Ka-Ho",
+          "popularity": 0.2465,
+          "profile_path": "/83NzCSt00fTkxhhoU3Crmtmozhx.jpg",
+          "character": "Leung Shan-pak (young)",
+          "credit_id": "66a3ca3b49ab346817e0c2e6",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4615805,
+          "known_for_department": "Acting",
+          "name": "古佩玲",
+          "original_name": "Gu Pui Ling",
+          "popularity": 0.309,
+          "profile_path": "/jkO19DHEN5MOROsHjhi2F75fGky.jpg",
+          "character": "",
+          "credit_id": "6a325fef577633b88886e1d2",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt29536401",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 440923,
+      "tvrage_id": null,
+      "wikidata_id": "Q123149350",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Romeo And His Butterfly Lover",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "羅密歐與祝英台",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Ромео и Чжу Интай",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

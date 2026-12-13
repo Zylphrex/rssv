@@ -1,0 +1,160 @@
+{
+  "canonical_series_id": 1245,
+  "title": "大地餐桌",
+  "english_title": "Earthly Ambrosia",
+  "normalized_key": "大地餐桌",
+  "md5": "d74e477227fee659e43056e74d081b5b",
+  "matched": true,
+  "query": "大地餐桌",
+  "query_source": "title",
+  "tmdb_id": 224114,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 224114,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "大地餐桌",
+        "overview": "",
+        "popularity": 0.1573,
+        "poster_path": "/399bwhkGj40gyaOF1b83KWa6PtP.jpg",
+        "first_air_date": "2023-01-04",
+        "softcore": false,
+        "name": "大地餐桌",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-01-04",
+    "genres": [
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "",
+    "id": 224114,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "2024-10-16",
+    "last_episode_to_air": {
+      "id": 5913665,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-10-16",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 224114,
+      "still_path": null
+    },
+    "name": "大地餐桌",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 15,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "大地餐桌",
+    "overview": "",
+    "popularity": 0.1573,
+    "poster_path": "/399bwhkGj40gyaOF1b83KWa6PtP.jpg",
+    "production_companies": [
+      {
+        "id": 172414,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQIYI",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-01-04",
+        "episode_count": 8,
+        "id": 336262,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/399bwhkGj40gyaOF1b83KWa6PtP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-10-16",
+        "episode_count": 7,
+        "id": 438401,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/rVPSe9SuRN4KdrhOro0izoChc8A.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Earthly Ambrosia",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Da Di Can Zhuo",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

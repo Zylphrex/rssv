@@ -1,0 +1,356 @@
+{
+  "canonical_series_id": 817,
+  "title": "網戰",
+  "english_title": "The War Net",
+  "normalized_key": "網戰",
+  "md5": "0cf0e4e9772102d8dd7fbb0cfce96e55",
+  "matched": true,
+  "query": "網戰",
+  "query_source": "title",
+  "tmdb_id": 109694,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mTzkGpdbMMkDBC2JMc9kIW3KzIP.jpg",
+        "genre_ids": [],
+        "id": 109694,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "網戰",
+        "overview": "",
+        "popularity": 0.4859,
+        "poster_path": "/oSBq9AqiJzW3SuhG5rBHHtZwaRy.jpg",
+        "first_air_date": "2017-08-08",
+        "softcore": false,
+        "name": "網戰",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zemISOKjrh5vVoXiEXI93GmAuex.jpg",
+        "genre_ids": [
+          10751,
+          10765,
+          10759,
+          35,
+          18
+        ],
+        "id": 78418,
+        "origin_country": [
+          "CA"
+        ],
+        "original_language": "en",
+        "original_name": "ReBoot: The Guardian Code",
+        "overview": "四位精通科技的青少年磨練技巧，並化身為網路超級英雄，執行一連串拯救世界的機密任務。",
+        "popularity": 4.4187,
+        "poster_path": "/sarHU6PGc7rXiXgY4Ijs2SCzcj3.jpg",
+        "first_air_date": "2018-06-04",
+        "softcore": false,
+        "name": "ReBoot：網絡戰士",
+        "vote_average": 5.9,
+        "vote_count": 34
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bOfqthranTfxaU3yJPX19ZKcsBp.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 67004,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Cyberwar",
+        "overview": "VICE. 網絡戰. 美國網軍精英主題是為美國國安局工作的官方黑客一支精鋭, 專門從事特定入侵行動. 2 幹的事情其實和黑客沒啥區别, 但唯一不同的是他們是合法的黑客. 3 黑客工具不一定是軟件, 實際還有物理植入. 比如在顯示器導線裏安個設備, 靠反射波重復屏幕內容. 4 另一種網戰手段就是大眾監視. 實際國安局新建大量數據中心存放監視數據.",
+        "popularity": 2.4045,
+        "poster_path": "/hr0NfxrdaWRv0pmyhSfy6ZWcVc7.jpg",
+        "first_air_date": "2016-07-05",
+        "softcore": false,
+        "name": "網絡戰",
+        "vote_average": 7.8,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iSAc3sRWBLz4y0swungHshG243H.jpg",
+        "genre_ids": [
+          16,
+          10759
+        ],
+        "id": 236786,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "新テニスの王子様 OVA vs Genius10",
+        "overview": "全國大賽後，網球王子們來到了高中生代表候補的合宿地，開始了一番新的未來。全國中學生們又一次向日本證實了他們的實力。那裏高手如雲，每日進行著魔鬼訓練。高中生代表候補的合宿地是從 1 號場地編排到 16 號場地，實力越高的人就在越小的數字的場地訓練。靜待王子們是如何從 U - 17 選拔候補的最底層爬到高中生合宿的頂端，並在這之後走向世界的舞台！",
+        "popularity": 6.875,
+        "poster_path": "/bCloJXa8OSEchPoptBiR1ocNodp.jpg",
+        "first_air_date": "2014-10-29",
+        "softcore": false,
+        "name": "新網球王子 OVA 對戰 Genius10",
+        "vote_average": 8.7,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 205493,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "新テニスの王子様 U-17 WORLD CUP",
+        "overview": "因打破規範被勒令退出日本代表隊集訓營的越前龍馬，受哥哥龍牙的邀請，以美國代表隊身份參加 U - 17 世界盃；同時，為進軍職業網壇遠赴德國的手塚也加入堪稱最強的德國代表隊。齊聚各國好手的 U - 17 世界盃即將開幕！",
+        "popularity": 17.1239,
+        "poster_path": "/jXGnTXBOYAmVq23O2DWewZp6sUL.jpg",
+        "first_air_date": "2022-07-07",
+        "softcore": false,
+        "name": "新網球王子 U - 17 世界盃",
+        "vote_average": 7.5,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zhc5S1Qu3L0qK7TEdxnxVXF5T83.jpg",
+        "genre_ids": [
+          16,
+          10759,
+          10765,
+          10762
+        ],
+        "id": 76821,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ガンダムビルドダイバーズ",
+        "overview": "高達模型對戰 Online（Gunpla Battle Nexus Online，簡稱 GBN）」是能在電腦虛擬空間內使用高達模型執行各種任務，享受樂趣的最新網絡遊戲。初中生三上陸與死黨日高幸男，拉著同班同學矢代桃華，一起潛入那片廣大的世界。\n\n他們成為 GBN 內的居民「潛行者」後，認識了對高達模型有著不可思議感應力的神秘少女莎拉，並開始與她一起行動…。在這個次元世界裏存在著小陸的偶像，冠軍「九條響也」等知名潛行者，憑著團隊系統可讓多名潛行者組成「部隊」，也有一群使用非法工具-「外掛貼紙」的「潛行聯黨」阻礙著他們的歷險。小陸等人透過不斷的相遇與經歷，除了高達模型以外，也開始一點一滴地創建自己的冒險故事！",
+        "popularity": 16.7813,
+        "poster_path": "/q7Vv1KKo8q6ryrzrWvWWqEfwDE8.jpg",
+        "first_air_date": "2018-04-03",
+        "softcore": false,
+        "name": "高達創戰潛行者",
+        "vote_average": 7.3,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cdCWKoCUWJMpNLA6olc1Kki1KJS.jpg",
+        "genre_ids": [],
+        "id": 242767,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ネット版 仮面ライダー×スーパー戦隊×宇宙刑事 スーパーヒーロー大戦乙!〜Heroo!知恵袋〜あなたのお悩み解決します!",
+        "overview": "網絡版幪面超人×超級戰隊×宇宙刑事超級英雄大戰乙！\n\n〜超級英雄的煩惱！",
+        "popularity": 0.2649,
+        "poster_path": "/2iAVlFVigJ0rpZAntsr3VZg79O7.jpg",
+        "first_air_date": "2013-04-12",
+        "softcore": false,
+        "name": "網絡版幪面超人×超級戰隊×宇宙刑事超級英雄大戰乙！~超級英雄的煩惱！",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7vPFxPkRUDy3JHt2Bh74kO8Ox30.jpg",
+        "genre_ids": [
+          10768,
+          80
+        ],
+        "id": 259823,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "零日攻擊",
+        "overview": "以台海危機為主題，不同人物視角開展 10 集篇章，議題包含恐怖攻擊、紅色滲入媒體、黑道遭利用製造內亂、地方選舉及宗教組織被滲透、網紅被操控、中國密客入侵台灣科技論壇、3C 產品隱藏監控危機、台商家庭面臨的反分裂手法、警政機關遭癱瘓隱憂、親共份子假起義、共軍潛伏軍方高層、前線士兵遇襲等等，逐一揭露台灣可能遭遇的各種危機。",
+        "popularity": 3.5456,
+        "poster_path": "/9KF1UXazbGUZoDDJ9QuhnqaY2jR.jpg",
+        "first_air_date": "2025-08-02",
+        "softcore": false,
+        "name": "零日攻擊",
+        "vote_average": 7.3,
+        "vote_count": 10
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 8
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mTzkGpdbMMkDBC2JMc9kIW3KzIP.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2017-08-08",
+    "genres": [],
+    "homepage": "",
+    "id": 109694,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-08-08",
+    "last_episode_to_air": {
+      "id": 2426224,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-08-08",
+      "episode_number": 1,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109694,
+      "still_path": null
+    },
+    "name": "網戰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "網戰",
+    "overview": "",
+    "popularity": 0.4859,
+    "poster_path": "/oSBq9AqiJzW3SuhG5rBHHtZwaRy.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2017-08-08",
+        "episode_count": 1,
+        "id": 162567,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/zCTavrIS5k8IaOePtBq8hU2gIcW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132643,
+          "known_for_department": "Acting",
+          "name": "張建聲",
+          "original_name": "張建聲",
+          "popularity": 1.3009,
+          "profile_path": "/nDDYVeCVhCU1td2kqFtx6ZRUNuv.jpg",
+          "character": "",
+          "credit_id": "643a414b31234504eed82977",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643a416131234504eed82983",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1617684,
+          "known_for_department": "Acting",
+          "name": "張惠雅",
+          "original_name": "張惠雅",
+          "popularity": 0.656,
+          "profile_path": "/2JIymKpHmFNendnp0Y3QLkgJiuP.jpg",
+          "character": "",
+          "credit_id": "643a4177e8d0b404f39e0c1c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3007599,
+          "known_for_department": "Acting",
+          "name": "謝可逸",
+          "original_name": "謝可逸",
+          "popularity": 0.4902,
+          "profile_path": "/i2ijfdvqae2TRPCXiKNDGD46LKd.jpg",
+          "character": "",
+          "credit_id": "643a419a091e6205335dfe9e",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

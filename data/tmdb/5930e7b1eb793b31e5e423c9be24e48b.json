@@ -1,0 +1,454 @@
+{
+  "canonical_series_id": 573,
+  "title": "衝上人間",
+  "english_title": "A Smiling Ghost Story",
+  "normalized_key": "衝上人間",
+  "md5": "5930e7b1eb793b31e5e423c9be24e48b",
+  "matched": true,
+  "query": "衝上人間",
+  "query_source": "title",
+  "tmdb_id": 101334,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ZbGgap2vgCBJh4Y5pk0b9HaMw8.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 101334,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "衝上人間",
+        "overview": "麵店店員林家宜（張可頤飾）為人開朗活潑，常愛助人，深得人喜愛。但一次意外，家宜因救人竟觸電死亡，雖得在場的銀行主任古德明（郭晉安飾）即時搶救及施以人工呼吸，惜仍返魂無術。家宜到陰間得優先投胎權，好奇下翻查名冊，竟發現來世的父母是其表姐文少英（陳法蓉飾）和方誌龍（張家輝飾），但少英與志龍卻是鬥氣冤家，為撮合二人，家宜不惜向鬼褓姆周小波（林曉峯飾）及死前曾和她通了氣的德明求助。\n\n志龍、少英在德明及家宜暗中安排下，終化敵為愛，走進教堂，更成功創業，生意興隆。德明跟家宜相處日久，竟動了真情。二人譜出竹鬼戀，卻被德明拍拖多年的女友趙淑美（袁彩雲飾）揭發，一怒下設計欲把女鬼家宜驅走。",
+        "popularity": 6.9724,
+        "poster_path": "/rOekRJERMfpt4tJrrLi1R03ytb8.jpg",
+        "first_air_date": "1999-01-01",
+        "softcore": false,
+        "name": "衝上人間",
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1ZbGgap2vgCBJh4Y5pk0b9HaMw8.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "1999-01-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/smilingghoststorya_120279/SMILING-GHOST-STORY%2C-A/",
+    "id": 101334,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-01-28",
+    "last_episode_to_air": {
+      "id": 3348163,
+      "name": "家宜魂飛魄散",
+      "overview": "德明的魂魄遇見小波，小波欲驅趕他返回肉身之際，見德明苦苦哀求，惟有帶他到靈界與家宜相見。醫生宣佈德明變了植物人，眾人擔心不已。寶寶找 V 猜用法力帶德明的魂魄回人間，未幾德明清醒過來。德明見自己回到人間激動非常，以絕食作為抗議。家宜突然出現，表示德明曾到陰間，不會再傳衰氣給他，因此可以朝夕相見，德明大喜。\n\n家宜聽見少英懷孕的消息，擔心自己時日無多決定與德明珍惜剩下相聚的日子。寶寶聰見德明在房間自言自語，懷疑她如 V 猜所説被鬼迷。於是靜悄悄在德明房間暗置攝錄機，果然發現有鬼。\n\n眾人開大食會慶祝少英懷孕，散席時，V 猜忽然出現施法收服家宜，德明傾力保護，而少英等人亦向 V 猜求情，不果。德明終敵不過 V 猜的法力受重傷暈倒地上，幸小波及時出現把家宜救走。\n\n小波指家宜可將真氣傳給德明，但家宜必定魂飛魄散。德明醒來時家宜已奄奄一息靠在他身邊，小波決犧牲自己救家宜，此時 V 猜又再出現，有意用法術將時光倒流令家宜還陽。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1999-01-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 101334,
+      "still_path": "/kkwaCHDphKgPETKozM4phAoiw0N.jpg"
+    },
+    "name": "衝上人間",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "衝上人間",
+    "overview": "麵店店員林家宜（張可頤飾）為人開朗活潑，常愛助人，深得人喜愛。但一次意外，家宜因救人竟觸電死亡，雖得在場的銀行主任古德明（郭晉安飾）即時搶救及施以人工呼吸，惜仍返魂無術。家宜到陰間得優先投胎權，好奇下翻查名冊，竟發現來世的父母是其表姐文少英（陳法蓉飾）和方誌龍（張家輝飾），但少英與志龍卻是鬥氣冤家，為撮合二人，家宜不惜向鬼褓姆周小波（林曉峯飾）及死前曾和她通了氣的德明求助。\n\n志龍、少英在德明及家宜暗中安排下，終化敵為愛，走進教堂，更成功創業，生意興隆。德明跟家宜相處日久，竟動了真情。二人譜出竹鬼戀，卻被德明拍拖多年的女友趙淑美（袁彩雲飾）揭發，一怒下設計欲把女鬼家宜驅走。",
+    "popularity": 6.9724,
+    "poster_path": "/rOekRJERMfpt4tJrrLi1R03ytb8.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1999-01-01",
+        "episode_count": 20,
+        "id": 146728,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/rOekRJERMfpt4tJrrLi1R03ytb8.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "林家宜/李詠欣",
+          "credit_id": "61bb4a5e945d3600432ede5f",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 230576,
+          "known_for_department": "Acting",
+          "name": "郭晉安",
+          "original_name": "郭晉安",
+          "popularity": 1.7988,
+          "profile_path": "/lmvdYkdC7i8RWF1pK0A4uMOv34k.jpg",
+          "character": "古德明",
+          "credit_id": "61bb4a960443c900410d1830",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224929,
+          "known_for_department": "Acting",
+          "name": "陳法蓉",
+          "original_name": "陳法蓉",
+          "popularity": 1.8588,
+          "profile_path": "/9NGVBuA4TlTiKMRedMnUN4Kp9tW.jpg",
+          "character": "文少英",
+          "credit_id": "61bb4a311c6329001dc546a7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72731,
+          "known_for_department": "Acting",
+          "name": "張家輝",
+          "original_name": "張家輝",
+          "popularity": 2.5536,
+          "profile_path": "/yjjSMT1bCX7vlJMVt2BiPVwOATo.jpg",
+          "character": "方志龍",
+          "credit_id": "61bb4ae70143250065d6282e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 553201,
+          "known_for_department": "Acting",
+          "name": "林曉峰",
+          "original_name": "林曉峰",
+          "popularity": 1.7305,
+          "profile_path": "/3WZd6N5SEYtk5sZdg4cm8qPJf4D.jpg",
+          "character": "周小波",
+          "credit_id": "61bb4b1844a42400419b702e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "古悟明",
+          "credit_id": "642fb4d6e92d830097c4ce97",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 84205,
+          "known_for_department": "Acting",
+          "name": "惠英紅",
+          "original_name": "惠英紅",
+          "popularity": 4.4689,
+          "profile_path": "/38Z4n6fkNme4hbcbpIGk1pdBzYt.jpg",
+          "character": "方月冰/Icy",
+          "credit_id": "642fb4ddb2681f00b6d492f4",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1404424,
+          "known_for_department": "Acting",
+          "name": "黃愷欣",
+          "original_name": "黃愷欣",
+          "popularity": 1.1738,
+          "profile_path": "/syadvZaxfRwwXYlrqEWY964yA5d.jpg",
+          "character": "林幗紅",
+          "credit_id": "642fb4e71f98d101d36eb3db",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "文廣成",
+          "credit_id": "642fb4ed6dea3a0112e3adbe",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "徐寶寶",
+          "credit_id": "642fb4cf6dea3a00b54e615d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3541260,
+          "known_for_department": "Acting",
+          "name": "袁彩雲",
+          "original_name": "袁彩雲",
+          "popularity": 0.6898,
+          "profile_path": "/pOqKEcuFeXVxHWiUDI2KovBVqnC.jpg",
+          "character": "趙淑美",
+          "credit_id": "642fb4fb31032501036e3e26",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "趙太太",
+          "credit_id": "642fb4f3e92d830097c4cea2",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "余鎮科",
+          "credit_id": "642fb556b2681f00b6d4931e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "周監製",
+          "credit_id": "691b27dd152b06f35f175fab",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394862,
+          "known_for_department": "Acting",
+          "name": "李煒棋",
+          "original_name": "李煒棋",
+          "popularity": 0.509,
+          "profile_path": "/uAFNP3FfyAxTC879WuhEAuAa99f.jpg",
+          "character": "齊阿哥",
+          "credit_id": "691f19a7ee8e8b1593c2ceba",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "691f19c5df4524f80fc2cfaf",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1065055,
+          "known_for_department": "Acting",
+          "name": "姚樂怡",
+          "original_name": "姚樂怡",
+          "popularity": 1.1669,
+          "profile_path": "/tlu1iN0KXYr9YoxuKUdwHUn7lmy.jpg",
+          "character": "",
+          "credit_id": "691f19cb903831629b4a2b49",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "691f19d0c9d5d47dd121a65e",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3671093,
+          "known_for_department": "Acting",
+          "name": "陳燕航",
+          "original_name": "陳燕航",
+          "popularity": 0.3957,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "691f19de36273465f24a2b94",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "",
+          "credit_id": "691f19e4b2c32a1b952e2b68",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "691f19ea32738154940584ed",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "691f1a9732738154940584f5",
+          "order": 21
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt3530496",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 251951,
+      "tvrage_id": null,
+      "wikidata_id": "Q15903175",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "A Smiling Ghost Story",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Về Với Nhân Gian",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "canonical_series_id": 318,
+  "title": "再見 . 枕邊人",
+  "english_title": "In Bed with Stranger",
+  "normalized_key": "再見枕邊人",
+  "md5": "d1bc41e5a85af19ebef5c1437211b4d3",
+  "matched": true,
+  "query": "再見 . 枕邊人",
+  "query_source": "title",
+  "tmdb_id": 246712,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xAjx6nSiExcPUqsZx6ZJr6HzKeC.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 246712,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "再見 . 枕邊人",
+        "overview": "在香港，一個人失蹤七年，其家屬可申請該人在法律上死亡。正當製作公司老闆楊萬森決定放下失蹤七年的妻子顧晴天，和一直扶持自己的紅顏知己朱善美舉行婚禮之際，兒子志騫的生母晴天竟現身眼前！晴天因意外墮崖失憶流落外地，在律師金長勝幫助下，七年後重返香港，打算尋回過往記憶。晴天重操故業當上記者，竟查出當年自己的失蹤似是有人加害……另邊廂，萬森面對新歡、舊愛兩難全，更怕晴天回復記憶，讓事情變得一發不可收拾……",
+        "popularity": 4.508,
+        "poster_path": "/36rlzWaFDPAFkVs777dnGCQ4NXw.jpg",
+        "first_air_date": "2024-02-26",
+        "softcore": false,
+        "name": "再見•枕邊人",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xAjx6nSiExcPUqsZx6ZJr6HzKeC.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-02-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/inbedwithastranger_140510",
+    "id": 246712,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-03-29",
+    "last_episode_to_air": {
+      "id": 5154196,
+      "name": "晴天被擄至海邊",
+      "overview": "(大結局) 晴天突然被人擄走，帶至海邊，善美得知後趕往阻止，卻令事態更加一發不可收拾！萬森趕至，以為善美欲對晴天不利，善美傷痛，斥責萬森一直有恃無恐，沒有重視過自己的付出。擄走晴天之人再次出現，欲將晴天推下海，萬森為救晴天，幾乎墮崖……事過境遷，小敏一案沉冤得雪，晨曦鼓起勇氣與兆民離婚，長勝默默守候晴天。晴天跟志騫視像對話後，意外發現了萬森的日誌……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-03-29",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 246712,
+      "still_path": null
+    },
+    "name": "再見•枕邊人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "再見 . 枕邊人",
+    "overview": "在香港，一個人失蹤七年，其家屬可申請該人在法律上死亡。正當製作公司老闆楊萬森決定放下失蹤七年的妻子顧晴天，和一直扶持自己的紅顏知己朱善美舉行婚禮之際，兒子志騫的生母晴天竟現身眼前！晴天因意外墮崖失憶流落外地，在律師金長勝幫助下，七年後重返香港，打算尋回過往記憶。晴天重操故業當上記者，竟查出當年自己的失蹤似是有人加害……另邊廂，萬森面對新歡、舊愛兩難全，更怕晴天回復記憶，讓事情變得一發不可收拾……",
+    "popularity": 4.508,
+    "poster_path": "/36rlzWaFDPAFkVs777dnGCQ4NXw.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-02-26",
+        "episode_count": 25,
+        "id": 379770,
+        "name": "第 1 季",
+        "overview": "在香港，一個人失蹤七年，其家屬可申請該人在法律上死亡。正當制作公司老闆楊萬森決定放下失蹤七年的妻子顧晴天，和一直扶持自己的紅顏知己朱善美舉行婚禮之際，兒子志騫的生母晴天竟現身眼前！晴天因意外墮崖失憶流落外地，在律師金長勝幫助下，七年後重返香港，打算尋回過往記憶。晴天重操故業當上記者，竟查出當年自己的失蹤似是有人加害……另邊廂，萬森面對新歡、舊愛兩難全，更怕晴天回復記憶，讓事情變得一發不可收拾……",
+        "poster_path": "/q6Ku8KLTK4gWVgLLrqMJYhK4ZuL.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "'Sam' Yeung Man-sum",
+          "credit_id": "65d293cf4bc38b01575446c0",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Koo Ching-tin",
+          "credit_id": "65d293e528d7fe017c34539e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "'Rachel' Chu Sin-mei",
+          "credit_id": "65d2941912425c0147e32347",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Kam Cheung-sing",
+          "credit_id": "65d297a851c01f0162c006a0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "'Alex' Ling Chun-seng",
+          "credit_id": "69120506eba221c4a93a3273",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631334,
+          "known_for_department": "Acting",
+          "name": "林熹瞳",
+          "original_name": "林熹瞳",
+          "popularity": 0.771,
+          "profile_path": "/qbX4MhP9Wb6AMEtqtolBMxx0BqP.jpg",
+          "character": "Man Kei",
+          "credit_id": "691204b55b452b4483a0cd56",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "Ling Song-heng",
+          "credit_id": "69173880eba221c4a93a4770",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007594,
+          "known_for_department": "Acting",
+          "name": "林秀怡",
+          "original_name": "林秀怡",
+          "popularity": 0.8658,
+          "profile_path": "/szcaHjlB62vP5OmCjbD3ag5A5AG.jpg",
+          "character": "Coco",
+          "credit_id": "6919fb347a7eb793f69aeac4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "Lou Ching-fai",
+          "credit_id": "65d45f35bbe1dd017d5f4eb3",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "Kimchi",
+          "credit_id": "6917432e7a7eb793f69adf8c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2448352,
+          "known_for_department": "Acting",
+          "name": "吳嘉儀",
+          "original_name": "吳嘉儀",
+          "popularity": 0.5199,
+          "profile_path": "/EjAuMZrFO7xzAUXD0JKvYjOBJI.jpg",
+          "character": "Kandy Ho",
+          "credit_id": "691743999cdeac5534876b3e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5422583,
+          "known_for_department": "Acting",
+          "name": "葉蒨文",
+          "original_name": "葉蒨文",
+          "popularity": 0.2984,
+          "profile_path": "/8aZXKSRm7pf50O8oPudwaqrmj5q.jpg",
+          "character": "Evelyn",
+          "credit_id": "6919fef53cd80ce17f3a54ea",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5414707,
+          "known_for_department": "Acting",
+          "name": "鄧美欣",
+          "original_name": "鄧美欣",
+          "popularity": 0.4011,
+          "profile_path": "/wo1GrOcnkcywF3t0hs3NI2b3Cyo.jpg",
+          "character": "Nga Man",
+          "credit_id": "69120823cb8da97d83d25e8e",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 446330,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "再见•枕边人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "再见枕边人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "陌路枕边人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "In Bed With A Stranger",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "再見 . 枕邊人",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

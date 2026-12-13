@@ -1,0 +1,479 @@
+{
+  "canonical_series_id": 1376,
+  "title": "今晚有歌廳",
+  "english_title": "Enjoy the Music Tonight",
+  "normalized_key": "今晚有歌廳",
+  "md5": "ef77d0f190670c2845edbdeba4a9869c",
+  "matched": true,
+  "query": "今晚有歌廳",
+  "query_source": "title",
+  "tmdb_id": 303359,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/msiy9RB8NBFG633NKspqqmRdS33.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 303359,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "今晚有歌廳",
+        "overview": "",
+        "popularity": 1.7404,
+        "poster_path": "/nKjvXYJGPpqgbRkm660AqZDdKD0.jpg",
+        "first_air_date": "2025-07-06",
+        "softcore": false,
+        "name": "今晚有歌廳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/msiy9RB8NBFG633NKspqqmRdS33.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-06",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 303359,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2025-08-31",
+    "last_episode_to_air": {
+      "id": 6612260,
+      "name": "第 9 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-08-31",
+      "episode_number": 9,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 303359,
+      "still_path": null
+    },
+    "name": "今晚有歌廳",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "今晚有歌廳",
+    "overview": "",
+    "popularity": 1.7404,
+    "poster_path": "/nKjvXYJGPpqgbRkm660AqZDdKD0.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-07-06",
+        "episode_count": 9,
+        "id": 480604,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/nKjvXYJGPpqgbRkm660AqZDdKD0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758236,
+          "known_for_department": "Acting",
+          "name": "黄剑文",
+          "original_name": "黄剑文",
+          "popularity": 0.2648,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f4c7ca84f6db98d02ad",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758237,
+          "known_for_department": "Acting",
+          "name": "颜米羔",
+          "original_name": "颜米羔",
+          "popularity": 0.1399,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f52ae18dc34e300d97a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5758238,
+          "known_for_department": "Acting",
+          "name": "周國豐",
+          "original_name": "周國豐",
+          "popularity": 0.5205,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f5a55b94fbad68e6fa9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758239,
+          "known_for_department": "Acting",
+          "name": "支喾仪",
+          "original_name": "支喾仪",
+          "popularity": 0.1767,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f607ca84f6db98d02bb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "",
+          "credit_id": "68f46f6cae18dc34e300d97d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110846,
+          "known_for_department": "Acting",
+          "name": "梁漢文",
+          "original_name": "Edmond Leung",
+          "popularity": 1.0287,
+          "profile_path": "/kjbq0Xs1qlazEJ700t1VLEH2G0O.jpg",
+          "character": "",
+          "credit_id": "68f46f736b198166229a5c71",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "",
+          "credit_id": "68f46f79cdeba71c857e2e83",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125100,
+          "known_for_department": "Acting",
+          "name": "許志安",
+          "original_name": "許志安",
+          "popularity": 1.5998,
+          "profile_path": "/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg",
+          "character": "",
+          "credit_id": "68f46f818cfbacbc43f99be1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758240,
+          "known_for_department": "Acting",
+          "name": "周吉佩",
+          "original_name": "周吉佩",
+          "popularity": 0.5426,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f8f1a9f32f9368e6efc",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758241,
+          "known_for_department": "Acting",
+          "name": "李金凯",
+          "original_name": "李金凯",
+          "popularity": 0.1031,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f96cd82fd0588f99c3f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758242,
+          "known_for_department": "Acting",
+          "name": "龙婷",
+          "original_name": "龙婷",
+          "popularity": 0.12,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46f9d21eeb7d7db9a5d2a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758243,
+          "known_for_department": "Acting",
+          "name": "俞霏",
+          "original_name": "俞霏",
+          "popularity": 0.0672,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46fa21cd190455a8d02e9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3672611,
+          "known_for_department": "Acting",
+          "name": "姚焯菲",
+          "original_name": "姚焯菲",
+          "popularity": 0.5477,
+          "profile_path": "/frfssUMqNrOWQbcApm34xFZg01d.jpg",
+          "character": "",
+          "credit_id": "68f46fa756e8ba61538e7033",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758244,
+          "known_for_department": "Acting",
+          "name": "颜志恒",
+          "original_name": "颜志恒",
+          "popularity": 0.1189,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46faccdeba71c857e2e8d",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83560,
+          "known_for_department": "Acting",
+          "name": "陳友",
+          "original_name": "陳友",
+          "popularity": 1.5474,
+          "profile_path": "/neuuHgRqrszDQC1qA3rMmNUFcKo.jpg",
+          "character": "",
+          "credit_id": "68f46fb483c0a4d32af99c10",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5758245,
+          "known_for_department": "Acting",
+          "name": "張與辰",
+          "original_name": "张与辰",
+          "popularity": 0.4498,
+          "profile_path": "/sqd3msRZf9rFnYosZeiiLCnYlnC.jpg",
+          "character": "",
+          "credit_id": "68f46fbbae18dc34e300d987",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758246,
+          "known_for_department": "Acting",
+          "name": "赵浚承",
+          "original_name": "赵浚承",
+          "popularity": 0.2999,
+          "profile_path": "/e80eEsSgLmLS2xxIV6wgpvaqpIH.jpg",
+          "character": "",
+          "credit_id": "68f46fc4d61d63f1d5baf63e",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26744,
+          "known_for_department": "Acting",
+          "name": "林子祥",
+          "original_name": "林子祥",
+          "popularity": 1.6944,
+          "profile_path": "/z79xTcEYa7ECWem7TQTZNP3pXi6.jpg",
+          "character": "",
+          "credit_id": "68f46fc955b94fbad68e6fb4",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67046,
+          "known_for_department": "Acting",
+          "name": "葉蒨文",
+          "original_name": "葉蒨文",
+          "popularity": 2.1843,
+          "profile_path": "/4v85VbkXJZsRBrDwEM4yZENGkBY.jpg",
+          "character": "",
+          "credit_id": "68f46fd2a711cb6711f99c80",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758248,
+          "known_for_department": "Acting",
+          "name": "黄博",
+          "original_name": "黄博",
+          "popularity": 0.0796,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f46fe4203065bdd64e6fd8",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1467341,
+          "known_for_department": "Acting",
+          "name": "郭偉亮",
+          "original_name": "郭偉亮",
+          "popularity": 0.9425,
+          "profile_path": "/cB8r8T4S2YbP4HkwzAi85SEUC8L.jpg",
+          "character": "",
+          "credit_id": "68f46ff393d42aa1798d03ac",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758249,
+          "known_for_department": "Acting",
+          "name": "赵颂宜",
+          "original_name": "赵颂宜",
+          "popularity": 0.0391,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f47018ba99c10395751e68",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4687562,
+          "known_for_department": "Acting",
+          "name": "冼靖峰",
+          "original_name": "Archie Sin",
+          "popularity": 0.3775,
+          "profile_path": "/5bLZ2w3mqOvFzK8u2DC29MRgD5K.jpg",
+          "character": "",
+          "credit_id": "68f470276797e20e4b751e27",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5758250,
+          "known_for_department": "Acting",
+          "name": "罗启豪",
+          "original_name": "罗启豪",
+          "popularity": 0.0906,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68f4702d550b4e44f88e701f",
+          "order": 23
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5070456,
+          "known_for_department": "Acting",
+          "name": "吴国华",
+          "original_name": "吴国华",
+          "popularity": 0.2219,
+          "profile_path": "/zLzzDprsxbf9IytPUy2WAjtkmS2.jpg",
+          "credit_id": "68f46edcf9369bc8fa7e2f27",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Enjoy the Music Tonight",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

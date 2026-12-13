@@ -1,0 +1,239 @@
+{
+  "canonical_series_id": 1354,
+  "title": "聲秀",
+  "english_title": "The Sound Of Talents",
+  "normalized_key": "聲秀",
+  "md5": "9a454b7c1e04e34f83a4d0a9512165b0",
+  "matched": true,
+  "query": "聲秀",
+  "query_source": "title",
+  "tmdb_id": 299280,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5mNKHJbNVXNUa3Byh14SPCQKtOf.jpg",
+        "genre_ids": [],
+        "id": 299280,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "聲秀",
+        "overview": "香港樂壇每個年代都有歌唱選秀節目，提供成就夢想的舞台，為樂壇發掘新力量。《聲秀》作為繼承者，肩負着《新秀歌唱大賽》、《超級巨聲》、《聲夢傳奇》的使命，延續其精神，發掘潛質新星，讓新世代歌手有機會在舞台上發光發熱。25位潛力新星踏上《聲秀》舞台，配合節目的主題「廣東歌 代表我」，在七大導師蘇永康、譚耀文、劉浩龍、吳浩康、鍾舒漫、泳兒、胡鴻鈞的引領下，大部份時間以廣東歌形式進行比賽，推動廣東歌文化。",
+        "popularity": 1.8187,
+        "poster_path": "/68uiRBcBLvvAxdIfvVnYq9GVG0G.jpg",
+        "first_air_date": "2025-07-19",
+        "softcore": false,
+        "name": "声秀",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5mNKHJbNVXNUa3Byh14SPCQKtOf.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-19",
+    "genres": [],
+    "homepage": "https://programme.tvb.com/tc/thesoundoftalents_143644/%E8%81%B2%E7%A7%80",
+    "id": 299280,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-08-24",
+    "last_episode_to_air": {
+      "id": 6484821,
+      "name": "導師策略戰(III)：學員助力戰",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-08-24",
+      "episode_number": 6,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 299280,
+      "still_path": null
+    },
+    "name": "声秀",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "聲秀",
+    "overview": "香港樂壇每個年代都有歌唱選秀節目，提供成就夢想的舞台，為樂壇發掘新力量。《聲秀》作為繼承者，肩負着《新秀歌唱大賽》、《超級巨聲》、《聲夢傳奇》的使命，延續其精神，發掘潛質新星，讓新世代歌手有機會在舞台上發光發熱。25位潛力新星踏上《聲秀》舞台，配合節目的主題「廣東歌 代表我」，在七大導師蘇永康、譚耀文、劉浩龍、吳浩康、鍾舒漫、泳兒、胡鴻鈞的引領下，大部份時間以廣東歌形式進行比賽，推動廣東歌文化。",
+    "popularity": 1.8187,
+    "poster_path": "/68uiRBcBLvvAxdIfvVnYq9GVG0G.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-07-19",
+        "episode_count": 6,
+        "id": 471836,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/68uiRBcBLvvAxdIfvVnYq9GVG0G.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617321,
+          "known_for_department": "Acting",
+          "name": "陳懿德",
+          "original_name": "Rachel Chan",
+          "popularity": 0.362,
+          "profile_path": "/njtmBv8Fvennwwe5vsXfZ2d4mWA.jpg",
+          "character": "",
+          "credit_id": "68ae84d0976049f3460f8863",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "",
+          "credit_id": "68ae84db7b60f4d4ba4ecf64",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140485,
+          "known_for_department": "Acting",
+          "name": "吳浩康",
+          "original_name": "吳浩康",
+          "popularity": 0.7982,
+          "profile_path": "/bPY0ABHEAt8vUTlHrL3j1csxTzi.jpg",
+          "character": "",
+          "credit_id": "68ae84f608850157ddb36f7f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140477,
+          "known_for_department": "Acting",
+          "name": "鍾舒漫",
+          "original_name": "鍾舒漫",
+          "popularity": 0.3758,
+          "profile_path": "/zZczWoV9QpAA2Kp2rDBU7tocCgT.jpg",
+          "character": "",
+          "credit_id": "68ae850fd0f15ddfce56b611",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "",
+          "credit_id": "68ae85263bd92b0005b36f4c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148892,
+          "known_for_department": "Acting",
+          "name": "劉浩龍",
+          "original_name": "劉浩龍",
+          "popularity": 1.0031,
+          "profile_path": "/bSRddI4KDNysGRibq1hlCMLjB6s.jpg",
+          "character": "",
+          "credit_id": "68ae85302f9a6a5536624978",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 231873,
+          "known_for_department": "Acting",
+          "name": "泳兒",
+          "original_name": "Vincy Chan",
+          "popularity": 0.4703,
+          "profile_path": "/ssYNdTn8eMxst4cJKSxL8oakco5.jpg",
+          "character": "",
+          "credit_id": "68ae85371b4588fa114ebc4e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071065,
+          "known_for_department": "Acting",
+          "name": "胡鴻鈞",
+          "original_name": "Hubert Wu",
+          "popularity": 0.911,
+          "profile_path": "/wUwG6yplwRoIrQChpbUB0LEehfQ.jpg",
+          "character": "",
+          "credit_id": "68ae85412f9a6a553662497b",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "The Sound of Talents",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

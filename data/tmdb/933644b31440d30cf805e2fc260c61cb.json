@@ -1,0 +1,646 @@
+{
+  "canonical_series_id": 632,
+  "title": "楚留香",
+  "english_title": "Chor Lau Heung",
+  "normalized_key": "楚留香",
+  "md5": "933644b31440d30cf805e2fc260c61cb",
+  "matched": true,
+  "query": "楚留香",
+  "query_source": "title",
+  "tmdb_id": 16424,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kdBh6MSGiJwPBCScEqqL4H3DMOT.jpg",
+        "genre_ids": [
+          10759,
+          10765,
+          18
+        ],
+        "id": 16424,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "楚留香",
+        "overview": "改編自古龍原著《鐵血傳奇》（後來改名為《楚留香傳奇》)，劇情和原著­有多處不同，其一是汪明荃飾演的角色沈珊姑，名字被改為沈慧珊，戲份也大增；另外，香帥還多了一項絕技「彈指神功」。後期劇情變動幅度極大，包括蘇蓉蓉被改成是殺手組織派來卧底的殺手，同時也成了楚留香最心愛的女人，但後來蘇蓉蓉卻因救援楚留香而遭人刺死，令楚留香痛不欲生、頹廢不振。最後，楚留香為了拯救武林，終於振作起來，與眾人合力消滅了罪魁禍首高太君。",
+        "popularity": 13.5018,
+        "poster_path": "/ugv1DuPFJwxiHgkITE2nxf8Imd6.jpg",
+        "first_air_date": "1979-09-03",
+        "softcore": false,
+        "name": "楚留香",
+        "vote_average": 8.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/b5TPB4K6P6WJ59lmMAQXILyFcrC.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 7875,
+        "origin_country": [
+          "TW",
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "新楚留香",
+        "overview": "楚留香，江湖中大名鼎鼎的盜帥，輕功天下一絕，行蹤神出鬼沒，在江湖中能得盜帥\"光顧\"之人，皆感顏面有光，只因楚留香只盜非常之物，而盜帥所到之處，皆留下淡淡蘭花清香，故又名香帥。一日，正當文武百官臨朝面聖之時，赫然發現楚留香留下的\"盜箋\"，寄言子正踏月而至，要盜皇宮異寶琥珀觀音，禁衞總管薜玉寒即急召其師絕世劍客薜衣人進京護寶，可惜還是給楚留香先到一步，把琥珀觀音盜走，而楚留香在盜寶期間，邂逅一代偷神司空摘星的女兒司空星兒和她的義妹蘇蓉蓉，原來司空一家也是到大內盜寶，三人雖是敵對，卻互相留下好感，時楚留香終盜得琥珀觀音而去，而薜衣人遲來一步，只捉到偷神司空摘星和司空星兒，於是，薜衣人決千裏追捕楚留香歸案，以雪恥辱……",
+        "popularity": 12.2162,
+        "poster_path": "/boI24iSYXf4PmqqsViBNJlz6BOL.jpg",
+        "first_air_date": "2001-08-22",
+        "softcore": false,
+        "name": "新楚留香",
+        "vote_average": 9.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k2oQMg519plQiWxrqVsuEjssvKI.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 7478,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "楚留香新传",
+        "overview": "《楚留香新傳》主要指的是《楚留香傳奇》系列的後面五部：包括《鬼戀俠情》、《蝙蝠傳奇》、《桃花傳奇》、《新月傳奇》、《午夜蘭花》。江湖中關於楚留香的傳説很多，有的傳説甚至已接近神話。有人説他“駐顏有術已長生不老”，有人説他“化身千萬，能飛天遁地”，那麼，人人都知道楚留香—“楚香帥”到底是何方神聖呢？”作為武俠迷來説，古龍的這部經典作品和他的影視作品都耳熟能詳了。楚留香的傳奇故事繼續上演！",
+        "popularity": 6.6737,
+        "poster_path": "/9Y8jaNZWYH9zoSfCcfhxdLUTmFZ.jpg",
+        "first_air_date": "2012-06-14",
+        "softcore": false,
+        "name": "楚留香新傳",
+        "vote_average": 6.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4DjLrL31GTI3pYnFQGjUPgu4HnI.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 132868,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "楚留香传奇",
+        "overview": "故事發生在明朝萬歷年間，德高望重受人敬仰的楚留香（朱孝天 飾）來到雲來客棧，尋找天下第一美女魚尺素，同在客棧的還有身為各門派幫主的左又錚、西門千，以及龜茲王爺紮木合等人。災難忽然降臨，客棧的一幹人等均因為中了“天一神水”的毒而不治身亡。神水宮的宮南燕指認楚留香是幕後黑手。為了洗清身上的不白之冤，為魚尺素報仇，楚留香開始調查事件的真相。\n\n在此過程中，楚留香結識了同樣想替父親札木合報仇的蘇蓉蓉（胡靜 飾），在聯手尋找線索的過程之中，蘇蓉蓉漸漸傾心於風流倜儻的楚留香，然而楚留香心中愛慕的卻是琳娘（秋瓷炫 飾），殊不知琳娘在她俠骨柔情的背後隱藏了一個驚人的秘密",
+        "popularity": 4.5514,
+        "poster_path": "/2blOpOlH5Aq99u5ODWOgSVUdqPe.jpg",
+        "first_air_date": "2007-12-10",
+        "softcore": false,
+        "name": "楚留香傳奇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eQaFeoDfhRxviDVQQEMf30fxtPN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 33351,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "楚留香之蝙蝠傳奇",
+        "overview": "修心養性的楚留香（苗僑偉），與三位紅粉知己避居世外。但楚留香靜極思動，又剛值好友左輕侯生辰，遂藉此再度重出俗世，與三美到左家祝賀. 到左家後，發生怪事聯篇，原來左家獨女戀上世仇薛家之子薛斌，兩人竟詐死以調解兩家的宿怨。此事被楚留香查悉，為成其好事，就暗中給多他們幫助。可惜此事恰巧給桑小靖 (翁美玲) 知悉，並無意間洩露給左輕侯知道，惹得左輕侯錯手誤殺女兒，薛斌殉情自盡。而楚留香亦因插手此事，涉嫌盜取薛家寶劍，及被江湖中人誤會他殺死武林名人，幾遭殺身之禍。\n\n及後，楚留香再遇好友中原一點紅 (惠天賜)，幾悉一點紅的妻子被一個以蝙蝠公子為首的神秘組織所殺，以期中原一點重出江湖為之效命。楚留香有見及此，為己為人，決定追查真相。其實蝙蝠公子乃原隨雲 (任達華) 的化身。他本有一段耐人尋味的身世，他之所以組織蝙蝠宮，亦有原委。最後，當楚留香洞悉一切後，與原隨雲唯有作一場生死決鬥。",
+        "popularity": 7.9421,
+        "poster_path": "/xg2iKCmIjiQCPqiI5Xq66TT8Cca.jpg",
+        "first_air_date": "1984-11-12",
+        "softcore": false,
+        "name": "楚留香之蝙蝠傳奇",
+        "vote_average": 8.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 96588,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "楚留香新传",
+        "overview": "《楚留香新傳》是由鄭少秋所主演的古裝電視劇，於 1985 年出品。\n\n全劇分為四部，包括《楚留香之新月傳奇》、《楚留香新傳之蘭花傳奇》、《楚留香之鸚鵡傳奇》、《楚留香新傳 - 影子傳奇》。",
+        "popularity": 1.4402,
+        "poster_path": "/5H58Nl1hsW9fKEUGMOAZab2EB3r.jpg",
+        "first_air_date": "1985-01-01",
+        "softcore": false,
+        "name": "楚留香新傳",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fyuchTEyqCj3vehFLyL328Nw3rt.jpg",
+        "genre_ids": [],
+        "id": 316403,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "楚留香 (數碼修復版)",
+        "overview": "",
+        "popularity": 7.8322,
+        "poster_path": "/QgQge3OAkUbtEo8EBqoOG9qEnE.jpg",
+        "first_air_date": "1979-09-03",
+        "softcore": false,
+        "name": "楚留香 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bU8UR6VbQEoWvBkPJlRMuqCuuAk.jpg",
+        "genre_ids": [],
+        "id": 316399,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "楚留香之蝙蝠傳奇 (數碼修復版)",
+        "overview": "",
+        "popularity": 4.6775,
+        "poster_path": "/a1wVhrcMisMpnhh6LzPkUAbtI70.jpg",
+        "first_air_date": "1984-11-12",
+        "softcore": false,
+        "name": "楚留香之蝙蝠傳奇 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qaNUvrFZ6L7uuNBRP3nRxiGKgiv.jpg",
+        "genre_ids": [],
+        "id": 87639,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "香帥傳奇",
+        "overview": "洛陽城內，大捕頭莫言飛簷走壁登上城牆，貼上告示捉拿採花大盜楚留香（鄭少秋 飾），懸賞十萬兩黃金。被認為是採花大盜的楚留香蒙此不白之冤自然是不服氣，毅然決意親自追查真兇。孰料此乃誘楚留香重出江湖之計，意在委託楚留香追查被竊之佛祖捨利之下落。相傳此捨利子為秦始皇專用，原存於皇陵。後楚留香與司空摘星闖迷宮，深入大漠，直到到波斯達里亞斯國，又糾纏於日月神教。一場爾虞我詐的家族爭鬥，一曲欲罷不能的愛情絕唱就此展開。楚留香幾經生死，終於在中原少林寺殲滅大奸昭明太子. . . . .",
+        "popularity": 5.6047,
+        "poster_path": "/9AXZAryr8HrUk1dfnA5r0E4kb8n.jpg",
+        "first_air_date": "1995-04-03",
+        "softcore": false,
+        "name": "香帥傳奇",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 9
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kdBh6MSGiJwPBCScEqqL4H3DMOT.jpg",
+    "created_by": [
+      {
+        "id": 945583,
+        "credit_id": "60cf5c2adfe31d0058001e4e",
+        "name": "王天林",
+        "original_name": "王天林",
+        "gender": 2,
+        "profile_path": "/nNw8LwY3rcrIQKUPbSnBHBhiiUi.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1979-09-03",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/chorlauheung0002_128308/CHOR-LAU-HEUNG/",
+    "id": 16424,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1979-11-30",
+    "last_episode_to_air": {
+      "id": 2495771,
+      "name": "留香、高太君決鬥",
+      "overview": "鐵花的苦心，終於感動了留香，決定重出江湖。\n\n一點紅、曲無容及李玉函夫婦也到來與留香打氣，但由於他長期意志消沉，武功不及往時，留香也自知不是高太君的對手，但為了蓉蓉、為了死去的師兄和各父老，及為武林除害，他必須要拚死一試。\n\n留香傷感地把紀念品一一分贈與各人，並囑慧琳每日送鮮花上墳，代他拜祭蓉蓉及鐵幹後，即毅然上路，與高太君決鬥. . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1979-11-30",
+      "episode_number": 65,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 16424,
+      "still_path": null
+    },
+    "name": "楚留香",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 65,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "楚留香",
+    "overview": "改編自古龍原著《鐵血傳奇》（後來改名為《楚留香傳奇》)，劇情和原著­有多處不同，其一是汪明荃飾演的角色沈珊姑，名字被改為沈慧珊，戲份也大增；另外，香帥還多了一項絕技「彈指神功」。後期劇情變動幅度極大，包括蘇蓉蓉被改成是殺手組織派來卧底的殺手，同時也成了楚留香最心愛的女人，但後來蘇蓉蓉卻因救援楚留香而遭人刺死，令楚留香痛不欲生、頹廢不振。最後，楚留香為了拯救武林，終於振作起來，與眾人合力消滅了罪魁禍首高太君。",
+    "popularity": 13.5018,
+    "poster_path": "/ugv1DuPFJwxiHgkITE2nxf8Imd6.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1979-09-03",
+        "episode_count": 65,
+        "id": 130317,
+        "name": "第 1 季",
+        "overview": "楚留香 (鄭少秋飾) 風流瀟灑、武功蓋世、聰慧過人；他盜寶以濟貧，但卻從未殺人。香一生縱橫四海，總有如花似玉的紅顏知己相伴左右，其中以蓉蓉 (趙雅芝飾) 最為香所憐愛。蓉蓉精通易容術，對香行走江湖幫助不少。蓉蓉對香痴情一片，惜香一直視她如妹妹般看待，令蓉蓉苦惱不已。香偶然得悉江湖五大高手被人離奇殺害，為查真相而被捲入一巨大陰謀中。香到濟南調查，結識了敢愛敢恨的俠女沈慧珊 (汪明荃飾)。香畢生受盡美女傾慕也未嘗動情，及至遇見珊，被她獨特的氣質所吸引始為情困。兩人出生入死，愛情越見牢固。惜一次珊為救香不幸犧牲，痛失愛侶，香萬念俱灰之餘更遭頭號敵人妙僧無花 (關聰飾) 陷害，先利用珊妹慧琳借刀殺人，事敗後再操縱香的師兄盜仙 (陳鴻烈飾)，要他與香作生死鬥，最後引致武林各派聯手對付香。香眼見令身邊的摯愛和朋友性命堪虞，決一改作風大開殺戒。",
+        "poster_path": "/7Muu1O8l3Us2TuHiQhNoRWA8Ix0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "楚留香",
+          "credit_id": "5f6060d78b959e0034b3ecb6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 327585,
+          "known_for_department": "Acting",
+          "name": "趙雅芝",
+          "original_name": "趙雅芝",
+          "popularity": 1.9024,
+          "profile_path": "/tCaMjfyoDronfODreMxusKfQyj.jpg",
+          "character": "蘇蓉蓉",
+          "credit_id": "5f6060f490dde0003721f31d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240159,
+          "known_for_department": "Acting",
+          "name": "汪明荃",
+          "original_name": "汪明荃",
+          "popularity": 1.9787,
+          "profile_path": "/3UblkvfKXiL93m9EhGf1oe3jRVB.jpg",
+          "character": "沈慧珊",
+          "credit_id": "5f6060e51684f700363bce3f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "胡鐵花",
+          "credit_id": "5f60610a90dde0003721f346",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "姬冰雁",
+          "credit_id": "620e7a65e61e6d001c175887",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1062780,
+          "known_for_department": "Acting",
+          "name": "關聰",
+          "original_name": "關聰",
+          "popularity": 1.5315,
+          "profile_path": "/aIOjjAeFpJhGPGBaPWssCg7T961.jpg",
+          "character": "無花",
+          "credit_id": "620ee03c396e97006a87b60b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 228462,
+          "known_for_department": "Acting",
+          "name": "黃樹棠",
+          "original_name": "黃樹棠",
+          "popularity": 1.576,
+          "profile_path": "/fGmTiDvp1sCsQiuqSUmXItONQB5.jpg",
+          "character": "中原一點紅",
+          "credit_id": "620e7e1f1d0191001b4fb8eb",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "沈慧琳",
+          "credit_id": "620edbb3ca0e17006b560d33",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1675350,
+          "known_for_department": "Acting",
+          "name": "高妙思",
+          "original_name": "Ronna Ko",
+          "popularity": 0.8019,
+          "profile_path": "/6LlY3uf9XL3tfNzrtSh277KOKLs.jpg",
+          "character": "李紅袖",
+          "credit_id": "620e7da69661fc0043db6400",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1415777,
+          "known_for_department": "Acting",
+          "name": "廖安麗",
+          "original_name": "Annie Liu On-Lai",
+          "popularity": 0.527,
+          "profile_path": "/aFDNxsOp4qJwt70FD4AmKkz3gIl.jpg",
+          "character": "宋甜兒",
+          "credit_id": "620e827b014325001cd9fd3f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "高冠英",
+          "credit_id": "620ee203c7a7e0006ba16924",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "高亞男",
+          "credit_id": "620edd20a84ff70047514700",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "石駝",
+          "credit_id": "620eebd7f90b19006d35433e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 544916,
+          "known_for_department": "Acting",
+          "name": "張沖",
+          "original_name": "張沖",
+          "popularity": 1.703,
+          "profile_path": "/pIyhvE3PyKaDl9cahuWzQXKm9FT.jpg",
+          "character": "李玉涵",
+          "credit_id": "620eeda7d9f4a6004381b3f0",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1587473,
+          "known_for_department": "Acting",
+          "name": "李司棋",
+          "original_name": "李司棋",
+          "popularity": 1.4205,
+          "profile_path": "/7Dki1pg8IeMGCqdnTW4MLViN1u5.jpg",
+          "character": "柳無眉",
+          "credit_id": "620eeee1396e97001bb58f4a",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "水母陰姬",
+          "credit_id": "620f4ac99824c8001bdfcbb7",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3432044,
+          "known_for_department": "Acting",
+          "name": "梁珊",
+          "original_name": "梁珊",
+          "popularity": 0.9898,
+          "profile_path": "/qighL7Wsot2JfVAceBRifLa522z.jpg",
+          "character": "石觀音",
+          "credit_id": "620f95dfa84ff700475349cf",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "蓉蓉的姑媽",
+          "credit_id": "620eee63e0ca7f001b694c38",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1112421,
+          "known_for_department": "Acting",
+          "name": "黃杏秀",
+          "original_name": "黃杏秀",
+          "popularity": 1.6154,
+          "profile_path": "/mtPzNDdFidQ6biIN4or2AdxjcaK.jpg",
+          "character": "宮南燕",
+          "credit_id": "620ee299c7a7e0004391ab96",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990443,
+          "known_for_department": "Acting",
+          "name": "陳百祥",
+          "original_name": "陳百祥",
+          "popularity": 2.4018,
+          "profile_path": "/ubLzf8WcFzoz5XRIcKHA9MfbRHt.jpg",
+          "character": "飛鷹",
+          "credit_id": "6219f765a8858700421d77ea",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 113797,
+          "known_for_department": "Acting",
+          "name": "陳玉蓮",
+          "original_name": "陳玉蓮",
+          "popularity": 1.5715,
+          "profile_path": "/liZlwiw6EmeKgpcElQDE6cGRcnK.jpg",
+          "character": "楊雁",
+          "credit_id": "620ee6b4a242320044bcb3d9",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 576413,
+          "known_for_department": "Acting",
+          "name": "楊盼盼",
+          "original_name": "楊盼盼",
+          "popularity": 1.4639,
+          "profile_path": "/85NmVCvbyWMPgn6UrKyVJzklXNc.jpg",
+          "character": "鳳飛煙",
+          "credit_id": "620f4651d9f4a6004382ed3d",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1269909,
+          "known_for_department": "Acting",
+          "name": "歐陽佩珊",
+          "original_name": "歐陽佩珊",
+          "popularity": 1.808,
+          "profile_path": "/1bSFqm12hPwGOf5VfyroMXoBb5i.jpg",
+          "character": "黑珍珠",
+          "credit_id": "642bae469cc67b06055ce589",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0827804",
+      "freebase_mid": "/m/05b5ppx",
+      "freebase_id": null,
+      "tvdb_id": 318629,
+      "tvrage_id": null,
+      "wikidata_id": "Q5104924",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "楚留香传奇",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Chor Lau Heung",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

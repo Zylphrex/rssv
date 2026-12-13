@@ -1,0 +1,336 @@
+{
+  "canonical_series_id": 123,
+  "title": "非份之罪",
+  "english_title": "Deadly Sins",
+  "normalized_key": "非份之罪",
+  "md5": "96f3e9d930e2bf2e82756e40e21e8f97",
+  "matched": true,
+  "query": "非份之罪",
+  "query_source": "title",
+  "tmdb_id": 276239,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dpVy32tCvsVENVMjlU4cj7CycG5.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 276239,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "非份之罪",
+        "overview": "人類的欲望，可驅使我們超越自我，然而，當欲望失控，過份貪圖金錢與權勢、追求不屬於自己的愛，非份之想被無限放大，一不經意，便陷入道德矛盾的深淵，犯下種種「非份之罪」……新界東重案組接連調查幾宗案件，包括「無臉女屍」、「石棺禁戀」、「一億殺機」、「危險遊戲」、「骯髒的子彈」、「恐怖情人」，錯綜複雜的線索、纏繞不清的關係，構成一樁樁匪夷所思的迷案，揭露觸摸不透的人性黑暗面。",
+        "popularity": 5.6657,
+        "poster_path": "/lyGHEhDrxsVDTRSBf10kFSChkHM.jpg",
+        "first_air_date": "2026-06-29",
+        "softcore": false,
+        "name": "非份之罪",
+        "vote_average": 4.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dpVy32tCvsVENVMjlU4cj7CycG5.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-06-29",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/deadlysins_146582/%E9%9D%9E%E4%BB%BD%E4%B9%8B%E7%BD%AA",
+    "id": 276239,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-07-31",
+    "last_episode_to_air": {
+      "id": 7419037,
+      "name": "恐怖情人(5)",
+      "overview": "(大結局)有方、雅淇二人一番經歷後，有方再向雅淇求婚，雅淇答應，慧蘭卻有意阻撓。有方發現慧蘭擁有童養媳畫像身上某特徵，開始有所懷疑，恐怕慧蘭才是童養媳轉世，回來報復，決定搬往雅淇家暫住，以策安全。雅淇安撫有方，有方卻在親熱時錯叫紫遙名字，導致二人爭執……二人再度陷入前世恩怨關係，此時一件重要事發生……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-07-31",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 276239,
+      "still_path": "/9wtyBJblGFk4eBZzFl6Rv4JleFX.jpg"
+    },
+    "name": "非份之罪",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "非份之罪",
+    "overview": "人類的欲望，可驅使我們超越自我，然而，當欲望失控，過份貪圖金錢與權勢、追求不屬於自己的愛，非份之想被無限放大，一不經意，便陷入道德矛盾的深淵，犯下種種「非份之罪」……新界東重案組接連調查幾宗案件，包括「無臉女屍」、「石棺禁戀」、「一億殺機」、「危險遊戲」、「骯髒的子彈」、「恐怖情人」，錯綜複雜的線索、纏繞不清的關係，構成一樁樁匪夷所思的迷案，揭露觸摸不透的人性黑暗面。",
+    "popularity": 5.6657,
+    "poster_path": "/lyGHEhDrxsVDTRSBf10kFSChkHM.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-06-29",
+        "episode_count": 25,
+        "id": 427154,
+        "name": "第 1 季",
+        "overview": "人類的欲望，可驅使我們超越自我，然而，當欲望失控，過份貪圖金錢與權勢、追求不屬於自己的愛，非份之想被無限放大，一不經意，便陷入道德矛盾的深淵，犯下種種「非份之罪」……新界東重案組接連調查幾宗案件，包括「無臉女屍」、「石棺禁戀」、「一億殺機」、「危險遊戲」、「骯髒的子彈」、「恐怖情人」，錯綜複雜的線索、纏繞不清的關係，構成一樁樁匪夷所思的迷案，揭露觸摸不透的人性黑暗面。",
+        "poster_path": "/fFpPq5ZjijLt07SLbH44vERS86t.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "康力",
+          "credit_id": "672d9cbcf702d43eea85126a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "梁悅萍",
+          "credit_id": "672d9cc8ebe21def08c8ec1a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "張宏智",
+          "credit_id": "672d9cd6f702d43eea851274",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "謝芷君",
+          "credit_id": "672d9ce44b30e929cd6f219d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 142644,
+          "known_for_department": "Acting",
+          "name": "單立文",
+          "original_name": "單立文",
+          "popularity": 1.8914,
+          "profile_path": "/hRx1G9DtH7Vjo5vLZynbTFMFaD9.jpg",
+          "character": "錢大富",
+          "credit_id": "672d9cedf702d43eea85127c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1315729,
+          "known_for_department": "Acting",
+          "name": "譚凱琪",
+          "original_name": "譚凱琪",
+          "popularity": 1.1434,
+          "profile_path": "/rHoeN66q8PBV2TLZdWbmyXQE1Wt.jpg",
+          "character": "",
+          "credit_id": "672d9cfc599da289809589f0",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "韋家俊",
+          "credit_id": "6a3b839a543296756f563dbf",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "危家仁",
+          "credit_id": "6a3b83bb231cee0b8903f171",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "游有方",
+          "credit_id": "6a3b83d3c643b91c728fbe9e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "文雅淇",
+          "credit_id": "6a3b83e36ea8ed54f4dcae6f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617315,
+          "known_for_department": "Acting",
+          "name": "何沛珈",
+          "original_name": "何沛珈",
+          "popularity": 0.672,
+          "profile_path": "/rIBR7ZZuMqe5rSQ3l18tOqrEybV.jpg",
+          "character": "葉麗恩",
+          "credit_id": "6a3b83fb4d9b78361fdcad39",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99d33a5e2f1900cd3301a",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "674149838b4e4c2ef6f7a90e",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt43622497",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 479803,
+      "tvrage_id": null,
+      "wikidata_id": "Q136458188",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "非份之罪",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

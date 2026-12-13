@@ -1,0 +1,368 @@
+{
+  "canonical_series_id": 32,
+  "title": "璀璨之城",
+  "english_title": "This City Never Sleeps",
+  "normalized_key": "璀璨之城",
+  "md5": "5419bb64aaf60777b30bf843a475df30",
+  "matched": true,
+  "query": "璀璨之城",
+  "query_source": "title",
+  "tmdb_id": 295002,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lKGInvWBKaQTb5xYv42sKSF8MTy.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 295002,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "璀璨之城",
+        "overview": "尚利鋒集團主席官志琛在澳門雄霸一方，這商界巨人安排兩子官孝賢、官孝君，出任集團聯席行政總裁，平起平坐。孝賢一直視孝君為眼中釘，為瓦解孝君和其夫人王雪瑩的強大團夥，孝賢宣佈與香港檢控官洪海允成婚。海允與雪瑩本是閨密，出身於十月初五街，但雪瑩為嫁入豪門，奪去海允的情人孝君。孝賢就是要利用海允心中的仇恨，化成攻擊孝君夫婦的利器。在家族各人看似充滿機心的環境中，孝君卻堅守正義，奮力抵抗着孝賢的步步進逼……",
+        "popularity": 5.7642,
+        "poster_path": "/rJjMDEjJaVhMSXHHCIcn6gbFMxe.jpg",
+        "first_air_date": "2026-10-12",
+        "softcore": false,
+        "name": "璀璨之城",
+        "vote_average": 4.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lKGInvWBKaQTb5xYv42sKSF8MTy.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2026-10-12",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/thiscityneversleeps_147571/%E7%92%80%E7%92%A8%E4%B9%8B%E5%9F%8E",
+    "id": 295002,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-11-06",
+    "last_episode_to_air": {
+      "id": 7921951,
+      "name": "孝賢為融資出售「君臨舫」",
+      "overview": "(大結局)孝賢不解為何孝君作出收購而自己毫不知情，對下屬廖嘉儀等身邊人盡是不信任。其後，富豪東先生突然伸出援手，但其條件苛刻，要求孝賢將官家資產「君臨舫」賣予他；孝賢為籌措資金，毫不猶豫地接受。但東先生實則心懷不滿，計劃將君臨舫毀船洩憤。孝君為保家業，與東先生談判不成，改為向孝賢提出協助融資卻遭拒絕。此時，佩樺看着孝賢即將取得終極成功，她向昏迷中的海允訴苦，對未能為海允、芷媛二人復仇而自責……",
+      "vote_average": 1.0,
+      "vote_count": 1,
+      "air_date": "2026-11-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 295002,
+      "still_path": null
+    },
+    "name": "璀璨之城",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "璀璨之城",
+    "overview": "尚利鋒集團主席官志琛在澳門雄霸一方，這商界巨人安排兩子官孝賢、官孝君，出任集團聯席行政總裁，平起平坐。孝賢一直視孝君為眼中釘，為瓦解孝君和其夫人王雪瑩的強大團夥，孝賢宣佈與香港檢控官洪海允成婚。海允與雪瑩本是閨密，出身於十月初五街，但雪瑩為嫁入豪門，奪去海允的情人孝君。孝賢就是要利用海允心中的仇恨，化成攻擊孝君夫婦的利器。在家族各人看似充滿機心的環境中，孝君卻堅守正義，奮力抵抗着孝賢的步步進逼……",
+    "popularity": 5.7642,
+    "poster_path": "/rJjMDEjJaVhMSXHHCIcn6gbFMxe.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-11-06",
+        "episode_count": 1,
+        "id": 555830,
+        "name": "特別篇",
+        "overview": "澳門上葡京綜合度假村呈獻：全城熱話《璀璨之城》結局夜[直播][粵]\n\n台慶劇《璀璨之城》大結局播放的晚上，眾位演員、幕後創製人物齊集澳門綜合度假村場地，跟觀眾一同欣賞精彩的劇集終極發展。劇裡，張智霖、吳卓羲兩兄弟拼到你死我活，兩位「少奶」高海寧與張曦雯亦鬥得難分難解，最終會和好收場嗎？",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-10-12",
+        "episode_count": 20,
+        "id": 463292,
+        "name": "第 1 季",
+        "overview": "尚利鋒集團主席官志琛在澳門雄霸一方，這商界巨人安排兩子官孝賢、官孝君，出任集團聯席行政總裁，平起平坐。孝賢一直視孝君為眼中釘，為瓦解孝君和其夫人王雪瑩的強大團夥，孝賢宣佈與香港檢控官洪海允成婚。海允與雪瑩本是閨密，出身於十月初五街，但雪瑩為嫁入豪門，奪去海允的情人孝君。孝賢就是要利用海允心中的仇恨，化成攻擊孝君夫婦的利器。在家族各人看似充滿機心的環境中，孝君卻堅守正義，奮力抵抗着孝賢的步步進逼……",
+        "poster_path": "/jccputeKHdyYrd1sIz5lofBmmLZ.jpg",
+        "season_number": 1,
+        "vote_average": 2.4
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "官孝贤",
+          "credit_id": "6862219ca83ccd81f4915e95",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "官孝君",
+          "credit_id": "686221a6ea9f9de7bcfdcd28",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "洪海允（Alice）",
+          "credit_id": "686221ae997001dd864d2363",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "王雪莹（Kate）",
+          "credit_id": "686221b7dd76a90a1c718933",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "官志琛（Dr.Kun）",
+          "credit_id": "686221c084c796ddc87ed9ce",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "霍佩华（Sarah）",
+          "credit_id": "686221ca8ead6143a2915e12",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "官思雅（Celia）",
+          "credit_id": "6ab3a52e2b43be26075eeb43",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "丁丽明",
+          "credit_id": "6ac7ae4f3a3ea7da5bbd92e4",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "姚景虹（Lisa）",
+          "credit_id": "6ac7ae5e54c45369ad3ef21d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824850,
+          "known_for_department": "Acting",
+          "name": "周志康",
+          "original_name": "周志康",
+          "popularity": 0.9053,
+          "profile_path": "/vn2krqtTBqFPIWElJ4yfUD1wtVg.jpg",
+          "character": "唐俊宇（Felix）",
+          "credit_id": "6ac7ae6eedb7e571853ef1e2",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "郭梓焕",
+          "credit_id": "6acb81347df4657426bc918e",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2988173,
+          "known_for_department": "Acting",
+          "name": "吳偉豪",
+          "original_name": "吳偉豪",
+          "popularity": 0.9616,
+          "profile_path": "/wjIquJhLIFnJ1RAvhNV1JFwslKT.jpg",
+          "character": "青年官孝君",
+          "credit_id": "6ad9a3c61e0e7faa1a142752",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4308309,
+          "known_for_department": "Directing",
+          "name": "陳維冠",
+          "original_name": "Joe Chan",
+          "popularity": 0.2481,
+          "profile_path": "/gk4DlpX0JZ0SQBTjdiJWiqtx8IE.jpg",
+          "credit_id": "6ac7b151b25d80be5bbd91c3",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1928311,
+          "known_for_department": "Writing",
+          "name": "梁恩東",
+          "original_name": "梁恩東",
+          "popularity": 0.4264,
+          "profile_path": "/1QMaIAzk1yx2SSk3yLaSjbexP6u.jpg",
+          "credit_id": "6ac7b1f73a3ea7da5bbd934c",
+          "department": "Directing",
+          "job": "Script Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1376363,
+          "known_for_department": "Directing",
+          "name": "黃浩然",
+          "original_name": "Amos Why",
+          "popularity": 0.3453,
+          "profile_path": "/3MSzrxytkfcvG1DZLBbOqvJ9wU2.jpg",
+          "credit_id": "6ac7b232edb7e571853ef205",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt39443161",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 483239,
+      "tvrage_id": null,
+      "wikidata_id": "Q141405225",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "canonical_series_id": 1267,
+  "title": "手尋藝術",
+  "english_title": "Handcrafted Art",
+  "normalized_key": "手尋藝術",
+  "md5": "77213f7485133c5be06e88ee757079ba",
+  "matched": true,
+  "query": "手尋藝術",
+  "query_source": "title",
+  "tmdb_id": 323684,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f9KNo18JC6gUsbBXdfXNQFS2HPG.jpg",
+        "genre_ids": [],
+        "id": 323684,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "手尋藝術",
+        "overview": "靠一雙手，去打拼日常工作，值得掌聲鼓勵！然而，靠一雙巧手，去創製令人嘆為觀止的藝術作品，為大眾提供精神食糧，洗滌大眾的心靈，更是功德無量！節目「手尋藝術」為觀眾尋找不同範疇的藝術家，看看他們如何靠一雙巧手，創製形形式式的藝術作品，主持人除了帶大家近距離欣賞他們的作品外，還會拜師學藝，嘗試親手製作，一嘗做藝術家的滋味！",
+        "popularity": 0.1607,
+        "poster_path": null,
+        "first_air_date": "2025-09-06",
+        "softcore": false,
+        "name": "手尋藝術",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/f9KNo18JC6gUsbBXdfXNQFS2HPG.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-06",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/handcrafted-art",
+    "id": 323684,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-03-21",
+    "last_episode_to_air": {
+      "id": 7313129,
+      "name": "幻覺蛋糕師 Alison Chan",
+      "overview": "幻覺蛋糕師 Alison Chan 當年憑「食拖鞋」的影片瘋傳網絡而爆紅。她巧手精製的蛋糕，能完美偽裝成任何日常物件，像真度高，更為她帶來金獎殊榮。今集主持將帶領大家一探究竟，解構這門以假亂真的甜蜜手藝。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-21",
+      "episode_number": 26,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 323684,
+      "still_path": "/jexRI29LgOGNd9W7gXQsZxQFbc1.jpg"
+    },
+    "name": "手尋藝術",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "手尋藝術",
+    "overview": "靠一雙手，去打拼日常工作，值得掌聲鼓勵！然而，靠一雙巧手，去創製令人嘆為觀止的藝術作品，為大眾提供精神食糧，洗滌大眾的心靈，更是功德無量！節目「手尋藝術」為觀眾尋找不同範疇的藝術家，看看他們如何靠一雙巧手，創製形形式式的藝術作品，主持人除了帶大家近距離欣賞他們的作品外，還會拜師學藝，嘗試親手製作，一嘗做藝術家的滋味！",
+    "popularity": 0.1607,
+    "poster_path": null,
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-09-06",
+        "episode_count": 26,
+        "id": 518590,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

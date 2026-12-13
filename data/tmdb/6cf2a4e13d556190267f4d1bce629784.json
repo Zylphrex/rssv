@@ -1,0 +1,427 @@
+{
+  "canonical_series_id": 58,
+  "title": "92 鍾無艷",
+  "english_title": "The Mark of Triumph",
+  "normalized_key": "92鍾無艷",
+  "md5": "6cf2a4e13d556190267f4d1bce629784",
+  "matched": true,
+  "query": "92 鍾無艷",
+  "query_source": "title",
+  "tmdb_id": 109965,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iQy08d5ms2egCY7Sz1kfJ2VLzA0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109965,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "92鍾無艷",
+        "overview": "李愛（陳松伶 飾）雖然温柔可人心地善良，卻因為醜陋的外貌而遭到了男友的拋棄，心灰意冷的李愛決定結束自己的生命，然而不僅沒有死成，還在治療之餘進行了整容手術，意外獲得了絕美的容顏。之後，李愛借住在鍾仁美（林其欣 飾）家中，和名為晉傑（鄭伊健 飾）的男子成為了鄰居。\n\n星探卓朗生（曾航生 飾）在李愛的身上看到了商機，將其包裝成為了廣告明星，沒想到李愛一炮而紅。與此同時，李愛和晉傑之間碰撞出了愛的火花，卻遭到了卓朗生的從中破壞。一對有情人在誤會之中分道揚鑣。幸運的是，李愛很快就發現了卓朗生卑鄙的面目，果斷的離開了他，卻也因此失去了事業。",
+        "popularity": 3.879,
+        "poster_path": "/tsUWd8yb5FNkbCOToJONp8KLlV9.jpg",
+        "first_air_date": "1992-01-01",
+        "softcore": false,
+        "name": "92 鍾無艷",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iQy08d5ms2egCY7Sz1kfJ2VLzA0.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1992-01-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/themarkoftriumph_103458/THE-MARK-OF-TRIUMPH/",
+    "id": 109965,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-01-28",
+    "last_episode_to_air": {
+      "id": 2490771,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-01-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 109965,
+      "still_path": null
+    },
+    "name": "92 鍾無艷",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "92鍾無艷",
+    "overview": "李愛（陳松伶 飾）雖然温柔可人心地善良，卻因為醜陋的外貌而遭到了男友的拋棄，心灰意冷的李愛決定結束自己的生命，然而不僅沒有死成，還在治療之餘進行了整容手術，意外獲得了絕美的容顏。之後，李愛借住在鍾仁美（林其欣 飾）家中，和名為晉傑（鄭伊健 飾）的男子成為了鄰居。\n\n星探卓朗生（曾航生 飾）在李愛的身上看到了商機，將其包裝成為了廣告明星，沒想到李愛一炮而紅。與此同時，李愛和晉傑之間碰撞出了愛的火花，卻遭到了卓朗生的從中破壞。一對有情人在誤會之中分道揚鑣。幸運的是，李愛很快就發現了卓朗生卑鄙的面目，果斷的離開了他，卻也因此失去了事業。",
+    "popularity": 3.879,
+    "poster_path": "/tsUWd8yb5FNkbCOToJONp8KLlV9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-01-01",
+        "episode_count": 20,
+        "id": 162967,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/cnjN5jrJLC2LdRaO4dqg9h6Iek0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2265139,
+          "known_for_department": "Acting",
+          "name": "陳松伶",
+          "original_name": "陳松伶",
+          "popularity": 1.5946,
+          "profile_path": "/enhESiMfIb7fZDHXMI3kWqJLdlN.jpg",
+          "character": "",
+          "credit_id": "5fa1d5f8439be100396448c9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21909,
+          "known_for_department": "Acting",
+          "name": "鄭伊健",
+          "original_name": "鄭伊健",
+          "popularity": 2.4236,
+          "profile_path": "/dS42D99itm6n5ROUoGxJFRH802j.jpg",
+          "character": "",
+          "credit_id": "5fa1d605a097dc00385b916f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "6443864ab3f6f504f49e6028",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1369272,
+          "known_for_department": "Acting",
+          "name": "曾航生",
+          "original_name": "曾航生",
+          "popularity": 0.8795,
+          "profile_path": "/kmhu8JIJ9FWY2C84ZkcjMxFZBb2.jpg",
+          "character": "",
+          "credit_id": "64438650b3f6f504c89e6c52",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "",
+          "credit_id": "6443865605822404bf3289e6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 589746,
+          "known_for_department": "Acting",
+          "name": "陳珮珊",
+          "original_name": "陳珮珊",
+          "popularity": 0.9222,
+          "profile_path": "/hgNHUuRJRxSWC1ZIGdx0GyEuR2u.jpg",
+          "character": "",
+          "credit_id": "6443865ca06efe05eaa4669f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4021887,
+          "known_for_department": "Acting",
+          "name": "何英偉",
+          "original_name": "何英伟",
+          "popularity": 0.8269,
+          "profile_path": "/gnJBBrUHy9MXihseUeskPAuHsRK.jpg",
+          "character": "",
+          "credit_id": "6443866205822404e9328aff",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1236321,
+          "known_for_department": "Acting",
+          "name": "古巨基",
+          "original_name": "古巨基",
+          "popularity": 1.5295,
+          "profile_path": "/lp89urJq7mTcROcv7kVJVZuv27s.jpg",
+          "character": "",
+          "credit_id": "64438669651fcf02fb9d04c5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "64438674058224053d32898a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "6443867a651fcf02fb9d04d6",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 944021,
+          "known_for_department": "Acting",
+          "name": "雷宇揚",
+          "original_name": "雷宇揚",
+          "popularity": 2.6429,
+          "profile_path": "/AesaEnqIpO9e5buL5uCHhl33Iuq.jpg",
+          "character": "",
+          "credit_id": "64438680d35dea04d9fb6fec",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 148750,
+          "known_for_department": "Acting",
+          "name": "柳影虹",
+          "original_name": "Katherine Lau Ying-Hung",
+          "popularity": 0.855,
+          "profile_path": "/wKmiAlnuDjAmnwe9FVGLoLBPCsj.jpg",
+          "character": "",
+          "credit_id": "64438686d35dea04d9fb6ff2",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "6443868c05822404e9328b22",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "644386920582240495328bc5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64438697651fcf04b29d11ac",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394646,
+          "known_for_department": "Acting",
+          "name": "鄧汝超",
+          "original_name": "鄧汝超",
+          "popularity": 0.6569,
+          "profile_path": "/3XH2YXyRnbUzevyeAEPOwK158ru.jpg",
+          "character": "",
+          "credit_id": "6443869d651fcf04b29d11b1",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3444331,
+          "known_for_department": "Acting",
+          "name": "戴少民",
+          "original_name": "戴少民",
+          "popularity": 0.8145,
+          "profile_path": "/nXvUU1WBIdlT5tXOPfwHeUSkDJL.jpg",
+          "character": "",
+          "credit_id": "644386a3d35dea04d9fb7008",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "644386a9a06efe0552a46618",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4721940,
+          "known_for_department": "Writing",
+          "name": "蕭光漢",
+          "original_name": "萧光汉",
+          "popularity": 0.2182,
+          "profile_path": null,
+          "credit_id": "664910d064e340818f78d2d9",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4721940,
+          "known_for_department": "Writing",
+          "name": "蕭光漢",
+          "original_name": "萧光汉",
+          "popularity": 0.2182,
+          "profile_path": null,
+          "credit_id": "664910be9028ec1232cc0397",
+          "department": "Writing",
+          "job": "Screenstory"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "92鈡無艷",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Mark of Triumph",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

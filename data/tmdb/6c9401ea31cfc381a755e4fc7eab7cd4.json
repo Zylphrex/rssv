@@ -1,0 +1,345 @@
+{
+  "canonical_series_id": 446,
+  "title": "星空下的仁醫",
+  "english_title": "Kids' Lives Matter",
+  "normalized_key": "星空下的仁醫",
+  "md5": "6c9401ea31cfc381a755e4fc7eab7cd4",
+  "matched": true,
+  "query": "星空下的仁醫",
+  "query_source": "title",
+  "tmdb_id": 136197,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eEnbx4jtNNyc9lpD6lkD32n9juO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 136197,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "星空下的仁醫",
+        "overview": "二十年前一宗手術，令兒科專科實習醫生況叢昕與許甘楓決裂。時日過去，叢昕當上頂尖醫院的小兒外科顧問醫生，並與任職二線醫院的甘楓因一宗肝臟移植手術再次碰頭。叢昕施計令甘楓加入其精英團隊，再找上心胸肺外科醫生章以芯、外科主管麥海琪，為興建兒科中心鋪路。經歷一個個病童的生死故事，叢昕與甘楓也逐漸解開心結。此時，小兒外科醫生文柏熙、麻醉科實習醫生聯卓盈發現當年的手術牽涉重大醫療失誤，思量可要將真相揭開……",
+        "popularity": 4.9306,
+        "poster_path": "/s0hndHbD1tR5oxZsnxrRtXccOaK.jpg",
+        "first_air_date": "2021-10-18",
+        "softcore": false,
+        "name": "星空下的仁醫",
+        "vote_average": 7.2,
+        "vote_count": 6
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/eEnbx4jtNNyc9lpD6lkD32n9juO.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-10-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/kidslivesmatterhongkongversion",
+    "id": 136197,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-11-22",
+    "last_episode_to_air": {
+      "id": 3278127,
+      "name": "懷霜再與叢昕、甘楓為病人施手術",
+      "overview": "(大結局) 明珠的下屬張梓立私下找上甘楓，希望甘楓接手為霏雨做手術，然而甘楓亦對霏雨的手術毫無把握。志斌遷怒叢昕，投訴他專業失德。叢昕接受委員會聆訊，有委員挑剔他用字前言不對後語。叢昕獨自來到美詩墓前，不料遇上懷霜……甘楓逐一追查 3D 打印研究報告提及的外國醫療機構，揭發重大秘密。卓盈發現兒童院郭院長留給她的一封信，信中道出一直隱藏著的真相！懷霜自告奮勇為霏雨做手術，再次與叢昕、甘楓步進手術室……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-11-22",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 136197,
+      "still_path": "/rPzSHm7ybZbhLpsi3UZELr1z1qK.jpg"
+    },
+    "name": "星空下的仁醫",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "星空下的仁醫",
+    "overview": "二十年前一宗手術，令兒科專科實習醫生況叢昕與許甘楓決裂。時日過去，叢昕當上頂尖醫院的小兒外科顧問醫生，並與任職二線醫院的甘楓因一宗肝臟移植手術再次碰頭。叢昕施計令甘楓加入其精英團隊，再找上心胸肺外科醫生章以芯、外科主管麥海琪，為興建兒科中心鋪路。經歷一個個病童的生死故事，叢昕與甘楓也逐漸解開心結。此時，小兒外科醫生文柏熙、麻醉科實習醫生聯卓盈發現當年的手術牽涉重大醫療失誤，思量可要將真相揭開……",
+    "popularity": 4.9306,
+    "poster_path": "/s0hndHbD1tR5oxZsnxrRtXccOaK.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-10-17",
+        "episode_count": 1,
+        "id": 218365,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-10-19",
+        "episode_count": 25,
+        "id": 215318,
+        "name": "星空下的仁醫",
+        "overview": "",
+        "poster_path": "/tPRblgSFPEwPfRnGT0Zh4Q0AjUc.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.2,
+    "vote_count": 6,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Amos  Fong Chung-yan",
+          "credit_id": "616510d6d18fb900432c63b6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Johnathan Hui Kam-fung",
+          "credit_id": "616510ed50733c0042f87c16",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146654,
+          "known_for_department": "Acting",
+          "name": "鐘嘉欣",
+          "original_name": "鐘嘉欣",
+          "popularity": 1.7664,
+          "profile_path": "/ao0Hei6czNVCJq1m8n0lRFk9SqG.jpg",
+          "character": "Eman Cheung Yee-sum",
+          "credit_id": "616511036728a80029378009",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "Kay Mak Hoi-kei",
+          "credit_id": "6165113750733c002ab62787",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Max Man Pak-hei",
+          "credit_id": "6165114a23851300614c6c18",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196089,
+          "known_for_department": "Acting",
+          "name": "張寶兒",
+          "original_name": "張寶兒",
+          "popularity": 0.903,
+          "profile_path": "/qZ9L2x0bcN6qQuV3sltsKnAz5sv.jpg",
+          "character": "Can Lin Cheuk-ying",
+          "credit_id": "61651163d18fb900639fce32",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 108831,
+          "known_for_department": "Acting",
+          "name": "海俊傑",
+          "original_name": "海俊傑",
+          "popularity": 1.075,
+          "profile_path": "/tdmYExDYvgtSnHVChV6NXYqmEwQ.jpg",
+          "character": "Paul Chow Chun-yiu",
+          "credit_id": "61a408870486380091a3fd71",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224061,
+          "known_for_department": "Acting",
+          "name": "郭少芸",
+          "original_name": "郭少芸",
+          "popularity": 1.5441,
+          "profile_path": "/i5btRoMKhoryszsC6Nd5KHIkLmD.jpg",
+          "character": "Joey Kwok Bo-ying",
+          "credit_id": "61a40899a3d027008503964d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "Esther Yu Chi-wa",
+          "credit_id": "61a408edbe4b360098728a36",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6107517,
+          "known_for_department": "Writing",
+          "name": "黃安培",
+          "original_name": "Anson Wong On-Pui",
+          "popularity": 0.1318,
+          "profile_path": null,
+          "credit_id": "69cb5ff1a4b966bb25abbac8",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt22007744",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 411282,
+      "tvrage_id": null,
+      "wikidata_id": "Q97299852",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BR",
+          "title": "As Vidas das Crianças Importam",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "星空下的仁医",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "星空下的仁医 2021",
+          "type": "连续剧"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Er Ke Yi Sheng",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Kids' Lives Matter",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "兒科醫生",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "星空下的仁醫",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Детские жизни важнее всего",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

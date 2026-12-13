@@ -1,0 +1,346 @@
+{
+  "canonical_series_id": 1108,
+  "title": "法網群英",
+  "english_title": "The Men of Justice",
+  "normalized_key": "法網群英",
+  "md5": "ca4d5e80d84d5dbc86156504eaa51a62",
+  "matched": true,
+  "query": "法網群英",
+  "query_source": "title",
+  "tmdb_id": 107991,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2OhPDvuTghRUdSOuvhLNe99Ejdk.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 107991,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "法網群英",
+        "overview": "正義與邪惡，警方、法律與犯罪，這永恆的主題藉由法網羣英眾生相向我們展示開來。\n\n作為刑事檢控科高級監控官的方誌浩（吳啟華 飾）是個極度有原則，對工作極度上進，因為曾經一起失誤，讓他更加不能坐視不管不公不義之事，被譽為未來法界的一把手。在和警方配合的調查中，智浩也越來越深陷其中；長年卧底楊偉森（呂頌賢 飾）幾乎沒有當過一天警察，在黑社會摸爬滾打的偉森，起初以為自己能夠掌控一切，但隨著卧底的深入，自己的身份癒發模糊，這讓他彷徨和痛苦。而黑社會的總總糾紛和不知他身份的警察、檢察官、律師等的壓力，讓偉森深陷迷潭。除此之外，警界、律師、法醫等都是各類刑事案件的組成部分，各路人馬紛紛登場，只為尋求真相。",
+        "popularity": 7.4136,
+        "poster_path": "/lnlAkvfyoqQnmxbZa51w134dpXE.jpg",
+        "first_air_date": "2010-07-26",
+        "softcore": false,
+        "name": "法網群英",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2OhPDvuTghRUdSOuvhLNe99Ejdk.jpg",
+    "created_by": [
+      {
+        "id": 2061967,
+        "credit_id": "6446314aa06efe3a54a4be4b",
+        "name": "鄧特希",
+        "original_name": "鄧特希",
+        "gender": 2,
+        "profile_path": "/kCHlN92jDdvHwAZWd3Nk9DMyXlY.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2010-07-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "",
+    "id": 107991,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2010-09-10",
+    "last_episode_to_air": {
+      "id": 2447225,
+      "name": "第 35 集",
+      "overview": "林美琪在庭上提出的所有證據，都被李頌雲輕易地一一駁斥，李頌雲最終被無罪釋放是意料之內的事。華展棠的案件得到圓滿解決後，林美琪與女兒的關係在華展棠的開導下也得到明顯改善，鐘健鏗從外地回來，為與林美琪見面而費盡心思，二人也重修於好。當蒙至善在鑑證科手上得到證實，李紅宙肯定就是殺害了多名女子的聯橫殺手，她決定要讓李紅宙知道他的身份已被揭發，目的是要令他陷於一個兩難的局面，如果李紅宙要殺人滅口加害蒙至善，他就要面對蒙至善可能早已設下的圈套，殺害她無疑就是將證據公諸於世，但要是蒙至善仍活著，自己也難逃法網。孫明華再次失蹤，因為楊偉森發現她有多本的日記，記錄了她身邊的人鮮為人知的隱私，楊偉森只是希望盡最後一次努力向孫明華瞭解，如果有任何關於自己的日記在她身上，希望孫明華能交出，已失去記憶的孫明華其實從來沒有任何對楊偉森不利的證據，雖然楊偉森最終也相信孫明華不會對自己有任何威脅，但孫明華就在楊偉森打發她離開的時候，不慎墮樓，釀成意外；愧疚萬分的楊偉森決定收手，前往警局自首。心痛不已的方智浩作出一個讓所有人都一定感到意外的決定，他決定以法律以外的方式槍殺楊偉森。可是在最後關頭，向來奉信法律公義的方智浩內心出現了強烈掙紮。究竟，他會否對楊偉森開槍呢？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-09-10",
+      "episode_number": 35,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 107991,
+      "still_path": null
+    },
+    "name": "法網群英",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 35,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "法網群英",
+    "overview": "正義與邪惡，警方、法律與犯罪，這永恆的主題藉由法網羣英眾生相向我們展示開來。\n\n作為刑事檢控科高級監控官的方誌浩（吳啟華 飾）是個極度有原則，對工作極度上進，因為曾經一起失誤，讓他更加不能坐視不管不公不義之事，被譽為未來法界的一把手。在和警方配合的調查中，智浩也越來越深陷其中；長年卧底楊偉森（呂頌賢 飾）幾乎沒有當過一天警察，在黑社會摸爬滾打的偉森，起初以為自己能夠掌控一切，但隨著卧底的深入，自己的身份癒發模糊，這讓他彷徨和痛苦。而黑社會的總總糾紛和不知他身份的警察、檢察官、律師等的壓力，讓偉森深陷迷潭。除此之外，警界、律師、法醫等都是各類刑事案件的組成部分，各路人馬紛紛登場，只為尋求真相。",
+    "popularity": 7.4136,
+    "poster_path": "/lnlAkvfyoqQnmxbZa51w134dpXE.jpg",
+    "production_companies": [
+      {
+        "id": 140985,
+        "logo_path": null,
+        "name": "邓特希工作室有限公司",
+        "origin_country": ""
+      },
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2010-07-26",
+        "episode_count": 35,
+        "id": 160015,
+        "name": "第 1 季",
+        "overview": "正義與邪惡，警方、法律與犯罪，這永恆的主題藉由法網羣英眾生相向我們展示開來。\n\n作為刑事檢控科高級監控官的方誌浩（吳啟華 飾）是個極度有原則，對工作極度上進，因為曾經一起失誤，讓他更加不能坐視不管不公不義之事，被譽為未來法界的一把手。在和警方配合的調查中，智浩也越來越深陷其中；長年卧底楊偉森（呂頌賢 飾）幾乎沒有當過一天警察，在黑社會摸爬滾打的偉森，起初以為自己能夠掌控一切，但隨著卧底的深入，自己的身份癒發模糊，這讓他彷徨和痛苦。而黑社會的總總糾紛和不知他身份的警察、檢察官、律師等的壓力，讓偉森深陷迷潭。除此之外，警界、律師、法醫等都是各類刑事案件的組成部分，各路人馬紛紛登場，只為尋求真相。",
+        "poster_path": "/uhNvMi9NnPwpK3mrGzoSfjG7Fro.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "方智浩",
+          "credit_id": "5f72c35de4b5760038ea6f09",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "林美琪",
+          "credit_id": "60609287746457002895f40f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 223915,
+          "known_for_department": "Acting",
+          "name": "呂頌賢",
+          "original_name": "呂頌賢",
+          "popularity": 2.0205,
+          "profile_path": "/yumQULnmz9fOYnBFafX0ufKIs41.jpg",
+          "character": "杨伟森",
+          "credit_id": "606093041f98d1006aacc6eb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "周国权",
+          "credit_id": "6060933c1f98d10028c4e0e9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "汤家明",
+          "credit_id": "61359fc907a808008bd9aaa1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1191930,
+          "known_for_department": "Acting",
+          "name": "萬綺雯",
+          "original_name": "萬綺雯",
+          "popularity": 1.9404,
+          "profile_path": "/psgy9zBVkitGqsUWxU3HDXVs8LL.jpg",
+          "character": "",
+          "credit_id": "6139afa24142910061063089",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "",
+          "credit_id": "6139af925258ae0044a8aba2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415241,
+          "known_for_department": "Acting",
+          "name": "陳少霞",
+          "original_name": "陳少霞",
+          "popularity": 0.9153,
+          "profile_path": "/2owQ2KC7FxqeI1xWbfZwomsWbjF.jpg",
+          "character": "",
+          "credit_id": "68ca1f8b1d477ae38113f46e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25251,
+          "known_for_department": "Acting",
+          "name": "林雪",
+          "original_name": "林雪",
+          "popularity": 4.6831,
+          "profile_path": "/oX3TgMGXBR1dCcOGs9llrL6E8O6.jpg",
+          "character": "",
+          "credit_id": "68ca1f9cb6efe0a14fde818e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "68ca1fa8b7979703bc13f431",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1624824,
+          "known_for_department": "Acting",
+          "name": "陳嘉輝",
+          "original_name": "陳嘉輝",
+          "popularity": 1.3511,
+          "profile_path": "/r2ocfvzwvBZBrYMmF6uOqDRwvd7.jpg",
+          "character": "",
+          "credit_id": "68ca1fb80fce5077fc13f477",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139045,
+          "known_for_department": "Acting",
+          "name": "吳廷燁",
+          "original_name": "吳廷燁",
+          "popularity": 1.516,
+          "profile_path": "/m5xPhFT6li4ZasJzVAZAgBWnPw3.jpg",
+          "character": "",
+          "credit_id": "68ca1fc6bfe03d33bb1f202a",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "",
+          "credit_id": "68ca2013fa72b626281f205f",
+          "order": 12
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt2041224",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 180251,
+      "tvrage_id": null,
+      "wikidata_id": "Q430631",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

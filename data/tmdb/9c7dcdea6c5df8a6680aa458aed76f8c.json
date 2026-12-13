@@ -1,0 +1,358 @@
+{
+  "canonical_series_id": 118,
+  "title": "使徒行者",
+  "english_title": "Line Walker",
+  "normalized_key": "使徒行者",
+  "md5": "9c7dcdea6c5df8a6680aa458aed76f8c",
+  "matched": true,
+  "query": "使徒行者",
+  "query_source": "title",
+  "tmdb_id": 75117,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i6JaMTEKZ4t0yyWNDvQ96l4PKO1.jpg",
+        "genre_ids": [
+          80
+        ],
+        "id": 75117,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "使徒行者",
+        "overview": "丁小嘉（佘詩曼 飾）成長於砵蘭街，被三名妓女撫養長大，養成一身江湖習氣。她投考警察後，被刑事情報科總督察康道行（歐瑞偉 飾）委派為臥底，在砵蘭街經營沐足店掩飾身份。康道行因查出警隊內部害群之馬而被滅口，臨死前將包括小嘉在內的五名臥底資料全部刪除。刑事情報科總督察卓凱（苗僑偉 飾）以新接頭人身份聯絡小嘉，希望她協助尋回其他四名下落不明的臥底。\n\n小嘉混入薛家強（林峯 飾）的外圍集團做「艇仔」，憑聰明機警助家強迅速上位，更與好兄弟張木榮（梁烈唯 飾）等人逐漸熟絡。另一邊廂，黑幫大佬覃歡喜（許紹雄 飾）出獄，攜財技高手連浩勤（沈震軒 飾）強勢回歸。小嘉、家強、浩勤三人先後成為歡喜的左右手，勢力版圖由此改寫。與此同時，卓凱發現黑白兩道背後存在更大的黑影，警隊內部亦有黑警作祟，調查過程中更與ICAC調查員莫羨昕（陳敏之 飾）及其姊莫羨晴（江美儀 飾）產生交集。\n\n卓凱掌握情報，得知歡喜之上還有一名幕後金主，要求小嘉變節，借家強、浩勤等人的力量對付視自己如親女的歡喜。面對情義兩難的抉擇，小嘉最終能否找回所有臥底，揪出警隊內鬼？",
+        "popularity": 20.8742,
+        "poster_path": "/rjewLBbYQ9zK3mvsqgagbZqyYv8.jpg",
+        "first_air_date": "2014-08-25",
+        "softcore": false,
+        "name": "使徒行者",
+        "vote_average": 7.8,
+        "vote_count": 17
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 317477,
+        "origin_country": [
+          "HK",
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "使徒行者3",
+        "overview": "　　臥底警員薛家強／爆Seed（林峯 飾）完成三年臥底任務後，選擇返回香港並開設了一家沐足店，以此作為繼續蒐集情報的基地。前臥底聯絡員卓凱（苗僑偉 飾）因槍傷黑幫主腦入獄三年，刑滿後開咖啡店度日。然而，刑事情報科的總督察章紀孜（黃智雯 飾）卻對卓凱（苗僑偉 飾）出獄後的行為產生了懷疑，認為他可能已投身黑道，因此對卓凱進行了全方位的監視。\n\n　　在此期間，家強和卓凱不慎被捲入了一起器官販賣案件。於是，他們聯手女臥底竇亞希（蔡思貝 飾）和保安局的調查官韋作榮（馬國明 飾），成功摧毀了這個涉案的犯罪集團。此後，保安局決定新成立一個安全情報機構，並力邀徐天堂（袁偉豪 飾）加入，由他來接管刑事情報科的相關工作。\n\n　　另一方面，覃歡喜（許紹雄 飾）在大難不死後，開始秘密地調查某個社團的隱秘。而這個神秘社團竟然是由長興已故首領魏德信（陳豪 飾）的弟弟魏德禮（馬國明 飾）所創立，他正精心策劃著一場陰謀，意圖對家強、卓凱等人實施報復。",
+        "popularity": 3.3139,
+        "poster_path": "/jmAsjYZZk95C5yg25FzJ3iqKXnD.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "使徒行者3",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/i6JaMTEKZ4t0yyWNDvQ96l4PKO1.jpg",
+    "created_by": [
+      {
+        "id": 130317,
+        "credit_id": "5a260846c3a3680b9a0f1cff",
+        "name": "梁家樹",
+        "original_name": "Tommy Leung Ga-Shu",
+        "gender": 0,
+        "profile_path": "/zxJkmUxpPacnEp5I2TCArzjKCuP.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2014-08-25",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/linewalker0003_122338/Line-Walker/",
+    "id": 75117,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-12-01",
+    "last_episode_to_air": {
+      "id": 2487292,
+      "name": "黑白無間終極對決",
+      "overview": "(大結局) 紀孜裝作相信作榮，藉機奪去證據簿。卓凱和家強憑著證據簿説服高官、富豪自首，作榮遭通緝。作榮求韋傑助他逃亡，誤以為被出賣，開槍擊斃韋傑。卓凱等人尋至，雙方展開槍戰，最後家強與作榮對峙。作榮以小嘉消息作餌，要脅家強放走他……浩洋之父跌倒重傷，亞希助浩洋見他最後一面，還承諾會守候浩洋。卓凱答應以顧問身份助刑事情報科重組，歡喜與天堂則決定浪跡天涯。家強探訪獄中一名殺手，他聲稱知道小嘉下落……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-12-01",
+      "episode_number": 37,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 3,
+      "show_id": 75117,
+      "still_path": "/mzFQv6oa5enuqyafq2YQnYmqwBK.jpg"
+    },
+    "name": "使徒行者",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 98,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "使徒行者",
+    "overview": "丁小嘉（佘詩曼 飾）成長於砵蘭街，被三名妓女撫養長大，養成一身江湖習氣。她投考警察後，被刑事情報科總督察康道行（歐瑞偉 飾）委派為臥底，在砵蘭街經營沐足店掩飾身份。康道行因查出警隊內部害群之馬而被滅口，臨死前將包括小嘉在內的五名臥底資料全部刪除。刑事情報科總督察卓凱（苗僑偉 飾）以新接頭人身份聯絡小嘉，希望她協助尋回其他四名下落不明的臥底。\n\n小嘉混入薛家強（林峯 飾）的外圍集團做「艇仔」，憑聰明機警助家強迅速上位，更與好兄弟張木榮（梁烈唯 飾）等人逐漸熟絡。另一邊廂，黑幫大佬覃歡喜（許紹雄 飾）出獄，攜財技高手連浩勤（沈震軒 飾）強勢回歸。小嘉、家強、浩勤三人先後成為歡喜的左右手，勢力版圖由此改寫。與此同時，卓凱發現黑白兩道背後存在更大的黑影，警隊內部亦有黑警作祟，調查過程中更與ICAC調查員莫羨昕（陳敏之 飾）及其姊莫羨晴（江美儀 飾）產生交集。\n\n卓凱掌握情報，得知歡喜之上還有一名幕後金主，要求小嘉變節，借家強、浩勤等人的力量對付視自己如親女的歡喜。面對情義兩難的抉擇，小嘉最終能否找回所有臥底，揪出警隊內鬼？",
+    "popularity": 20.8742,
+    "poster_path": "/rjewLBbYQ9zK3mvsqgagbZqyYv8.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2014-08-25",
+        "episode_count": 31,
+        "id": 105568,
+        "name": "使徒行者",
+        "overview": "出身香港社會最底層的丁小嘉在考上警察後，又以卧底的身份重回魚龍混雜的砵蘭街，替 CID 督查康道行蒐集情報。誰知在追查三合會頭目遊達富的犯罪事實過程中，道行意外遇害身亡。他在臨死前為防止手下卧底人員身份曝露，而刪除了包括小嘉在內等五名卧底的紀錄。在此之後，道行的同袍刑事情報科總督察卓凱聯系到小嘉，希望其能協助找到其他四名卧底，並掌握外圍賭博集團的犯罪證據。在此之後，小嘉和賭博集團的得力幹將薛家強發生交集，更由此陷入警方與犯罪團夥、黑幫組織之間的聯番對決和火並之中，由此上演了一段令人拍案叫絕的卧底傳奇……",
+        "poster_path": "/sJ5b7wqNu8U9og3nDiefhMdNKJz.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-09-18",
+        "episode_count": 30,
+        "id": 95428,
+        "name": "使徒行者 2",
+        "overview": "《使徒行者 2》（英文：Line Walker : The Prelude）係香港電視廣播有限公司製作嘅電視劇，由苗僑偉、陳豪、宣萱、袁偉豪、周柏豪同黃翠如演出，係《使徒行者》嘅前傳。套劇用警察卧底做主題。套劇由 2017 年 9 月 18 號到 10 月 27 號逢禮拜一到五晚上 20:00 喺騰訊視頻播映普通話配音及粵語原聲版本（每日更新一集，VIP 用戶提前睇到下週五更新，PC 端同埋平板端用戶可提前一個鐘收睇）；同日晚上 21:30－22:30 喺翡翠台播映粵語原聲版。",
+        "poster_path": "/6s6NIrWsUF91MW3UspIMRRMICQX.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-10-12",
+        "episode_count": 37,
+        "id": 120700,
+        "name": "使徒行者 3",
+        "overview": "傳奇卧底薛家強歸來，發現世界天翻地覆。昔日如師如友的搭檔卓凱疑似變節，空降上司韋作榮作風強硬。敵友難分，關係錯綜，一場關乎每個人安危的對決，正癒演癒烈！",
+        "poster_path": "/qL45aMPyRJTILMCRfueOX95J9jV.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 17,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "Cheuk Hoi",
+          "credit_id": "5a26048a92514103260ec655",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Chum Foon-hei",
+          "credit_id": "5c905008c3a36861194fb452",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Chui Tin-tong",
+          "credit_id": "5c904e670e0a2612ed59cc6b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "Cheng Suk-mui",
+          "credit_id": "5c904e74c3a3682ece4c946f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 89409,
+          "known_for_department": "Acting",
+          "name": "林峯",
+          "original_name": "林峯",
+          "popularity": 3.5035,
+          "profile_path": "/lNISOqYpD3XplofEtrX7Y1E1f46.jpg",
+          "character": "Sit Ka-keung (Bao Seed)",
+          "credit_id": "5a2604ab0e0a264cc80ee18f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Ngai Tak-lai / Wai Cho-wing",
+          "credit_id": "5dcc77d4b042280014c6c0e8",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255464,
+          "known_for_department": "Acting",
+          "name": "黃智雯",
+          "original_name": "黃智雯",
+          "popularity": 1.6144,
+          "profile_path": "/hK69LsDU6G1EHtiwPEpf7BYV0e.jpg",
+          "character": "Tseung Kei-tsz (Madam G)",
+          "credit_id": "64bc5c14eb79c200ff9cc706",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Tau A-hei",
+          "credit_id": "690057345ff7b06155bbf960",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Pong Ho-yeung",
+          "credit_id": "690057535ff7b06155bbf963",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt4089772",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 284877,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "使徒行者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "使徒行者 2014",
+          "type": "连续剧"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Line Walker",
+          "type": "剧情 / 爱情 / 犯罪"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Line Walker Men",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

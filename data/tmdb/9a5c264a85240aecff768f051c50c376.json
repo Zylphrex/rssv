@@ -1,0 +1,373 @@
+{
+  "canonical_series_id": 34,
+  "title": "酒店風雲",
+  "english_title": "Revolving Doors of Vengeance",
+  "normalized_key": "酒店風雲",
+  "md5": "9a5c264a85240aecff768f051c50c376",
+  "matched": true,
+  "query": "酒店風雲",
+  "query_source": "title",
+  "tmdb_id": 1110,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmWVtiamTVnZbj5Lp5ffOy0CWRm.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1110,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "酒店風雲",
+        "overview": "王氏家族經營五星級酒店集團，話事人王玉廷（劉丹 飾）有三個兒子：長子啟業（蔡子健 飾）優柔寡斷，受妻子葉茱莉（楊婉儀 飾）及舅父鄭永發（姜大衞 飾）擺佈；次子啟志（莫家堯 飾）好大喜功，無心酒店；三子啟傑（吳卓羲 飾）反叛暴躁，與家人關係惡劣。玉廷突然身亡，眾人爭奪遺產之際，發現玉廷已將名下酒店股份賣給高峯（馬德鐘 飾）。高峯成為酒店最大股東，並支持啟傑母子爭奪家產，實則高峯是為父報仇，意圖奪回父親應有的一切。啟傑憤怒，立誓繼承父志，與高峯對抗。\n\n原來高峯是受玉廷生前委託，以「敵人」身份入主酒店，逼令三兄弟團結。但啟傑公開高峯曾犯行騙罪的舊事，令高峯融資失敗。高峯不甘，決定不再依玉廷遺願，要與啟傑一決高下。啟傑急於求成，隱瞞債項搞上市，遭破壞後竟出賣女友李開心（官恩娜 飾）的兄長李開朗（羅貫峯 飾）。開心痛心，與啟傑決裂。高峯誤認公關經理顧碧琦（郭可盈 飾）曾與自己有一夜情，對她心生欣賞，而碧琦實為鄭永發安插的棋子。永發從高峯手中奪得大部分股份，高峯投靠永發欲聯手趕走啟傑三兄弟，卻不知自己已掉入高峯與啟傑佈下的陷阱。一場酒店風雲，再次展開。",
+        "popularity": 7.788,
+        "poster_path": "/Abv4DAjDFONKoIHazJCnpNxUiFU.jpg",
+        "first_air_date": "2005-08-15",
+        "softcore": false,
+        "name": "酒店風雲",
+        "vote_average": 5.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dmWVtiamTVnZbj5Lp5ffOy0CWRm.jpg",
+    "created_by": [
+      {
+        "id": 1251225,
+        "credit_id": "5ddfaf780cd446001431aaec",
+        "name": "潘嘉德",
+        "original_name": "潘嘉德",
+        "gender": 2,
+        "profile_path": "/avo9VJEvk2KhI8i6nrFLvU2edPS.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2005-08-15",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/revolvingdoorsofvengeance0001_115541/REVOLVING-DOORS-OF-VENGEANCE/",
+    "id": 1110,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-09-23",
+    "last_episode_to_air": {
+      "id": 56791,
+      "name": "高峯集資 國祥不滿",
+      "overview": "江湖傳言啟傑三兄弟找西丹儲妃支持，投得大嶼山新地皮作興建夢幻樂園，高峯瞞著永發集資爭奪，此事令國祥大為不滿，二人反目；剛巧此事全被永發聽到，永發私下拉攏國祥協助，國祥答應。\n\n永發得國祥之助，成功拉攏新加坡財團注資，還將皇廷股份作銀行按揭集資十二億，終投得大嶼山新地皮，好讓興建他夢想中的酒店皇國；但正當他籌措滿志之時，啟傑致電給他，竟説為他準備了一個祝捷會。\n\n事情最終得以完滿解決，可兒有感半生時間在計算別人，自己最終卻一無所獲。國祥出現，並説願意照顧他一生一世，可兒感動，決定選擇與國祥廝守一輩子。\n\n一年過後，啟傑在酒店界已經無人不識，更被選為「世界十大酒店風雲人物」，成就非凡，而且更打算和開心結婚，而已完成任務的高峯卻功成身退，在旺區中開設一間西餐廳，以專買頂級紅酒為招徠，緊守與碧琦的另一個美麗承諾。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-09-23",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 1110,
+      "still_path": "/sgdPPn34L84JtdaDRN661fUTQ9e.jpg"
+    },
+    "name": "酒店風雲",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "酒店風雲",
+    "overview": "王氏家族經營五星級酒店集團，話事人王玉廷（劉丹 飾）有三個兒子：長子啟業（蔡子健 飾）優柔寡斷，受妻子葉茱莉（楊婉儀 飾）及舅父鄭永發（姜大衞 飾）擺佈；次子啟志（莫家堯 飾）好大喜功，無心酒店；三子啟傑（吳卓羲 飾）反叛暴躁，與家人關係惡劣。玉廷突然身亡，眾人爭奪遺產之際，發現玉廷已將名下酒店股份賣給高峯（馬德鐘 飾）。高峯成為酒店最大股東，並支持啟傑母子爭奪家產，實則高峯是為父報仇，意圖奪回父親應有的一切。啟傑憤怒，立誓繼承父志，與高峯對抗。\n\n原來高峯是受玉廷生前委託，以「敵人」身份入主酒店，逼令三兄弟團結。但啟傑公開高峯曾犯行騙罪的舊事，令高峯融資失敗。高峯不甘，決定不再依玉廷遺願，要與啟傑一決高下。啟傑急於求成，隱瞞債項搞上市，遭破壞後竟出賣女友李開心（官恩娜 飾）的兄長李開朗（羅貫峯 飾）。開心痛心，與啟傑決裂。高峯誤認公關經理顧碧琦（郭可盈 飾）曾與自己有一夜情，對她心生欣賞，而碧琦實為鄭永發安插的棋子。永發從高峯手中奪得大部分股份，高峯投靠永發欲聯手趕走啟傑三兄弟，卻不知自己已掉入高峯與啟傑佈下的陷阱。一場酒店風雲，再次展開。",
+    "popularity": 7.788,
+    "poster_path": "/Abv4DAjDFONKoIHazJCnpNxUiFU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-08-15",
+        "episode_count": 30,
+        "id": 3105,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/yGkSM3zMYDu5dPkZd5t8mes8DPI.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "Wong Kai-Kit",
+          "credit_id": "5254168519c295794037df10",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Ko Fung (Martin)",
+          "credit_id": "5254168619c295794037df22",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222248,
+          "known_for_department": "Acting",
+          "name": "郭可盈",
+          "original_name": "郭可盈",
+          "popularity": 1.735,
+          "profile_path": "/aHAGGlVjwNPZ82Log9xPKY4d99Z.jpg",
+          "character": "Koo Bik-Kei (Becky)",
+          "credit_id": "5254168419c295794037defe",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Cheng Wing-Fat (Fred)",
+          "credit_id": "5ddfb1b40cd446001431afae",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 118746,
+          "known_for_department": "Acting",
+          "name": "官恩娜",
+          "original_name": "官恩娜",
+          "popularity": 0.8738,
+          "profile_path": "/tXmwChanu1iDZyjyL36bE7i9lwf.jpg",
+          "character": "Lee Hoi-Sum (Happy)",
+          "credit_id": "5ddfb19563e6fb001444ada5",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Cheng Hor-Yee (Chloe)",
+          "credit_id": "5ddfb1a663e6fb001444ade0",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238939,
+          "known_for_department": "Acting",
+          "name": "蔡子健",
+          "original_name": "蔡子健",
+          "popularity": 0.9797,
+          "profile_path": "/z7KjfOqnNG59Pc3K5RyvCDtGp4l.jpg",
+          "character": "Wong Kai-Yip",
+          "credit_id": "5ddfb0a53faba000130631dd",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187925,
+          "known_for_department": "Acting",
+          "name": "莫家堯",
+          "original_name": "莫家堯",
+          "popularity": 0.9911,
+          "profile_path": "/mqxT6ZeRwleXsfsk44pA1a28uDf.jpg",
+          "character": "Wong Kai Chi",
+          "credit_id": "67ced5c02794b0d5982abde3",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "Ho Kit-Wan",
+          "credit_id": "5ddfb0b13faba000190623d2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "Mark Long Gok Cheung",
+          "credit_id": "67ced698f9a48698e2e30841",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "Ng Gam-Kuen",
+          "credit_id": "5ddfb1d063e6fb001444ae6b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147123,
+          "known_for_department": "Acting",
+          "name": "盧海鵬",
+          "original_name": "盧海鵬",
+          "popularity": 2.4748,
+          "profile_path": "/r6dBIn3EjPSLk0ojAOtnk9u2pL0.jpg",
+          "character": "Chan Dai-Hoi / Ko San",
+          "credit_id": "5ddfb08563e6fb001444ab90",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "Lam Shuet-Hing",
+          "credit_id": "61ca1f7ba055ef0044061442",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "Wong Yuk-Ting",
+          "credit_id": "5ddfb0bdc51acd0015f311e6",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1251225,
+          "known_for_department": "Creator",
+          "name": "潘嘉德",
+          "original_name": "潘嘉德",
+          "popularity": 0.7242,
+          "profile_path": "/avo9VJEvk2KhI8i6nrFLvU2edPS.jpg",
+          "credit_id": "5ddfaf890cd446001232266b",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0855325",
+      "freebase_mid": "/m/0dgpkf",
+      "freebase_id": "/en/revolving_doors_of_vengeance",
+      "tvdb_id": 102151,
+      "tvrage_id": null,
+      "wikidata_id": "Q838141",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Revolving Doors of Vengeance",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Chow dim fung wan",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "canonical_series_id": 343,
+  "title": "過客",
+  "english_title": "The Lonely Hunter (1981)",
+  "normalized_key": "過客",
+  "md5": "3be549cb7de303591142d084c5f1ae11",
+  "matched": true,
+  "query": "過客",
+  "query_source": "title",
+  "tmdb_id": 109116,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fnteogCezr5622JALs0JTFT04eQ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109116,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "過客",
+        "overview": "19 歲的黃日華就拍了第一部電視劇《過客》(1981)，而且僅憑這部電視劇就迅速走紅香港，這是一個奇跡。他演的那個角色本來是為周潤發度身定做的。可惜，當時已經是\"無線\"一哥的周潤發正在和\"無線\"上層鬧別扭，將這個角色拱手讓給了岌岌無名的黃日華，誰知黃日華竟憑這一部戲一下走紅起來。據説在這出戲裏扮相英俊的黃日華迷倒了全港相當一批女孩，包括張曼玉、劉嘉玲後來都承認當年都因為看了《過客》而把黃日華視為自己的偶像。\n\n《過客》的劇情是非常嚴謹，故事情節拓大起伏，非常吸引人，值得一看。故事結局當然是家仇得報，同女友雙宿雙飛。",
+        "popularity": 5.9816,
+        "poster_path": "/s5ftf3H3CkxcRiTjmCMlil8JBOg.jpg",
+        "first_air_date": "1981-02-09",
+        "softcore": false,
+        "name": "過客",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wrnQkulna6CYzW2dMGpvGIaxOzE.jpg",
+        "genre_ids": [],
+        "id": 324840,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "過客 (數碼修復版)",
+        "overview": "",
+        "popularity": 3.4492,
+        "poster_path": "/sKb9WrS0yRQ5lFO2execiazaXTS.jpg",
+        "first_air_date": "1981-02-09",
+        "softcore": false,
+        "name": "過客 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fnteogCezr5622JALs0JTFT04eQ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1981-02-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/lonelyhunterthe0004_137002/THE-LONELY-HUNTER/",
+    "id": 109116,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1981-03-13",
+    "last_episode_to_air": {
+      "id": 2496055,
+      "name": "第 25 集",
+      "overview": "管四在經過這一番勝利的行動，神智極為興奮，加上思念管鳳之故，便一道暈倒在玉瑩家中，這原本是殺掉管四的好機會，但玉瑩不特沒有將管四殺死，而且還不打算逃走，只是收起了管四的飛刀，因為玉瑩想勸服管四與李棠和解以前的恩恩怨怨，可是管四不肯如此就範，還毆打玉瑩，幸好有一家過路人到來要求玉瑩給豫地方他們歇腳，才停息了管四的瘋狂行為，精神亦漸漸地回復正常，玉瑩就趁著這個機會，再次説服管四與李棠和解，管四終於也點頭答應。當李棠接到線人報訊管四要會晤自己之後，李棠就開始醒覺當日歐陽剛向自己懺悔全是真心真意，李棠就決定到醫院中幫助歐陽剛脱離痛苦。因為醫生已鑑定了歐陽剛是無法救治，只是在痛苦中等候死亡。李棠走進歐陽剛病房，在經得歐陽剛同意下把氧氣喉扯斷。\n\n李棠到達管四約定的地方，看見管四與玉瑩同在一起，管四突然一手按住玉瑩，李棠誤會他想殺掉玉瑩，聯忙開槍，一顆子彈在管四的胸口穿過。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1981-03-13",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 49,
+      "season_number": 1,
+      "show_id": 109116,
+      "still_path": null
+    },
+    "name": "過客",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "過客",
+    "overview": "19 歲的黃日華就拍了第一部電視劇《過客》(1981)，而且僅憑這部電視劇就迅速走紅香港，這是一個奇跡。他演的那個角色本來是為周潤發度身定做的。可惜，當時已經是\"無線\"一哥的周潤發正在和\"無線\"上層鬧別扭，將這個角色拱手讓給了岌岌無名的黃日華，誰知黃日華竟憑這一部戲一下走紅起來。據説在這出戲裏扮相英俊的黃日華迷倒了全港相當一批女孩，包括張曼玉、劉嘉玲後來都承認當年都因為看了《過客》而把黃日華視為自己的偶像。\n\n《過客》的劇情是非常嚴謹，故事情節拓大起伏，非常吸引人，值得一看。故事結局當然是家仇得報，同女友雙宿雙飛。",
+    "popularity": 5.9816,
+    "poster_path": "/s5ftf3H3CkxcRiTjmCMlil8JBOg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1981-02-09",
+        "episode_count": 25,
+        "id": 161731,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/kUsksDXEh6lD03LxBUN7a78iO3X.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5fa4b0c9c68b69003e9f5ed3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "",
+          "credit_id": "5fa4b0d234e1520042744783",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227778,
+          "known_for_department": "Acting",
+          "name": "鄭裕玲",
+          "original_name": "鄭裕玲",
+          "popularity": 2.9991,
+          "profile_path": "/fnbJTW1jf93T8pexvjWNjOxW3gq.jpg",
+          "character": "",
+          "credit_id": "5fa4b0dc519bbb003e4f2e31",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1275566,
+          "known_for_department": "Acting",
+          "name": "楊群",
+          "original_name": "杨群",
+          "popularity": 1.6956,
+          "profile_path": "/hCV7WHaFBilChWgiQhSGX8ugwZs.jpg",
+          "character": "",
+          "credit_id": "642e9b39158c8501263ac0bb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "642e9b4458361b0077b8e296",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415248,
+          "known_for_department": "Acting",
+          "name": "上官玉",
+          "original_name": "上官玉",
+          "popularity": 0.8853,
+          "profile_path": "/qkEC5JoYGQDrKjIa66Q2qMz9xRl.jpg",
+          "character": "",
+          "credit_id": "642e9b4b58361b0077b8e29c",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a5673e31857b0336ec88",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "",
+          "credit_id": "642e9b7354a8ac0aba604044",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416303,
+          "known_for_department": "Acting",
+          "name": "談泉慶",
+          "original_name": "談泉慶",
+          "popularity": 1.1424,
+          "profile_path": "/1G5ONnAgMPYhtNpHZu55x8WhaJd.jpg",
+          "character": "",
+          "credit_id": "642e9b7fc9dbf9007709ad17",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "642e9b8558361b00b4c0778e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1619793,
+          "known_for_department": "Acting",
+          "name": "羅強",
+          "original_name": "羅強",
+          "popularity": 0.6841,
+          "profile_path": "/qSu5I76hzPW9PfnDz5uwP3rXcLl.jpg",
+          "character": "",
+          "credit_id": "642e9b8c158c8500bdcc1f23",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "642e9b9e58361b00f2f11df6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "642e9ba5158c8501263ac0ef",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "642e9bb2158c8500bdcc1f38",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3800208,
+          "known_for_department": "Acting",
+          "name": "楊嘉諾",
+          "original_name": "楊嘉諾",
+          "popularity": 0.7507,
+          "profile_path": "/yRvJZIh0t0hCDRxs3Jk5EcvQHtg.jpg",
+          "character": "",
+          "credit_id": "642e9bba58361b00f2f11dff",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "642e9bc2158c850077113cc6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3564219,
+          "known_for_department": "Acting",
+          "name": "陳敏兒",
+          "original_name": "陳敏兒",
+          "popularity": 1.4575,
+          "profile_path": "/wGaqMU3xnTqab3Oa7h7L5jb6uIf.jpg",
+          "character": "",
+          "credit_id": "642e9bca158c8500e0b86c5f",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "",
+          "credit_id": "642e9bd258361b00b4c077b3",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415790,
+          "known_for_department": "Acting",
+          "name": "文潔雲",
+          "original_name": "文潔雲",
+          "popularity": 0.5473,
+          "profile_path": "/dBwoFWcYH1rJNOpZxUf0khACPFV.jpg",
+          "character": "",
+          "credit_id": "642e9bea2dc44e012711fe0d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2147724,
+          "known_for_department": "Acting",
+          "name": "韋以茵",
+          "original_name": "韋以茵",
+          "popularity": 0.6869,
+          "profile_path": "/vUiWNiMooml0prg113rnzJ5smKO.jpg",
+          "character": "",
+          "credit_id": "642e9bfa2dc44e009b1185ca",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146297,
+          "known_for_department": "Acting",
+          "name": "石修",
+          "original_name": "石修",
+          "popularity": 2.4728,
+          "profile_path": "/fdi8KdH4U90GA3EqJS2UNlHoRHG.jpg",
+          "character": "",
+          "credit_id": "642e9c080d2f5300f4f7d514",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "642e9c130d2f5300778dcb8a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642e9c1b0d2f5300f4f7d524",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt0827889",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 444709,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "世仇",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Lonely Hunter",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Sát Thủ Phục Thù",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "香港",
+          "title": "Gwor hak",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

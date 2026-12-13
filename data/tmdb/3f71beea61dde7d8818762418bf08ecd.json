@@ -1,0 +1,432 @@
+{
+  "canonical_series_id": 988,
+  "title": "尋龍劍俠賴布衣",
+  "english_title": "The Swordsman Lai Bo Yee",
+  "normalized_key": "尋龍劍俠賴布衣",
+  "md5": "3f71beea61dde7d8818762418bf08ecd",
+  "matched": true,
+  "query": "尋龍劍俠賴布衣",
+  "query_source": "title",
+  "tmdb_id": 107520,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/39ZWkElKcOetp8QEZcSRG2psi2R.jpg",
+        "genre_ids": [],
+        "id": 107520,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "尋龍劍俠賴布衣",
+        "overview": "宋朝年間, 名風水師賴澄山替土豪秦槐 (秦檜之父) 覓吉穴\n\n, 但澄見秦家為富不仁, 並必出妖臣禍國殃民, 欲在墳上略師伎倆, 以滅盛氣, 但秦槐棋高一著, 迫澄發毒誓, 若秦家招禍必由賴家先受。後澄因屢洩天機, 遭致禍劫, 連番喪子, 而殃及幼子賴布衣﹝譚燿文飾﹞。一夜大雨, 布衣棺木衝出未死\n\n, 由一回夢老人﹝俞明飾﹞展奇功相救, 並授其一生絕學, 使布衣得脱胎換骨之身, 老人更贈與尋龍寶劍, 囑咐布衣利用所學去解蒼生危困。",
+        "popularity": 4.6757,
+        "poster_path": "/72w1pWpeseXCFQjSyevmvmyUVND.jpg",
+        "first_air_date": "1995-06-14",
+        "softcore": false,
+        "name": "尋龍劍俠賴布衣",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/39ZWkElKcOetp8QEZcSRG2psi2R.jpg",
+    "created_by": [
+      {
+        "id": 2564009,
+        "credit_id": "5f618226db154f0038ff23a6",
+        "name": "蕭顯輝",
+        "original_name": "蕭顯輝",
+        "gender": 2,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1995-06-14",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/swordsmanlaiboyee_102574/Swordsman-Lai-Bo-Yee/",
+    "id": 107520,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1995-07-11",
+    "last_episode_to_air": {
+      "id": 3179313,
+      "name": "布衣破秦墓",
+      "overview": "澤因檜賣國求榮，氣得吐血垂危，臨終前，託付布衣要穩守大宋江山。趙鼎建議毀秦檜祖墳，斷其龍脈，但遭賴母反對，布衣救宋心情，矛盾掙紮，不知何去何從。\n\n布衣、興、榮將防守秦墓之官兵一一擊退，布衣欲將金箭射往守護秦墓玄鏡之際，法王及鬼奴出現抵擋之，榮叔欲擒鬼奴，卻與鬼奴一同撞向大石，頭破血流。布衣斬殺鬼奴，並隨即將金箭射往守護秦墓之玄鏡，秦墓之風水被破，頓時地動山搖，秦墓被破，榮叔犧牲，賴母遭天譴而終。\n\n布衣自己受黑蝠孤星所累，恐累及青梅，留信遠走，青梅肝腸寸斷，痛不欲生。\n\n天華被九絕所救，恩將仇報殺絕，及後對蓉百般折磨，敏因救蓉而被殺，蓉失足滾落山坡，幸得龍姑所救，蓉看破紅塵，削髮為尼。\n\n天華捉青梅作餌引布衣出不果，轉用破壞宋室龍脈要脅，布衣果出現與天華展開劇鬥。一時刀光劍影，火花四濺，二人不相伯仲，突然天上出現九條金龍，向天華身鑽去，天華痛苦萬分而死。\n\n金龍飛往南方消失，宋室氣數未盡，梅與衣開始前往南方尋龍旅途。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1995-07-11",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 107520,
+      "still_path": null
+    },
+    "name": "尋龍劍俠賴布衣",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "尋龍劍俠賴布衣",
+    "overview": "宋朝年間, 名風水師賴澄山替土豪秦槐 (秦檜之父) 覓吉穴\n\n, 但澄見秦家為富不仁, 並必出妖臣禍國殃民, 欲在墳上略師伎倆, 以滅盛氣, 但秦槐棋高一著, 迫澄發毒誓, 若秦家招禍必由賴家先受。後澄因屢洩天機, 遭致禍劫, 連番喪子, 而殃及幼子賴布衣﹝譚燿文飾﹞。一夜大雨, 布衣棺木衝出未死\n\n, 由一回夢老人﹝俞明飾﹞展奇功相救, 並授其一生絕學, 使布衣得脱胎換骨之身, 老人更贈與尋龍寶劍, 囑咐布衣利用所學去解蒼生危困。",
+    "popularity": 4.6757,
+    "poster_path": "/72w1pWpeseXCFQjSyevmvmyUVND.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-06-14",
+        "episode_count": 20,
+        "id": 159191,
+        "name": "第 1 季",
+        "overview": "先説個人感觀，記得是在初三看的，寒假過後，一羣人都對此片贊不絕口，風水之神妙盡在其中，玄之又玄，古典的一些東西漸行漸遠了，這麼多年過去了，還是偶爾會想起。\n\n宋朝年間, 名風水師賴澄山替土豪秦槐 (秦檜之父) 覓吉穴\n\n, 但澄見秦家為富不仁, 並必出妖臣禍國殃民, 欲在墳上略師伎倆, 以滅盛氣, 但秦槐棋高一著, 迫澄發毒誓, 若秦家招禍必由賴家先受。後澄因屢洩天機, 遭致禍劫, 連番喪子, 而殃及幼子賴布衣﹝譚燿文飾﹞。一夜大雨, 布衣棺木衝出未死\n\n, 由一回夢老人﹝俞明飾﹞展奇功相救, 並授其一生絕學, 使布衣得脱胎換骨之身, 老人更贈與尋龍寶劍, 囑咐布衣利用所學去解蒼生危困。",
+        "poster_path": "/uez7ZBnuwgh1fpBSlAETx4LgB3q.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 140483,
+          "known_for_department": "Acting",
+          "name": "梁小冰",
+          "original_name": "梁小冰",
+          "popularity": 1.5919,
+          "profile_path": "/zfZvegM9Jzagw1sRGJ4mhNarQ1i.jpg",
+          "character": "",
+          "credit_id": "5f38e3e2c5840d00329c2a3c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "",
+          "credit_id": "5f38e3d4397df00036988203",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "",
+          "credit_id": "621b40c89824c8001c47bf29",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 121709,
+          "known_for_department": "Acting",
+          "name": "李美鳳",
+          "original_name": "李美鳳",
+          "popularity": 1.4144,
+          "profile_path": "/s2cNlxhNZoLj9utkkmqRzM5guy1.jpg",
+          "character": "",
+          "credit_id": "6430fb8bb076e500d5c49252",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2887400,
+          "known_for_department": "Acting",
+          "name": "林其欣",
+          "original_name": "林其欣",
+          "popularity": 0.9534,
+          "profile_path": "/dtDNMjRV57grnbSzZAISDYccFFb.jpg",
+          "character": "",
+          "credit_id": "6430fb926dea3a0076bcc546",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237256,
+          "known_for_department": "Acting",
+          "name": "白彪",
+          "original_name": "白彪",
+          "popularity": 2.0446,
+          "profile_path": "/9mlV2gJofetiZ0Nc2Kuq8k58s11.jpg",
+          "character": "",
+          "credit_id": "6430fb986dea3a00b54ed0a4",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "6430fb9e1283e900d6d25bc8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "6430fbb01b729400b325b7f0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "6430fbb9b076e50097f6493e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "6430fbbfb076e5010a75568e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173756,
+          "known_for_department": "Acting",
+          "name": "俞明",
+          "original_name": "俞明",
+          "popularity": 1.1889,
+          "profile_path": "/c0XA6eiM9bksOCj4pOyAvU7pv2d.jpg",
+          "character": "",
+          "credit_id": "6430fbcfb076e50097f64944",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277926,
+          "known_for_department": "Acting",
+          "name": "林尚武",
+          "original_name": "林尚武",
+          "popularity": 0.9008,
+          "profile_path": "/8oWH8D2WEvTmvsirY1Nw1j3uz9z.jpg",
+          "character": "",
+          "credit_id": "6430fbd61283e900985a511d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "6430fbdde92d8300d59cd98b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6430fbe36dea3a00b54ed0c4",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6430fbea1b729400b325b808",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3538657,
+          "known_for_department": "Acting",
+          "name": "蔣文端",
+          "original_name": "蒋文端",
+          "popularity": 0.9211,
+          "profile_path": "/tRGSbAgDlw86AKqcR4cw9CM9BOR.jpg",
+          "character": "",
+          "credit_id": "6430fbf01283e90114aaba57",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1587754,
+          "known_for_department": "Acting",
+          "name": "譚一清",
+          "original_name": "譚一清",
+          "popularity": 0.8967,
+          "profile_path": "/pmoeUxixnUq3t7m8u2aoufGX2gi.jpg",
+          "character": "",
+          "credit_id": "6430fbf7b076e500b679944a",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277917,
+          "known_for_department": "Acting",
+          "name": "何浩源",
+          "original_name": "何浩源",
+          "popularity": 0.4629,
+          "profile_path": "/sVW8r617k9abLAtuVkAJf16WHpJ.jpg",
+          "character": "",
+          "credit_id": "6430fc00e92d8300f46c55dd",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1320201,
+          "known_for_department": "Acting",
+          "name": "余慕蓮",
+          "original_name": "余慕蓮",
+          "popularity": 1.265,
+          "profile_path": "/keQVTGIhOrG0W80qzD7WuM5kTrC.jpg",
+          "character": "",
+          "credit_id": "6430fc0d95c0af00f4c53fd2",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1109778,
+          "known_for_department": "Acting",
+          "name": "李海生",
+          "original_name": "李海生",
+          "popularity": 2.0214,
+          "profile_path": "/zQHwRsh77Ai1CAHykjGWxbQzlqY.jpg",
+          "character": "",
+          "credit_id": "6430fc27e92d8300b6e476ae",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1342958,
+          "known_for_department": "Acting",
+          "name": "陳鋭",
+          "original_name": "Chen Rui",
+          "popularity": 0.5392,
+          "profile_path": "/8WPF0wG57mSVT4o8Y0KLTLbGAje.jpg",
+          "character": "",
+          "credit_id": "6430fc31310325012697006a",
+          "order": 20
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "canonical_series_id": 548,
+  "title": "教束",
+  "english_title": "Limited Education",
+  "normalized_key": "教束",
+  "md5": "2e1364711cfb69c84596f177d4b3e713",
+  "matched": true,
+  "query": "教束",
+  "query_source": "title",
+  "tmdb_id": 108049,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mFdSm1h1Olpy8N6UY21AthJkwDg.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 108049,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "教束",
+        "overview": "地區名校馬修書院，由老師以至學生都陷於汰弱留強的湧浪中。教績平平的盧 SIR 長期受排擠，徘徊在淘汰邊緣；他任教的 5C 班與精英學生勢成水火，備受欺壓。學生會選舉中，盧 SIR 協助以賢仔和莊子為首的素人內閣「不老騎士」，成功打破精英學生壟斷。惟此時，另一場直資風波又捲至，令學校不同黨派的老師疲於奔命。",
+        "popularity": 1.6615,
+        "poster_path": "/pFa6sP25LvEBP0ktplVPjYzWWMN.jpg",
+        "first_air_date": "2019-06-10",
+        "softcore": false,
+        "name": "教束",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mFdSm1h1Olpy8N6UY21AthJkwDg.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2019-06-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/limited-education",
+    "id": 108049,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-07-05",
+    "last_episode_to_air": {
+      "id": 2399458,
+      "name": "在馬修書院呼喚愛",
+      "overview": "教育局官員到訪馬修關注近日的學校風波，梁 Sir 突然出現反過來指證梁校長才是整件事的始作俑者，加上不老騎士與 Oasis 大合體，使出計中計，最終合羣眾之力，拉倒梁校長，叫停反直資政策。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-07-05",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 30,
+      "season_number": 1,
+      "show_id": 108049,
+      "still_path": "/uJ4G6o9d6So0et0x2xoGsoeFeCb.jpg"
+    },
+    "name": "教束",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "教束",
+    "overview": "地區名校馬修書院，由老師以至學生都陷於汰弱留強的湧浪中。教績平平的盧 SIR 長期受排擠，徘徊在淘汰邊緣；他任教的 5C 班與精英學生勢成水火，備受欺壓。學生會選舉中，盧 SIR 協助以賢仔和莊子為首的素人內閣「不老騎士」，成功打破精英學生壟斷。惟此時，另一場直資風波又捲至，令學校不同黨派的老師疲於奔命。",
+    "popularity": 1.6615,
+    "poster_path": "/pFa6sP25LvEBP0ktplVPjYzWWMN.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-06-10",
+        "episode_count": 20,
+        "id": 160074,
+        "name": "第 1 季",
+        "overview": "地區名校馬修書院，由老師以至學生都陷於汰弱留強的湧浪中。教績平平的盧 SIR 長期受排擠，徘徊在淘汰邊緣；他任教的 5C 班與精英學生勢成水火，備受欺壓。學生會選舉中，盧 SIR 協助以賢仔和莊子為首的素人內閣「不老騎士」，成功打破精英學生壟斷。惟此時，另一場直資風波又卷至，令學校不同黨派的老師疲於奔命",
+        "poster_path": "/pFa6sP25LvEBP0ktplVPjYzWWMN.jpg",
+        "season_number": 1,
+        "vote_average": 7.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "",
+          "credit_id": "60df3484fbe36f002d502963",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217481,
+          "known_for_department": "Acting",
+          "name": "劉俊謙",
+          "original_name": "劉俊謙",
+          "popularity": 1.133,
+          "profile_path": "/3ZWjXWNGz7OVc02qZskFiUt0qVk.jpg",
+          "character": "",
+          "credit_id": "60df348a83ee670046edd38c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2514715,
+          "known_for_department": "Acting",
+          "name": "吳海昕",
+          "original_name": "吳海昕",
+          "popularity": 0.6896,
+          "profile_path": "/37nBgf3XFEWwNrahY66uklman8l.jpg",
+          "character": "",
+          "credit_id": "60df3493ef9d72007e0c1e20",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266156,
+          "known_for_department": "Acting",
+          "name": "岑珈其",
+          "original_name": "岑珈其",
+          "popularity": 1.1471,
+          "profile_path": "/8fHdK9loa7tKDXBLZ6QFIjjvYo3.jpg",
+          "character": "",
+          "credit_id": "60df349a9979d2005d411ee6",
+          "order": 3
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3702661,
+          "known_for_department": "Writing",
+          "name": "黃智揚",
+          "original_name": "Wong Chi-Yeung",
+          "popularity": 0.1482,
+          "profile_path": null,
+          "credit_id": "63243e84226c56007f74d3c3",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1674431,
+          "known_for_department": "Directing",
+          "name": "陳志發",
+          "original_name": "Steve Chan Chi Fat",
+          "popularity": 0.2648,
+          "profile_path": null,
+          "credit_id": "63243ea48d22fc007fb84b31",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3640203,
+          "known_for_department": "Directing",
+          "name": "應智贇",
+          "original_name": "應智贇",
+          "popularity": 0.4702,
+          "profile_path": null,
+          "credit_id": "63243fe45437f5007a911d45",
+          "department": "Directing",
+          "job": "Assistant Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3702661,
+          "known_for_department": "Writing",
+          "name": "黃智揚",
+          "original_name": "Wong Chi-Yeung",
+          "popularity": 0.1482,
+          "profile_path": null,
+          "credit_id": "63243d4a84591c0082aad4e9",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5679287,
+          "known_for_department": "Camera",
+          "name": "黃殷俊",
+          "original_name": "黃殷俊",
+          "popularity": 0.2229,
+          "profile_path": null,
+          "credit_id": "68bfa31274df74d86a9c11bd",
+          "department": "Camera",
+          "job": "Director of Photography"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3631453,
+          "known_for_department": "Writing",
+          "name": "黃天城",
+          "original_name": "Wong Tin-shing",
+          "popularity": 0.1323,
+          "profile_path": null,
+          "credit_id": "694a1363c961a0c6cd8ebf93",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6055168,
+          "known_for_department": "Production",
+          "name": "卓佳欣",
+          "original_name": "Cheuk Kai Yan",
+          "popularity": 0.0063,
+          "profile_path": null,
+          "credit_id": "69ac34fbff6903b560ca9823",
+          "department": "Production",
+          "job": "Production Manager"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6055168,
+          "known_for_department": "Production",
+          "name": "卓佳欣",
+          "original_name": "Cheuk Kai Yan",
+          "popularity": 0.0063,
+          "profile_path": null,
+          "credit_id": "69ac3511682aee6d997170cf",
+          "department": "Production",
+          "job": "Post Production Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6010501,
+          "known_for_department": "Art",
+          "name": "洪芷清",
+          "original_name": "Michelle Hung",
+          "popularity": 0.0695,
+          "profile_path": null,
+          "credit_id": "6aed92da3ba0f558d13d0bf3",
+          "department": "Art",
+          "job": "Art Direction"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6675321,
+          "known_for_department": "Camera",
+          "name": "Sam Chan Kwan-Yau",
+          "original_name": "Sam Chan Kwan-Yau",
+          "popularity": 0.0437,
+          "profile_path": null,
+          "credit_id": "6afc1e0078a6dac480f80b68",
+          "department": "Camera",
+          "job": "Grip"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 365887,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

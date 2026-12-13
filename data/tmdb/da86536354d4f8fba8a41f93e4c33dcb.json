@@ -1,0 +1,429 @@
+{
+  "canonical_series_id": 750,
+  "title": "都市的童話",
+  "english_title": "Romance Beyond",
+  "normalized_key": "都市的童話",
+  "md5": "da86536354d4f8fba8a41f93e4c33dcb",
+  "matched": true,
+  "query": "都市的童話",
+  "query_source": "title",
+  "tmdb_id": 105773,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/agCHpJGDVELjA5YuZ2lody8Wu2w.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 105773,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "都市的童話",
+        "overview": "齊達衝（林文龍 飾）是一名電腦遊戲程序員，他開發了一款遊戲叫《幻夢之城》，遊戲中的女主角名叫佐拉（朱茵 飾），玩家將操控佐拉在遊戲 NPC 小老頭的幫助下對抗追殺她的惡魔莎樂美。一個雷電交加的晚上，保存遊戲的磁盤遭到了電擊，佐拉和小老頭竟意外從遊戲中來到了現實世界。由於害怕莎樂美也從遊戲中來到現實世界追殺自己，佐拉決定從達衝那裏偷取遊戲磁盤並將它藏好。於是佐拉化名叮當，找到了達衝，謊稱自己被父母拋棄，無家可歸。善良的達衝可憐叮當，於是收留了她在家裏安頓。於是，一段美麗的都市展開了。",
+        "popularity": 4.4845,
+        "poster_path": "/rMCAOTb2JX9CKeLRP7SSG4IURhN.jpg",
+        "first_air_date": "1993-01-25",
+        "softcore": false,
+        "name": "都市的童話",
+        "vote_average": 6.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/agCHpJGDVELjA5YuZ2lody8Wu2w.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1993-01-25",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/romancebeyond_103466/Romance-Beyond/",
+    "id": 105773,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-02-19",
+    "last_episode_to_air": {
+      "id": 2341981,
+      "name": "達衝為丁噹改變命運",
+      "overview": "小老頭為改變宿命，冒險進入電腦，終為丁噹取得以擊敗莎樂美之能量，誰知陰差陽錯，反令自己在電腦中消滅，反證了宿命。\n\n莎樂美恐怕達衝寫方程式後，會對自己不利，意圖加害於他，丁噹為救達衝，與莎樂美博鬥，受重傷，當場昏迷。\n\n嘉文雖屢受感情打擊，終能明白感情不能勉強，決收拾心情，堅決地重新上路，還助達衝對抗宿命。\n\n莎樂美見百通無利用價值，即棄之不顧。百通反而知天娜患難見真情，最後立下明智抉擇，低聲下氣重新追求天娜。\n\n丁噹轉醒，達衝努力為她改變命運，最他能否抗勝宿命？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-02-19",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 105773,
+      "still_path": null
+    },
+    "name": "都市的童話",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "都市的童話",
+    "overview": "齊達衝（林文龍 飾）是一名電腦遊戲程序員，他開發了一款遊戲叫《幻夢之城》，遊戲中的女主角名叫佐拉（朱茵 飾），玩家將操控佐拉在遊戲 NPC 小老頭的幫助下對抗追殺她的惡魔莎樂美。一個雷電交加的晚上，保存遊戲的磁盤遭到了電擊，佐拉和小老頭竟意外從遊戲中來到了現實世界。由於害怕莎樂美也從遊戲中來到現實世界追殺自己，佐拉決定從達衝那裏偷取遊戲磁盤並將它藏好。於是佐拉化名叮當，找到了達衝，謊稱自己被父母拋棄，無家可歸。善良的達衝可憐叮當，於是收留了她在家裏安頓。於是，一段美麗的都市展開了。",
+    "popularity": 4.4845,
+    "poster_path": "/rMCAOTb2JX9CKeLRP7SSG4IURhN.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-01-25",
+        "episode_count": 20,
+        "id": 155863,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3g8HB1AiJXooihEApwqx1ER36o2.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "",
+          "credit_id": "5f05a9951f98d10036157dd6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87942,
+          "known_for_department": "Acting",
+          "name": "朱茵",
+          "original_name": "朱茵",
+          "popularity": 3.9648,
+          "profile_path": "/g0CvpJUxQ1ROr6sDWt4gsFGMars.jpg",
+          "character": "",
+          "credit_id": "5f05a98c63e6fb003610e0fd",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "",
+          "credit_id": "5f05a9a0dd258900389e87e2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230778,
+          "known_for_department": "Acting",
+          "name": "盧敏儀",
+          "original_name": "盧敏儀",
+          "popularity": 1.178,
+          "profile_path": "/uM1e7Blwlj394uqHMCp2uaaFY7y.jpg",
+          "character": "",
+          "credit_id": "5f05a9c071458f0035cbc220",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "5f05a9c9dd258900389e8809",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 555151,
+          "known_for_department": "Acting",
+          "name": "關寶慧",
+          "original_name": "關寶慧",
+          "popularity": 1.6158,
+          "profile_path": "/640KHxXCSfWtqbLzvLjl9tINX8N.jpg",
+          "character": "",
+          "credit_id": "5f05a9accffeed003696b437",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191058,
+          "known_for_department": "Acting",
+          "name": "黎彼得",
+          "original_name": "黎彼得",
+          "popularity": 1.5145,
+          "profile_path": "/yWz7XCVwzw8ZD2e9FpMF5ma4CyX.jpg",
+          "character": "",
+          "credit_id": "5f05a9b65e12000036e28e3f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "5f05a9f41f98d10036157e56",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1329775,
+          "known_for_department": "Acting",
+          "name": "黃一山",
+          "original_name": "黃一山",
+          "popularity": 1.4364,
+          "profile_path": "/e3om7myl5ZKXt1KaRbSYvAd0N35.jpg",
+          "character": "",
+          "credit_id": "64357f2eaf432400e02d48c9",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "64357f3606f98400b323114c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "64357f3f06f98400b3231154",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "",
+          "credit_id": "64357f57e6357101110e72e9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1834508,
+          "known_for_department": "Acting",
+          "name": "王維德",
+          "original_name": "王維德",
+          "popularity": 0.7376,
+          "profile_path": "/mOFJ6tz6DVc2KQnTanL0yUzaDjW.jpg",
+          "character": "",
+          "credit_id": "64357f6306f98400b3231166",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3758548,
+          "known_for_department": "Acting",
+          "name": "李桂英",
+          "original_name": "李桂英",
+          "popularity": 0.6387,
+          "profile_path": "/pYnUuUPBtQ0LhLaz6teV3bsecZM.jpg",
+          "character": "",
+          "credit_id": "64357f7baf432400e02d48f7",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "64357f9992e55b0077f9ffc2",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "64357f9faf432400bd1e3896",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3538710,
+          "known_for_department": "Acting",
+          "name": "李家強",
+          "original_name": "Lee Ka Keung",
+          "popularity": 0.2391,
+          "profile_path": "/jed83YId3adHXAvT3CKantIFHvi.jpg",
+          "character": "",
+          "credit_id": "64357fa5ec8a4301ee3dd4ef",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1253298,
+          "known_for_department": "Acting",
+          "name": "何璧堅",
+          "original_name": "何璧堅",
+          "popularity": 1.0061,
+          "profile_path": "/3aHjOuUQ0XZ7runMC0fmhpB1pI6.jpg",
+          "character": "",
+          "credit_id": "64357fac06f98400922314a3",
+          "order": 17
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705906,
+          "known_for_department": "Writing",
+          "name": "歐冠英",
+          "original_name": "歐冠英",
+          "popularity": 0.248,
+          "profile_path": null,
+          "credit_id": "5f05aa7161bac400359c9f66",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2405698,
+          "known_for_department": "Production",
+          "name": "王心慰",
+          "original_name": "王心慰",
+          "popularity": 0.8237,
+          "profile_path": "/qwTAvEZPQDnEajmx5je48QRYSC3.jpg",
+          "credit_id": "5f05a83013a32000356f4782",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10256090",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 297158,
+      "tvrage_id": null,
+      "wikidata_id": "Q15910042",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Romance Beyond",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "canonical_series_id": 221,
+  "title": "守诚者",
+  "english_title": "Homeland Guardian",
+  "normalized_key": "守诚者",
+  "md5": "0f548ca4a012a3f4c6231fab99988c68",
+  "matched": true,
+  "query": "守诚者",
+  "query_source": "title",
+  "tmdb_id": 263161,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5yoq0TdE0QIOvkRCUpzpDKV8F8u.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 263161,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "守诚者",
+        "overview": "老中青三代香港警察忠誠勇毅、衝鋒在前，聯手各界人士破解了神秘勢力狙擊香港金融的邪惡圖謀。",
+        "popularity": 6.3155,
+        "poster_path": "/fHE2BtkXt62KTXtYbJsjQGzp8D4.jpg",
+        "first_air_date": "2025-07-03",
+        "softcore": false,
+        "name": "守誠者",
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5yoq0TdE0QIOvkRCUpzpDKV8F8u.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.iqiyi.com/v_1nnfey7q91s.html",
+    "id": 263161,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-07-12",
+    "last_episode_to_air": {
+      "id": 6357158,
+      "name": "全港警民全力守城",
+      "overview": "何浩輝帶警員去找周雄，路上給邵峯打電話匯報情況。全球金融峯會現場的劉先生得知炸彈之事，告訴阮 sir 港府絕無可能向周雄妥協，阮 sir 表示已經安排警力，守備在會場的部分警力也調動過去，劉先生指示一定要在股市開市前拆除炸彈。陳耀揚讓駱雅琪一定要在股市開市前抓到安娜，阻止他們的計劃。蔡卓欣被周雄手下帶到了假三號車上。駱雅琪等警員透過 透過 通過斷電的手段確定了安娜及其手下所在的房間，周雄和安娜通電話，兩人信心滿滿在股市開市時啟動金融核彈。此時正在放假的棠哥，在街上看到了假三號車，急忙打計程車尾隨這輛假三號車，給梁婉婷打電話知道三號車並沒有修好。何浩輝得知周雄到了歷新大廈，迅速驅車趕往，此時的周雄正在大廈的天台上遠眺會展中心。假三號車進了會展中心地下車庫，棠哥所坐計程車被值守的警員截停，他無法進入地下車庫，給梁婉婷打電話求助，梁婉婷和謝庭威帶棠哥進入地下車庫。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-07-12",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 263161,
+      "still_path": "/r2Jzyt0fRnDaS1PrkdS92i657vj.jpg"
+    },
+    "name": "守誠者",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1330,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQiyi",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "守诚者",
+    "overview": "老中青三代香港警察忠誠勇毅、衝鋒在前，聯手各界人士破解了神秘勢力狙擊香港金融的邪惡圖謀。",
+    "popularity": 6.3155,
+    "poster_path": "/fHE2BtkXt62KTXtYbJsjQGzp8D4.jpg",
+    "production_companies": [
+      {
+        "id": 172414,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQIYI",
+        "origin_country": "CN"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-07-03",
+        "episode_count": 24,
+        "id": 408949,
+        "name": "第 1 季",
+        "overview": "老中青三代香港警察忠誠勇毅、衝鋒在前，聯手各界人士破解了神秘勢力狙擊香港金融的邪惡圖謀。",
+        "poster_path": "/wiHqv6PfBn5W1apAVbRVp2MTSsd.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 132739,
+          "known_for_department": "Acting",
+          "name": "陳小春",
+          "original_name": "陳小春",
+          "popularity": 2.2694,
+          "profile_path": "/8UcFu65f6w00chLdX1w31CGhsEh.jpg",
+          "character": "Ho Ho-fai",
+          "credit_id": "66d21fc78459f33af20fd894",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 148881,
+          "known_for_department": "Acting",
+          "name": "李治廷",
+          "original_name": "李治廷",
+          "popularity": 2.7344,
+          "profile_path": "/xIhutO65mdNEWKHusfvHZYTDITE.jpg",
+          "character": "Siu Tzu-tsun",
+          "credit_id": "66d21fda13231a658201bbec",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1479864,
+          "known_for_department": "Acting",
+          "name": "韓雪",
+          "original_name": "韩雪",
+          "popularity": 2.8453,
+          "profile_path": "/cG646BxYqNog55CqwdxOoee4d9h.jpg",
+          "character": "Lam Wai-yin",
+          "credit_id": "66d220162a06f48f7eb15974",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "Chiu Siu-tong",
+          "credit_id": "66d2204f39c7f233e0943b0d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 117760,
+          "known_for_department": "Acting",
+          "name": "熊黛林",
+          "original_name": "熊黛林",
+          "popularity": 0.5243,
+          "profile_path": "/jSLg8PqxdwDWfCChU2RG0B6HmCX.jpg",
+          "character": "",
+          "credit_id": "6866f4696e264ce678765f8a",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135177,
+          "known_for_department": "Acting",
+          "name": "李麗珍",
+          "original_name": "李麗珍",
+          "popularity": 3.8645,
+          "profile_path": "/mhPz4rSKuTYiGYHOQpptdNkVnmM.jpg",
+          "character": "",
+          "credit_id": "6866f47477e2e1b2e0765f6f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "6866f47edc8211347cf7c24e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266162,
+          "known_for_department": "Acting",
+          "name": "張國強",
+          "original_name": "張國強",
+          "popularity": 3.046,
+          "profile_path": "/jsauufq9uAPZPoaJQhzgkSlTOZQ.jpg",
+          "character": "",
+          "credit_id": "6866f49e4e5c17ba1e823877",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070579,
+          "known_for_department": "Acting",
+          "name": "湯加文",
+          "original_name": "湯加文",
+          "popularity": 1.2221,
+          "profile_path": "/lJxtckkXteDCYVHuB7YmCZBINYF.jpg",
+          "character": "",
+          "credit_id": "6866f4a642697dd6a7241c6c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3106360,
+          "known_for_department": "Acting",
+          "name": "成家宏",
+          "original_name": "Karan Cholia",
+          "popularity": 0.1562,
+          "profile_path": "/jbfCwWAUIlQK2AJSBfRySzZGrlB.jpg",
+          "character": "Ting Wai",
+          "credit_id": "6866f4d746fe4aa3f91f982d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1089502,
+          "known_for_department": "Acting",
+          "name": "隋凱",
+          "original_name": "隋凯",
+          "popularity": 0.8523,
+          "profile_path": "/2xPc5djXGYfMKivsE4KUXesfLJn.jpg",
+          "character": "",
+          "credit_id": "6866f50846fe4aa3f91f9830",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2337443,
+          "known_for_department": "Acting",
+          "name": "何潤東",
+          "original_name": "何润东",
+          "popularity": 2.606,
+          "profile_path": "/7zXa53TqSE0jU5HWeF3K8iweC19.jpg",
+          "character": "",
+          "credit_id": "6866f527f076115c0ef7c5e5",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1379945,
+          "known_for_department": "Acting",
+          "name": "狼森",
+          "original_name": "Philippe Joly",
+          "popularity": 0.4353,
+          "profile_path": "/bnm6kVfTmAn0p4igz3X7pFnnFSE.jpg",
+          "character": "Louis",
+          "credit_id": "6868b5d1172af16ba29a361d",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 566175,
+          "known_for_department": "Writing",
+          "name": "陳文強",
+          "original_name": "陳文強",
+          "popularity": 0.9811,
+          "profile_path": null,
+          "credit_id": "66d21eeb27667e3b8494382d",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2564840,
+          "known_for_department": "Writing",
+          "name": "吳崢",
+          "original_name": "Wu Zheng",
+          "popularity": 0.1163,
+          "profile_path": null,
+          "credit_id": "66d21f5462523793d1812049",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 137143,
+          "known_for_department": "Directing",
+          "name": "羅永昌",
+          "original_name": "羅永昌",
+          "popularity": 1.0051,
+          "profile_path": "/f3rOguXEybU7Vc2SmVV8WchmkY2.jpg",
+          "credit_id": "66d21e61c18bcb252f003a58",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671134,
+          "known_for_department": "Directing",
+          "name": "劉順安",
+          "original_name": "劉順安",
+          "popularity": 0.2017,
+          "profile_path": null,
+          "credit_id": "66d21e707be184cfaa455ac4",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2028189,
+          "known_for_department": "Writing",
+          "name": "馬焱",
+          "original_name": "马焱",
+          "popularity": 0.3557,
+          "profile_path": "/j9JooamAmKbZbl2ZuVShNZ5DcvN.jpg",
+          "credit_id": "66d21f3fea53903ebd01b9f2",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3111282,
+          "known_for_department": "Production",
+          "name": "龔宇",
+          "original_name": "龚宇",
+          "popularity": 1.8341,
+          "profile_path": "/nEGJzzpTynsJpbxETWpSU1pHZaX.jpg",
+          "credit_id": "6866f39297fa3370ee241c1e",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3929748,
+          "known_for_department": "Sound",
+          "name": "胡小鷗",
+          "original_name": "胡小鸥",
+          "popularity": 0.3677,
+          "profile_path": "/rdmVTwi3XTnBZ9TEa04TIo2gXyC.jpg",
+          "credit_id": "6866f3fa0afbaeecb6789e20",
+          "department": "Sound",
+          "job": "Music Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1704168,
+          "known_for_department": "Directing",
+          "name": "高子彬",
+          "original_name": "高子彬",
+          "popularity": 0.478,
+          "profile_path": "/z18It4aEZoQrOt9SEOtCIRdpxIM.jpg",
+          "credit_id": "695df7ad534e88a5513f5bfe",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt37503062",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 465526,
+      "tvrage_id": null,
+      "wikidata_id": "Q135841038",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "守城者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "守誠者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Homeland Guardian",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

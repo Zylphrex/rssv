@@ -1,0 +1,365 @@
+{
+  "canonical_series_id": 128,
+  "title": "怒火羔羊",
+  "english_title": "The Partner (1993)",
+  "normalized_key": "怒火羔羊",
+  "md5": "38b0e13cf32ccd32d2941807900cbb39",
+  "matched": true,
+  "query": "怒火羔羊",
+  "query_source": "title",
+  "tmdb_id": 109417,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7nASjqiTVZwKv3gCw6W66hZWTyG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109417,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "怒火羔羊",
+        "overview": "方正（鄭浩南）是某環頭的 CID，為人義氣正派，與同僚張偉（王書麟）合作無間。二人本想有番作為，無奈上司呂 SIR 為人奸詐，只命二人專責捉拿道友，原因是吸毒者多有案底，容易入罪，對此兩人頗有微言，無奈紀律難違。\n\n在一次捉拿道友過程中，方正與一名道友，同時亦是線人的成（劉江）為歡喜冤家。而另方面，一名女子周玲（楊羚），因父親之故，幾乎中途輟學，幸得正的幫助與鼓勵，得以完成學業，玲因而對正產生好感。……",
+        "popularity": 3.6287,
+        "poster_path": "/1ZXo67NwBdvpQXcwWpBdaMVCHnc.jpg",
+        "first_air_date": "1993-09-09",
+        "softcore": false,
+        "name": "怒火羔羊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7nASjqiTVZwKv3gCw6W66hZWTyG.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1993-09-09",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/partnerthe_120790/THE-PARTNER/",
+    "id": 109417,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-10-06",
+    "last_episode_to_air": {
+      "id": 3509645,
+      "name": "方正、信邦火併",
+      "overview": "方正與警方趕至現場，信邦已逃脱。張偉發散人手，誓要將信邦繩之於法。\n\n方正發展「映像傳真」生意，啟播典禮舉行時，信邦突至，以機槍大事搗亂後逃走。\n\n信邦找到正家，擄走其子，以圖迫方正就範，將其全部財產撥給自己，令他終償一無所有滋味。\n\n雙方爭持不下，張偉趕至，欲與信邦死拼，張偉中槍。\n\n方正與信邦死拼，許薇混亂中被擊中昏迷。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-10-06",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 109417,
+      "still_path": null
+    },
+    "name": "怒火羔羊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "怒火羔羊",
+    "overview": "方正（鄭浩南）是某環頭的 CID，為人義氣正派，與同僚張偉（王書麟）合作無間。二人本想有番作為，無奈上司呂 SIR 為人奸詐，只命二人專責捉拿道友，原因是吸毒者多有案底，容易入罪，對此兩人頗有微言，無奈紀律難違。\n\n在一次捉拿道友過程中，方正與一名道友，同時亦是線人的成（劉江）為歡喜冤家。而另方面，一名女子周玲（楊羚），因父親之故，幾乎中途輟學，幸得正的幫助與鼓勵，得以完成學業，玲因而對正產生好感。……",
+    "popularity": 3.6287,
+    "poster_path": "/1ZXo67NwBdvpQXcwWpBdaMVCHnc.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1993-09-09",
+        "episode_count": 20,
+        "id": 162191,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ec06Cl7q839xZ13epnsFRANju4z.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65197,
+          "known_for_department": "Acting",
+          "name": "鄭浩南",
+          "original_name": "鄭浩南",
+          "popularity": 2.2524,
+          "profile_path": "/bBL0SIcLDoytkoLCoMAUH2aBEf.jpg",
+          "character": "",
+          "credit_id": "620de1100b5fd6006a016a6d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548052,
+          "known_for_department": "Acting",
+          "name": "鍾淑慧",
+          "original_name": "鐘淑慧",
+          "popularity": 2.1796,
+          "profile_path": "/8L5ekJlMXx29hDQLxvTVEIJTaZR.jpg",
+          "character": "",
+          "credit_id": "620de11970309f006b450523",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "621b38437776f00042f94a6d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "",
+          "credit_id": "621b3865d18572006afc6895",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548328,
+          "known_for_department": "Acting",
+          "name": "王書麒",
+          "original_name": "王書麒",
+          "popularity": 1.6848,
+          "profile_path": "/8rOKeupd2QE90TX03okFSA7MzPW.jpg",
+          "character": "",
+          "credit_id": "64312f089a643506894807d0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "",
+          "credit_id": "64312f0f1f98d101cba62323",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2080207,
+          "known_for_department": "Acting",
+          "name": "楊羚",
+          "original_name": "楊羚",
+          "popularity": 1.3744,
+          "profile_path": "/qMx3sI2bxdaTTcp4VSwVXQDHYf0.jpg",
+          "character": "",
+          "credit_id": "64312f201b729400b325cfee",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "64312f29e92d830113075cea",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "64312f32e92d8300b6e48c6e",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "",
+          "credit_id": "64312f3b6dea3a0096dbfce8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "64312f42310325009a21375b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "64312f4b6dea3a0112e43753",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "64312f581b72940110bd861a",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "64312f5f9a643506894807f6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "64312f66e92d8300f46c6d3e",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "64312f761f98d101f645b542",
+          "order": 15
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

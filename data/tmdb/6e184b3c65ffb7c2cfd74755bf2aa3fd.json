@@ -1,0 +1,267 @@
+{
+  "canonical_series_id": 434,
+  "title": "廉政行動2022",
+  "english_title": "ICAC Investigators 2022",
+  "normalized_key": "廉政行動2022",
+  "md5": "6e184b3c65ffb7c2cfd74755bf2aa3fd",
+  "matched": true,
+  "query": "廉政行動2022",
+  "query_source": "title",
+  "tmdb_id": 201094,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aEdcu1OxApoVtsDaYZWISZ4Jcqg.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 201094,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "廉政行動2022",
+        "overview": "十年前，唐偉聰與沈傲鳴同期加入廉署，兩人一起受訓，情同兄弟。傲鳴因一次私自行動而受傷，未幾辭職，從此杳無音訊。十年後，偉聰已晉升為總調查主任，並率領李進兒、細粒等下屬致力維護廉潔與公義。偉聰於調查一宗懷疑銀行職員貪汙案件時，發現傲鳴竟牽涉其中。原來傲鳴憑其過往在廉署的調查經驗，助犯案集團多次避過各地刑事與反貪機構的偵查。偉聰痛心好友忘記當年加入廉署捍衞公平公義的初心，誓要將犯案集團繩之於法！",
+        "popularity": 2.289,
+        "poster_path": "/r1LOkN2d5y2gVwuGFqHKTd6hKGV.jpg",
+        "first_air_date": "2022-05-07",
+        "softcore": false,
+        "name": "廉政行動 2022",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/aEdcu1OxApoVtsDaYZWISZ4Jcqg.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-05-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/icacinvestigators2022_135091/ICAC-Investigators-2022/",
+    "id": 201094,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-06-04",
+    "last_episode_to_air": {
+      "id": 3752910,
+      "name": "第五集",
+      "overview": "廉署收到匿名舉報，指警司陳耀榮涉嫌收受色情場所經營者利益，唐偉聰放蛇接觸到歡場上的 Lucy，由她協助拍下陳耀榮收受利益的罪證。但影片未到手，Lucy 卻突然失去聯絡。與此同時，廉署得知洗黑錢主腦文詠儀的藏身地點，遂展開追查。另一邊廂，沈傲鳴被黑幫追殺，在千鈞一髮間，一個熟悉的身影出現……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-06-04",
+      "episode_number": 5,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 201094,
+      "still_path": null
+    },
+    "name": "廉政行動 2022",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "廉政行動2022",
+    "overview": "十年前，唐偉聰與沈傲鳴同期加入廉署，兩人一起受訓，情同兄弟。傲鳴因一次私自行動而受傷，未幾辭職，從此杳無音訊。十年後，偉聰已晉升為總調查主任，並率領李進兒、細粒等下屬致力維護廉潔與公義。偉聰於調查一宗懷疑銀行職員貪汙案件時，發現傲鳴竟牽涉其中。原來傲鳴憑其過往在廉署的調查經驗，助犯案集團多次避過各地刑事與反貪機構的偵查。偉聰痛心好友忘記當年加入廉署捍衞公平公義的初心，誓要將犯案集團繩之於法！",
+    "popularity": 2.289,
+    "poster_path": "/r1LOkN2d5y2gVwuGFqHKTd6hKGV.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-05-07",
+        "episode_count": 5,
+        "id": 292183,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/r1LOkN2d5y2gVwuGFqHKTd6hKGV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Tong Wai-chong",
+          "credit_id": "6274a8c5a313b82f7311855c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "Zhong Lai-bing",
+          "credit_id": "6274a8e78c315900a8794d8f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1545561,
+          "known_for_department": "Acting",
+          "name": "蔡思貝",
+          "original_name": "蔡思貝",
+          "popularity": 1.7498,
+          "profile_path": "/6XnNulZqAFORzQMgbClzrjWlhiD.jpg",
+          "character": "Lee Zhun-yi",
+          "credit_id": "6274a8f3c072a2009cdd968e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824850,
+          "known_for_department": "Acting",
+          "name": "周志康",
+          "original_name": "周志康",
+          "popularity": 0.9053,
+          "profile_path": "/vn2krqtTBqFPIWElJ4yfUD1wtVg.jpg",
+          "character": "",
+          "credit_id": "6438f94f37b3a900784569a3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "6438f96281a7fc0104e82243",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "6438f96e4a52f800f4f7b5e9",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "6438f975ab684900982607e4",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "",
+          "credit_id": "64738067be2d4900f994378e",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 420109,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "ICAC Investigators 2022",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "canonical_series_id": 1400,
+  "title": "女神配對計劃",
+  "english_title": "A Date with Goddess",
+  "normalized_key": "女神配對計劃",
+  "md5": "fedd3a4a3504c2a12d25b164afa6ff12",
+  "matched": true,
+  "query": "女神配對計劃",
+  "query_source": "title",
+  "tmdb_id": 293060,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uNPjrn2R2Xr7l8sblMpWxD8darN.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 293060,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "女神配對計劃",
+        "overview": "真人騷節目《女神配對計劃》為五大「女神」李芷晴、葉蒨文、關嘉敏、梁敏巧、羅毓儀，招募全港男士展開戀愛配對，報名反應超熱烈！\n\n不同個性、背景、打扮的男士齊集海選面試，輪流自我介紹、一展才藝，力求過關成為正式參加者，獲得跟女神碰面、約會的難得機會。",
+        "popularity": 2.936,
+        "poster_path": "/hr6oSmnSRyibES8ZxQECZBhmDPX.jpg",
+        "first_air_date": "2025-06-08",
+        "softcore": false,
+        "name": "女神配對計劃",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/svxTEq0mQPEeTC3titZ9FHtIPjv.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 300261,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "女神配對計劃 最後告白",
+        "overview": "",
+        "popularity": 1.4153,
+        "poster_path": "/jLp93VrQBrwbYOERiyREEkIevKQ.jpg",
+        "first_air_date": "2025-09-08",
+        "softcore": false,
+        "name": "女神配對計劃 最後告白",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uNPjrn2R2Xr7l8sblMpWxD8darN.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-06-08",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/adatewithgoddess_143355/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%83",
+    "id": 293060,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-10-25",
+    "last_episode_to_air": {
+      "id": 8235547,
+      "name": "第 14 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-06",
+      "episode_number": 14,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 293060,
+      "still_path": "/hcyjJ4TD7A9DOLhVXKnByZZ7U51.jpg"
+    },
+    "name": "女神配對計劃",
+    "next_episode_to_air": {
+      "id": 8235548,
+      "name": "第 15 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-12-13",
+      "episode_number": 15,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 2,
+      "show_id": 293060,
+      "still_path": null
+    },
+    "networks": [],
+    "number_of_episodes": 22,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "女神配對計劃",
+    "overview": "真人騷節目《女神配對計劃》為五大「女神」李芷晴、葉蒨文、關嘉敏、梁敏巧、羅毓儀，招募全港男士展開戀愛配對，報名反應超熱烈！\n\n不同個性、背景、打扮的男士齊集海選面試，輪流自我介紹、一展才藝，力求過關成為正式參加者，獲得跟女神碰面、約會的難得機會。",
+    "popularity": 2.936,
+    "poster_path": "/hr6oSmnSRyibES8ZxQECZBhmDPX.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-06-07",
+        "episode_count": 12,
+        "id": 459382,
+        "name": "女神配對計劃",
+        "overview": "戀愛真人騷《女神配對計劃》矚目啟動，主持Bob林盛斌為五大女神李芷晴、葉蒨文、關嘉敏、梁敏巧、羅毓儀牽紅線。\n\n女神以撳燈形式挑選心水對象入組，每組僅三個名額。一女三男相聚三角枱用餐，男士表現決定命運，隨時贏得與女神單獨相處的機會，也可能會被淘汰！\n\n爭奪戰升級，兩日一夜營重新分組互動，「對的人」或掀變數？面對踢館者來襲，誰人可為愛奮戰到底，又能否打動女神芳心？\n\n星級「花生團」隔空直擊約會實況，齊齊食花生！",
+        "poster_path": "/14LP3QDO3pdwVk7zV7FgNw7C1us.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-09-06",
+        "episode_count": 15,
+        "id": 541539,
+        "name": "女神配對計劃2",
+        "overview": "戀愛真人騷《女神配對計劃》火熱回歸，第二季戀愛戰場全面升級！「金牌媒人」Bob林盛斌招募全球男士，為女神何沛珈、郭珮文、陳若思、俞可程、阮嘉敏開展戀愛配對。求愛勇者接受心動撳燈、五角枱約會等挑戰，各出奇謀冧女神。一對一親密遊戲引爆心跳警報，還有隱藏女神加入戰團，火花進一步升溫……更多求愛考驗來臨，勇者們力求走到最後，攻陷女神心！此外，上季五位女神與星級嘉賓們輪流成為「花生團」，直擊女神約會實況。",
+        "poster_path": "/gu3ty7BiyJE10itINky2put52u5.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617317,
+          "known_for_department": "Acting",
+          "name": "梁敏巧",
+          "original_name": "梁敏巧",
+          "popularity": 0.5107,
+          "profile_path": "/x9hYrjS7vxm3BWDAuCbAUFt7G1k.jpg",
+          "character": "女神",
+          "credit_id": "68408782f5b378169bf2c404",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5422583,
+          "known_for_department": "Acting",
+          "name": "葉蒨文",
+          "original_name": "葉蒨文",
+          "popularity": 0.2984,
+          "profile_path": "/8aZXKSRm7pf50O8oPudwaqrmj5q.jpg",
+          "character": "女神",
+          "credit_id": "684087a50b8cc35aca7f5154",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5483525,
+          "known_for_department": "Acting",
+          "name": "關嘉敏",
+          "original_name": "关嘉敏",
+          "popularity": 0.3911,
+          "profile_path": "/23Cwh2PoCIU0dxSCaGgxAX7XqA6.jpg",
+          "character": "女神",
+          "credit_id": "684087e839ca7e01dead8bb4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3987246,
+          "known_for_department": "Acting",
+          "name": "羅毓儀",
+          "original_name": "羅毓儀",
+          "popularity": 0.6984,
+          "profile_path": "/u8lMpWl6Gu1ru6nuXNxlYT8ANa5.jpg",
+          "character": "女神",
+          "credit_id": "684087f1736b801985fcb410",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3970087,
+          "known_for_department": "Acting",
+          "name": "李芷晴",
+          "original_name": "李芷晴",
+          "popularity": 0.4861,
+          "profile_path": "/2fg3xMxlc9R7PO9sDLH7TBHG1nl.jpg",
+          "character": "女神",
+          "credit_id": "6840c0cb19d476dd3468ad40",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "花生团",
+          "credit_id": "684666c487de1c0fd8de704e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1022020,
+          "known_for_department": "Acting",
+          "name": "森美",
+          "original_name": "森美",
+          "popularity": 1.5636,
+          "profile_path": "/nNEMLu1IX04ytXkYGs2NTfP2Dfe.jpg",
+          "character": "花生团",
+          "credit_id": "684666e072276fc73bbb3023",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "花生团",
+          "credit_id": "684666f57f3def6f81301969",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "女神配对计划",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "女神恋爱现场",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "金牌媒人B·O·B",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

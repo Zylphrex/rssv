@@ -1,0 +1,334 @@
+{
+  "canonical_series_id": 449,
+  "title": "我家無難事",
+  "english_title": "The Kwoks And What",
+  "normalized_key": "我家無難事",
+  "md5": "373360da0163c0e85cfe16e91de6c43d",
+  "matched": true,
+  "query": "我家無難事",
+  "query_source": "title",
+  "tmdb_id": 133211,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/58t5tebjNkgykWzxuJyU3zEJYyZ.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          35
+        ],
+        "id": 133211,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我家無難事",
+        "overview": "資深花鈕導師郭羅美蘭（鮑起靜 飾）獨力養大三個子女，在 70 歲生日前夕，她發現兒女們各自面臨人生困境：長子郭得勤（馬德鐘 飾）生意失敗，正與妻子田羽菲（唐詩詠 飾）辦理離婚；二女郭得寶（車婉婉 飾）與兒子郭景軒（胡㻗 飾）關係疏離，又與現任男友分手；幼子郭得明（楊明 飾）受兄長連累而失業。美蘭本想幫助子女解決問題，又計劃與愛徒莊致澄（王君馨 飾）合作傳承花鈕手藝。此時，長子與弟妹間的矛盾激化，更有一位自稱郭忠石（關禮傑 飾）的黑道中人突然出現，聲稱擁有郭家單位一半業權。面對內憂外患，美蘭秉持郭家精神「一定有路行」，努力團結一家人，共同對抗外敵。在風波中，各人重新審視親情，領悟到家的真諦——只要一家人齊心，便無難事。",
+        "popularity": 4.8431,
+        "poster_path": "/lGxE6bQabqkBHJ0kDf0mdLGsiQc.jpg",
+        "first_air_date": "2021-09-13",
+        "softcore": false,
+        "name": "我家無難事",
+        "vote_average": 2.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/58t5tebjNkgykWzxuJyU3zEJYyZ.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-09-13",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/thekwoksandwhat",
+    "id": 133211,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-10-15",
+    "last_episode_to_air": {
+      "id": 3204809,
+      "name": "忠石被控殺人",
+      "overview": "(大結局) 忠石為救得明獨自帶贖金找朱鋭，兩人生死搏鬥，得勤、得寶和景軒跟蹤而至，忠石為報仇想對朱鋭下殺手……郭家眾人眾志成城經營婚紗公司，努力賺錢，望能為忠石洗脱罪名。另一方面，得勤、羽菲異地相思，渴望重聚；得明在得勤的鼓勵下，決意追回致澄；正峯外遊歸來，得寶得知正峯竟欲賣掉半刻咖啡……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-10-15",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 133211,
+      "still_path": null
+    },
+    "name": "我家無難事",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我家無難事",
+    "overview": "資深花鈕導師郭羅美蘭（鮑起靜 飾）獨力養大三個子女，在 70 歲生日前夕，她發現兒女們各自面臨人生困境：長子郭得勤（馬德鐘 飾）生意失敗，正與妻子田羽菲（唐詩詠 飾）辦理離婚；二女郭得寶（車婉婉 飾）與兒子郭景軒（胡㻗 飾）關係疏離，又與現任男友分手；幼子郭得明（楊明 飾）受兄長連累而失業。美蘭本想幫助子女解決問題，又計劃與愛徒莊致澄（王君馨 飾）合作傳承花鈕手藝。此時，長子與弟妹間的矛盾激化，更有一位自稱郭忠石（關禮傑 飾）的黑道中人突然出現，聲稱擁有郭家單位一半業權。面對內憂外患，美蘭秉持郭家精神「一定有路行」，努力團結一家人，共同對抗外敵。在風波中，各人重新審視親情，領悟到家的真諦——只要一家人齊心，便無難事。",
+    "popularity": 4.8431,
+    "poster_path": "/lGxE6bQabqkBHJ0kDf0mdLGsiQc.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-09-13",
+        "episode_count": 25,
+        "id": 210207,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 2.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1035980,
+          "known_for_department": "Acting",
+          "name": "鮑起靜",
+          "original_name": "鮑起靜",
+          "popularity": 2.2007,
+          "profile_path": "/wQFuXG8F4LIMcO2vtH5IxBGE5wx.jpg",
+          "character": "Kwok-Law Mei-lan",
+          "credit_id": "613a5dc0322b2b002961537c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Kwok Tak-kan",
+          "credit_id": "613a5dea5800c40089cec0b5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 130645,
+          "known_for_department": "Acting",
+          "name": "車婉婉",
+          "original_name": "車婉婉",
+          "popularity": 1.7092,
+          "profile_path": "/i0rUDuVZ4deWQ4JSp4QVFHJlgLT.jpg",
+          "character": "Kwok Tak-bo",
+          "credit_id": "613a5e1466a0d3005efae55a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Tian Yu-fei",
+          "credit_id": "613a5e269653f6002b8687a9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "Kwok Tak-ming",
+          "credit_id": "613a5e66322b2b00296155e3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "Chong Zi-chang",
+          "credit_id": "613a5e86aaf897008cfdec0b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "Kwok Chung-shek",
+          "credit_id": "613a5f7f5800c40089cec3e2",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258590,
+          "known_for_department": "Acting",
+          "name": "徐榮",
+          "original_name": "徐榮",
+          "popularity": 1.3801,
+          "profile_path": "/hMQmjh0tZcT5E7T66oSYjiUvW7n.jpg",
+          "character": "",
+          "credit_id": "64390825c2679600e03a27d9",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "6439082bab684900e01b5a68",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2985584,
+          "known_for_department": "Acting",
+          "name": "阮浩棕",
+          "original_name": "阮浩棕",
+          "popularity": 1.0573,
+          "profile_path": "/lCSY2o7Xdje8uBKLnmqmYrgZQhX.jpg",
+          "character": "",
+          "credit_id": "6439083e37b3a900b5e6f22e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "6439085bab684900775e2648",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3228587,
+          "known_for_department": "Acting",
+          "name": "胡㻗",
+          "original_name": "Fei Wu",
+          "popularity": 0.1272,
+          "profile_path": "/9WwsdocGDwssIyxyh1O8ldwMxSH.jpg",
+          "character": "Kwok King-hin",
+          "credit_id": "613a5f256af9dd0043708c94",
+          "order": 11
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 409784,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "我家無難事",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Kwoks And What",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

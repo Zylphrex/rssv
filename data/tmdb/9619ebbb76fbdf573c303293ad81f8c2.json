@@ -1,0 +1,500 @@
+{
+  "canonical_series_id": 994,
+  "title": "聊齋2",
+  "english_title": "Dark Tales 2",
+  "normalized_key": "聊齋2",
+  "md5": "9619ebbb76fbdf573c303293ad81f8c2",
+  "matched": true,
+  "query": "聊齋2",
+  "query_source": "title",
+  "tmdb_id": 48361,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fgnkqPlBSI7QFk6JXtaU3fOK9uT.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 48361,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聊斋志异",
+        "overview": "‌《聊齋志異系列》‌改編自蒲松齡的經典名著《聊齋志異》，通過一系列奇幻故事展現了人鬼之間的情感糾葛和奇幻冒險。《聊齋志異系列》以其奇幻的故事情節和深刻的情感描寫受到了觀眾的喜愛。該劇不僅再現了蒲松齡筆下的經典故事，還通過現代化的拍攝手法和演員的精彩表演，讓這些古老的故事煥發了新的生命力。",
+        "popularity": 19.2256,
+        "poster_path": "/rSFOuz06fZ3oz8YdlIeRgBkCXuc.jpg",
+        "first_air_date": "2005-02-05",
+        "softcore": false,
+        "name": "聊齋誌異",
+        "vote_average": 8.7,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/fgnkqPlBSI7QFk6JXtaU3fOK9uT.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      47
+    ],
+    "first_air_date": "2005-02-05",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 48361,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2010-07-13",
+    "last_episode_to_air": {
+      "id": 4201989,
+      "name": "公孫九娘 第 6 集",
+      "overview": "懷生醒來發現九娘留書出走，看著九娘留下的書信，懷生傷心不已。懷生急忙找蘇老兒，希望馬上見到九娘，但是蘇老兒也不知如何找到九娘。懷生焦急四處尋找，卻沒結果。懷生決定幫助九娘救出戰雲，他找到採靈，採靈幫忙偷來了淩陽子的乾坤袋。九娘、採靈和懷生等人準備救出戰雲，然而，偷來的乾坤袋差點傷了九娘，淩陽子趕來，幸好採靈也在，淩陽子不敢太過放肆，躲在棺材中的九娘和懷生兩人互訴衷腸，懷生的真心打動了九娘。計劃失敗，但是還得營救戰雲，懷生想到了一個情非得已的辦法。懷生假意去找胡嘯天提親，很快，便和採靈成親了，成親當晚，懷生告訴了採靈事情的真相，採靈痛不欲生，九娘、懷生和蘇老兒依計行事，救了戰雲。雙發大打出手。與此同時，蘇老兒和鬼差喝酒，將鬼差灌醉，改了生死簿上淩陽子和胡嘯天的陽壽，結果，淩陽子和胡嘯天當場斃命。九娘大仇得報，但是卻因此而魂飛魄散，懷生痛不欲生，數十年後，懷生未娶，採靈沒嫁，各自孤老終生，因為，他們都執意著自己心愛等人。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2010-07-13",
+      "episode_number": 36,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 3,
+      "show_id": 48361,
+      "still_path": null
+    },
+    "name": "聊齋誌異",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 6362,
+        "logo_path": "/jOul3Rv6oz7l2F8hl8GefsGbBLy.png",
+        "name": "Xigua Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 108,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "聊斋志异",
+    "overview": "‌《聊齋志異系列》‌改編自蒲松齡的經典名著《聊齋志異》，通過一系列奇幻故事展現了人鬼之間的情感糾葛和奇幻冒險。《聊齋志異系列》以其奇幻的故事情節和深刻的情感描寫受到了觀眾的喜愛。該劇不僅再現了蒲松齡筆下的經典故事，還通過現代化的拍攝手法和演員的精彩表演，讓這些古老的故事煥發了新的生命力。",
+    "popularity": 19.2256,
+    "poster_path": "/rSFOuz06fZ3oz8YdlIeRgBkCXuc.jpg",
+    "production_companies": [
+      {
+        "id": 158558,
+        "logo_path": null,
+        "name": "上海东锦文化传播有限公司",
+        "origin_country": ""
+      },
+      {
+        "id": 148179,
+        "logo_path": "/qeKWr6JbTp3A8dZfmgu9ajoShWu.png",
+        "name": "Tangren Media",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-02-05",
+        "episode_count": 36,
+        "id": 119611,
+        "name": "新聊齋志異",
+        "overview": "《新聊齋志異》（聊齋 1）由六個最具代表性的故事，包括《畫皮》《小翠》《痴心靈雀》《陸判》《小謝和秋容》《小倩》，各有不同的特色與風格。\n\n《陸判》\n\n換頭風波，書生上天下地狀告冥官，討取公道。胡可飾演的小曼與黃曉明飾演的書生兼醫生白揚展開了一段生死戀，即使小曼死了變成鬼，白揚也要追入地府去與之相會。\n\n《畫皮》\n\n這是一個關於女鬼復仇的故事：梅三娘與陳楚慧同為心愛的人害死，在丈夫王安旭與明霞公主成親當晚，兩人變成厲鬼前來索命。\n\n《小翠》\n\n靈狐報恩，嬉鬧中化解危機，痴兒巧婦，每天制造歡樂笑聲。狐女小翠之母為報答恩人王源智，將小翠嫁給王源智又痴又傻的兒子王元豐，演繹出一個有趣、好玩的故事。\n\n《阿寶》\n\n精誠所至，金石為開。講述痴心名士孫子楚（袁弘飾）愛慕才女阿寶（楊丞琳飾），化身靈雀傳達愛意，終於如願以償的故事。左手有六根指頭的獸醫孫子楚醫好了趙家小姐阿寶的鸚鵡，與阿寶一見鍾情。阿寶拒絕惡少柴少安的求親，惡少找人給阿寶施咒使其得了“失憶症”，視子楚為陌路。子楚每天以真情打動阿寶，卻被害身亡；阿寶殉情，閻王讓他們重返人間。最終子楚考到功名，有情人終成眷屬。\n\n《小謝》\n\n書生勇闖鬼屋，巧遇兩只調皮鬼，經歷了多番生死患難，發生了一段浪漫感人的愛情故事：TAE 飾演的書生陶望三住進了一個鬼宅，碰到了霍思燕飾演的秋容、香港演員唐寧飾演的小謝等一幫女鬼，幾經驚嚇後卻和她們成為了朋友。這些女鬼幫陶望三在招親大會上打敗了文武狀元，眼看陶望三就可以娶到富家小姐了，可小謝愛上了陶望三。\n\n《小倩》\n\n帶你進入一個奇幻的世界，感受一段刻骨銘心的愛情故事：聶小倩要勾引寧採臣的魂魄，不知不覺間卻成了愛情的俘虜，但千年樹妖不會讓他們輕易逃掉。",
+        "poster_path": "/rSFOuz06fZ3oz8YdlIeRgBkCXuc.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2007-07-12",
+        "episode_count": 36,
+        "id": 186524,
+        "name": "聊齋 2",
+        "overview": "《聊齋 2》由《嬰寧》《胭脂》《義犬》《粉蝶》《蓮香》和《羅剎海市》6 個單元劇組成。\n\n《嬰寧》\n\n講述看守蟠桃園的稻草人仙子嬰寧嚮往人間追求美好愛情，決定有朝一 日，定要好好的體會一下人世間愛情的滋味。但她真誠的願望不為世俗所容納，一段大好情緣終於付諸流水。\n\n《義犬》\n\n講述商人賈德受靈狸之恩，反將其食之。十年後，靈狸不惜逃出天界至賈家報仇。賈之女雙雙偶然救了下凡的吼天犬。犬為了阻止狸肆虐，展開大戰，狸終被伏。雙雙為贖父罪，與犬一起，以醫術濟世為懷。\n\n《胭脂》\n\n講述胭霞與親妹胭脂相依唯命，聯手打理父親遺下的酒樓，千年石妖欲利用姐姐胭霞加害胭脂。但姐妹真情的力量最終戰勝了邪惡的妖魔。\n\n《粉蝶》\n\n講述畫師陽曰旦和粉蝶公主相戀，遭蜂王惡意阻繞。粉蝶在合上眼後現仙身而不自知，入夢中蝶谷，親眼見到一場蝶谷的大屠殺，粉蝶大駭。陽曰旦以犧牲自我的偉大情操通過了仙凡的考驗，贏得了真愛。\n\n《蓮香》\n\n講述鬼王欲搶奪、利用高僧捨利子實現其野心。善良的白狐蓮香幫助正義俠士 — 威武鏢局總鏢頭桑曉，終將鬼魔降服的故事。\n\n《羅剎海市》\n\n講述才子馬驥懷才不遇而隱居。偶然救了龍女小喬。在經受了功名利誘等重重考驗後，終於與龍女過上了真正的世外桃源生活。",
+        "poster_path": "/uYKnEGdMQN5mEDThT8Isx5E8jnB.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2010-07-13",
+        "episode_count": 36,
+        "id": 186526,
+        "name": "聊齋 3",
+        "overview": "《聊齋 3》由《畫壁》《梅女》《江城》《白秋練》《庚娘》《公孫九娘》六個單元組成。\n\n《畫壁》\n\n暴風雨夜，蘭若寺突現兩幅畫壁狐妖拼死相助將三人送出畫壁之後畫壁崩塌，素娘和朱孝廉帶著剛出生的孩子回到人間。孟龍潭與夢凡在畫壁中長相廝守。清水一為了消滅黑山老妖，二為了畫壁中的幻想的妻子和女兒，又返回留在畫壁之中。\n\n《梅女》\n\n全水命格的少女潘雪梅因被典史汪正雄誣陷而自殺身亡，死前淚水使一瀕死泥妖得以續命。而潘雪梅死後雖得以投胎，卻因誅殺汪正雄的心願未了，陰魂久居潘家不散。二十年後，書生封雲亭趕考路上入住潘家舊居，與潘雪梅相戀，並助其得償心願。潘雪梅則指引封雲亭找到其投胎人家，再續未了情。誰想泥妖再添禍端，使兩人戀情一波三折。好在邪不勝正，有情人終成眷屬。\n\n《江城》\n\n江城少年孤兒林峯，某日在山澗旁救了一只受傷的大白兔，並將其帶回家中治療，傷癒後又將其放生，從此後，大白兔經常主動出現相伴少年，令孤單的林峯開心不已，可是好景不長，一日，大白兔被大蟒蛇捕殺，林峯見狀將蛇射死，可是大白兔也已死去。\n\n數十年後，昔日少年再世為人，經歷磨難江城和高蕃恢復了甜蜜又恩愛的生活。\n\n《白秋練》\n\n白秋練講述商人之子慕蟾宮慘遭青梅竹馬的童小梅拒婚，舉家避禍，路上偶遇拒絕龍太子婚約的鱘魚精白秋練，兩人相知相戀。慕蟾宮並不知白秋練實為魚精，直到龍太子等人出現才幡然恍悟。而白秋練則為慕蟾宮的不離不棄而感動，雙方決定同生共死。可是龍太子的追殺，家人的相繼罹難卻讓戀情屢遭磨難，最終一人一妖，戰勝萬難，永成眷屬。\n\n《庚娘》\n\n被奸人所害落水身亡的庚娘，在將死一刻感動湖底蒼龍，最終歷經萬險庚娘不但手刃仇人，更尋得大難不死的丈夫，而另一方面仇人之弟為報兄仇上山學藝，學成法術之後尋得庚娘報仇，庚娘自知大限已到最終庚娘丈夫過世之時，庚娘忍受身體寸斷而亡之苦與蒼龍分身。",
+        "poster_path": "/kjkWCRuxbnq6JAPDWRZEnwkEfpi.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.7,
+    "vote_count": 9,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240922,
+          "known_for_department": "Acting",
+          "name": "邱澤",
+          "original_name": "邱澤",
+          "popularity": 1.6346,
+          "profile_path": "/6T4V9lzPyGgteHmTEBbAr8se5sT.jpg",
+          "character": "孟龙潭",
+          "credit_id": "656ffb07d18fb900e3fa5c15",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1743473,
+          "known_for_department": "Acting",
+          "name": "貢米",
+          "original_name": "Angela Gong Mi",
+          "popularity": 0.6016,
+          "profile_path": "/pDIdDjwnVH1hULhyAlLbgTLMMjw.jpg",
+          "character": "梦凡",
+          "credit_id": "656ffb1679a1c300ab3403a4",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2041074,
+          "known_for_department": "Acting",
+          "name": "蕭薔",
+          "original_name": "蕭薔",
+          "popularity": 1.3341,
+          "profile_path": "/sdVBqifLflEjZqSVkDs3kNPbmjh.jpg",
+          "character": "潘雪梅/ 展敏",
+          "credit_id": "656ffb4dd18fb900e3fa5c35",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 550946,
+          "known_for_department": "Acting",
+          "name": "林文龍",
+          "original_name": "林文龍",
+          "popularity": 1.4752,
+          "profile_path": "/xlVW82bcSIfRX75ADAZZq5YXpCW.jpg",
+          "character": "封云亭",
+          "credit_id": "656ffb6ab339030230614ccc",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 936435,
+          "known_for_department": "Acting",
+          "name": "賈青",
+          "original_name": "贾青",
+          "popularity": 1.7325,
+          "profile_path": "/lfKwMwlTBTD6UD6ouP3gcroLCBd.jpg",
+          "character": "樊江城",
+          "credit_id": "656ffba2383df200eb26a4c9",
+          "order": 41
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1302074,
+          "known_for_department": "Acting",
+          "name": "李威",
+          "original_name": "李威",
+          "popularity": 0.9305,
+          "profile_path": "/2Qv5xos95mPEp5azfTfMO53AuRo.jpg",
+          "character": "高蕃",
+          "credit_id": "656ffbf0b339030236cb5564",
+          "order": 42
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2185493,
+          "known_for_department": "Acting",
+          "name": "陳司翰",
+          "original_name": "陳司翰",
+          "popularity": 0.3993,
+          "profile_path": "/vMerS0HyDj9SS4dgXJ8Rk2KHLoh.jpg",
+          "character": "王子雅",
+          "credit_id": "656ffc44fad8e9013a1d8fb5",
+          "order": 43
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 137132,
+          "known_for_department": "Acting",
+          "name": "薛凱琪",
+          "original_name": "薛凱琪",
+          "popularity": 1.7886,
+          "profile_path": "/r6ITPNCDr2kbVgqVZgirpqoqrpD.jpg",
+          "character": "白秋练",
+          "credit_id": "656ffc61b339030230614d40",
+          "order": 44
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1518223,
+          "known_for_department": "Acting",
+          "name": "毛林林",
+          "original_name": "毛林林",
+          "popularity": 3.0611,
+          "profile_path": "/3dAutF22fOmde3BZag3VbRWTodi.jpg",
+          "character": "白秋菊",
+          "credit_id": "656ffc75383df200eb26a547",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3164391,
+          "known_for_department": "Acting",
+          "name": "金珈",
+          "original_name": "金珈",
+          "popularity": 0.7583,
+          "profile_path": "/ajRs609qybarIUrt1rhoDbeUUWI.jpg",
+          "character": "慕蟾宫",
+          "credit_id": "656ffc9141ad8d06e4d1c20f",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4136752,
+          "known_for_department": "Acting",
+          "name": "王駕麟",
+          "original_name": "王驾麟",
+          "popularity": 0.7052,
+          "profile_path": "/8UgFFfoyFIbx87h3Wgg10epyYIr.jpg",
+          "character": "真君",
+          "credit_id": "656ffce8383df200ae4ffa32",
+          "order": 47
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78987,
+          "known_for_department": "Acting",
+          "name": "張茜",
+          "original_name": "张茜",
+          "popularity": 1.4277,
+          "profile_path": "/7c1NFdgsw3rPnx86cbvc2bxI5Nb.jpg",
+          "character": "庚娘",
+          "credit_id": "656ffd18fad8e9010053329d",
+          "order": 48
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2184052,
+          "known_for_department": "Acting",
+          "name": "杜俊澤",
+          "original_name": "Du Junze",
+          "popularity": 0.4933,
+          "profile_path": "/r3HhtLQH8TJ1s3rSesegcZwMFRG.jpg",
+          "character": "王十九",
+          "credit_id": "656ffd61fad8e9013a1d9042",
+          "order": 49
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "公孙九娘",
+          "credit_id": "656ffd79e1faed011b48791a",
+          "order": 50
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1261010,
+          "known_for_department": "Acting",
+          "name": "孫協志",
+          "original_name": "Tony Sun",
+          "popularity": 0.4841,
+          "profile_path": "/3p6H8IwV8jLbAqHSYQ1LhdqFzMq.jpg",
+          "character": "杜怀生",
+          "credit_id": "656ffd8afad8e900e39e341d",
+          "order": 51
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt6459248",
+      "freebase_mid": "/m/0v1f2qb",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q6731134",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "新聊斋志异",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "新版聊斋",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋1",
+          "type": "Season 1"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋志异系列",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋二",
+          "type": "Season 2"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋2",
+          "type": "Season 2"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋志异2",
+          "type": "Season 2"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋志异3",
+          "type": "Season 3"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋3",
+          "type": "Season 3"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋一",
+          "type": "Season 1"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋三",
+          "type": "Season 3"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋第二部",
+          "type": "Season 2"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋第三部",
+          "type": "Season 3"
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "聊斋系列",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "新聊斋系列",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "聊齋",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Liao Zhai: Xiao Cui",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Liaozhai Zhiyi",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Liao Zhai Zhi Yi",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Strange Tales of Liaozhai",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The New Strange Stories",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Ghost Stories",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

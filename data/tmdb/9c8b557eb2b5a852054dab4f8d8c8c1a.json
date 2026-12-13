@@ -1,0 +1,216 @@
+{
+  "canonical_series_id": 1306,
+  "title": "尋歡作樂的姐姐",
+  "english_title": "Sis and the Tempting Cities",
+  "normalized_key": "尋歡作樂的姐姐",
+  "md5": "9c8b557eb2b5a852054dab4f8d8c8c1a",
+  "matched": true,
+  "query": "尋歡作樂的姐姐",
+  "query_source": "title",
+  "tmdb_id": 311015,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eLypG21lvUge9ntNyr8E9pxPTSI.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 311015,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "尋歡作樂的姐姐",
+        "overview": "",
+        "popularity": 1.6918,
+        "poster_path": "/a6y64KBDYS4cximjj3OsQCC94ok.jpg",
+        "first_air_date": "2026-01-05",
+        "softcore": false,
+        "name": "尋歡作樂的姐姐",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/eLypG21lvUge9ntNyr8E9pxPTSI.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-01-05",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 311015,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "2026-03-16",
+    "last_episode_to_air": {
+      "id": 7713752,
+      "name": "第 11 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-16",
+      "episode_number": 11,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 311015,
+      "still_path": "/6WUtkJli2tbnhiXDDFTFl5Xjgkg.jpg"
+    },
+    "name": "尋歡作樂的姐姐",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 12,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "尋歡作樂的姐姐",
+    "overview": "",
+    "popularity": 1.6918,
+    "poster_path": "/a6y64KBDYS4cximjj3OsQCC94ok.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-01-05",
+        "episode_count": 11,
+        "id": 494697,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/a6y64KBDYS4cximjj3OsQCC94ok.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 1,
+        "id": 494696,
+        "name": "第 10 季",
+        "overview": "",
+        "poster_path": "/a6y64KBDYS4cximjj3OsQCC94ok.jpg",
+        "season_number": 10,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556834,
+          "known_for_department": "Acting",
+          "name": "麥玲玲",
+          "original_name": "麥玲玲",
+          "popularity": 0.9889,
+          "profile_path": "/8YzBU4dVewZXCPIP2lztqbUlbYz.jpg",
+          "character": "",
+          "credit_id": "6a89afc32b88c47a7bd4af55",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "",
+          "credit_id": "6a89afd3e40f838b32389ccc",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "",
+          "credit_id": "6a89afef596f7b74369377d9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617315,
+          "known_for_department": "Acting",
+          "name": "何沛珈",
+          "original_name": "何沛珈",
+          "popularity": 0.672,
+          "profile_path": "/rIBR7ZZuMqe5rSQ3l18tOqrEybV.jpg",
+          "character": "",
+          "credit_id": "6a89b010dc57349ee38f1e19",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "",
+          "credit_id": "6a89b01ddc57349ee38f1e1c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3386076,
+          "known_for_department": "Acting",
+          "name": "游嘉欣",
+          "original_name": "Kayan Yau",
+          "popularity": 0.6661,
+          "profile_path": "/ehAsQYXnb4UYhRJXKT9qnr1GjFy.jpg",
+          "character": "",
+          "credit_id": "6a89b029dc57349ee38f1e20",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

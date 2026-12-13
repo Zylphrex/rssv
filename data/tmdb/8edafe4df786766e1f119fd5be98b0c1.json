@@ -1,0 +1,408 @@
+{
+  "canonical_series_id": 412,
+  "title": "繩角",
+  "english_title": "Rope a dope",
+  "normalized_key": "繩角",
+  "md5": "8edafe4df786766e1f119fd5be98b0c1",
+  "matched": true,
+  "query": "繩角",
+  "query_source": "title",
+  "tmdb_id": 214656,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/imfW4Kwg3pynRu1djbypXjAteZ9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 214656,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "繩角",
+        "overview": "歐陽駿 (江生 飾)，香港職業拳擊運動員，寫下香港職業拳擊空前紀錄，人氣一時無兩。個性不善閒聊，倔強努力，從不輕易認輸。數年前因哥哥歐陽正離家避債，駿投靠哥哥好友於 King Boxing 拳館魯堅門下。自此拳館成為歐陽駿第二家，更在拳館內認識了好友訓練員李承東 (楊樂文 飾) 以及街坊洗衣店少女姜秀賢 (林愷鈴 飾)。因拳館大師兄袁天就 (駱振偉 飾) 的教導及突然引退，令歐陽駿立下決心成為亞洲拳王，希望為拳館增光。",
+        "popularity": 3.3882,
+        "poster_path": "/48yZCDVUb6zgNADYCbxY0tZDmm5.jpg",
+        "first_air_date": "2022-11-14",
+        "softcore": false,
+        "name": "繩角",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/imfW4Kwg3pynRu1djbypXjAteZ9.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-11-14",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/rope-a-dope",
+    "id": 214656,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-12-03",
+    "last_episode_to_air": {
+      "id": 4059798,
+      "name": "全力奮戰",
+      "overview": "李承東和歐陽駿二人準備在擂台上一決勝負，歐陽駿踏上擂台前，場中響起由秀賢完成創作的綱琴音樂，歐陽駿得到秀賢的支持開心感動，而在醫院的李承東嫲嫲亦打算偷偷離開醫院到比賽場地支持李承東。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-12-03",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 214656,
+      "still_path": null
+    },
+    "name": "繩角",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      },
+      {
+        "id": 6150,
+        "logo_path": null,
+        "name": "LiTV",
+        "origin_country": "TW"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "繩角",
+    "overview": "歐陽駿 (江生 飾)，香港職業拳擊運動員，寫下香港職業拳擊空前紀錄，人氣一時無兩。個性不善閒聊，倔強努力，從不輕易認輸。數年前因哥哥歐陽正離家避債，駿投靠哥哥好友於 King Boxing 拳館魯堅門下。自此拳館成為歐陽駿第二家，更在拳館內認識了好友訓練員李承東 (楊樂文 飾) 以及街坊洗衣店少女姜秀賢 (林愷鈴 飾)。因拳館大師兄袁天就 (駱振偉 飾) 的教導及突然引退，令歐陽駿立下決心成為亞洲拳王，希望為拳館增光。",
+    "popularity": 3.3882,
+    "poster_path": "/48yZCDVUb6zgNADYCbxY0tZDmm5.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-11-14",
+        "episode_count": 15,
+        "id": 316763,
+        "name": "第 1 季",
+        "overview": "歐陽駿 (江生 飾)，香港職業拳擊運動員，寫下香港職業拳擊空前紀錄，人氣一時無兩。個性不善閒聊，倔強努力，從不輕易認輸。數年前因哥哥歐陽正離家避債，駿投靠哥哥好友於 King Boxing 拳館魯堅門下。自此拳館成為歐陽駿第二家，更在拳館內認識了好友訓練員李承東 (楊樂文 飾) 以及街坊洗衣店少女姜秀賢 (林愷鈴 飾)。因拳館大師兄袁天就 (駱振偉 飾) 的教導及突然引退，令歐陽駿立下決心成為亞洲拳王，希望為拳館增光。",
+        "poster_path": "/xCuV3WxfZWLSYG5V3dE51BR9Qph.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2959425,
+          "known_for_department": "Acting",
+          "name": "江熚生",
+          "original_name": "江熚生",
+          "popularity": 0.9633,
+          "profile_path": "/u855FOXF78pF3uO91cVYDOyvVWS.jpg",
+          "character": "Au Yeung Chun",
+          "credit_id": "63a80b09e4b57600dbe9db6c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1735398,
+          "known_for_department": "Acting",
+          "name": "楊樂文",
+          "original_name": "楊樂文",
+          "popularity": 0.7347,
+          "profile_path": "/dhI3cBNMTYtlHottK6VdZcmztiK.jpg",
+          "character": "Lee Sing Tung",
+          "credit_id": "6377837e11c06600f39b15a1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "",
+          "credit_id": "64f7e846a8b2ca01384ad69d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4211938,
+          "known_for_department": "Acting",
+          "name": "王智德",
+          "original_name": "王智德",
+          "popularity": 0.5736,
+          "profile_path": "/smon73YFMUjUGxzQuzRnLd2kQXw.jpg",
+          "character": "",
+          "credit_id": "64f7e82b5f2b8d0139cff5d7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3006564,
+          "known_for_department": "Acting",
+          "name": "林愷鈴",
+          "original_name": "林愷鈴",
+          "popularity": 0.6915,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64f7e8a5f29d663561c27cf0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1536911,
+          "known_for_department": "Acting",
+          "name": "蘇麗珊",
+          "original_name": "蘇麗珊",
+          "popularity": 0.6309,
+          "profile_path": "/qiPkqyBS8p5xz1ApwPe1fooUHOs.jpg",
+          "character": "Fan Siu Fung",
+          "credit_id": "63778388c2f44b007dae30ae",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1617687,
+          "known_for_department": "Acting",
+          "name": "梁祖堯",
+          "original_name": "梁祖堯",
+          "popularity": 0.5508,
+          "profile_path": "/fkMLu8Liltf9pOdIPAyKaWHp3WW.jpg",
+          "character": "",
+          "credit_id": "64f7e8384ccc5000fe7ddab7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1507641,
+          "known_for_department": "Acting",
+          "name": "湯駿業",
+          "original_name": "湯駿業",
+          "popularity": 0.2623,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64f7e869ffc9de00e1331af1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "64f7e8534ccc50011bccaec2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3476859,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.7194,
+          "profile_path": "/cQtmn7bR9McODPlKIoQvQsMfHY2.jpg",
+          "character": "",
+          "credit_id": "64f7e8e4e0ca7f00ec89ab80",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1627423,
+          "known_for_department": "Acting",
+          "name": "Kevin Li",
+          "original_name": "Kevin Li",
+          "popularity": 0.1349,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "64f7e93fffc9de00ac4f5670",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2165682,
+          "known_for_department": "Acting",
+          "name": "徐浩昌",
+          "original_name": "徐浩昌",
+          "popularity": 1.1434,
+          "profile_path": "/jtVTaw3HaLQx9H0pobtiAa4fRxZ.jpg",
+          "character": "",
+          "credit_id": "64f7e958ffc9de011be9281c",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1924508,
+          "known_for_department": "Camera",
+          "name": "鄺庭和",
+          "original_name": "鄺庭和",
+          "popularity": 0.2677,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "637783f3c2f44b007dae30ca",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 138489,
+          "known_for_department": "Acting",
+          "name": "何華超",
+          "original_name": "何華超",
+          "popularity": 1.281,
+          "profile_path": "/paQA7NquBfwRdGiCACSdzLPFvLG.jpg",
+          "character": "",
+          "credit_id": "64f7e964e0ca7f010de6b702",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3525318,
+          "known_for_department": "Acting",
+          "name": "和泉素行",
+          "original_name": "和泉素行",
+          "popularity": 0.5983,
+          "profile_path": "/oQnoOZnz7y1VSVzK7uoUo0b1ptk.jpg",
+          "character": "",
+          "credit_id": "64f7e96c8e20c50cd3ed8881",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1640606,
+          "known_for_department": "Acting",
+          "name": "馮素波",
+          "original_name": "馮素波",
+          "popularity": 1.4024,
+          "profile_path": "/kCrrumMUaLOwNDSZtDbg9YFMoUU.jpg",
+          "character": "",
+          "credit_id": "64f7e975ffc9de011be9282d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232770,
+          "known_for_department": "Acting",
+          "name": "周國賢",
+          "original_name": "周國賢",
+          "popularity": 0.6717,
+          "profile_path": "/4OfwUQ3jhkIT1srlTYtGFGOhal9.jpg",
+          "character": "",
+          "credit_id": "64f7e9828e20c50cd7f3c4bd",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt29082077",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 427203,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "死角",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Rope a Dope",
+          "type": "alternative English title"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Rope-a-Dope",
+          "type": "alternative English title"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "死角",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Dead End",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

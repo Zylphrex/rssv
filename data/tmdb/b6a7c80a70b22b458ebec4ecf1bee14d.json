@@ -1,0 +1,391 @@
+{
+  "canonical_series_id": 1054,
+  "title": "淘氣雙子星",
+  "english_title": "Two of A Kind",
+  "normalized_key": "淘氣雙子星",
+  "md5": "b6a7c80a70b22b458ebec4ecf1bee14d",
+  "matched": true,
+  "query": "淘氣雙子星",
+  "query_source": "title",
+  "tmdb_id": 108424,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aq6V5kzm9FKC45SLtgeBGwYNFun.jpg",
+        "genre_ids": [],
+        "id": 108424,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "淘氣雙子星",
+        "overview": "自少在美國生活的查星宇（李克勤）因不滿母親改嫁，毅然隻身返港，與父親及孖生兄弟（黃貫中）重聚。在父親安排下，星宇進入弟弟就讀之學校修讀中七，因而結識班中同學常欣然（餘倩雯），李西西（梅小惠），YY 博士（黃家強），Momoko（黃寶欣）及班主任常嫣然（商天鵝）。",
+        "popularity": 2.9903,
+        "poster_path": "/sprKtEhLGbjSBaN2D3zwC0tWF1t.jpg",
+        "first_air_date": "1989-07-10",
+        "softcore": false,
+        "name": "淘氣雙子星",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/aq6V5kzm9FKC45SLtgeBGwYNFun.jpg",
+    "created_by": [
+      {
+        "id": 2064565,
+        "credit_id": "600ffaaf22e480003f0725b3",
+        "name": "梅小青",
+        "original_name": "梅小青",
+        "gender": 1,
+        "profile_path": "/rgVcarC5YcQoCdK0XWEokmsUhYL.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1989-07-10",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/twoofakind_103527/Two-Of-A-Kind/",
+    "id": 108424,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-07-21",
+    "last_episode_to_air": {
+      "id": 3241567,
+      "name": "芷美一炮而紅",
+      "overview": "顯揚考到教練牌歸來，立趕往通知嫣然；二人久別重逢，令感情更加鞏固。\n\n顯揚返港後，深感星宇有網球潛質，鼓勵他向網球界發展，實踐理想。\n\n芷美在一歌唱比賽，終得到冠軍，令她一炮而扛，吐氣揚眉。\n\n星宇在網球界漸現曙光，可惜此時又陷入三角漩渦中，終決意赴美發展網球事業，以成全星宙與欣然感情，令欣然大感矛盾。\n\n有智與小阮戀愛成熟，終成美眷，誕下兒子，一家樂也融融，而芷美受力捧，聲名大噪，成為樂壇舉足輕重的偶像。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-07-21",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 108424,
+      "still_path": null
+    },
+    "name": "淘氣雙子星",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "淘氣雙子星",
+    "overview": "自少在美國生活的查星宇（李克勤）因不滿母親改嫁，毅然隻身返港，與父親及孖生兄弟（黃貫中）重聚。在父親安排下，星宇進入弟弟就讀之學校修讀中七，因而結識班中同學常欣然（餘倩雯），李西西（梅小惠），YY 博士（黃家強），Momoko（黃寶欣）及班主任常嫣然（商天鵝）。",
+    "popularity": 2.9903,
+    "poster_path": "/sprKtEhLGbjSBaN2D3zwC0tWF1t.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-07-10",
+        "episode_count": 10,
+        "id": 160734,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/zfCiuwtYQu7gfjLYr0ulcBX1HMN.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123644,
+          "known_for_department": "Acting",
+          "name": "李克勤",
+          "original_name": "李克勤",
+          "popularity": 1.1248,
+          "profile_path": "/2BLHulgQAKI35w3XSRFczqjEV8w.jpg",
+          "character": "查星宇",
+          "credit_id": "600ffaebcb80280041069015",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118750,
+          "known_for_department": "Acting",
+          "name": "黃貫中",
+          "original_name": "黃貫中",
+          "popularity": 1.0392,
+          "profile_path": "/85yfmJXZqqMXM4O8VJW57Xwxvvs.jpg",
+          "character": "查星宙",
+          "credit_id": "600ffb16ea84c7003db96070",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429436,
+          "known_for_department": "Acting",
+          "name": "餘倩雯",
+          "original_name": "Sin-Man Yu",
+          "popularity": 0.3593,
+          "profile_path": "/t3DIEy6FZ6TS9ZN3PHLQHbLESvK.jpg",
+          "character": "常欣欣",
+          "credit_id": "600ffc37b2e0740041099d21",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "李西西",
+          "credit_id": "600ffbb0ed28b9003efcdd4b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2801813,
+          "known_for_department": "Acting",
+          "name": "黃寶欣",
+          "original_name": "Sarah Wong",
+          "popularity": 0.5235,
+          "profile_path": "/z35Uqm3r9wsXSElaqD259IGgF57.jpg",
+          "character": "Momoko",
+          "credit_id": "600ffbdbb5bc21003b941674",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1588963,
+          "known_for_department": "Acting",
+          "name": "商天娥",
+          "original_name": "商天娥",
+          "popularity": 1.7274,
+          "profile_path": "/pr43xrvugDA6fjlsjfeyqKUEUjg.jpg",
+          "character": "常嫣然",
+          "credit_id": "600ffc840816c700427dad89",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21908,
+          "known_for_department": "Acting",
+          "name": "郭富城",
+          "original_name": "郭富城",
+          "popularity": 3.0183,
+          "profile_path": "/j75L4x5TaI3fIUG8qHgn2W4CM0l.jpg",
+          "character": "",
+          "credit_id": "600ffca80b5fd6003d601c6b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135397,
+          "known_for_department": "Acting",
+          "name": "黃家強",
+          "original_name": "Steve Wong Ka-Keung",
+          "popularity": 0.7359,
+          "profile_path": "/4HMP6S0MklQwfHRvPUeH3U26DRl.jpg",
+          "character": "YY博士",
+          "credit_id": "642e59c9a6a4c10077ed81e0",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3349285,
+          "known_for_department": "Acting",
+          "name": "黃澤民",
+          "original_name": "黃澤民",
+          "popularity": 0.6995,
+          "profile_path": "/vnUNFpJjqIPltFPaOAktdOIrsec.jpg",
+          "character": "",
+          "credit_id": "642e5ad6a6a4c100d5f3d838",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "642e5adda6a4c100b6d5ee92",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "642e5ae558361b00d3395932",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552086,
+          "known_for_department": "Acting",
+          "name": "吳瑞庭",
+          "original_name": "吳瑞庭",
+          "popularity": 1.0774,
+          "profile_path": "/t5nIWVVRwXEhIVaitZ7WxFeWmoC.jpg",
+          "character": "",
+          "credit_id": "642e5aec0d2f53009737a099",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2853404,
+          "known_for_department": "Acting",
+          "name": "白蘭",
+          "original_name": "Bai Lan",
+          "popularity": 0.4421,
+          "profile_path": "/poctXoTNj5r6a5t29ND6BIx3P6M.jpg",
+          "character": "",
+          "credit_id": "642e5af3a6a4c10097712cb5",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445716,
+          "known_for_department": "Acting",
+          "name": "麥子雲",
+          "original_name": "麥子雲",
+          "popularity": 0.8081,
+          "profile_path": "/rVgg0By3MpFy1AkQRlmkpKFBQDL.jpg",
+          "character": "",
+          "credit_id": "642e5af9c9dbf900f42a8f1e",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "",
+          "credit_id": "642e5b00158c8500e0b84bc0",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 589746,
+          "known_for_department": "Acting",
+          "name": "陳珮珊",
+          "original_name": "陳珮珊",
+          "popularity": 0.9222,
+          "profile_path": "/hgNHUuRJRxSWC1ZIGdx0GyEuR2u.jpg",
+          "character": "",
+          "credit_id": "642e5b06c9dbf900f42a8f2a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398250,
+          "known_for_department": "Acting",
+          "name": "胡美儀",
+          "original_name": "Amy Wu Mei-Yee",
+          "popularity": 0.63,
+          "profile_path": "/vT6rPsLd3psDUyFISdFTfw7BkVD.jpg",
+          "character": "",
+          "credit_id": "642e5b18a6a4c10097712ccc",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "642e5b1e54a8ac0ae5ad2ead",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

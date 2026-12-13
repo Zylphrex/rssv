@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 536,
+  "title": "她她她的少女時代",
+  "english_title": "Girlie Days",
+  "normalized_key": "她她她的少女時代",
+  "md5": "00bd947583e3c4493c4293afe2772001",
+  "matched": true,
+  "query": "她她她的少女時代",
+  "query_source": "title",
+  "tmdb_id": 92619,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yQgaDvovwHWpxuE3xnuQlp71jcV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 92619,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "她她她的少女時代",
+        "overview": "人到中年，營役半生，方迎風的人生卻迎來遽變！失婚失業，女兒離巢，她迷失、她頑抗，卻體力衰退、與社會脱節。身為別人的女兒、老婆、老媽，她卻忘了少女時代，也曾是個熱血勇悍、瘋狂追星的搖滾樂迷！二十年前的輕狂歲月，二十年後的柴米油鹽，面目全非的她，竟重遇當年迷戀的偶像！偶像潦倒不堪，丈夫欲斷難斷，種種挫折與衝擊，迫使她直面過去的失敗，重新振作，激勵自己與身邊人。唱著一首首動人歌曲，一羣失意的中年男女，再次出發，為了自己，再活一次！",
+        "popularity": 4.2028,
+        "poster_path": "/e2aJtkQJbR3i5dmuMjkGRySuzcU.jpg",
+        "first_air_date": "2019-08-19",
+        "softcore": false,
+        "name": "她她她的少女時代",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uQkYl5gWh6ZfgJklGPhs9NbwrV.jpg",
+        "genre_ids": [
+          18,
+          16,
+          35,
+          10765
+        ],
+        "id": 250656,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "邂逅她的少女时代",
+        "overview": "為拯救身患絕症的媽媽，不孝子董璀璨和神秘人簽訂“契約”，用自己的時間換回了瀕臨死亡的媽媽。痊癒後，媽媽嚴錦玉不僅變回了 20 歲時、身體尚還健康的狀態。還依靠著自己超越“同齡人”的成熟、樂觀，活出了曾經不敢想象的、更精彩的人生。然而，另一方面，董璀璨為了不讓媽媽擔心，隱瞞了生命的真相，獨自背負起了契約的代價。並決定在生命最後的時間裏，彌補曾經的遺憾、報答媽媽的養育之恩……",
+        "popularity": 2.9682,
+        "poster_path": "/2xQcpHbTGFOmNncq8PH6EvhDsRI.jpg",
+        "first_air_date": "2024-05-23",
+        "softcore": false,
+        "name": "邂逅她的少女時代",
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yQgaDvovwHWpxuE3xnuQlp71jcV.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2019-08-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/girliedays0001_123011/Girlie-Days/",
+    "id": 92619,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-09-13",
+    "last_episode_to_air": {
+      "id": 2526388,
+      "name": "迎風猶豫是否施手術",
+      "overview": "(大結局) 迎風決定歐遊，智強、大文用盡方法令她留下，迎風迫於無奈如實相告。醫生建議迎風馬上接受手術，以減低患癌風險，智強、大文各持己見，各自對迎風真情剖白，迎風內心觸動，仍冷靜拒絕。學弘用另類方法默默守護智靈。大文被俊笙誣衊抄歌，怒不可遏，警告會將其惡行公諸於世。張晴看穿迎風，母女終坦誠對話。迎風為拉攏智強與大文和好，相約郊遊，遇上俊笙派人突襲，大文險被打死，智強奮身相救。迎風回首半生，有所頓悟……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-09-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 92619,
+      "still_path": null
+    },
+    "name": "她她她的少女時代",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "她她她的少女時代",
+    "overview": "人到中年，營役半生，方迎風的人生卻迎來遽變！失婚失業，女兒離巢，她迷失、她頑抗，卻體力衰退、與社會脱節。身為別人的女兒、老婆、老媽，她卻忘了少女時代，也曾是個熱血勇悍、瘋狂追星的搖滾樂迷！二十年前的輕狂歲月，二十年後的柴米油鹽，面目全非的她，竟重遇當年迷戀的偶像！偶像潦倒不堪，丈夫欲斷難斷，種種挫折與衝擊，迫使她直面過去的失敗，重新振作，激勵自己與身邊人。唱著一首首動人歌曲，一羣失意的中年男女，再次出發，為了自己，再活一次！",
+    "popularity": 4.2028,
+    "poster_path": "/e2aJtkQJbR3i5dmuMjkGRySuzcU.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-08-19",
+        "episode_count": 20,
+        "id": 130408,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/lowNka2r6Xln2aPelBsNPULInVp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123650,
+          "known_for_department": "Acting",
+          "name": "田蕊妮",
+          "original_name": "田蕊妮",
+          "popularity": 1.8986,
+          "profile_path": "/mbN4cXw1QgJ08rgvcTeHzUQDKVT.jpg",
+          "character": "Fong Ching-fung",
+          "credit_id": "5d5d5601c4904800167daf7c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 232771,
+          "known_for_department": "Acting",
+          "name": "李思捷",
+          "original_name": "李思捷",
+          "popularity": 1.0118,
+          "profile_path": "/dIOWv7s4lgyBe4DxNx9gs7E6Kpz.jpg",
+          "character": "Ko Hau-yu",
+          "credit_id": "5ddcd5733faba00019021343",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223053,
+          "known_for_department": "Acting",
+          "name": "曹永廉",
+          "original_name": "曹永廉",
+          "popularity": 1.5143,
+          "profile_path": "/pU3V6I4xp4wIGRix7wibb5ga4wk.jpg",
+          "character": "Cheung Chi-keung",
+          "credit_id": "5d5d562ec4904800147da5d9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Tong Hok-wan",
+          "credit_id": "5d5d56eac4904800127d97f2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "Cheung Chi-ling",
+          "credit_id": "5d5d56aec4904800157da9be",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224027,
+          "known_for_department": "Acting",
+          "name": "李國麟",
+          "original_name": "李國麟",
+          "popularity": 2.6245,
+          "profile_path": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg",
+          "character": "Fong King-sing",
+          "credit_id": "5d5d56d5c4904800147da667",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "Leonardo",
+          "credit_id": "5ddcd6693faba0001501d16f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Ho Paak-tong",
+          "credit_id": "5ddcd64da80673001712fb86",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1957065,
+          "known_for_department": "Acting",
+          "name": "林凱恩",
+          "original_name": "林凱恩",
+          "popularity": 0.7377,
+          "profile_path": "/socc7WL6cQVdJ4VseyIJbm1tMmo.jpg",
+          "character": "張　晴（Hazel）",
+          "credit_id": "65012289db4ed61038562eff",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 368193,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

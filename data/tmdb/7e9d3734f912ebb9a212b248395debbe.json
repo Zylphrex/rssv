@@ -1,0 +1,228 @@
+{
+  "canonical_series_id": 796,
+  "title": "VR 驅魔人",
+  "english_title": "VR Exorcist",
+  "normalized_key": "vr驅魔人",
+  "md5": "7e9d3734f912ebb9a212b248395debbe",
+  "matched": true,
+  "query": "VR 驅魔人",
+  "query_source": "title",
+  "tmdb_id": 81562,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zagNutwB6Sv8Sw7TMaNZ1xLLb7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 81562,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "VR驅魔人",
+        "overview": "阿黃（王貽興飾）和 Sunny（劉翁飾）是志同道合的好朋友，Sunny 原是攝影師，阿黃原是作家，兩人因社會轉變，生活潦倒，人到中年，忽然記起社會打滾多年早已忘記了的夢想。Sunny 渴望當導演，阿黃的夢想是當編劇，兩人苦心籌備了一條絕世好橋，就是用現今流行的 VR 虛擬技術來拍全亞洲第一套鬼片，可惜兩人見完一個又一個監制或者金主，都對他們的電影大綱興趣缺缺。兩人處處碰壁，唯獨一位基金經理覺得 VR 科技有利可圖，這概念在兩人心裏萌芽，漸漸發酵。夢想偏離航道，加上生活逼人，掙紮之際，Sunny 舅父患有精神病，長期妄想妻子回魂，每天準時晚上八點零一分就會發瘋，重演當日妻子爭執跳樓慘劇。兩人靈機一觸，覺得研發驅魔捉鬼的 VR App，應該大有可為。二人開始利用驅魔捉鬼的 VR App 到處招搖撞騙，錯有錯著為不少人解開心結……",
+        "popularity": 3.099,
+        "poster_path": "/xwOxMR8yg6EGojHs1qQYaBBZeMm.jpg",
+        "first_air_date": "2018-03-26",
+        "softcore": false,
+        "name": "VR 驅魔人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zagNutwB6Sv8Sw7TMaNZ1xLLb7.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2018-03-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 81562,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-04-20",
+    "last_episode_to_air": {
+      "id": 4577324,
+      "name": "晶晶 (IV)",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-04-20",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 81562,
+      "still_path": null
+    },
+    "name": "VR 驅魔人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "VR驅魔人",
+    "overview": "阿黃（王貽興飾）和 Sunny（劉翁飾）是志同道合的好朋友，Sunny 原是攝影師，阿黃原是作家，兩人因社會轉變，生活潦倒，人到中年，忽然記起社會打滾多年早已忘記了的夢想。Sunny 渴望當導演，阿黃的夢想是當編劇，兩人苦心籌備了一條絕世好橋，就是用現今流行的 VR 虛擬技術來拍全亞洲第一套鬼片，可惜兩人見完一個又一個監制或者金主，都對他們的電影大綱興趣缺缺。兩人處處碰壁，唯獨一位基金經理覺得 VR 科技有利可圖，這概念在兩人心裏萌芽，漸漸發酵。夢想偏離航道，加上生活逼人，掙紮之際，Sunny 舅父患有精神病，長期妄想妻子回魂，每天準時晚上八點零一分就會發瘋，重演當日妻子爭執跳樓慘劇。兩人靈機一觸，覺得研發驅魔捉鬼的 VR App，應該大有可為。二人開始利用驅魔捉鬼的 VR App 到處招搖撞騙，錯有錯著為不少人解開心結……",
+    "popularity": 3.099,
+    "poster_path": "/xwOxMR8yg6EGojHs1qQYaBBZeMm.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-03-26",
+        "episode_count": 20,
+        "id": 107732,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1c46xmO4Hl2VCzsYqCqSanClNTA.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 64441,
+          "known_for_department": "Acting",
+          "name": "詹瑞文",
+          "original_name": "詹瑞文",
+          "popularity": 1.0036,
+          "profile_path": "/hIsSzLZsOkBAbKcvSv6yCdMhpJ3.jpg",
+          "character": "",
+          "credit_id": "63db2fe4955c6500847ba489",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 544797,
+          "known_for_department": "Acting",
+          "name": "錢小豪",
+          "original_name": "錢小豪",
+          "popularity": 2.2362,
+          "profile_path": "/lkcHIZHB77yV1PZTcBGEpMY9fRl.jpg",
+          "character": "",
+          "credit_id": "63db2ff59e4586007e5d1892",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 239010,
+          "known_for_department": "Acting",
+          "name": "樓南光",
+          "original_name": "樓南光",
+          "popularity": 1.6852,
+          "profile_path": "/upXNfzzn7Qm1YXYZgIdHdFEpwKt.jpg",
+          "character": "",
+          "credit_id": "63db300385702e05480e22f9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1752460,
+          "known_for_department": "Acting",
+          "name": "鄧月平",
+          "original_name": "鄧月平",
+          "popularity": 0.9617,
+          "profile_path": "/ntZGFFUFqAwsJ1KgDSL9BPnZ84y.jpg",
+          "character": "",
+          "credit_id": "63db301085702e051c4463e3",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 68561,
+          "known_for_department": "Acting",
+          "name": "葛民輝",
+          "original_name": "葛民輝",
+          "popularity": 1.3761,
+          "profile_path": "/1lnpAb3knAXGXauaXX2NiGqpNQz.jpg",
+          "character": "",
+          "credit_id": "63db301ea9117f007f222c0c",
+          "order": 4
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt35939470",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q51360305",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "VRExorcistf",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

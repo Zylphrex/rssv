@@ -1,0 +1,448 @@
+{
+  "canonical_series_id": 1021,
+  "title": "刑事偵緝檔案",
+  "english_title": "Detective Investigation Files",
+  "normalized_key": "刑事偵緝檔案",
+  "md5": "b781668d7750dd8fa63118a2f84deec2",
+  "matched": true,
+  "query": "刑事偵緝檔案",
+  "query_source": "title",
+  "tmdb_id": 71971,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uWcupASALFC7ST22vYTsm309Ifm.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          18
+        ],
+        "id": 71971,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "刑事偵緝檔案",
+        "overview": "張大勇（陶大宇飾）及幹探李忠義（梁榮忠飾）在抽絲剎繭成功破案的過程。他們在偵查聯串的案件中，揭露了令人顫栗的案情，結局出人意料，很多案件都是案中案，謎團一個接一個，但他們還是能用自己的聰明才智揭露案情的真相，力求把犯罪分子繩之於法。張大勇和李忠義各自的感情線也是同樣曲折迂迴。與沙展張大勇本是青梅竹馬情侶的女友容金枝（蘇玉華飾），貪圖富貴， 離開了張大勇卻又與忠義有一段情。記者高婕（郭可盈飾）在與張大勇共同查案的過程中擦出了愛的火花，但由於婕本身就有男友，兩人的關係進退兩難 。",
+        "popularity": 48.3158,
+        "poster_path": "/wivAFRPJJTvV8nloc2HjcwdeWxh.jpg",
+        "first_air_date": "1995-03-13",
+        "softcore": false,
+        "name": "刑事偵緝檔案",
+        "vote_average": 8.1,
+        "vote_count": 10
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uWcupASALFC7ST22vYTsm309Ifm.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1995-03-13",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/detectiveinvestigationfiles0001_116208/Detective-Investigation-Files/",
+    "id": 71971,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1999-06-04",
+    "last_episode_to_air": {
+      "id": 1860510,
+      "name": "子山、徐飛同陷險境！",
+      "overview": "飛與山到垃圾站，發現一個滲血紙盒內有一個中槍男子及飛的手槍，化驗報告證實死者被飛的手槍所殺。山被逼向邱 Sir 解釋，邱 Sir 指飛未於指定時間出現，一定會通緝他歸案。\n\n君替飛分析成的心理狀況，表示不會殺芊，飛不理會反把君趕走。飛收到的信，內有一張芊被綑綁的照片，山認出照片內的大海報位置，與飛趕往。兩人分頭巡查，山將某房門推開突然生爆炸；另邊廂，用槍指嚇飛，飛懷疑芊被沉於浴缸內，成要飛自殺……",
+      "vote_average": 7.0,
+      "vote_count": 1,
+      "air_date": "1999-06-04",
+      "episode_number": 50,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 4,
+      "show_id": 71971,
+      "still_path": "/8pGhfrq7BgchN7tmbd0Qmrmy9QT.jpg"
+    },
+    "name": "刑事偵緝檔案",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 150,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "刑事偵緝檔案",
+    "overview": "張大勇（陶大宇飾）及幹探李忠義（梁榮忠飾）在抽絲剎繭成功破案的過程。他們在偵查聯串的案件中，揭露了令人顫栗的案情，結局出人意料，很多案件都是案中案，謎團一個接一個，但他們還是能用自己的聰明才智揭露案情的真相，力求把犯罪分子繩之於法。張大勇和李忠義各自的感情線也是同樣曲折迂迴。與沙展張大勇本是青梅竹馬情侶的女友容金枝（蘇玉華飾），貪圖富貴， 離開了張大勇卻又與忠義有一段情。記者高婕（郭可盈飾）在與張大勇共同查案的過程中擦出了愛的火花，但由於婕本身就有男友，兩人的關係進退兩難 。",
+    "popularity": 48.3158,
+    "poster_path": "/wivAFRPJJTvV8nloc2HjcwdeWxh.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1995-03-13",
+        "episode_count": 20,
+        "id": 88848,
+        "name": "刑事偵緝檔案",
+        "overview": "警長張大勇與探員李忠義聯手偵察一件件撲朔迷離的案件，抽絲剝繭成功破解謎團、揭露令人震栗的案件，力求把犯罪分子繩之以法。感情方面，兩人的故事亦相當曲折。容金枝本是大勇青梅竹馬的女友，但她嫌貧愛富，離開大勇後與忠義發生感情。大勇與女記者高婕在查案中爆出愛火，但高婕早有男友，二人關係進退兩難。",
+        "poster_path": "/wivAFRPJJTvV8nloc2HjcwdeWxh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1995-12-11",
+        "episode_count": 40,
+        "id": 88849,
+        "name": "刑事偵緝檔案 II",
+        "overview": "智勇雙全幹探張大勇及李忠義再次出動，偵查聯串辣手罪案！同時，終成眷屬的大勇與高婕，因刑事調查隊新隊員藍嘉文的介入陷入感情危機。而就在高捷發現嘉文過去曾在外國因感情糾紛放火殺人，欲與友人一同揭發之際，友人竟離奇被殺！究竟嘉文是否痛下殺手? 而這段三角關係又將如何了斷？",
+        "poster_path": "/uFLIbsXPpgES96yZR0YbCmqbCdU.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1997-09-01",
+        "episode_count": 40,
+        "id": 128260,
+        "name": "刑事偵緝檔案 III",
+        "overview": "高婕與大勇當年淒酸離別，如今又在北京重遇，感情依舊糾纏不清，而一個個撲朔迷離的殺人陷阱更伺機而動！另一方面，忠義如何周旋於呂展眉、司徒莎莎和新紮師姐李思龍之間，尋找心中至愛？抑或，他只是慘被利用作為殺人工具？",
+        "poster_path": "/m7NQgudNmhbclzst6sWmwbLIH4f.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1999-03-29",
+        "episode_count": 50,
+        "id": 128261,
+        "name": "刑事偵緝檔案 IV",
+        "overview": "督察江子山頭腦冷靜，思想慎密，做事客觀，雖與獨斷獨行的沙展徐飛合作，仍能以柔制剛，充份利用對方敏鋭的直覺和豐富的經驗，屢破奇案。在工作上二人頓成無敵拍檔，私底下也成為惺惺相惜的好朋友。在感情上，這對好拍檔卻分別糾纏於兩段解不開的情緣之間。",
+        "poster_path": "/5kqr3YsvW7brWtkj29BtMbPXzNs.jpg",
+        "season_number": 4,
+        "vote_average": 6.7
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.1,
+    "vote_count": 10,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 78875,
+          "known_for_department": "Acting",
+          "name": "古天樂",
+          "original_name": "古天樂",
+          "popularity": 3.9512,
+          "profile_path": "/yQuDBTzm7xWlJICNvl20OmcJP80.jpg",
+          "character": "徐飞 Tsui Fei",
+          "credit_id": "5e2d419766f2d20013d5f6dd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "武俏君 Mo Chiu Kwan (Queen)",
+          "credit_id": "5e2d41c84ca676001748b69a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "江子山 Kong Tze San",
+          "credit_id": "5e2d41afc56d2d001a4c53b7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "文婉兰 Man Yuen Lan (Man)",
+          "credit_id": "5e2d41bbc56d2d001a4c53e7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224058,
+          "known_for_department": "Acting",
+          "name": "李珊珊",
+          "original_name": "李珊珊",
+          "popularity": 1.0209,
+          "profile_path": "/ylKSYtOtk8uH5qKmWuegf4mhf9v.jpg",
+          "character": "唐心如 Tong Sum Yu",
+          "credit_id": "624700e3a3e4ba0063252117",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "江子青/江子瑶 Kong Tze Ching / Kong Tze Yiu",
+          "credit_id": "62753e669ca759005232748d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "邱彼得 Yau Bei Dak",
+          "credit_id": "652fe564024ec800e4476ccd",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "梁剑雄 Leung Kim Hung",
+          "credit_id": "652fe583caef2d011cc7a106",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139041,
+          "known_for_department": "Acting",
+          "name": "蘇志威",
+          "original_name": "蘇志威",
+          "popularity": 0.8827,
+          "profile_path": "/t4E8bPDbaVNiC16v8g0ZoW5RX7j.jpg",
+          "character": "韩国仁 Hon Kwok Yan (Korean)",
+          "credit_id": "62753e9f29c62639cca12bd6",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "邵之蓝 Siu Chi Nam (Gigi)",
+          "credit_id": "62753ed0162bc317ab0bc7d8",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "刘建生 Lau Kin Sang",
+          "credit_id": "653008c70b74e9011b673f63",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222765,
+          "known_for_department": "Acting",
+          "name": "向海嵐",
+          "original_name": "向海嵐",
+          "popularity": 1.3883,
+          "profile_path": "/slQuz6prpWCW6KRefXlQ4gMEyHX.jpg",
+          "character": "梁芊芊 Leung Chin Chin",
+          "credit_id": "62753f52c616ac00668a0e3c",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "黃琪琪 Wong Kei Kei",
+          "credit_id": "652fe60f358da75b5c0dade0",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187925,
+          "known_for_department": "Acting",
+          "name": "莫家堯",
+          "original_name": "莫家堯",
+          "popularity": 0.9911,
+          "profile_path": "/mqxT6ZeRwleXsfsk44pA1a28uDf.jpg",
+          "character": "馮添海 Fung Tim Hoi",
+          "credit_id": "652fe622caef2d0139e01a1e",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "曾彥行 Tsang Yin Hang",
+          "credit_id": "652fe64ba80236011ac83111",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "苏惠诗 So Wai Sze",
+          "credit_id": "652fe6e50cb33516f640f207",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3194704,
+          "known_for_department": "Acting",
+          "name": "林芷筠",
+          "original_name": "林芷筠",
+          "popularity": 0.8015,
+          "profile_path": "/A0oSRWTHGBGuS4aR7b7gEzwuODo.jpg",
+          "character": "",
+          "credit_id": "668e558161ad77ec123d122e",
+          "order": 22
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1251225,
+          "known_for_department": "Creator",
+          "name": "潘嘉德",
+          "original_name": "潘嘉德",
+          "popularity": 0.7242,
+          "profile_path": "/avo9VJEvk2KhI8i6nrFLvU2edPS.jpg",
+          "credit_id": "65302aa79d592c014f6a8b89",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1332051",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 254342,
+      "tvrage_id": null,
+      "wikidata_id": "Q5265622",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Detective Investigation Files",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "刑事偵緝檔案",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "刑事侦缉档案",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

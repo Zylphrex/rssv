@@ -1,0 +1,408 @@
+{
+  "canonical_series_id": 518,
+  "title": "名流真相",
+  "english_title": "Return",
+  "normalized_key": "名流真相",
+  "md5": "8ebbb7481a8165a64fb861a9e232bcf0",
+  "matched": true,
+  "query": "名流真相",
+  "query_source": "title",
+  "tmdb_id": 76242,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u4YEGQIPhr9yN3Yo6qT1t7evcXO.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 76242,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "리턴",
+        "overview": "此劇講述萬年土湯匙律師崔慈惠和因丈夫成為殺人嫌疑犯導致工作中斷的律師琴娜拉，共同辯護而展開的法庭的故事。",
+        "popularity": 9.8019,
+        "poster_path": "/M15iqZae4suBMfdhuktXAze8CO.jpg",
+        "first_air_date": "2018-01-17",
+        "softcore": false,
+        "name": "名流真相",
+        "vote_average": 4.6,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/u4YEGQIPhr9yN3Yo6qT1t7evcXO.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      31
+    ],
+    "first_air_date": "2018-01-17",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://programs.sbs.co.kr/drama/return/",
+    "id": 76242,
+    "in_production": false,
+    "languages": [
+      "ko"
+    ],
+    "last_air_date": "2018-03-22",
+    "last_episode_to_air": {
+      "id": 1457681,
+      "name": "第 34 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-03-22",
+      "episode_number": 34,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 31,
+      "season_number": 1,
+      "show_id": 76242,
+      "still_path": "/yzJtg7T7KDMypLvnYozjnkdPYgT.jpg"
+    },
+    "name": "名流真相",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 156,
+        "logo_path": "/uHQFPvRTlpgaIFQVN8eKWEnFOll.png",
+        "name": "SBS",
+        "origin_country": "KR"
+      }
+    ],
+    "number_of_episodes": 34,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "리턴",
+    "overview": "此劇講述萬年土湯匙律師崔慈惠和因丈夫成為殺人嫌疑犯導致工作中斷的律師琴娜拉，共同辯護而展開的法庭的故事。",
+    "popularity": 9.8019,
+    "poster_path": "/M15iqZae4suBMfdhuktXAze8CO.jpg",
+    "production_companies": [
+      {
+        "id": 83914,
+        "logo_path": "/nFcR2kd7vl5O3TITQs6x39BNo6Y.png",
+        "name": "Studio S",
+        "origin_country": "KR"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "KR",
+        "name": "South Korea"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-02-05",
+        "episode_count": 4,
+        "id": 239446,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-01-17",
+        "episode_count": 34,
+        "id": 97658,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3zXgm7f6MA3k2Ci1l6SOejCJzoP.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Korean",
+        "iso_639_1": "ko",
+        "name": "한국어"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.6,
+    "vote_count": 7,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 98131,
+          "known_for_department": "Acting",
+          "name": "樸真熙",
+          "original_name": "박진희",
+          "popularity": 1.3086,
+          "profile_path": "/uyFZpowg49fzubds33CdY7V4kSX.jpg",
+          "character": "Choi Ja-Hye (ep.15-34)",
+          "credit_id": "5a8c6c259251410b0108a8b9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1245069,
+          "known_for_department": "Acting",
+          "name": "高賢廷",
+          "original_name": "고현정",
+          "popularity": 1.6239,
+          "profile_path": "/fXtGYhd6bQy01NPa7Xxa1m6M5lE.jpg",
+          "character": "Choi Ja-Hye (ep.1-14)",
+          "credit_id": "5a53c4680e0a26026c038db7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1299479,
+          "known_for_department": "Acting",
+          "name": "李陣郁",
+          "original_name": "이진욱",
+          "popularity": 2.6071,
+          "profile_path": "/uqzreNzDqiiSFCMv8bhzfSttHyk.jpg",
+          "character": "Dokgo Young",
+          "credit_id": "5a53c493c3a368754a0367b6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1335825,
+          "known_for_department": "Acting",
+          "name": "申成祿",
+          "original_name": "신성록",
+          "popularity": 1.7033,
+          "profile_path": "/6ajwIMcTc2jVFsjVOx2W0XARxpj.jpg",
+          "character": "Oh Tae-Seok",
+          "credit_id": "5a53c4a792514113260357aa",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 570002,
+          "known_for_department": "Acting",
+          "name": "奉太奎",
+          "original_name": "봉태규",
+          "popularity": 1.4299,
+          "profile_path": "/i0uVXlmJVig2oXaEJGyMVxMglGP.jpg",
+          "character": "Kim Hak-Beom",
+          "credit_id": "5a53c4cb925141132e037faf",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 117505,
+          "known_for_department": "Acting",
+          "name": "樸基雄",
+          "original_name": "박기웅",
+          "popularity": 1.2208,
+          "profile_path": "/19vobS9gEMYOvACAnQh36Blwyae.jpg",
+          "character": "Kang In-Ho",
+          "credit_id": "5a53c4ebc3a368751c03823d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1142181,
+          "known_for_department": "Acting",
+          "name": "鄭恩彩",
+          "original_name": "정은채",
+          "popularity": 1.5852,
+          "profile_path": "/cw3Ia40hTP1SfGj0Qw9pqRaNill.jpg",
+          "character": "Geum Na-Ra",
+          "credit_id": "5a53c5030e0a26026303afff",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1571617,
+          "known_for_department": "Acting",
+          "name": "尹鐘焄",
+          "original_name": "윤종훈",
+          "popularity": 1.7704,
+          "profile_path": "/oybVSOy97pnuAUe1SFvkq4j56sy.jpg",
+          "character": "Seo Joon-Hee",
+          "credit_id": "5a53c52a925141132e03804b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1856377,
+          "known_for_department": "Acting",
+          "name": "吳代煥",
+          "original_name": "오대환",
+          "popularity": 1.9186,
+          "profile_path": "/d3ThGdnujocRKLHrwHbJqHlXpWC.jpg",
+          "character": "Kim Jung-Soo",
+          "credit_id": "5a53c553c3a368752703b386",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334718,
+          "known_for_department": "Acting",
+          "name": "金希珍",
+          "original_name": "김희정",
+          "popularity": 1.5643,
+          "profile_path": "/dbGqvUa1wTHWoQygPzmJswSCukn.jpg",
+          "character": "Kang Young-Eun",
+          "credit_id": "5a53c56c9251411322038fb5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1375944,
+          "known_for_department": "Acting",
+          "name": "金東英",
+          "original_name": "김동영",
+          "popularity": 1.5501,
+          "profile_path": "/7y3B0CvOB61EIGMMRx1oM7tlRL5.jpg",
+          "character": "Kim Dong-Bae",
+          "credit_id": "5a53c59292514113200387a4",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1916737,
+          "known_for_department": "Acting",
+          "name": "徐惠凜",
+          "original_name": "서혜린",
+          "popularity": 0.533,
+          "profile_path": "/mItgFH7OTIB3fLvz8cYzO7Tsgog.jpg",
+          "character": "Go Suk-Soon",
+          "credit_id": "5a53c5d1c3a368752703b456",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1333030,
+          "known_for_department": "Acting",
+          "name": "孫鐘鶴",
+          "original_name": "손종학",
+          "popularity": 1.0674,
+          "profile_path": "/zJpV04XtqJdtSWxD3ylvT4FU35s.jpg",
+          "character": "Ahn Hak-Soo",
+          "credit_id": "5a53c5f6c3a368753403656e",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2176544,
+          "known_for_department": "Directing",
+          "name": "Joo Dong-min",
+          "original_name": "Joo Dong-min",
+          "popularity": 0.3316,
+          "profile_path": "/uAtgVAOTCN39VEdefKh8ol5yImy.jpg",
+          "credit_id": "5f865e692d8ef30037ba5b8e",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3475516,
+          "known_for_department": "Writing",
+          "name": "Choi Kyung-mi",
+          "original_name": "Choi Kyung-mi",
+          "popularity": 0.1841,
+          "profile_path": null,
+          "credit_id": "6239650e8ec4ab0044f07488",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3295321,
+          "known_for_department": "Acting",
+          "name": "강숙",
+          "original_name": "강숙",
+          "popularity": 1.5647,
+          "profile_path": null,
+          "credit_id": "693e99537d2d2e8fae226ce0",
+          "department": "Writing",
+          "job": "Storyboard"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt7825618",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 340707,
+      "tvrage_id": null,
+      "wikidata_id": "Q42852469",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "リターン －真相－",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "リターン 真相",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MN",
+          "title": "Үйлийн үр",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "MY",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "19"
+        }
+      ]
+    }
+  }
+}

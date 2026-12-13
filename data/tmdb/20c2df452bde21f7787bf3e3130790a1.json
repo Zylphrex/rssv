@@ -1,0 +1,223 @@
+{
+  "canonical_series_id": 529,
+  "title": "假設性無罪",
+  "english_title": "#METOO",
+  "normalized_key": "假設性無罪",
+  "md5": "20c2df452bde21f7787bf3e3130790a1",
+  "matched": true,
+  "query": "假設性無罪",
+  "query_source": "title",
+  "tmdb_id": 99512,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6ahQZaefmNvmcRnm8oKemgDUzBi.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 99512,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "假設性無罪",
+        "overview": "林梓慧在市場策劃公司任職設計師，受到公司上下男同事和客戶纏擾，幸得上司何英傑出手保護，二人越走越近。何英傑正面臨婚姻和事業危機，同時要應付上司鄧秀嬅的感情挑逗，大感頭痛。公司接了萬聖節鬼屋設計，佈置時梓慧遭非禮，堅持指何英傑乃兇手，並控告他性侵。",
+        "popularity": 1.6439,
+        "poster_path": "/1pNZyPnZVr4uel8OjddmiKlNPbO.jpg",
+        "first_air_date": "2019-10-03",
+        "softcore": false,
+        "name": "假設性無罪",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/6ahQZaefmNvmcRnm8oKemgDUzBi.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2019-10-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 99512,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-10-23",
+    "last_episode_to_air": {
+      "id": 2167384,
+      "name": "群起終極控訴",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-10-23",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 99512,
+      "still_path": null
+    },
+    "name": "假設性無罪",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "假設性無罪",
+    "overview": "林梓慧在市場策劃公司任職設計師，受到公司上下男同事和客戶纏擾，幸得上司何英傑出手保護，二人越走越近。何英傑正面臨婚姻和事業危機，同時要應付上司鄧秀嬅的感情挑逗，大感頭痛。公司接了萬聖節鬼屋設計，佈置時梓慧遭非禮，堅持指何英傑乃兇手，並控告他性侵。",
+    "popularity": 1.6439,
+    "poster_path": "/1pNZyPnZVr4uel8OjddmiKlNPbO.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-10-03",
+        "episode_count": 15,
+        "id": 143517,
+        "name": "第 1 季",
+        "overview": "林梓慧（王敏奕 飾）在市場策劃公司任職設計師，受到公司上下男同事和客戶纏擾，幸得上司何英傑（梁漢文 飾）出手保護，二人越走越近。何英傑正面臨婚姻和事業危機，同時要應付上司鄧秀嬅（張慧儀 飾）的感情挑逗，大感頭痛。公司接了萬聖節鬼屋設計，佈置時梓慧遭非禮，堅持指何英傑乃兇手，並控告他性侵。",
+        "poster_path": "/xU2b0pxATL2FvU0reuzbQXQ3udJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 143518,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 110846,
+          "known_for_department": "Acting",
+          "name": "梁漢文",
+          "original_name": "Edmond Leung",
+          "popularity": 1.0287,
+          "profile_path": "/kjbq0Xs1qlazEJ700t1VLEH2G0O.jpg",
+          "character": "何英杰",
+          "credit_id": "60697afd0c3ec8005706bb9c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "林梓慧",
+          "credit_id": "60697ab244ea54006d42c459",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "苏淑欣",
+          "credit_id": "60697aca0c3ec8004099ed2f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1607132,
+          "known_for_department": "Acting",
+          "name": "雷深如",
+          "original_name": "雷深如",
+          "popularity": 0.5609,
+          "profile_path": "/eFFOAshx2ABWF8coYfPr82JvwuE.jpg",
+          "character": "邓秀嬅",
+          "credit_id": "60697ad1ebb99d002add7aff",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "MeToo",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

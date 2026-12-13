@@ -1,0 +1,1157 @@
+{
+  "canonical_series_id": 1047,
+  "title": "夜班",
+  "english_title": "Night Shift",
+  "normalized_key": "夜班",
+  "md5": "46c2d8df0f8ba1e4464025b82d36652d",
+  "matched": true,
+  "query": "夜班",
+  "query_source": "title",
+  "tmdb_id": 61859,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          80
+        ],
+        "id": 61859,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Night Manager",
+        "overview": "夜班經理以說故事大師約翰勒卡雷的國際知名小說為基礎。這部懸疑驚悚影集會隨著喬納森派恩的腳步，努力打倒惡名昭著的軍火商理查洛普。",
+        "popularity": 27.202,
+        "poster_path": "/6kDXxP31JQaZQQjUqyQNa1wlNCe.jpg",
+        "first_air_date": "2016-02-21",
+        "softcore": false,
+        "name": "夜班經理",
+        "vote_average": 7.731,
+        "vote_count": 1453
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4nIHK20J981rmLvdkOdP5DWiZec.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 100400,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "夜班",
+        "overview": "一套全夜景拍攝的劇集，一切故事始於黑夜、終於黑夜。故事以幾位 EU 衝鋒隊隊員貫穿黑夜中不同夜班工作的人和事，他們遇上各式不可思議的危險和挑戰，在黑夜當中面對無盡的誘惑，意志會變得脆弱，自我防護和約束能力不堪一擊。夜，神秘，美麗，卻帶著危險。\n\n缺乏自律、自制，隨意跨越禁忌界 線，後果堪虞。",
+        "popularity": 1.9444,
+        "poster_path": "/bnKodeIMR5RawKkTGeHYvbisTJ9.jpg",
+        "first_air_date": "2015-08-19",
+        "softcore": false,
+        "name": "夜班",
+        "vote_average": 8.333,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ccShG5F2gn12yAQnDOnoI29dImJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 60804,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Night Shift",
+        "overview": "歡迎來醫院值夜班，但必須警告你：你每天都要同時面對拯救生命的考驗和運營一家醫院的黑暗真相。如果把這兩件事情加在一起，你大概就不會認為這是一份可以展現「英勇之舉」的好差事了。在聖安東尼奧紀念醫院，值午夜班和淩晨班的人通常是一群「特殊品種」——特別是容易興奮的 T.C. Callahan（Eoin Macken）。他曾是個軍醫，去過殘酷的中東戰場。但是他很快就會發現一個事實：最艱難的戰鬥並非發生在戰場上，而是在一所真正的醫院裏，在自己的家中。",
+        "popularity": 22.6779,
+        "poster_path": "/qSfjudewdGEHAva8LvlbyH0ydof.jpg",
+        "first_air_date": "2014-05-27",
+        "softcore": false,
+        "name": "夜班醫生",
+        "vote_average": 7.498,
+        "vote_count": 253
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zQUMl21oCbFQ9FxodA5JbOndMXQ.jpg",
+        "genre_ids": [
+          10759,
+          18,
+          80,
+          9648
+        ],
+        "id": 247704,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Red Eye",
+        "overview": "在北京參加醫學會議後，馬修·諾蘭醫生（由阿米蒂奇飾演，曾出演《絕命派對》、《親密無間》）險些死於車禍。回到家後，他立即在倫敦希思羅機場被捕。諾蘭精疲力竭，神志不清，被指控謀殺了被他撞死的車上的一名女子。由盧西飾演的倫敦警官李哈娜是一名嚴肅務實的警官，負責陪同諾蘭返回北京，但途中發生了許多事情。",
+        "popularity": 18.3012,
+        "poster_path": "/dv4fJV7LxddrrP3UhSS0CrVsQYn.jpg",
+        "first_air_date": "2024-04-21",
+        "softcore": false,
+        "name": "深夜航班",
+        "vote_average": 7.087,
+        "vote_count": 138
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rmI1a3K4OJbo96FRZm8yWaMcXff.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 2783,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "General Hospital: Night Shift",
+        "overview": "",
+        "popularity": 6.6995,
+        "poster_path": "/zUNX35LkftY9bUZmnM5zjuJyvzk.jpg",
+        "first_air_date": "2007-07-12",
+        "softcore": false,
+        "name": "綜合醫院：夜班",
+        "vote_average": 7.3,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pMNEHRCTomcQz6pGX2AFdp1xFSr.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 315596,
+        "origin_country": [
+          "ID"
+        ],
+        "original_language": "id",
+        "original_name": "Night Shift for Cuties",
+        "overview": "去韓國見最愛團體的機會就在眼前，兩位流行偶像鐵粉瞬間從好友變成競爭對手，熱愛與癡狂的界線也面臨考驗。",
+        "popularity": 3.8146,
+        "poster_path": "/znSxYbzqYGtatmIlOHKubsrM4N7.jpg",
+        "first_air_date": "2026-06-04",
+        "softcore": false,
+        "name": "夜班追星族",
+        "vote_average": 6.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cOfwhvRNOCJlVswW6VWJVMTu94y.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          80
+        ],
+        "id": 311021,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "夜班经理",
+        "overview": "飯店夜班經理陳通隱藏著一段不為人知的黑暗過往。一次意外，他被中國香港廉政公署總調查主任霍敏兒招攬，成功打進黑商郭禮儒的團夥。隨著陳通逐步進入犯罪世界的核心，他與郭禮儒女伴張雪的情感牽絆也越趨複雜。在叛背與效忠之間，陳通必須直視自己的人性黑暗面，為善良和正義做出正確的選擇。",
+        "popularity": 1.2374,
+        "poster_path": "/x7v1vBtsrZS8lxTkoIoyipTAnHL.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "夜班经理",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10765
+        ],
+        "id": 242471,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "夜班日记",
+        "overview": "",
+        "popularity": 0.9179,
+        "poster_path": "/aml16Zx1eStmYtPN67fdsD9P2DN.jpg",
+        "first_air_date": "2022-01-27",
+        "softcore": false,
+        "name": "夜班日记",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rzQ27gIX8X000xjLEqx7I4cfpMj.jpg",
+        "genre_ids": [
+          16
+        ],
+        "id": 83073,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "終電後、カプセルホテルで、上司に微熱伝わる夜。",
+        "overview": "相澤實里是一位剛剛進入服裝設計事務所工作的新人設計師。個性大大咧咧的她總是口無遮攔，因此常常得罪人，但毫無心機直來直往的個性也讓她散發出了獨特的魅力。因為一場誤會，實里和年輕的上司羽田野秋彥之間有過些許矛盾，因此兩人之間的關係常常有些微妙。\n\n一天，在公司舉辦的酒會上，實里再次和秋彥爆發了爭吵，再加上喝了點酒，踏上末班電車時的實里已經有些神誌不清了。實里來到膠囊旅館投宿，竟然意外的和秋彥重逢了，不僅如此，兩人還誤打誤撞的住進了同一間房間，只不過這一次相遇，另兩人的關係走上了一條完全不同的道路。",
+        "popularity": 8.6161,
+        "poster_path": "/ogANREOg2iRnI9J1hHX6rE19v0P.jpg",
+        "first_air_date": "2018-10-08",
+        "softcore": false,
+        "name": "末班電車後、膠囊旅館、給上司微熱的夜晚。",
+        "vote_average": 4.8,
+        "vote_count": 14
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 275800,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "想想就怕之加班夜",
+        "overview": "",
+        "popularity": 0.0145,
+        "poster_path": null,
+        "first_air_date": "2020-07-15",
+        "softcore": false,
+        "name": "想想就怕之加班夜",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 339138,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "我值夜班，全院主任都睡不着",
+        "overview": "",
+        "popularity": 0.2124,
+        "poster_path": "/fEBMPzupiflnrHT3IOdQRydqwnB.jpg",
+        "first_air_date": "2026-09-07",
+        "softcore": false,
+        "name": "我值夜班，全院主任都睡不着",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 337584,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "日薪一万，我在博物馆值夜班",
+        "overview": "",
+        "popularity": 0.0163,
+        "poster_path": "/cplrU4tsERmdF38Rj9047Jamkt6.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "日薪一万，我在博物馆值夜班",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tRVZUozNOQLxD25uoCuSjnaBXni.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 326603,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "夜勤明けのキスは突然に",
+        "overview": "",
+        "popularity": 0.9773,
+        "poster_path": "/rXj2dlUItJvORngoOJhDaG4Pkod.jpg",
+        "first_air_date": "2026-11-05",
+        "softcore": false,
+        "name": "夜勤明けのキスは突然に",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 337143,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "深夜残業～肉食後輩の片恋研修～",
+        "overview": "",
+        "popularity": 0.5632,
+        "poster_path": "/5fMWivX9cGLayrVaTDZqO0BFMic.jpg",
+        "first_air_date": "2026-10-02",
+        "softcore": false,
+        "name": "深夜残業～肉食後輩の片恋研修～",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 14
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+    "created_by": [
+      {
+        "id": 79886,
+        "credit_id": "56a4c915c3a368388b00702f",
+        "name": "大衞·法爾",
+        "original_name": "David Farr",
+        "gender": 2,
+        "profile_path": "/gIovbZGYf45bX40ZISa6zVcTIGg.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2016-02-21",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/p0fty7vj",
+    "id": 61859,
+    "in_production": true,
+    "languages": [
+      "en",
+      "es"
+    ],
+    "last_air_date": "2026-02-01",
+    "last_episode_to_air": {
+      "id": 6665611,
+      "name": "第 6 集",
+      "overview": "派恩與泰迪聯手，企圖從內部摧毀吉伯托漢森策動的哥倫比亞政變。然而漢森找到了新的盟友。這是一場勝者為王的對決。",
+      "vote_average": 7.333,
+      "vote_count": 21,
+      "air_date": "2026-02-01",
+      "episode_number": 6,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 61,
+      "season_number": 2,
+      "show_id": 61859,
+      "still_path": "/cUnUDWSwtmMg3SHthk2REWch5lS.jpg"
+    },
+    "name": "夜班經理",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 4,
+        "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+        "name": "BBC One",
+        "origin_country": "GB"
+      }
+    ],
+    "number_of_episodes": 12,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Night Manager",
+    "overview": "夜班經理以說故事大師約翰勒卡雷的國際知名小說為基礎。這部懸疑驚悚影集會隨著喬納森派恩的腳步，努力打倒惡名昭著的軍火商理查洛普。",
+    "popularity": 27.202,
+    "poster_path": "/6kDXxP31JQaZQQjUqyQNa1wlNCe.jpg",
+    "production_companies": [
+      {
+        "id": 3324,
+        "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+        "name": "BBC",
+        "origin_country": "GB"
+      },
+      {
+        "id": 28275,
+        "logo_path": "/b6VatRipyJYN52xLAV7TtzJtuXv.png",
+        "name": "The Ink Factory",
+        "origin_country": "GB"
+      },
+      {
+        "id": 13241,
+        "logo_path": null,
+        "name": "Demarest Films",
+        "origin_country": "US"
+      },
+      {
+        "id": 175449,
+        "logo_path": null,
+        "name": "Character 7",
+        "origin_country": "GB"
+      },
+      {
+        "id": 143004,
+        "logo_path": null,
+        "name": "127 Wall",
+        "origin_country": "GB"
+      },
+      {
+        "id": 11068,
+        "logo_path": "/jOdUllzDZRFy0tPIFDEwpP4Mpv4.png",
+        "name": "Nostromo Pictures",
+        "origin_country": "ES"
+      },
+      {
+        "id": 279424,
+        "logo_path": "/uRiiilSp3rBKKUPLfgdeT8tJXkp.png",
+        "name": "The Ink Factory",
+        "origin_country": "US"
+      },
+      {
+        "id": 241824,
+        "logo_path": null,
+        "name": "Hangtime International Pictures",
+        "origin_country": "GB"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "GB",
+        "name": "United Kingdom"
+      },
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      },
+      {
+        "iso_3166_1": "ES",
+        "name": "Spain"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2016-02-21",
+        "episode_count": 6,
+        "id": 64467,
+        "name": "第 1 季",
+        "overview": "夜班經理以說故事大師約翰勒卡雷的國際知名小說為基礎。這部懸疑驚悚影集會隨著喬納森派恩的腳步，努力打倒惡名昭著的軍火商理查洛普。",
+        "poster_path": "/a78XI7tnHRgGpY1AuOioWZi6ch3.jpg",
+        "season_number": 1,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2026-01-01",
+        "episode_count": 6,
+        "id": 483667,
+        "name": "第 2 季",
+        "overview": "在第一季事件的九年後，強納生潘恩（湯姆希德斯頓飾）被派去哥倫比亞加入一場全新任務，對付新登場的危險軍火商泰迪多斯桑托斯（迪亞哥卡爾瓦飾），和他的性感同夥蘿莎娜波拉諾斯（卡蜜拉莫洛尼飾）。隨著潘恩滲透泰迪的行動，他發現重重黑幕，還有其中的謊言和腐敗。他能在一切太遲以前，及時阻止這場行動嗎？",
+        "poster_path": "/euBrkovL1ptveNIFASr0oJa6nb4.jpg",
+        "season_number": 2,
+        "vote_average": 7.3
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      },
+      {
+        "english_name": "Spanish",
+        "iso_639_1": "es",
+        "name": "Español"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.731,
+    "vote_count": 1453,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 91606,
+          "known_for_department": "Acting",
+          "name": "湯·希丹斯頓",
+          "original_name": "Tom Hiddleston",
+          "popularity": 5.8751,
+          "profile_path": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+          "character": "Jonathan Pine",
+          "credit_id": "54b1c143c3a368231300010e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 41419,
+          "known_for_department": "Acting",
+          "name": "曉·萊利",
+          "original_name": "Hugh Laurie",
+          "popularity": 4.513,
+          "profile_path": "/akArncggHnusP5jxzMBKmJDRrMo.jpg",
+          "character": "Richard Roper",
+          "credit_id": "54b1c157c3a3680940002d8d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413390,
+          "known_for_department": "Acting",
+          "name": "迭戈·卡爾瓦",
+          "original_name": "Diego Calva",
+          "popularity": 1.9948,
+          "profile_path": "/6JrirYMMyt7xuWICSvROipsMjOm.jpg",
+          "character": "Teddy Dos Santos",
+          "credit_id": "690d7d011655f14dc7ce7a79",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1932304,
+          "known_for_department": "Acting",
+          "name": "卡米拉·莫羅內",
+          "original_name": "Camila Morrone",
+          "popularity": 2.9057,
+          "profile_path": "/vA6E9d9BZVvp7su4W77fpv5vmC3.jpg",
+          "character": "Roxana Bolaños",
+          "credit_id": "690d7d0c2465062343ce79dc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 75074,
+          "known_for_department": "Acting",
+          "name": "保羅·查希迪",
+          "original_name": "Paul Chahidi",
+          "popularity": 0.8803,
+          "profile_path": "/gwQ5MfY68BvvyIbef3kr2XPilTx.jpg",
+          "character": "Basil Karapetian",
+          "credit_id": "69584edcaee9f647a474fd4b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1182598,
+          "known_for_department": "Acting",
+          "name": "海莉·斯奎爾斯",
+          "original_name": "Hayley Squires",
+          "popularity": 1.7006,
+          "profile_path": "/nBchYkC2f1boBqJlYny5OVsxgFQ.jpg",
+          "character": "Sally Price-Jones",
+          "credit_id": "69584ef8a00713496acc8e3b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 30430,
+          "known_for_department": "Acting",
+          "name": "殷蒂拉·瓦瑪",
+          "original_name": "Indira Varma",
+          "popularity": 2.5574,
+          "profile_path": "/yaFCI907dcK2XkzO0HQgtK25kp2.jpg",
+          "character": "Mayra Cavendish",
+          "credit_id": "69584f0c5e13fdf58dcbecf7",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 50994,
+          "known_for_department": "Acting",
+          "name": "Unax Ugalde",
+          "original_name": "Unax Ugalde",
+          "popularity": 1.3231,
+          "profile_path": "/t4jKbvmXSjMBnZZjNZEr3P46q6s.jpg",
+          "character": "Juan Carrascal",
+          "credit_id": "69585820151701c5a77c76ab",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1208245,
+          "known_for_department": "Acting",
+          "name": "Diego Santos",
+          "original_name": "Diego Santos",
+          "popularity": 0.1745,
+          "profile_path": null,
+          "character": "Martín Álvarez",
+          "credit_id": "695858512ee8bf9f164acd4a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1470511,
+          "known_for_department": "Acting",
+          "name": "Slavko Sobin",
+          "original_name": "Slavko Sobin",
+          "popularity": 0.7845,
+          "profile_path": "/rynYUXrsjQ8fjVo7H82VP49qrGt.jpg",
+          "character": "Viktor",
+          "credit_id": "69584fa250a93a356d74eb95",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 19116,
+          "known_for_department": "Acting",
+          "name": "奧雷·阿蒂卡",
+          "original_name": "Aure Atika",
+          "popularity": 0.899,
+          "profile_path": "/1jK3B2T1FTHmM2DPmQt6EzZgAYL.jpg",
+          "character": "",
+          "credit_id": "6a6cc59c73e908c51965e92c",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1590759,
+          "known_for_department": "Acting",
+          "name": "諾亞·祖比",
+          "original_name": "Noah Jupe",
+          "popularity": 2.8663,
+          "profile_path": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg",
+          "character": "",
+          "credit_id": "6a70fc8450b53a3412b5e4f7",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2441,
+          "known_for_department": "Acting",
+          "name": "湯·賀蘭德",
+          "original_name": "Tom Hollander",
+          "popularity": 2.3732,
+          "profile_path": "/cqZiJsImFZ6TaeShRRg49AZ9TyT.jpg",
+          "character": "",
+          "credit_id": "6a70fd1025014e9e70b5e4c8",
+          "order": 24
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3086901,
+          "known_for_department": "Production",
+          "name": "Gaynor Holmes",
+          "original_name": "Gaynor Holmes",
+          "popularity": 0.2855,
+          "profile_path": null,
+          "credit_id": "690d7c10ad9e766f534c7062",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4805312,
+          "known_for_department": "Production",
+          "name": "Chris Rice",
+          "original_name": "Chris Rice",
+          "popularity": 0.3159,
+          "profile_path": null,
+          "credit_id": "690d7c07e8d241e7b5c04f00",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1789956,
+          "known_for_department": "Production",
+          "name": "Matthew Patnick",
+          "original_name": "Matthew Patnick",
+          "popularity": 0.1964,
+          "profile_path": null,
+          "credit_id": "6958514cb2d865bbb6cbd51a",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 58632,
+          "known_for_department": "Production",
+          "name": "Frank Murray",
+          "original_name": "Frank Murray",
+          "popularity": 0.2668,
+          "profile_path": null,
+          "credit_id": "695851a05e7068066cd795b2",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1978459,
+          "known_for_department": "Directing",
+          "name": "Georgi Banks-Davies",
+          "original_name": "Georgi Banks-Davies",
+          "popularity": 0.2986,
+          "profile_path": null,
+          "credit_id": "690d7b32cecfcf4c7e9ab19f",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1054301,
+          "known_for_department": "Production",
+          "name": "Adrián Guerra",
+          "original_name": "Adrián Guerra",
+          "popularity": 0.6262,
+          "profile_path": "/4ZfybKJ722RJh8lnEY24TKgsCtt.jpg",
+          "credit_id": "690d7b16540af423d04c7144",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1973565,
+          "known_for_department": "Production",
+          "name": "Arthur Wang",
+          "original_name": "Arthur Wang",
+          "popularity": 0.1566,
+          "profile_path": null,
+          "credit_id": "690d7b0a784b3005ccdd102d",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1973564,
+          "known_for_department": "Production",
+          "name": "蔡崇信",
+          "original_name": "Joe Tsai",
+          "popularity": 0.3557,
+          "profile_path": null,
+          "credit_id": "690d7b054f04bbcf4edd0f45",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2354301,
+          "known_for_department": "Production",
+          "name": "Tessa Inkelaar",
+          "original_name": "Tessa Inkelaar",
+          "popularity": 0.0696,
+          "profile_path": null,
+          "credit_id": "690d7afbeb63fcbbcfd24a8b",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 972989,
+          "known_for_department": "Production",
+          "name": "Michele Wolkoff",
+          "original_name": "Michele Wolkoff",
+          "popularity": 0.2608,
+          "profile_path": null,
+          "credit_id": "690d7af69dc833aed6d24a5e",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 13230,
+          "known_for_department": "Production",
+          "name": "Frida Torresblanco",
+          "original_name": "Frida Torresblanco",
+          "popularity": 0.3873,
+          "profile_path": "/8MOcv3U0l0UA7aFI3umzIi2Umc1.jpg",
+          "credit_id": "695851a831394de71d7c8f26",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 206828,
+          "known_for_department": "Writing",
+          "name": "Carolina Paiz",
+          "original_name": "Carolina Paiz",
+          "popularity": 0.2051,
+          "profile_path": null,
+          "credit_id": "695851b0d81c52dae1c39595",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5913516,
+          "known_for_department": "Production",
+          "name": "Clare Cornwell",
+          "original_name": "Clare Cornwell",
+          "popularity": 0.1101,
+          "profile_path": null,
+          "credit_id": "695851f3644be6ca7dd795ac",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 45546,
+          "known_for_department": "Sound",
+          "name": "弗德雷哥·賈西德",
+          "original_name": "Federico Jusid",
+          "popularity": 0.7563,
+          "profile_path": "/gK4EkeVqDvxuIMlNZB1SZSaGIFS.jpg",
+          "credit_id": "695859dbcc4c9e73274af233",
+          "department": "Sound",
+          "job": "Original Music Composer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2843058,
+          "known_for_department": "Sound",
+          "name": "Willy Vila",
+          "original_name": "Willy Vila",
+          "popularity": 0.2548,
+          "profile_path": null,
+          "credit_id": "696bc1957b3e123f36689556",
+          "department": "Sound",
+          "job": "Sound Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1583544,
+          "known_for_department": "Sound",
+          "name": "Paulina Márquez",
+          "original_name": "Paulina Márquez",
+          "popularity": 0.2015,
+          "profile_path": null,
+          "credit_id": "6a708261c6c23eaf447db74b",
+          "department": "Sound",
+          "job": "Music Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 79886,
+          "known_for_department": "Writing",
+          "name": "大衞·法爾",
+          "original_name": "David Farr",
+          "popularity": 0.7717,
+          "profile_path": "/gIovbZGYf45bX40ZISa6zVcTIGg.jpg",
+          "credit_id": "695851caed9cd8303bcc8dc5",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1209168,
+          "known_for_department": "Production",
+          "name": "William D. Johnson",
+          "original_name": "William D. Johnson",
+          "popularity": 0.2733,
+          "profile_path": null,
+          "credit_id": "690d7b462465062343ce79cf",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 91606,
+          "known_for_department": "Acting",
+          "name": "湯·希丹斯頓",
+          "original_name": "Tom Hiddleston",
+          "popularity": 5.8751,
+          "profile_path": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+          "credit_id": "690d7b3ee8d241e7b5c04efd",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1281632,
+          "known_for_department": "Production",
+          "name": "Simon Cornwell",
+          "original_name": "Simon Cornwell",
+          "popularity": 0.4691,
+          "profile_path": null,
+          "credit_id": "690d7ae86907a239e64c7074",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 132350,
+          "known_for_department": "Production",
+          "name": "Stephen Cornwell",
+          "original_name": "Stephen Cornwell",
+          "popularity": 0.5751,
+          "profile_path": null,
+          "credit_id": "690d7ae381395a6dd1d24a53",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 43558,
+          "known_for_department": "Production",
+          "name": "Stephen Garrett",
+          "original_name": "Stephen Garrett",
+          "popularity": 0.5702,
+          "profile_path": null,
+          "credit_id": "690d7abdce9c1f48f79ab0e5",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 41419,
+          "known_for_department": "Acting",
+          "name": "曉·萊利",
+          "original_name": "Hugh Laurie",
+          "popularity": 4.513,
+          "profile_path": "/akArncggHnusP5jxzMBKmJDRrMo.jpg",
+          "credit_id": "6296d4b2fd6fa100666acd0f",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2341457,
+          "known_for_department": "Crew",
+          "name": "Elaine Waugh",
+          "original_name": "Elaine Waugh",
+          "popularity": 0.2662,
+          "profile_path": null,
+          "credit_id": "62a767c27e12f00e2831946b",
+          "department": "Crew",
+          "job": "Post Production Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1011,
+          "known_for_department": "Directing",
+          "name": "蘇珊娜·比爾",
+          "original_name": "Susanne Bier",
+          "popularity": 1.0532,
+          "profile_path": "/tVp2J7hMAgJnaXtQojFN3VTVYaY.jpg",
+          "credit_id": "5d5ab8a85690b50b14fe8db3",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20422,
+          "known_for_department": "Writing",
+          "name": "約翰·勒卡雷",
+          "original_name": "John le Carré",
+          "popularity": 0.8704,
+          "profile_path": "/frVo1V0DRO9fYwEKX9CxqPee8mf.jpg",
+          "credit_id": "56a4c8c19251415216001dc0",
+          "department": "Writing",
+          "job": "Novel"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1399664",
+      "freebase_mid": "/m/0131jjv1",
+      "freebase_id": null,
+      "tvdb_id": 290508,
+      "tvrage_id": null,
+      "wikidata_id": "Q19865538",
+      "facebook_id": "TheNightManagerAMC",
+      "instagram_id": null,
+      "twitter_id": "NightManagerAMC"
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "BG",
+          "title": "Нощният управител",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "BR",
+          "title": "O Gerente Noturno",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CA",
+          "title": "Le directeur de nuit",
+          "type": "Titre Québécois"
+        },
+        {
+          "iso_3166_1": "ES",
+          "title": "El infiltrado",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IL",
+          "title": "מנהל הלילה",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "PT",
+          "title": "O Gerente Noturno",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "UA",
+          "title": "Нічний менеджер",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-MA"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "M18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "19"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PT",
+          "rating": "NR"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "B"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "MA 15+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "18"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "18+"
+        }
+      ]
+    }
+  }
+}

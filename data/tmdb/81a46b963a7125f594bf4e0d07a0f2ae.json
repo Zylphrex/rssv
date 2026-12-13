@@ -1,0 +1,399 @@
+{
+  "canonical_series_id": 288,
+  "title": "跳躍生命線",
+  "english_title": "Life on the Line",
+  "normalized_key": "跳躍生命線",
+  "md5": "81a46b963a7125f594bf4e0d07a0f2ae",
+  "matched": true,
+  "query": "跳躍生命線",
+  "query_source": "title",
+  "tmdb_id": 83456,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nettHzN6O01A2vZe6dHF0ayBp1o.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 83456,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "跳躍生命線",
+        "overview": "經驗豐富的現役救護總隊目麥在田，原本擁有幸福完整的家庭，卻因為司機醉駕，導致老婆章蕙芯失救致死，因此痛恨任意妄為的人和事。自小父母離異的卓家傑機緣巧合，成為麥在田下屬。通過二人經歷不同的救護案件，使人感受到救護員一句安慰説話，或是無聲陪伴，能減輕市民面對受傷的恐慌，與死亡的孤寂。",
+        "popularity": 4.0046,
+        "poster_path": "/sikTWrWSpmx7vqDrbqEJPsedxWz.jpg",
+        "first_air_date": "2018-10-08",
+        "softcore": false,
+        "name": "跳躍生命線",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/nettHzN6O01A2vZe6dHF0ayBp1o.jpg",
+    "created_by": [
+      {
+        "id": 2463792,
+        "credit_id": "5ddc9ecca806730014128e54",
+        "name": "方駿釗",
+        "original_name": "方駿釗",
+        "gender": 2,
+        "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2018-10-08",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "http://programme.tvb.com/drama/lifeontheline0001/",
+    "id": 83456,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-11-09",
+    "last_episode_to_air": {
+      "id": 2302209,
+      "name": "文暉被車撞倒命危",
+      "overview": "(大結局) 文暉下小巴後，為救小孩而被汽車撞倒。在田趕至隨朗天送她入院，文暉情況危殆，在田再次憶起太太蕙芯離世的畫面……小蝶偶遇卓裘並得他幫忙，終約他出席團圓飯局。在田在醫院遇上相識的魯永健，輾轉尋回蕙芯的骨灰鑽石。在田往感謝曾救過諾兒的醫生，得悉醫生曾接受眼角膜手術；原來捐出眼角膜的死者，正是醉駕撞死蕙芯的林茂祥。在田等接報出勤送永健進院檢查，一直神智不清的他恢復記憶。永健著家傑拉開帷幔……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-11-09",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 83456,
+      "still_path": null
+    },
+    "name": "跳躍生命線",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "跳躍生命線",
+    "overview": "經驗豐富的現役救護總隊目麥在田，原本擁有幸福完整的家庭，卻因為司機醉駕，導致老婆章蕙芯失救致死，因此痛恨任意妄為的人和事。自小父母離異的卓家傑機緣巧合，成為麥在田下屬。通過二人經歷不同的救護案件，使人感受到救護員一句安慰説話，或是無聲陪伴，能減輕市民面對受傷的恐慌，與死亡的孤寂。",
+    "popularity": 4.0046,
+    "poster_path": "/sikTWrWSpmx7vqDrbqEJPsedxWz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-10-08",
+        "episode_count": 25,
+        "id": 111535,
+        "name": "第 1 季",
+        "overview": "經驗豐富的現役救護總隊目麥在田，原本擁有幸福完整的家庭，卻因為司機醉駕，導致老婆章蕙芯失救致死，因此痛恨任意妄為的人和事。自小父母離異的卓家傑機緣巧合，成為麥在田下屬。通過二人經歷不同的救護案件，使人感受到救護員一句安慰説話，或是無聲陪伴，能減輕市民面對受傷的恐慌，與死亡的孤寂。",
+        "poster_path": "/5z5tmAFbr9ogDC6xPcl2scwNGjv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "Mak Chay-tin",
+          "credit_id": "5bd27f94c3a3687422003cdb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "Tam Ka-chun",
+          "credit_id": "5ddc9f973faba000150181aa",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Cheung Ho-kei",
+          "credit_id": "5ddc9f364f58010012f7e4b9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1773042,
+          "known_for_department": "Acting",
+          "name": "何廣沛",
+          "original_name": "何廣沛",
+          "popularity": 1.143,
+          "profile_path": "/5u59daffrHmN3AjHQV0e9y7lBxH.jpg",
+          "character": "Cheuk Ka-kit",
+          "credit_id": "5dfc3e70d1a893001283d2b2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Man Fai",
+          "credit_id": "5bd285c80e0a2616cf003e43",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1692793,
+          "known_for_department": "Acting",
+          "name": "陳偲穎",
+          "original_name": "陳偲穎",
+          "popularity": 0.3001,
+          "profile_path": "/x5eA2Urmx2f47zk3W28k1K8RB3j.jpg",
+          "character": "Mak Lok-yee",
+          "credit_id": "5ddc9f283faba0001301782f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2178314,
+          "known_for_department": "Acting",
+          "name": "李佳芯",
+          "original_name": "李佳芯",
+          "popularity": 1.2044,
+          "profile_path": "/6BgJkVByi9kgZv4cKT99lY6zTo2.jpg",
+          "character": "Cheung Wai-sum",
+          "credit_id": "5ddc9f414284ea0011f94a5e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "Mak Oi-fa",
+          "credit_id": "5ddc9f500cd44600192d4cb1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "",
+          "credit_id": "643a5716e8d0b4100ccd7665",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "643a572e091e6204a55e0a2f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "643a5741e8d0b4100ccd7676",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140482,
+          "known_for_department": "Acting",
+          "name": "李成昌",
+          "original_name": "李成昌",
+          "popularity": 2.2323,
+          "profile_path": "/mJyeIfXycrUZxJGlubyJ3XzxWmM.jpg",
+          "character": "",
+          "credit_id": "643a574f091e6205335e0880",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1651602,
+          "known_for_department": "Acting",
+          "name": "張彥博",
+          "original_name": "張彥博",
+          "popularity": 0.8926,
+          "profile_path": "/3g2Wp9QOQtPZmJA8argh4X4TeUJ.jpg",
+          "character": "",
+          "credit_id": "643a575931234504c4d832f9",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2587186,
+          "known_for_department": "Acting",
+          "name": "郭子豪",
+          "original_name": "郭子豪",
+          "popularity": 0.636,
+          "profile_path": "/nq19MrVbWGwwDZcQcOlxyEY4rhB.jpg",
+          "character": "",
+          "credit_id": "643a57618d22fc043cdeada6",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2040668,
+          "known_for_department": "Acting",
+          "name": "鄭子誠",
+          "original_name": "鄭子誠",
+          "popularity": 1.3503,
+          "profile_path": "/ypQXUL89Vl7zkeJkiRbePqjDB5r.jpg",
+          "character": "",
+          "credit_id": "643a576631234502ecd833ba",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "643a576de8d0b41075cd76ae",
+          "order": 15
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2463792,
+          "known_for_department": "Creator",
+          "name": "方駿釗",
+          "original_name": "方駿釗",
+          "popularity": 0.5128,
+          "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg",
+          "credit_id": "5ddc9ec34f5801000ff7b642",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 353992,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "跳躍生命線",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Đội Cứu Hộ Sinh Tử",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

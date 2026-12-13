@@ -1,0 +1,299 @@
+{
+  "canonical_series_id": 454,
+  "title": "一笑渡凡間",
+  "english_title": "Final Destiny",
+  "normalized_key": "一笑渡凡間",
+  "md5": "6ce77f633c2202ee255eba3dd31e5b66",
+  "matched": true,
+  "query": "一笑渡凡間",
+  "query_source": "title",
+  "tmdb_id": 126146,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zTsANMfURZdNHeJc07AOBqThc02.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 126146,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "一笑渡凡間",
+        "overview": "相傳佛祖座下大鵬鳥私下凡間作惡，佛祖派遣使者追捕，與大鵬鳥展開慘烈惡鬥……五百年後，一名男子負傷倒卧荒野，被小鎮繡莊女工陸菁兒救回，自此當上繡莊與染坊的小工。男子夢中巧遇高僧慧遠，解開身世之謎，記起本名為李修緣，並與昔日好友方誌朋相認。修緣跟女捕快蘇柔成為冤家，二人在聯番鬥氣中暗生情愫，惟菁兒也向修緣表露心跡。後來小鎮陷入黑妖危機，修緣決意放下情愛俗念，拯救蒼生。原來一切皆是因果循環，早有天意……",
+        "popularity": 3.0684,
+        "poster_path": "/jnIOxcsxcU7SYj7fKr98mmgnGo3.jpg",
+        "first_air_date": "2021-05-24",
+        "softcore": false,
+        "name": "一笑渡凡間",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zTsANMfURZdNHeJc07AOBqThc02.jpg",
+    "created_by": [
+      {
+        "id": 3104914,
+        "credit_id": "60af33bbc1ffbd00292e5b32",
+        "name": "王偉仁",
+        "original_name": "Simon Wong",
+        "gender": 2,
+        "profile_path": "/9oSdqtPUhl0T1HYN7f5OcN8Tegh.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2021-05-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/finaldestiny",
+    "id": 126146,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-06-18",
+    "last_episode_to_air": {
+      "id": 2968576,
+      "name": "- 蘇柔為修緣哭求上天",
+      "overview": "(大結局) 蘇柔對修緣窮追不捨，卻被狠心撇下，痛心不已。修緣在茶樓普渡眾生，助鄉民消除魔性。蘇柔悲嘆修緣離棄她，訴説未能放下與修緣的感情，修緣卻不以為然。修緣再遇志朋，二人慨嘆兄弟情誼。蘇柔對修緣的冷淡感傷心，向上天哭求，希望修緣回到她身邊；及後，修緣突然出現……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-06-18",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 126146,
+      "still_path": null
+    },
+    "name": "一笑渡凡間",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "一笑渡凡間",
+    "overview": "相傳佛祖座下大鵬鳥私下凡間作惡，佛祖派遣使者追捕，與大鵬鳥展開慘烈惡鬥……五百年後，一名男子負傷倒卧荒野，被小鎮繡莊女工陸菁兒救回，自此當上繡莊與染坊的小工。男子夢中巧遇高僧慧遠，解開身世之謎，記起本名為李修緣，並與昔日好友方誌朋相認。修緣跟女捕快蘇柔成為冤家，二人在聯番鬥氣中暗生情愫，惟菁兒也向修緣表露心跡。後來小鎮陷入黑妖危機，修緣決意放下情愛俗念，拯救蒼生。原來一切皆是因果循環，早有天意……",
+    "popularity": 3.0684,
+    "poster_path": "/jnIOxcsxcU7SYj7fKr98mmgnGo3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2021-05-24",
+        "episode_count": 20,
+        "id": 196430,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Lee Sau-yuen",
+          "credit_id": "60a9895b9a64c10058c5d7bc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1967121,
+          "known_for_department": "Acting",
+          "name": "湯洛雯",
+          "original_name": "湯洛雯",
+          "popularity": 1.1044,
+          "profile_path": "/zLbZGXfvhKbJpReSEECiedarfeg.jpg",
+          "character": "So Yau",
+          "credit_id": "60a98a21c6006d004138366e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143687,
+          "known_for_department": "Acting",
+          "name": "沈震軒",
+          "original_name": "沈震軒",
+          "popularity": 1.0224,
+          "profile_path": "/14JvAGteXhwqciX0uNAwdGaC20K.jpg",
+          "character": "Fong Chi-peng",
+          "credit_id": "60a98a436c1e04006deae74c",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2165679,
+          "known_for_department": "Acting",
+          "name": "簡淑兒",
+          "original_name": "簡淑兒",
+          "popularity": 0.6572,
+          "profile_path": "/hhpFepjAl8YDSojSZbOuCiOh0c1.jpg",
+          "character": "Luk Ching-yee",
+          "credit_id": "60a98a67dfe31d0058dc4607",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064580,
+          "known_for_department": "Acting",
+          "name": "張達倫",
+          "original_name": "張達倫",
+          "popularity": 0.9764,
+          "profile_path": "/1ZSkCer0mTgl37IRlbqi0euypIU.jpg",
+          "character": "",
+          "credit_id": "611d25ea87f3f200455040fd",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "",
+          "credit_id": "611d25fc665408004742b881",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240927,
+          "known_for_department": "Acting",
+          "name": "江欣燕",
+          "original_name": "江欣燕",
+          "popularity": 1.6301,
+          "profile_path": "/96pcgW1IxSCXyHwmghrdow6SVbn.jpg",
+          "character": "",
+          "credit_id": "611d26039f0e1900733ddf55",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "",
+          "credit_id": "611d260b9f0e190028daa41d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "61ca1ef66f53e100821ed657",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt30421760",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 403332,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Final Destiny",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "一笑渡凡間",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

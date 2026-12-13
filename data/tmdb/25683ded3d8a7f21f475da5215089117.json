@@ -1,0 +1,514 @@
+{
+  "canonical_series_id": 871,
+  "title": "壹號皇庭",
+  "english_title": "File of Justice",
+  "normalized_key": "壹號皇庭",
+  "md5": "25683ded3d8a7f21f475da5215089117",
+  "matched": true,
+  "query": "壹號皇庭",
+  "query_source": "title",
+  "tmdb_id": 16964,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1D8bSgmNoHIR1iEaX0aAVI3s0dh.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          80
+        ],
+        "id": 16964,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "壹號皇庭",
+        "overview": "本劇通過十三個案例，講述了香港一班正義的律師在法庭內唇槍舌戰，在庭外經歷個人的種種感情考驗的經歷。一日，阿超夥同別人向阿權尋仇，當街斬殺阿權，警察周文彬恰巧在場，馬上拘捕了阿超。檢察官丁柔將這件案交給了下屬新人在春負責，在春其實一直暗暗愛慕者自己的上司，但丁柔早已心有所屬，對他更是若即若離；另一方面，剛剛又憑借其出色的經驗與技巧幫一謀殺疑犯洗脱罪名的禦用大律師頌雲接了阿超的案件，成為他的辯護律師。頌雲為了鍛煉女兒承宙，讓她全權負責阿超大案件，自己從旁指點。承宙在母親的指點和大哥承宇的幫助下到處蒐集證據，一場唇槍舌戰即將上演！",
+        "popularity": 29.3553,
+        "poster_path": "/rZUdXghO3r9pziM0CVUEd7u342d.jpg",
+        "first_air_date": "1992-04-19",
+        "softcore": false,
+        "name": "壹號皇庭",
+        "vote_average": 8.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1D8bSgmNoHIR1iEaX0aAVI3s0dh.jpg",
+    "created_by": [
+      {
+        "id": 93992,
+        "credit_id": "691bd079c3291c9687c7d2fa",
+        "name": "司徒錦源",
+        "original_name": "司徒錦源",
+        "gender": 2,
+        "profile_path": null
+      },
+      {
+        "id": 2061967,
+        "credit_id": "6ac6968ec0ab7425af76487e",
+        "name": "鄧特希",
+        "original_name": "鄧特希",
+        "gender": 2,
+        "profile_path": "/kCHlN92jDdvHwAZWd3Nk9DMyXlY.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1992-04-19",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/fileofjusticethe_113367/THE-FILE-OF-JUSTICE/",
+    "id": 16964,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-05-09",
+    "last_episode_to_air": {
+      "id": 1887747,
+      "name": "偉豪射殺振威",
+      "overview": "承宇始終沒有亂來，放了偉豪和振威。\n\n偉豪向振威提議去其他地方重新生活，振威沒此打算，兩人心裏開始盤算如何對付對方。\n\n振威與警方聯絡，説能出庭指證偉豪殺人。一夜，振威在夜總會消遣，偉豪乘無人時衝入房間，開槍射殺了振威。\n\n文彬到場調查，因有媽咪認出是偉豪，偉豪馬上被警方通緝，偉豪不久更接了麗瑩回來。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-05-09",
+      "episode_number": 45,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 5,
+      "show_id": 16964,
+      "still_path": "/7nNhmKHsVmnjQRYbUgDWCFbkgdV.jpg"
+    },
+    "name": "壹號皇庭",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 119,
+    "number_of_seasons": 5,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "壹號皇庭",
+    "overview": "本劇通過十三個案例，講述了香港一班正義的律師在法庭內唇槍舌戰，在庭外經歷個人的種種感情考驗的經歷。一日，阿超夥同別人向阿權尋仇，當街斬殺阿權，警察周文彬恰巧在場，馬上拘捕了阿超。檢察官丁柔將這件案交給了下屬新人在春負責，在春其實一直暗暗愛慕者自己的上司，但丁柔早已心有所屬，對他更是若即若離；另一方面，剛剛又憑借其出色的經驗與技巧幫一謀殺疑犯洗脱罪名的禦用大律師頌雲接了阿超的案件，成為他的辯護律師。頌雲為了鍛煉女兒承宙，讓她全權負責阿超大案件，自己從旁指點。承宙在母親的指點和大哥承宇的幫助下到處蒐集證據，一場唇槍舌戰即將上演！",
+    "popularity": 29.3553,
+    "poster_path": "/rZUdXghO3r9pziM0CVUEd7u342d.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-04-19",
+        "episode_count": 13,
+        "id": 129760,
+        "name": "一號皇庭 I",
+        "overview": "本劇通過十三個案例，講述了香港一班正義的律師在法庭內唇槍舌戰，在庭外經歷個人的種種感情考驗的經歷。一日，阿超夥同別人向阿權尋仇，當街斬殺阿權，警察周文彬恰巧在場，馬上拘捕了阿超。檢察官丁柔將這件案交給了下屬新人在春負責，在春其實一直暗暗愛慕者自己的上司，但丁柔早已心有所屬，對他更是若即若離；另一方面，剛剛又憑借其出色的經驗與技巧幫一謀殺疑犯洗脱罪名的禦用大律師頌雲接了阿超的案件，成為他的辯護律師。頌雲為了鍛煉女兒承宙，讓她全權負責阿超大案件，自己從旁指點。承宙在母親的指點和大哥承宇的幫助下到處蒐集證據，一場唇槍舌戰即將上演！",
+        "poster_path": "/r5VrxoHGd6KypbzX4DCKZL9tmP8.jpg",
+        "season_number": 1,
+        "vote_average": 8.0
+      },
+      {
+        "air_date": "1993-04-19",
+        "episode_count": 15,
+        "id": 129761,
+        "name": "一號皇庭 II",
+        "overview": "全新一輯的十五集單元劇－壹號皇庭 II，承接上一輯的精粹，透過不同人物的感倩關係，帶出十五宗震撼性的刑事罪行及民事訴訟，無論在庭內庭外，同樣引人入勝，未到宣判一刻，仍未知結果如何。高級檢察官丁柔與大律師餘在春感情漸穩，可是柔的舊愛李國柱離婚回港，重新介入，二人感情頓現危機。新進檢察官唐毓文辦事能幹，甚得柔賞識；檢察官張家賢看風駛裏，對文展開追求。但為文婉拒，而文對直的律師周志輝產生好感。輝自與舊女友分手，對女人心存恐懼，後終於鼓起勇氣與文發展感情之際，卻遭遇一段“孽緣”，令輝再陷困擾。探員周文彬與大律師江承宙感情由濃轉淡，二人思想上、生活上距雖甚遠，加上失聰大律師周少聰力追宙，自卑的彬遂主動提出分手。彬的上司林學宜為人耿直，最初與彬不咬弦，後來因工作上擦出火花，互相關懷……玩世不恭的師爺江承宇愛上夜總會公關湯芷瑚，宇母江李頌雲極力反對，但宇力加追求，最後宇更發現珊為同性戀者，因此招來殺身之禍……",
+        "poster_path": "/hX3UxUNHVUT5Xnoh0U4LVqWZMx4.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1994-10-10",
+        "episode_count": 20,
+        "id": 129762,
+        "name": "一號皇庭 III",
+        "overview": "全新一輯「壹號皇庭」，再度以法律和人性的衝突，帶出一聯串震撼人心的案件；並以深入的筆觸描寫法律界中人種種的感情矛盾。強奸，是否性侵犯這麼簡單？一名遭人強奸的女受害人，竟是被告的妻子。一宗殉情自殺的案件，為何轉化成一宗強奸案？情殺，並非只發生在男女之間的爭風呷酢，一對情侶被控謀殺，但二人竟同是男性。母愛的偉大本是可歌可泣，為何由此變成犯罪的動力？還有家庭慘案、警察相殘、醫療事故弄出人命，結案十多年的案件突然翻案…而法律界中人面對復雜審訊的同時，亦陷於各種感情糾纏關係之中。宇遇上舊情人之妹，明知她不可告人的身份仍傾注感情，後來更為她險些斷送一生。宙與聰感情路上分道揚鑣。春、柔結婚前夕面臨重大考驗。輝與女友分手後，踏上愛情新旅程。法庭的最後審判，各人的感情歸結，串成扣人心絃的故事。",
+        "poster_path": "/1cpmopn3KhjSzCDzf4PeYFj45xo.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1995-09-11",
+        "episode_count": 26,
+        "id": 129763,
+        "name": "一號皇庭 IV",
+        "overview": "今回劇中律政界人物須面對多宗辣手案件，例如：醫生非法替女朋友墮胎而導致誤殺，一名離婚毋親毒殺親生兒子，輕度弱智女子被誘奸，警察誤認劫匪而錯手殺人，少年爭執最終導致謀殺，還有丁柔在處理一宗教唆謀殺案時，竟被誣告殺人！壹號皇庭第四輯描述各主角正面對嚴峻的法律挑戰，而他們須秉承一貫律政精神，去審理錯綜復雜的案件。另外，各人的感情關係亦變化多端，丁柔與餘在春終結為夫婦，但此際春卻邂逅法醫官殷芷傑，柔、春之間面臨感情決裂。而當江承宇與湯芷琪的感情穩定下來時，琪再重遇前度情夫羅偉林，而宇又與新相識的程若暉產生一段微妙的感情。",
+        "poster_path": "/tTBvuZI7UQV0Dt5u7zbHDuDZqRM.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1997-03-10",
+        "episode_count": 45,
+        "id": 129764,
+        "name": "一號皇庭 V",
+        "overview": "餘在春婚姻失敗後，先遇上獨立堅強的夔或蕌，不久，春因調查一好友客死異鄉的原因，又遇上歡場女子李彤，遂展開一段像霧似花花綠綠三角情緣。江承宇與程若暉經過幾番波折，感情得到穩定之際，又因第三者介入而陷於僵局。周志輝自靜離開，心結難解，直到遇上蕊，及至結婚前夕，蕊慘被愛滋色魔強奸至身心重創，與輝關係遂瓦解。邱永康及程若曦二人看似融洽，但因曦在工作上處處維護康，康感尷尬，遂自立門戶，大展拳腳。康為辯護一宗恐嚇案，與曦感情漸露危機！",
+        "poster_path": "/67jWatCtM4WMsLZCIuHUDHjROQF.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "江承宇 / Kong Shing Yu / \"Michael\"",
+          "credit_id": "5d6c20ef5f2db1000e518f34",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "余在春 / Yu Choi Chun / \"Ben\"",
+          "credit_id": "5d6c1fc54a4bfc0010fc2199",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "程若晖 / \"Samantha\"",
+          "credit_id": "691bd9254bce5bcab281c5a9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173597,
+          "known_for_department": "Acting",
+          "name": "蘇永康",
+          "original_name": "蘇永康",
+          "popularity": 1.1664,
+          "profile_path": "/xGG2aqvkZPRjX7tG53ic01OJt6d.jpg",
+          "character": "周志辉 / \"Raymond\"",
+          "credit_id": "691bd2f6d75824bcf2446de9",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "周文彬",
+          "credit_id": "691bd343bc7793146d446e25",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87948,
+          "known_for_department": "Acting",
+          "name": "蔡少芬",
+          "original_name": "蔡少芬",
+          "popularity": 1.8734,
+          "profile_path": "/xXDQazzS4qORchTZbZPDHiAsV0Q.jpg",
+          "character": "李彤",
+          "credit_id": "691bd907dd66ff9e7d81c5a4",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 122818,
+          "known_for_department": "Acting",
+          "name": "吳啟華",
+          "original_name": "吳啟華",
+          "popularity": 2.0398,
+          "profile_path": "/25J99NS8A9VyWqbWnh2RNtLKbXJ.jpg",
+          "character": "徐伟杰 / \"Alex\"",
+          "credit_id": "691bd939d11cb8decbc7d1ec",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223045,
+          "known_for_department": "Acting",
+          "name": "陳慧珊",
+          "original_name": "陳慧珊",
+          "popularity": 1.1935,
+          "profile_path": "/oR3CF5xIbUZgci1BQfeHvAGqaYo.jpg",
+          "character": "欧子强 / \"Catherine\"",
+          "credit_id": "691bd54e21810ee76a17613d",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5824290,
+          "known_for_department": "Acting",
+          "name": "劉印生",
+          "original_name": "刘印生",
+          "popularity": 0.2659,
+          "profile_path": "/yb8RL3okf6yX3fknL3VSjHxRMhN.jpg",
+          "character": "余在春（国语配音）",
+          "credit_id": "691c1b619cf4377733609cd4",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "方伟豪 / \"Kelvin\"",
+          "credit_id": "691bdaba2af32936e2c7d33a",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5585382,
+          "known_for_department": "Acting",
+          "name": "黎泓和",
+          "original_name": "黎泓和",
+          "popularity": 0.3518,
+          "profile_path": "/phOa4Uvjdd2Iq50eW4c26XpVOLE.jpg",
+          "character": "江承宇（国语配音）",
+          "credit_id": "691ec4e16676dcc718fa2a89",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1253376,
+          "known_for_department": "Acting",
+          "name": "陳芷菁",
+          "original_name": "陳芷菁",
+          "popularity": 0.798,
+          "profile_path": "/w4UYEcGywNH2WBGk2c4yExHLp6o.jpg",
+          "character": "程若曦 / \"Rachel\"",
+          "credit_id": "691bd975562a7d70846d9644",
+          "order": 32
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 80374,
+          "known_for_department": "Acting",
+          "name": "譚耀文",
+          "original_name": "譚耀文",
+          "popularity": 2.0788,
+          "profile_path": "/aOus8OyhjMqJxnZsI0r5krej8TU.jpg",
+          "character": "邱永康 / \"Chris\"",
+          "credit_id": "691bd99e4bce5bcab281c5b8",
+          "order": 33
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "赵丽莹 / \"Eva\"",
+          "credit_id": "691c3174684e97806f52ee22",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4326337,
+          "known_for_department": "Acting",
+          "name": "陳曉雲",
+          "original_name": "陳曉雲",
+          "popularity": 0.4201,
+          "profile_path": "/8G8IxWQsY2N3pSFAQ9pBE7bjq9H.jpg",
+          "character": "黎家蕊 / \"Jenny\"",
+          "credit_id": "691c325cb8c0eb9c8752ef91",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1587748,
+          "known_for_department": "Acting",
+          "name": "何嘉麗",
+          "original_name": "何嘉麗",
+          "popularity": 0.6293,
+          "profile_path": "/u8q2FcQtV5wL5Lpe8BcjEPjDr6G.jpg",
+          "character": "杨嘉丽娜（重案组）",
+          "credit_id": "69326b66eb0b504c184763cc",
+          "order": 53
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1590292,
+          "known_for_department": "Acting",
+          "name": "林劍峰",
+          "original_name": "林劍峰",
+          "popularity": 0.5243,
+          "profile_path": "/qJOyw0FyYQ3aincCGkVGIl7MPIH.jpg",
+          "character": "王忠正（重案组）",
+          "credit_id": "69326b7eb2bf30d94c8c436a",
+          "order": 54
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3444331,
+          "known_for_department": "Acting",
+          "name": "戴少民",
+          "original_name": "戴少民",
+          "popularity": 0.8145,
+          "profile_path": "/nXvUU1WBIdlT5tXOPfwHeUSkDJL.jpg",
+          "character": "莫浩全（重案组）",
+          "credit_id": "69326b939e630e2a870673bc",
+          "order": 55
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2061967,
+          "known_for_department": "Writing",
+          "name": "鄧特希",
+          "original_name": "鄧特希",
+          "popularity": 0.4718,
+          "profile_path": "/kCHlN92jDdvHwAZWd3Nk9DMyXlY.jpg",
+          "credit_id": "6ac69738fcd871128a3e9488",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5853899,
+          "known_for_department": "Sound",
+          "name": "黃尚偉",
+          "original_name": "黄尚伟",
+          "popularity": 0.0763,
+          "profile_path": null,
+          "credit_id": "69326d9111de7fd1bd0673a1",
+          "department": "Sound",
+          "job": "Music"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2061967,
+          "known_for_department": "Writing",
+          "name": "鄧特希",
+          "original_name": "鄧特希",
+          "popularity": 0.4718,
+          "profile_path": "/kCHlN92jDdvHwAZWd3Nk9DMyXlY.jpg",
+          "credit_id": "6ac696e645e61dab7c379cf7",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt6273084",
+      "freebase_mid": "/m/0ggzz8",
+      "freebase_id": "/en/the_file_of_justice_i",
+      "tvdb_id": 142371,
+      "tvrage_id": null,
+      "wikidata_id": "Q5448355",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "壹号皇庭",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "壹號皇庭",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The File of Justice",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

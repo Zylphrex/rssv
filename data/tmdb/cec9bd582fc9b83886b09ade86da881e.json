@@ -1,0 +1,135 @@
+{
+  "canonical_series_id": 1385,
+  "title": "香港系列之原味道",
+  "english_title": "Hong Kong A Feast Of Local Flavours",
+  "normalized_key": "香港系列之原味道",
+  "md5": "cec9bd582fc9b83886b09ade86da881e",
+  "matched": true,
+  "query": "香港系列之原味道",
+  "query_source": "title",
+  "tmdb_id": 289967,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mgQCOi6mIr5eGVvFShHjWs6FmTS.jpg",
+        "genre_ids": [],
+        "id": 289967,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港系列之原味道",
+        "overview": "香港人北上吃喝的熱潮持續，久而久之或忽略了同樣具有特色的本土味道。近年不少本地老字號、食肆、食品廠因不同原因結業，市民實應珍惜現時仍留下來、一直堅持「香港製造」的有心人。五位主持黃劍文、冼靖峰、潘靜文、莊子璇、王汛文引領觀眾走進農田、魚排，見識香港農業、漁業的發展。節目也會從土炮食材出發，尋找真正來自本港或香港製造的優質食材，藉以支持一班堅守原味道的業界朋友，協助振興本土經濟。",
+        "popularity": 0.033,
+        "poster_path": "/bYXsdTVkf7df7aui9C21jPbm2Ok.jpg",
+        "first_air_date": "2025-04-11",
+        "softcore": false,
+        "name": "香港系列之原味道",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/mgQCOi6mIr5eGVvFShHjWs6FmTS.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-04-11",
+    "genres": [],
+    "homepage": "https://programme.tvb.com/tc/homegrownflavours2025tbc_142915/%E9%A6%99%E6%B8%AF%E7%B3%BB%E5%88%97%E4%B9%8B%E5%8E%9F%E5%91%B3%E9%81%93",
+    "id": 289967,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-19",
+    "last_episode_to_air": {
+      "id": 7024576,
+      "name": "蜂蜜、碗仔翅及生菜魚肉、排包及蛋糕仔",
+      "overview": "尋找養聲天然原味道？先協助蜂農換蜂箱，再將手指沾上最原味道的蜂蜜潤喉！除了將荔枝蜜、冬蜜沖水外，蜂蜜亦可配餅乾進食，甜到入心。\n\n香港街頭小食何其多，在深水埗開業逾四十年的小食店，親姊弟妹分工合作炮製碗仔翅、生菜魚肉、煎餃，為街坊提供美食之餘，也為創辦人母親盡顯孝心。\n\n排包被選為「全球50種最佳麵包」之一，某包餅集團用砂糖加煉奶，帶出自然的奶香味，工場還有製作懷舊蛋糕仔，汛文、靖峰鬥一番，誰的手藝較佳？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-19",
+      "episode_number": 13,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 289967,
+      "still_path": null
+    },
+    "name": "香港系列之原味道",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港系列之原味道",
+    "overview": "香港人北上吃喝的熱潮持續，久而久之或忽略了同樣具有特色的本土味道。近年不少本地老字號、食肆、食品廠因不同原因結業，市民實應珍惜現時仍留下來、一直堅持「香港製造」的有心人。五位主持黃劍文、冼靖峰、潘靜文、莊子璇、王汛文引領觀眾走進農田、魚排，見識香港農業、漁業的發展。節目也會從土炮食材出發，尋找真正來自本港或香港製造的優質食材，藉以支持一班堅守原味道的業界朋友，協助振興本土經濟。",
+    "popularity": 0.033,
+    "poster_path": "/bYXsdTVkf7df7aui9C21jPbm2Ok.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-04-11",
+        "episode_count": 13,
+        "id": 453478,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/bYXsdTVkf7df7aui9C21jPbm2Ok.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

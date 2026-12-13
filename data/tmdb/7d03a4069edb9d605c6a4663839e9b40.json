@@ -1,0 +1,344 @@
+{
+  "canonical_series_id": 1110,
+  "title": "鐵齒銅牙紀曉嵐",
+  "english_title": "The Eloquent Ji Xiaolan IV - The Bronze Teeth IV",
+  "normalized_key": "鐵齒銅牙紀曉嵐",
+  "md5": "7d03a4069edb9d605c6a4663839e9b40",
+  "matched": true,
+  "query": "鐵齒銅牙紀曉嵐",
+  "query_source": "title",
+  "tmdb_id": 78199,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9fxEU6mhEYhjxWUBRY4dAud2pBa.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 78199,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "铁齿铜牙纪晓岚",
+        "overview": "清朝乾隆年間，天下呈現出一派祥和繁榮的景象，被後人稱作“康乾盛世”。然而，表面上的國泰民安，掩飾不了各種日益激化的矛盾。乾隆是一個頗有作為、雷厲風行的君主，同時又是一個深諳中庸之道的政治家。他十分愛才，頗能理解大學士紀曉嵐剛真守正、秉公執法的無私品性，又貪圖逢迎，特別欣賞戶部尚書和珅搖尾乞憐、惟命是從的獻媚之術。而紀曉嵐與和珅，則是一對多年來格格不入、南轅北轍、互為政敵的冤家對頭。乾隆皇上從臨危的奶孃口中，聽到關於自己身世的片言只語，猶如五雷轟頂，為了導根溯源，解開其中謎團，也為了徹底勘察雲州地區官員貪贓賑災款的犯罪事實，他帶領兩個得意心腹寵臣不辭奔波勞苦，微服私訪，順藤摸瓜，決定要將全部真相大白與天下。",
+        "popularity": 26.6384,
+        "poster_path": "/a6I1cOAUAW3TmhGjr8NhBkTTXIT.jpg",
+        "first_air_date": "2001-01-01",
+        "softcore": false,
+        "name": "鐵齒銅牙紀曉嵐",
+        "vote_average": 8.4,
+        "vote_count": 17
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9fxEU6mhEYhjxWUBRY4dAud2pBa.jpg",
+    "created_by": [
+      {
+        "id": 2272429,
+        "credit_id": "6476f7a889d97f01337bc246",
+        "name": "劉家成",
+        "original_name": "Liu Jiacheng",
+        "gender": 2,
+        "profile_path": "/tef1fuvyVGuqIRkFlLgmEgalZSU.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2001-01-01",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "",
+    "id": 78199,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2009-12-28",
+    "last_episode_to_air": {
+      "id": 1458309,
+      "name": "第 42 集",
+      "overview": "大殿之上，皇上又提起治河經費之事，眾官無計可施，就聯紀曉嵐也束手無策。\n\n最後有人開始推舉和珅，乾隆表示先考慮一下。乾隆來到茅廁看望和珅，和珅受寵若驚，接著在皇上面前大表忠心，並想以死謝罪。結果被皇上阻攔。第二天早朝，皇上提出重新啟用和珅之事，有大臣支持並曰“使功不如使過”。\n\n最後乾隆命和珅以巡察禦史之職籌備治河經費。杜小月勸解紀曉嵐，此時乾隆帶和珅來到紀府，誇紀曉嵐廉潔奉公，和珅也假惺惺的表示要痛改前非向紀曉嵐道歉，乾隆稱二人雖各有利弊但缺一不可，還是共同攜手一起輔佐大清才是王道。這日退朝之後，皇上待眾臣離去之後留下紀曉嵐、和珅詢問二人最近的動向，紀曉嵐借機給皇上講了一個關於狐狸的故事，乾隆突然問和珅、紀曉嵐誰是狐狸，君臣三人大笑接著互相指點，不言而喻。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2009-12-28",
+      "episode_number": 42,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 4,
+      "show_id": 78199,
+      "still_path": "/2dXNVbVaeg1XItjK5nG4mIvPKaV.jpg"
+    },
+    "name": "鐵齒銅牙紀曉嵐",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 455,
+        "logo_path": "/nVB8ZIvScEvI4vKT3h4PXjeUR5U.png",
+        "name": "Beijing Television",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 165,
+    "number_of_seasons": 4,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "铁齿铜牙纪晓岚",
+    "overview": "清朝乾隆年間，天下呈現出一派祥和繁榮的景象，被後人稱作“康乾盛世”。然而，表面上的國泰民安，掩飾不了各種日益激化的矛盾。乾隆是一個頗有作為、雷厲風行的君主，同時又是一個深諳中庸之道的政治家。他十分愛才，頗能理解大學士紀曉嵐剛真守正、秉公執法的無私品性，又貪圖逢迎，特別欣賞戶部尚書和珅搖尾乞憐、惟命是從的獻媚之術。而紀曉嵐與和珅，則是一對多年來格格不入、南轅北轍、互為政敵的冤家對頭。乾隆皇上從臨危的奶孃口中，聽到關於自己身世的片言只語，猶如五雷轟頂，為了導根溯源，解開其中謎團，也為了徹底勘察雲州地區官員貪贓賑災款的犯罪事實，他帶領兩個得意心腹寵臣不辭奔波勞苦，微服私訪，順藤摸瓜，決定要將全部真相大白與天下。",
+    "popularity": 26.6384,
+    "poster_path": "/a6I1cOAUAW3TmhGjr8NhBkTTXIT.jpg",
+    "production_companies": [
+      {
+        "id": 206627,
+        "logo_path": null,
+        "name": "北京亚环影音制作有限公司",
+        "origin_country": ""
+      },
+      {
+        "id": 127927,
+        "logo_path": null,
+        "name": "北京国立常升影视文化传播有限公司",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2001-01-01",
+        "episode_count": 40,
+        "id": 101119,
+        "name": "鐵齒銅牙紀曉嵐",
+        "overview": "清朝乾隆年間，社會經濟、文化的發展呈現出一派祥和繁榮的景象，後人稱其為“康乾盛世”。然而，表面上的國泰民安，掩飾不了各種日益激化的矛盾。如何清除圖謀不軌者，懲治貪官汙吏，平衡君臣矛盾等問題都擺在當朝天子的乾隆皇上面前。乾隆（張鐵林飾）是一個頗有作為、雷厲風行的君主，同時又是一個深諳中庸之道的政治家。他十分愛才，頗能理解大學士紀曉嵐（張國立飾）剛真守正、秉公執法的無私品性，又貪圖逢迎，特別欣賞戶部尚書和珅（王剛飾）搖尾乞憐、惟命是從的獻媚之術。而紀曉嵐與和珅，則是一對多年來格格不入、南轅北轍、互為政敵的冤家對頭。於是圍繞著這三人這間，便產生了一幕幕令人或忍俊不禁、或長籲短嘆的悲喜劇。",
+        "poster_path": "/120uybwByuOQhBbsDacZ4pQVoGS.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2002-11-29",
+        "episode_count": 43,
+        "id": 101120,
+        "name": "鐵齒銅牙紀曉嵐 2",
+        "overview": "《鐵齒銅牙紀曉嵐 2》由“科場奇案”、“書魂”、“元寶迷蹤”、“都院內外”和“情債風流”五個單元故事組成。本劇集中紀曉嵐（張國立飾）與和珅（王剛飾）之間的對抗癒演癒烈。“科場奇案”中和珅虛以招賢納士為名，實則聚斂錢財，紀曉嵐怒揭科場弊病。“書魂”中乾隆（張鐵林飾）準備修訂 《四庫全書》，命紀曉嵐為總纂官，招來和珅妒忌，暗插顏如玉（馬伊琍飾）在其身邊，伺機報復。“元寶迷蹤”圍繞齊傢俬吞國庫銀兩展開。“都院內外”的正邪之爭，及“情債風流”的英雄難過美人關更是看點不斷。",
+        "poster_path": "/fbg7GTemTCHOZghGouuIT7hLeNp.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2004-10-01",
+        "episode_count": 40,
+        "id": 101121,
+        "name": "鐵齒銅牙紀曉嵐 3",
+        "overview": "《鐵齒銅牙紀曉嵐 3》由“好女爭鋒”、“假作真來真亦假”、“江湖江湖”、“辨奸計”和“胭脂紅”五個單元故事組成。故事由神秘的江南女子陸琳琅（張庭飾）的出現而變得一波不平一波又起。陸姑娘深受乾隆（張鐵林飾）寵愛，暫住紀曉嵐（張國立飾）府上。然而和珅（王剛飾）早知陸姑娘身世， 為斬草除根，多番設計陷害陸姑娘。幸得紀曉嵐解救，並一洗陸家冤情。然而這三個老男人卻都陷入了兒女情長的重重矛盾中，本不平靜的京城更是風波不斷。",
+        "poster_path": "/k0EYsQoHCkHRiOOFU6iICbKoA8V.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2009-12-28",
+        "episode_count": 42,
+        "id": 101122,
+        "name": "鐵齒銅牙紀曉嵐 4",
+        "overview": "杜小月為了給丈夫何文遠翻案，化名為柯雲在戲班子裏唱戲 ，並回到京城。剛開始被蒙在鼓裏的紀曉嵐和乾隆也慢慢的看出了點端倪，和珅怕甘肅的事情敗露，想方設法要將柯雲滅口；在刺殺柯雲的時候，乾隆突然出手相救，還把柯雲接到宮中，最後柯雲還被皇太後認做幹女兒。柯雲為了尋找證據，在和府住下，結果誤中和珅的奸計，洩露了身份，還被乾隆關進大牢。紀曉嵐使計讓乾隆釋放杜小月，小月在被紀曉嵐點撥之後，出獄奔甘肅而去……",
+        "poster_path": "/yCCixTPLfeEXrLlHKQ4ZwdHSiVv.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.4,
+    "vote_count": 17,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 543178,
+          "known_for_department": "Acting",
+          "name": "張國立",
+          "original_name": "张国立",
+          "popularity": 2.3395,
+          "profile_path": "/hNNFegPLSulMnqMWrlYtJmuob9k.jpg",
+          "character": "Ji Xiaolan",
+          "credit_id": "5ab1fca50e0a26789d004ad4",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548609,
+          "known_for_department": "Acting",
+          "name": "王剛",
+          "original_name": "王刚",
+          "popularity": 1.163,
+          "profile_path": "/3qVH5faXcLtK6nWHF6KBCWp22Cd.jpg",
+          "character": "He Shen",
+          "credit_id": "5ab1fc93925141164b004502",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1236261,
+          "known_for_department": "Acting",
+          "name": "張鐵林",
+          "original_name": "张铁林",
+          "popularity": 1.6295,
+          "profile_path": "/fj8tjQc58Ym0Ujmpfstn24sW0TR.jpg",
+          "character": "Qianlong",
+          "credit_id": "5ab1fcb8c3a3681cba0034c9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2116089,
+          "known_for_department": "Acting",
+          "name": "袁立",
+          "original_name": "袁立",
+          "popularity": 1.5504,
+          "profile_path": "/r29QsOzeTRPLznG8ey9Z945ASil.jpg",
+          "character": "Du Xiaoyue",
+          "credit_id": "5c60008992514150c2bedadb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 56863,
+          "known_for_department": "Acting",
+          "name": "楊千嬅",
+          "original_name": "楊千嬅",
+          "popularity": 2.1275,
+          "profile_path": "/3NgovoC2nnHOFq7vr6j7m6URS7V.jpg",
+          "character": "Qianqian",
+          "credit_id": "5c6e9a6e9251413ad3fb0585",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2994490,
+          "known_for_department": "Acting",
+          "name": "嚴敏裘",
+          "original_name": "Yan Minqiu",
+          "popularity": 0.6894,
+          "profile_path": "/xCBTB5L4zCsmDJaMvypZEmy7ymd.jpg",
+          "character": "Empress Dowager",
+          "credit_id": "6476f2e600508a00bfcbd1f7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3155053,
+          "known_for_department": "Acting",
+          "name": "張春年",
+          "original_name": "张春年",
+          "popularity": 0.6834,
+          "profile_path": "/b8cVzioe7z4PmuQBfT5HLI1Tap2.jpg",
+          "character": "Liu Quan",
+          "credit_id": "647ab903caef2d01362aca9d",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3325186,
+          "known_for_department": "Directing",
+          "name": "羅長安",
+          "original_name": "Luo Chang-An",
+          "popularity": 0.0763,
+          "profile_path": "/8G6DHj5hjWsNzXWQ64FuIb7Xn54.jpg",
+          "credit_id": "61a0555e0cb3350066dff8b4",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt3803310",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 162151,
+      "tvrage_id": null,
+      "wikidata_id": "Q15897765",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "The Eloquent Ji Xiaolan",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "The Bronze Teeth",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "철치동아 기효람",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "철치동아기효람 : 기효람",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Bản Lĩnh Kỷ Hiểu Lam",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

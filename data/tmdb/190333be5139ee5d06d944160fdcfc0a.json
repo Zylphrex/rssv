@@ -1,0 +1,1205 @@
+{
+  "canonical_series_id": 1107,
+  "title": "證義搜查線",
+  "english_title": "Criminal Investigation",
+  "normalized_key": "證義搜查線",
+  "md5": "190333be5139ee5d06d944160fdcfc0a",
+  "matched": true,
+  "query": "Criminal Investigation",
+  "query_source": "english_title",
+  "tmdb_id": 1431,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 1431,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "CSI: Crime Scene Investigation",
+        "overview": "賭城拉斯維加斯吸引著做發財夢的人，也吸引著形形色色的罪犯，該市警察局的犯罪現場調查局在全美國名列第二。該劇講述這個部門的警探如何用科學的手段，解開一個個撲朔迷離的案件，不僅具有娛樂性，而且有相當的教學價值，被很多地方的破案組當作教材。",
+        "popularity": 288.6967,
+        "poster_path": "/tMTQxYo55LqJDXdN0uTNmpP0qq1.jpg",
+        "first_air_date": "2000-10-06",
+        "softcore": false,
+        "name": "CSI 犯罪現場",
+        "vote_average": 7.591,
+        "vote_count": 1467
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rR1prtXmbqGpEP53JbhHpU0KXzG.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          80,
+          35
+        ],
+        "id": 20794,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "踊る大捜査線",
+        "overview": "《跳躍大搜查線》是富士電視台於 1997 年製作播映的電視劇，首播時收視率大約在 18%左右。其實此劇一開始收視率並不出色，但隨著口碑效應的蔓延，到了後期人氣漸漸越來越旺；此後隨著重播，積聚的迴響更是越來越大。",
+        "popularity": 16.8983,
+        "poster_path": "/nwRvYbU19oduEdZI9p0QkGBLGMU.jpg",
+        "first_air_date": "1997-01-07",
+        "softcore": false,
+        "name": "跳躍大搜查線",
+        "vote_average": 8.1,
+        "vote_count": 16
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 310745,
+        "origin_country": [
+          "VN"
+        ],
+        "original_language": "vi",
+        "original_name": "Cảnh sát hình sự",
+        "overview": "",
+        "popularity": 5.395,
+        "poster_path": null,
+        "first_air_date": "1999-08-08",
+        "softcore": false,
+        "name": "Cảnh sát hình sự",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bZF67B5Et083JAHfnBNq8gRCfGc.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 7299,
+        "origin_country": [
+          "AU"
+        ],
+        "original_language": "en",
+        "original_name": "The Strip",
+        "overview": "",
+        "popularity": 4.4135,
+        "poster_path": "/ysylApPEogPgqZnm3O65kjI46IU.jpg",
+        "first_air_date": "2008-09-04",
+        "softcore": false,
+        "name": "The Strip",
+        "vote_average": 9.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cTbWNsg5YQycyaczeeWSIojVkmC.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 83526,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ジウ 警視庁特殊犯捜査係",
+        "overview": "擁有傲人體能和戰鬥本能、面對嫌疑犯毫不猶豫，甚至不留情的處殺的“黑”之警察官伊崎基子（黑木明紗飾）被突然調入警視廳的特殊犯搜查科（SIT），與普通到讓人吃驚被稱之為“白”之警察官門倉美咲（多部未華子飾）相遇。性格截然相反的她們，在不斷地發生著各種衝突的同時，共同追查著連續惡性殺人事件的謎之兇手紀戊",
+        "popularity": 5.0429,
+        "poster_path": "/foeMYjU9Td6pVxG5VSGPFzBei2m.jpg",
+        "first_air_date": "2011-07-29",
+        "softcore": false,
+        "name": "紀戊～警視廳特殊犯搜查系",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fYOQLhp5IwyFyx6nRNy5ZnKoRhk.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 125209,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "TEAM -警視庁特別犯罪捜査本部",
+        "overview": "該劇主要講述搜查本部的熱血警官們的破案傳奇。屬於新類型的社會派刑事電視劇。\n\n故事講述佐久晉吾（小澤徵悦）是年輕警察精英中的精英，在當刑警的時代擁有「策士」之名，沉默寡言的他行動迅速果斷，不時會用上強行搜查，因此常與疑犯及其他搜查員產生衝突。他視搜查方針最重要，為了找出真相會不理其他人包括受害者家人的感受，雖然有成績但警隊內討厭他的人也有很多。佐久雖然沒有進行國家公務員考試，但因為成績出眾被破格提拔到管理層，但他卻沒有再升官的想法。他當上的「管理官」，是在重大事件發生時所設立搜查本部的司令，負責縱觀大局，以冷靜而大膽的方針讓前線的熱血刑警行動。在他指揮下有搜查一課系長島野誠（田邊誠一），檢舉率 No. 1 作為皇牌的他世代為警察官僚，重視感情常和不擇手段的佐久發生衝突。\n\n屋敷大地（冢本高史）表面上是佐久的司機十分順從，實際上是刑事部長派去監視他的角色，抱合理主義的他內心非常討厭佐久。刑事部長谷中壽也（西田敏行）對警視總監之位虎視眈眈，尊敬武田信玄的他以「風林火山」為搜查方針，為了出人頭地提拔了島野及佐久等人同時加以監視，充滿野心。",
+        "popularity": 3.9477,
+        "poster_path": "/p6Q5e9hY2IEd6DFkQpdbOqexdIV.jpg",
+        "first_air_date": "2014-04-16",
+        "softcore": false,
+        "name": "TEAM～警視廳特別犯罪搜查本部",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 38040,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "Border ~hanzai shinri sousatsu file~",
+        "overview": "",
+        "popularity": 2.2603,
+        "poster_path": "/lvcEOTKo9mXLrPLF057QanOg7gD.jpg",
+        "first_air_date": "1999-01-11",
+        "softcore": false,
+        "name": "Border ~hanzai shinri sousatsu file~",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6v61hA8TgqJaRWCdS2uEpPt95Y8.jpg",
+        "genre_ids": [
+          18,
+          80,
+          9648
+        ],
+        "id": 282907,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "刑侦现场",
+        "overview": "刑偵隊長顧鎮帶領團隊調查一系列罪案，憑藉著睿智的頭腦，屢破奇案。同時，顧鎮發現自己被舊案受害者家屬設局報復，顧鎮為保護人民和身邊親友，與黑化的復仇者展開對決，最終犯罪者受到應有的懲罰。",
+        "popularity": 1.6891,
+        "poster_path": "/8K23bJAeyEBuvSv75sHrzn0Pfdv.jpg",
+        "first_air_date": "2025-02-20",
+        "softcore": false,
+        "name": "刑偵現場",
+        "vote_average": 7.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 214262,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "中国西部刑侦重案纪实",
+        "overview": "",
+        "popularity": 0.8961,
+        "poster_path": "/ggWwI2siuaxq15I0B36byyel7Vx.jpg",
+        "first_air_date": "2000-10-11",
+        "softcore": false,
+        "name": "中国西部刑侦重案纪实",
+        "vote_average": 10.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xtyLJsHhw7rqEEUAl2r0Uqrxtuj.jpg",
+        "genre_ids": [],
+        "id": 14773,
+        "origin_country": [
+          "FR"
+        ],
+        "original_language": "fr",
+        "original_name": "Paris enquêtes criminelles",
+        "overview": "",
+        "popularity": 1.5155,
+        "poster_path": "/1mxrmrovkPZASJz2ksQGseoa3C.jpg",
+        "first_air_date": "2007-05-03",
+        "softcore": false,
+        "name": "Paris enquêtes criminelles",
+        "vote_average": 8.8,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 10
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+    "created_by": [
+      {
+        "id": 1214544,
+        "credit_id": "5256e62319c2956ff60dcf86",
+        "name": "安妮·唐娜修",
+        "original_name": "Ann Donahue",
+        "gender": 1,
+        "profile_path": "/loRNThhBJCx3FJi2RQvX519WD1j.jpg"
+      },
+      {
+        "id": 1039314,
+        "credit_id": "5256e62319c2956ff60dcf80",
+        "name": "安東尼·E·柴克",
+        "original_name": "Anthony E. Zuiker",
+        "gender": 2,
+        "profile_path": "/fXCjUuwHvPhQTwYjckOjEdLdhVS.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2000-10-06",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "http://www.cbs.com/shows/csi/",
+    "id": 1431,
+    "in_production": false,
+    "languages": [
+      "en"
+    ],
+    "last_air_date": "2015-02-15",
+    "last_episode_to_air": {
+      "id": 1037502,
+      "name": "終盤",
+      "overview": "CSI 部隊面臨與 Gig Harbor 殺手的最後對決，後者的動機終於被揭露。與此同時，尼克·斯托克斯 （Nick Stokes） 做出了一個決定，該決定將影響整個團隊向前發展。",
+      "vote_average": 6.5,
+      "vote_count": 13,
+      "air_date": "2015-02-15",
+      "episode_number": 18,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 15,
+      "show_id": 1431,
+      "still_path": "/nqwhOYpGyppa7yqQXdb1tTFpcin.jpg"
+    },
+    "name": "CSI 犯罪現場",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 16,
+        "logo_path": "/wju8KhOUsR5y4bH9p3Jc50hhaLO.png",
+        "name": "CBS",
+        "origin_country": "US"
+      }
+    ],
+    "number_of_episodes": 335,
+    "number_of_seasons": 15,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "CSI: Crime Scene Investigation",
+    "overview": "賭城拉斯維加斯吸引著做發財夢的人，也吸引著形形色色的罪犯，該市警察局的犯罪現場調查局在全美國名列第二。該劇講述這個部門的警探如何用科學的手段，解開一個個撲朔迷離的案件，不僅具有娛樂性，而且有相當的教學價值，被很多地方的破案組當作教材。",
+    "popularity": 288.6967,
+    "poster_path": "/tMTQxYo55LqJDXdN0uTNmpP0qq1.jpg",
+    "production_companies": [
+      {
+        "id": 803,
+        "logo_path": "/jEMVaCuEjQ3lzkhakWDKNVjwd9Q.png",
+        "name": "Alliance Atlantis",
+        "origin_country": "CA"
+      },
+      {
+        "id": 2161,
+        "logo_path": "/kaHPCUD2nQ1DGWDAH3zbYVCkTae.png",
+        "name": "CBS Productions",
+        "origin_country": "US"
+      },
+      {
+        "id": 1081,
+        "logo_path": "/19kn4jVvpc3sAL3YpZNb3elhSMl.png",
+        "name": "CBS Studios",
+        "origin_country": "US"
+      },
+      {
+        "id": 130,
+        "logo_path": "/c9dVHPOL3cqCr2593Ahk0nEKTEM.png",
+        "name": "Jerry Bruckheimer Films",
+        "origin_country": "US"
+      },
+      {
+        "id": 40041,
+        "logo_path": "/oP8TmVSh9DCP1yhR2yvjnKfMgbg.png",
+        "name": "Jerry Bruckheimer Television",
+        "origin_country": "US"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "US",
+        "name": "United States"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-09-27",
+        "episode_count": 1,
+        "id": 3803,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/eFPCsMA9Pt82LNAShPnWSg8Un0.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2000-10-06",
+        "episode_count": 23,
+        "id": 3792,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/4476Frhzun0BilSwZFgiQ6Nkrb8.jpg",
+        "season_number": 1,
+        "vote_average": 7.4
+      },
+      {
+        "air_date": "2001-09-27",
+        "episode_count": 23,
+        "id": 3793,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/vPNwbSgfIrTsKbRPElYQ5OdDSOv.jpg",
+        "season_number": 2,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2002-09-25",
+        "episode_count": 23,
+        "id": 3794,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": "/t7A6CvGB4zElX8DKv7srwFVQUBo.jpg",
+        "season_number": 3,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2003-09-24",
+        "episode_count": 23,
+        "id": 3795,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": "/b5ya3S8ErtamIWvNORnf1BFA3Dz.jpg",
+        "season_number": 4,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2004-09-23",
+        "episode_count": 25,
+        "id": 3796,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": "/d9zBALX3L8f347LKB64KWBL5Fwx.jpg",
+        "season_number": 5,
+        "vote_average": 7.5
+      },
+      {
+        "air_date": "2005-09-22",
+        "episode_count": 24,
+        "id": 3797,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": "/iQVrouWJHrrY4CXDIJBj1skMix3.jpg",
+        "season_number": 6,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2006-09-21",
+        "episode_count": 24,
+        "id": 3798,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": "/6IHQ6w0vaDOhXciwXYLlavnwB9d.jpg",
+        "season_number": 7,
+        "vote_average": 7.8
+      },
+      {
+        "air_date": "2007-09-27",
+        "episode_count": 17,
+        "id": 3799,
+        "name": "第 8 季",
+        "overview": "",
+        "poster_path": "/fRIDRonYf5twnnIhmGXIuEQHV6h.jpg",
+        "season_number": 8,
+        "vote_average": 7.7
+      },
+      {
+        "air_date": "2008-10-09",
+        "episode_count": 24,
+        "id": 3800,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": "/zzh7ejjQ3t56IGmdMekrPO4PmHU.jpg",
+        "season_number": 9,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2009-09-24",
+        "episode_count": 23,
+        "id": 3801,
+        "name": "第 10 季",
+        "overview": "",
+        "poster_path": "/b18YZzXdiTtsMJP0OosYSwHV9Pc.jpg",
+        "season_number": 10,
+        "vote_average": 7.4
+      },
+      {
+        "air_date": "2010-09-23",
+        "episode_count": 22,
+        "id": 3802,
+        "name": "第 11 季",
+        "overview": "",
+        "poster_path": "/o5aqgaVdaqx9MnwKvMBvBtYZd9c.jpg",
+        "season_number": 11,
+        "vote_average": 7.4
+      },
+      {
+        "air_date": "2011-09-21",
+        "episode_count": 22,
+        "id": 3804,
+        "name": "第 12 季",
+        "overview": "",
+        "poster_path": "/sgSRAvaCmEHPNFKddlzVtBHOavq.jpg",
+        "season_number": 12,
+        "vote_average": 7.6
+      },
+      {
+        "air_date": "2012-09-26",
+        "episode_count": 22,
+        "id": 3805,
+        "name": "第 13 季",
+        "overview": "",
+        "poster_path": "/8xg1EYYN7owHAzUubyMRY2O4V6U.jpg",
+        "season_number": 13,
+        "vote_average": 7.2
+      },
+      {
+        "air_date": "2013-09-25",
+        "episode_count": 22,
+        "id": 3806,
+        "name": "第 14 季",
+        "overview": "",
+        "poster_path": "/qNa0GND7eCX1UVRTpyv3Bvd1EZ9.jpg",
+        "season_number": 14,
+        "vote_average": 7.3
+      },
+      {
+        "air_date": "2014-09-28",
+        "episode_count": 18,
+        "id": 62053,
+        "name": "第 15 季",
+        "overview": "",
+        "poster_path": "/uQeaYhBz9jnMaDgM0sZXv5HTbTG.jpg",
+        "season_number": 15,
+        "vote_average": 7.2
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "English",
+        "iso_639_1": "en",
+        "name": "English"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.591,
+    "vote_count": 1467,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 12836,
+          "known_for_department": "Acting",
+          "name": "泰·丹遜",
+          "original_name": "Ted Danson",
+          "popularity": 2.4389,
+          "profile_path": "/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg",
+          "character": "D.B. Russell",
+          "credit_id": "5256e62119c2956ff60dcd30",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 117484,
+          "known_for_department": "Acting",
+          "name": "喬治·伊茲",
+          "original_name": "George Eads",
+          "popularity": 2.042,
+          "profile_path": "/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg",
+          "character": "Nick Stokes",
+          "credit_id": "5256e61e19c2956ff60dc79a",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 536,
+          "known_for_department": "Acting",
+          "name": "喬雅·福克斯",
+          "original_name": "Jorja Fox",
+          "popularity": 2.1136,
+          "profile_path": "/5qOuCQamD2SzA90cffcCBbLvIAu.jpg",
+          "character": "Sara Sidle",
+          "credit_id": "5256e61f19c2956ff60dc9f6",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 173849,
+          "known_for_department": "Acting",
+          "name": "艾瑞克·蘇曼達",
+          "original_name": "Eric Szmanda",
+          "popularity": 0.9633,
+          "profile_path": "/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg",
+          "character": "Greg Sanders",
+          "credit_id": "5256e61f19c2956ff60dc990",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1217657,
+          "known_for_department": "Acting",
+          "name": "羅柏·大衞·霍爾",
+          "original_name": "Robert David Hall",
+          "popularity": 1.0268,
+          "profile_path": "/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg",
+          "character": "Al Robbins",
+          "credit_id": "5256e61f19c2956ff60dca52",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 17421,
+          "known_for_department": "Acting",
+          "name": "華萊士·朗廷",
+          "original_name": "Wallace Langham",
+          "popularity": 4.4205,
+          "profile_path": "/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg",
+          "character": "David Hodges",
+          "credit_id": "5256e61f19c2956ff60dcabe",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1219224,
+          "known_for_department": "Acting",
+          "name": "Jon Wellner",
+          "original_name": "Jon Wellner",
+          "popularity": 0.7045,
+          "profile_path": "/kIX1mef4re6MJs8nX0BHdRZyvXg.jpg",
+          "character": "Henry Andrews",
+          "credit_id": "5256e62319c2956ff60dcefc",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78197,
+          "known_for_department": "Acting",
+          "name": "Elisabeth Harnois",
+          "original_name": "Elisabeth Harnois",
+          "popularity": 1.7027,
+          "profile_path": "/yq9H8T5urAGhzvEBxbw4gBjvDN2.jpg",
+          "character": "Morgan Brody",
+          "credit_id": "5256e62319c2956ff60dceb4",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1951,
+          "known_for_department": "Acting",
+          "name": "伊莉莎白·雪兒",
+          "original_name": "Elisabeth Shue",
+          "popularity": 4.9032,
+          "profile_path": "/1pmjDSLvOuqKW1P2KRPlpFMeUFe.jpg",
+          "character": "Julie Finlay",
+          "credit_id": "5256e62119c2956ff60dcdbe",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224393,
+          "known_for_department": "Acting",
+          "name": "David Berman",
+          "original_name": "David Berman",
+          "popularity": 1.1269,
+          "profile_path": "/5nLITn9pJtO3kTchHieHo8VZ4a5.jpg",
+          "character": "David Phillips",
+          "credit_id": "5256e62319c2956ff60dce52",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2023784,
+          "known_for_department": "Sound",
+          "name": "Jonathan Christiansen",
+          "original_name": "Jonathan Christiansen",
+          "popularity": 0.3035,
+          "profile_path": null,
+          "credit_id": "6a810122361a98e65472b2fc",
+          "department": "Sound",
+          "job": "Assistant Music Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224396,
+          "known_for_department": "Writing",
+          "name": "Tom Mularz",
+          "original_name": "Tom Mularz",
+          "popularity": 0.5018,
+          "profile_path": "/usAzhw4h0vluZ3QObdKttXRwtWw.jpg",
+          "credit_id": "69fe803a10afc0422562ff03",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224395,
+          "known_for_department": "Writing",
+          "name": "Christopher Barbour",
+          "original_name": "Christopher Barbour",
+          "popularity": 0.4125,
+          "profile_path": null,
+          "credit_id": "69e5542f1cb2614ae1692c63",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1224394,
+          "known_for_department": "Writing",
+          "name": "Elizabeth Devine",
+          "original_name": "Elizabeth Devine",
+          "popularity": 0.4524,
+          "profile_path": null,
+          "credit_id": "69fe80e2ff9cc13530f876b4",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218784,
+          "known_for_department": "Writing",
+          "name": "Andrew Dettmann",
+          "original_name": "Andrew Dettmann",
+          "popularity": 0.5243,
+          "profile_path": null,
+          "credit_id": "69e53dcef6559779a6802886",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224397,
+          "known_for_department": "Writing",
+          "name": "Gavin Harris",
+          "original_name": "Gavin Harris",
+          "popularity": 0.4329,
+          "profile_path": null,
+          "credit_id": "69fe817b10afc0422562ff3a",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224410,
+          "known_for_department": "Production",
+          "name": "Philip Conserva",
+          "original_name": "Philip Conserva",
+          "popularity": 0.1898,
+          "profile_path": null,
+          "credit_id": "69fe839993d3f07527571d90",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224348,
+          "known_for_department": "Directing",
+          "name": "Alec Smight",
+          "original_name": "Alec Smight",
+          "popularity": 0.3932,
+          "profile_path": null,
+          "credit_id": "69dec75a084b6dfb8c88537c",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224408,
+          "known_for_department": "Directing",
+          "name": "Louis Shaw Milito",
+          "original_name": "Louis Shaw Milito",
+          "popularity": 0.504,
+          "profile_path": "/br0wV5EuB07p6XifA8ENWCmlDtQ.jpg",
+          "credit_id": "69fe82c0ba457d8a2779d168",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1224385,
+          "known_for_department": "Writing",
+          "name": "Melissa R. Byer",
+          "original_name": "Melissa R. Byer",
+          "popularity": 0.2247,
+          "profile_path": null,
+          "credit_id": "69fe7ff568c7c5a47b316b73",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 25300,
+          "known_for_department": "Art",
+          "name": "Andi Brittan",
+          "original_name": "Andi Brittan",
+          "popularity": 0.2891,
+          "profile_path": "/c17aFweDP6FBaJX4vVB9czSVelO.jpg",
+          "credit_id": "62361bcd894ed6001c9c2e54",
+          "department": "Art",
+          "job": "Set Decoration"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1224386,
+          "known_for_department": "Writing",
+          "name": "Treena Hancock",
+          "original_name": "Treena Hancock",
+          "popularity": 0.4067,
+          "profile_path": null,
+          "credit_id": "69fe7fdc3ae877e7ca1e0595",
+          "department": "Production",
+          "job": "Co-Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218788,
+          "known_for_department": "Writing",
+          "name": "唐·麥吉爾",
+          "original_name": "Don McGill",
+          "popularity": 1.0123,
+          "profile_path": "/9QMLJDoA3hYlWdOhQyTVqimPok9.jpg",
+          "credit_id": "69fe79037db332f8fe1e05d0",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224417,
+          "known_for_department": "Production",
+          "name": "Nicholas Fuentes",
+          "original_name": "Nicholas Fuentes",
+          "popularity": 0.2336,
+          "profile_path": null,
+          "credit_id": "69fe82e768c7c5a47b316ba2",
+          "department": "Production",
+          "job": "Associate Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224416,
+          "known_for_department": "Production",
+          "name": "Carlos M. Marimon",
+          "original_name": "Carlos M. Marimon",
+          "popularity": 0.2195,
+          "profile_path": null,
+          "credit_id": "69e5536b9eb1579d5d520a34",
+          "department": "Production",
+          "job": "Associate Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224412,
+          "known_for_department": "Directing",
+          "name": "Brad Tanenbaum",
+          "original_name": "Brad Tanenbaum",
+          "popularity": 0.3763,
+          "profile_path": null,
+          "credit_id": "69e54e5e64f33fe372fb962f",
+          "department": "Production",
+          "job": "Co-Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224413,
+          "known_for_department": "Production",
+          "name": "Steven Felder",
+          "original_name": "Steven Felder",
+          "popularity": 0.2858,
+          "profile_path": null,
+          "credit_id": "69fe8099176c4e7a9f316b69",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92336,
+          "known_for_department": "Costume & Make-Up",
+          "name": "Clinton Wayne",
+          "original_name": "Clinton Wayne",
+          "popularity": 0.6396,
+          "profile_path": "/eYKuhXBXpZ16Yu8hMhEkOTSAbPN.jpg",
+          "credit_id": "674016d532a9aaf43d96773f",
+          "department": "Costume & Make-Up",
+          "job": "Special Effects Key Makeup Artist"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1224407,
+          "known_for_department": "Production",
+          "name": "Cynthia Chvatal",
+          "original_name": "Cynthia Chvatal",
+          "popularity": 0.5175,
+          "profile_path": null,
+          "credit_id": "5256e63c19c2956ff60ddb00",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 52267,
+          "known_for_department": "Acting",
+          "name": "威廉·彼德森",
+          "original_name": "William L. Petersen",
+          "popularity": 1.985,
+          "profile_path": "/vZjtSIsE85l08B4E5WlJX02lmUY.jpg",
+          "credit_id": "5256e63719c2956ff60dd730",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 770,
+          "known_for_department": "Production",
+          "name": "謝利·畢咸瑪",
+          "original_name": "Jerry Bruckheimer",
+          "popularity": 1.9698,
+          "profile_path": "/sYjNrmbMi4DGAPX6Kt8wVy7LNXI.jpg",
+          "credit_id": "5256e63819c2956ff60dd7e4",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1224406,
+          "known_for_department": "Production",
+          "name": "Jonathan Littman",
+          "original_name": "Jonathan Littman",
+          "popularity": 0.4725,
+          "profile_path": null,
+          "credit_id": "5256e63a19c2956ff60dda2e",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 6052,
+          "known_for_department": "Production",
+          "name": "April Webster",
+          "original_name": "April Webster",
+          "popularity": 0.4375,
+          "profile_path": null,
+          "credit_id": "69e69cba6a9199952d84fb23",
+          "department": "Production",
+          "job": "Original Casting"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1039314,
+          "known_for_department": "Production",
+          "name": "安東尼·E·柴克",
+          "original_name": "Anthony E. Zuiker",
+          "popularity": 1.0333,
+          "profile_path": "/fXCjUuwHvPhQTwYjckOjEdLdhVS.jpg",
+          "credit_id": "5256e63819c2956ff60dd84c",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1221343,
+          "known_for_department": "Writing",
+          "name": "Carol Mendelsohn",
+          "original_name": "Carol Mendelsohn",
+          "popularity": 0.6696,
+          "profile_path": "/8PlgEHno8Mvg4wqireq7ZQY6Y3a.jpg",
+          "credit_id": "5256e63919c2956ff60dd9c4",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1214544,
+          "known_for_department": "Writing",
+          "name": "安妮·唐娜修",
+          "original_name": "Ann Donahue",
+          "popularity": 0.8414,
+          "profile_path": "/loRNThhBJCx3FJi2RQvX519WD1j.jpg",
+          "credit_id": "5256e63b19c2956ff60dda96",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0247082",
+      "freebase_mid": "/m/01kt_j",
+      "freebase_id": "/en/csi_crime_scene_investigation",
+      "tvdb_id": 72546,
+      "tvrage_id": 3183,
+      "wikidata_id": "Q117396",
+      "facebook_id": "",
+      "instagram_id": "",
+      "twitter_id": "CSI_CBS"
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "DE",
+          "title": "CSI: Las Vegas",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "FR",
+          "title": "CSI: Les Experts",
+          "type": "Titre français québécois"
+        },
+        {
+          "iso_3166_1": "IL",
+          "title": "זירת הפשע: לאס וגאס",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "IR",
+          "title": "سی‌اس‌آی: تحقیقات صحنه جرم",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "PT",
+          "title": "CSI: Crime Sobre Investigação",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RO",
+          "title": "CSI - Crime și investigații",
+          "type": "SkyShowtime title"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "CSI: Las Vegas",
+          "type": "Location Title"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "DE",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FR",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RU",
+          "rating": "16+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "GB",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "LT",
+          "rating": "N-7"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "HU",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PH",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IN",
+          "rating": "U"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MY",
+          "rating": "U"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "PG"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "TR",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "B-15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AU",
+          "rating": "MA 15+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PT",
+          "rating": "NR"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NO",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "DK",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "ES",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "FI",
+          "rating": "K12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "AT",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CH",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "PL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CZ",
+          "rating": "18+"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "RO",
+          "rating": "15"
+        }
+      ]
+    }
+  },
+  "fallback_query": "Criminal Investigation"
+}

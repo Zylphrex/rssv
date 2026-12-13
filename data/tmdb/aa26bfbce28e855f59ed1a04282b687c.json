@@ -1,0 +1,658 @@
+{
+  "canonical_series_id": 658,
+  "title": "西遊記 (1996)",
+  "english_title": "Journey To The West",
+  "normalized_key": "西遊記1996",
+  "md5": "aa26bfbce28e855f59ed1a04282b687c",
+  "matched": true,
+  "query": "西遊記 (1996)",
+  "query_source": "title",
+  "tmdb_id": 13922,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ltKI2mkb3GJzx4NNfK4uFDmucSX.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          10765
+        ],
+        "id": 13922,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "西遊記",
+        "overview": "花果山上有一仙石，一天突然轟然迸裂，爆出一隻靈猴。他拜師於菩提祖師，並被取名為孫悟空（張衞健飾），悟空身手敏捷，在三星觀成功練就了長生不老之術和七十二般變化，卻因醉酒而闖下大禍，被壓於五指山下。五百年後，悟空奉觀音（龔慈恩飾）之命，隨唐玄奘（江華飾）到西方取經，作其徒弟，修成正果，才得以贖罪。悟空遂隨唐三藏上路，沿途困難重重，他與豬八戒（黎耀祥飾）及沙悟淨（麥長青飾）合力降魔伏妖，展開了一段艱辛的取經旅程 。",
+        "popularity": 21.6306,
+        "poster_path": "/p0nMfVsd1M1tnXLdGrVQw2OKUcK.jpg",
+        "first_air_date": "1996-11-18",
+        "softcore": false,
+        "name": "西遊記",
+        "vote_average": 7.3,
+        "vote_count": 15
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ltKI2mkb3GJzx4NNfK4uFDmucSX.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "1996-11-18",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/journeytothewest0006_124406/JOURNEY-TO-THE-WEST/",
+    "id": 13922,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1998-12-22",
+    "last_episode_to_air": {
+      "id": 509666,
+      "name": "萬妖皈依·歸附與和解",
+      "overview": "悟空回到六妖廟，及時阻止了三精殺害唐僧，悟空怒闖龍宮，被萬妖女王以魔石一照而受制於她，舉棒欲打唐僧。萬妖女王以魔石照唐僧，卻出現一個佛字，然後砰然爆炸，悟空恢復本性。萬妖女王受神候幻象牽制，要與悟空同歸於盡，當她在在「轉世輪」見到神猴已參透紅塵，不禁慘然，原來一切均是自己心魔作崇。\n\n觀音以楊枝甘露助三精還陽，萬妖女王亦帶著眾妖來皈依，唐僧為眾妖剃度。唐僧師徒歷盡辛苦，但見大雷音寺已在望了。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1998-12-22",
+      "episode_number": 42,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 2,
+      "show_id": 13922,
+      "still_path": "/p3BuxmNqDPs3KnmUyRknPDYymba.jpg"
+    },
+    "name": "西遊記",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 82,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "西遊記",
+    "overview": "花果山上有一仙石，一天突然轟然迸裂，爆出一隻靈猴。他拜師於菩提祖師，並被取名為孫悟空（張衞健飾），悟空身手敏捷，在三星觀成功練就了長生不老之術和七十二般變化，卻因醉酒而闖下大禍，被壓於五指山下。五百年後，悟空奉觀音（龔慈恩飾）之命，隨唐玄奘（江華飾）到西方取經，作其徒弟，修成正果，才得以贖罪。悟空遂隨唐三藏上路，沿途困難重重，他與豬八戒（黎耀祥飾）及沙悟淨（麥長青飾）合力降魔伏妖，展開了一段艱辛的取經旅程 。",
+    "popularity": 21.6306,
+    "poster_path": "/p0nMfVsd1M1tnXLdGrVQw2OKUcK.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-11-18",
+        "episode_count": 40,
+        "id": 25162,
+        "name": "西遊記",
+        "overview": "花果山上有一仙石，一天突然轟然迸裂，爆出一只靈猴。他拜師於菩提祖師，並被取名為孫悟空（張衞健飾），悟空身手敏捷，在三星觀成功練就了長生不老之術和七十二般變化，卻因醉酒而闖下大禍，被壓於五指山下。五百年後，悟空奉觀音（龔慈恩飾）之命，隨唐玄奘（江華飾）到西方取經，作其徒弟，修成正果，才得以贖罪。悟空遂隨唐三藏上路，沿途困難重重，他與豬八戒（黎耀祥飾）及沙悟淨（麥長青飾）合力降魔伏妖，展開了一段艱辛的取經旅程。",
+        "poster_path": "/yeRFknLV2RXIuVSoWMi7no3Gr7e.jpg",
+        "season_number": 1,
+        "vote_average": 7.5
+      },
+      {
+        "air_date": "1998-10-26",
+        "episode_count": 42,
+        "id": 25163,
+        "name": "西遊記（貳）",
+        "overview": "故事由十個不同的單元組成，分別是：《真假猴王》、《提籃觀音》、《人參果》、《小雷音寺》、《黑熊精夜盜袈裟》、《孫悟空三戲二郎神》、《玄奘救父》、《朱紫國傳奇》、《月光寶盒》、《萬妖皈依》。主體由《真假猴王》、《人參果》、《小雷音寺》三部分構成。講述同為仙石化身的六耳獼猴受奸人陷害，化身巨猴危害人間，累及悟空濛冤，終得昭雪的故事。以孫悟空為代表的正義一方為使凡間百姓免受災禍，置個人得失於不顧，千方百計阻止巨猴作亂，終於取得成功。以及講述心胸狹窄的通臂猿猴妄圖奪取西天取經人身份，與孫悟空鬥智鬥勇的故事。刻畫出孫悟空在失敗面前從不消沉，癒挫癒勇的性格特徵，並最終依靠集體的力量戰勝了敵人的故事。",
+        "poster_path": "/iGSr5FkKfj5bX6b8RUt24JbDmcR.jpg",
+        "season_number": 2,
+        "vote_average": 7.5
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 15,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223075,
+          "known_for_department": "Acting",
+          "name": "江華",
+          "original_name": "江華",
+          "popularity": 1.9507,
+          "profile_path": "/khRCfzElV914ibRTeNECKLwBHXJ.jpg",
+          "character": "Tang Sanzang",
+          "credit_id": "52582cc2760ee36aaa899b85",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "Zhu Bajie",
+          "credit_id": "5d8337d7162bc30240dd91d0",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 985094,
+          "known_for_department": "Acting",
+          "name": "麥長青",
+          "original_name": "麥長青",
+          "popularity": 1.6895,
+          "profile_path": "/u1lUv0JR4v0gNXjUWtfPJ43I8SA.jpg",
+          "character": "Sha Wujing",
+          "credit_id": "655a3b617f054018d4205481",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1314817,
+          "known_for_department": "Acting",
+          "name": "陳浩民",
+          "original_name": "陳浩民",
+          "popularity": 1.8959,
+          "profile_path": "/cGNOprzxJntHcg6db0HZOdyCZX8.jpg",
+          "character": "Sun Wukong",
+          "credit_id": "65926b22a5890271eb966e62",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "",
+          "credit_id": "6593bcd0ce4ddc6d387eeaea",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "6593bcf21dcb776b19468004",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671101,
+          "known_for_department": "Acting",
+          "name": "華忠男",
+          "original_name": "華忠男",
+          "popularity": 0.2641,
+          "profile_path": "/9hgjnjpTbQRtTE53wGHCudXndwX.jpg",
+          "character": "",
+          "credit_id": "6593bd02069f0e44a2215969",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "6593bd0ace4ddc6d907e90ff",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618072,
+          "known_for_department": "Acting",
+          "name": "郭德信",
+          "original_name": "郭德信",
+          "popularity": 0.7677,
+          "profile_path": "/9MwgP7VXqf6ShfFHp3s3ubH8p6E.jpg",
+          "character": "",
+          "credit_id": "6593bd4c069f0e44a2215985",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013841,
+          "known_for_department": "Acting",
+          "name": "游飈",
+          "original_name": "游飈",
+          "popularity": 0.6542,
+          "profile_path": "/4qJzj2Ct4Sy2BxUD76l69eeHD9c.jpg",
+          "character": "",
+          "credit_id": "6593bd5cfc31d370ec46ebee",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "",
+          "credit_id": "6593bd7851a64e034cf4f436",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 96546,
+          "known_for_department": "Directing",
+          "name": "楚原",
+          "original_name": "楚原",
+          "popularity": 2.0925,
+          "profile_path": "/bmIprwCgrGQPU07oBpBu5Yt9emw.jpg",
+          "character": "",
+          "credit_id": "6593bd8ffc31d370ec46ec08",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1702378,
+          "known_for_department": "Acting",
+          "name": "伍慧珊",
+          "original_name": "伍慧珊",
+          "popularity": 0.759,
+          "profile_path": "/7TBVuliSxTbzh4DN2zLT7oiFyGZ.jpg",
+          "character": "",
+          "credit_id": "6593bda3fc31d371ac46d036",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3051642,
+          "known_for_department": "Acting",
+          "name": "蓋鳴暉",
+          "original_name": "蓋鳴暉",
+          "popularity": 0.5881,
+          "profile_path": "/zec8ktadcxH43X8DcrVpUIpTZ0Q.jpg",
+          "character": "",
+          "credit_id": "6593c03351a64e02e2f5329c",
+          "order": 36
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "6593c047fc31d371ac46d0b6",
+          "order": 37
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "",
+          "credit_id": "6593c05051a64e0483f4691b",
+          "order": 38
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1576145,
+          "known_for_department": "Acting",
+          "name": "梁葆貞",
+          "original_name": "梁葆貞",
+          "popularity": 0.9279,
+          "profile_path": "/vkFhg53LQgWXQXi22p6DH2LmN5B.jpg",
+          "character": "",
+          "credit_id": "6593c05e1dcb776c2c45864b",
+          "order": 39
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1395297,
+          "known_for_department": "Acting",
+          "name": "駱達華",
+          "original_name": "駱達華",
+          "popularity": 1.6453,
+          "profile_path": "/j1omPKdvfWNnDEoRc8Or7e8Zw1J.jpg",
+          "character": "",
+          "credit_id": "6593c065069f0e43d5218012",
+          "order": 40
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1254988,
+          "known_for_department": "Acting",
+          "name": "吳美珩",
+          "original_name": "吳美珩",
+          "popularity": 1.0412,
+          "profile_path": "/pppZuVpAI9diCIwzo6Jdpayt32E.jpg",
+          "character": "",
+          "credit_id": "6593c078fc31d3715046e063",
+          "order": 41
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1173756,
+          "known_for_department": "Acting",
+          "name": "俞明",
+          "original_name": "俞明",
+          "popularity": 1.1889,
+          "profile_path": "/c0XA6eiM9bksOCj4pOyAvU7pv2d.jpg",
+          "character": "",
+          "credit_id": "6593c08c1cac8c64970c4cb3",
+          "order": 42
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1814609,
+          "known_for_department": "Acting",
+          "name": "歐倩怡",
+          "original_name": "歐倩怡",
+          "popularity": 0.8274,
+          "profile_path": "/p4U4kN3U42LsB2p5eRSkm2Dtx8V.jpg",
+          "character": "",
+          "credit_id": "6593c099651fcf5f688ec4a4",
+          "order": 43
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240155,
+          "known_for_department": "Acting",
+          "name": "羅莽",
+          "original_name": "羅莽",
+          "popularity": 1.8241,
+          "profile_path": "/gNedk2BfzTARZcP15y2w4alXyUs.jpg",
+          "character": "",
+          "credit_id": "6593c0ae069f0e44a2215a4a",
+          "order": 44
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233365,
+          "known_for_department": "Acting",
+          "name": "羅敏莊",
+          "original_name": "羅敏莊",
+          "popularity": 0.7986,
+          "profile_path": "/7adlBu98duQrsYe7MfJ8AAt9WMf.jpg",
+          "character": "",
+          "credit_id": "6593c0b4ce4ddc6cd37f3722",
+          "order": 45
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4013825,
+          "known_for_department": "Acting",
+          "name": "王偉梁",
+          "original_name": "王偉梁",
+          "popularity": 0.6449,
+          "profile_path": "/Ur9X06ka72Xz2QkJAFy0co60wA.jpg",
+          "character": "",
+          "credit_id": "6593c0c81dcb776b19468164",
+          "order": 46
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222249,
+          "known_for_department": "Acting",
+          "name": "吳卓羲",
+          "original_name": "吳卓羲",
+          "popularity": 1.9953,
+          "profile_path": "/rhT0EL5LYYLZIyS3Aax6MakEE9e.jpg",
+          "character": "",
+          "credit_id": "6593c0d6fc31d371ac46d0d2",
+          "order": 47
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3194704,
+          "known_for_department": "Acting",
+          "name": "林芷筠",
+          "original_name": "林芷筠",
+          "popularity": 0.8015,
+          "profile_path": "/A0oSRWTHGBGuS4aR7b7gEzwuODo.jpg",
+          "character": "",
+          "credit_id": "668e55f63baebeeedd9ed3aa",
+          "order": 48
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "Python Demon",
+          "credit_id": "66fd1d93c6fbb2f0cdf23cc3",
+          "order": 50
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Maitreya [Elephant demon]",
+          "credit_id": "6808c525c5c8035fb08ac3cb",
+          "order": 51
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417154,
+          "known_for_department": "Acting",
+          "name": "張鴻昌",
+          "original_name": "張鴻昌",
+          "popularity": 0.7456,
+          "profile_path": "/nyjK14gOk1lWpxl4tfj5wrMUaOf.jpg",
+          "character": "Li Jiancheng",
+          "credit_id": "68135ffda41ecec8609dbb9d",
+          "order": 52
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "Oyster Spirit / Meticulous Devil",
+          "credit_id": "6946628974ec27ff2d07293a",
+          "order": 54
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1739147,
+          "known_for_department": "Writing",
+          "name": "朱鏡祺",
+          "original_name": "朱鏡祺",
+          "popularity": 0.5644,
+          "profile_path": null,
+          "credit_id": "68135e7147300a8c534746a5",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1188920,
+          "known_for_department": "Directing",
+          "name": "劉仕裕",
+          "original_name": "劉仕裕",
+          "popularity": 0.6204,
+          "profile_path": "/vUr3F0MjGvdJLD0RWTSd4N7XJL3.jpg",
+          "credit_id": "68135e0ce4c08aa248b1fb54",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365073,
+          "known_for_department": "Writing",
+          "name": "張華標",
+          "original_name": "張華標",
+          "popularity": 0.5551,
+          "profile_path": "/tNe5LCb3wXdudhBP3aj7ocOyoDr.jpg",
+          "credit_id": "68135e26facfb1ba1a29bab4",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt1459024",
+      "freebase_mid": "/m/02zbdt1",
+      "freebase_id": null,
+      "tvdb_id": 81456,
+      "tvrage_id": null,
+      "wikidata_id": "Q6296516",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记贰",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记II",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "西游记TVB",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "天地争霸美猴王",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "云海翻腾孙悟空",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "西遊記",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "TVB版西游记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "ID",
+          "title": "Kera Sakti",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TH",
+          "title": "Journey to the West 1996",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "canonical_series_id": 635,
+  "title": "神鵰俠侶 (1983)",
+  "english_title": "The Return Of The Condor Heroes",
+  "normalized_key": "神鵰俠侶1983",
+  "md5": "65702990e1b3dcc84db3de4eeb2b3776",
+  "matched": true,
+  "query": "神鵰俠侶 (1983)",
+  "query_source": "title",
+  "tmdb_id": 32152,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c0YlpR9sRUeAYQ770NF90ATd5iH.jpg",
+        "genre_ids": [
+          10765,
+          18,
+          10768
+        ],
+        "id": 32152,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "神鵰俠侶",
+        "overview": "南宋年間，內憂外患，武林上互相仇殺。\n\n郭靖（梁家仁飾）與黃蓉（歐陽佩珊飾）一家卻在桃花島上過著寧靜的生活。及後，為了尋訪黃藥師（曾江飾）而重返中原，巧遇楊康之子楊過（劉德華飾），郭靖見他年幼乏人照顧，把他帶回桃花島撫養。後因楊過個性頑劣，郭靖決定送他到重陽宮拜師學武。楊過個性倔強，常常觸怒師父，為避禍而闖入後山禁地，被孫婆婆救入古墓，還得古墓主人小龍女（陳玉蓮飾）收他為徒，授以古墓派絕學，並與小龍女研習玉女心經，彼此心意相聯，更互生情愫，可是這段師徒之戀為世俗所不容，更因迭生變故而被迫分離……\n\n此劇於 1983 年首播時受到熱捧，每集平均收視達 62 點成為年度收視之冠，估計超過 300 萬人收看（1983 年香港人口為 535 萬），並打破了由黃日華、翁美玲所主演的《射鵰英雄傳》成為香港史上至今為止最多觀眾收看的聯續劇。此劇曾於 1988 年 7 月、1990 年 10 月、1997 年、2013 年 3 月及 2018 年 11 月重播。金庸先生對本劇也很滿意。",
+        "popularity": 14.9588,
+        "poster_path": "/r1HLdyWluUR8SSBmuLbF8VO8azI.jpg",
+        "first_air_date": "1983-10-31",
+        "softcore": false,
+        "name": "神鵰俠侶",
+        "vote_average": 7.7,
+        "vote_count": 7
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/c0YlpR9sRUeAYQ770NF90ATd5iH.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "1983-10-31",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      }
+    ],
+    "homepage": "",
+    "id": 32152,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1984-01-06",
+    "last_episode_to_air": {
+      "id": 764034,
+      "name": "楊過、小龍女合力對抗金輪法王",
+      "overview": "金輪法王挾持郭襄迫令郭靖投降，黃藥師等均無法殺入蒙古軍重圍救出郭襄，郭靖決意棄郭襄全力保護襄陽城。後楊過及時趕至與小龍女合力殺金輪法王，郭襄得與家人重聚。\n\n耶律齊死守襄陽城門，被蒙古大軍圍攻，後得楊過解救，合力趕走蒙古大軍，襄陽城暫得安守太平。眾人上華山拜祭洪七公與歐陽鋒，均感到華山五絕所存無幾，感慨萬分，黃蓉擬選出新五絕為東邪、西狂、南僧、北俠、中頑童。楊過與小龍女決意退出江湖隱居，眾人均感依依不捨，郭襄目睹二人離去，萬千感慨，眼淚奪眶而出。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1984-01-06",
+      "episode_number": 50,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 32152,
+      "still_path": null
+    },
+    "name": "神鵰俠侶",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 50,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "神鵰俠侶",
+    "overview": "南宋年間，內憂外患，武林上互相仇殺。\n\n郭靖（梁家仁飾）與黃蓉（歐陽佩珊飾）一家卻在桃花島上過著寧靜的生活。及後，為了尋訪黃藥師（曾江飾）而重返中原，巧遇楊康之子楊過（劉德華飾），郭靖見他年幼乏人照顧，把他帶回桃花島撫養。後因楊過個性頑劣，郭靖決定送他到重陽宮拜師學武。楊過個性倔強，常常觸怒師父，為避禍而闖入後山禁地，被孫婆婆救入古墓，還得古墓主人小龍女（陳玉蓮飾）收他為徒，授以古墓派絕學，並與小龍女研習玉女心經，彼此心意相聯，更互生情愫，可是這段師徒之戀為世俗所不容，更因迭生變故而被迫分離……\n\n此劇於 1983 年首播時受到熱捧，每集平均收視達 62 點成為年度收視之冠，估計超過 300 萬人收看（1983 年香港人口為 535 萬），並打破了由黃日華、翁美玲所主演的《射鵰英雄傳》成為香港史上至今為止最多觀眾收看的聯續劇。此劇曾於 1988 年 7 月、1990 年 10 月、1997 年、2013 年 3 月及 2018 年 11 月重播。金庸先生對本劇也很滿意。",
+    "popularity": 14.9588,
+    "poster_path": "/r1HLdyWluUR8SSBmuLbF8VO8azI.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": null,
+        "episode_count": 1,
+        "id": 43584,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/aqm53KxNg6SyGehGNYdwnyfxgY4.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1983-10-31",
+        "episode_count": 50,
+        "id": 43585,
+        "name": "神鵰俠侶",
+        "overview": "",
+        "poster_path": "/r1HLdyWluUR8SSBmuLbF8VO8azI.jpg",
+        "season_number": 1,
+        "vote_average": 10.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 7,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25246,
+          "known_for_department": "Acting",
+          "name": "劉德華",
+          "original_name": "劉德華",
+          "popularity": 7.1199,
+          "profile_path": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg",
+          "character": "杨过",
+          "credit_id": "64d611bcf495ee029354036a",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 113797,
+          "known_for_department": "Acting",
+          "name": "陳玉蓮",
+          "original_name": "陳玉蓮",
+          "popularity": 1.5715,
+          "profile_path": "/liZlwiw6EmeKgpcElQDE6cGRcnK.jpg",
+          "character": "小龍女",
+          "credit_id": "5258a22f760ee346616659ad",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227782,
+          "known_for_department": "Acting",
+          "name": "梁家仁",
+          "original_name": "梁家仁",
+          "popularity": 3.6553,
+          "profile_path": "/541tNiNCEGnfjTqQPC9QNiSAsmZ.jpg",
+          "character": "郭靖",
+          "credit_id": "62415e375a99150090c484a8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1269909,
+          "known_for_department": "Acting",
+          "name": "歐陽佩珊",
+          "original_name": "歐陽佩珊",
+          "popularity": 1.808,
+          "profile_path": "/1bSFqm12hPwGOf5VfyroMXoBb5i.jpg",
+          "character": "黃蓉",
+          "credit_id": "642bacd8c04429026b147783",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1415777,
+          "known_for_department": "Acting",
+          "name": "廖安麗",
+          "original_name": "Annie Liu On-Lai",
+          "popularity": 0.527,
+          "profile_path": "/aFDNxsOp4qJwt70FD4AmKkz3gIl.jpg",
+          "character": "郭芙",
+          "credit_id": "62415f3ac616ac004784e53d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "耶律齊",
+          "credit_id": "5258a232760ee34661665cdf",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1356188,
+          "known_for_department": "Acting",
+          "name": "黃曼凝",
+          "original_name": "黄曼凝",
+          "popularity": 1.4859,
+          "profile_path": "/gAykA4c8RgldLFELBHmZ7VI2kxk.jpg",
+          "character": "郭襄",
+          "credit_id": "66154bb733a533017d86f998",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "李莫愁",
+          "credit_id": "62415f4b5a9915004840221a",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "周伯通",
+          "credit_id": "62415f699451e7005e735ac0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135779,
+          "known_for_department": "Acting",
+          "name": "夏雨",
+          "original_name": "夏雨",
+          "popularity": 2.4904,
+          "profile_path": "/jASQhIe4XKYmpvcHqYmbrKGsuSN.jpg",
+          "character": "丘處機",
+          "credit_id": "62415f953e09f3005b3bc793",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2794837,
+          "known_for_department": "Acting",
+          "name": "甘國衞",
+          "original_name": "甘国卫",
+          "popularity": 0.6104,
+          "profile_path": "/8e5lDT9VlfG9z5qYgx8aBwzvZGT.jpg",
+          "character": "趙志敬",
+          "credit_id": "62415fc3168935005c4854eb",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "一燈大師",
+          "credit_id": "5258a232760ee34661665cc9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65971,
+          "known_for_department": "Acting",
+          "name": "石堅",
+          "original_name": "石堅",
+          "popularity": 3.9097,
+          "profile_path": "/aFf4n1OvDtCgrI4i3dNJktAaHkv.jpg",
+          "character": "裘千仞（慈恩）",
+          "credit_id": "5258a230760ee346616659c3",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "黃藥師",
+          "credit_id": "5258a232760ee34661665cf5",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "傻姑",
+          "credit_id": "6241606097a4e60087602e61",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1417961,
+          "known_for_department": "Acting",
+          "name": "張雷",
+          "original_name": "張雷",
+          "popularity": 1.5982,
+          "profile_path": "/qSYj6r8lExfXCu6woOLjToewifN.jpg",
+          "character": "金輪法王",
+          "credit_id": "624164b597a4e600876038e6",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "霍都王子",
+          "credit_id": "624164c7f85958005e58f5c5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "洪七公",
+          "credit_id": "624160eb1cfe3a005cf063a3",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "柯鎮惡",
+          "credit_id": "6241655397a4e6005bd6cf74",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140550,
+          "known_for_department": "Acting",
+          "name": "楊澤霖",
+          "original_name": "楊澤霖",
+          "popularity": 1.8625,
+          "profile_path": "/qcRuGyA38BDCPMzv0O6dXp8aXsm.jpg",
+          "character": "歐陽鋒",
+          "credit_id": "624165d2c616ac0091160d5a",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "魯有腳",
+          "credit_id": "624161c03e09f3005b3bcce3",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1015038,
+          "known_for_department": "Acting",
+          "name": "曾慶瑜",
+          "original_name": "曾慶瑜",
+          "popularity": 0.8228,
+          "profile_path": "/aKhsQPDCs9M4beiT6XeKzXJamOd.jpg",
+          "character": "瑛姑",
+          "credit_id": "6241609bdd83fa004ac68dc0",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "公孫止",
+          "credit_id": "5258a232760ee34661665d0b",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "裘千尺",
+          "credit_id": "62416541d7f4650049d31135",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 955784,
+          "known_for_department": "Acting",
+          "name": "龍天生",
+          "original_name": "龍天生",
+          "popularity": 1.139,
+          "profile_path": "/hhypKuhDqqeEW9RpVUyCQ2YmSJN.jpg",
+          "character": "鹿清篤",
+          "credit_id": "62416000223a8b004ae00423",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2547328,
+          "known_for_department": "Acting",
+          "name": "馬宗德",
+          "original_name": "馬宗德",
+          "popularity": 0.9671,
+          "profile_path": "/3racvCC0BoyP5eRZwvYbsRs2gkH.jpg",
+          "character": "武三通",
+          "credit_id": "62416687c616ac004784ff72",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2844032,
+          "known_for_department": "Acting",
+          "name": "陳復生",
+          "original_name": "Chan Fok-Sang",
+          "popularity": 0.6578,
+          "profile_path": "/gAqY9W17KXDiYcJEJwaHFE0N62.jpg",
+          "character": "陸無雙",
+          "credit_id": "62416584c740d9005d75fd96",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "陸冠英",
+          "credit_id": "624165f2706e56004817f9a7",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "藏邊五醜",
+          "credit_id": "5258a230760ee346616659d9",
+          "order": 28
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67218,
+          "known_for_department": "Writing",
+          "name": "金庸",
+          "original_name": "金庸",
+          "popularity": 1.6139,
+          "profile_path": "/7zpS5byvvwtKYqDrfirFThofhS3.jpg",
+          "credit_id": "5cae207fc3a3683c22a8b49f",
+          "department": "Writing",
+          "job": "Novel"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 58052,
+          "known_for_department": "Writing",
+          "name": "韋家輝",
+          "original_name": "韋家輝",
+          "popularity": 1.17,
+          "profile_path": "/8A97ii7mGZcVtId5nUx7QoXc4hb.jpg",
+          "credit_id": "5f2b7fbb8e870200363121a6",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0287704",
+      "freebase_mid": "/m/0b7716k",
+      "freebase_id": null,
+      "tvdb_id": 287421,
+      "tvrage_id": null,
+      "wikidata_id": "Q7760442",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "神雕侠侣",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "神雕侠侣 1983",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "神雕侠侣83版",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

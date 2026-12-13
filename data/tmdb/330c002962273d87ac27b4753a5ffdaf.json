@@ -1,0 +1,350 @@
+{
+  "canonical_series_id": 528,
+  "title": "金宵大廈",
+  "english_title": "Barrack O’Karma",
+  "normalized_key": "金宵大廈",
+  "md5": "330c002962273d87ac27b4753a5ffdaf",
+  "matched": true,
+  "query": "金宵大廈",
+  "query_source": "title",
+  "tmdb_id": 93721,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1lwF036uJdiqsov4YxLaO3G0J5z.jpg",
+        "genre_ids": [
+          9648
+        ],
+        "id": 93721,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金宵大廈",
+        "overview": "蕭偉明（陳山聰 飾）多年來在夢中被一名穿旗袍的女子纏繞，後來他來到殘舊且品流複雜的「金宵大廈」當保安，遇到居於金宵大廈的女空服員Alex（李施嬅 飾），其容貌竟與夢中一直纏繞自己的旗袍女子相同。阿蕭因此接近Alex，了解更多彼此的關聯。其間金宵大廈怪事不斷，不停上演着大廈其他住客的人生及奇幻故事；阿蕭更發現Alex竟只是一個殘影！\n\n六十年代「金宵舞廳」的舞女CoCo楊玉華（李施嬅 分飾），夢見自己未來當了空服員，戀上與夢中男子外貌相同的警察劉旭輝（陳山聰 分飾），玉華的奇夢還被金宵大廈內一家書店的老闆林若思（張彥博、劉江 飾）寫成小說。阿蕭一路追查，意外發現這本舊小說，驚悉自己的前世與Alex的前世有一段撲朔迷離的宿世情緣……",
+        "popularity": 6.5094,
+        "poster_path": "/1aVUdhnpORT8gdp0bmt80DEqpHl.jpg",
+        "first_air_date": "2019-09-16",
+        "softcore": false,
+        "name": "金宵大廈",
+        "vote_average": 8.0,
+        "vote_count": 10
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6RqptYMWmE55jqrw4nHRuPOesuT.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 196752,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "金宵大廈2",
+        "overview": "Maurice 在金宵大廈離奇失蹤，雖大難不死被尋回，卻喪失所有記憶，還性格大變。其女友 Ella 感覺對方有所不同，要解開謎團，唯一方法就是由金宵大廈開始……金宵大廈不斷發生怪事，有電競隊闖入虛擬世界、有孰真孰假的綁架故事、也有彗星粒子引發的「韓瘋」等等。遇過種種奇人怪事，Maurice 和 Ella 的愛情卻比過往愛得更轟烈，認定對方為一生所愛。然而，Ella 所愛上的，可能並非真正的 Maurice……",
+        "popularity": 5.9525,
+        "poster_path": "/ngAnOtqnJ58Kqg1CuKWMUgfJPEq.jpg",
+        "first_air_date": "2022-04-04",
+        "softcore": false,
+        "name": "金宵大廈 2",
+        "vote_average": 7.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1lwF036uJdiqsov4YxLaO3G0J5z.jpg",
+    "created_by": [
+      {
+        "id": 2422025,
+        "credit_id": "6ac3766185f0556a5003caa0",
+        "name": "葉鎮輝",
+        "original_name": "葉鎮輝",
+        "gender": 2,
+        "profile_path": "/3oRDFLhyDOIgoqMIQqeNOFVGwk8.jpg"
+      }
+    ],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2019-09-16",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/barrackokarma0001_123549/Barrack-O%27Karma/",
+    "id": 93721,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-10-11",
+    "last_episode_to_air": {
+      "id": 1952730,
+      "name": "夢遊 (下)",
+      "overview": "(大結局) 旭輝、CoCo、林哥仔在碼頭對付雄哥手下期間，林哥仔意外暈倒。旭輝、CoCo 欲乘船逃走時，雄哥追到，並槍傷 CoCo，誰知怪事出現……阿蕭醒來，驚悉旭輝與 CoCo 之死真相。阿蕭發現金宵大廈的人事有異，驚覺時空改變了，求林老師再助他一次，讓他再入夢救 CoCo，林老師拒絕。阿蕭獨自跳進天台水箱，夢回六十年代，展開拯救 CoCo 計劃……回到現代，金宵大廈各住客的命運都起了變化，包括 Alex 和阿蕭……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-10-11",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 93721,
+      "still_path": "/c4l2BATXnQsTCYAdmB40enbtxJG.jpg"
+    },
+    "name": "金宵大廈",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "金宵大廈",
+    "overview": "蕭偉明（陳山聰 飾）多年來在夢中被一名穿旗袍的女子纏繞，後來他來到殘舊且品流複雜的「金宵大廈」當保安，遇到居於金宵大廈的女空服員Alex（李施嬅 飾），其容貌竟與夢中一直纏繞自己的旗袍女子相同。阿蕭因此接近Alex，了解更多彼此的關聯。其間金宵大廈怪事不斷，不停上演着大廈其他住客的人生及奇幻故事；阿蕭更發現Alex竟只是一個殘影！\n\n六十年代「金宵舞廳」的舞女CoCo楊玉華（李施嬅 分飾），夢見自己未來當了空服員，戀上與夢中男子外貌相同的警察劉旭輝（陳山聰 分飾），玉華的奇夢還被金宵大廈內一家書店的老闆林若思（張彥博、劉江 飾）寫成小說。阿蕭一路追查，意外發現這本舊小說，驚悉自己的前世與Alex的前世有一段撲朔迷離的宿世情緣……",
+    "popularity": 6.5094,
+    "poster_path": "/1aVUdhnpORT8gdp0bmt80DEqpHl.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-09-16",
+        "episode_count": 20,
+        "id": 132543,
+        "name": "金宵大廈",
+        "overview": "蕭偉明（陳山聰飾）多年來在夢中被一名穿旗袍的女子纏繞，後來他來到殘舊且品流複雜的「金宵大廈」當大廈保安員，遇到居於金宵大廈的女空中服務員章瑋（李施嬅飾），其容貌竟與在夢中纏繞自己的女子一樣！偉明因此接近章瑋，瞭解更多彼此的關聯。其間金宵大廈怪事不斷，不停上演著大廈其他住客的人生及奇幻故事；偉明更發現章瑋竟只是一個殘影！六十年代「金宵舞廳」的舞女楊玉華（李施嬅分飾），夢見自己未來當了空姐，戀上與夢中男子外貌相同的警察劉旭輝（陳山聰分飾），玉華的奇夢還被金宵大廈內一家書店的老闆林若思（張彥博（少年時期）、劉江飾）寫成小説。偉明一路追查，意外發現這本舊小説，驚悉自己的前世與章瑋的前世有一段撲朔迷離的宿世情緣……",
+        "poster_path": "/9690Qrq42J3fjFHTAXZMj41YGd4.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 10,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Siu Wai Ming / Lau Yuk Fai",
+          "credit_id": "5d80eb09389da100309684d8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "Yeung Yuk Wah (Coco) / Cheung Wai (Alex)",
+          "credit_id": "5d80eb228e20c50012354a1c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Lam Yuk Si",
+          "credit_id": "5dbccf5054f6eb00154fd7c1",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "Yuki",
+          "credit_id": "5dbccf7f0f2fbd00147ab4eb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1132933,
+          "known_for_department": "Acting",
+          "name": "林子善",
+          "original_name": "林子善",
+          "popularity": 1.4459,
+          "profile_path": "/u4A4W5kXcd3Z1QVbtAjx3S1cK0w.jpg",
+          "character": "Chun Ka Chun",
+          "credit_id": "5dbd7a839638640014e171bb",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1496386,
+          "known_for_department": "Acting",
+          "name": "鄧佩儀",
+          "original_name": "鄧佩儀",
+          "popularity": 1.2948,
+          "profile_path": "/uy8LUiXjSBVuabihsmz7H84BRKC.jpg",
+          "character": "Wan Ching (Joanne)",
+          "credit_id": "5de1e912dcb6a300186c9e52",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "Wan Chi Gai",
+          "credit_id": "5dbd782a9638640016e1a626",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1651602,
+          "known_for_department": "Acting",
+          "name": "張彥博",
+          "original_name": "張彥博",
+          "popularity": 0.8926,
+          "profile_path": "/3g2Wp9QOQtPZmJA8argh4X4TeUJ.jpg",
+          "character": "Lam Yuk Si (young)",
+          "credit_id": "610f8194e635710048e7c7c7",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2422026,
+          "known_for_department": "Writing",
+          "name": "羅佩清",
+          "original_name": "Ruby Law Pui-Ching",
+          "popularity": 0.1786,
+          "profile_path": null,
+          "credit_id": "5d91e8f866a7c300218cedfe",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2422025,
+          "known_for_department": "Production",
+          "name": "葉鎮輝",
+          "original_name": "葉鎮輝",
+          "popularity": 0.4429,
+          "profile_path": "/3oRDFLhyDOIgoqMIQqeNOFVGwk8.jpg",
+          "credit_id": "6ac37692d3d0453a2dcd98be",
+          "department": "Production",
+          "job": "Executive Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11219094",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 369582,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "今宵大厦",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "Golden Building",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Gam siu daaih hah",
+          "type": "romanization"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Barrack O'Karma",
+          "type": "drama"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Golden Building",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Barrack OKarma",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

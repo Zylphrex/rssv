@@ -1,0 +1,194 @@
+{
+  "canonical_series_id": 547,
+  "title": "退休女皇",
+  "english_title": "Retire to Queen",
+  "normalized_key": "退休女皇",
+  "md5": "32cbc415acf316a988d759842adb2418",
+  "matched": true,
+  "query": "退休女皇",
+  "query_source": "title",
+  "tmdb_id": 117251,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qL2zYbe5HE0JtGDudlZpcTfIo0S.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 117251,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "退休女皇",
+        "overview": "Hans 帶領阿祖、華騰、賤 B、女神組成電競隊 CHARGER 出戰國際賽，請來幹練又神秘的 Sara 姐擔當助理。眾人對 Sara 姐又敬又畏，一次黑客事件，更懷疑她勾結地產集團出賣 CHARGER。Sara 姐於是坦白自己背景，協助他們重新定立團隊目標，並找來上屆冠軍增加實力。縱使波節重重，CHARGER 終於進入總決賽與李世嘉的精英部隊決一死戰。",
+        "popularity": 2.385,
+        "poster_path": "/8tTSwOuGwg3WZHlLYQP8cfeTZVA.jpg",
+        "first_air_date": "2019-06-10",
+        "softcore": false,
+        "name": "退休女皇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qL2zYbe5HE0JtGDudlZpcTfIo0S.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      23
+    ],
+    "first_air_date": "2019-06-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/retire-to-queen",
+    "id": 117251,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-07-05",
+    "last_episode_to_air": {
+      "id": 2849798,
+      "name": "逆轉勝不勝",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-07-05",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 117251,
+      "still_path": null
+    },
+    "name": "退休女皇",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "退休女皇",
+    "overview": "Hans 帶領阿祖、華騰、賤 B、女神組成電競隊 CHARGER 出戰國際賽，請來幹練又神秘的 Sara 姐擔當助理。眾人對 Sara 姐又敬又畏，一次黑客事件，更懷疑她勾結地產集團出賣 CHARGER。Sara 姐於是坦白自己背景，協助他們重新定立團隊目標，並找來上屆冠軍增加實力。縱使波節重重，CHARGER 終於進入總決賽與李世嘉的精英部隊決一死戰。",
+    "popularity": 2.385,
+    "poster_path": "/8tTSwOuGwg3WZHlLYQP8cfeTZVA.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-06-10",
+        "episode_count": 20,
+        "id": 177815,
+        "name": "第 1 季",
+        "overview": "Hans 帶領阿祖、華騰、賤 B、女神組成電競隊 CHARGER 出戰國際賽，請來幹練又神秘的 Sara 姐擔當助理。眾人對 Sara 姐又敬又畏，一次黑客事件，更懷疑她勾結地產集團出賣 CHARGER。Sara 姐於是坦白自己背景，協助他們重新定立團隊目標，並找來上屆冠軍增加實力。縱使波節重重，CHARGER 終於進入總決賽與李世嘉的精英部隊決一死戰。",
+        "poster_path": "/hJYtEi8h7JlUKovpauItGpQqdv8.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2522661,
+          "known_for_department": "Acting",
+          "name": "景黛音",
+          "original_name": "Mitra King Toi-Yam",
+          "popularity": 0.641,
+          "profile_path": "/quknwNX5uI9dH5GAQlAvqg1juYN.jpg",
+          "character": "Sara",
+          "credit_id": "6069b1801cc4ff004037230b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140485,
+          "known_for_department": "Acting",
+          "name": "吳浩康",
+          "original_name": "吳浩康",
+          "popularity": 0.7982,
+          "profile_path": "/bPY0ABHEAt8vUTlHrL3j1csxTzi.jpg",
+          "character": "Li Shijia",
+          "credit_id": "6069b1f81cc4ff0078835725",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 391966,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "神奇女侠之退休生活",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Retire to Queen",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "canonical_series_id": 134,
+  "title": "再見亦是老婆",
+  "english_title": "Fate of the Clairvoyant",
+  "normalized_key": "再見亦是老婆",
+  "md5": "171c11518a3734a7e7bb8c314e67d61f",
+  "matched": true,
+  "query": "再見亦是老婆",
+  "query_source": "title",
+  "tmdb_id": 109430,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jbt13pwoZnTWXMAoCPjCPRV0RL4.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 109430,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "再見亦是老婆",
+        "overview": "已婚婦人元佩佩，與事業有成的丈夫於禮和育有一對子女，原本家庭美滿。佩盡心做賢妻良母，一切以家庭為重卻忽略了修飾外表，和抵受不住美艷女星卓羚誘惑，拋棄家庭。佩晴天霹靂，頓失生命所依，幸摯友湯敏蓉不斷鼓勵，才重拾生趣。蓉鞭策佩振作，佩經改造，變得明艷照人，並邂逅醫生馬子儒。禮與羚激情終難持久，禮後悔莫及。佩雖仍愛禮，卻沒信心再入情關。此時，佩透過第六感得知禮將遇交通意外，竟毅然代禮駕駛即將肇事的車……",
+        "popularity": 6.5188,
+        "poster_path": "/aQIVtMp0wGqchTI9tGJmBlWh3w6.jpg",
+        "first_air_date": "1994-10-17",
+        "softcore": false,
+        "name": "再見亦是老婆",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jbt13pwoZnTWXMAoCPjCPRV0RL4.jpg",
+    "created_by": [
+      {
+        "id": 1413297,
+        "credit_id": "648d5262263462014e578526",
+        "name": "李國立",
+        "original_name": "李國立",
+        "gender": 2,
+        "profile_path": "/gnOhtQw2f8wBPY56oheAgYkiK4E.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1994-10-17",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "家庭"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/fateoftheclairvoyant0001_115997/FATE-OF-THE-CLAIRVOYANT/",
+    "id": 109430,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1994-11-11",
+    "last_episode_to_air": {
+      "id": 3076515,
+      "name": "佩佩守得雲開",
+      "overview": "仲文、仲言、小妹求佩佩返家，馬醫生亦自動退出返澳洲，佩佩再無心理負擔重返禮和家。樹仁亦原諒禮和邀合作再闖天下，禮和無勇氣接受，決返上海當廠長做開荒牛，逃避眾人。\n\n禮和一家亦大屋搬細屋，佩佩未有怨言照料一家上下，更任職樹仁公司幫補家計，空閒與小妹及子女等做小販，把禮和寄回的家用儲起作為他未來開廠房的經費。\n\n敏蓉與世亮結婚，誕下孖胎，立光更將名下別墅送世亮一家。\n\n馬醫生亦另結女友，從澳洲返港探佩佩，帶來婚訊。\n\n一年多，禮和孤單在上海渡過每一天，辛勤工作，決在中秋節返家團聚，見佩佩與子女做小販，對家人的支持大為感動，終勇敢向佩佩道歉，並辭去舊職，不再逃避跟樹仁合作，一家人同甘共苦，佩佩終於守得雲開。\n\n不料佩佩第六感預測一家將有車禍，天意難違，禮和獨力承擔，失事後，危在旦夕，可能是佩佩半世積福所致，禮和總算吉人天相，一家經歷的巨變終於結束，攜手再闖未來。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1994-11-11",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109430,
+      "still_path": "/kgoEwfHgvZbPSyZmaVuWPmhcpv1.jpg"
+    },
+    "name": "再見亦是老婆",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "再見亦是老婆",
+    "overview": "已婚婦人元佩佩，與事業有成的丈夫於禮和育有一對子女，原本家庭美滿。佩盡心做賢妻良母，一切以家庭為重卻忽略了修飾外表，和抵受不住美艷女星卓羚誘惑，拋棄家庭。佩晴天霹靂，頓失生命所依，幸摯友湯敏蓉不斷鼓勵，才重拾生趣。蓉鞭策佩振作，佩經改造，變得明艷照人，並邂逅醫生馬子儒。禮與羚激情終難持久，禮後悔莫及。佩雖仍愛禮，卻沒信心再入情關。此時，佩透過第六感得知禮將遇交通意外，竟毅然代禮駕駛即將肇事的車……",
+    "popularity": 6.5188,
+    "poster_path": "/aQIVtMp0wGqchTI9tGJmBlWh3w6.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1994-10-17",
+        "episode_count": 20,
+        "id": 162204,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/elSapVUjBD9ZMMCBqrl3rHDiBhp.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2401290,
+          "known_for_department": "Acting",
+          "name": "陳秀雯",
+          "original_name": "Amy Chan",
+          "popularity": 0.6164,
+          "profile_path": "/oLg3LnRKS6kjZdWAtrM8k0p4N48.jpg",
+          "character": "",
+          "credit_id": "60f03c12a579f9005e659130",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "",
+          "credit_id": "60f03c1ca44d09002d4587d6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "",
+          "credit_id": "60f03c33a579f9007462772f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 119875,
+          "known_for_department": "Acting",
+          "name": "周嘉玲",
+          "original_name": "周嘉玲",
+          "popularity": 1.5815,
+          "profile_path": "/dLwGKQkaRDz5yKDRrAiFluV9Vsh.jpg",
+          "character": "",
+          "credit_id": "60f03c42ab1bc70047bc2ce5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "",
+          "credit_id": "642fb1d3b2681f00d56b3577",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400158,
+          "known_for_department": "Acting",
+          "name": "林偉",
+          "original_name": "林偉",
+          "popularity": 1.2149,
+          "profile_path": "/t50zwzxeVmRRRtRxL6qxXRXqdID.jpg",
+          "character": "",
+          "credit_id": "642fb1e51f98d101d36eb2d1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "642fb2511f98d102a62a3e7c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2429574,
+          "known_for_department": "Acting",
+          "name": "黎宣",
+          "original_name": "黎宣",
+          "popularity": 1.4055,
+          "profile_path": "/hGuqAcOzaG4T8WjQVrdVpfLYgAK.jpg",
+          "character": "",
+          "credit_id": "642fb25e6dea3a0096db754b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3194704,
+          "known_for_department": "Acting",
+          "name": "林芷筠",
+          "original_name": "林芷筠",
+          "popularity": 0.8015,
+          "profile_path": "/A0oSRWTHGBGuS4aR7b7gEzwuODo.jpg",
+          "character": "",
+          "credit_id": "642fb2676dea3a00d436b989",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "642fb2861f98d101f64526dd",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "",
+          "credit_id": "642fb29731032500bd55a95a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "642fb29de92d83011306d603",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "642fb2a4310325009a20b54b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "",
+          "credit_id": "642fb2abb2681f00f438d540",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "642fb2b39a64350666c67e1d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178817,
+          "known_for_department": "Acting",
+          "name": "夏萍",
+          "original_name": "夏萍",
+          "popularity": 2.9622,
+          "profile_path": "/mhAlT7Q2YFry8B8cpnxBoc8XuCu.jpg",
+          "character": "",
+          "credit_id": "642fb2bd1f98d101d36eb30d",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "",
+          "credit_id": "642fb2c531032500e0dc2d13",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "",
+          "credit_id": "642fb2cc31032501036e3d52",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1959079,
+          "known_for_department": "Acting",
+          "name": "戴志偉",
+          "original_name": "戴志偉",
+          "popularity": 1.2621,
+          "profile_path": "/j4ndZ2PerKvR7vsKFrCEfQBPS3J.jpg",
+          "character": "",
+          "credit_id": "642fb2d21f98d101d36eb318",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415673,
+          "known_for_department": "Acting",
+          "name": "凌漢",
+          "original_name": "凌漢",
+          "popularity": 1.2579,
+          "profile_path": "/tWobUTXS3HFJSzex76nuAzjeROx.jpg",
+          "character": "",
+          "credit_id": "642fb2da6dea3a0096db757f",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240169,
+          "known_for_department": "Acting",
+          "name": "李麗麗",
+          "original_name": "李麗麗",
+          "popularity": 1.9013,
+          "profile_path": "/85kJkwgqnzsY9n5bpBAKp3C3MRf.jpg",
+          "character": "",
+          "credit_id": "642fb2e31f98d101cba59761",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "642fb2ea9a643506f1af9b7c",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 116423,
+          "known_for_department": "Acting",
+          "name": "廖啟智",
+          "original_name": "廖啟智",
+          "popularity": 2.5587,
+          "profile_path": "/jrpcUFkt1qfsN3hdCT3NkektanC.jpg",
+          "character": "",
+          "credit_id": "642fb2f0b2681f00d56b35db",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277926,
+          "known_for_department": "Acting",
+          "name": "林尚武",
+          "original_name": "林尚武",
+          "popularity": 0.9008,
+          "profile_path": "/8oWH8D2WEvTmvsirY1Nw1j3uz9z.jpg",
+          "character": "",
+          "credit_id": "642fb2f61f98d101f6452716",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "642fb2fd31032501036e3d63",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "642fb3031f98d102a62a3ebc",
+          "order": 25
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "都是有情人",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "SG",
+          "title": "再见亦是老婆",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Fate of the Clairvoyant",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

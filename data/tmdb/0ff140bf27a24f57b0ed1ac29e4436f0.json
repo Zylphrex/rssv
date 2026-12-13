@@ -1,0 +1,143 @@
+{
+  "canonical_series_id": 1184,
+  "title": "醫生,你有病?",
+  "english_title": "Who Heals the Healers?",
+  "normalized_key": "醫生你有病",
+  "md5": "0ff140bf27a24f57b0ed1ac29e4436f0",
+  "matched": true,
+  "query": "醫生,你有病?",
+  "query_source": "title",
+  "tmdb_id": 338859,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/flOgN1GmA4Mn2peLHt9MipH2INS.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 338859,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "醫生，你有病？",
+        "overview": "「你有病」這三個字，醫生說過無數次，但甚少聽人對自己講。\n\n新聞部方東昇團隊再次出動，依然在尋人，尋找最不像病人的「病人」--醫生。他們平時處事快、狠、準，見慣生死，但當角色互換，成為病榻上的患者或照顧者，同樣會逃避與焦慮。大眾眼中的神，終究是普通人，救人的醫生如何自救？\n\n全新節目《醫生，你有病？》，翻開醫生那本難唸的經，細看他們的脆弱與掙扎，還原白袍背後最真實的血肉人生。",
+        "popularity": 0.1766,
+        "poster_path": "/76FA7Ca36eK4Hq0AHy3vETZDdf8.jpg",
+        "first_air_date": "2026-10-05",
+        "softcore": false,
+        "name": "醫生，你有病？",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/flOgN1GmA4Mn2peLHt9MipH2INS.jpg",
+    "created_by": [
+      {
+        "id": 2146076,
+        "credit_id": "6ad30b0e1979b3c3d4d8195c",
+        "name": "方東昇",
+        "original_name": "方東昇",
+        "gender": 2,
+        "profile_path": "/hPKvDADtsx1jCXRGe5Ala8MzXTl.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-05",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 338859,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-10-20",
+    "last_episode_to_air": {
+      "id": 7964604,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-03",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 338859,
+      "still_path": null
+    },
+    "name": "醫生，你有病？",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "醫生，你有病？",
+    "overview": "「你有病」這三個字，醫生說過無數次，但甚少聽人對自己講。\n\n新聞部方東昇團隊再次出動，依然在尋人，尋找最不像病人的「病人」--醫生。他們平時處事快、狠、準，見慣生死，但當角色互換，成為病榻上的患者或照顧者，同樣會逃避與焦慮。大眾眼中的神，終究是普通人，救人的醫生如何自救？\n\n全新節目《醫生，你有病？》，翻開醫生那本難唸的經，細看他們的脆弱與掙扎，還原白袍背後最真實的血肉人生。",
+    "popularity": 0.1766,
+    "poster_path": "/76FA7Ca36eK4Hq0AHy3vETZDdf8.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-10-05",
+        "episode_count": 10,
+        "id": 551048,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "News",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

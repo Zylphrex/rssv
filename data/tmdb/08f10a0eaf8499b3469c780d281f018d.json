@@ -1,0 +1,683 @@
+{
+  "canonical_series_id": 60,
+  "title": "笑傲江湖",
+  "english_title": "State of Divinity",
+  "normalized_key": "笑傲江湖",
+  "md5": "08f10a0eaf8499b3469c780d281f018d",
+  "matched": true,
+  "query": "笑傲江湖",
+  "query_source": "title",
+  "tmdb_id": 31985,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ntHffTcIkVdinbokFG6ds2dl3K1.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 31985,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "笑傲江湖",
+        "overview": "華山派大弟子令狐沖生性放蕩不羈，和古板嚴肅的掌門嶽不羣形成鮮明對比。令狐沖和嶽不羣的女兒小師妹靈珊從小就青梅竹馬，各人都認為令狐沖日後將會繼承嶽掌門的衣缽。令狐沖雖然加入華山派多年，但武功一直平平，直到一次偶遇劍宗風清揚並被授豫名震江湖的獨孤九劍，令狐沖劍法大有進展。心胸狹窄的嶽不羣發現令狐沖武功大漲，大有超越自己之勢，暗中對他十分不滿，藉口逐出師門。不羣內裏奸險非常，為獨得《葵花寶典》，竟設計令武林各派自相殘殺，唯最終作法自斃。而沖則輾轉練成「吸星大法」，成為恆山派掌門。\n\n另一方面，林平之家中因為藏有武林中人人慾得的闢邪劍譜而滿門遭到毒手，只有他一人逃脱。嶽不羣為了獲得葵花寶典而將平之招入華山派，表面上是為了保護平之，其實暗懷鬼胎。令狐沖被嶽不羣藉口逐出了師門，聯一向感情深厚的小師妹亦轉投了林平之的懷抱，令狐沖心灰意冷之際開始獨自闖蕩江湖。後沖結識日月神教教主獨女任盈盈，唯對珊未能忘情，盈只好黯然離開。沖始醒覺自己深愛對方，惜盈已身中劇毒，奄奄一息。但是一夜之後盈盈卻奇蹟般的痊癒了；原來東方不敗送給盈盈的胭脂中有毒，但卻是「三屍腦神丹」的解藥。沖和盈盈欣喜若狂，歡快成親後退隱江湖。",
+        "popularity": 18.7388,
+        "poster_path": "/tiD3TURgSc15dzn5uCWVrSrrdal.jpg",
+        "first_air_date": "1996-06-24",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 8.2,
+        "vote_count": 8
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tCys23J3jBDs2Um5DubHTzjkb8.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 32047,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "魔教教主任我行（李立羣 飾）無故失蹤，左護法曲洋被指為兇手，曲洋綁架了任我行的女兒任盈盈（袁詠儀 飾），消去了任盈盈的記憶，以父女相稱，兩人隱姓埋名，過著平靜閒散的日子。東方不敗接替任我行成為了新一任的教主，並且得知了曲洋的下落，他決定奪回任盈盈。\n\n華山派大弟子令狐衝（任賢齊 飾）前往祝賀衡山派掌門劉正風退位，然當日，左冷禪卻汙衊劉正風同曲洋有著不可告人的秘密。最終，劉正風和曲洋死在了左冷禪的追兵手下。福威鏢局總鏢頭林震南死前將失傳已久的闢邪劍譜的下落告知令狐衝，使得令狐衝在江湖中處於四面楚歌的不利地位。之後，令狐衝意外習得神功，卻因此遭到了師傅嶽不羣（嶽躍利 飾）的厭惡。",
+        "popularity": 11.1486,
+        "poster_path": "/mPDE3MbPBsdwlJozs2JQgLMjVSN.jpg",
+        "first_air_date": "2000-02-02",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 7.0,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ylnDaC0gjHy3OcHGm2p2ohxfafL.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 30689,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "華山派大弟子令狐衝受師父嶽不羣之命，與青梅竹馬的師妹嶽靈珊喬裝成酒棧夥計，伏於武夷山腳。途中令狐衝巧遇魔教長老曲洋，二人惺惺相惜，師兄妹兩人還救下了被青城派尋仇的福威鏢局少鏢頭林平之。林平之被帶回華山後嶽靈珊對其芳心暗許，這讓令狐衝心裏不是滋味，加上他身受重傷可能不久於人世，於是決定出走。行走江湖的途中他遇到了魔教聖姑任盈盈，任盈盈喜歡他，不惜動用人力物力下為其療傷。因緣際會，令狐沖得以認識了風清揚、向問天、、定逸師太等許多高手，學到了更高深的功夫還認識了美麗單純的儀琳小師妹。他與任盈盈一起戰勝了企圖吞併五嶽派的嵩山派掌門人左冷禪，救出了被東方不敗囚禁的盈盈之父任我行。可是事情並未朝著想像的方向發展，一個東方不敗死了新的東方不敗又將誕生。",
+        "popularity": 10.6957,
+        "poster_path": "/31QMGuYue17HlsqxsU3HcXh4IcE.jpg",
+        "first_air_date": "2001-03-25",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 8.2,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rzNocU1mrkT6dDDMbHe1KXjaKNY.jpg",
+        "genre_ids": [
+          18,
+          10765,
+          10759
+        ],
+        "id": 31939,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "笑傲江湖",
+        "overview": "某日，令狐衝得知林家的闢邪劍譜被青城派覬覦，情勢十分危急，於是和師父嶽不羣一起前去幫助，哪知道晚來了一步，林家慘遭滅門，只留下幼子林平之，嶽不羣遂將林平之收為弟子。\n\n某日，令狐衝遇見了遭奸人所害的女尼儀琳，之後又遇見曲洋和劉正風兩人，他們雖屬正邪兩派，卻志趣相投結下深厚友誼，亦因此而遭到眾教迫害，最終喪命。兩人將他們的琴簫和鳴的《笑傲江湖》曲譜送給了令狐衝，卻使得令狐衝被誤會勾結邪教，被罰上崖思過。在山崖上，令狐衝意外得到了五嶽劍派的秘笈，修煉之後武藝大增。",
+        "popularity": 9.8066,
+        "poster_path": "/2Qk2l1mHlT0lVqcMUC9lgoaXnDQ.jpg",
+        "first_air_date": "1984-04-02",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9uZXeevMq4hv4GMHQU6m35pv43A.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 48139,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "華山派大弟子令狐沖生性豁達不羈，初入華山武功平凡，後遇高人授以「獨孤九劍」，更意外取得五嶽各派劍法精髓，因而引致師父嶽不群的猜疑，藉口逐出師門。其實嶽不群表面正直，內裏奸詐，為獨得曠世秘笈「葵花寶典」，竟設計謀令武林各派相互暗算，唯最終作法自斃。令狐沖自幼與嶽不群之女嶽靈珊情投意合，豈料林平之的出現，令嶽靈珊轉投其懷抱。後令狐沖結識黑木崖首領的獨女任盈盈，二人志趣相投。幾番生死誤會之後，彼此才明白互相深愛對方，然而任盈盈已身中劇毒，奄奄一息。經歷了世間的霸權紛爭，令狐沖與任盈盈終於知音共賞，結為伉儷，從此笑傲江湖。",
+        "popularity": 12.3629,
+        "poster_path": "/18jkRmI0EMy4jKYHihzTcBdvpnN.jpg",
+        "first_air_date": "2013-02-06",
+        "softcore": false,
+        "name": "笑傲江湖（湖南衞視剪輯版 56 集）",
+        "vote_average": 6.636,
+        "vote_count": 11
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/edBnNPNvVL9LDhpSSlKDb53ymSG.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 118740,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "《笑傲江湖》是中國的大型喜劇選秀節目，天分獨具的喜劇表演者聚集於此，一起來創造中國最頂級的喜劇盛宴。《笑傲江湖》找尋的是沒有很多喜劇表演經歷的非專業選手，他們來自祖國的天南海北，身份和經歷各異，但都熱愛喜劇類表演。",
+        "popularity": 5.9079,
+        "poster_path": "/jFGvoC3zzlbTqBFz33ueXAMt4hM.jpg",
+        "first_air_date": "2014-03-16",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lzNLMBlBLBaanmKtCNbxJH4W199.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 32033,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "失傳多年的《葵花寶典》重出江湖，在武林之中引發了巨大的騷亂，令狐衝（馬景濤 飾）是華山弟子，奉命潛入以東方不敗（鄭秀珍 飾）為首的邪教日月神教，想要奪回葵花寶典，卻意外的邂逅了東方不敗。不知對方真實身份的令狐衝和東方不敗一見如故，相談甚歡。\n\n邪惡的嶽不羣（鄭各評 飾）盜走了珍貴的闢邪劍法，練成之後聯殺數人，並且嫁禍到了令狐衝的頭上。林平之為了報仇，竟然自宮開始修煉葵花寶典。與此同時，神教魔女任盈盈（範文芳 飾）心儀令狐衝已久，處處幫他圓場解圍，得知這一切的令狐衝和任盈盈之前的感情日漸親密。任我行和東方不敗有著血海深仇，想要除之而後快，在黑木崖的決戰之中，東方不敗的真實身份終於曝光。",
+        "popularity": 4.9478,
+        "poster_path": "/275oO6TWyS7BKv6YSRfhDxZEtey.jpg",
+        "first_air_date": "2000-05-18",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xMYGB7cTuZgumBh2TPNC6K5r5Wr.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 86569,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "新笑傲江湖",
+        "overview": "江湖表面平靜，卻不知何時暗湧波瀾——捕殺名門正派的日月神教在黑暗中崛起。五嶽劍派作為江湖群首，擔當起拯救武林、消滅“魔教”的重任。各派掌門，要以五嶽聯合的方式增強武林正派的力量，大家紛紛尋找著各路傳説中的武林絕學。而正派強強聯合的暗面又照出他們不少人權利爭奪的貪婪嘴臉。闢邪劍譜是絕世武功的其中一門，這次的故事便從它開始。華山令狐衝奉師命來到林家福威鏢局，卻目睹了林家滅門慘案，而後誤入藍鳳凰的圈套，中了五毒教的蠱，失去了正教身份。令狐衝渴望重回華山，在路上結識了任盈盈和白步，三人埋下深厚情誼，但不想任盈盈是日月神教的聖姑，而白步就是日月神教復興的始作俑者東方不敗。令狐衝將要經歷一場艱苦的蜕變，最終笑傲江湖。",
+        "popularity": 4.2532,
+        "poster_path": "/c490kAQwhdyVK5Sfoizj4hZXgwi.jpg",
+        "first_air_date": "2018-02-26",
+        "softcore": false,
+        "name": "新笑傲江湖",
+        "vote_average": 7.6,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 240078,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "華山派大弟子令狐衝，生性豁達不羈，為人見義勇為。衝初入華山武功平凡，後遇劍宗高人風清揚授以獨孤九劍，更意外盡得五嶽各派劍法精髓，因而引致師父嶽不羣的猜疑，藉口逐出師門。其實嶽不羣表面正直，內心奸詐，為獨得驚世秘籍葵花寶典，竟設計令武林各派自相殘殺，最終作法自斃。而衝則輾轉練成吸星大法，成為衡山派掌門。\n\n衝自幼與不羣之女嶽靈珊情投意合，豈料林平之的出現，令珊轉投其懷抱。後衝結識日月神教教主之女任盈盈，二人志趣相投，唯衝對珊未能忘情，盈只好黯然離開。衝始覺自己深愛對方，可惜盈已身中；三屍腦神丹之劇毒，奄奄一息。究竟衝能否化解盈之劫數？而誰人又能擺脱權欲糾纏，真真正正笑傲江湖呢？",
+        "popularity": 2.5592,
+        "poster_path": "/ymEPE38A9PATwH33SuFGHFwXGuH.jpg",
+        "first_air_date": "1985-03-25",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dIRjL7pqXZWLiZx6KFkNS4tFwbH.jpg",
+        "genre_ids": [],
+        "id": 101656,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "大內庫藏武功秘笈《葵花寶典》失竊。東廠主管太監古今福（劉洵 飾）率千戶歐陽全（張學友 飾）等，南下調查辭官錦衣衞林鎮南，同時收用“五嶽盟主”左冷禪（元華 飾）外圍策應。華山派大弟子令狐沖（許冠傑 飾）與師妹嶽靈珊（葉童 飾）奉師命增援林鎮南，無奈兩人實力不濟，領得林鎮南遺囑後遁走，二人於路先後巧遇順風堂堂主劉正風（午馬 飾）、日月神教長老曲洋（林正英 飾）、華山派風清揚，獲傳《笑傲江湖》曲譜和獨孤九劍。\n\n各路人馬為《葵花寶典》紛紛聚於苗人地界，歐陽全與左冷禪爭功不下，遂假扮林平之混入華山派一行。令狐沖結識日月神教任盈盈（張敏 飾）與藍鳳凰（袁潔瑩 飾），因曲洋之關係得其協助。古今福與嶽不群為《葵花寶典》大打出手，令狐沖不忍一班師兄弟受牽聯憤而使出獨孤九劍，始明瞭“笑傲江湖”真意。",
+        "popularity": 0.0842,
+        "poster_path": "/iMJZhb7CxZhqrQHXIEAMFFeNfRA.jpg",
+        "first_air_date": "1990-04-05",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 6.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 281183,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "劇目前還未確定具體集數，如果你知道，歡迎",
+        "popularity": 0.017,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 336631,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "zh",
+        "original_name": "笑傲江湖",
+        "overview": "",
+        "popularity": 0.1023,
+        "poster_path": null,
+        "first_air_date": "2000-05-18",
+        "softcore": false,
+        "name": "笑傲江湖",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hRdx1q9ONcARh4KSnZosQ77VUmz.jpg",
+        "genre_ids": [
+          35,
+          10764
+        ],
+        "id": 112437,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "笑声传奇",
+        "overview": "",
+        "popularity": 0.9567,
+        "poster_path": "/a1ToAbYxh4Odr4FCvIxHex8c8dA.jpg",
+        "first_air_date": "2017-04-16",
+        "softcore": false,
+        "name": "笑声传奇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 13
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ntHffTcIkVdinbokFG6ds2dl3K1.jpg",
+    "created_by": [
+      {
+        "id": 1246129,
+        "credit_id": "692f7acf11c6ab582864b29e",
+        "name": "李添勝",
+        "original_name": "李添勝",
+        "gender": 2,
+        "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1996-06-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "",
+    "id": 31985,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1996-08-05",
+    "last_episode_to_air": {
+      "id": 1073283,
+      "name": "曲諧",
+      "overview": "盈接任做掌門，與沖往恆山交代一切。不久二人又把掌門一職分別交給儀清和問天接任。四十九日已到，衝要娶盈為妻，但盈要臨死前化一下妝，沖找來東方不敗昔日的胭脂給她使用。化妝後再飲完合巹酒，盈便氣絕，而沖也覺生無可戀亦要自殺了斷. . . . . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1996-08-05",
+      "episode_number": 43,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 31985,
+      "still_path": "/oAH5ymDhMokpErXfu7FN6iduqZz.jpg"
+    },
+    "name": "笑傲江湖",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 43,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "笑傲江湖",
+    "overview": "華山派大弟子令狐沖生性放蕩不羈，和古板嚴肅的掌門嶽不羣形成鮮明對比。令狐沖和嶽不羣的女兒小師妹靈珊從小就青梅竹馬，各人都認為令狐沖日後將會繼承嶽掌門的衣缽。令狐沖雖然加入華山派多年，但武功一直平平，直到一次偶遇劍宗風清揚並被授豫名震江湖的獨孤九劍，令狐沖劍法大有進展。心胸狹窄的嶽不羣發現令狐沖武功大漲，大有超越自己之勢，暗中對他十分不滿，藉口逐出師門。不羣內裏奸險非常，為獨得《葵花寶典》，竟設計令武林各派自相殘殺，唯最終作法自斃。而沖則輾轉練成「吸星大法」，成為恆山派掌門。\n\n另一方面，林平之家中因為藏有武林中人人慾得的闢邪劍譜而滿門遭到毒手，只有他一人逃脱。嶽不羣為了獲得葵花寶典而將平之招入華山派，表面上是為了保護平之，其實暗懷鬼胎。令狐沖被嶽不羣藉口逐出了師門，聯一向感情深厚的小師妹亦轉投了林平之的懷抱，令狐沖心灰意冷之際開始獨自闖蕩江湖。後沖結識日月神教教主獨女任盈盈，唯對珊未能忘情，盈只好黯然離開。沖始醒覺自己深愛對方，惜盈已身中劇毒，奄奄一息。但是一夜之後盈盈卻奇蹟般的痊癒了；原來東方不敗送給盈盈的胭脂中有毒，但卻是「三屍腦神丹」的解藥。沖和盈盈欣喜若狂，歡快成親後退隱江湖。",
+    "popularity": 18.7388,
+    "poster_path": "/tiD3TURgSc15dzn5uCWVrSrrdal.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-06-24",
+        "episode_count": 43,
+        "id": 67478,
+        "name": "笑傲江湖",
+        "overview": "",
+        "poster_path": "/sSgtvcqmhsLkc5J1mbw161an4T.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.2,
+    "vote_count": 8,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 223915,
+          "known_for_department": "Acting",
+          "name": "呂頌賢",
+          "original_name": "呂頌賢",
+          "popularity": 2.0205,
+          "profile_path": "/yumQULnmz9fOYnBFafX0ufKIs41.jpg",
+          "character": "令狐冲",
+          "credit_id": "692eab0bc46a744537dc35b2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "任盈盈",
+          "credit_id": "692eab2b6e665fdfe73ea756",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "林平之",
+          "credit_id": "692eab3b154b9a8eea512764",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415241,
+          "known_for_department": "Acting",
+          "name": "陳少霞",
+          "original_name": "陳少霞",
+          "popularity": 0.9153,
+          "profile_path": "/2owQ2KC7FxqeI1xWbfZwomsWbjF.jpg",
+          "character": "岳灵珊",
+          "credit_id": "692eab4c9ee2224eba6e2dc7",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 116422,
+          "known_for_department": "Acting",
+          "name": "何美鈿",
+          "original_name": "何美钿",
+          "popularity": 1.0821,
+          "profile_path": "/qQVjKRuJLhg1n6PemWVflsPpvdu.jpg",
+          "character": "仪琳",
+          "credit_id": "692eab783922d756ad6e2e08",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "岳不群",
+          "credit_id": "692eab889a321c52e8dc3764",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1723876,
+          "known_for_department": "Acting",
+          "name": "杜燕歌",
+          "original_name": "杜燕歌",
+          "popularity": 0.9341,
+          "profile_path": "/ubIcQgYiRY8X7YD6vMAiAu80zSQ.jpg",
+          "character": "令狐冲（国语配音）",
+          "credit_id": "6941115928158a5333a03fbe",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5880519,
+          "known_for_department": "Acting",
+          "name": "潘寧",
+          "original_name": "潘宁",
+          "popularity": 0.1879,
+          "profile_path": null,
+          "character": "任盈盈（国语配音）",
+          "credit_id": "694111962bd229b9c4467e50",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5880520,
+          "known_for_department": "Acting",
+          "name": "刑金莎",
+          "original_name": "刑金莎",
+          "popularity": 0.1826,
+          "profile_path": null,
+          "character": "岳灵珊（国语配音）",
+          "credit_id": "694111bb9571db27899c4f74",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 5880523,
+          "known_for_department": "Acting",
+          "name": "盧琨",
+          "original_name": "卢琨",
+          "popularity": 0.1044,
+          "profile_path": null,
+          "character": "林平之（国语配音）",
+          "credit_id": "6941123c2fa2dffbf0467e1b",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67689,
+          "known_for_department": "Acting",
+          "name": "譚詠麟",
+          "original_name": "譚詠麟",
+          "popularity": 2.5063,
+          "profile_path": "/50gZXOmhml4thJBzn2Sq4xxbIUM.jpg",
+          "credit_id": "692ea7dfb368f1dfa61145dd",
+          "department": "Sound",
+          "job": "Songs"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1430228,
+          "known_for_department": "Acting",
+          "name": "陳慧嫻",
+          "original_name": "Priscilla Chan",
+          "popularity": 0.5343,
+          "profile_path": "/6FNoPUV41cf08ud1CcBfrLCDf0b.jpg",
+          "credit_id": "692ea7ee4c7af7ff4edc3733",
+          "department": "Sound",
+          "job": "Songs"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064095,
+          "known_for_department": "Writing",
+          "name": "黃國輝",
+          "original_name": "黃國輝",
+          "popularity": 0.3518,
+          "profile_path": "/zzQpAkaaIKCniCA4B4FQlKBLNEl.jpg",
+          "credit_id": "692eabbe7d315c437311447a",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3358777,
+          "known_for_department": "Writing",
+          "name": "趙靜蓉",
+          "original_name": "Jingrong Zhao",
+          "popularity": 0.2074,
+          "profile_path": null,
+          "credit_id": "692eabd01b89c6478fdc3774",
+          "department": "Writing",
+          "job": "Script Editor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "692eac2dee146fb03c6e2e11",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 67218,
+          "known_for_department": "Writing",
+          "name": "金庸",
+          "original_name": "金庸",
+          "popularity": 1.6139,
+          "profile_path": "/7zpS5byvvwtKYqDrfirFThofhS3.jpg",
+          "credit_id": "692ead90e41e9cc21c3ea6f1",
+          "department": "Writing",
+          "job": "Original Story"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65993,
+          "known_for_department": "Sound",
+          "name": "胡偉立",
+          "original_name": "胡偉立",
+          "popularity": 0.62,
+          "profile_path": "/wsI0uLmYCSGM1vJWtUg2Bgv3W0r.jpg",
+          "credit_id": "6940f013d16691a5a0467d88",
+          "department": "Sound",
+          "job": "Music"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1529431,
+          "known_for_department": "Crew",
+          "name": "潘健君",
+          "original_name": "潘健君",
+          "popularity": 0.3155,
+          "profile_path": null,
+          "credit_id": "6940fdcae2055aee65467e06",
+          "department": "Directing",
+          "job": "Action Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt8320772",
+      "freebase_mid": "/m/0b6jwvf",
+      "freebase_id": null,
+      "tvdb_id": 270348,
+      "tvrage_id": null,
+      "wikidata_id": "Q7603737",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "笑傲江湖 1996",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "소오강호",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "State of Divinity",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tiếu Ngạo Giang Hồ (1996)",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

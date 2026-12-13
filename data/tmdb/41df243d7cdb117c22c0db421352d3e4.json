@@ -1,0 +1,480 @@
+{
+  "canonical_series_id": 686,
+  "title": "舞動全城",
+  "english_title": "Steps",
+  "normalized_key": "舞動全城",
+  "md5": "41df243d7cdb117c22c0db421352d3e4",
+  "matched": true,
+  "query": "舞動全城",
+  "query_source": "title",
+  "tmdb_id": 15927,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jfWQEg4qh9BvP1SfyFpCyjTyult.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 15927,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "舞動全城",
+        "overview": "李心盈醉心舞蹈，畢生理想是成為一個出色的舞蹈表演者。在一次嘉年華會中，心盈遇上了同樣熱愛舞蹈的狄寶寶及他的兒子程嘉俊。寶寶目睹心盈的表演，驚為天人，邀請心盈到自己的舞蹈坊教舞，但心盈已報考香港舞蹈團，所以婉拒了寶寶的好意。",
+        "popularity": 7.0646,
+        "poster_path": "/91hjhZYWqy9o8zMlc0Ml6ZoI33i.jpg",
+        "first_air_date": "2007-09-10",
+        "softcore": false,
+        "name": "舞動全城",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/jfWQEg4qh9BvP1SfyFpCyjTyult.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2007-09-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/steps0001_117786/Steps/",
+    "id": 15927,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-10-05",
+    "last_episode_to_air": {
+      "id": 543437,
+      "name": "心意合一奪得獎項",
+      "overview": "詩曼再三要求心盈退出比賽之際，嘉俊終於亦得悉此事，但為了令嘉俊專心參賽，心盈竟騙説病情已受到控制。比賽期間，心盈因劇烈運動而短暫失去視力，但因兩人亦僥倖能進入決賽。眾人要求心盈立刻退出就醫，但心盈為了能讓跳舞學校挽回聲譽，堅持參賽。比賽進行之際，嘉汶本欲使出陰招對付心盈，但她突發現心盈表現有異而心軟，更因此令自己分神影響表現。心盈與嘉俊努力演出，心盈雖視力受損，但仍感動全場觀眾。比賽結果發表，心盈與嘉汶兩隊均三甲不入，但心盈與嘉俊的表演卻獲得評判頒發特別獎以示鼓勵。因比賽失敗，嘉汶終看出 Amanda 是利用自己對母親報復，兩人推撞下嘉汶令 Amanda 滾下樓梯受了重傷。徬徨無助的嘉汶致電給母親。嘉俊與心盈在醫院卿卿我我之際，寶寶偕嘉汶出現，嘉汶衷心的向心盈道歉後便到警局自首。心盈康復期間，不斷向嘉俊迫婚，但嘉俊竟説出「待香港下雪」才會向她求婚，不禁令她氣結。上達再向詩曼示愛，在經歷種種事後，詩曼亦明白上達在自己心中的地位，正式接受他。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-10-05",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15927,
+      "still_path": null
+    },
+    "name": "舞動全城",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "舞動全城",
+    "overview": "李心盈醉心舞蹈，畢生理想是成為一個出色的舞蹈表演者。在一次嘉年華會中，心盈遇上了同樣熱愛舞蹈的狄寶寶及他的兒子程嘉俊。寶寶目睹心盈的表演，驚為天人，邀請心盈到自己的舞蹈坊教舞，但心盈已報考香港舞蹈團，所以婉拒了寶寶的好意。",
+    "popularity": 7.0646,
+    "poster_path": "/91hjhZYWqy9o8zMlc0Ml6ZoI33i.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-09-10",
+        "episode_count": 20,
+        "id": 27363,
+        "name": "第 1 季",
+        "overview": "李心盈醉心舞蹈，畢生理想是成為一個出色的舞蹈表演者。在一次嘉年華會中，心盈遇上了同樣熱愛舞蹈的狄寶寶及他的兒子程嘉俊。寶寶目睹心盈的表演，驚為天人，邀請心盈到自己的舞蹈坊教舞，但心盈已報考香港舞蹈團，所以婉拒了寶寶的好意。",
+        "poster_path": "/gvIGNFHNs1HUIsD6mOmsAeq16Np.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240854,
+          "known_for_department": "Acting",
+          "name": "高鈞賢",
+          "original_name": "高鈞賢",
+          "popularity": 0.817,
+          "profile_path": "/ve3Aa62QmWrEuTAIwdNJ0h6OZZt.jpg",
+          "character": "",
+          "credit_id": "52583bbc760ee36aaa9a19fd",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "",
+          "credit_id": "52583bbc760ee36aaa9a1a0d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "52583bbc760ee36aaa9a1a1d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 131256,
+          "known_for_department": "Acting",
+          "name": "徐子珊",
+          "original_name": "徐子珊",
+          "popularity": 1.6499,
+          "profile_path": "/d1YkPN0x4o46Jz7ws5WowWgOoW8.jpg",
+          "character": "",
+          "credit_id": "52583bbc760ee36aaa9a1a2d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123701,
+          "known_for_department": "Acting",
+          "name": "陳法拉",
+          "original_name": "陳法拉",
+          "popularity": 2.1083,
+          "profile_path": "/nsucfzPlPHeYVXhIS2b8ZtKr4wJ.jpg",
+          "character": "Angela",
+          "credit_id": "5d2ac1b9caab6d4b3c96f22f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "642e70c158361b0111544fa8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "642e70c90d2f5300d5daea88",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "",
+          "credit_id": "642e70d80d2f53009737acd8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240657,
+          "known_for_department": "Acting",
+          "name": "陳嘉儀",
+          "original_name": "Karen Chan Ga-Yee",
+          "popularity": 0.5999,
+          "profile_path": "/iFM68ig2xr9b8HtAkwvNGWK0LoF.jpg",
+          "character": "",
+          "credit_id": "6ab9a114a9ee0d9d8936ec8d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "",
+          "credit_id": "642e715458361b0077b8ce01",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "642e715c2dc44e012711eb4a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "642e71642dc44e00789c2357",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3797906,
+          "known_for_department": "Acting",
+          "name": "郭卓樺",
+          "original_name": "郭卓樺",
+          "popularity": 0.6147,
+          "profile_path": "/i8Ot9cd5lWMZQdVEr1YiOV9Q4es.jpg",
+          "character": "",
+          "credit_id": "642e716d2dc44e00789c235e",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1561555,
+          "known_for_department": "Acting",
+          "name": "周家怡",
+          "original_name": "周家怡",
+          "popularity": 1.718,
+          "profile_path": "/kENgTSOIYcPV8a3nM3if6nbB92k.jpg",
+          "character": "",
+          "credit_id": "642e717654a8ac0ac23da607",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1576145,
+          "known_for_department": "Acting",
+          "name": "梁葆貞",
+          "original_name": "梁葆貞",
+          "popularity": 0.9279,
+          "profile_path": "/vkFhg53LQgWXQXi22p6DH2LmN5B.jpg",
+          "character": "",
+          "credit_id": "642e717e2dc44e00789c2369",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135781,
+          "known_for_department": "Acting",
+          "name": "朱咪咪",
+          "original_name": "朱咪咪",
+          "popularity": 1.6726,
+          "profile_path": "/A1rpCGLmQysVqzqcGhiYtF35Nws.jpg",
+          "character": "",
+          "credit_id": "642e718954a8ac0b3484fc6f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "642e719154a8ac0ac23da616",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "642e719ac9dbf900d50cf099",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "",
+          "credit_id": "642e71a4c9dbf900d50cf0a4",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3834565,
+          "known_for_department": "Acting",
+          "name": "張韡騰",
+          "original_name": "張韡騰",
+          "popularity": 0.6528,
+          "profile_path": "/aqqcmCdZJQSWtQekV5UKJvy3Goz.jpg",
+          "character": "",
+          "credit_id": "642e71b30d2f53011361a376",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1411531,
+          "known_for_department": "Acting",
+          "name": "康華",
+          "original_name": "康華",
+          "popularity": 1.4216,
+          "profile_path": "/nkTu9hGNL9Ccv2dQcQpuSH4tttO.jpg",
+          "character": "",
+          "credit_id": "642e71bf158c8500bdcc0a53",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3357910,
+          "known_for_department": "Acting",
+          "name": "葉翠翠",
+          "original_name": "葉翠翠",
+          "popularity": 0.7281,
+          "profile_path": "/stpP2SKqbLZcRNquC3GO0KLTwc5.jpg",
+          "character": "",
+          "credit_id": "642e71e02dc44e00beb08fc3",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1371592,
+          "known_for_department": "Acting",
+          "name": "劉玉翠",
+          "original_name": "劉玉翠",
+          "popularity": 1.1847,
+          "profile_path": "/rJXPj54Qq94ihTwJEbScLBM3HLi.jpg",
+          "character": "",
+          "credit_id": "642e721354a8ac0ac23da677",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "642e721f158c8501263aacb3",
+          "order": 23
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/02z3zxd",
+      "freebase_id": null,
+      "tvdb_id": 81449,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Steps",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "canonical_series_id": 335,
+  "title": "疊影狙擊",
+  "english_title": "Dead Ringer (2023)",
+  "normalized_key": "疊影狙擊",
+  "md5": "e49613faa66335d387606a8430c1dfec",
+  "matched": true,
+  "query": "疊影狙擊",
+  "query_source": "title",
+  "tmdb_id": 236726,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5LhLx7y0KmqnaZFEG5xkLBMxc27.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 236726,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "叠影狙擊",
+        "overview": "中國女警長魏曉晨帶領特警隊摧毀了一個人口販運集團的基地，卻驚訝地發現其中一名女性竟是她的孿生妹妹梁曦。曉晨備受打擊，誓言要用餘生去追查妹妹死亡背後​​的真相。",
+        "popularity": 5.1108,
+        "poster_path": "/ePQXDStKhUBKilGPSR5lh2ffEWn.jpg",
+        "first_air_date": "2023-10-12",
+        "softcore": false,
+        "name": "疊影狙擊",
+        "vote_average": 8.7,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5LhLx7y0KmqnaZFEG5xkLBMxc27.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-10-12",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/deadringer0001_139768",
+    "id": 236726,
+    "in_production": false,
+    "languages": [
+      "cn",
+      "zh"
+    ],
+    "last_air_date": "2023-10-27",
+    "last_episode_to_air": {
+      "id": 4809082,
+      "name": "魏曉晨梁曦決一死戰",
+      "overview": "（大結局）梁曦計劃借文諾之手殺曉晨，故意將文雅帶回舊屋，令她發病再次崩潰，被霆釗引過來看到這情景的文諾非常憤怒。文諾到醫院打算親自動手殺梁曦，關鍵時刻，曉晨醒過來，向文諾説明自己的身分，霆釗在一旁非常著急…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-10-27",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 51,
+      "season_number": 1,
+      "show_id": 236726,
+      "still_path": "/w0RrL5NlzEMjbNWSVbNxaTfDMkw.jpg"
+    },
+    "name": "疊影狙擊",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 9156,
+        "logo_path": "/eX0T4icmONa7b3jabIf1viclZRk.png",
+        "name": "YOUKU International",
+        "origin_country": ""
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "叠影狙擊",
+    "overview": "中國女警長魏曉晨帶領特警隊摧毀了一個人口販運集團的基地，卻驚訝地發現其中一名女性竟是她的孿生妹妹梁曦。曉晨備受打擊，誓言要用餘生去追查妹妹死亡背後​​的真相。",
+    "popularity": 5.1108,
+    "poster_path": "/ePQXDStKhUBKilGPSR5lh2ffEWn.jpg",
+    "production_companies": [
+      {
+        "id": 134922,
+        "logo_path": "/cIYitZ5Gyr3hPcfxYk60kgEfec6.png",
+        "name": "Media Asia",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-10-12",
+        "episode_count": 24,
+        "id": 360206,
+        "name": "第 1 季",
+        "overview": "該劇講述了華裔女隊長魏曉晨帶領特警隊，搗破人口販賣集團基地，發現一具女性屍體，竟然是孿生妹妹梁曦，曉晨悲痛欲絕，發誓要用餘生追查妹妹被殺真相的故事。",
+        "poster_path": "/ePQXDStKhUBKilGPSR5lh2ffEWn.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      },
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.7,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Yuen Sing-kit",
+          "credit_id": "6528cc8481383101390ed354",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556829,
+          "known_for_department": "Acting",
+          "name": "周秀娜",
+          "original_name": "周秀娜",
+          "popularity": 1.7966,
+          "profile_path": "/8oPb6Ck8zEXRyMJKKQDlhP2YV1o.jpg",
+          "character": "Leung Hei/Wei Xiao Chen",
+          "credit_id": "6528cc8f700bf7013a5dcf0e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123648,
+          "known_for_department": "Acting",
+          "name": "黃浩然",
+          "original_name": "黃浩然",
+          "popularity": 1.6095,
+          "profile_path": "/wrs7gHK5Ykyae2okZbrQU9bgIKN.jpg",
+          "character": "Tu Wen Nuo",
+          "credit_id": "6528cc9b629b2c00ac600fdd",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2163709,
+          "known_for_department": "Acting",
+          "name": "朱鑑然",
+          "original_name": "朱鑑然",
+          "popularity": 1.5756,
+          "profile_path": "/cOGqlL930ErSCfoezdYnR7qPnCw.jpg",
+          "character": "Shen Fei Fei",
+          "credit_id": "6528ccd6fd63005d7a2dbe83",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "6528ccdefd63005d7b287d56",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1276972,
+          "known_for_department": "Acting",
+          "name": "關禮傑",
+          "original_name": "關禮傑",
+          "popularity": 2.0214,
+          "profile_path": "/9Xo1wdeyP62VYxcZ8fABYOMUAb1.jpg",
+          "character": "",
+          "credit_id": "6528cd0eea84c7012d6ef378",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "Long Shao",
+          "credit_id": "6528cd6b629b2c00ffef2331",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3050111,
+          "known_for_department": "Acting",
+          "name": "湯俊明",
+          "original_name": "湯俊明",
+          "popularity": 0.7019,
+          "profile_path": "/jB2apEwuRl72st7Mpx6sp6QVEtk.jpg",
+          "character": "Pan Guodong",
+          "credit_id": "6528cd7537806200ac5ac436",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2183001,
+          "known_for_department": "Acting",
+          "name": "李忠希",
+          "original_name": "李忠希",
+          "popularity": 0.5222,
+          "profile_path": "/wpdmDUvtGiY9Rxjv0Hq9AcSPoj8.jpg",
+          "character": "Dicky Wong",
+          "credit_id": "6528cd7eae6f09013ac9d247",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3853527,
+          "known_for_department": "Acting",
+          "name": "莫家淦",
+          "original_name": "莫家淦",
+          "popularity": 0.4751,
+          "profile_path": "/i2Ie6DNQ1aK5cTWFAhxfh0DYPTM.jpg",
+          "character": "KC",
+          "credit_id": "6528cd86629b2c00ac60103d",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "Zhong Zai",
+          "credit_id": "6528cd8e81383100fe3e2fd2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4021903,
+          "known_for_department": "Acting",
+          "name": "陳一天",
+          "original_name": "陳一天",
+          "popularity": 0.4212,
+          "profile_path": "/9lrSoHf3vrF5Il1I0sMtwPty534.jpg",
+          "character": "Su Jian Xing (Xingzai)",
+          "credit_id": "6528cdb0ea84c7012d6ef3b9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227807,
+          "known_for_department": "Acting",
+          "name": "張慧儀",
+          "original_name": "張慧儀",
+          "popularity": 2.0548,
+          "profile_path": "/hCJL1ReYdcoSKt9YAS989Vik0et.jpg",
+          "character": "",
+          "credit_id": "6528dc85629b2c00ac601707",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125103,
+          "known_for_department": "Acting",
+          "name": "文頌嫻",
+          "original_name": "文頌嫻",
+          "popularity": 2.092,
+          "profile_path": "/hCSVR85GSucnwUvsuq6M0jmTwMY.jpg",
+          "character": "",
+          "credit_id": "654cc91429383500c472f2fa",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4189563,
+          "known_for_department": "Acting",
+          "name": "劉沛蘅",
+          "original_name": "劉沛蘅",
+          "popularity": 0.3705,
+          "profile_path": "/jwapjpwxotkFOZisXyP9HpBqSjr.jpg",
+          "character": "Tracy",
+          "credit_id": "65739af5d5ffcb00e3666fef",
+          "order": 14
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3370178,
+          "known_for_department": "Directing",
+          "name": "洪金潑",
+          "original_name": "Paul Hong",
+          "popularity": 0.1087,
+          "profile_path": "/28TXjq0gY5k99colHa9M3uMxPS2.jpg",
+          "credit_id": "657385efcaab6d010b0feeed",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4256376,
+          "known_for_department": "Directing",
+          "name": "李文舜",
+          "original_name": "Lee Man Son",
+          "popularity": 0.1406,
+          "profile_path": "/uXci5we2fys5GaHZDzvj599X1Ct.jpg",
+          "credit_id": "6573873f55bc35011cf17546",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4420153,
+          "known_for_department": "Writing",
+          "name": "廖雨琦",
+          "original_name": "Liao Yu Qi",
+          "popularity": 0.0082,
+          "profile_path": null,
+          "credit_id": "657388a2c4f552014d9735fe",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4420154,
+          "known_for_department": "Writing",
+          "name": "蔣嘉昕",
+          "original_name": "Jiang Jia Xin",
+          "popularity": 0.0841,
+          "profile_path": null,
+          "credit_id": "6573896fcaab6d012c22a386",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4420159,
+          "known_for_department": "Writing",
+          "name": "謝依琦",
+          "original_name": "Xie Yi Qi",
+          "popularity": 0.0129,
+          "profile_path": null,
+          "credit_id": "65738a1055bc3500e284b0ab",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4420160,
+          "known_for_department": "Writing",
+          "name": "莊婉萍",
+          "original_name": "Zhuang Wan Ping",
+          "popularity": 0.0723,
+          "profile_path": null,
+          "credit_id": "65738b3fcaab6d00ad2ce79c",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt30343583",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 439308,
+      "tvrage_id": null,
+      "wikidata_id": "Q123370365",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "叠影狙击",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "疊影狙擊",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Dip Ying Jeui Gik",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Die Ying Ju Ji",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "叠影狙擊",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Shadow Sniper",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "RU",
+          "title": "Близнецы",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

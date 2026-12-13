@@ -1,0 +1,206 @@
+{
+  "canonical_series_id": 1201,
+  "title": "2026香港小姐競選決賽",
+  "english_title": "Miss Hong Kong Pageant 2026",
+  "normalized_key": "2026香港小姐競選決賽",
+  "md5": "c12a449eab2d098cd3423a55064c1fd0",
+  "matched": true,
+  "query": "Miss Hong Kong Pageant 2026",
+  "query_source": "english_title",
+  "tmdb_id": 332466,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iMlRosR141iWCZFfKo6vrda6YKP.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 332466,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港小姐湘遇記",
+        "overview": "",
+        "popularity": 0.5147,
+        "poster_path": "/lt12GhaREqTxG9B2MfJNxuekOVm.jpg",
+        "first_air_date": "2026-06-23",
+        "softcore": false,
+        "name": "香港小姐湘遇記",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/iMlRosR141iWCZFfKo6vrda6YKP.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-06-23",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "",
+    "id": 332466,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-07-07",
+    "last_episode_to_air": {
+      "id": 7712505,
+      "name": "第 3 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-07-07",
+      "episode_number": 3,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 332466,
+      "still_path": "/gWaXWPfruq6zTz54oAKWazDE250.jpg"
+    },
+    "name": "香港小姐湘遇記",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 3,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港小姐湘遇記",
+    "overview": "",
+    "popularity": 0.5147,
+    "poster_path": "/lt12GhaREqTxG9B2MfJNxuekOVm.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-06-23",
+        "episode_count": 3,
+        "id": 538002,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/lt12GhaREqTxG9B2MfJNxuekOVm.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617321,
+          "known_for_department": "Acting",
+          "name": "陳懿德",
+          "original_name": "Rachel Chan",
+          "popularity": 0.362,
+          "profile_path": "/njtmBv8Fvennwwe5vsXfZ2d4mWA.jpg",
+          "character": "",
+          "credit_id": "6a898ce3803607b4ad937661",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125775,
+          "known_for_department": "Acting",
+          "name": "湯盈盈",
+          "original_name": "湯盈盈",
+          "popularity": 1.6586,
+          "profile_path": "/uYXUs9v9r6zBO4RWwYiMzRtzYGg.jpg",
+          "character": "",
+          "credit_id": "6a898cf4de3a991ad48cff4c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3666795,
+          "known_for_department": "Acting",
+          "name": "黃嘉雯",
+          "original_name": "Carmaney Wong",
+          "popularity": 0.6746,
+          "profile_path": "/4eQUlgYtCC6plycyLm4ALQPCp3e.jpg",
+          "character": "",
+          "credit_id": "6a898d0762fbb2c852a10c74",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "香港小姐湘遇记",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "香港小姐湘遇記",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Miss Hong Kong Pageant 2026 Hunan Moments",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Miss Hong Kong Pageant 2026"
+}

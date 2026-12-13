@@ -1,0 +1,302 @@
+{
+  "canonical_series_id": 982,
+  "title": "O 記實錄",
+  "english_title": "The Criminal Investigator",
+  "normalized_key": "o記實錄",
+  "md5": "e5159e9a088c87a5949c063e84b847b4",
+  "matched": true,
+  "query": "O 記實錄",
+  "query_source": "title",
+  "tmdb_id": 33944,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vSK3hk8quUgMdrF4vVyLDjyGlG3.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 33944,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "O記實錄",
+        "overview": "《O 記實錄》是 1996 年香港電視廣播有限公司拍攝制作的警務紀實片，由戚其義監制，黃日華 、羅嘉良 、陳錦鴻、黎姿主演。",
+        "popularity": 19.1422,
+        "poster_path": "/gKC3GaNGHaIYYSAOYHRLP0mgYYR.jpg",
+        "first_air_date": "1995-07-03",
+        "softcore": false,
+        "name": "O 記實錄",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vSK3hk8quUgMdrF4vVyLDjyGlG3.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      44
+    ],
+    "first_air_date": "1995-07-03",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thecriminalinvestigator_103226/THE-CRIMINAL-INVESTIGATOR/",
+    "id": 33944,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1996-12-06",
+    "last_episode_to_air": {
+      "id": 1887811,
+      "name": "無頭女性殘肢",
+      "overview": "小弟與小芳在火葬場，時志淙與逸辰步至，志淙對小芳心存隔膜，小芳感失望！小弟捧著其兄之骨灰與小芳上計程車，怎料司機是 Teddy 假扮的，Teddy 將車駛上山路停下，將小弟打暈，小芳見狀即奪門而出，大叫救命！警方在屋村花槽發現女性殘肢，旋即又傳來陳雞之弟被襲，相信此聯串事件與 Teddy 有關。\n\n小弟記起旭生前曾畀過 Teddy 的相片自己睇，並謂他是殺死陳雞的兇手，小弟肯定襲擊自己的乃是 Teddy，之後才發現同行之小芳被 Teddy 擄去。志淙往方家安撫世賢、瑪莉倆老人家，總之一有消息，便會盡快與二人聯絡。\n\nTeddy 神秘失蹤，小芳又被其擄去，志淙因心急救人，不擇手段召黑幫上門迫刮料，家偉不滿，指摘 O 記大房及會議室變成散仔館，破壞 O 記形象，時電話響，家偉稱又發現一具無頭女性殘肢！\n\n認屍結果，志淙心中已認定乃小芳屍體！\n\n志淙認為小芳已經兇多吉少，深悔未曾表白愛意。日隆被內部調查科革職，家偉昔日的承諾已成泡影，志淙對家偉飽以老拳！\n\n志淙掏出證件、手扣和手鎗大力放下，家偉命他收回支鎗，時鎮洋與桂聞聲而至，稱情報科已查出 Teddy 的匿藏地點，命家偉領隊馬上出發拉人。家偉見揸車者正是無奈收回鎗的志淙；一心拘捕 Teddy 為小芳報仇！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1996-12-06",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 2,
+      "show_id": 33944,
+      "still_path": "/esDag9sw5w51qbBrGHTYZCrmzj1.jpg"
+    },
+    "name": "O 記實錄",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 52,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "O記實錄",
+    "overview": "《O 記實錄》是 1996 年香港電視廣播有限公司拍攝制作的警務紀實片，由戚其義監制，黃日華 、羅嘉良 、陳錦鴻、黎姿主演。",
+    "popularity": 19.1422,
+    "poster_path": "/gKC3GaNGHaIYYSAOYHRLP0mgYYR.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1996-12-08",
+        "episode_count": 1,
+        "id": 341024,
+        "name": "特別篇",
+        "overview": "資深警員王志淙被派當臥底，扮作專線小巴司機，欲引「拖地」光天明現身，其手下富貴仔提到帶志淙往見黑幫大佬楊兆慶，志淙上司張Sir感勢色不對欲終止計劃，豈料志淙立即高速駛走小巴。另一方面，O記陳Sir與手下亦正跟蹤兆慶，卻被志淙破壞計劃，氣憤不已。志淙本欲錄取兆慶與富貴仔等人之對話，卻不慎弄壞錄音機而不自知，被張Sir狠狠責備。\n\n何Sir與下屬開會，提議調志淙入O記，並著陳Sir照顧他，陳Sir甚感無奈。志淙與同袍林永泰一起行動，於餐廳外監視兆慶，突然二人見勢色不對，遂衝入餐廳了解，混亂中志淙雖槍傷兆慶，但仍給他逃脫了。\n\n志淙自知犯下大錯，遂帶永泰往銀行，欲申請樓宇按揭哄回其女友。另一方面，志淙向任職經理之女友Iris，查詢於Anna之垃圾搜出的提款單，二人驚訝發現Anna之戶口每月均有幾百萬進帳。\n\n志淙把銀行錄影帶取回警局，赫然發現好友家祥為內鬼，遂找家祥了解，並欲捉拿他歸案，時家祥苦苦哀求，志淙一時心軟。翌日，O記行動前開會，並已鎖定家祥為黑警。兆慶約家祥到澳門卡拉OK，商討再次打劫金行，時另一黑幫大佬胡超與手下到來找兆慶尋仇，家祥開槍殺胡超，他更致電報案室找Anna確認事實。\n\nAnna、兆慶等分別被捉回警署落口供，惟沒有大進展。家祥到桑拿房與兆慶講數，兩人一言不合，兆慶欲打電話報警，家祥見狀即開槍殺死他。兆慶出殯，警方需派出大量警力控制場面。志淙與女友Iris帶家祥之女外出散心，惟她知道志淙欲捉拿家祥，極度憤怒。永泰欲歸還名貴戒子給志淙，時家祥透過call機留口訊給志淙，二人即趕往長洲找家祥，豈料兩人甫抵碼頭便被黑社會圍堵，之後更於破屋內發生大槍戰，最後當然邪不勝正。",
+        "poster_path": "/pmFu6stx25yZU1bFxeaHUB6J0Zz.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1995-07-03",
+        "episode_count": 20,
+        "id": 129772,
+        "name": "O 記實錄 1",
+        "overview": "原來任職ＣＩＤ的王志淙（黃日華 飾）為人正直、膽大心細、屢破奇案；但也有其不好的一面，就是容易衝動、獨斷獨行，多次在行動置上級指示和同伴勸告於不顧。一次，與志淙情同手足的好友兼同事周家祥（李成昌 飾）為了要替好賭的女友還清高利債務，與匪幫勾結策劃武裝搶劫，案發被志淙親手緝拿歸案。\n\n志淙與Ｏ記年輕幹探林永泰（陳錦鴻 飾）因行事風格各異而結怨。真是不是冤家不聚頭，志淙調入Ｏ記後卻無獨有偶跟永泰編在了一組。專斷獨行的志淙與作風保守凡事照章行事的永泰，一開始兩人就火光四濺，相互埋怨。但經過一番相處，兩人都十分欣賞對方的執著和正義，於是成為了 O 記裏面撲滅罪案的一對最佳拍檔。",
+        "poster_path": "/v2mKzdlvz96CKtWfnTx8wbTMjZv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "1996-10-28",
+        "episode_count": 30,
+        "id": 129773,
+        "name": "O 記實錄 2",
+        "overview": "O 記督查王志淙（黃日華 飾）和上司陳桂（蔡國權 飾）結為搭檔，共同打擊罪惡，弘揚正義。然而，當王志淙出差歸來之時，卻發現陳桂已經離職，而接任陳桂成為自己搭檔的，竟然是平日裏就同自宿怨良多的國際刑警高級督察梁家偉（羅嘉良 飾），再加上他們同時喜歡上了名為方小芳（黎姿 飾）的美麗導遊小姐，彼此之間的關係更是水火不容，一場沒有硝煙的戰爭似乎正要拉開序幕。\n\n就在這個節骨眼上，王志淙的舊搭檔林永泰（陳錦鴻 飾）意外回歸，可是，此時的他亦麻煩纏身，陷入了感情漩渦之中無法自拔。罪犯們可沒有假期，繁華的大都市中，每時每刻都在發生著犯罪行動，人心渙散的 O 記能否再次齊心合力？",
+        "poster_path": "/2pz9aDt0AsH3X2dFlqM9RJufVA2.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548050,
+          "known_for_department": "Acting",
+          "name": "陳錦鴻",
+          "original_name": "陳錦鴻",
+          "popularity": 1.5551,
+          "profile_path": "/pUMJUtdpFutN7uHk7yPw11iwAbh.jpg",
+          "character": "",
+          "credit_id": "5e9410ac54508d001a180012",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "",
+          "credit_id": "5e94109dccb15f0013708ab6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 71655,
+          "known_for_department": "Acting",
+          "name": "黃日華",
+          "original_name": "黃日華",
+          "popularity": 1.6987,
+          "profile_path": "/9HooA3aF764XKYU8GUxO4P7v5gZ.jpg",
+          "character": "",
+          "credit_id": "5e9410722cde980012c54f1f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "",
+          "credit_id": "5e94107cca4f67001a81dc5e",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "马志良",
+          "credit_id": "621a2e70f1b571001b46a33b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407503,
+          "known_for_department": "Acting",
+          "name": "羅君左",
+          "original_name": "羅君左",
+          "popularity": 1.5164,
+          "profile_path": "/l8f7vZyR5BvbBBIbPt7W76UnbEJ.jpg",
+          "character": "Ray",
+          "credit_id": "621b0ad784591c001b7cf48f",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "62fb2459175051007f9116a2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395301,
+          "known_for_department": "Acting",
+          "name": "梁詠琳",
+          "original_name": "梁詠琳",
+          "popularity": 0.9515,
+          "profile_path": "/rbpcteGTPxJcqTch4dndnSYNUlM.jpg",
+          "character": "",
+          "credit_id": "642a91c8ac8e6b0077847953",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0ddhnzp",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "O记实录1995",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Criminal Investigator",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Bão Táp Loan Tể",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

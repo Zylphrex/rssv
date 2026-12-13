@@ -1,0 +1,385 @@
+{
+  "canonical_series_id": 1117,
+  "title": "東張西望",
+  "english_title": "Scoop",
+  "normalized_key": "東張西望",
+  "md5": "a5d6ba8fd01609c50c3c3a523cc99f71",
+  "matched": true,
+  "query": "東張西望",
+  "query_source": "title",
+  "tmdb_id": 203599,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aCiXh5QX6bg0BtpFEBXKaZYScB4.jpg",
+        "genre_ids": [
+          10763,
+          10764,
+          99
+        ],
+        "id": 203599,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "東張西望",
+        "overview": "《東張西望》星期一至日，緊貼追蹤社會大事、趣聞逸事，並報道娛樂圈最新動態、藝人消息，以及劇集宣傳和花絮。「今日突發」環節為大家追蹤即日熱門新聞；專題環節，深入探討大眾關心的時事、社會及民生問題，並訪問相關的專家。",
+        "popularity": 27.0632,
+        "poster_path": "/qo6y0XvSBlKM3XCbYVdcR3a6qyQ.jpg",
+        "first_air_date": "2005-06-06",
+        "softcore": false,
+        "name": "東張西望",
+        "vote_average": 7.2,
+        "vote_count": 13
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/aCiXh5QX6bg0BtpFEBXKaZYScB4.jpg",
+    "created_by": [
+      {
+        "id": 4098216,
+        "credit_id": "647e00b1cf4b8b00e2d6d6e1",
+        "name": "Cheung Ka-Ling",
+        "original_name": "Cheung Ka-Ling",
+        "gender": 0,
+        "profile_path": "/WMT60pH8rNeRwwz8960TSjIMWc.jpg"
+      }
+    ],
+    "episode_run_time": [
+      30
+    ],
+    "first_air_date": "2005-06-06",
+    "genres": [
+      {
+        "id": 10763,
+        "name": "新闻"
+      },
+      {
+        "id": 10764,
+        "name": "真人秀"
+      },
+      {
+        "id": 99,
+        "name": "纪录"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/scoop_37/Scoop/",
+    "id": 203599,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-03-09",
+    "last_episode_to_air": {
+      "id": 8080921,
+      "name": "第 68 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-03-09",
+      "episode_number": 68,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 22,
+      "show_id": 203599,
+      "still_path": null
+    },
+    "name": "東張西望",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 5773,
+    "number_of_seasons": 22,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "東張西望",
+    "overview": "《東張西望》星期一至日，緊貼追蹤社會大事、趣聞逸事，並報道娛樂圈最新動態、藝人消息，以及劇集宣傳和花絮。「今日突發」環節為大家追蹤即日熱門新聞；專題環節，深入探討大眾關心的時事、社會及民生問題，並訪問相關的專家。",
+    "popularity": 27.0632,
+    "poster_path": "/qo6y0XvSBlKM3XCbYVdcR3a6qyQ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-06-06",
+        "episode_count": 150,
+        "id": 296569,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/7FM72iwfcMIJDNLPWF59iXT81hZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2006-01-02",
+        "episode_count": 258,
+        "id": 296572,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2007-01-01",
+        "episode_count": 261,
+        "id": 296573,
+        "name": "第 3 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2008-01-01",
+        "episode_count": 262,
+        "id": 296574,
+        "name": "第 4 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2009-01-01",
+        "episode_count": 261,
+        "id": 296575,
+        "name": "第 5 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 5,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2010-01-01",
+        "episode_count": 261,
+        "id": 296576,
+        "name": "第 6 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 6,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2011-01-03",
+        "episode_count": 260,
+        "id": 296577,
+        "name": "第 7 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 7,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2012-01-02",
+        "episode_count": 261,
+        "id": 296578,
+        "name": "第 8 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 8,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2013-01-01",
+        "episode_count": 261,
+        "id": 296579,
+        "name": "第 9 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 9,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2014-01-01",
+        "episode_count": 261,
+        "id": 296580,
+        "name": "第 10 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 10,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2015-01-01",
+        "episode_count": 261,
+        "id": 296581,
+        "name": "第 11 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 11,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2016-03-30",
+        "episode_count": 261,
+        "id": 296582,
+        "name": "第 12 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 12,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-04-03",
+        "episode_count": 260,
+        "id": 296583,
+        "name": "第 13 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 13,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2018-01-01",
+        "episode_count": 261,
+        "id": 296584,
+        "name": "第 14 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 14,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2019-01-01",
+        "episode_count": 348,
+        "id": 296585,
+        "name": "第 15 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 15,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-01-01",
+        "episode_count": 366,
+        "id": 296586,
+        "name": "第 16 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 16,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-01-01",
+        "episode_count": 365,
+        "id": 296587,
+        "name": "第 17 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 17,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2022-01-02",
+        "episode_count": 365,
+        "id": 296588,
+        "name": "第 18 季",
+        "overview": "",
+        "poster_path": "/4TODNmZREV7s81H5q38r5OJG8i8.jpg",
+        "season_number": 18,
+        "vote_average": 10.0
+      },
+      {
+        "air_date": "2023-01-01",
+        "episode_count": 361,
+        "id": 320179,
+        "name": "第 19 季",
+        "overview": "",
+        "poster_path": "/igorJbrMl3JK4C7ggWi026djepz.jpg",
+        "season_number": 19,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2024-01-01",
+        "episode_count": 360,
+        "id": 369492,
+        "name": "第 20 季",
+        "overview": "",
+        "poster_path": "/uqRqvMkkOMlWbzvIVYKSa9Uj66G.jpg",
+        "season_number": 20,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2025-01-01",
+        "episode_count": 1,
+        "id": 555661,
+        "name": "第 21 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 21,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2026-01-01",
+        "episode_count": 68,
+        "id": 555662,
+        "name": "第 22 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 22,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "News",
+    "vote_average": 7.2,
+    "vote_count": 13,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 268429,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

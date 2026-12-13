@@ -1,0 +1,183 @@
+{
+  "canonical_series_id": 1384,
+  "title": "林子祥葉蒨文與你相約到白頭",
+  "english_title": "George Lam & Sally Yeh - Duet for Life",
+  "normalized_key": "林子祥葉蒨文與你相約到白頭",
+  "md5": "79bcb8269dca5c9910fc60321e4183c1",
+  "matched": true,
+  "query": "林子祥葉蒨文與你相約到白頭",
+  "query_source": "title",
+  "tmdb_id": 305323,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hXuM9INMOQ9dE99qouIo0GbMSjz.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 305323,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "林子祥叶倩文与你相约到白头",
+        "overview": "",
+        "popularity": 1.4793,
+        "poster_path": "/1JYQ6U9RAZ9w3vdx5J6thFapQxk.jpg",
+        "first_air_date": "2025-09-21",
+        "softcore": false,
+        "name": "林子祥叶倩文与你相约到白头",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hXuM9INMOQ9dE99qouIo0GbMSjz.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      32
+    ],
+    "first_air_date": "2025-09-21",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/tc/programme/georgelamsallyyehduetforlife_144173/%E6%9E%97%E5%AD%90%E7%A5%A5%E8%91%89%E8%92%A8%E6%96%87%E8%88%87%E4%BD%A0%E7%9B%B8%E7%B4%84%E5%88%B0%E7%99%BD%E9%A0%AD/",
+    "id": 305323,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-09-21",
+    "last_episode_to_air": {
+      "id": 6671347,
+      "name": "第 1 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-09-21",
+      "episode_number": 1,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 305323,
+      "still_path": "/c7JGpZgJAnvZyS5cRXKyn6KhQtr.jpg"
+    },
+    "name": "林子祥叶倩文与你相约到白头",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 1,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "林子祥叶倩文与你相约到白头",
+    "overview": "",
+    "popularity": 1.4793,
+    "poster_path": "/1JYQ6U9RAZ9w3vdx5J6thFapQxk.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-09-21",
+        "episode_count": 1,
+        "id": 484253,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/1JYQ6U9RAZ9w3vdx5J6thFapQxk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26744,
+          "known_for_department": "Acting",
+          "name": "林子祥",
+          "original_name": "林子祥",
+          "popularity": 1.6944,
+          "profile_path": "/z79xTcEYa7ECWem7TQTZNP3pXi6.jpg",
+          "character": "",
+          "credit_id": "6911cca07548b11554c05efb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67046,
+          "known_for_department": "Acting",
+          "name": "葉蒨文",
+          "original_name": "葉蒨文",
+          "popularity": 2.1843,
+          "profile_path": "/4v85VbkXJZsRBrDwEM4yZENGkBY.jpg",
+          "character": "",
+          "credit_id": "6911ccaadc4f028746a0cbc3",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

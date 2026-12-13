@@ -1,0 +1,392 @@
+{
+  "canonical_series_id": 68,
+  "title": "變色龍",
+  "english_title": "Chameleon",
+  "normalized_key": "變色龍",
+  "md5": "20e096b3033f49e942996ae8e296e608",
+  "matched": true,
+  "query": "變色龍",
+  "query_source": "title",
+  "tmdb_id": 107978,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/104YDUQrChcTAdvPCMAeN7dAbeM.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 107978,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "變色龍",
+        "overview": "鄺志立（潘志文飾）、賀昇（劉志榮飾）及程啟聰（劉緯民飾）三人為鄰居，感情要好，而啟聰之妹程望棣（馬敏兒飾）更仰慕著志立。\n\n三人投身社會，志立成了律師，一心維持公義；賀昇當上警察，包娼庇賭，變得不擇手段；啟聰則際遇缺佳，鬱鬱不得志，幸得志立之妹鄺潔雲（蔡瓊輝飾）默默支持他，兩人更結為夫婦，惜婚後生活並不美滿。三人各有際遇，卻仍保持友好關係，直至志立發現賀昇害死其未婚妻林硯梅（魏秋樺飾），二人反目成仇。\n\n志立矢志報仇，不惜利用啟聰以蒐集賀昇的罪證，誓要與賀昇鬥到至死方休。",
+        "popularity": 13.9164,
+        "poster_path": "/8V6prDHJocqYoYDKSUTEeZAmyAl.jpg",
+        "first_air_date": "1978-08-07",
+        "softcore": false,
+        "name": "變色龍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dIIW3XF3iBhJoJGiRbESJSDagqi.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 198207,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "新變色龍",
+        "overview": "賀升（劉志榮飾）得以減刑出獄，可是廉政公署仍以貪汙罪將其送上法庭。鄺志立（潘志文飾）不計前嫌，為賀升打贏了官司。鄺、賀、程三家人重歸於好。\n\n此是 1978《變色龍》的續集，李兆熊總監制，潘志文主演，再演鄺志立。",
+        "popularity": 9.6463,
+        "poster_path": "/yFtgGNxMPcmLzkERDuGFSmRNrGY.jpg",
+        "first_air_date": "1979-08-06",
+        "softcore": false,
+        "name": "新變色龍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x5dcIxVupoYKhJYzKL5FLPQ1Bkq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 54016,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "97變色龍",
+        "overview": "為回應九七香港主權回歸而特別製作的長篇寫實劇集《97 變色龍》，全面揭示香港人回歸前的心裏變化，突顯出現代人為求名利，不惜犧牲人性、出賣至親等種種劣行。\n\n故事由一宗轟動全城的爭產事件掀開序幕，粵劇紅伶靚少馮德昌（羅家寶）的年輕妻子藍碧梅（謝雪心）與情夫何銘希（劉永）的陰謀奪去昌的產業，昌雖及時得悉，欲挽回之際卻已慢了一步，昌人財兩失，心臟病發，危在旦夕. . . . . .",
+        "popularity": 7.2556,
+        "poster_path": "/zAv2ygyymbMJWsOVDZ6GaBjUP4f.jpg",
+        "first_air_date": "1997-05-12",
+        "softcore": false,
+        "name": "97變色龍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/104YDUQrChcTAdvPCMAeN7dAbeM.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1978-08-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/chameleon_110967/",
+    "id": 107978,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1978-11-24",
+    "last_episode_to_air": {
+      "id": 2491881,
+      "name": "第 80 集",
+      "overview": "鄺志立、賀昇與程啟聰一起成長，感情要好。三人投身社會後各有際遇，卻仍保持友好關係，直至志立發現賀昇害死其未婚妻林硯梅，二人反目成仇。志立矢志報仇，不惜利用啟聰以蒐集賀昇的罪證，誓要與賀昇鬥到至死方休。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1978-11-24",
+      "episode_number": 80,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 107978,
+      "still_path": null
+    },
+    "name": "變色龍",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 80,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "變色龍",
+    "overview": "鄺志立（潘志文飾）、賀昇（劉志榮飾）及程啟聰（劉緯民飾）三人為鄰居，感情要好，而啟聰之妹程望棣（馬敏兒飾）更仰慕著志立。\n\n三人投身社會，志立成了律師，一心維持公義；賀昇當上警察，包娼庇賭，變得不擇手段；啟聰則際遇缺佳，鬱鬱不得志，幸得志立之妹鄺潔雲（蔡瓊輝飾）默默支持他，兩人更結為夫婦，惜婚後生活並不美滿。三人各有際遇，卻仍保持友好關係，直至志立發現賀昇害死其未婚妻林硯梅（魏秋樺飾），二人反目成仇。\n\n志立矢志報仇，不惜利用啟聰以蒐集賀昇的罪證，誓要與賀昇鬥到至死方休。",
+    "popularity": 13.9164,
+    "poster_path": "/8V6prDHJocqYoYDKSUTEeZAmyAl.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1978-08-07",
+        "episode_count": 80,
+        "id": 160002,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/kNrkdDHsYSaPDlK6MiMX0HCB9ZZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1772642,
+          "known_for_department": "Acting",
+          "name": "潘志文",
+          "original_name": "潘志文",
+          "popularity": 1.5425,
+          "profile_path": "/s8gWIlOq9sfnSQufNdZydpkkdvK.jpg",
+          "character": "",
+          "credit_id": "5fa233995a5ed000394d802e",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2826498,
+          "known_for_department": "Acting",
+          "name": "劉緯民",
+          "original_name": "Ricky Lau Wai-Man",
+          "popularity": 0.405,
+          "profile_path": "/bkBetZGoIJtBINO9kkQLIx9hZqo.jpg",
+          "character": "",
+          "credit_id": "5fa233ab3a96500038aefe4a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1346976,
+          "known_for_department": "Acting",
+          "name": "劉志榮",
+          "original_name": "David Lau",
+          "popularity": 0.8303,
+          "profile_path": "/4HxauNpFfZvMRYnKPRu1J8giYUV.jpg",
+          "character": "",
+          "credit_id": "5fa233bc3a9650003bae7c65",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2593843,
+          "known_for_department": "Acting",
+          "name": "馬敏兒",
+          "original_name": "Iris Ma Man-Yee",
+          "popularity": 0.768,
+          "profile_path": "/44qwp7Pg9t0z6b7SOYW2ChicVbh.jpg",
+          "character": "",
+          "credit_id": "648703e2e2726000c9319ba2",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1587925,
+          "known_for_department": "Acting",
+          "name": "蔡瓊輝",
+          "original_name": "蔡瓊輝",
+          "popularity": 1.294,
+          "profile_path": "/yhIW29DWIAO1Nu6FZQIOUbSnhhv.jpg",
+          "character": "",
+          "credit_id": "6487040ed2b209010c1a4097",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1615858,
+          "known_for_department": "Acting",
+          "name": "魏秋樺",
+          "original_name": "魏秋樺",
+          "popularity": 1.7011,
+          "profile_path": "/hTL1xg40jaUBF5aQbJAOSCfKBo3.jpg",
+          "character": "",
+          "credit_id": "6487042ae375c0011c80e3b8",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127410,
+          "known_for_department": "Acting",
+          "name": "余安安",
+          "original_name": "余安安",
+          "popularity": 1.659,
+          "profile_path": "/3k3q31QUY7uvvY28end5Pl1jBF5.jpg",
+          "character": "",
+          "credit_id": "68c062d11f905b767f9c101e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1199358,
+          "known_for_department": "Acting",
+          "name": "鄧碧雲",
+          "original_name": "鄧碧雲",
+          "popularity": 1.5136,
+          "profile_path": "/ll0IeCRUWagLZBlLcjIaSJd5vcW.jpg",
+          "character": "",
+          "credit_id": "68c062ded9be0cdf3698d0a1",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1331008,
+          "known_for_department": "Acting",
+          "name": "李月清",
+          "original_name": "Lee Yuet-Ching",
+          "popularity": 0.3212,
+          "profile_path": "/a9A9jftrtex67LcxOax7uFWXS4w.jpg",
+          "character": "",
+          "credit_id": "68c062e9f4fc744e5198c488",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1593065,
+          "known_for_department": "Acting",
+          "name": "唐若青",
+          "original_name": "Tong Yeuk-Ching",
+          "popularity": 0.2319,
+          "profile_path": "/mhPvXPFoCBGbCD9SBzOVUYVVc4n.jpg",
+          "character": "",
+          "credit_id": "68c062f6bce7b2a2989c0f04",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2922834,
+          "known_for_department": "Acting",
+          "name": "淩文海",
+          "original_name": "Ling Man-Hoi",
+          "popularity": 0.5163,
+          "profile_path": "/wOTD9qhmKDI7eEyUfoPSfN5SBUJ.jpg",
+          "character": "",
+          "credit_id": "68c06301a6058281d71f5c5a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240040,
+          "known_for_department": "Acting",
+          "name": "張瑛",
+          "original_name": "Cheung Ying",
+          "popularity": 0.6433,
+          "profile_path": "/rHdgBhRllo5kMzlmBKRInjXoxHq.jpg",
+          "character": "",
+          "credit_id": "68c06317575a1efdb59bce9d",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1158860,
+          "known_for_department": "Directing",
+          "name": "吳回",
+          "original_name": "Ng Wui",
+          "popularity": 0.6606,
+          "profile_path": "/hQBfr8ls8F9svgF08ppWcX4ZVRd.jpg",
+          "character": "",
+          "credit_id": "68c063287adab25efd9bd34b",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2275048,
+          "known_for_department": "Acting",
+          "name": "吳永森",
+          "original_name": "吳永森",
+          "popularity": 0.6178,
+          "profile_path": "/38cfwZlEs5rGaUikQKYjaisfjW9.jpg",
+          "character": "",
+          "credit_id": "6a8e9bb3198570f086c36d29",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 575514,
+          "known_for_department": "Acting",
+          "name": "邵音音",
+          "original_name": "邵音音",
+          "popularity": 0.9932,
+          "profile_path": "/zZIYtH3LiC6JXUKRQYxKGVtwdZv.jpg",
+          "character": "",
+          "credit_id": "6a8e9bdd6d794e0c16c8578e",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

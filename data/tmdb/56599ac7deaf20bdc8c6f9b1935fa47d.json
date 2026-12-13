@@ -1,0 +1,320 @@
+{
+  "canonical_series_id": 822,
+  "title": "甜言蜜語",
+  "english_title": "Speech Of Silence",
+  "normalized_key": "甜言蜜語",
+  "md5": "56599ac7deaf20bdc8c6f9b1935fa47d",
+  "matched": true,
+  "query": "甜言蜜語",
+  "query_source": "title",
+  "tmdb_id": 7479,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sIycasBDxFMGboZtWvUYpDMirvW.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 7479,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "甜言蜜語",
+        "overview": "唐棠 (徐子珊飾) 年幼時遭逢意外，導致左邊耳聽力完全失去，右邊耳聽力僅餘三成，但並沒有自怨自艾，反而憑著過人的努力和開朗豁達的性格，加上後父齊勝的悉心扶助，終克服了聽障，培養出比正常人更懂得用心聆聽別人説話的性格。棠雖有聽障，但有讀唇的天份，更善於模仿各種聲音，棠長大後在配音領班高明 (於洋飾) 引薦下向配音界發展。在摸索配音路途上，遇上新入行的梁啟言 (馬國明飾)，卻由此產生一段刻骨銘心的關係。\n\n言生父梁錦波當年曾貴為配音皇帝，但波生性風流，十多年前為了情婦，加上缺下巨債，拋妻棄子而去。言母大受打擊，投靠開粉麵廠的外公張勤。數年後言母鬱鬱而終，在言心目中留下一道永不磨滅的傷口。言長大後因讀書成績一般，便幫外公打理「張添壽粉麵廠」。言遺傳了父親愛説話的特點，口甜舌滑、愛説笑話，對各種聲音更十分敏感，又善於模仿聲音和效果，但為免外公不快，只好一直把興趣隱瞞，暗中替當音效領班的姑姐梁麗茹擔任業餘音效員，而勤最亦終肯讓言在配音界大展拳腳。\n\n此時，言父親波突然再現，茹赫見波這位昔日配音皇帝，已是風光不再，因氣門受損喪失配音能力，潦倒堪憐，故摒棄前嫌，把波帶回家中及公司，言拒絕相認，覺得跟波一起，是對亡母的一種羞辱，加上外公勤身體抱恙，言毅然拋棄配音工作，重回粉麵廠為外公打理生意。波自知有愧，加上配音間各人處處針對波，波意興闌珊下請辭。棠力邀波到父親的大牌檔打工，波無處容身，只好接受棠的好意。及後經棠、茹幫助，言、波父子冰釋前嫌。",
+        "popularity": 5.0507,
+        "poster_path": "/qPoHjvJCnA3wsEQvGKSDCiKz7w7.jpg",
+        "first_air_date": "2008-06-23",
+        "softcore": false,
+        "name": "甜言蜜語",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3NZ7FpYrE0Y0of8sbqlhfVBcyHw.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 224663,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "口説き文句は決めている",
+        "overview": "在建築事務所的銷售部工作的佐伯香羽（北香那）工作能幹被後輩仰慕，卻喜歡沉浸在將食物和戀愛結合在一起的妄想世界中。這裏有與她分享唐突到來的對拉麵的慾望的薰（曾野舜太）、吵架時為她買喜歡的布丁來鬨她的裕（ALOHA）、女友感冒時煮粥照顧的直生（KAI）、帶著疲勞回家後發現為自己做了燉菜等待自己的天音（鹽崎太智）、以及和友人以上戀人未滿的朔（古川毅）一起去吃定食縮短了兩人的距離。",
+        "popularity": 1.0801,
+        "poster_path": "/anY9n1P4Q5cA3peBct3Xa0u83AC.jpg",
+        "first_air_date": "2023-04-12",
+        "softcore": false,
+        "name": "甜言蜜語已決定",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sIycasBDxFMGboZtWvUYpDMirvW.jpg",
+    "created_by": [
+      {
+        "id": 2064082,
+        "credit_id": "659750225907de0e4063c380",
+        "name": "徐遇安",
+        "original_name": "徐遇安",
+        "gender": 2,
+        "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2008-06-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/speechofsilence0002_114648/Speech-Of-Silence/",
+    "id": 7479,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-07-18",
+    "last_episode_to_air": {
+      "id": 387961,
+      "name": "少娜為愛刻意説謊",
+      "overview": "少娜為得到啟言的愛，雖得悉檢驗結果説腫瘤是良性後仍訛稱是惡性，更提出要啟言陪她到美國醫治。啟言到張友家替他修理電腦時，張友説出如啟言成行便等於答應與少娜交往，令他大感難為。醫生通知唐棠腦中瘀血已散去，唐棠滿懷希望安排重整耳蝸手術。幾經努力後張友令家怡接受自己，兩人終成情侶。\n\nKiKi 與家怡重遇，兩人冰釋前嫌，KiKi 更邀她加入自己開設的時裝店成為股東，家怡欣然答應。張俊服刑完畢歸家，獲家人衷心的歡迎，張俊更答應洗心革面，要求在麵廠由初級員工重新做起。張友被升為廠長助理後，他竟因過分愛惜面子不肯公開與家怡關係；家怡與 KiKi 合謀，令張友以為張俊與家怡復合，令他酢意大生。因領班工作令應酬過多的尚風失聲，最後被辭退；尚風浪子回頭向太太認錯，卻剛遇上慧喬作動。唐棠手術完成，對來探訪的啟言與少娜説手術成功，已回復部分聽力。\n\n少娜探望準備出院的唐棠，卻發現她根本聽不見聲音，手術成功只是為了讓啟言安心偕少娜赴美。啟言得知真相後，為了阻止唐棠離港到山區當義工，他竟使出了變聲技巧……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-07-18",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 7479,
+      "still_path": null
+    },
+    "name": "甜言蜜語",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "甜言蜜語",
+    "overview": "唐棠 (徐子珊飾) 年幼時遭逢意外，導致左邊耳聽力完全失去，右邊耳聽力僅餘三成，但並沒有自怨自艾，反而憑著過人的努力和開朗豁達的性格，加上後父齊勝的悉心扶助，終克服了聽障，培養出比正常人更懂得用心聆聽別人説話的性格。棠雖有聽障，但有讀唇的天份，更善於模仿各種聲音，棠長大後在配音領班高明 (於洋飾) 引薦下向配音界發展。在摸索配音路途上，遇上新入行的梁啟言 (馬國明飾)，卻由此產生一段刻骨銘心的關係。\n\n言生父梁錦波當年曾貴為配音皇帝，但波生性風流，十多年前為了情婦，加上缺下巨債，拋妻棄子而去。言母大受打擊，投靠開粉麵廠的外公張勤。數年後言母鬱鬱而終，在言心目中留下一道永不磨滅的傷口。言長大後因讀書成績一般，便幫外公打理「張添壽粉麵廠」。言遺傳了父親愛説話的特點，口甜舌滑、愛説笑話，對各種聲音更十分敏感，又善於模仿聲音和效果，但為免外公不快，只好一直把興趣隱瞞，暗中替當音效領班的姑姐梁麗茹擔任業餘音效員，而勤最亦終肯讓言在配音界大展拳腳。\n\n此時，言父親波突然再現，茹赫見波這位昔日配音皇帝，已是風光不再，因氣門受損喪失配音能力，潦倒堪憐，故摒棄前嫌，把波帶回家中及公司，言拒絕相認，覺得跟波一起，是對亡母的一種羞辱，加上外公勤身體抱恙，言毅然拋棄配音工作，重回粉麵廠為外公打理生意。波自知有愧，加上配音間各人處處針對波，波意興闌珊下請辭。棠力邀波到父親的大牌檔打工，波無處容身，只好接受棠的好意。及後經棠、茹幫助，言、波父子冰釋前嫌。",
+    "popularity": 5.0507,
+    "poster_path": "/qPoHjvJCnA3wsEQvGKSDCiKz7w7.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-06-23",
+        "episode_count": 20,
+        "id": 17667,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/na1Wm0Ao1y7eCvbVBuqU175qCDv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "",
+          "credit_id": "52578c96760ee36aaa68ee58",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Leung Kai-yin",
+          "credit_id": "52578c96760ee36aaa68ee68",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "",
+          "credit_id": "52578c96760ee36aaa68ee78",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233134,
+          "known_for_department": "Acting",
+          "name": "姚嘉妮",
+          "original_name": "姚嘉妮",
+          "popularity": 1.0183,
+          "profile_path": "/sD5qYXN5baVObX1Q9xPgZhI8BmK.jpg",
+          "character": "",
+          "credit_id": "52578c96760ee36aaa68ee88",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 131256,
+          "known_for_department": "Acting",
+          "name": "徐子珊",
+          "original_name": "徐子珊",
+          "popularity": 1.6499,
+          "profile_path": "/d1YkPN0x4o46Jz7ws5WowWgOoW8.jpg",
+          "character": "",
+          "credit_id": "65975120a698cf787143a065",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1192984,
+          "known_for_department": "Acting",
+          "name": "黃智賢",
+          "original_name": "黃智賢",
+          "popularity": 2.0724,
+          "profile_path": "/yhL5DLBZv4BQIWIZQROvoNGyZuw.jpg",
+          "character": "",
+          "credit_id": "65975136a698cf717743a114",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 94076,
+          "known_for_department": "Acting",
+          "name": "苑瓊丹",
+          "original_name": "苑瓊丹",
+          "popularity": 4.9763,
+          "profile_path": "/cuFctctF42GLEO6gdggVU24xkMs.jpg",
+          "character": "",
+          "credit_id": "6597513da698cf787143a071",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 119438,
+          "known_for_department": "Acting",
+          "name": "于洋",
+          "original_name": "于洋",
+          "popularity": 1.7524,
+          "profile_path": "/pGGvdzpuMfIXD545mHG6sayaZu2.jpg",
+          "character": "",
+          "credit_id": "65975152726fb145deab2268",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1133980,
+          "known_for_department": "Acting",
+          "name": "劉丹",
+          "original_name": "劉丹",
+          "popularity": 3.7226,
+          "profile_path": "/gEmCCnMg9GvskUPSuGQA3ae8irk.jpg",
+          "character": "",
+          "credit_id": "6597515a5cc11d783d7d443b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "",
+          "credit_id": "659751625cc11d79097d2e07",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04cvskd",
+      "freebase_id": "/en/speech_of_silence",
+      "tvdb_id": 239811,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

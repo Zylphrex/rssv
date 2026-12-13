@@ -1,0 +1,184 @@
+{
+  "canonical_series_id": 1321,
+  "title": "凍冰冰去旅行",
+  "english_title": "Taiwan Hot Spots",
+  "normalized_key": "凍冰冰去旅行",
+  "md5": "a9e901c627c56fde1b8e2ee100fe52c3",
+  "matched": true,
+  "query": "凍冰冰去旅行",
+  "query_source": "title",
+  "tmdb_id": 335460,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ioOP5fTsIAxxcVxXTqgbz2zyxMd.jpg",
+        "genre_ids": [],
+        "id": 335460,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "冻冰冰去旅行",
+        "overview": "",
+        "popularity": 0.4779,
+        "poster_path": "/yjVKOfeF0AKHfH1mOa7PFz466HI.jpg",
+        "first_air_date": "2021-12-24",
+        "softcore": false,
+        "name": "冻冰冰去旅行",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ioOP5fTsIAxxcVxXTqgbz2zyxMd.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2021-12-24",
+    "genres": [],
+    "homepage": "",
+    "id": 335460,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2022-02-04",
+    "last_episode_to_air": {
+      "id": 7816206,
+      "name": "第 7 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-02-04",
+      "episode_number": 7,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 335460,
+      "still_path": null
+    },
+    "name": "冻冰冰去旅行",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 7,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "冻冰冰去旅行",
+    "overview": "",
+    "popularity": 0.4779,
+    "poster_path": "/yjVKOfeF0AKHfH1mOa7PFz466HI.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2021-12-24",
+        "episode_count": 7,
+        "id": 544353,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3562150,
+          "known_for_department": "Acting",
+          "name": "余思霆",
+          "original_name": "余思霆",
+          "popularity": 0.4138,
+          "profile_path": "/x6GbqUKe6oxKdFdofBsCl5aNwmn.jpg",
+          "character": "",
+          "credit_id": "6aaba468547e80b0a8326645",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4027222,
+          "known_for_department": "Acting",
+          "name": "梁凱晴",
+          "original_name": "梁凱晴",
+          "popularity": 0.3738,
+          "profile_path": "/kwWuAIPLVgcPyq8zQkWl72viZ5m.jpg",
+          "character": "",
+          "credit_id": "6aaba480ed0aedf467326662",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4024395,
+          "known_for_department": "Acting",
+          "name": "宋婭彤",
+          "original_name": "Chelsea Ng",
+          "popularity": 0.0923,
+          "profile_path": "/tqSN52mlilYOwWonnREDyTFNP99.jpg",
+          "character": "",
+          "credit_id": "6aaba48971d0dc053238024a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 6484187,
+          "known_for_department": "Acting",
+          "name": "姜宇夫",
+          "original_name": "姜宇夫",
+          "popularity": 0.0184,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "6aaba49093e3a644f345f2e3",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "凍冰冰去旅行",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Taiwan Hot Spots",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

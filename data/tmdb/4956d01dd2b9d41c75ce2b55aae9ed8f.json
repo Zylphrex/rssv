@@ -1,0 +1,449 @@
+{
+  "canonical_series_id": 330,
+  "title": "旁观者",
+  "english_title": "The Spectator",
+  "normalized_key": "旁观者",
+  "md5": "4956d01dd2b9d41c75ce2b55aae9ed8f",
+  "matched": true,
+  "query": "旁观者",
+  "query_source": "title",
+  "tmdb_id": 234218,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/41Mc79pMBMrnmxPFhA8KwYv7Jjw.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 234218,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "旁觀者",
+        "overview": "女警姚自如對周遭的聲音、光影，甚至他人的情緖感受都特別敏感，憑此天賦解開兇案的迷思。如私下一臉“高冷”，甚少與人建立緊密關係，在旁人眼中，她是城市裏的“旁觀者”。“兔子洞”店長王覓希希望每位食客能暫時拋開生活壓力，放鬆心情享受“小確幸”。希的臉上永遠掛著一抹微笑，他喜歡聽客人的故事，卻從不分享自己的故事。如查案時往往把情緖和感受投放進去，每當如與希閒聊後，有結未解的情緖便得以舒緩，久而久之兩人癒見投契。此時出現了兩宗兇殺案，受害者生前都是曾間接令親人死亡的“旁觀者”。如覺得兇手是同一人，決意要將聯環兇手拘捕。然而，調查癒深，如便癒能感受兇手的內心，甚至拉近與“他”的關係，使她陷入矛盾中⋯⋯如能否抑壓內心情緖，親手拘捕真兇 。",
+        "popularity": 3.7409,
+        "poster_path": "/quAYVs1CCM4wVYHtZGPTaF9Sza4.jpg",
+        "first_air_date": "2023-09-06",
+        "softcore": false,
+        "name": "旁觀者",
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/41Mc79pMBMrnmxPFhA8KwYv7Jjw.jpg",
+    "created_by": [
+      {
+        "id": 4256376,
+        "credit_id": "64f931b2a8b2ca00ac8a52e5",
+        "name": "李文舜",
+        "original_name": "Lee Man Son",
+        "gender": 2,
+        "profile_path": "/uXci5we2fys5GaHZDzvj599X1Ct.jpg"
+      },
+      {
+        "id": 2422025,
+        "credit_id": "6ac37642e24d7a00344557d0",
+        "name": "葉鎮輝",
+        "original_name": "葉鎮輝",
+        "gender": 2,
+        "profile_path": "/3oRDFLhyDOIgoqMIQqeNOFVGwk8.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2023-09-06",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/thespectator_139405/%E6%97%81%E8%A7%80%E8%80%85",
+    "id": 234218,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2023-09-26",
+    "last_episode_to_air": {
+      "id": 4707668,
+      "name": "自如沉醉於幻想世界",
+      "overview": "(大結局) 自如一覺醒來，跟浚祈成功拘捕「鼠尾草殺手」，並與覓希結為夫婦過著幸福生活，怎料……警方釋出「Rabbit Cave」的閉路電視片段，指覓希對自如施打毒針，自如開槍打傷覓希才得以保命。自如重返現場用高敏感能力調查，終明白覓希的用意。覓希成為通緝犯，竟對大昇下毒手，更拍下視頻發送豫採文，採文趕去救大昇，覓希竟把採文拉入海裏……自如得悉覓希的位置，趕到欲救覓希，卻眼看著覓希沉入海底……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2023-09-26",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 234218,
+      "still_path": "/hyT3zVaiBsuDjxcNEVEDA2osNso.jpg"
+    },
+    "name": "旁觀者",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "旁觀者",
+    "overview": "女警姚自如對周遭的聲音、光影，甚至他人的情緖感受都特別敏感，憑此天賦解開兇案的迷思。如私下一臉“高冷”，甚少與人建立緊密關係，在旁人眼中，她是城市裏的“旁觀者”。“兔子洞”店長王覓希希望每位食客能暫時拋開生活壓力，放鬆心情享受“小確幸”。希的臉上永遠掛著一抹微笑，他喜歡聽客人的故事，卻從不分享自己的故事。如查案時往往把情緖和感受投放進去，每當如與希閒聊後，有結未解的情緖便得以舒緩，久而久之兩人癒見投契。此時出現了兩宗兇殺案，受害者生前都是曾間接令親人死亡的“旁觀者”。如覺得兇手是同一人，決意要將聯環兇手拘捕。然而，調查癒深，如便癒能感受兇手的內心，甚至拉近與“他”的關係，使她陷入矛盾中⋯⋯如能否抑壓內心情緖，親手拘捕真兇 。",
+    "popularity": 3.7409,
+    "poster_path": "/quAYVs1CCM4wVYHtZGPTaF9Sza4.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2023-09-06",
+        "episode_count": 20,
+        "id": 355721,
+        "name": "第 1 季",
+        "overview": "該劇講述了女警姚自如和“兔子洞”店長王覓希在追查一系列聯環兇殺案的過程中，發現彼此的秘密和感情的故事。",
+        "poster_path": "/hrMGU4Bq57JpdS8crobfe7hjxze.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1123831,
+          "known_for_department": "Acting",
+          "name": "周柏豪",
+          "original_name": "周柏豪",
+          "popularity": 1.5378,
+          "profile_path": "/yhCcx2GXlIhrppiVW6vkbmIiNRX.jpg",
+          "character": "Wong Mik-hei",
+          "credit_id": "64f81b98e0ca7f00cbe763bc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 937492,
+          "known_for_department": "Acting",
+          "name": "王敏奕",
+          "original_name": "王敏奕",
+          "popularity": 1.5803,
+          "profile_path": "/uepYc6W6FJUbGMfDdyiorFi4aqg.jpg",
+          "character": "Yiu Chi-yue",
+          "credit_id": "64f81ba05f2b8d00c434f5c4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 590921,
+          "known_for_department": "Acting",
+          "name": "連詩雅",
+          "original_name": "連詩雅",
+          "popularity": 1.2232,
+          "profile_path": "/reQP5suIoILSYxYnscQdjTZdleV.jpg",
+          "character": "",
+          "credit_id": "64f81ba5ffc9de0138ea7770",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1263928,
+          "known_for_department": "Acting",
+          "name": "吳若希",
+          "original_name": "吳若希",
+          "popularity": 1.2315,
+          "profile_path": "/tTmNIuXf4DP2yxv4ZPeDUPtMWGa.jpg",
+          "character": "",
+          "credit_id": "64f81babffc9de0138ea7777",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2671663,
+          "known_for_department": "Acting",
+          "name": "馬貫東",
+          "original_name": "馬貫東",
+          "popularity": 1.2689,
+          "profile_path": "/b2O04lOj4oyeZBTIZEf5fEpysiq.jpg",
+          "character": "",
+          "credit_id": "64f8c457e0ca7f00cbe79ac0",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2392425,
+          "known_for_department": "Acting",
+          "name": "羅天宇",
+          "original_name": "Joey Law",
+          "popularity": 0.6762,
+          "profile_path": "/njwnfhrrhXLZ2ELqasYVCIeQZzO.jpg",
+          "character": "",
+          "credit_id": "64f8c475e0ca7f00ec89fd63",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 555909,
+          "known_for_department": "Acting",
+          "name": "黃嘉樂",
+          "original_name": "黃嘉樂",
+          "popularity": 1.2169,
+          "profile_path": "/sMQ6xjQeDpyAnFtjBTZ47sIGnpA.jpg",
+          "character": "",
+          "credit_id": "64f8c48de0ca7f010de706d8",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853495,
+          "known_for_department": "Acting",
+          "name": "尹詩沛",
+          "original_name": "尹詩沛",
+          "popularity": 0.6213,
+          "profile_path": "/7SIepYUyvsQCLALOXSqWsPz4lYr.jpg",
+          "character": "",
+          "credit_id": "64f8c4bdffc9de00ac4fb03b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2485202,
+          "known_for_department": "Acting",
+          "name": "謝東閔",
+          "original_name": "謝東閔",
+          "popularity": 0.7855,
+          "profile_path": "/hAss7mUbKaZt4kfVH6msXS2EMhm.jpg",
+          "character": "",
+          "credit_id": "64f8c4cc5f2b8d00abcc93b0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3626790,
+          "known_for_department": "Acting",
+          "name": "阮政峰",
+          "original_name": "阮政峰",
+          "popularity": 0.604,
+          "profile_path": "/nM1s3tBkZxcWovvSPS4iHHZp8Za.jpg",
+          "character": "",
+          "credit_id": "64f8c4d34ccc501865b24125",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3957277,
+          "known_for_department": "Acting",
+          "name": "丁樂鍶",
+          "original_name": "Janice Ting",
+          "popularity": 0.3247,
+          "profile_path": "/tp2DGbx1NMP73Mniw575VGGrTln.jpg",
+          "character": "",
+          "credit_id": "64f8c508e0ca7f010de706f2",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3617303,
+          "known_for_department": "Acting",
+          "name": "利穎怡",
+          "original_name": "利穎怡",
+          "popularity": 0.5741,
+          "profile_path": "/vwtHYFAp9vwCOTFHRsQq7AGy9qu.jpg",
+          "character": "",
+          "credit_id": "64f8c52fe0ca7f010de706f9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1836712,
+          "known_for_department": "Acting",
+          "name": "杜大偉",
+          "original_name": "杜大偉",
+          "popularity": 0.4553,
+          "profile_path": "/fIe7uoYBRRNwVDWqOy4repkYpUQ.jpg",
+          "character": "",
+          "credit_id": "64f8c53f8e20c50cd62a6470",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1824850,
+          "known_for_department": "Acting",
+          "name": "周志康",
+          "original_name": "周志康",
+          "popularity": 0.9053,
+          "profile_path": "/vn2krqtTBqFPIWElJ4yfUD1wtVg.jpg",
+          "character": "",
+          "credit_id": "64f8c554ffc9de0138eabef0",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "",
+          "credit_id": "64f8c5764ccc501868da5718",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3692444,
+          "known_for_department": "Acting",
+          "name": "郭柏姸",
+          "original_name": "郭柏姸",
+          "popularity": 1.1437,
+          "profile_path": "/ubp7PTb0IqNbxmOr4Tcdgmbo5x9.jpg",
+          "character": "",
+          "credit_id": "64f8c5878e20c50cd62a648a",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853733,
+          "known_for_department": "Acting",
+          "name": "蔡嘉欣",
+          "original_name": "蔡嘉欣",
+          "popularity": 0.3744,
+          "profile_path": "/cQWyaRZYVojJdCOxjoeTsvTRQVA.jpg",
+          "character": "",
+          "credit_id": "64f8c5a833a37600abb4db18",
+          "order": 16
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4256376,
+          "known_for_department": "Directing",
+          "name": "李文舜",
+          "original_name": "Lee Man Son",
+          "popularity": 0.1406,
+          "profile_path": "/uXci5we2fys5GaHZDzvj599X1Ct.jpg",
+          "credit_id": "64f81b7b8e20c50cd4223c80",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2422025,
+          "known_for_department": "Production",
+          "name": "葉鎮輝",
+          "original_name": "葉鎮輝",
+          "popularity": 0.4429,
+          "profile_path": "/3oRDFLhyDOIgoqMIQqeNOFVGwk8.jpg",
+          "credit_id": "6ac376aa67bbdccba82f3176",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt14962344",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 442335,
+      "tvrage_id": null,
+      "wikidata_id": "Q109926349",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Spectator",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "旁觀者",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Kẻ Bàng Qua",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

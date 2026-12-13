@@ -1,0 +1,350 @@
+{
+  "canonical_series_id": 637,
+  "title": "蓋世豪俠",
+  "english_title": "The Final Combat",
+  "normalized_key": "蓋世豪俠",
+  "md5": "233260d081f6b9e3ab10c4617d1db969",
+  "matched": true,
+  "query": "蓋世豪俠",
+  "query_source": "title",
+  "tmdb_id": 35238,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tLuXCFUYIiH4HwqhoMCJWOvJy1.jpg",
+        "genre_ids": [
+          35,
+          10759
+        ],
+        "id": 35238,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "蓋世豪俠",
+        "overview": "古峯和段海皆是蒼穹派弟子，因為盜取了極樂神功的秘籍，古峯保住了段海，自己卻被逐出師門。為了報答古峯，段海收養了他的兒子古玉樓，對其悉心教導，段海待古玉樓之好，甚至超過了待他的親生兒子段飛。\n\n一晃眼數年過去，古玉樓和段飛都成長為了壯碩的青年，然而兩人的個性卻截然相反。古玉樓個性桀驁不馴，自高自大，唯我獨尊，為了達到目的不擇手段，更為了稱霸武林而修煉邪派武功，最終淪落至走火入魔的境地。段飛儘管淡泊名利，只想過安穩生活，卻屢屢被捲入江湖的紛爭之中，自己的父親更是死在了古玉樓的手上，段飛決心替父報仇。",
+        "popularity": 7.5959,
+        "poster_path": "/2KyJSLZuqA75vOuTDa9qJ41z6G3.jpg",
+        "first_air_date": "1989-04-03",
+        "softcore": false,
+        "name": "蓋世豪俠",
+        "vote_average": 7.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 88152,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "蓋世豪俠",
+        "overview": "《蓋世豪俠》是香港電視廣播有限公司拍攝製作，劉家豪、李力持執導，周星馳、藍洁瑛、吳鎮宇、羅慧娟、吳孟達等主演的古裝武俠劇集，全劇共30集。\n\n該劇講述了浪蕩子段飛，本是江湖名門正派的領頭羊“穹蒼派”掌門人的兒子，但他卻對功夫以及江湖恩冤毫無興趣，反而喜歡做生意。但最終他還是捲入了一場兄弟之間以及正邪之間的生死搏鬥。",
+        "popularity": 0.0672,
+        "poster_path": "/7FWjBONghhA0lcp2Ic40MKtYdU5.jpg",
+        "first_air_date": "1989-04-01",
+        "softcore": false,
+        "name": "蓋世豪俠",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/tLuXCFUYIiH4HwqhoMCJWOvJy1.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "1989-04-03",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/finalcombatthe_116052/The-Final-Combat/",
+    "id": 35238,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-05-12",
+    "last_episode_to_air": {
+      "id": 2032358,
+      "name": "玉樓殺雪雁",
+      "overview": "李珠與二孃終忍受不住，乘玉樓為兒子擺彌月宴時，混上穹蒼山搶救雪雁，並合力將樓子搶走。\n\n玉樓窮追雪雁不捨，雪雁恐兒子演變為玉樓的接班人，遂狠心將樓子拋下山崖，令玉樓大受刺激，一怒之下將雪雁打死。\n\n雪雁含笑而逝，臨死前，向二孃説出原已將兒子偷龍轉鳳，託付二孃尋回兒子後，代為撫養成人。\n\n玉樓獲悉段飛到極樂神洞練武，乘他與極樂老人閉關練功時，故意襲擊二人。其後段飛練功有成時，發現老人已虛脱而死，增添他對玉樓痛恨之情。\n\n玉樓乘機擄走飛子，迫段飛與他決一死戰，令李珠大為擔心，竟欲上穹蒼山搶回兒子，被段飛勸止。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-05-12",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 35238,
+      "still_path": null
+    },
+    "name": "蓋世豪俠",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "蓋世豪俠",
+    "overview": "古峯和段海皆是蒼穹派弟子，因為盜取了極樂神功的秘籍，古峯保住了段海，自己卻被逐出師門。為了報答古峯，段海收養了他的兒子古玉樓，對其悉心教導，段海待古玉樓之好，甚至超過了待他的親生兒子段飛。\n\n一晃眼數年過去，古玉樓和段飛都成長為了壯碩的青年，然而兩人的個性卻截然相反。古玉樓個性桀驁不馴，自高自大，唯我獨尊，為了達到目的不擇手段，更為了稱霸武林而修煉邪派武功，最終淪落至走火入魔的境地。段飛儘管淡泊名利，只想過安穩生活，卻屢屢被捲入江湖的紛爭之中，自己的父親更是死在了古玉樓的手上，段飛決心替父報仇。",
+    "popularity": 7.5959,
+    "poster_path": "/2KyJSLZuqA75vOuTDa9qJ41z6G3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-04-03",
+        "episode_count": 30,
+        "id": 139357,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/hRM4lgrzGofHhku8XDVGy4VmLrk.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57607,
+          "known_for_department": "Acting",
+          "name": "周星馳",
+          "original_name": "周星馳",
+          "popularity": 4.5349,
+          "profile_path": "/vCCyAspvQDFmOB2SJj0X7Wr2gil.jpg",
+          "character": "Duen Fei",
+          "credit_id": "65595696d4fe04011b930544",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63584,
+          "known_for_department": "Acting",
+          "name": "吳鎮宇",
+          "original_name": "吳鎮宇",
+          "popularity": 4.755,
+          "profile_path": "/2cMYExGHQcpXequsSTHktyDUyUI.jpg",
+          "character": "Duen Yuk Lau",
+          "credit_id": "5e0975dd6c19ea001175da51",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "Ku Yim Yeung / Ku Fung",
+          "credit_id": "67ebab14b6dc9e0a877aa263",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1361817,
+          "known_for_department": "Acting",
+          "name": "羅慧娟",
+          "original_name": "羅慧娟",
+          "popularity": 1.5167,
+          "profile_path": "/uEZCTKgW4CTO0ALAhzAZUfKVgXt.jpg",
+          "character": "Lee Ju",
+          "credit_id": "5e0975d71684f700139b5e80",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87945,
+          "known_for_department": "Acting",
+          "name": "藍潔瑛",
+          "original_name": "藍潔瑛",
+          "popularity": 1.9724,
+          "profile_path": "/tqJ5ALlLY6AGsbQrVuptyzFvhXO.jpg",
+          "character": "Suet An",
+          "credit_id": "5e0975e81684f700159b4fc5",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "Duen Hoi",
+          "credit_id": "67ebab67b0a9ac74158bf3b2",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Chin Man Lei",
+          "credit_id": "67ebab9b03babdced27ab33f",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1135378,
+          "known_for_department": "Acting",
+          "name": "杜麗莎",
+          "original_name": "杜麗莎",
+          "popularity": 1.1389,
+          "profile_path": "/euY8raVYghh4Gy3sxxYErt6Ll1F.jpg",
+          "character": "Wong Po Yi Leung",
+          "credit_id": "67ebabbb03babdced27ab34b",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "Lan",
+          "credit_id": "67ebabcc49700881fcfb16ce",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "67ebbc0d58e0aa2338fb07f0",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365073,
+          "known_for_department": "Writing",
+          "name": "張華標",
+          "original_name": "張華標",
+          "popularity": 0.5551,
+          "profile_path": "/tNe5LCb3wXdudhBP3aj7ocOyoDr.jpg",
+          "credit_id": "67ebbc36d9981fda187aa9e4",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0386944",
+      "freebase_mid": "/m/080k951",
+      "freebase_id": "/en/final_combat",
+      "tvdb_id": 279905,
+      "tvrage_id": null,
+      "wikidata_id": "Q5449365",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Gai shi hao xia",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Koi saai ho haap",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Final Combat",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Cái Thế Hào Hiệp",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "KR",
+          "rating": "15"
+        }
+      ]
+    }
+  }
+}

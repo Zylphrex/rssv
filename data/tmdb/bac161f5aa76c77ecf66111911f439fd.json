@@ -1,0 +1,414 @@
+{
+  "canonical_series_id": 462,
+  "title": "陀槍師姐2021",
+  "english_title": "Armed Reaction 2021",
+  "normalized_key": "陀槍師姐2021",
+  "md5": "bac161f5aa76c77ecf66111911f439fd",
+  "matched": true,
+  "query": "陀槍師姐2021",
+  "query_source": "title",
+  "tmdb_id": 4957,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sbgbFnkO4wuzo15zUKQEVUU6MQe.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 4957,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "陀槍師姐",
+        "overview": "陳三元自小就受叔叔小生影響，大學畢業後便當上了警察，是個陀槍女警。表現出色調到了“掃黃組”，但上司程峯一直對她有性別歧視，好勝的她一直爭取好表現。期間她認識了當文職的朱素娥，人稱娥姐。娥姐原本有一個幸福的家庭，後來離婚了不得不也做一個陀槍女警。\n\n接著娥姐也認識了小生，與小生成為了一對鬥氣冤家，後來竟然變成了情侶。而三元與程峯經過一段相處後互相瞭解了許多，成為了好朋友。令三元想不到的是自己竟然喜歡上了程峯……",
+        "popularity": 41.9953,
+        "poster_path": "/aejI54MbyaslHbr7nQOW7NSrqQA.jpg",
+        "first_air_date": "1998-07-06",
+        "softcore": false,
+        "name": "陀槍師姐",
+        "vote_average": 8.2,
+        "vote_count": 9
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/sbgbFnkO4wuzo15zUKQEVUU6MQe.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1998-07-06",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/armedreaction0004_125190/ARMED-REACTION/",
+    "id": 4957,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-03-05",
+    "last_episode_to_air": {
+      "id": 6333287,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-03-05",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 5,
+      "show_id": 4957,
+      "still_path": null
+    },
+    "name": "陀槍師姐",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 154,
+    "number_of_seasons": 5,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "陀槍師姐",
+    "overview": "陳三元自小就受叔叔小生影響，大學畢業後便當上了警察，是個陀槍女警。表現出色調到了“掃黃組”，但上司程峯一直對她有性別歧視，好勝的她一直爭取好表現。期間她認識了當文職的朱素娥，人稱娥姐。娥姐原本有一個幸福的家庭，後來離婚了不得不也做一個陀槍女警。\n\n接著娥姐也認識了小生，與小生成為了一對鬥氣冤家，後來竟然變成了情侶。而三元與程峯經過一段相處後互相瞭解了許多，成為了好朋友。令三元想不到的是自己竟然喜歡上了程峯……",
+    "popularity": 41.9953,
+    "poster_path": "/aejI54MbyaslHbr7nQOW7NSrqQA.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1998-07-06",
+        "episode_count": 20,
+        "id": 129808,
+        "name": "陀槍師姐",
+        "overview": "三元自小受小叔小生影響，大學畢業後即投身警界，做其陀槍女警，因而認識了當文職的師姐娥。娥已婚，加入警隊只因高薪厚職。娥滿以為自己幸福美滿，不料丈夫竟有婚外情。娥傷心欲絕，離婚後為了生活，轉當配槍女警，以求升職。此時，娥結識了小生，二人由鬥氣冤家漸漸變成愛侶！三元表現出色，獲調往“反色情組”，跟辦事嚴謹的程峯合作，二人意見分歧，時有衝突，幸最終化敵為友，成為好“兄弟”。其後元驚覺自己愛上了峯，但當二人走在一起時，元又突然卻步。",
+        "poster_path": "/nDTmUjq36rGuuzcBNaUSHgEF6aT.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2000-05-29",
+        "episode_count": 32,
+        "id": 129809,
+        "name": "陀槍師姐 II",
+        "overview": "陳小生與朱素娥成為了熱戀的情侶。但娥姐因上一段失敗婚姻的關係，對婚姻失去了信心，想用一年的時間考察小生的表現。娥姐的表現越來越出色，很快她升為了沙展，領導一隊男子漢執行任務，也遇到了前所未有的挫折，因此十分希望小生能夠有積極的表現，待經濟穩定後託付終生給小生。同時，被娥姐逼得太緊的小生認識了一位美麗的鄰居沈翹。生性獨立的沈翹與小生相當投契，更主動向小生示愛，小生與娥姐之間的感情經歷起了考驗……至於陳三元與程鋒結為了夫妻，但同樣要強的兩人婚後產生了很多衝突，工作上兩人也有很多分歧，三元於是申請了調職。夫妻倆聚少離多，寂寞難耐的程鋒竟與一名酒吧裏認識的女郎發生了一夜情，三元得知後決定與程鋒分居。與程鋒拗氣的三元冒險追查一宗有關色魔的案件，不慎落入歹徒魔掌…",
+        "poster_path": "/zKmGArduFs2agLJJ8UWZ74DIO7t.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2001-07-09",
+        "episode_count": 32,
+        "id": 129810,
+        "name": "陀槍師姐 III",
+        "overview": "陳三元晉升為見習督察，被調到了交通部。初為上司的她嚴於律己之外，對下屬也有十分高的要求，因此三元很容易與下屬發生磨擦，與剛進入交通部的衞英姿也合不來。自小受父親衞英雄的影響，英姿一直很喜歡風馳電掣。在一次追捕飛車黨的過程中，面對狡猾的飛車黨幸得英姿精湛的車技，與三元一起將飛車黨繩之於法，二人更冰釋前嫌，成為了工作上的好拍檔。由於三元一直忙碌工作，忽略了丈夫與兒女，丈夫程鋒開始時也是十分體諒的，但隨後面對三元的變本加厲，夫妻倆只好分局收場。但他們在工作中還是有很多合作的機會，而他們的女兒正好在一次械劫案中被歹徒挾持做人質了，面對年幼的女兒，二人合力拯救了女兒。英姿被上司誤以為飛車而被調到陳小生所帶領的特遣隊，小生與英姿都覺得對方是自己的剋星，常常鬥氣。後來英姿在失意的時候得到了小生的多番安慰，漸漸培養出了感情，但此時父親英雄卻嫌棄小生比英姿大很多而反對這段戀情，兩人的關係進退兩難…",
+        "poster_path": "/vgEuzAsQHBxtSTyRTiUDmYudDKT.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2004-02-16",
+        "episode_count": 40,
+        "id": 129811,
+        "name": "陀槍師姐 IV",
+        "overview": "感情穩定的特遣組高級督察陳小生與衞英姿終於確立了情侶關係。可英姿把重心都放在了事業上，希望爭取機會晉升為督查。然而小生多年來一直渴望生兒育女的家庭生活，兩人矛盾不斷。而重案組警司鄺梓鍵的出現，更讓兩人的關係陷入危機。接二連三發生的衝突與誤會，讓兩人還是分開了。這時，法證科主任方晴走入了小生的內心。陳三元再度身懷六甲，丈夫程峯在事業上也有了新的突破，升職為總督查，一切都在為迎接這個新生命做著準備。然而肆意擴張勢力的黑幫“洪英社”日益猖獗，一場警匪大戰蓄勢待發。《陀槍師姐 IV》是香港無線電視制作的時裝警匪電視劇的第四部，由香港 TVB 金牌警匪劇監制鄺業生執導。自 1998 年至 2004 年共播出四部，本部劇集中除了繼續起用歐陽震華、蔡少芬、魏駿傑及滕麗名等原班人馬外，還有林文龍、蒙嘉慧、張慧儀及麥包等人加入。",
+        "poster_path": "/cZuVds3vVBhveM3DgyJNhU2SSDM.jpg",
+        "season_number": 4,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2021-01-25",
+        "episode_count": 30,
+        "id": 462311,
+        "name": "陀槍師姐 2021",
+        "overview": "《陀槍師姐 2021》是由企鵝影視、香港無線電視聯合出品，方駿釗監制，宣萱、陳豪、滕麗名、羅子溢、許紹雄、洪永城、鄧佩儀、鄭俊弘等主演的香港電視劇。於 2021 年 1 月 25 日在香港翡翠台播出，並在騰訊視頻同步播出",
+        "poster_path": "/7eIWBAeqnQHHSrx9LSgAu5fHtos.jpg",
+        "season_number": 5,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.2,
+    "vote_count": 9,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 230777,
+          "known_for_department": "Acting",
+          "name": "宣萱",
+          "original_name": "宣萱",
+          "popularity": 2.8976,
+          "profile_path": "/wiDMvdXT6Ab3YJoAK8q6GJ3lYIe.jpg",
+          "character": "戴安娜",
+          "credit_id": "685bd766c7413effd5043552",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "蒙汉森",
+          "credit_id": "685bd7548966536179c9cfb2",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "陈三元",
+          "credit_id": "6376ad745b2f4700d582174b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "刘达华",
+          "credit_id": "685bd78860fe99e8ffc9cf8e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1496386,
+          "known_for_department": "Acting",
+          "name": "鄧佩儀",
+          "original_name": "鄧佩儀",
+          "popularity": 1.2948,
+          "profile_path": "/uy8LUiXjSBVuabihsmz7H84BRKC.jpg",
+          "character": "许千盈",
+          "credit_id": "685bd77c1101b579e8e42ff2",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "韦展超",
+          "credit_id": "685bd79294c4e5790ee42f58",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "张耀忠",
+          "credit_id": "685bd7a671c18ef3f8814830",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2415152,
+          "known_for_department": "Acting",
+          "name": "鄭俊弘",
+          "original_name": "鄭俊弘",
+          "popularity": 1.0121,
+          "profile_path": "/22Rr9nfwGPRUv7Gw2XFhv1iTXPJ.jpg",
+          "character": "程百强",
+          "credit_id": "685bd7afc62b9b1b652ca7b8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 108831,
+          "known_for_department": "Acting",
+          "name": "海俊傑",
+          "original_name": "海俊傑",
+          "popularity": 1.075,
+          "profile_path": "/tdmYExDYvgtSnHVChV6NXYqmEwQ.jpg",
+          "character": "梁兆希",
+          "credit_id": "685bd7bbef97f1939106f2c2",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4011360,
+          "known_for_department": "Acting",
+          "name": "關曜儁",
+          "original_name": "關曜儁",
+          "popularity": 0.5137,
+          "profile_path": "/et7Hpsf1ebd7VYi5rj4JJ6mfzJZ.jpg",
+          "character": "吴丹基",
+          "credit_id": "685bd7c8a856b1d57306f3a7",
+          "order": 9
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2463792,
+          "known_for_department": "Creator",
+          "name": "方駿釗",
+          "original_name": "方駿釗",
+          "popularity": 0.5128,
+          "profile_path": "/wRGYwV7RsgAEKhkZe0PzsQGfyhR.jpg",
+          "credit_id": "68733844327a052ea4542240",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3394457,
+          "known_for_department": "Writing",
+          "name": "冼少玲",
+          "original_name": "冼少玲",
+          "popularity": 0.05,
+          "profile_path": null,
+          "credit_id": "6873384e47d59a896aa97ef6",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1069020,
+          "known_for_department": "Writing",
+          "name": "蔡婷婷",
+          "original_name": "蔡婷婷",
+          "popularity": 0.5731,
+          "profile_path": null,
+          "credit_id": "68733863fc7d856bb6a985b6",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11463680",
+      "freebase_mid": "/m/02r51z5",
+      "freebase_id": "/en/armed_reaction_ii",
+      "tvdb_id": 252255,
+      "tvrage_id": null,
+      "wikidata_id": "Q4793038",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "陀枪师姐",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "陀枪师姐2021",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "陀枪师姐 第5季 2021",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Tuo qiang shi jie",
+          "type": "mandarin"
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "陀槍師姐",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Armed Reaction",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

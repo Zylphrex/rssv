@@ -1,0 +1,285 @@
+{
+  "canonical_series_id": 1200,
+  "title": "8點直樂 VIURIETY",
+  "english_title": "VIURIETY",
+  "normalized_key": "8點直樂viuriety",
+  "md5": "bcbef22f1a31f4da51a4d545a99d601c",
+  "matched": true,
+  "query": "8點直樂 VIURIETY",
+  "query_source": "title",
+  "tmdb_id": 323142,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4Pt7c4ZmdjDRC4WDY4yaveKh1wf.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 323142,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "8 點直樂 VIURIETY",
+        "overview": "《8 點直樂 VIURIETY》為 ViuTV 全新 1.5 小時綜藝延時直節播節目，包含現場觀眾的節目，集娛樂、資訊、遊戲等不同元素於一身，送上多元而精彩的綜藝環節！每晚主持、藝員及嘉賓傾力演出，還有豐富獎金獎品送給全港觀眾！而 MIRROR、COLLAR、ERROR 等成員更會準備特別環節，務求與大家共渡可能是最有玩味性的綜藝時光！",
+        "popularity": 10.7847,
+        "poster_path": "/8ef663fBsdvzBnJgqqZKyUhhMyy.jpg",
+        "first_air_date": "2026-05-18",
+        "softcore": false,
+        "name": "8 點直樂 VIURIETY",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/4Pt7c4ZmdjDRC4WDY4yaveKh1wf.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-18",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/viuriety",
+    "id": 323142,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-08-27",
+    "last_episode_to_air": {
+      "id": 7807624,
+      "name": "Play Hard Night - 主持盡玩畢業大典",
+      "overview": "盡玩之夜功德圓滿，全體主持變身嘉賓，「骨灰級」主持 Brian 娟姐放飛自我，米媽阿 Gi 玩到傻，昔日遊戲全面加料由頭笑到尾，八萬 Jackpot 觀眾能否拎返屋企?",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-08-27",
+      "episode_number": 74,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 71,
+      "season_number": 1,
+      "show_id": 323142,
+      "still_path": "/iuXBBPc1QLF9wz7ubfuu0RYKIU0.jpg"
+    },
+    "name": "8 點直樂 VIURIETY",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 74,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "8 點直樂 VIURIETY",
+    "overview": "《8 點直樂 VIURIETY》為 ViuTV 全新 1.5 小時綜藝延時直節播節目，包含現場觀眾的節目，集娛樂、資訊、遊戲等不同元素於一身，送上多元而精彩的綜藝環節！每晚主持、藝員及嘉賓傾力演出，還有豐富獎金獎品送給全港觀眾！而 MIRROR、COLLAR、ERROR 等成員更會準備特別環節，務求與大家共渡可能是最有玩味性的綜藝時光！",
+    "popularity": 10.7847,
+    "poster_path": "/8ef663fBsdvzBnJgqqZKyUhhMyy.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-05-18",
+        "episode_count": 74,
+        "id": 517561,
+        "name": "第 1 季",
+        "overview": "《8點直樂 VIURIETY》為 ViuTV 全新 1.5 小時綜藝延時直節播節目，包含現場觀眾的節目，集娛樂、資訊、遊戲等不同元素於一身，送上多元而精彩的綜藝環節！每晚主持、藝員及嘉賓傾力演出，還有豐富獎金獎品送給全港觀眾！而 MIRROR、COLLAR、ERROR 等成員更會準備特別環節，務求與大家共渡可能是最有玩味性的綜藝時光！",
+        "poster_path": "/8ef663fBsdvzBnJgqqZKyUhhMyy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3035681,
+          "known_for_department": "Acting",
+          "name": "許博文",
+          "original_name": "許博文",
+          "popularity": 1.0133,
+          "profile_path": "/g9zoUtQBIRgYonast0N5cbMmU3v.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f0a0ea0ba368338cdc2",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3047460,
+          "known_for_department": "Acting",
+          "name": "駱振偉",
+          "original_name": "駱振偉",
+          "popularity": 1.0453,
+          "profile_path": "/ba7185vQ34idyYu1b3b2NjJ82uX.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f1bb01b1be776a95ba1",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f2a958ea5cd0ddfa92b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f41d16b4374828dd20f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4517427,
+          "known_for_department": "Acting",
+          "name": "黃奕晨",
+          "original_name": "黃奕晨",
+          "popularity": 0.3274,
+          "profile_path": "/8lgdEpLzQRvkJRd7Kg8fBDytvcR.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f51875721989330c822",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4719846,
+          "known_for_department": "Acting",
+          "name": "練美娟",
+          "original_name": "練美娟",
+          "popularity": 0.408,
+          "profile_path": "/yG6venn5dAKOcvMawFt2IwoHBjH.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f611a3124d952e2bd69",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3631434,
+          "known_for_department": "Acting",
+          "name": "沈殷怡",
+          "original_name": "沈殷怡",
+          "popularity": 0.5169,
+          "profile_path": "/jfeJUkjVMMXP1wuomEpbCrSSDoI.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f6fd047e4b6cae2bc72",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4066991,
+          "known_for_department": "Acting",
+          "name": "李昭南",
+          "original_name": "Mishy Fish",
+          "popularity": 0.2962,
+          "profile_path": "/w0JvM0yfEqejNBwg06mETFLF7uO.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f7d9237483e2fe2bd3e",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631335,
+          "known_for_department": "Acting",
+          "name": "陳俞希",
+          "original_name": "陳俞希",
+          "popularity": 0.7522,
+          "profile_path": "/viTgykljLli7lChOWlRx4Zr0E74.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f8923f50234239707cf",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2051713,
+          "known_for_department": "Acting",
+          "name": "蔡宛珊",
+          "original_name": "Sarika Choy",
+          "popularity": 0.3215,
+          "profile_path": "/nkKGhS4oKHZlExkJvO9IV6eKjCu.jpg",
+          "character": "self",
+          "credit_id": "6a0e5f962e3c504c9f8dd1ca",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

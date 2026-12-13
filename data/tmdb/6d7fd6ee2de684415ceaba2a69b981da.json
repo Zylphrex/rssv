@@ -1,0 +1,398 @@
+{
+  "canonical_series_id": 1056,
+  "title": "還來得及再愛你",
+  "english_title": "Love in Time",
+  "normalized_key": "還來得及再愛你",
+  "md5": "6d7fd6ee2de684415ceaba2a69b981da",
+  "matched": true,
+  "query": "還來得及再愛你",
+  "query_source": "title",
+  "tmdb_id": 90596,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hpLzqAqXsIeVXTxEspxh5ubJPzx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 90596,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "還來得及再愛你",
+        "overview": "故事中 24 歲的男主角 Roy（唐禹哲 飾），為一段傷逝的愛情守護 200 年。這個在鄉村長大的年輕人，曾經經歷巨變：全村人，包括他心愛的人都被惡魔殺死、獨剩他一個人被一位吸血鬼男爵 George（尹子維 飾）救回活著，卻心如冰封；心痛，卻哭不出來。直至遇上生命力強、積極面對人生的女主角樂晞嵐（詩雅 飾），温熱的愛情，不經不覺融化了他的心。\n\n男的，擁有不死的身軀，女的，也許八十年就是她的一生。這段愛情究竟是天意弄人，還是天作之合呢？",
+        "popularity": 4.2516,
+        "poster_path": "/ArR30qaFbWLLfEiQftz9fZ7ri35.jpg",
+        "first_air_date": "2015-06-02",
+        "softcore": false,
+        "name": "還來得及再愛你",
+        "vote_average": 9.0,
+        "vote_count": 5
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hpLzqAqXsIeVXTxEspxh5ubJPzx.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2015-06-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 90596,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-06-12",
+    "last_episode_to_air": {
+      "id": 1833343,
+      "name": "開心的日子總是瞬間即逝。當年殺死小雪的吸血魔 Marcus 擺脱封印，重臨人間！George 和 Roy 知道面前是一場死戰！Marcus 會殺掉他們身邊所有的人，就像當年一樣！為了不讓慘劇重演，George 和 Roy 別無選擇，只能拼死一戰！",
+      "overview": "開心的日子總是瞬間即逝。當年殺死小雪的吸血魔 Marcus 擺脱封印，重臨人間！George 和 Roy 知道面前是一場死戰！Marcus 會殺掉他們身邊所有的人，就像當年一樣！為了不讓慘劇重演，George 和 Roy 別無選擇，只能拼死一戰！\n\n未來説過，她會用無窮盡的生命來感動 George，會用一切來守護她所愛的人，所以，當 George 遇上危險的時候，未來毫不猶疑的把自己的性命豁了出去！看著未來為他所做的一切，George 終於流淚了！是吸血鬼的第一滴淚…\n\nRoy 為了晞嵐的安全，狠心地把她推開，晞嵐不明白 Roy 為甚麼要離棄她，她不肯捨棄，捨棄這個為她痴情了 200 年的男人……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-06-12",
+      "episode_number": 9,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 90596,
+      "still_path": null
+    },
+    "name": "還來得及再愛你",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 6103,
+        "logo_path": "/k119YMss1h9ernsOSpilcSnKmyQ.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "還來得及再愛你",
+    "overview": "故事中 24 歲的男主角 Roy（唐禹哲 飾），為一段傷逝的愛情守護 200 年。這個在鄉村長大的年輕人，曾經經歷巨變：全村人，包括他心愛的人都被惡魔殺死、獨剩他一個人被一位吸血鬼男爵 George（尹子維 飾）救回活著，卻心如冰封；心痛，卻哭不出來。直至遇上生命力強、積極面對人生的女主角樂晞嵐（詩雅 飾），温熱的愛情，不經不覺融化了他的心。\n\n男的，擁有不死的身軀，女的，也許八十年就是她的一生。這段愛情究竟是天意弄人，還是天作之合呢？",
+    "popularity": 4.2516,
+    "poster_path": "/ArR30qaFbWLLfEiQftz9fZ7ri35.jpg",
+    "production_companies": [
+      {
+        "id": 130453,
+        "logo_path": "/jqs3BG7p7k2IQD99RdMkJ392LoO.png",
+        "name": "HKTV",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-06-02",
+        "episode_count": 9,
+        "id": 126556,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/aDFcZeWxtvZ5a7CZQC7lfwMffTJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 9.0,
+    "vote_count": 5,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258479,
+          "known_for_department": "Acting",
+          "name": "唐禹哲",
+          "original_name": "唐禹哲",
+          "popularity": 1.0405,
+          "profile_path": "/hc2NYAqFHE8Z262kNdA8DFFHhZk.jpg",
+          "character": "莱尔·萨克里",
+          "credit_id": "60601c920e64af00540f1497",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1005911,
+          "known_for_department": "Acting",
+          "name": "衛詩雅",
+          "original_name": "衛詩雅",
+          "popularity": 2.8909,
+          "profile_path": "/hsQOe3LU8g2Ck53AS8Gqi2fSlVI.jpg",
+          "character": "乐晞岚/小雪",
+          "credit_id": "60601cae7f6c8d003e1a1a88",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74196,
+          "known_for_department": "Acting",
+          "name": "尹子維",
+          "original_name": "尹子維",
+          "popularity": 2.0351,
+          "profile_path": "/oMM2WF0hqqel4OJJMyUHZW9feT6.jpg",
+          "character": "乔治·史宾莎",
+          "credit_id": "60601cdba39d0b006a405c9f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191748,
+          "known_for_department": "Acting",
+          "name": "應昌佑",
+          "original_name": "應昌佑",
+          "popularity": 0.4717,
+          "profile_path": "/jF4KJHHYTPJGZPoSh9OKeV6Xcof.jpg",
+          "character": "魏森",
+          "credit_id": "60601cfa53866e00282e047e",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2063435,
+          "known_for_department": "Acting",
+          "name": "陳少邦",
+          "original_name": "陳少邦",
+          "popularity": 0.6195,
+          "profile_path": "/gCXPqezQbP5IUTWmW8o8hoPiWKi.jpg",
+          "character": "",
+          "credit_id": "643b8553501cf204eb389d1c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1065055,
+          "known_for_department": "Acting",
+          "name": "姚樂怡",
+          "original_name": "姚樂怡",
+          "popularity": 1.1669,
+          "profile_path": "/tlu1iN0KXYr9YoxuKUdwHUn7lmy.jpg",
+          "character": "",
+          "credit_id": "643b855e4d679102ecd76992",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1631334,
+          "known_for_department": "Acting",
+          "name": "林熹瞳",
+          "original_name": "林熹瞳",
+          "popularity": 0.771,
+          "profile_path": "/qbX4MhP9Wb6AMEtqtolBMxx0BqP.jpg",
+          "character": "",
+          "credit_id": "643b85a62ea6b904ef5125c0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "character": "",
+          "credit_id": "643b85afda10f004d3a1d753",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "character": "",
+          "credit_id": "643b85b62ea6b904c751289c",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "643b860d501cf202ed389d51",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "643b86142ea6b904ef5125f8",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1939302,
+          "known_for_department": "Acting",
+          "name": "鮑康兒",
+          "original_name": "鮑康兒",
+          "popularity": 0.3992,
+          "profile_path": "/c5N9oI0Suj0iJCTwdIFMo9fo9nE.jpg",
+          "character": "",
+          "credit_id": "643b861f2ea6b9048d512b9b",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1745006,
+          "known_for_department": "Acting",
+          "name": "陸駿光",
+          "original_name": "陸駿光",
+          "popularity": 1.0405,
+          "profile_path": "/iFGsDWW6aNIiU1GDbju6bfjJqIP.jpg",
+          "character": "",
+          "credit_id": "643b8637da10f004d3a1d796",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78255,
+          "known_for_department": "Acting",
+          "name": "湯怡",
+          "original_name": "湯怡",
+          "popularity": 1.4305,
+          "profile_path": "/56SgrLFYEeLa13WApmj9NsbaCpt.jpg",
+          "credit_id": "5d0f12ef925141524dbc2e1b",
+          "department": "Crew",
+          "job": "Actor's Assistant"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1005911,
+          "known_for_department": "Acting",
+          "name": "衛詩雅",
+          "original_name": "衛詩雅",
+          "popularity": 2.8909,
+          "profile_path": "/hsQOe3LU8g2Ck53AS8Gqi2fSlVI.jpg",
+          "credit_id": "5d0f12a4c3a3680a6f21d77d",
+          "department": "Crew",
+          "job": "Actor's Assistant"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258479,
+          "known_for_department": "Acting",
+          "name": "唐禹哲",
+          "original_name": "唐禹哲",
+          "popularity": 1.0405,
+          "profile_path": "/hc2NYAqFHE8Z262kNdA8DFFHhZk.jpg",
+          "credit_id": "5d0f11b9c3a36822c31fe3f1",
+          "department": "Visual Effects",
+          "job": "Modeling"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1172629,
+          "known_for_department": "Acting",
+          "name": "陳家樂",
+          "original_name": "陳家樂",
+          "popularity": 1.6647,
+          "profile_path": "/uCocD9qqMME6ADzKmfaHU6m2eV8.jpg",
+          "credit_id": "5d0f1218925141524dbc2d79",
+          "department": "Crew",
+          "job": "Actor's Assistant"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 74196,
+          "known_for_department": "Acting",
+          "name": "尹子維",
+          "original_name": "尹子維",
+          "popularity": 2.0351,
+          "profile_path": "/oMM2WF0hqqel4OJJMyUHZW9feT6.jpg",
+          "credit_id": "5d0f123f9251413cc5ba5735",
+          "department": "Crew",
+          "job": "Actor's Assistant"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt7013698",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 299026,
+      "tvrage_id": null,
+      "wikidata_id": "Q7617053",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Love In Time",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,612 @@
+{
+  "canonical_series_id": 845,
+  "title": "和味濃情",
+  "english_title": "Wasabi Mon Amour",
+  "normalized_key": "和味濃情",
+  "md5": "30311e718d04aa96629fc950a3df9171",
+  "matched": true,
+  "query": "和味濃情",
+  "query_source": "title",
+  "tmdb_id": 15963,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pRc2J9f44Qe5VQhyeysIxiSCZx7.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 15963,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "和味濃情",
+        "overview": "日本料理師傅鍾禮和（陶大宇飾）對青梅竹馬的高柔美（蘇玉華飾）一直心存愛意，為滿足美進軍娛樂圈的慾望，不惜與美一同瞞騙傳媒，將美高捧成烹飪高手，讓美順利成為飲食節目的主持人。由於美對烹飪一竅不通，和屈就作其替手，令美的父親、同樣是和的師傅高守（秦沛飾）十分氣憤。\n\n雖然美的節目漸受歡迎，但她在工作中卻經常受到同父異母的親妹高柔麗（廖碧兒飾）事事挑剔，以報復當年守冷落其母親。美為快速上位及催谷收視，竟不惜將和與她相處時的隱私公諸於世，令和在事業及感情上雙重受傷，獨赴日本重新做人；守為教訓高柔美，故意揭破美的謊言，但守卻反遭揭破其一個埋藏多年的秘密，令他在日式廚藝界的美名毀於一旦……",
+        "popularity": 7.1048,
+        "poster_path": "/bZkaPFUoUQRN1AFffztm02paHas.jpg",
+        "first_air_date": "2008-01-28",
+        "softcore": false,
+        "name": "和味濃情",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/pRc2J9f44Qe5VQhyeysIxiSCZx7.jpg",
+    "created_by": [
+      {
+        "id": 1498964,
+        "credit_id": "64f46484e0ca7f010de55bd5",
+        "name": "莊偉建",
+        "original_name": "莊偉建",
+        "gender": 2,
+        "profile_path": "/tK9WQlQlpwmsVTdOMZJ54MB6FNZ.jpg"
+      }
+    ],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2008-01-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/wasabimonamour0001_112879/Wasabi-Mon-Amour/",
+    "id": 15963,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-02-22",
+    "last_episode_to_air": {
+      "id": 543843,
+      "name": "樂樂擔心冷病自己",
+      "overview": "眾人一同回港時，柔美刻意在寶寶面前與禮和表現親密，令寶寶擔心得對兒子樂樂發脾氣。樂樂深怕禮和與寶寶分手，竟以冷病自己來令禮和關心他。柔美眼見不忍，對寶寶説出與禮和的關係已成過去。嚴麗到醫院覆診時，竟發現田心一直都有探望當日嚴麗謊稱的「植物人男友」Richard，令嚴麗既感動又開心。然而，當她離開醫院時，賽一卻通知她田心已離開香港到衣索比亞當導演，令嚴麗內心不禁失落起來。禮和打算參加名為「無國界廚師」的義工行列，與世界各地廚師作交流。臨行前，寶寶趁機向禮和提出分手，並要禮和與柔美和好，禮和終鼓起勇氣，與柔美説出要參加義工，令一心以為有望與禮和復合的柔美失落非常。轉眼間三年已經過去，柔美學廚有成，在參加新晉廚師大賽中獲得季軍，成為真正的女廚神，柔美更獲得電視台邀請表演廚藝，而禮和亦在三年間不斷地到世界各地學廚。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-02-22",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 15963,
+      "still_path": null
+    },
+    "name": "和味濃情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "和味濃情",
+    "overview": "日本料理師傅鍾禮和（陶大宇飾）對青梅竹馬的高柔美（蘇玉華飾）一直心存愛意，為滿足美進軍娛樂圈的慾望，不惜與美一同瞞騙傳媒，將美高捧成烹飪高手，讓美順利成為飲食節目的主持人。由於美對烹飪一竅不通，和屈就作其替手，令美的父親、同樣是和的師傅高守（秦沛飾）十分氣憤。\n\n雖然美的節目漸受歡迎，但她在工作中卻經常受到同父異母的親妹高柔麗（廖碧兒飾）事事挑剔，以報復當年守冷落其母親。美為快速上位及催谷收視，竟不惜將和與她相處時的隱私公諸於世，令和在事業及感情上雙重受傷，獨赴日本重新做人；守為教訓高柔美，故意揭破美的謊言，但守卻反遭揭破其一個埋藏多年的秘密，令他在日式廚藝界的美名毀於一旦……",
+    "popularity": 7.1048,
+    "poster_path": "/bZkaPFUoUQRN1AFffztm02paHas.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-01-28",
+        "episode_count": 20,
+        "id": 27387,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3C2bWUl3QJ2LsGhtJ7jQiDlV5tx.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "",
+          "credit_id": "52583be6760ee36aaa9a40aa",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222763,
+          "known_for_department": "Acting",
+          "name": "蘇玉華",
+          "original_name": "蘇玉華",
+          "popularity": 1.4575,
+          "profile_path": "/AvNFl6AxHBSnKZ5zJnxn2P5AU4b.jpg",
+          "character": "",
+          "credit_id": "6445698c058224053d336222",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "Ko Shau",
+          "credit_id": "52583be6760ee36aaa9a40ca",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112987,
+          "known_for_department": "Acting",
+          "name": "廖碧兒",
+          "original_name": "廖碧兒",
+          "popularity": 1.7191,
+          "profile_path": "/pwQtaZID8bButeHIbmX6Kibp21d.jpg",
+          "character": "",
+          "credit_id": "644569912811a1047f42eacc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223072,
+          "known_for_department": "Acting",
+          "name": "滕麗名",
+          "original_name": "滕麗名",
+          "popularity": 1.9159,
+          "profile_path": "/rCGjxrs3HeRoOhzqbAwCucV12qo.jpg",
+          "character": "",
+          "credit_id": "52583be6760ee36aaa9a40ba",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1400132,
+          "known_for_department": "Acting",
+          "name": "楊天經",
+          "original_name": "楊天經",
+          "popularity": 0.4186,
+          "profile_path": "/xlvHzNuSE93xDwYoOURBEcGE2dW.jpg",
+          "character": "",
+          "credit_id": "64456997b3f6f504c89f32ba",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 84205,
+          "known_for_department": "Acting",
+          "name": "惠英紅",
+          "original_name": "惠英紅",
+          "popularity": 4.4689,
+          "profile_path": "/38Z4n6fkNme4hbcbpIGk1pdBzYt.jpg",
+          "character": "",
+          "credit_id": "6445699d058224053d33622c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1627420,
+          "known_for_department": "Acting",
+          "name": "鄧梓峰",
+          "original_name": "鄧梓峰",
+          "popularity": 0.8385,
+          "profile_path": "/1uhicJvbzjfGvzJBF6VL33ZDZ1D.jpg",
+          "character": "",
+          "credit_id": "68071edce3fac2f9028a3276",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "644569a4d35dea04adfc7105",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4022953,
+          "known_for_department": "Acting",
+          "name": "馬小靈",
+          "original_name": "馬小靈",
+          "popularity": 0.1631,
+          "profile_path": "/1e17W0WJe9DOTOCXxdyzr0OiYzw.jpg",
+          "character": "",
+          "credit_id": "64456a190f36550514f6dd82",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4021903,
+          "known_for_department": "Acting",
+          "name": "陳一天",
+          "original_name": "陳一天",
+          "popularity": 0.4212,
+          "profile_path": "/9lrSoHf3vrF5Il1I0sMtwPty534.jpg",
+          "character": "",
+          "credit_id": "64456a322811a1045542eaf3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1645037,
+          "known_for_department": "Acting",
+          "name": "王樹熹",
+          "original_name": "王樹熹",
+          "popularity": 0.4163,
+          "profile_path": "/bhA3AAbcIAAE3opWFseVJ3hDTod.jpg",
+          "character": "",
+          "credit_id": "64456a250582240495336ae0",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "64456a2b05822404e93366ee",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2349758,
+          "known_for_department": "Acting",
+          "name": "韓馬利",
+          "original_name": "韓馬利",
+          "popularity": 1.7785,
+          "profile_path": "/rB6CSKkBxL8tVqqvg9lHhopT9pD.jpg",
+          "character": "",
+          "credit_id": "64456a1fad87f7047872b0fd",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1334855,
+          "known_for_department": "Acting",
+          "name": "張松枝",
+          "original_name": "張松枝",
+          "popularity": 1.453,
+          "profile_path": "/oib9cyzPvcT07Fg6v9yFHxcZuVr.jpg",
+          "character": "",
+          "credit_id": "64456a4dd35dea0481fc6218",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2176775,
+          "known_for_department": "Acting",
+          "name": "陳琪",
+          "original_name": "陳琪",
+          "popularity": 0.8385,
+          "profile_path": "/PTgOuKLLIIPNqbemqZGXWmGDwR.jpg",
+          "character": "",
+          "credit_id": "64456a47651fcf06179c340f",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2500598,
+          "known_for_department": "Acting",
+          "name": "彭皓鋒",
+          "original_name": "彭皓鋒",
+          "popularity": 0.6364,
+          "profile_path": "/cxPvN8KD6UHjmEMn1Jlxsb4r6j.jpg",
+          "character": "",
+          "credit_id": "64456a54ad87f7044e72af59",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "64456a5aa06efe0552a5a2af",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1618654,
+          "known_for_department": "Acting",
+          "name": "何俊軒",
+          "original_name": "何俊軒",
+          "popularity": 0.4103,
+          "profile_path": "/p4uNnOm4T8u6qJvWxRkXzBLY8YF.jpg",
+          "character": "",
+          "credit_id": "64456a660f36550496f6dd4d",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3073110,
+          "known_for_department": "Acting",
+          "name": "林淑敏",
+          "original_name": "林淑敏",
+          "popularity": 0.814,
+          "profile_path": "/tDfYW3uqy4P94JOCvgbXvmGmTje.jpg",
+          "character": "",
+          "credit_id": "64456a600f3655053ef6dd13",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1561554,
+          "known_for_department": "Acting",
+          "name": "梁健平",
+          "original_name": "梁健平",
+          "popularity": 1.1661,
+          "profile_path": "/cvh57lntAtYvTHqSVvAz4mPcPCn.jpg",
+          "character": "",
+          "credit_id": "64456a6c651fcf5b8a9da528",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "64456a7176484102fcbdf456",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2349374,
+          "known_for_department": "Acting",
+          "name": "林遠迎",
+          "original_name": "林遠迎",
+          "popularity": 0.2939,
+          "profile_path": "/9uwT5T9sE0jR5ktPde8eDmgP1GI.jpg",
+          "character": "",
+          "credit_id": "64456a77d35dea0455fc3e00",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847717,
+          "known_for_department": "Acting",
+          "name": "鄭世豪",
+          "original_name": "鄭世豪",
+          "popularity": 0.5462,
+          "profile_path": "/sez2oMsfGGfJNUxlG1OghvIbqCY.jpg",
+          "character": "",
+          "credit_id": "64456a82ad87f7047872b11f",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3445700,
+          "known_for_department": "Acting",
+          "name": "麥嘉倫",
+          "original_name": "麥嘉倫",
+          "popularity": 1.045,
+          "profile_path": "/6QPOq0U21sq2WG5Qx481krjVfR1.jpg",
+          "character": "",
+          "credit_id": "64456a88058224363b327eb8",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "64456a98b3f6f504c89f32e8",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1223074,
+          "known_for_department": "Acting",
+          "name": "姚瑩瑩",
+          "original_name": "姚瑩瑩",
+          "popularity": 1.2095,
+          "profile_path": "/7apwSFy6IgccIMqCmrQ3iZ5UHIi.jpg",
+          "character": "",
+          "credit_id": "64456aa0d35dea0455fc3e0b",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2345614,
+          "known_for_department": "Acting",
+          "name": "岑寶兒",
+          "original_name": "岑寶兒",
+          "popularity": 0.4707,
+          "profile_path": "/jz507xk9usE4j7ORtU2HW7GxTzR.jpg",
+          "character": "",
+          "credit_id": "64456aa6d35dea7570fc29db",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 990468,
+          "known_for_department": "Acting",
+          "name": "王青",
+          "original_name": "王青",
+          "popularity": 1.8271,
+          "profile_path": "/9Ws6bEyMfwhDoSVOVLvSjL7OGwi.jpg",
+          "character": "",
+          "credit_id": "64456aad0f365504eaf6dd50",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3849755,
+          "known_for_department": "Acting",
+          "name": "周寶霖",
+          "original_name": "周寶霖",
+          "popularity": 0.4219,
+          "profile_path": "/rYWfUCr32SKpmaPYCpcHBbaZKRL.jpg",
+          "character": "",
+          "credit_id": "64456ab30f365504c0f6dd43",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3842976,
+          "known_for_department": "Acting",
+          "name": "楊瑞麟",
+          "original_name": "楊瑞麟",
+          "popularity": 0.7786,
+          "profile_path": "/5wPNL0IzgB7UROWEp76tYMbsn8E.jpg",
+          "character": "",
+          "credit_id": "64456ac676484104a6bdf4d4",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "64456acca06efe0578a5a46b",
+          "order": 31
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4014619,
+          "known_for_department": "Acting",
+          "name": "張智軒",
+          "original_name": "張智軒",
+          "popularity": 0.6801,
+          "profile_path": "/5papJTJ4W0GmJ6UyoS4c6QNPcGA.jpg",
+          "character": "",
+          "credit_id": "64456ad2a06efe0552a5a2e5",
+          "order": 32
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/03h0j65",
+      "freebase_id": "/en/wasabi_mon_amour",
+      "tvdb_id": 81467,
+      "tvrage_id": null,
+      "wikidata_id": "Q986565",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Wasabi Mon Amour",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "PG"
+        }
+      ]
+    }
+  }
+}

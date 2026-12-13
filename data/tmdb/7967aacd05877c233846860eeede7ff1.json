@@ -1,0 +1,339 @@
+{
+  "canonical_series_id": 111,
+  "title": "澳門街",
+  "english_title": "Return of the Cuckoo",
+  "normalized_key": "澳門街",
+  "md5": "7967aacd05877c233846860eeede7ff1",
+  "matched": true,
+  "query": "澳門街",
+  "query_source": "title",
+  "tmdb_id": 108237,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2kCfx723bOasBrYaEyJBSQxrB28.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 108237,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "Return Of The Cuckoo",
+        "overview": "文初（張智霖飾）年幼時因被生母文貴芳強灌清潔劑至聲帶嚴重受損，從此變成啞巴，之後文初被貴芳的好姐妹朱莎嬌（薛家燕飾）收養。文初一直視莎嬌的女兒祝君好（佘詩曼飾）如親妹妹，直至司徒禮信（馬浚偉飾）的出現，文初方知自己深愛君好。君好心地善良，對人人都關懷備至，因而糾纏於文初、禮信和好友金勝（唐文龍飾）的四角情感中…\n\n經名醫治療，文初的聲帶得以重開，但自知無法給豫君好幸福，甘心退出並決意離開澳門找尋生母貴芳。與此同時，莎嬌為君好的前途著想，寧願孑然獨留澳門，也希望君好能跟生父祝展輝（郭峯飾）一起生活。究竟君好最後在愛情路上會如何抉擇？她和文初又會否離莎嬌而去？",
+        "popularity": 6.023,
+        "poster_path": "/hWbIaiXfKNGHyQNQLOCaxPH0pRZ.jpg",
+        "first_air_date": "2000-07-10",
+        "softcore": false,
+        "name": "十月初五的月光",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/2kCfx723bOasBrYaEyJBSQxrB28.jpg",
+    "created_by": [
+      {
+        "id": 2064082,
+        "credit_id": "659897707d550400f18110d2",
+        "name": "徐遇安",
+        "original_name": "徐遇安",
+        "gender": 2,
+        "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2000-07-10",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/returnofthecuckoo_103201",
+    "id": 108237,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2000-08-04",
+    "last_episode_to_air": {
+      "id": 2494963,
+      "name": "莎嬌忍痛送別君好",
+      "overview": "君好為莎嬌索取二百萬一事，耿耿於懷，慨嘆現在才認清莎嬌真面目，文初卻不以為然。君好為眾人精心挑選禮物，並叫文初代為派發後，依依不捨的離開澳門，文初雖然不捨，卻不敢叫她留下。金勝帶來親手焗的葡撻致祭沛堅後，遇世光，世光叫他回家，金勝卻不領情。\n\n莎嬌見文初執拾行李準備到大馬，推説自己忙於將樓宇放盤，沒空送他及君好機。君好不見莎嬌前來送機，感難過。冰心瞥見莎嬌身影，致電給她並道出其心聲，莎嬌哀求冰心成全及照顧君好，冰心終被説服。莎嬌回家感孤單，慨嘆一切情都留不住，正傷心痛哭時，卻發現有人站在自己身旁。\n\n五年後，君好與禮信重回澳門，發現不單景物變了，人面亦全非。依文回家找胡桃問卜，卻不肯與她相認，離開時遇上君好，求君好不要拆穿，君好無奈説謊。君好勸依文拋棄現今生活，依文説出命運使然，又告訴她海琳的消息，君好往找海琳，眼見海琳的兒子活潑可愛，不禁説他貌似文初，海琳終忍不住對她講出真相。最後，君好終於重遇文初。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2000-08-04",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 108237,
+      "still_path": "/pzz3Y2HC49Maex7gR42GoYd9igp.jpg"
+    },
+    "name": "十月初五的月光",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "Return Of The Cuckoo",
+    "overview": "文初（張智霖飾）年幼時因被生母文貴芳強灌清潔劑至聲帶嚴重受損，從此變成啞巴，之後文初被貴芳的好姐妹朱莎嬌（薛家燕飾）收養。文初一直視莎嬌的女兒祝君好（佘詩曼飾）如親妹妹，直至司徒禮信（馬浚偉飾）的出現，文初方知自己深愛君好。君好心地善良，對人人都關懷備至，因而糾纏於文初、禮信和好友金勝（唐文龍飾）的四角情感中…\n\n經名醫治療，文初的聲帶得以重開，但自知無法給豫君好幸福，甘心退出並決意離開澳門找尋生母貴芳。與此同時，莎嬌為君好的前途著想，寧願孑然獨留澳門，也希望君好能跟生父祝展輝（郭峯飾）一起生活。究竟君好最後在愛情路上會如何抉擇？她和文初又會否離莎嬌而去？",
+    "popularity": 6.023,
+    "poster_path": "/hWbIaiXfKNGHyQNQLOCaxPH0pRZ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2000-07-10",
+        "episode_count": 20,
+        "id": 160377,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/tU1uGLM1jxIqvmN6H949ekcfZl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "Man Cho",
+          "credit_id": "5fa40eb543494f003f17eb75",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Chuk Kwan-Ho",
+          "credit_id": "5fa40ec36c1e04003dbc0bd5",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "Szto Lai-Sun",
+          "credit_id": "5fa40ed5c68b69003d9e28c5",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 987137,
+          "known_for_department": "Acting",
+          "name": "薛家燕",
+          "original_name": "薛家燕",
+          "popularity": 2.13,
+          "profile_path": "/vaa8WG3iml4ZNbBwXJFiXqtIcyH.jpg",
+          "character": "Chu Sa-Kiu",
+          "credit_id": "61ca08536743fa0064d6c8b0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254990,
+          "known_for_department": "Acting",
+          "name": "唐文龍",
+          "original_name": "唐文龍",
+          "popularity": 1.4638,
+          "profile_path": "/1oPPOKKrsrSlAIF3nddfeKnQFSs.jpg",
+          "character": "Kam Sing",
+          "credit_id": "61ca086920af770019abc377",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1065055,
+          "known_for_department": "Acting",
+          "name": "姚樂怡",
+          "original_name": "姚樂怡",
+          "popularity": 1.1669,
+          "profile_path": "/tlu1iN0KXYr9YoxuKUdwHUn7lmy.jpg",
+          "character": "Kong Yi-Man",
+          "credit_id": "61ca0885cdbaff004272d39d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1576140,
+          "known_for_department": "Acting",
+          "name": "顏國樑",
+          "original_name": "顏國樑",
+          "popularity": 0.8685,
+          "profile_path": "/baMCXrJr1SLTjpuNC33ZDnZJHme.jpg",
+          "character": "Chuen Hoi-King",
+          "credit_id": "61ca0894a284eb004236606a",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1619907,
+          "known_for_department": "Acting",
+          "name": "汪圓圓",
+          "original_name": "汪圓圓",
+          "popularity": 0.4842,
+          "profile_path": "/kIoiqe3JpOhmFg4ZCFY2gSx7aJG.jpg",
+          "character": "Wong Hoi-Lam",
+          "credit_id": "61ca089e59e8a90043124d55",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1392192,
+          "known_for_department": "Acting",
+          "name": "陳曼娜",
+          "original_name": "陳曼娜",
+          "popularity": 1.1586,
+          "profile_path": "/t80RDLlDraPOZDp0pzgP1Syo0Ey.jpg",
+          "character": "",
+          "credit_id": "639cd0dcc048a9008097248d",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1402795,
+          "known_for_department": "Writing",
+          "name": "陳寶華",
+          "original_name": "陳寶華",
+          "popularity": 0.6381,
+          "profile_path": "/sNdDgprnQXzssuB7r45xqfjgK2W.jpg",
+          "credit_id": "61ca070a6743fa00425197fa",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064082,
+          "known_for_department": "Creator",
+          "name": "徐遇安",
+          "original_name": "徐遇安",
+          "popularity": 0.7427,
+          "profile_path": "/bg50aZygnefSpquraTdZBsxv9ka.jpg",
+          "credit_id": "61ca071db5400200610249c8",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "61ca07f3b0422800902bf5f0",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt5256416",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q7317211",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "澳门街",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Return of The Cuckoo",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Return of the Cuckoo",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

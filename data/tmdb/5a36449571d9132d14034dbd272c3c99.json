@@ -1,0 +1,128 @@
+{
+  "canonical_series_id": 484,
+  "title": "寂寞是幫兇",
+  "english_title": "Loneliness Can Kill",
+  "normalized_key": "寂寞是幫兇",
+  "md5": "5a36449571d9132d14034dbd272c3c99",
+  "matched": true,
+  "query": "寂寞是幫兇",
+  "query_source": "title",
+  "tmdb_id": 289720,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 289720,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "寂寞是幫兇",
+        "overview": "",
+        "popularity": 0.056,
+        "poster_path": "/iSj454ktvfp4uDGBxFVm81KQY2P.jpg",
+        "first_air_date": "2020-04-18",
+        "softcore": false,
+        "name": "寂寞是幫兇",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-04-18",
+    "genres": [],
+    "homepage": "",
+    "id": 289720,
+    "in_production": false,
+    "languages": [],
+    "last_air_date": "2020-04-18",
+    "last_episode_to_air": {
+      "id": 6166473,
+      "name": "第 8 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-04-18",
+      "episode_number": 8,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 289720,
+      "still_path": null
+    },
+    "name": "寂寞是幫兇",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "寂寞是幫兇",
+    "overview": "",
+    "popularity": 0.056,
+    "poster_path": "/iSj454ktvfp4uDGBxFVm81KQY2P.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2020-04-18",
+        "episode_count": 8,
+        "id": 453131,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Loneliness Can Kill",
+          "type": "悬疑"
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

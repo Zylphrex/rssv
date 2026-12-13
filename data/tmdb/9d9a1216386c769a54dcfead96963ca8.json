@@ -1,0 +1,672 @@
+{
+  "canonical_series_id": 882,
+  "title": "天眼",
+  "english_title": "Eye in the Sky",
+  "normalized_key": "天眼",
+  "md5": "9d9a1216386c769a54dcfead96963ca8",
+  "matched": true,
+  "query": "天眼",
+  "query_source": "title",
+  "tmdb_id": 88427,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nd7qfx168rsTdbFZ6zmBARcQGuX.jpg",
+        "genre_ids": [
+          18,
+          80,
+          10759
+        ],
+        "id": 88427,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "天眼",
+        "overview": "曾經貴為香港重案組高級督察的司徒舜（鄭嘉穎 飾）過於依賴天眼系統，雖然這種辦案方式幫他找到許多破案的關鍵和證據，卻也將他潛入了縱火、毒品的陷阱。為了追查陷害他的真兇，司徒憤而辭職，後在友人介紹下進入一家保安公司擔任保安經理，他憑借多年積累的辦案知識很快成為該公司的得力幹將，在此期間他與新加入公司的鄭力行（陳展鵬 飾） 惺惺相惜，情同手足。某次意外，讓司徒邂逅私家偵探吳珍妮（楊怡 飾）。這次相遇令司徒重新看到查清縱火真相的希望，同時發現珍妮仿佛擁有某種特殊的能力。\n\n二男一女攜手辦案，奇妙的感情故事也悄然發生……",
+        "popularity": 4.0252,
+        "poster_path": "/jWC5GgMBeTBzUijMmr0cpPWWdyH.jpg",
+        "first_air_date": "2015-03-02",
+        "softcore": false,
+        "name": "天眼",
+        "vote_average": 5.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 215943,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Traitors",
+        "overview": "23 位參賽者中，暗藏 5 位叛徒。有人偽裝忠誠，有人默默設局。只要一個眼神、一句話，就能讓隊友走上出局之路……為了拿到高額獎金，他們必須先看穿謊言、守住秘密、並活到最後。",
+        "popularity": 23.6242,
+        "poster_path": "/vybQEvm6GHrQYznhkQQZsLibyAO.jpg",
+        "first_air_date": "2023-01-12",
+        "softcore": false,
+        "name": "天黑請睜眼 (美國版)",
+        "vote_average": 6.3,
+        "vote_count": 77
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3gurUoTME1Sa495LaLNJyN7T3AN.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          35
+        ],
+        "id": 71377,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Mr. Peabody & Sherman Show",
+        "overview": "天才眼鏡狗 《The Mr.Peabody and Sherman Show 》是由夢工廠動畫公司和傑伊·沃德制作公司制作的美國動畫網絡電視連續劇。該系列影片改編自 1960 年代的片段，稱為《皮博迪的不可能的歷史》，是《波波鹿與飛天歷險記》和 2014 年的電影《皮博迪和謝爾曼先生》的一部分，也是由夢工廠動畫公司制作的。該系列於 2015 年 10 月 9 日在 Netflix 上首映。",
+        "popularity": 20.8378,
+        "poster_path": "/gC8PDx7tfbXS9BqxBgj0YXKDIoW.jpg",
+        "first_air_date": "2015-10-09",
+        "softcore": false,
+        "name": "天才眼鏡狗",
+        "vote_average": 6.1,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qW0Rr3aW7XUBKjyK3HwusN1SRNp.jpg",
+        "genre_ids": [
+          10762,
+          16
+        ],
+        "id": 317382,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼归来",
+        "overview": "",
+        "popularity": 7.9778,
+        "poster_path": "/bcrwHVI6i96G26EBmAYuCa0Omrm.jpg",
+        "first_air_date": "2018-04-16",
+        "softcore": false,
+        "name": "天眼归来",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 124123,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼",
+        "overview": "本劇是根據中國一起黑社會操縱上市公司詐騙案改編。刑警隊長程劍如的妻子向臻在國税局工作，有一個女兒程向坤，三口之家一切安然。曾被程劍如救過的舒夢真給向坤當義務家教，同時又是唐萬風公司的高級編程人員。在死刑犯胡俊奇執行死刑的那天，向臻去天園建築集團查處偷漏税的舉報，卻不幸發生車禍身亡。而天園集團老總胡俊清正是胡俊奇的胞兄，這一切有無聯繫，是意外還是謀殺，有疑點沒證據，案件進入死角……",
+        "popularity": 2.3165,
+        "poster_path": "/wn0KWfB9Bf9btjxzwJxQ3uk1uKB.jpg",
+        "first_air_date": "2003-01-01",
+        "softcore": false,
+        "name": "天眼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/g8ZxwWAUbqWJUM2Xgeid1UitWbn.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 63787,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "엔젤 아이즈",
+        "overview": "因為慘痛的家族史而必須忍痛離開初戀的男女主角，在 12 年後重逢，因心中的裂痕而令人鼻酸的愛情故事。因為事故而失去了雙眼，同時也關閉了心門的醫院院長女兒尹書婉，與想要守護自己所愛的人的少年樸東洙，展開一段愛情故事。雖然令人心痛但卻純粹，像天使的眼睛一般清澈透亮的愛情故事。",
+        "popularity": 7.8706,
+        "poster_path": "/342Qs3tsCEQehSKf5Qo8lZMaopD.jpg",
+        "first_air_date": "2014-04-05",
+        "softcore": false,
+        "name": "天使之眼",
+        "vote_average": 6.733,
+        "vote_count": 30
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/175XLntAuTvTJrOzBWglZrWqoXm.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 215307,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Traitors",
+        "overview": "各個是戲精！是忠誠者活到最後？還是叛徒騙光全場？你能在謊言與猜忌裏，找出敵人嗎？",
+        "popularity": 13.0735,
+        "poster_path": "/qbFln00tJrqaD3SX8VHy425id13.jpg",
+        "first_air_date": "2022-11-29",
+        "softcore": false,
+        "name": "天黑請睜眼 (英國版)",
+        "vote_average": 7.3,
+        "vote_count": 67
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10762,
+          16
+        ],
+        "id": 237488,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼系列",
+        "overview": "",
+        "popularity": 16.5454,
+        "poster_path": "/yaRB0dVsyGF7R3lMAsjHbNcJ7CH.jpg",
+        "first_air_date": "2005-01-27",
+        "softcore": false,
+        "name": "天眼系列",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fcDMEntwOFxGu66fB8ZIjnA9LM9.jpg",
+        "genre_ids": [
+          18,
+          80,
+          9648,
+          10751
+        ],
+        "id": 250388,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "苍天有眼",
+        "overview": "該劇講述了一個保姆，令三兄弟反目成仇，家破人亡；一個痴情男子，為了這個保姆，幾度行兇入獄，直至命赴黃泉的故事。\n\n商界巨頭吳雷、刑警吳剛、IT 怪才吳雨三兄弟在家大擺宴席，慶祝父親———著名經濟學家吳天宇的七十大壽。吳家保姆王燕與放蕩不羈的吳雨親熱，吳雷大為惱火……\n\n壽宴期間，一直追求王燕的刑滿釋放人員刀子、張長青攜帶兇器殺入吳家。張長青調戲王燕。一場混戰後，張長青橫屍後院，刑警把奄奄一息的刀子認作兇手銬送醫院。兇殺場面被吳雨擺弄的電腦攝像頭拍錄下來。\n\n在審訊刀子時，吳剛覺察真兇另有其人。為此，他深入調查其兄吳雷及其弟吳雨……吳剛的女友———刑警隊長崔華為維護吳家聲譽，利用表面證據定罪刀子為殺人兇手。\n\n家庭、父子情、兄弟情、愛情、道德、法律、拷問著每個人的靈魂……",
+        "popularity": 2.3506,
+        "poster_path": "/4d6ymK7IDorA2vIsAQCMmkACH9r.jpg",
+        "first_air_date": "2005-10-26",
+        "softcore": false,
+        "name": "蒼天有眼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1LpkRvmWTCW3Os3RlSs5tZ1OHID.jpg",
+        "genre_ids": [],
+        "id": 204884,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天亮请睁眼",
+        "overview": "《天亮請睜眼》的故事發生在當今和平時期，故事圍繞年輕女警官唐艾嘉展開。唐艾嘉與同在技術中隊的刑警李坤訂婚不久，一個棘手的販毒案件卻浮出水面。在使命、親情、愛情的多重壓力下，這對肩負使命的緝毒刑警情侶開. . .",
+        "popularity": 2.4625,
+        "poster_path": "/7is3GYztCkztqACKE7uxjmaQQEn.jpg",
+        "first_air_date": "2013-05-03",
+        "softcore": false,
+        "name": "天亮請睜眼",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1NmQwpVbb0jXtfek7wh4J7aXhrv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 208114,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天堂不相信眼泪",
+        "overview": "文傑和文俊兩兄弟從小就失去了父親，他們與母親相依為命，不料母親去世。母親去世後，兩兄弟想投靠洪震澤，一路上他們歷經了各種苦難，兄弟倆失散……",
+        "popularity": 4.0908,
+        "poster_path": "/4pa2VhdYE22zZLWiJGBsgepzYLq.jpg",
+        "first_air_date": "2013-01-01",
+        "softcore": false,
+        "name": "天堂不相信眼淚",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qPgDdL2E1RtTkADg0AKlf9gFdMd.jpg",
+        "genre_ids": [
+          16,
+          10762
+        ],
+        "id": 220457,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼神虎",
+        "overview": "",
+        "popularity": 1.8035,
+        "poster_path": "/xgTLTAYyoI9U85349SFKZIHI7mf.jpg",
+        "first_air_date": "2007-06-01",
+        "softcore": false,
+        "name": "天眼神虎",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aOYdOh2wxstg3qkLQ4FSyH7mpAB.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 81900,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "植劇場：天黑請閉眼",
+        "overview": "一群多年好友在山中小屋度假時，發現一樁可能造成致命後果的昔日醜聞。",
+        "popularity": 2.4037,
+        "poster_path": "/hMSLDSLHhKQPuVCH7gvIFP5EqYU.jpg",
+        "first_air_date": "2016-12-30",
+        "softcore": false,
+        "name": "植劇場：天黑請閉眼",
+        "vote_average": 6.7,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2a6neR25mxaFGayvCU5HUxRoApA.jpg",
+        "genre_ids": [],
+        "id": 207583,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "천국의 눈물",
+        "overview": "被媽媽兩次遺棄的女兒，為了復仇，在慾望和利益間越陷越深，無法自拔。時過境遷，最終還是選擇了自私的親情的故事。",
+        "popularity": 3.6821,
+        "poster_path": "/lY3hm6SWoJjO7wek91hhu2hsavn.jpg",
+        "first_air_date": "2014-10-11",
+        "softcore": false,
+        "name": "天國的眼淚",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vnDgGXWEyQWYRrQm5i6xLEJzzIa.jpg",
+        "genre_ids": [],
+        "id": 119562,
+        "origin_country": [],
+        "original_language": "zh",
+        "original_name": "天眼",
+        "overview": "",
+        "popularity": 0.0897,
+        "poster_path": "/vdRaeK7VWQesck4gVH8421qUCSp.jpg",
+        "first_air_date": "1990-05-08",
+        "softcore": false,
+        "name": "天眼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pGkx95M13UuntQXBr4eTM8KujcY.jpg",
+        "genre_ids": [
+          10762
+        ],
+        "id": 212320,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "聪明小天眼",
+        "overview": "",
+        "popularity": 1.0295,
+        "poster_path": "/76xJPK6XjmOys9MEI0LdK2bRa3i.jpg",
+        "first_air_date": "2007-07-10",
+        "softcore": false,
+        "name": "聪明小天眼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 116130,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天使的眼睛",
+        "overview": "",
+        "popularity": 0.6701,
+        "poster_path": "/k3AUgjjAasH6cf3NAEc2JJiJsdF.jpg",
+        "first_air_date": "2019-12-12",
+        "softcore": false,
+        "name": "天使的眼睛",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 284117,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼神尊",
+        "overview": "",
+        "popularity": 0.0,
+        "poster_path": null,
+        "first_air_date": "2024-11-19",
+        "softcore": false,
+        "name": "天眼神尊",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 284351,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "通天神眼",
+        "overview": "",
+        "popularity": 0.0126,
+        "poster_path": null,
+        "first_air_date": "2024-11-19",
+        "softcore": false,
+        "name": "通天神眼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          16,
+          10762
+        ],
+        "id": 333623,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "天眼小神童",
+        "overview": "",
+        "popularity": 0.0365,
+        "poster_path": "/ybrsjokweChz98Igz7T0y1kRQy6.jpg",
+        "first_air_date": "",
+        "softcore": false,
+        "name": "天眼小神童",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 2,
+    "total_results": 32
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/nd7qfx168rsTdbFZ6zmBARcQGuX.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2015-03-02",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/eyeinthesky0003_126107/Eye-In-The-Sky/",
+    "id": 88427,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2015-03-27",
+    "last_episode_to_air": {
+      "id": 2299394,
+      "name": "司徒舜為阻力行持槍對峙",
+      "overview": "司徒舜在口供房要求返回醫院探望珍妮，不獲受理。警方除了血液及指紋等證據，還指出當晚閉路電視錄到與他打扮相似的男人離開家門，若珍妮不幸死亡，司徒舜將面臨被控謀殺。\n\n司徒舜沒有理會自己困境，反而得知珍妮仍然活著便鬆了口氣。力行回到司徒家，司徒夫婦相信司徒舜無辜，明白力行回來是要陷害兄長。美德後悔錯信力行，力行反指他們偏心，司徒夫婦聽罷心痛欲絕。\n\n感應得知\n\n力行陰謀\n\n司徒舜於羈留室向令儀及雅晴解釋整件事情，坦白説出力行是他孿生弟弟，回來是為報復自己。司徒舜解釋由於自己可在睡夢中感應到力行的計劃，所以一直令他精神緊張，不能安眠。司徒舜思量過後，推測力行該找人半夜頂替自己睡在牀上，如果找到那人就能證明自己清白。\n\n力行到醫院探望仍然昏迷的珍妮，還怪罪珍妮背離自己。藍菱與富龍到醫院探望珍妮，發現珍妮情況突然變差，勃然大怒趕走力行，並請醫生搶救。\n\n脅持雅晴\n\n離開警署\n\n力行接到範飛電話，範飛投訴被利用作案，力行假意找他給豫酬勞，範飛斷言拒絕。掛線後力行終不敵睡意，稍稍合上眼便睡著。\n\n剛巧司徒舜在羈留室感應到力行的夢境，發現他真的找範飛來頂替他出外犯案，之後還打算付錢給他後殺人滅口。得知力行即將行兇，司徒舜不禁心急如焚。\n\n雅晴與令儀在羈留室與司徒舜商討對策，司徒舜請求雅晴協助逃走，終藉脅持她而成功離開警署。另一方面，令儀則利用天眼追查力行行蹤，而曾跟隨司徒舜的警員都前來協助。\n\n範飛登上過境巴士準備離開香港，忽然看見力行登上旅遊巴，旅遊巴將要行駛之際，司徒舜也成功趕上巴士。\n\n狹路相逢\n\n車上暗戰\n\n力行發現司徒舜出現，二人在旅遊巴上不動聲色，範飛成為二人暗中角力的磨心。警方已鎖定旅遊巴緊緊跟蹤，遂在路上設置路障。力行眼見有機會突然發難，拔槍脅持司機駛進木廠，範飛則趁混亂於太平門離開車廂。\n\n力行見狀開槍卻射不中範飛，流彈卻打中了車上一對孿生兄弟的細孖。司徒舜下車追截力行，而大批警員已在木廠外戒備。\n\n脅持乘客\n\n追殺範飛\n\n範飛藏身木堆中不知所終，力行以全車乘客的安危，要脅司徒舜與他鬥快找到範飛。其間有乘客想逃走，被力行開槍制止，力行揚言範飛再不出來，便要燒死全部乘客。\n\n範飛剛走近大門位置，力行見狀向範飛開了兩槍射傷了他。力行欲上前射殺範飛，司徒舜突然擋在身前。… . . .",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2015-03-27",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 88427,
+      "still_path": null
+    },
+    "name": "天眼",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "天眼",
+    "overview": "曾經貴為香港重案組高級督察的司徒舜（鄭嘉穎 飾）過於依賴天眼系統，雖然這種辦案方式幫他找到許多破案的關鍵和證據，卻也將他潛入了縱火、毒品的陷阱。為了追查陷害他的真兇，司徒憤而辭職，後在友人介紹下進入一家保安公司擔任保安經理，他憑借多年積累的辦案知識很快成為該公司的得力幹將，在此期間他與新加入公司的鄭力行（陳展鵬 飾） 惺惺相惜，情同手足。某次意外，讓司徒邂逅私家偵探吳珍妮（楊怡 飾）。這次相遇令司徒重新看到查清縱火真相的希望，同時發現珍妮仿佛擁有某種特殊的能力。\n\n二男一女攜手辦案，奇妙的感情故事也悄然發生……",
+    "popularity": 4.0252,
+    "poster_path": "/jWC5GgMBeTBzUijMmr0cpPWWdyH.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2015-03-02",
+        "episode_count": 20,
+        "id": 122185,
+        "name": "天眼",
+        "overview": "",
+        "poster_path": "/h5ICWDdjwl4rL7iE2Lbbe6gLhdq.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "Szeto Shun",
+          "credit_id": "5dcefa62b76cbb0011775988",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1222259,
+          "known_for_department": "Acting",
+          "name": "楊茜堯",
+          "original_name": "楊茜堯",
+          "popularity": 1.6153,
+          "profile_path": "/tuvy2JTxuYPzkS6YqYJ0RvOlPlE.jpg",
+          "character": "Jan Ng Chun-ni (Jenny)",
+          "credit_id": "5dcefa6fb76cbb0013777270",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Cheng Nik-hang",
+          "credit_id": "5dcefa7ce263bb0017764313",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Agatha \"Ah Fa\" Lam",
+          "credit_id": "5dd2bf0e57d3780013dba9ff",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "Tai Fu-lung",
+          "credit_id": "5dd2bf21b76cbb00117e353d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1772636,
+          "known_for_department": "Acting",
+          "name": "林夏薇",
+          "original_name": "林夏薇",
+          "popularity": 1.5418,
+          "profile_path": "/3gEO3rZ8gc86Q4g9cdnzzYlkRmB.jpg",
+          "character": "Wong Nga Ching (Scarlett)",
+          "credit_id": "5dd2bf6afd6fa10014817840",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 63586,
+          "known_for_department": "Acting",
+          "name": "雪妮",
+          "original_name": "雪妮",
+          "popularity": 1.2972,
+          "profile_path": "/htXfjXCVlrA83Dm3rqFzL1Zene5.jpg",
+          "character": "Grandma Mui",
+          "credit_id": "5dd2bf2d57d3780018dbeabe",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "Szeto Kwok-keung",
+          "credit_id": "5dd2bf3bfd6fa100148177d7",
+          "order": 7
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 292643,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

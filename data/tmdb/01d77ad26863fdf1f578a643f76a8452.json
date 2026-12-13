@@ -1,0 +1,314 @@
+{
+  "canonical_series_id": 655,
+  "title": "假若愛有期限",
+  "english_title": "If Love Was Not Timeless",
+  "normalized_key": "假若愛有期限",
+  "md5": "01d77ad26863fdf1f578a643f76a8452",
+  "matched": true,
+  "query": "假若愛有期限",
+  "query_source": "title",
+  "tmdb_id": 126487,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vcJwcfVBqnXLMsaLC8OpARcpEFp.jpg",
+        "genre_ids": [
+          9648,
+          10765
+        ],
+        "id": 126487,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "假若愛有期限",
+        "overview": "改編自人氣網絡作家藍橘子的小説《假若要為愛情加上一個期限》，遠赴韓國取景。2060 年，「時限法」全面生效，任何行為都有時限，談戀愛的時限是四個月零十四日， 時限到必須分手。從配對成功的一刻開始，阿嵐和子晴的關係正式開始倒數。",
+        "popularity": 1.6465,
+        "poster_path": "/1ofYP3h2rBAIPzlxETvw0oAacd8.jpg",
+        "first_air_date": "2018-11-19",
+        "softcore": false,
+        "name": "假若愛有期限",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/vcJwcfVBqnXLMsaLC8OpARcpEFp.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      22
+    ],
+    "first_air_date": "2018-11-19",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/if-love-was-not-timeless",
+    "id": 126487,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2018-12-14",
+    "last_episode_to_air": {
+      "id": 2981545,
+      "name": "到達鐘樓的心臟",
+      "overview": "輝在保安錄影中發現嵐正身在險境，但可能已經太遲… 嵐與各組織成員終於到達鐘樓的心臟，等著他們的是…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2018-12-14",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 126487,
+      "still_path": null
+    },
+    "name": "假若愛有期限",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "假若愛有期限",
+    "overview": "改編自人氣網絡作家藍橘子的小説《假若要為愛情加上一個期限》，遠赴韓國取景。2060 年，「時限法」全面生效，任何行為都有時限，談戀愛的時限是四個月零十四日， 時限到必須分手。從配對成功的一刻開始，阿嵐和子晴的關係正式開始倒數。",
+    "popularity": 1.6465,
+    "poster_path": "/1ofYP3h2rBAIPzlxETvw0oAacd8.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-11-19",
+        "episode_count": 20,
+        "id": 197095,
+        "name": "第 1 季",
+        "overview": "改編自人氣網絡作家藍橘子的小説《假若要為愛情加上一個期限》，遠赴韓國取景。2060 年，「時限法」全面生效，任何行為都有時限，談戀愛的時限是四個月零十四日， 時限到必須分手。從配對成功的一刻開始，阿嵐和子晴的關係正式開始倒數。",
+        "poster_path": "/nLaJ6pMgQ2NCNCdZox7VJnL4nL5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 937493,
+          "known_for_department": "Acting",
+          "name": "林耀聲",
+          "original_name": "林耀聲",
+          "popularity": 0.7882,
+          "profile_path": "/oY5P89Ec6urfbNWHHfa6SIDxtkk.jpg",
+          "character": "",
+          "credit_id": "6954f4cf67274c801d4ae188",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1674433,
+          "known_for_department": "Acting",
+          "name": "談善言",
+          "original_name": "談善言",
+          "popularity": 0.8782,
+          "profile_path": "/ynHaIWDDZ9saWz7xC7QG78XUCEJ.jpg",
+          "character": "",
+          "credit_id": "6954f4d8873cb5cf287c7f0f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2007875,
+          "known_for_department": "Acting",
+          "name": "盧鎮業",
+          "original_name": "盧鎮業",
+          "popularity": 1.3864,
+          "profile_path": "/jJr20Wd096NRnUjLmaxdLeZgSKt.jpg",
+          "character": "",
+          "credit_id": "6954f4e0b9d59305f2cbe07f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2522016,
+          "known_for_department": "Acting",
+          "name": "樸正花",
+          "original_name": "박정화",
+          "popularity": 0.5807,
+          "profile_path": "/rUW6ljODdxzMtm35XAgxsNC4KT9.jpg",
+          "character": "",
+          "credit_id": "6954f556189b5bbfc3710670",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "6954f56101fdd85625e4242f",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2217481,
+          "known_for_department": "Acting",
+          "name": "劉俊謙",
+          "original_name": "劉俊謙",
+          "popularity": 1.133,
+          "profile_path": "/3ZWjXWNGz7OVc02qZskFiUt0qVk.jpg",
+          "character": "",
+          "credit_id": "6954f569dfae8d840870fd55",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238907,
+          "known_for_department": "Acting",
+          "name": "河國榮",
+          "original_name": "Gregory Charles Rivers",
+          "popularity": 0.6558,
+          "profile_path": "/vjDNeYDXJaEPAHQzLDHM2wmao4n.jpg",
+          "character": "",
+          "credit_id": "6954f571dfae8d840870fd58",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "",
+          "credit_id": "6954f586806ae764cf74f398",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266160,
+          "known_for_department": "Acting",
+          "name": "黃溢濠",
+          "original_name": "黃溢濠",
+          "popularity": 0.8712,
+          "profile_path": "/tG53lFh0a3j52JPy9pvfmRpntbS.jpg",
+          "character": "",
+          "credit_id": "6954f58ebbf5e71732e41d52",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6178959,
+          "known_for_department": "Directing",
+          "name": "Sze Wing Lung",
+          "original_name": "Sze Wing Lung",
+          "popularity": 0.0875,
+          "profile_path": null,
+          "credit_id": "69f346501c7f55005dd52216",
+          "department": "Directing",
+          "job": "Assistant Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 433811,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "假若要為愛情加上一個期限",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "剎那未來",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "假若愛有期限",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "If Love Was Not Timelesse",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

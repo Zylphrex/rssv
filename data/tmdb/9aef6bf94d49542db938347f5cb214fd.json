@@ -1,0 +1,260 @@
+{
+  "canonical_series_id": 695,
+  "title": "天機算",
+  "english_title": "A Change Of Destiny",
+  "normalized_key": "天機算",
+  "md5": "9aef6bf94d49542db938347f5cb214fd",
+  "matched": true,
+  "query": "天機算",
+  "query_source": "title",
+  "tmdb_id": 3125,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cegILkMV4ugc1JkCOibDHeMSfeF.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 3125,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "天機算",
+        "overview": "中國奇書《推背圖》是唐初李淳風與袁天罡合撰，預言歷代變革之事，準確靈驗。唐太宗翻看此書後，大為贊賞，重賞李淳風，袁天罡因妒忌李淳風奪其功，懷恨在心。太宗死後，兩人更將《推背圖》圖、文分家，兩家成為世仇。而《推背圖》從此絕跡民間。數百年後，兩家後人陰差陽錯結成夫婦……",
+        "popularity": 4.9954,
+        "poster_path": "/9up7zRZEFovThNAMk2sj4uRoMhd.jpg",
+        "first_air_date": "2007-04-16",
+        "softcore": false,
+        "name": "天機算",
+        "vote_average": 6.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vQWl93VGBgIlCfCJkuk8eQeSckH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 113489,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "暗算天機",
+        "overview": "在風雲詭變的投資世界，暗殺事件接二連三的發生。懵然不知的統計學博士方戰憑「反隨機理論」獲邀加入兩極基金控股國際，方戰巧遇舊同學貝嘉文，二人愛苗漸漸萌芽。方戰的上司刑正風與大慈善家古學淵私交甚密，為連串的職場的角力賽徒添幾分神秘。方戰正為不尋常的業績而煩惱，同時卻漸漸墜進了幕後黑手策劃的一場大陰謀……",
+        "popularity": 1.1793,
+        "poster_path": "/q4hUy584QuteumHrrdYudaLBmsl.jpg",
+        "first_air_date": "2018-05-11",
+        "softcore": false,
+        "name": "暗算天機",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cegILkMV4ugc1JkCOibDHeMSfeF.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2007-04-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/achangeofdestiny0001_119353/A-Change-Of-Destiny/",
+    "id": 3125,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2007-05-11",
+    "last_episode_to_air": {
+      "id": 1702939,
+      "name": "逃離皇宮死性不改",
+      "overview": "趙匡胤質問袁喜，《推背圖》的第十八象是否會應驗，袁喜不置可否。袁喜離開後，趙光義親手將趙匡胤殺死。心怡帶葉楊逃離皇宮，卻表示不會跟他在一起，因為心知他已變質，怎料葉楊仍死性不改，想盡辦法如何登上皇位。葉楊進入皇陵欲將趙匡胤父親的骸骨燒毀，卻遭伊娜和袁喜阻止。伊娜欲將他殺死，葉俊代求情，葉楊伺機逃走。另一方面，趙光義威脅伊娜和袁喜交出《推背圖》。葉楊變得瘋瘋癲癲，更捉走伊娜。袁喜為救伊娜，和趙光義合演一場戲，將葉楊假扮成皇帝，望他可講出伊娜的藏身處，怎料趙光義見葉楊帶袁喜取回《推背圖》後便現身，令袁喜未能救出伊娜。袁喜終找到伊娜，兩人更將《推背圖》交給趙光義。袁喜和伊娜為李承天和袁紫昕找墓地，在遠方遇上心怡和葉俊，兩人開設香燭店，而葉楊和趙菲已忘記以往一切，儼如小孩般，但葉楊始終未能忘懷其皇帝夢。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2007-05-11",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 3125,
+      "still_path": null
+    },
+    "name": "天機算",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "天機算",
+    "overview": "中國奇書《推背圖》是唐初李淳風與袁天罡合撰，預言歷代變革之事，準確靈驗。唐太宗翻看此書後，大為贊賞，重賞李淳風，袁天罡因妒忌李淳風奪其功，懷恨在心。太宗死後，兩人更將《推背圖》圖、文分家，兩家成為世仇。而《推背圖》從此絕跡民間。數百年後，兩家後人陰差陽錯結成夫婦……",
+    "popularity": 4.9954,
+    "poster_path": "/9up7zRZEFovThNAMk2sj4uRoMhd.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2007-04-16",
+        "episode_count": 20,
+        "id": 118622,
+        "name": "第 1 季",
+        "overview": "此劇講述了因一本奇書《推背圖》而引發的愛恨情仇，家族糾纏的故事。",
+        "poster_path": "/6XSv1Mi2cDzAWC449k50NJjlUPZ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1233285,
+          "known_for_department": "Acting",
+          "name": "馬浚偉",
+          "original_name": "馬浚偉",
+          "popularity": 1.4609,
+          "profile_path": "/q60svjeSi9KpyZCwhnwwy6iy8Qs.jpg",
+          "character": "",
+          "credit_id": "625ed586229ae2321988ca80",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233366,
+          "known_for_department": "Acting",
+          "name": "楊思琦",
+          "original_name": "楊思琦",
+          "popularity": 1.2843,
+          "profile_path": "/xAZ36bayNij4diOzIm4HAkLcBMz.jpg",
+          "character": "",
+          "credit_id": "625ed5a019690c0067cf485a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1314817,
+          "known_for_department": "Acting",
+          "name": "陳浩民",
+          "original_name": "陳浩民",
+          "popularity": 1.8959,
+          "profile_path": "/cGNOprzxJntHcg6db0HZOdyCZX8.jpg",
+          "character": "",
+          "credit_id": "625ed5b1f10a1a544adf21fb",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 57609,
+          "known_for_department": "Acting",
+          "name": "元華",
+          "original_name": "元華",
+          "popularity": 3.5939,
+          "profile_path": "/yMkMgs0tWlJXdTjYkiMcjvhYnRw.jpg",
+          "character": "",
+          "credit_id": "625ed5bddd731b32884f585b",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178843,
+          "known_for_department": "Acting",
+          "name": "李施嬅",
+          "original_name": "李施嬅",
+          "popularity": 2.3443,
+          "profile_path": "/fHwTvf1qkwspkfPYEWP4rj1QKjE.jpg",
+          "character": "",
+          "credit_id": "625ed5c967b61322a1a242d8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "625ed5ddf10a1a54484243f9",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt9699968",
+      "freebase_mid": "/m/02qw6_j",
+      "freebase_id": "/en/a_change_of_destiny",
+      "tvdb_id": 252827,
+      "tvrage_id": null,
+      "wikidata_id": "Q986588",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "A Change of Destiny",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

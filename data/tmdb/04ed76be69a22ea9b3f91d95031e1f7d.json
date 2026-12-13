@@ -1,0 +1,299 @@
+{
+  "canonical_series_id": 283,
+  "title": "麻辣商驕",
+  "english_title": "Fry Me to the Moon (2025)",
+  "normalized_key": "麻辣商驕",
+  "md5": "04ed76be69a22ea9b3f91d95031e1f7d",
+  "matched": true,
+  "query": "麻辣商驕",
+  "query_source": "title",
+  "tmdb_id": 250529,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1iueo9mNeD3RdhGa7KLHXuPQeqz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 250529,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "今天的她们",
+        "overview": "路真真為愛離開北京回到成都，梁清然被總公司派去收購老字號川白樓，路真真選擇幫助閨蜜顧漫婷一起度過川白樓的經營危機，一場關於美食“傳承與守護”的故事，讓三位性格各異的女性“不打不相識”。經過愛情 、事業、理想的層層考驗，她們又將在煙火成都邁向怎樣的人生新階段……",
+        "popularity": 4.6001,
+        "poster_path": "/8rwTSQxdPngkEYWxNzdIaddBKMt.jpg",
+        "first_air_date": "2024-03-29",
+        "softcore": false,
+        "name": "麻辣商驕",
+        "vote_average": 4.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/1iueo9mNeD3RdhGa7KLHXuPQeqz.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-03-29",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://v.qq.com/x/cover/mzc002001ln9j05.html",
+    "id": 250529,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2024-04-09",
+    "last_episode_to_air": {
+      "id": 5245950,
+      "name": "三姐妹得償所願各有歸屬",
+      "overview": "秦心告訴劉思源，董事會早就看不慣周總了，他們想讓梁清然接替周總的位置，原本梁清然想替周總背了這個鍋也保護劉思源，可她功高蓋主，周總就想了一個一石二鳥的辦法，可惜梁清然沒有看清身邊人，劉思源心中一涼，事到如今才明白自己的所有算計都是一場空。鍾庭還是決定賣掉川白樓，劉思源也沒想到川白樓在自己手裏結束了，袁師傅和陳東一決高下輸的心服口服，他帶走了川白樓的廚師服作紀念。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-04-09",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 250529,
+      "still_path": "/vwsNXx6tnTWR8aU9wj0U4VtKRnX.jpg"
+    },
+    "name": "麻辣商驕",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2007,
+        "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+        "name": "Tencent Video",
+        "origin_country": "CN"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "今天的她们",
+    "overview": "路真真為愛離開北京回到成都，梁清然被總公司派去收購老字號川白樓，路真真選擇幫助閨蜜顧漫婷一起度過川白樓的經營危機，一場關於美食“傳承與守護”的故事，讓三位性格各異的女性“不打不相識”。經過愛情 、事業、理想的層層考驗，她們又將在煙火成都邁向怎樣的人生新階段……",
+    "popularity": 4.6001,
+    "poster_path": "/8rwTSQxdPngkEYWxNzdIaddBKMt.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2024-03-29",
+        "episode_count": 24,
+        "id": 386029,
+        "name": "第 1 季",
+        "overview": "該劇講述了路真真、梁清然和顧漫婷三位新時代女性打破常規，最終比肩而立，無論經歷何種挫折挑戰，她們從未拋棄對愛的堅持、對理想的追求的故事。",
+        "poster_path": "/tjjBZE1IYCMARpFnQAKj1VkfycD.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1877119,
+          "known_for_department": "Acting",
+          "name": "宋軼",
+          "original_name": "宋轶",
+          "popularity": 2.0949,
+          "profile_path": "/pwYD4s1grpK2YjT6lkBWLL38wTH.jpg",
+          "character": "Lu Zhenzhen",
+          "credit_id": "660655d1303c850163b82eaf",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Liang Qingran",
+          "credit_id": "660655dda894d6014961f94a",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1683309,
+          "known_for_department": "Acting",
+          "name": "李純",
+          "original_name": "李纯",
+          "popularity": 1.9186,
+          "profile_path": "/26Z1lcLUTtcqqwzKYPUqYKmD1h9.jpg",
+          "character": "Gu Manting",
+          "credit_id": "660655e9283ed9017c186508",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 543178,
+          "known_for_department": "Acting",
+          "name": "張國立",
+          "original_name": "张国立",
+          "popularity": 2.3395,
+          "profile_path": "/hNNFegPLSulMnqMWrlYtJmuob9k.jpg",
+          "character": "Gu Dapeng",
+          "credit_id": "660655f9021cee0163474c4d",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1390950,
+          "known_for_department": "Acting",
+          "name": "張超",
+          "original_name": "张超",
+          "popularity": 1.4071,
+          "profile_path": "/tbIuAfaU0MpBLC5UPFZu8U1IUcu.jpg",
+          "character": "Chen Dong",
+          "credit_id": "66065609d96c3c01633222b1",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2227795,
+          "known_for_department": "Acting",
+          "name": "王仁君",
+          "original_name": "王仁君",
+          "popularity": 1.3215,
+          "profile_path": "/wFbrPdHXYqi783qyrgUVk8fr8VX.jpg",
+          "character": "Liu Siyuan",
+          "credit_id": "66065616d96c3c017c328908",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3339081,
+          "known_for_department": "Acting",
+          "name": "李俊賢",
+          "original_name": "李俊贤",
+          "popularity": 1.0098,
+          "profile_path": "/z27783G9x8U3DrGAMG9lm6fWcTz.jpg",
+          "character": "Xu Hao",
+          "credit_id": "66065631e1faed017dfa08e7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3608424,
+          "known_for_department": "Acting",
+          "name": "徐玉琨",
+          "original_name": "Xu Yukun",
+          "popularity": 0.456,
+          "profile_path": "/AoNEa8kSQck47bWAV2Yj2I0V184.jpg",
+          "character": "Qin Chen",
+          "credit_id": "66956429776f79fc928c1747",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1261137,
+          "known_for_department": "Acting",
+          "name": "張庭菲",
+          "original_name": "Zhang Tingfei",
+          "popularity": 0.4478,
+          "profile_path": "/A8pKqfH3C3Qt7zX4LyHKGgpu7qM.jpg",
+          "character": "Situ Wu Shuang",
+          "credit_id": "682f5285ea620915583af903",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2506107,
+          "known_for_department": "Acting",
+          "name": "陳芊朵",
+          "original_name": "Chen Qianduo",
+          "popularity": 0.3407,
+          "profile_path": "/DgdJQePgclDIsL0Y9puhNjvr3U.jpg",
+          "character": "Da Bo Lang",
+          "credit_id": "69b5543a991a7daada95ebb3",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt31888837",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 439922,
+      "tvrage_id": null,
+      "wikidata_id": "Q126125720",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "今天的她们",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "FR",
+          "title": "Fais-moi frire jusqu'à la lune",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "麻辣商驕",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "今天的她們",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Fry Me to the Moon",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

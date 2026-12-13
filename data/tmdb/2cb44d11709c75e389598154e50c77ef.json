@@ -1,0 +1,239 @@
+{
+  "canonical_series_id": 556,
+  "title": "詭探前傳",
+  "english_title": "Psycho Detective 2",
+  "normalized_key": "詭探前傳",
+  "md5": "2cb44d11709c75e389598154e50c77ef",
+  "matched": true,
+  "query": "詭探前傳",
+  "query_source": "title",
+  "tmdb_id": 89413,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7I3zXQzShKFjBgKz4X8fHmVllGO.jpg",
+        "genre_ids": [
+          9648,
+          10765
+        ],
+        "id": 89413,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "詭探前傳",
+        "overview": "道觀主持彭百表面是道家師父，同時是哲學賢者。先後遇上張漢忠、徐伯強、司馬至全三個年青人，並收為徒弟。四師徒屢為街坊破解鬧鬼問題，警方的第七行動組也向他們求助，四人接聯破案，成為第一代「詭探」！",
+        "popularity": 2.8615,
+        "poster_path": "/oMwQpKt7gdVbDXl1wtzkOfxtgjJ.jpg",
+        "first_air_date": "2019-04-29",
+        "softcore": false,
+        "name": "詭探前傳",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7I3zXQzShKFjBgKz4X8fHmVllGO.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      30
+    ],
+    "first_air_date": "2019-04-29",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "悬疑"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/psycho-detective-2",
+    "id": 89413,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2019-06-07",
+    "last_episode_to_air": {
+      "id": 1990213,
+      "name": "至全親手殺死海報仇",
+      "overview": "百川留了三封信給三師兄弟，交了道觀及玉璽給伯強，消失於人間。貴成再次誘惑至全加入了黑幫。漢忠則面對著自己的前途抉擇。三師兄弟的故事似完還未完⋯⋯",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-06-07",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 89413,
+      "still_path": null
+    },
+    "name": "詭探前傳",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "詭探前傳",
+    "overview": "道觀主持彭百表面是道家師父，同時是哲學賢者。先後遇上張漢忠、徐伯強、司馬至全三個年青人，並收為徒弟。四師徒屢為街坊破解鬧鬼問題，警方的第七行動組也向他們求助，四人接聯破案，成為第一代「詭探」！",
+    "popularity": 2.8615,
+    "poster_path": "/oMwQpKt7gdVbDXl1wtzkOfxtgjJ.jpg",
+    "production_companies": [
+      {
+        "id": 116064,
+        "logo_path": null,
+        "name": "香港电视娱乐",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-04-29",
+        "episode_count": 30,
+        "id": 124272,
+        "name": "第 1 季",
+        "overview": "道觀主持彭百表面是道家師父，同時是哲學賢者。先後遇上張漢忠、徐伯強、司馬至全三個年青人，並收為徒弟。四師徒屢為街坊破解鬧鬼問題，警方的第七行動組也向他們求助，四人接聯破案，成為第一代「詭探」！",
+        "poster_path": "/oMwQpKt7gdVbDXl1wtzkOfxtgjJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 82401,
+          "known_for_department": "Acting",
+          "name": "鄭少秋",
+          "original_name": "鄭少秋",
+          "popularity": 2.5037,
+          "profile_path": "/KHy7b3kAXP05VGcdsPy3Qf34GM.jpg",
+          "character": "",
+          "credit_id": "68c57f4b15fdc049d8327878",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1169789,
+          "known_for_department": "Acting",
+          "name": "陶大宇",
+          "original_name": "陶大宇",
+          "popularity": 1.7519,
+          "profile_path": "/njBYOEYCuf8s5Bhe2M51dzIS5hK.jpg",
+          "character": "",
+          "credit_id": "68c57f6055e9ca4cb0df9e70",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 118741,
+          "known_for_department": "Acting",
+          "name": "江若琳",
+          "original_name": "江若琳",
+          "popularity": 1.1815,
+          "profile_path": "/n4Lg27FNmDQBQperBHdJWIM4Yxr.jpg",
+          "character": "",
+          "credit_id": "68c57f6b055f6496e14ca25d",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1809911,
+          "known_for_department": "Acting",
+          "name": "游學修",
+          "original_name": "游學修",
+          "popularity": 1.0433,
+          "profile_path": "/uoyHHtSNdoxMxsb507OMniYKN8e.jpg",
+          "character": "",
+          "credit_id": "68c57f740d4ecdcbeda93454",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1413746,
+          "known_for_department": "Acting",
+          "name": "麥子樂",
+          "original_name": "麥子樂",
+          "popularity": 0.6416,
+          "profile_path": "/lIzA1lZvUlUUJwh34GCUFXUzzaZ.jpg",
+          "character": "",
+          "credit_id": "68c57f870d4ecdcbeda93458",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2873015,
+          "known_for_department": "Acting",
+          "name": "陳安立",
+          "original_name": "陳安立",
+          "popularity": 0.6606,
+          "profile_path": "/bOd1InsYZFodfya1DWvFfWMbLtn.jpg",
+          "character": "",
+          "credit_id": "68c57f91c2a6d08b26a92a5f",
+          "order": 5
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Detective Psycho Preamble",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "canonical_series_id": 1215,
+  "title": "香港海有寶",
+  "english_title": "Treasure of the Sea in Hong Kong",
+  "normalized_key": "香港海有寶",
+  "md5": "50b1cbeaf61f51e70adfe647be98a905",
+  "matched": true,
+  "query": "香港海有寶",
+  "query_source": "title",
+  "tmdb_id": 322866,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cURsEba8EJLT6RmpQq3h9oLf6Bq.jpg",
+        "genre_ids": [],
+        "id": 322866,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港海有寶",
+        "overview": "年青一代不願辛苦做漁民…香港海域漁獲越來越少…香港人隨便都可以說出香港漁業式微的原因…有一群人，卻對漁業樂此不疲，他們當中有老有少，有人是新手入行，也有人發展漁業新方向。這個節目將會尋訪這些人物，透過他們的生活故事，了解從事漁業的快樂與希望。昔日香港從漁村進化成國際都會，我們又會否從這些漁友當中，找回初心，迎來再次的繁華？",
+        "popularity": 0.2034,
+        "poster_path": "/sgX1EeTjx4rbU18waqza8qerqwy.jpg",
+        "first_air_date": "2026-05-16",
+        "softcore": false,
+        "name": "香港海有寶",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cURsEba8EJLT6RmpQq3h9oLf6Bq.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-16",
+    "genres": [],
+    "homepage": "https://viu.tv/encore/treasure-of-the-sea-in-hong-kong",
+    "id": 322866,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-07-25",
+    "last_episode_to_air": {
+      "id": 7616173,
+      "name": "鋼之養魚術師",
+      "overview": "Ash 今集用科學角度去了解深海養魚。郭穎軒教授由淺入深，暢談未來食品如何令養魚變得更健康美味。原來香港東龍洲有個現代化海產養殖示範場，新型的深海網箱和養殖技術，令Ash大開眼界。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-07-25",
+      "episode_number": 10,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 22,
+      "season_number": 1,
+      "show_id": 322866,
+      "still_path": "/qzfUl3HIiyJA6nlQGViPcUh8zhu.jpg"
+    },
+    "name": "香港海有寶",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港海有寶",
+    "overview": "年青一代不願辛苦做漁民…香港海域漁獲越來越少…香港人隨便都可以說出香港漁業式微的原因…有一群人，卻對漁業樂此不疲，他們當中有老有少，有人是新手入行，也有人發展漁業新方向。這個節目將會尋訪這些人物，透過他們的生活故事，了解從事漁業的快樂與希望。昔日香港從漁村進化成國際都會，我們又會否從這些漁友當中，找回初心，迎來再次的繁華？",
+    "popularity": 0.2034,
+    "poster_path": "/sgX1EeTjx4rbU18waqza8qerqwy.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-05-16",
+        "episode_count": 10,
+        "id": 517081,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/sgX1EeTjx4rbU18waqza8qerqwy.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

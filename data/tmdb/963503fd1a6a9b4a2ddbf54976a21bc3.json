@@ -1,0 +1,404 @@
+{
+  "canonical_series_id": 781,
+  "title": "香港人在廣州",
+  "english_title": "A Road And A Will",
+  "normalized_key": "香港人在廣州",
+  "md5": "963503fd1a6a9b4a2ddbf54976a21bc3",
+  "matched": true,
+  "query": "香港人在廣州",
+  "query_source": "title",
+  "tmdb_id": 109740,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/goejvVABdbqRhMtg5NgxH9CASgs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109740,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "香港人在廣州",
+        "overview": "《香港人在廣州》透過一個香港人遠赴廣州創業的奮鬥故事，反映香港人與內地同胞由偏見至互相體諒、欣賞及支持的微妙過程。鐵（鄭丹瑞）本為高薪厚職、不愁衣食的香港中產階級，卻慘被公司解僱，同時妻慈（劉倩怡）又要求分居。在事業家庭皆失意下，鐵毅然決定返廣州收回祖屋地鋪開創香水生意。鐵因收鋪關係，與當地白手興家的萬元戶毅（黎耀祥）發生糾紛，幸得鐵妻在內地的表妹風（張可頤）幫忙，始能和解。鐵向歧視內地同胞，究竟他最後能否撇除偏見，成功在廣州闖一番事業呢？",
+        "popularity": 4.3514,
+        "poster_path": "/dgtfGMsecAfhiSgYslBnGPvieP9.jpg",
+        "first_air_date": "1997-05-26",
+        "softcore": false,
+        "name": "香港人在廣州",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/goejvVABdbqRhMtg5NgxH9CASgs.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1997-05-26",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/roadandawilla_116065/ROAD-AND-A-WILL%2C-A/",
+    "id": 109740,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1997-06-20",
+    "last_episode_to_air": {
+      "id": 2494842,
+      "name": "第 20 集",
+      "overview": "慈傷心地駕車，卻不留神地發生意外，餘家眾人趕往探望。Amigo 罵眾人沒有關心過慈，亦不明白慈的苦心，拒絕讓眾人探望慈。\n\n毅與餘家眾人舉行「人生交叉點」，助鐵在風與慈之間抉擇，反而更令鐵苦惱。鐵不忍自私地犧牲慈幸福而成全自己的幸福，遂寫下分手信給風，卻發現風已留信離開，她聲言跟了樑回廣州。\n\n毅的盆景比賽勝出，他將雙人遊夏威夷的機會轉送勇和金，金終明白毅是真心對勇如至親。毅接受電視台訪問，在鏡頭前滔滔不絕地感謝餘家上下、富和凰。\n\n毅向凰示愛並送上她偶像譚玉瑛的親筆簽名，凰心甜，但受過無數傷害的她卻不敢接受毅的愛。凰到湖邊找毅，毅再次懇求凰原諒他，更浮誇地示愛，向凰高呼「我愛你」，凰喜極而泣。\n\n鐵與慈重新開始，執拾家中物件時不禁回想昔日恩愛時光。鐵與毅到國內開花場，以四年時間將花場搞得有聲有色。鐵重踏昔日熟悉的街道，拾到他曾教風摺的廁紙花。兜兜轉轉，他最終與拿著廁紙花的風重逢。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1997-06-20",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109740,
+      "still_path": "/bMKi0qSKIKb3TrrH9CD4uyjKeJE.jpg"
+    },
+    "name": "香港人在廣州",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "香港人在廣州",
+    "overview": "《香港人在廣州》透過一個香港人遠赴廣州創業的奮鬥故事，反映香港人與內地同胞由偏見至互相體諒、欣賞及支持的微妙過程。鐵（鄭丹瑞）本為高薪厚職、不愁衣食的香港中產階級，卻慘被公司解僱，同時妻慈（劉倩怡）又要求分居。在事業家庭皆失意下，鐵毅然決定返廣州收回祖屋地鋪開創香水生意。鐵因收鋪關係，與當地白手興家的萬元戶毅（黎耀祥）發生糾紛，幸得鐵妻在內地的表妹風（張可頤）幫忙，始能和解。鐵向歧視內地同胞，究竟他最後能否撇除偏見，成功在廣州闖一番事業呢？",
+    "popularity": 4.3514,
+    "poster_path": "/dgtfGMsecAfhiSgYslBnGPvieP9.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1997-05-26",
+        "episode_count": 20,
+        "id": 162615,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/jm9h65H8ZpdOkrNaIkgwXiUJDkH.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 111298,
+          "known_for_department": "Acting",
+          "name": "鄭丹瑞",
+          "original_name": "鄭丹瑞",
+          "popularity": 1.4694,
+          "profile_path": "/d9F8HbTfkofQFS5CkS1cKykxrqa.jpg",
+          "character": "",
+          "credit_id": "5fa4077134e152003f73670d",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 125882,
+          "known_for_department": "Acting",
+          "name": "張可頤",
+          "original_name": "張可頤",
+          "popularity": 2.4008,
+          "profile_path": "/2c4ILgnK12OMAGnLA9DhjwA93ko.jpg",
+          "character": "",
+          "credit_id": "5fa4077e34e1520041731c3c",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "",
+          "credit_id": "5fa4078e21621d0040f21efd",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1407468,
+          "known_for_department": "Acting",
+          "name": "梅小惠",
+          "original_name": "梅小惠",
+          "popularity": 1.5328,
+          "profile_path": "/h4DDhRthWnp6KwbZcmG2MUL1W6F.jpg",
+          "character": "",
+          "credit_id": "64359289cca7de0077ae696f",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26742,
+          "known_for_department": "Acting",
+          "name": "曹達華",
+          "original_name": "曹達華",
+          "popularity": 2.0608,
+          "profile_path": "/4gzcAQywNFgidUJ9DXcuelMIAo.jpg",
+          "character": "",
+          "credit_id": "6435929caf43240077614f80",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 240171,
+          "known_for_department": "Acting",
+          "name": "劉家輝",
+          "original_name": "劉家輝",
+          "popularity": 3.8134,
+          "profile_path": "/nGpgPSRGXJ808e1ay54nym3qUdp.jpg",
+          "character": "",
+          "credit_id": "643592a506f98400f1f309d6",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1642269,
+          "known_for_department": "Acting",
+          "name": "曹眾",
+          "original_name": "曹眾",
+          "popularity": 0.6672,
+          "profile_path": "/z9GfKfoidH5pi52fnAyMndYDjiA.jpg",
+          "character": "",
+          "credit_id": "643592ac92e55b00973bc52c",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "643592b2af432401262b7a62",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 78429,
+          "known_for_department": "Acting",
+          "name": "何超儀",
+          "original_name": "何超儀",
+          "popularity": 1.4102,
+          "profile_path": "/v835PjfpHAId1suZ1LNRj2Cr5fJ.jpg",
+          "character": "",
+          "credit_id": "643592b992e55b0077fa07a4",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1359092,
+          "known_for_department": "Acting",
+          "name": "程小龍",
+          "original_name": "程小龍",
+          "popularity": 1.01,
+          "profile_path": "/ipXqD5gEJnq9UBvVg2EQwQ1tKWR.jpg",
+          "character": "",
+          "credit_id": "64359303ec8a43023ccd3bd5",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2176541,
+          "known_for_department": "Acting",
+          "name": "侯冠羣",
+          "original_name": "侯冠群",
+          "popularity": 0.5085,
+          "profile_path": "/mljuM2CRrUNZTaeagCWh9hYnk1W.jpg",
+          "character": "",
+          "credit_id": "6435930992e55b00b68b66d3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2120460,
+          "known_for_department": "Acting",
+          "name": "苗金鳳",
+          "original_name": "Miu Kam-Fung",
+          "popularity": 0.7075,
+          "profile_path": "/am1opkB3dRkbySuPZjmNwtHDe0q.jpg",
+          "character": "",
+          "credit_id": "6435930f92e55b00f47f75f5",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1371594,
+          "known_for_department": "Acting",
+          "name": "彭子晴",
+          "original_name": "彭子晴",
+          "popularity": 0.5621,
+          "profile_path": "/oKjLq78e7GvZ1TkKXOqbL4yx8ki.jpg",
+          "character": "",
+          "credit_id": "64359316ec8a430282b54850",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415252,
+          "known_for_department": "Acting",
+          "name": "黃天鐸",
+          "original_name": "黃天鐸",
+          "popularity": 0.8379,
+          "profile_path": "/qEDC5mOsmaKnPAkl0wRtjrwnBOd.jpg",
+          "character": "",
+          "credit_id": "6435931cec8a43023ccd3be7",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394711,
+          "known_for_department": "Acting",
+          "name": "李鴻傑",
+          "original_name": "李鴻傑",
+          "popularity": 0.8274,
+          "profile_path": "/v8gA3Sf9gsoLJlmXukWj8UZdZAu.jpg",
+          "character": "",
+          "credit_id": "64359323e6357101110e7b74",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160574,
+          "known_for_department": "Acting",
+          "name": "邵傳勇",
+          "original_name": "邵傳勇",
+          "popularity": 1.1895,
+          "profile_path": "/uzQY9ZVW5LliD6CqJPvfkHinBzA.jpg",
+          "character": "",
+          "credit_id": "6435932a92e55b0077fa07cb",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "",
+          "credit_id": "64359332cca7de00e06f65f5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2745400,
+          "known_for_department": "Acting",
+          "name": "莫可欣",
+          "original_name": "莫可欣",
+          "popularity": 0.4882,
+          "profile_path": "/yvLXfVZBc118oiINdBC2YvqlwPl.jpg",
+          "character": "",
+          "credit_id": "64359339af432401038edc58",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227805,
+          "known_for_department": "Acting",
+          "name": "馬德鐘",
+          "original_name": "馬德鐘",
+          "popularity": 2.4112,
+          "profile_path": "/n33yedkcJjwJSYtQG6PskPMoKAP.jpg",
+          "character": "",
+          "credit_id": "6435933fec8a4301ee3ddce3",
+          "order": 18
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

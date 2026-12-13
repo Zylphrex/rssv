@@ -1,0 +1,298 @@
+{
+  "canonical_series_id": 977,
+  "title": "老友鬼鬼",
+  "english_title": "One Step Beyond",
+  "normalized_key": "老友鬼鬼",
+  "md5": "0ecdc472b26db99d0eab75e58126ad66",
+  "matched": true,
+  "query": "老友鬼鬼",
+  "query_source": "title",
+  "tmdb_id": 104487,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ybcHyObzphbjHvMhGu3AbNT09Uk.jpg",
+        "genre_ids": [],
+        "id": 104487,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "老友鬼鬼",
+        "overview": "齊亮聲（温兆倫）乃計程車司機，為人踏實，與母（蘇杏璇）相依為命。尚天堂（張衞健）為好賭的交通輔警，堂因故與聲交惡，而堂妹尚天嬌（劉玉翠）則對聲苦纏。堂與聲分別邂逅黎金妹（梁佩玲），妹生性純良，因舅父貪財迫其入娛樂圈，更被電影老闆卓若禮（吳啟明）追求。\n\n禮與父卓奔（胡楓）狼狽為奸，經營販毒生意，妹得堂之助擺脱禮，二人更是墜入愛河，禮因而遷怒堂，遂設計令堂橫死，而堂之腎髒移植了因意處受傷的聲。堂死後，聲照顧妹，而禮妹若男（李婉華）不恥父兄所為，與聲成為好友，更對他產生愛意。堂在地府飽受鬼卒折磨，後得兩鬼吳耀祥（黃一山）及王美媚（李秀媚）之助，脱離苦海。堂對妹念念不忘，欲返回陽間找妹，但聲與妹日久生情，堂酢意大生之際，發現聲與妹前生本為夫妻，男與堂冥冥中更有一段宿緣，四人錯綜復雜之關係，究竟如何解決？而聲與妹又能否再續前緣？",
+        "popularity": 5.3062,
+        "poster_path": "/8WTLxiEyASZVlCIAcoag52Fxqjz.jpg",
+        "first_air_date": "1991-12-09",
+        "softcore": false,
+        "name": "老友鬼鬼",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2FXDdIGjDhEoBkuFk5NhHWLd3VX.jpg",
+        "genre_ids": [
+          35,
+          10765
+        ],
+        "id": 17174,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Ghosts",
+        "overview": "BBC 超自然題材喜劇影集《Ghosts》由《糟糕歷史》（Horrible Histories）男星吉姆霍威克（Jim Howick）與馬修貝恩頓（Mathew Baynton）編劇主演，敘述年輕伴侶 Alison 與 Mike 繼承一座鬧鬼的廢棄莊園，前者經歷過瀕死經驗後，能和屋內的鬼魂互動。",
+        "popularity": 29.0134,
+        "poster_path": "/6YhiRXmgZwnchujYApBxtgbkzN2.jpg",
+        "first_air_date": "2019-04-15",
+        "softcore": false,
+        "name": "古宅老友記",
+        "vote_average": 7.9,
+        "vote_count": 289
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ybcHyObzphbjHvMhGu3AbNT09Uk.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1991-12-09",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/onestepbeyond_103454/One-Step-Beyond/",
+    "id": 104487,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-01-03",
+    "last_episode_to_air": {
+      "id": 2299005,
+      "name": "金妹與亮聲舉行婚禮",
+      "overview": "亮聲被搶救之際，若男及時醒來，澄清一切，替亮聲洗脱不白之冤。天堂被趕回地府，本因被趕下十三層地獄，其後耀祥代為求情，太平紳士著他重回陽間撮合金妹與亮聲作為代價，可免其受地獄之苦。天堂雖不甘心，但無奈如命。亮聲得天堂暗中拉攏，順利向金妹求婚。天堂發現害死自己的人原來是若禮，怒火中燒，決向他報仇。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-01-03",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 104487,
+      "still_path": null
+    },
+    "name": "老友鬼鬼",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "老友鬼鬼",
+    "overview": "齊亮聲（温兆倫）乃計程車司機，為人踏實，與母（蘇杏璇）相依為命。尚天堂（張衞健）為好賭的交通輔警，堂因故與聲交惡，而堂妹尚天嬌（劉玉翠）則對聲苦纏。堂與聲分別邂逅黎金妹（梁佩玲），妹生性純良，因舅父貪財迫其入娛樂圈，更被電影老闆卓若禮（吳啟明）追求。\n\n禮與父卓奔（胡楓）狼狽為奸，經營販毒生意，妹得堂之助擺脱禮，二人更是墜入愛河，禮因而遷怒堂，遂設計令堂橫死，而堂之腎髒移植了因意處受傷的聲。堂死後，聲照顧妹，而禮妹若男（李婉華）不恥父兄所為，與聲成為好友，更對他產生愛意。堂在地府飽受鬼卒折磨，後得兩鬼吳耀祥（黃一山）及王美媚（李秀媚）之助，脱離苦海。堂對妹念念不忘，欲返回陽間找妹，但聲與妹日久生情，堂酢意大生之際，發現聲與妹前生本為夫妻，男與堂冥冥中更有一段宿緣，四人錯綜復雜之關係，究竟如何解決？而聲與妹又能否再續前緣？",
+    "popularity": 5.3062,
+    "poster_path": "/8WTLxiEyASZVlCIAcoag52Fxqjz.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1991-12-09",
+        "episode_count": 20,
+        "id": 152895,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/cNvIcTcnD22w7HzrZVfiZVb1E2.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090949,
+          "known_for_department": "Acting",
+          "name": "溫兆倫",
+          "original_name": "溫兆倫",
+          "popularity": 1.9585,
+          "profile_path": "/8G36AAt6fAS4CupaFKYnDNFsBtX.jpg",
+          "character": "",
+          "credit_id": "642c5683c0a3080111c3cffe",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "",
+          "credit_id": "642c568ad100b60114c109a6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1371592,
+          "known_for_department": "Acting",
+          "name": "劉玉翠",
+          "original_name": "劉玉翠",
+          "popularity": 1.1847,
+          "profile_path": "/rJXPj54Qq94ihTwJEbScLBM3HLi.jpg",
+          "character": "",
+          "credit_id": "642c5692d100b600f58c322f",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224060,
+          "known_for_department": "Acting",
+          "name": "梁藝齡",
+          "original_name": "梁藝齡",
+          "popularity": 1.441,
+          "profile_path": "/r9ebY5CSLlVlhidOBxh1K0iIXRw.jpg",
+          "character": "",
+          "credit_id": "642c569b9cc67b0571591acc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1265953,
+          "known_for_department": "Acting",
+          "name": "蘇杏璇",
+          "original_name": "蘇杏璇",
+          "popularity": 1.2064,
+          "profile_path": "/fy6Sg7vbfRpUmPjx38dvzBHmxZA.jpg",
+          "character": "",
+          "credit_id": "642c56a1ac8e6b34033394a6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1634896,
+          "known_for_department": "Acting",
+          "name": "吳啟明",
+          "original_name": "吳啟明",
+          "popularity": 0.9129,
+          "profile_path": "/g55tlHytwJfhz0seavMoZa6Vw8Q.jpg",
+          "character": "",
+          "credit_id": "642c56aad100b600f58c3236",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "",
+          "credit_id": "642c56b76e44bf0077a1b543",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1171386,
+          "known_for_department": "Acting",
+          "name": "李婉華",
+          "original_name": "李婉華",
+          "popularity": 1.4125,
+          "profile_path": "/qhewnFSse7fTMzBfy3dOoN6sCDw.jpg",
+          "character": "",
+          "credit_id": "642c56bfc0a30800d3ba3aae",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1329775,
+          "known_for_department": "Acting",
+          "name": "黃一山",
+          "original_name": "黃一山",
+          "popularity": 1.4364,
+          "profile_path": "/e3om7myl5ZKXt1KaRbSYvAd0N35.jpg",
+          "character": "",
+          "credit_id": "642c56c78de0ae00d5f4e14e",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": "tt11443886",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": "Q15908277",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "前世今生",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "One Step Beyond",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

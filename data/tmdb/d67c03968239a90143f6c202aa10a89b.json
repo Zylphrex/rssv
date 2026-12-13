@@ -1,0 +1,411 @@
+{
+  "canonical_series_id": 48,
+  "title": "四大名捕重出江湖",
+  "english_title": "Return Of The Four",
+  "normalized_key": "四大名捕重出江湖",
+  "md5": "d67c03968239a90143f6c202aa10a89b",
+  "matched": true,
+  "query": "四大名捕重出江湖",
+  "query_source": "title",
+  "tmdb_id": 108027,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xOTLxRxPde4YIBmkFRkeEPLG9yX.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 108027,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "四大名捕重出江湖",
+        "overview": "四大名捕本已歸隱，卻因其師諸葛神侯被殺而重出江湖。上官蒼窮暗殺神侯，成功奪取其位，隨即展露狼子野心，他以藥物控制皇上，欲逼他交出帝位。四大名捕得悉其陰謀，加以阻撓，誓要與他周旋到底，粉碎其稱帝之美夢。",
+        "popularity": 4.4926,
+        "poster_path": "/tGrxm5JbPcNvIqMQyrS8V8QvJqD.jpg",
+        "first_air_date": "1985-02-04",
+        "softcore": false,
+        "name": "四大名捕重出江湖",
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/xOTLxRxPde4YIBmkFRkeEPLG9yX.jpg",
+    "created_by": [
+      {
+        "id": 1634144,
+        "credit_id": "648c9e3b076ce800c8ba05c7",
+        "name": "鄭文華",
+        "original_name": "鄭文華",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1985-02-04",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/returnofthefour_111084/Return-of-the-Four/",
+    "id": 108027,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1985-03-15",
+    "last_episode_to_air": {
+      "id": 4526966,
+      "name": "第 30 集",
+      "overview": "（大結局）無情為了任媚兒而忍痛拒愛，媚兒心死，決意出家。小諸葛帶著《孔明策》回來，書中只有十個字，暗藏深意。胡天龍與諸葛神侯決鬥，最終落敗含恨自盡，胡正剖腹殉師。四大名捕聽從神侯的教誨，繼續為國效命。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1985-03-15",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 48,
+      "season_number": 1,
+      "show_id": 108027,
+      "still_path": null
+    },
+    "name": "四大名捕重出江湖",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "四大名捕重出江湖",
+    "overview": "四大名捕本已歸隱，卻因其師諸葛神侯被殺而重出江湖。上官蒼窮暗殺神侯，成功奪取其位，隨即展露狼子野心，他以藥物控制皇上，欲逼他交出帝位。四大名捕得悉其陰謀，加以阻撓，誓要與他周旋到底，粉碎其稱帝之美夢。",
+    "popularity": 4.4926,
+    "poster_path": "/tGrxm5JbPcNvIqMQyrS8V8QvJqD.jpg",
+    "production_companies": [
+      {
+        "id": 35314,
+        "logo_path": "/8Lj3QAt7vnEdGyhhRuIVuewhC5V.png",
+        "name": "ATV Enterprises Limited",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1985-02-04",
+        "episode_count": 30,
+        "id": 160052,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/eNS7r0sXyfO8jIU3ihYOyNcWMHS.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1277930,
+          "known_for_department": "Acting",
+          "name": "金興賢",
+          "original_name": "金興賢",
+          "popularity": 1.6208,
+          "profile_path": "/oxSsZ66O4oRxeKJHDPIQF6nuzPQ.jpg",
+          "character": "",
+          "credit_id": "648ca32cc2ff3d00ad012f52",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 548617,
+          "known_for_department": "Acting",
+          "name": "韋白",
+          "original_name": "Wai Pak",
+          "popularity": 0.6635,
+          "profile_path": "/o1e7uXn5zMvYg4K6psZtq4xKP2K.jpg",
+          "character": "",
+          "credit_id": "648ca331c3c89100eb31eaed",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "648ca33726346200eb754ab7",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "648ca33d559d2200ff100b29",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "",
+          "credit_id": "648ca34242bf010101bda3ea",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797529,
+          "known_for_department": "Acting",
+          "name": "蔡倩兒",
+          "original_name": "Choi Sin-Ngai",
+          "popularity": 0.3693,
+          "profile_path": "/idgJ22mNrXNLSLmdSud7gGfoO18.jpg",
+          "character": "",
+          "credit_id": "648ca34a263462014e57201b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1575165,
+          "known_for_department": "Acting",
+          "name": "任喜寶",
+          "original_name": "Yam Choi-Bo",
+          "popularity": 0.2506,
+          "profile_path": "/1SfTZeDo6dmFRdKSvsu5AbjY9U6.jpg",
+          "character": "",
+          "credit_id": "648ca35042bf01011e726e27",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444284,
+          "known_for_department": "Acting",
+          "name": "李岡",
+          "original_name": "李岡",
+          "popularity": 0.9032,
+          "profile_path": "/lGiTkkWXNHM0FrZHAIL8Wf20myb.jpg",
+          "character": "",
+          "credit_id": "648ca356c2ff3d00ad012f73",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "648ca35ec3c89100ae502ede",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 565475,
+          "known_for_department": "Acting",
+          "name": "平凡",
+          "original_name": "平凡",
+          "popularity": 0.7327,
+          "profile_path": "/eThwVuz2INdwcJd2l3X8bxLnTat.jpg",
+          "character": "",
+          "credit_id": "648ca365c3c89100eb31eb0c",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 26742,
+          "known_for_department": "Acting",
+          "name": "曹達華",
+          "original_name": "曹達華",
+          "popularity": 2.0608,
+          "profile_path": "/4gzcAQywNFgidUJ9DXcuelMIAo.jpg",
+          "character": "",
+          "credit_id": "648ca3b2076ce800c8ba0807",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1171944,
+          "known_for_department": "Acting",
+          "name": "陳植槐",
+          "original_name": "Chan Chik-Wai",
+          "popularity": 0.3799,
+          "profile_path": "/cZxWEscLTV5GOBeIIRYwTdKqiUH.jpg",
+          "character": "",
+          "credit_id": "648ca3bb42bf0100e49db411",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 109093,
+          "known_for_department": "Acting",
+          "name": "鄭雷",
+          "original_name": "鄭雷",
+          "popularity": 1.5192,
+          "profile_path": "/ruaPVmKarpyD3Q9iviEDcpm5HZw.jpg",
+          "character": "",
+          "credit_id": "648ca3cac2ff3d0139ad53bd",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1929328,
+          "known_for_department": "Acting",
+          "name": "洪志成",
+          "original_name": "洪志成",
+          "popularity": 0.4505,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "648ca3d9076ce800e7439a40",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1338555,
+          "known_for_department": "Acting",
+          "name": "梁錦燊",
+          "original_name": "梁錦燊",
+          "popularity": 1.1159,
+          "profile_path": "/4CNfXEIfM77krxToba3uenbckrI.jpg",
+          "character": "",
+          "credit_id": "648ca3e1c3c891010ca420ae",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "",
+          "credit_id": "648ca3f4076ce800e7439a4b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1958813,
+          "known_for_department": "Acting",
+          "name": "淩志華",
+          "original_name": "淩志華",
+          "popularity": 0.3756,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "648ca408c2ff3d0139ad53d9",
+          "order": 16
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "四大名捕 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "四大名捕 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Return of The Undercover",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Undercover Agents 2",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Tứ Đại Danh Bộ 2 - Tái Xuất Giang Hồ",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

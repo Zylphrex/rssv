@@ -1,0 +1,910 @@
+{
+  "canonical_series_id": 644,
+  "title": "兄弟",
+  "english_title": "Fist Fight",
+  "normalized_key": "兄弟",
+  "md5": "c8b87810d39abab4f820e793ce1b16c4",
+  "matched": true,
+  "query": "兄弟",
+  "query_source": "title",
+  "tmdb_id": 45209,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kJnGld23pRv53stRRpgNworwEHF.jpg",
+        "genre_ids": [
+          16,
+          18,
+          10765
+        ],
+        "id": 45209,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "宇宙兄弟",
+        "overview": "童年一次目擊 UFO 的神奇經歷，就此改變了南波兄弟的一生。2026 年，弟弟日日人實現夢想，將隨同 NASA 的同行一同登上夢寐以求的月球。與此同時，才華橫溢且在汽車設計領域小有名氣的工學博士哥哥六太卻因衝撞上司而被開除，更遭到全行業的封殺。倔強高傲的六太在求職道路上四處碰壁，情緖漸漸跌入谷底。就在這個關鍵時刻，弟弟當年的錄音喚醒了他對“一同能上月球”的約定的記憶，六太重整旗鼓，參加選拔集訓，與弟弟朝著童年的月球前進……",
+        "popularity": 40.4625,
+        "poster_path": "/5zIewy0mUskVlpmdHLTW7caHXIu.jpg",
+        "first_air_date": "2012-03-31",
+        "softcore": false,
+        "name": "宇宙兄弟",
+        "vote_average": 8.1,
+        "vote_count": 24
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/afy50bQ4HD33W9m1uHdVrr0I0Ss.jpg",
+        "genre_ids": [
+          16,
+          10759
+        ],
+        "id": 81157,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "爆走兄弟レッツ＆ゴー!!",
+        "overview": "《四驅兄弟》是日本漫畫家越田哲弘在日本著名雜誌《快樂龍》上聯載 (台灣於漫畫雜誌《王牌小子》上聯載, 香港於《co - co! 》上聯載) 的經典漫畫，並以此為架構製作而成的超人氣動畫，是以玩具（迷你四驅車）、動畫、電影、遊戲、CD、收集媒材卡、寫紙的漫畫作品。整套動畫共由三個部分（《爆走兄弟 Let’s&Go！！》（第一部）、《爆走兄弟 Let’s&Go！！WGP》（第二部）、《爆走兄弟 Let's&Go! ! MAX》（第三部）並在電視上聯續播放了三年，每年各講述一個「四影」故事，曾獻身於影歌。\n\n10 月再度聯載，故事是發生在第一部二十多年後的故事。",
+        "popularity": 35.0285,
+        "poster_path": "/aeD2UonKHSwi2ATnVeoXza1Mkjl.jpg",
+        "first_air_date": "1996-01-08",
+        "softcore": false,
+        "name": "四驅兄弟",
+        "vote_average": 7.43,
+        "vote_count": 43
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tMZZ8W30TtGRcydsxrtXcL3j7YT.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 341,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Brothers and Sisters",
+        "overview": "故事發生在陽光燦爛風景宜人的加利福尼亞，為了不辜負親人的期望，莎拉回到了故鄉，開始著手打理父親威廉姆留下的家族產業。患有戰後創傷應激症的賈斯汀，空有一腔熱血卻沉迷於燈紅酒綠之中的湯米，有著同性戀傾向的律師凱文，等待著莎拉的，不僅僅是這些個性迥異又獨特的兄弟姐妹們，還有他們惹出的一連串麻煩，以及與他們之間割捨不斷的親情。每個人都有著自己的難題，在不斷前進的道路上，沃克一家人不斷付出，也不斷收獲。",
+        "popularity": 62.8822,
+        "poster_path": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "first_air_date": "2006-09-24",
+        "softcore": false,
+        "name": "兄弟姐妹",
+        "vote_average": 7.1,
+        "vote_count": 207
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nVVXAfhLVtMrGJBGfR8gOkSFhNd.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 2102,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Simon & Simon",
+        "overview": "",
+        "popularity": 63.0232,
+        "poster_path": "/h1wId4z79SQOOhEnc3oEqf3qpro.jpg",
+        "first_air_date": "1981-11-24",
+        "softcore": false,
+        "name": "西蒙兄弟",
+        "vote_average": 6.7,
+        "vote_count": 100
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/usnCQeoAWw4MDCn7q6luOWqSwQO.jpg",
+        "genre_ids": [
+          10759,
+          18,
+          35,
+          80
+        ],
+        "id": 397,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Dukes of Hazzard",
+        "overview": "表兄弟 Bo 和盧克·杜克（Luke Duke）以及他們的汽車“李將軍（General Lee）”在表兄弟黛西（Cousin Daisy）和傑西叔叔（Uncle Jesse）的協助下，與哈紮德縣（Boss Hogg 和 Sheriff Coltrane）的當局進行了激烈的戰鬥，並下了一系列的新生活經常受到詭計多端的霍格的支持。",
+        "popularity": 47.2781,
+        "poster_path": "/r9eXJUxP6zgrpCMEOJzaEXzXLsp.jpg",
+        "first_air_date": "1979-01-26",
+        "softcore": false,
+        "name": "杜克兄弟",
+        "vote_average": 7.431,
+        "vote_count": 375
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uxQbg1HKD1OR1IN1dcaOeEQsXNq.jpg",
+        "genre_ids": [
+          10759
+        ],
+        "id": 86121,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "兄弟",
+        "overview": "　　網路天才張非凡（王浩信 飾）、冷面保鑣夏天行（楊明 飾）和正義刑警何鐵男（伍允龍 飾）本是失散多年的親兄弟。三人因1997年的金融風暴而各散東西，長大後各自擁有不同身份：非凡成為網紅教主和非揚集團CEO，天行是來自英國的保鑣主管，鐵男則是一名暴躁的刑警。\n\n　　非凡為在香港舉辦拳賽到菲律賓物色拳手，幾次身陷險境，為此聘請了由夏天行為首的私人保鑣保護自己。在香港的拳賽發佈會上，刑警何鐵男因接報有拳手藏毒，到場拘捕疑犯，三人因此產生交集。三人慢慢發現，他們在危機時刻能感受到兄弟間的心靈感應，以此互助互救。\n\n　　拳賽一事讓三兄弟的命運重新交織，而一個全民監控系統和一份黑客名單，則讓他們捲入一場更大的陰謀。他們開始追查身世，慢慢發現當年衝散他們一家人的原因，其實埋藏著極大的陰謀。與此同時，非凡的行為也引來了不少仇家，令三兄弟深陷險境。",
+        "popularity": 7.2861,
+        "poster_path": "/l0wN0sEj2S3r5MtaEISHDm6zC0E.jpg",
+        "first_air_date": "2018-11-12",
+        "softcore": false,
+        "name": "兄弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lQ1WqzCSyjH3Zhe11776cnP7ESO.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          35
+        ],
+        "id": 35094,
+        "origin_country": [
+          "CA",
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Wild Kratts",
+        "overview": "故事的每一集都特寫一個生動活潑的冒險活動，帶領孩子們進入一個神秘的野生動物世界。孩子們在每集都可以瞭解到不同的動物種類。克拉特兄弟擁有超級能量和生物力量，用超能力碟讓自己變成那一種動物，幫助拯救一些受到威脅的動物，並去了解那些世界上最迷人的野生動物，是一個優秀的動漫。",
+        "popularity": 38.446,
+        "poster_path": "/prvfH0p7JnUEYjiVBwkxjP8Be71.jpg",
+        "first_air_date": "2011-01-03",
+        "softcore": false,
+        "name": "動物兄弟",
+        "vote_average": 7.5,
+        "vote_count": 66
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vFuORyhRU3pdxdd2lAGruo2hXX3.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 305227,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "豊臣兄弟！",
+        "overview": "",
+        "popularity": 14.0187,
+        "poster_path": "/1VtnJgBZmcmnrCMAy0g4tm6igIb.jpg",
+        "first_air_date": "2026-01-04",
+        "softcore": false,
+        "name": "豊臣兄弟！",
+        "vote_average": 8.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6HrrVSDaPYahxrXhA75HTyGMRHX.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 45331,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "難兄難弟",
+        "overview": "落難的李奇在窮途末路時遇到了小學同學謝源，謝源誤以為李奇輕生要跳海而出手相救，李奇便自此留在了謝源家中。剛好的鄰居馮仁昆介紹他們到片場當臨時演員，也認識了當紅的影星邵芳芳、程寶珠，四人更從歡喜冤家變成了恩愛無比的戀人，一起面臨了不少人生關卡……",
+        "popularity": 6.9005,
+        "poster_path": "/9zHh62TkkZGj9fkhfRQBHmTD4KS.jpg",
+        "first_air_date": "1997-06-23",
+        "softcore": false,
+        "name": "難兄難弟",
+        "vote_average": 9.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r2pfRwLTeQpjkfbfLOKvsTjvf6w.jpg",
+        "genre_ids": [
+          10762,
+          16,
+          10759
+        ],
+        "id": 91930,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "海尔兄弟",
+        "overview": "《海爾兄弟》是由海爾集團、北京紅葉電腦動畫製作技術有限公司聯合出品的系列動畫片。其由劉左鋒、戴福林執導，張經平編劇，1995 年起播放，於 2001 年完結，共 212 集。\n\n主要講述一對由智慧老人所創造的海爾兄弟和他們的朋友，為解決人類面臨的災難和解開無盡的自然之謎而環遊世界，最後回到他們的誕生地太平洋的神奇歷險故事。該部動畫片通過描述海爾兄弟的探險經歷，向人們傳遞了科學與人文知識。",
+        "popularity": 10.1467,
+        "poster_path": "/xNloAT0HIfxunLy3OgkBKPADIBf.jpg",
+        "first_air_date": "1995-01-01",
+        "softcore": false,
+        "name": "海爾兄弟",
+        "vote_average": 9.0,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xVPUEFSKwbdZ6I26ehgMSXoG9cI.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 204089,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "兄弟兄弟",
+        "overview": "孟天運、孟天許和孟天慕都是孤兒，被沒 有子嗣的自流井鹽商巨擘孟敦甫收為養子 ，意欲在他們中間培養出孟氏產業的接班 人。但在風起雲湧的年代裏，他們卻走上 了不同的道路。孟天運投身革命，成為共 產黨員，建. . .",
+        "popularity": 3.7306,
+        "poster_path": "/kRs4lCvWrFUTVxaIybnlLhLe4ET.jpg",
+        "first_air_date": "2014-08-07",
+        "softcore": false,
+        "name": "兄弟兄弟",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o76eZkTfIAtcGsN3MCVtKDfDTNf.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 1786,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Perfect Strangers",
+        "overview": "美國中西部人拉里·阿普爾頓 (Larry Appleton) 和他來自歐洲東地中海的遠房表親巴爾基·巴託科莫斯 (Balki Bartokomous) 艱難共處的生活歷程。",
+        "popularity": 27.8454,
+        "poster_path": "/wZ7RomWxcrdMwK63XzVeQGFK6Dy.jpg",
+        "first_air_date": "1986-03-25",
+        "softcore": false,
+        "name": "活寶兄弟",
+        "vote_average": 6.676,
+        "vote_count": 131
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bvvkaMU3gYixjxicSHoy8V5Fmqd.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 2297,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Wayans Bros.",
+        "overview": "韋恩斯家族的五個兄弟共同組成了聞名全美的“韋恩斯兄弟公司”，這是一個由幾兄弟們組成的美國喜劇演員團隊。其中在銀幕上最為活躍的有四個，他們包括凱南·艾弗裏·韋恩斯、戴蒙·韋恩斯、肖恩·韋恩斯和馬龍·韋恩斯。從 1995 到 1999 年，韋恩斯電視網播出了一個由馬龍和肖恩主演的電視節目秀，片名就叫《韋恩斯兄弟》（The Wayans Brothers）。從 1990 年到 1993 年，四兄弟都曾出現在一個叫 In Living Color 的節目中，他們的影業公司還制作了一些動畫片，目標觀眾則多為美國黑人的小孩。他們也參與了引起票房狂潮的幾部電影：《驚聲尖笑 1、2》、《烏龍笑彈》、《小姐好白》、《真大人假細路》等片。此外，馬龍和肖恩還曾在《師奶殺手》、《諾比特》、《龍與地下城》等片中有過精彩表現。韋恩斯兄弟們的活躍範圍目前還拓寬到了舞台劇表演領域，也受到了許多觀眾的歡迎。",
+        "popularity": 29.6128,
+        "poster_path": "/xmbV7HcX9hXvxSvd6WJDBg6GHtr.jpg",
+        "first_air_date": "1995-01-11",
+        "softcore": false,
+        "name": "韋恩斯兄弟",
+        "vote_average": 7.2,
+        "vote_count": 71
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8rIGAZ7ouEePkBKH42FHgpX5PMK.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10765
+        ],
+        "id": 69992,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "龍兄鼠弟",
+        "overview": "在美國當醫生的偏執狂雷文鳳（萬梓良飾），做事向來不按常理，又憤世嫉俗，使妻子葉敏（宣萱飾）甚為不滿。雷文鳳在一次手術中因故意違反醫院守則辦事，跟醫院鬧翻，遂只好離開醫院，偕妻子回到香港。經好友陸亞彩（張衞健飾）引薦，雷文鳳進入了一家藥品集團工作。該藥品集團屬鄭登（鄭則士飾）擁有，但鄭登常神出鬼沒的，甚少公開露面。雷文鳳知道了鄭登多年前曾殺害了陸亞彩父親。鄭登常為此而懊悔。陸亞彩知道此事後雖感憤怒，但只見鄭登一直受良心責備，欲就此原諒鄭登。但雷文鳳認為殺人始終是殺人，不可饒恕，結果雷文鳳與鄭登之間乃展開了惡鬥. . . . . .",
+        "popularity": 6.6024,
+        "poster_path": "/n2Qs7mkeTQjBZD9UvBcQW81iupJ.jpg",
+        "first_air_date": "1993-12-06",
+        "softcore": false,
+        "name": "龍兄鼠弟",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kT2B6noPvy0uZkwHLxDYV02DsUB.jpg",
+        "genre_ids": [
+          35,
+          10765
+        ],
+        "id": 3790,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "十兄弟",
+        "overview": "陳大蝦（林文龍 飾）從小就是去了父母，是無依無靠的孤兒，以賣糖水為業，勉強能夠餬口。某日，陳大蝦偶然遇見了名為季巧兒（郭可盈 飾）的富家千金小姐，美麗端莊的季巧兒吸引了陳大蝦的注意，使他墜入情網，然而，陳大蝦深知他們兩人幾乎是兩個世界的人，不會有任何交集，於是選擇將這份感情埋藏在心底。\n\n一次偶然中，陳大蝦意外獲得了十顆神秘的晶石，而季巧兒又在誤打誤撞之中吞下了它們，令兩人沒有想到的是，尚未出閣的季巧兒竟然懷孕了，鬧得季家上下雞犬不寧。十個月後，季巧兒竟然誕下了十個孩子，令陳大蝦深感不妙，然而，陳大蝦還是不離不棄的陪伴在母子十一人的身旁。",
+        "popularity": 6.6516,
+        "poster_path": "/zWf7uN3lLfbCdDJmlsvXdQLAGOV.jpg",
+        "first_air_date": "2007-02-12",
+        "softcore": false,
+        "name": "十兄弟",
+        "vote_average": 5.25,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tyvnsFPbLSbQLwi1OZPEHGgSoAr.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 131623,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "废柴兄弟",
+        "overview": "講述的是以許之一、張曉蛟為首的幾個滿懷熱情又內心迷茫的創業者，他們沒有強大的背景，沒有雄厚的啟動資金，更沒有呼風喚雨，一呼百應的乾爹，他們羣居在高檔寫字樓裏，屬於他們的只有一米五見方的辦公桌，他們自己又是 CEO 又是員工又是財務又是法務又是銷售又是保潔員，他們時而互相幫助，時而內訌扯淡，但始終為了創業夢想而努力奮鬥。",
+        "popularity": 6.5575,
+        "poster_path": "/ljTM5SwvvcRc7w83Ide2R0W4yTG.jpg",
+        "first_air_date": "2014-03-28",
+        "softcore": false,
+        "name": "廢柴兄弟",
+        "vote_average": 8.0,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8eePAJ6b3K2f23wLpvSHVwCY0Zr.jpg",
+        "genre_ids": [
+          16,
+          10762,
+          35
+        ],
+        "id": 66219,
+        "origin_country": [
+          "FR",
+          "US"
+        ],
+        "original_language": "fr",
+        "original_name": "Les Dalton",
+        "overview": "",
+        "popularity": 24.1938,
+        "poster_path": "/9Gtmxw5RQKTUR02WC4Igdqwy38y.jpg",
+        "first_air_date": "2010-05-31",
+        "softcore": false,
+        "name": "達爾頓兄弟",
+        "vote_average": 7.158,
+        "vote_count": 19
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xYjQbYpyvORaMXuDAeI3XPpJgEJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1859,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Jack & Bobby",
+        "overview": "",
+        "popularity": 15.4351,
+        "poster_path": "/uU0hUMElMHOPOOqArG4TTUYxs0n.jpg",
+        "first_air_date": "2004-09-12",
+        "softcore": false,
+        "name": "兩兄弟",
+        "vote_average": 7.3,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f8Fmgsp7JWh7KXWRIOfuOtoeAV5.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 157841,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "姐妹兄弟",
+        "overview": "在那個顛倒黑白的年代，有的人緘口不言獨善其身，有的人為求自保構陷他人。良心靈魂又如何？全變成廁中物，足下土。東方機械廠廠長宋子堂（趙君 飾）當年揭發高級工程師唐獻民（牛飄 飾），使其淪為燒煤工，兩家由此結下不解之仇。改革開放之後，老一輩的仇恨沒有了斷，少一輩則又產生新的情愫。歌舞團一枝花唐小雨（曾黎 飾）與宋長青（馮雷 飾）相知相戀，但是兩家老人的態度成為不可逾越的高山，不知死活的妹妹和弟弟唐小雪（李小冉 飾）與宋建國（朱亞文 飾）更沆瀣一氣要拆散二人。有情人難成眷屬，意外的愛情不經意滋生……",
+        "popularity": 5.6821,
+        "poster_path": "/z2NkXkjlCuDRtV8rvkIQaDpNSPa.jpg",
+        "first_air_date": "2016-01-11",
+        "softcore": false,
+        "name": "姐妹兄弟",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cL2QeuY8GDQTiTR1DowkMiZKQj.jpg",
+        "genre_ids": [
+          10759,
+          10765
+        ],
+        "id": 34560,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "兄弟拳バイクロッサー",
+        "overview": "",
+        "popularity": 5.9178,
+        "poster_path": "/xUqk8bDcDdDlE7UDMeKflw7u56L.jpg",
+        "first_air_date": "1985-01-10",
+        "softcore": false,
+        "name": "兄弟拳",
+        "vote_average": 8.2,
+        "vote_count": 4
+      }
+    ],
+    "total_pages": 12,
+    "total_results": 231
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/kJnGld23pRv53stRRpgNworwEHF.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      24
+    ],
+    "first_air_date": "2012-03-31",
+    "genres": [
+      {
+        "id": 16,
+        "name": "动画"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ],
+    "homepage": "http://www.ytv.co.jp/uchukyodai",
+    "id": 45209,
+    "in_production": false,
+    "languages": [
+      "ja"
+    ],
+    "last_air_date": "2014-03-22",
+    "last_episode_to_air": {
+      "id": 1033786,
+      "name": "人生可變，約定不變",
+      "overview": "六太因為心裏掛著日日人的事情而精神不夠集中，因此造成模擬練習時出了大錯，因此受到了嚴厲的批評而陷入苦惱。幸好他身邊的好友成為他無形的助力，讓他不再陷入負面的情緖裏。另一方面，一度行蹤成謎的日日人也主動來了聯系，並且告知六太自己的未來有著無限可能。雖然現實時刻都有可能改變，但是他們兄弟倆自小時候就開始許下的約定並沒有改變，依舊期許著在月球上相見……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2014-03-22",
+      "episode_number": 48,
+      "episode_type": "finale",
+      "production_code": null,
+      "runtime": 24,
+      "season_number": 2,
+      "show_id": 45209,
+      "still_path": "/jcBPFhgKooV5BSXAX7aauBqHAtJ.jpg"
+    },
+    "name": "宇宙兄弟",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 57,
+        "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
+        "name": "Nippon TV",
+        "origin_country": "JP"
+      },
+      {
+        "id": 569,
+        "logo_path": "/cIMyE9cw1W4kMFGxmC17HKTnVz9.png",
+        "name": "YTV",
+        "origin_country": "JP"
+      }
+    ],
+    "number_of_episodes": 99,
+    "number_of_seasons": 2,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "宇宙兄弟",
+    "overview": "童年一次目擊 UFO 的神奇經歷，就此改變了南波兄弟的一生。2026 年，弟弟日日人實現夢想，將隨同 NASA 的同行一同登上夢寐以求的月球。與此同時，才華橫溢且在汽車設計領域小有名氣的工學博士哥哥六太卻因衝撞上司而被開除，更遭到全行業的封殺。倔強高傲的六太在求職道路上四處碰壁，情緖漸漸跌入谷底。就在這個關鍵時刻，弟弟當年的錄音喚醒了他對“一同能上月球”的約定的記憶，六太重整旗鼓，參加選拔集訓，與弟弟朝著童年的月球前進……",
+    "popularity": 40.4625,
+    "poster_path": "/5zIewy0mUskVlpmdHLTW7caHXIu.jpg",
+    "production_companies": [
+      {
+        "id": 882,
+        "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+        "name": "TOHO",
+        "origin_country": "JP"
+      },
+      {
+        "id": 1778,
+        "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+        "name": "dentsu",
+        "origin_country": "JP"
+      },
+      {
+        "id": 59118,
+        "logo_path": "/9nTCEBgGaaI5swkv8gy2vny0Mb5.png",
+        "name": "Kodansha",
+        "origin_country": "JP"
+      },
+      {
+        "id": 13113,
+        "logo_path": "/xV5tPYKZhP2Ko9dOh5A3FahuKsx.png",
+        "name": "A-1 Pictures",
+        "origin_country": "JP"
+      },
+      {
+        "id": 11727,
+        "logo_path": "/cIMyE9cw1W4kMFGxmC17HKTnVz9.png",
+        "name": "Yomiuri Telecasting Corporation",
+        "origin_country": "JP"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "JP",
+        "name": "Japan"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2012-03-23",
+        "episode_count": 3,
+        "id": 53815,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": "/7doyOY2gUIKerAZpGOhJ2bG5DQp.jpg",
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2012-03-31",
+        "episode_count": 51,
+        "id": 53816,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/mHkzcGrvCDNNPynOYxkaYjAIUPw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2013-04-06",
+        "episode_count": 48,
+        "id": 53817,
+        "name": "第 2 季",
+        "overview": "",
+        "poster_path": "/jwXnQjEqB96EI83kiWAKv7QIgXR.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Japanese",
+        "iso_639_1": "ja",
+        "name": "日本語"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.1,
+    "vote_count": 24,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 84505,
+          "known_for_department": "Acting",
+          "name": "平田廣明",
+          "original_name": "平田広明",
+          "popularity": 3.0991,
+          "profile_path": "/mMWEdlssJm3TVuXW4Wb7pQeX20Z.jpg",
+          "character": "Mutta Nanba (voice)",
+          "credit_id": "52596a7a760ee346619eb633",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1243881,
+          "known_for_department": "Acting",
+          "name": "大橋賢一郎",
+          "original_name": "KENN",
+          "popularity": 1.6126,
+          "profile_path": "/y7Gtn1PchXJ1MxmUxU9jtt138EO.jpg",
+          "character": "Hibito Nanba (voice)",
+          "credit_id": "52596a7a760ee346619eb66b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1287796,
+          "known_for_department": "Acting",
+          "name": "加藤將之",
+          "original_name": "加藤将之",
+          "popularity": 1.4078,
+          "profile_path": "/1BKgxx1FXJ99WanpgWCBRG6YOHT.jpg",
+          "character": "Kenji Makabe (voice)",
+          "credit_id": "52596a7a760ee346619eb687",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 186341,
+          "known_for_department": "Acting",
+          "name": "澤城美雪",
+          "original_name": "沢城みゆき",
+          "popularity": 4.4802,
+          "profile_path": "/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg",
+          "character": "Serika Itou / Mutta Nanba as a Boy (voice)",
+          "credit_id": "52596a7a760ee346619eb6a3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 90497,
+          "known_for_department": "Acting",
+          "name": "池田昌子",
+          "original_name": "池田昌子",
+          "popularity": 1.5611,
+          "profile_path": "/rwTLLiCs6xvX7RFLDsoQhgixLnd.jpg",
+          "character": "Sharon Kaneko (voice)",
+          "credit_id": "52596a7a760ee346619eb6bf",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1201637,
+          "known_for_department": "Acting",
+          "name": "三瓶由布子",
+          "original_name": "三瓶由布子",
+          "popularity": 2.2817,
+          "profile_path": "/gms4G7ZRIQYXI9zsorkQr8aHnOU.jpg",
+          "character": "Hibito Nanba as a Boy (voice)",
+          "credit_id": "52596a7a760ee346619eb6db",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1243468,
+          "known_for_department": "Acting",
+          "name": "流山兒祥",
+          "original_name": "流山児祥",
+          "popularity": 0.4907,
+          "profile_path": "/kVdEmhgK6GO841aryQTmD2gWvdD.jpg",
+          "character": "Tadashi Hoshika (voice)",
+          "credit_id": "52596a7a760ee346619eb6f7",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 558672,
+          "known_for_department": "Acting",
+          "name": "內藤玲",
+          "original_name": "内藤玲",
+          "popularity": 1.6064,
+          "profile_path": "/bWdGQuWNQO7zeF2UKlTQi0DzhUf.jpg",
+          "character": "Yasushi Furuya (voice)",
+          "credit_id": "52596a7a760ee346619eb713",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247778,
+          "known_for_department": "Acting",
+          "name": "淺沼晉太郎",
+          "original_name": "浅沼晋太郎",
+          "popularity": 2.4801,
+          "profile_path": "/5D2YC0c4zg9TXyOi0PpIXRugvzb.jpg",
+          "character": "Yamato Mizoguchi (voice)",
+          "credit_id": "52596a7a760ee346619eb72f",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247770,
+          "known_for_department": "Acting",
+          "name": "星野貴紀",
+          "original_name": "星野貴紀",
+          "popularity": 1.7253,
+          "profile_path": "/ypoZIKRueZs3Fo8zxxe65O7Qwt.jpg",
+          "character": "Reiji Nitta (voice)",
+          "credit_id": "52596a7a760ee346619eb74b",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126267,
+          "known_for_department": "Sound",
+          "name": "小林克良",
+          "original_name": "小林克良",
+          "popularity": 0.4853,
+          "profile_path": null,
+          "credit_id": "5af31f63c3a36855a4006b55",
+          "department": "Sound",
+          "job": "Sound Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1842746,
+          "known_for_department": "Visual Effects",
+          "name": "藪野浩二",
+          "original_name": "薮野浩二",
+          "popularity": 0.7876,
+          "profile_path": null,
+          "credit_id": "61ffb7348f26bc0043d69a28",
+          "department": "Visual Effects",
+          "job": "Character Designer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1117479,
+          "known_for_department": "Directing",
+          "name": "渡邊步",
+          "original_name": "渡辺歩",
+          "popularity": 1.2749,
+          "profile_path": "/oUBPBMfOv5siTLP2ullOjI3jllq.jpg",
+          "credit_id": "625d96d633a37600a93d981c",
+          "department": "Directing",
+          "job": "Series Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1880456,
+          "known_for_department": "Sound",
+          "name": "和田俊也",
+          "original_name": "和田俊也",
+          "popularity": 0.6702,
+          "profile_path": null,
+          "credit_id": "648cb67742bf0100ae309cf5",
+          "department": "Sound",
+          "job": "Sound Effects"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 554535,
+          "known_for_department": "Sound",
+          "name": "渡邊俊幸",
+          "original_name": "渡辺俊幸",
+          "popularity": 0.4746,
+          "profile_path": "/sJC5yWpGozpzwkS7UCfeg2L3doX.jpg",
+          "credit_id": "6694b8221feb9846f7899d48",
+          "department": "Sound",
+          "job": "Original Music Composer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2479288,
+          "known_for_department": "Camera",
+          "name": "岡﨑正春",
+          "original_name": "岡﨑正春",
+          "popularity": 0.4957,
+          "profile_path": "/2HBJUkGuDvjsHyz9qi1IdbLXrnC.jpg",
+          "credit_id": "623391b0c525c4004622ac8f",
+          "department": "Camera",
+          "job": "Director of Photography"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt2267446",
+      "freebase_mid": "/m/0lpd_tm",
+      "freebase_id": null,
+      "tvdb_id": 256705,
+      "tvrage_id": 31044,
+      "wikidata_id": "Q15896199",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": "animeuchukyodai"
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "JP",
+          "title": "Uchû kyôdai",
+          "type": "romaji"
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Uchuu Kyoudai",
+          "type": "romaji"
+        },
+        {
+          "iso_3166_1": "JP",
+          "title": "Uchū Kyōdai",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "우주 형제",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "KR",
+          "title": "우주형제",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "US",
+          "rating": "TV-14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BR",
+          "rating": "12"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "IE",
+          "rating": "15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "NL",
+          "rating": "16"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "MX",
+          "rating": "B-15"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "SE",
+          "rating": "Från 15 år"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "BE",
+          "rating": "14"
+        },
+        {
+          "descriptors": [],
+          "iso_3166_1": "CA",
+          "rating": "14+"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "canonical_series_id": 287,
+  "title": "奔跑吧! 勇敢的女人們",
+  "english_title": "Battle Of Marriage",
+  "normalized_key": "奔跑吧勇敢的女人們",
+  "md5": "01c9c7b68459ac5791e7cc4914e90a7e",
+  "matched": true,
+  "query": "奔跑吧! 勇敢的女人們",
+  "query_source": "title",
+  "tmdb_id": 278899,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/67grCFa0bQgUNjpLGWVdnUHJtJz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 278899,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "奔跑吧！勇敢的女人們",
+        "overview": "多棲藝人兼工作室老闆丁仲堯，以愛妻號形象走紅。太太林採琳息影後專注家庭，陪子女赴海外升學，忍受夫妻分隔異地之苦。採琳秘密回港與仲堯團聚，未料驚喜變驚嚇，仲堯竟對她百般嫌棄……採琳終知悉仲堯寵妻只是人設，得仲堯經理人禾平點醒，決要找回自己價值，惟復出幕前路難行，只好轉當幕後重返職場，無奈服侍早已反目的當紅女星沈洛澄。採琳當年被指介入仲堯、洛澄之間，如今二人似已舊情復熾下，該如何勇敢面對這場婚姻亂局？",
+        "popularity": 1.8526,
+        "poster_path": "/80LLmoXpWUyoaBw2vyvqBSlVyJJ.jpg",
+        "first_air_date": "2024-12-30",
+        "softcore": false,
+        "name": "奔跑吧！勇敢的女人們",
+        "vote_average": 0.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/67grCFa0bQgUNjpLGWVdnUHJtJz.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2024-12-30",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.tvbanywherena.com/cantonese/series/3395-BattleOfMarriage",
+    "id": 278899,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-01-24",
+    "last_episode_to_air": {
+      "id": 5869967,
+      "name": "三角關係最後了斷",
+      "overview": "(大結局) 上柔原本擔心洛澄不會放過她，但仲堯和採琳表示已跟洛澄和解，指洛澄同意大人的事不應牽涉孩子，事件已告一段落。上剛和上柔放下心頭大石，未知父母有所隱瞞。一家四口在停電中度過美好時光，上剛、上柔終對父母吐露心聲。電影煞科日，貞淑竟來到拍攝現場，眾人始料未及，場面一發不可收拾……煞科宴如期舉行，仲堯、採琳、洛澄要為三角關係作最後了斷，仲堯的舉動令全場震驚。一年後，眾人的人生有了意想不到的轉變……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-01-24",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 278899,
+      "still_path": null
+    },
+    "name": "奔跑吧！勇敢的女人們",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "奔跑吧！勇敢的女人們",
+    "overview": "多棲藝人兼工作室老闆丁仲堯，以愛妻號形象走紅。太太林採琳息影後專注家庭，陪子女赴海外升學，忍受夫妻分隔異地之苦。採琳秘密回港與仲堯團聚，未料驚喜變驚嚇，仲堯竟對她百般嫌棄……採琳終知悉仲堯寵妻只是人設，得仲堯經理人禾平點醒，決要找回自己價值，惟復出幕前路難行，只好轉當幕後重返職場，無奈服侍早已反目的當紅女星沈洛澄。採琳當年被指介入仲堯、洛澄之間，如今二人似已舊情復熾下，該如何勇敢面對這場婚姻亂局？",
+    "popularity": 1.8526,
+    "poster_path": "/80LLmoXpWUyoaBw2vyvqBSlVyJJ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-12-30",
+        "episode_count": 20,
+        "id": 432055,
+        "name": "第 1 季",
+        "overview": "多棲藝人兼工作室老闆丁仲堯，以愛妻號形象走紅。太太林採琳息影後專注家庭，陪子女赴海外升學，忍受夫妻分隔異地之苦。採琳秘密回港與仲堯團聚，未料驚喜變驚嚇，仲堯竟對她百般嫌棄……採琳終知悉仲堯寵妻只是人設，得仲堯經理人禾平點醒，決要找回自己價值，惟復出幕前路難行，只好轉當幕後重返職場，無奈服侍早已反目的當紅女星沉洛澄。採琳當年被指介入仲堯、洛澄之間，如今二人似已舊情復熾下，該如何勇敢面對這場婚姻亂局？",
+        "poster_path": "/t14JaAwagWux0zY7UFver65w1xV.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1059226,
+          "known_for_department": "Acting",
+          "name": "蕭正楠",
+          "original_name": "蕭正楠",
+          "popularity": 1.264,
+          "profile_path": "/bPEjnmBPWTZcrWQklkqcT1bUQwb.jpg",
+          "character": "Ding Chung-yiu",
+          "credit_id": "6752a0a5f043bd8a602746ec",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1263928,
+          "known_for_department": "Acting",
+          "name": "吳若希",
+          "original_name": "吳若希",
+          "popularity": 1.2315,
+          "profile_path": "/tTmNIuXf4DP2yxv4ZPeDUPtMWGa.jpg",
+          "character": "Lam Choi-lam",
+          "credit_id": "6752a0aab1eaa5c891daed9f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2064586,
+          "known_for_department": "Acting",
+          "name": "賴慰玲",
+          "original_name": "賴慰玲",
+          "popularity": 1.214,
+          "profile_path": "/779qXKFpX0pY5DYciciI8wfaWPS.jpg",
+          "character": "Shum Lok-ching",
+          "credit_id": "6752a0aeb1eaa5c891daeda3",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Wo Ping",
+          "credit_id": "6752a0b2b1eaa5c891daeda6",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2232032,
+          "known_for_department": "Acting",
+          "name": "何遠東",
+          "original_name": "何遠東",
+          "popularity": 0.5794,
+          "profile_path": "/6d2YCLciLrJPfBnj3w7mVJsdTHb.jpg",
+          "character": "",
+          "credit_id": "6752a0b7b1eaa5c891daedb3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568624,
+          "known_for_department": "Acting",
+          "name": "程可為",
+          "original_name": "程可為",
+          "popularity": 1.2886,
+          "profile_path": "/hhCKqzCxsiZN9H3qnuz2UvzLFaN.jpg",
+          "character": "",
+          "credit_id": "6752a0bbb1eaa5c891daedba",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4715328,
+          "known_for_department": "Acting",
+          "name": "鄧智堅",
+          "original_name": "鄧智堅",
+          "popularity": 0.5214,
+          "profile_path": "/5jF2a6aCH90kfLGDzaMw9zs8AaA.jpg",
+          "character": "",
+          "credit_id": "6752a0cdb1eaa5c891daedbe",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Ep. 1",
+          "credit_id": "6ad0d78bbba82a7721b8e750",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2812652,
+          "known_for_department": "Writing",
+          "name": "黎倩儀",
+          "original_name": "Steffie Lai",
+          "popularity": 0.2063,
+          "profile_path": "/s3TSQLyqh5YGf23Gc3DWT3XTUzv.jpg",
+          "credit_id": "6752a08e8af6d3feb3b0074d",
+          "department": "Writing",
+          "job": "Screenplay"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt35235956",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 458340,
+      "tvrage_id": null,
+      "wikidata_id": "Q131611899",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Battle of Marriage",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

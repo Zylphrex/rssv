@@ -1,0 +1,620 @@
+{
+  "canonical_series_id": 46,
+  "title": "西關大少",
+  "english_title": "Point of No Return",
+  "normalized_key": "西關大少",
+  "md5": "94f6805a087b3ca1826bee19bab961c7",
+  "matched": true,
+  "query": "西關大少",
+  "query_source": "title",
+  "tmdb_id": 1224,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lV5Gtb4T5wmgD59qmPrnjCEtMXZ.jpg",
+        "genre_ids": [],
+        "id": 1224,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "西關大少",
+        "overview": "二十年代，廣運船行，在廣州創業五十年，傳至第三代，由周茂長子周明軒掌管。在明軒用心經營下，船行業務不斷蒸蒸日上。然而樹大招風，周家船行惹來不少外人垂涎，虎視耽枕；周家各房人也往往為一己利益，明爭暗鬥，爾虞我詐，明軒可謂腹背受敵。大家族的恩怨情仇，從此而起。",
+        "popularity": 8.3178,
+        "poster_path": "/2JFJJhXpM63pFdf0RX27CLDDQib.jpg",
+        "first_air_date": "2003-11-03",
+        "softcore": false,
+        "name": "西關大少",
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/lV5Gtb4T5wmgD59qmPrnjCEtMXZ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2003-11-03",
+    "genres": [],
+    "homepage": "https://www.mytvsuper.com/en/programme/pointofnoreturntvbdrama_117525/POINT-OF-NO-RETURN/",
+    "id": 1224,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2003-12-12",
+    "last_episode_to_air": {
+      "id": 58323,
+      "name": "雙喜新寡回廣州",
+      "overview": "天賜為雙喜重返廣州，忐忑不安，在碧琪鼓勵下，決往曾家探訪她，惜最終撲過空。天賜從碧琪口中驚聞國邦與雙喜往落後地區行醫期間，二人先後感染惡疾，雙喜康復而國邦病逝，替雙喜難過。天賜見玉卿看舊照懷念明軒，上前攀談，不期然想起雙喜。雙喜為繼承國邦助人志向，往醫院當護士，更被派往協助碧琪作復康治療，三人久別重逢，百感交雜。雙喜從碧琪口中得知天賜已脱胎換骨，感觸良多。\n\n國邦捨己救人的精神獲高度表揚，並獲追頒「傑出醫生大獎」，雙喜接受傳媒訪問，憶國邦遺願哭成淚人。國邦父母勸雙喜為自己終身幸福著想，按國邦遺願尋覓心中摯愛，鼓勵雙喜另覓所愛，雙喜若有所思。碧琪在雙喜及天賜的鼓勵下，終站起來走路，雙喜欣慰，並告知二人自己即將離開廣州的決定。\n\n雙喜鼓起勇氣寫信給天賜，碧琪憑直覺判斷雙喜對天賜仍未忘情，勸天賜應把握機會與她重新開始，天賜卻自愧不如國邦，不敢對雙喜抱存幻想。大雨中，天賜、雙喜不約而遇於教堂前，雙喜表示於醫學會頒獎禮後便返英國定居，天賜愕然。碧琪見天賜心情低落，上前關心，更以自己學習走路為例，鼓勵天賜為感情踏出一步，天賜始知碧琪對自己的一片痴心，愕然。眾人應邀出席頒獎禮，雙喜代夫領獎，天賜卻姍姍來遲…….",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2003-12-12",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 46,
+      "season_number": 1,
+      "show_id": 1224,
+      "still_path": null
+    },
+    "name": "西關大少",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "西關大少",
+    "overview": "二十年代，廣運船行，在廣州創業五十年，傳至第三代，由周茂長子周明軒掌管。在明軒用心經營下，船行業務不斷蒸蒸日上。然而樹大招風，周家船行惹來不少外人垂涎，虎視耽枕；周家各房人也往往為一己利益，明爭暗鬥，爾虞我詐，明軒可謂腹背受敵。大家族的恩怨情仇，從此而起。",
+    "popularity": 8.3178,
+    "poster_path": "/2JFJJhXpM63pFdf0RX27CLDDQib.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2003-11-03",
+        "episode_count": 30,
+        "id": 3283,
+        "name": "西關大少",
+        "overview": "是由劉松仁、趙雅芝、張智霖、佘詩曼等領銜主演的香港 TVB 制作出品的民初電視劇。\n\n該劇講述了在二十年代的廣州一家名為廣運船行的故事，廣運船行已傳至三代，業務已經蒸蒸日上，樹大招風，外人垂涎，虎視眈眈，周家各方人也明爭暗鬥，一切恩怨情仇由些而起。",
+        "poster_path": "/yRSr72bpc7mgRr8ya9vd8efguEW.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144860,
+          "known_for_department": "Acting",
+          "name": "張智霖",
+          "original_name": "張智霖",
+          "popularity": 2.8267,
+          "profile_path": "/bH9phV6y9hGNmnFzgUoWC5OxT2J.jpg",
+          "character": "",
+          "credit_id": "525418f219c29579403902b9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83624,
+          "known_for_department": "Acting",
+          "name": "劉松仁",
+          "original_name": "劉松仁",
+          "popularity": 2.5174,
+          "profile_path": "/68XKvV0tjeZOnNM1OyenbAR50Xl.jpg",
+          "character": "",
+          "credit_id": "525418f019c29579403902a7",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Ho Seung-hei",
+          "credit_id": "525418f219c29579403902c9",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 327585,
+          "known_for_department": "Acting",
+          "name": "趙雅芝",
+          "original_name": "趙雅芝",
+          "popularity": 1.9024,
+          "profile_path": "/tCaMjfyoDronfODreMxusKfQyj.jpg",
+          "character": "",
+          "credit_id": "642c7317c0442901e818b511",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "6929a4287b8d3fb1a5c12b66",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1416065,
+          "known_for_department": "Acting",
+          "name": "郭鋒",
+          "original_name": "郭鋒",
+          "popularity": 2.5606,
+          "profile_path": "/ZsCpOKqMKARlOrjonsKW8CQQ6P.jpg",
+          "character": "",
+          "credit_id": "6929a43759e3c950a4eaa668",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1334858,
+          "known_for_department": "Acting",
+          "name": "呂珊",
+          "original_name": "呂珊",
+          "popularity": 1.337,
+          "profile_path": "/5yfVsjkqDNxegSYDjv9NKWwSddU.jpg",
+          "character": "",
+          "credit_id": "6929a471d8135ae325a76203",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "6929a46479a48b40f72496c2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1614785,
+          "known_for_department": "Acting",
+          "name": "魯振順",
+          "original_name": "魯振順",
+          "popularity": 1.2942,
+          "profile_path": "/4SMud7dMceP8EY5rzFYhhGKidwf.jpg",
+          "character": "",
+          "credit_id": "6929a47c7e2cd1388430d82a",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1182786,
+          "known_for_department": "Acting",
+          "name": "劉曉彤",
+          "original_name": "劉曉彤",
+          "popularity": 0.7978,
+          "profile_path": "/8zy4ZXjEGfG1s2BVL4gGVnroUlO.jpg",
+          "character": "",
+          "credit_id": "6929a49261f6ba2bf1a76230",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 936716,
+          "known_for_department": "Acting",
+          "name": "陳鴻烈",
+          "original_name": "陳鴻烈",
+          "popularity": 1.7537,
+          "profile_path": "/vkvx5xUAIDIbKHtWxVyJJ0qT2aW.jpg",
+          "character": "",
+          "credit_id": "642c733f6e44bf00f25d961b",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1136440,
+          "known_for_department": "Acting",
+          "name": "周驄",
+          "original_name": "周驄",
+          "popularity": 0.985,
+          "profile_path": "/pedXZwYQH9HeZ5AJokavNmmbmrn.jpg",
+          "character": "",
+          "credit_id": "6929a453172f2114a7c12b50",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "6929a45c7e2cd1388430d824",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "华叔",
+          "credit_id": "621a379e3c434400427ffef7",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1222624,
+          "known_for_department": "Acting",
+          "name": "陳鍵鋒",
+          "original_name": "陳鍵鋒",
+          "popularity": 1.5182,
+          "profile_path": "/emuTVeFoAewmALU0EVzpDxk3dEn.jpg",
+          "character": "",
+          "credit_id": "525418f019c2957940390277",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "",
+          "credit_id": "642c73228de0ae00f4c1e65b",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 224057,
+          "known_for_department": "Acting",
+          "name": "韓君婷",
+          "original_name": "韓君婷",
+          "popularity": 0.667,
+          "profile_path": "/r3CBbVcIDwGeLfgrZ30LeVb9uxu.jpg",
+          "character": "",
+          "credit_id": "642c732bc044290298d04c92",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1832364,
+          "known_for_department": "Acting",
+          "name": "蕭亮",
+          "original_name": "蕭亮",
+          "popularity": 0.5912,
+          "profile_path": "/h8yfcBIbCdpmY0ADtG5ZA4WqQTI.jpg",
+          "character": "",
+          "credit_id": "6929a5d73999b7ac5330d990",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "6929a5dee0c4caff91a7615a",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2099725,
+          "known_for_department": "Acting",
+          "name": "廖麗麗",
+          "original_name": "廖丽丽",
+          "popularity": 0.9426,
+          "profile_path": "/qINPxeUYGZqb6UnQkF7rTJbry.jpg",
+          "character": "",
+          "credit_id": "6929a4b659faf4140937207b",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3185985,
+          "known_for_department": "Acting",
+          "name": "沈可欣",
+          "original_name": "沈可欣",
+          "popularity": 0.7774,
+          "profile_path": "/3COSKCaex24ctdCMqnkDWfcptN1.jpg",
+          "character": "",
+          "credit_id": "6929a4cdcb3a5c6c262494e7",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394864,
+          "known_for_department": "Acting",
+          "name": "夏竹欣",
+          "original_name": "夏竹欣",
+          "popularity": 0.4838,
+          "profile_path": "/3gi6upufJywNDPr9igIyW6t1oT.jpg",
+          "character": "",
+          "credit_id": "6929a4d5293a672a51245f9a",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1414024,
+          "known_for_department": "Acting",
+          "name": "淩禮文",
+          "original_name": "淩禮文",
+          "popularity": 0.5795,
+          "profile_path": "/yA2EyAplvKIEusSOsTG4LvkEeRp.jpg",
+          "character": "",
+          "credit_id": "6929a4dd01823e51fe26cc01",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3444331,
+          "known_for_department": "Acting",
+          "name": "戴少民",
+          "original_name": "戴少民",
+          "popularity": 0.8145,
+          "profile_path": "/nXvUU1WBIdlT5tXOPfwHeUSkDJL.jpg",
+          "character": "",
+          "credit_id": "6929a4e7172f2114a7c12b54",
+          "order": 23
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847717,
+          "known_for_department": "Acting",
+          "name": "鄭世豪",
+          "original_name": "鄭世豪",
+          "popularity": 0.5462,
+          "profile_path": "/sez2oMsfGGfJNUxlG1OghvIbqCY.jpg",
+          "character": "",
+          "credit_id": "6929a4f1fefb70501426c8a1",
+          "order": 24
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394646,
+          "known_for_department": "Acting",
+          "name": "鄧汝超",
+          "original_name": "鄧汝超",
+          "popularity": 0.6569,
+          "profile_path": "/3XH2YXyRnbUzevyeAEPOwK158ru.jpg",
+          "character": "",
+          "credit_id": "6929a4fd9ec2445208371d23",
+          "order": 25
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064591,
+          "known_for_department": "Acting",
+          "name": "邵卓堯",
+          "original_name": "邵卓堯",
+          "popularity": 0.8823,
+          "profile_path": "/sWYzhaslH5zDQylkAqaDJsTBMd2.jpg",
+          "character": "",
+          "credit_id": "6929a5048b2b71636a26cb5f",
+          "order": 26
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1356190,
+          "known_for_department": "Acting",
+          "name": "陳狄克",
+          "original_name": "陳狄克",
+          "popularity": 1.1202,
+          "profile_path": "/8gDcxGqY7YKxKCgM3oxSrnDsUPX.jpg",
+          "character": "",
+          "credit_id": "6929a5119ec2445208371d27",
+          "order": 27
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "6929a5175b39bb2ce1249803",
+          "order": 28
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1160568,
+          "known_for_department": "Acting",
+          "name": "韋家雄",
+          "original_name": "韋家雄",
+          "popularity": 1.2689,
+          "profile_path": "/bj52zIGwKAGCODDMbC2KzXDzVaE.jpg",
+          "character": "",
+          "credit_id": "6929a5e885a98b09f4a76070",
+          "order": 29
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175961,
+          "known_for_department": "Acting",
+          "name": "鄧一君",
+          "original_name": "鄧一君",
+          "popularity": 1.0655,
+          "profile_path": "/pPbWHlkZhjofhuH3I0BgjdVGBzA.jpg",
+          "character": "",
+          "credit_id": "6929a621594768be34372008",
+          "order": 30
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1156273,
+          "known_for_department": "Acting",
+          "name": "關德輝",
+          "original_name": "關德輝",
+          "popularity": 0.69,
+          "profile_path": "/opCawiXaTr5gpycjgjE63OlRmll.jpg",
+          "character": "",
+          "credit_id": "6929a6284a1fc337ea26c948",
+          "order": 31
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1246129,
+          "known_for_department": "Creator",
+          "name": "李添勝",
+          "original_name": "李添勝",
+          "popularity": 1.2038,
+          "profile_path": "/dELmBD5Oa6hwI7vtk1t36sqYPbK.jpg",
+          "credit_id": "68135d3b1c4f1e126047467c",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365073,
+          "known_for_department": "Writing",
+          "name": "張華標",
+          "original_name": "張華標",
+          "popularity": 0.5551,
+          "profile_path": "/tNe5LCb3wXdudhBP3aj7ocOyoDr.jpg",
+          "credit_id": "68135d664673ce8dee9dbb5e",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1642960,
+          "known_for_department": "Writing",
+          "name": "梁劍豪",
+          "original_name": "梁劍豪",
+          "popularity": 0.2061,
+          "profile_path": null,
+          "credit_id": "68135d744673ce8dee9dbb62",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0g4ysz",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": 14458,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "西关大少",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "西關大少",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Point of No Return",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "canonical_series_id": 304,
+  "title": "隨時候命",
+  "english_title": "Always Ready",
+  "normalized_key": "隨時候命",
+  "md5": "785053e75976e1bebecc28299fdf0087",
+  "matched": true,
+  "query": "隨時候命",
+  "query_source": "title",
+  "tmdb_id": 4854,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zkDSemmk6Omx7ckakIsTgW0frP5.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 4854,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "隨時候命",
+        "overview": "香港飛行服務隊 (GFS) 二級空勤主任高可風 (鄭伊健飾) 和一級機師葉青雲 (林保怡飾) 一個負責拯救一個負責駕駛，合作默契。可風的女友康友嵐（佘詩曼飾）三年前因車禍昏迷，至今未醒。可風每天都去醫院探望，終於奇跡發生，友嵐蘇醒過來，但是失去所有記憶。在可風的熱情下重新接受他。葉青雲與妻子離婚多年，獨自帶著可愛的兒子 Jacket 生活，感覺不到房東兼同事小娟對他的愛意。GFS 新一屆的學員誕生，風、雲分別擔任施楚淇（鍾嘉欣飾）與見習機師蔣加諾（黎諾懿飾）的導師，淇自小被父親拋棄，在孤兒院長大，自卑感嚴重；而加諾是富家少爺，但家庭突遭巨變。面對種種壓力，他們能否順利畢業？而友嵐感覺被熱心助人的可風冷落，感情漸漸偏向葉青雲，突然的恢復記憶讓她憶起了當日車禍的真相。他們的感情線將何去何從？",
+        "popularity": 8.8722,
+        "poster_path": "/gnCURCXJgPvIsiHHneZo9Z0o7yg.jpg",
+        "first_air_date": "2005-11-21",
+        "softcore": false,
+        "name": "隨時候命",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zkDSemmk6Omx7ckakIsTgW0frP5.jpg",
+    "created_by": [
+      {
+        "id": 2462559,
+        "credit_id": "5dd51f3c2634620010b70c85",
+        "name": "羅永賢",
+        "original_name": "羅永賢",
+        "gender": 2,
+        "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2005-11-21",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/alwaysready0001_115895/ALWAYS-READY/",
+    "id": 4854,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2005-12-30",
+    "last_episode_to_air": {
+      "id": 2298275,
+      "name": "第 30 集",
+      "overview": "Renee 找 Carrie 傾談，希望她可以勸服 Ben 拋棄 Jacky 的撫養權，但 Carrie 一語道破 Renee 只為填補小產，才要爭奪 Jacky，Renee 感到無奈。Matt 得到 Sandra 聯日鍛練，病情大有改善。\n\nBen 與 Renee 正式對簿公堂，在法庭之上，Ben 陳述與 Jacky 在這六年間所發生的人和事；不過 Ben 卻在訴訟中敗訴，Jacky 的撫養權落入 Renee 手中。\n\n與此同時，Matt 成功通過體能測試，非常高興，及後，Matt 等人為 Jacky 辦了一個燒烤送別會，Jacky 雖依依不捨，但經 Carrie 從旁解釋，Jacky 終勸服 Ben 重返 GFS 工作，Renee 目睹此情此景，心中不禁懷疑自已的決定。\n\nGFS 突然收到五級大火的緊急出動通知，眾人緊急出動；Ben 亦趕回 GFS 協助拯救工作。Matt 冒險進入火場拯救災民，怎料石油氣罐爆炸，差點兒令 Ben 的直升機撞向大廈；但 Matt 卻因而與一小童被困火場之中，生死未卜……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2005-12-30",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 4854,
+      "still_path": null
+    },
+    "name": "隨時候命",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "隨時候命",
+    "overview": "香港飛行服務隊 (GFS) 二級空勤主任高可風 (鄭伊健飾) 和一級機師葉青雲 (林保怡飾) 一個負責拯救一個負責駕駛，合作默契。可風的女友康友嵐（佘詩曼飾）三年前因車禍昏迷，至今未醒。可風每天都去醫院探望，終於奇跡發生，友嵐蘇醒過來，但是失去所有記憶。在可風的熱情下重新接受他。葉青雲與妻子離婚多年，獨自帶著可愛的兒子 Jacket 生活，感覺不到房東兼同事小娟對他的愛意。GFS 新一屆的學員誕生，風、雲分別擔任施楚淇（鍾嘉欣飾）與見習機師蔣加諾（黎諾懿飾）的導師，淇自小被父親拋棄，在孤兒院長大，自卑感嚴重；而加諾是富家少爺，但家庭突遭巨變。面對種種壓力，他們能否順利畢業？而友嵐感覺被熱心助人的可風冷落，感情漸漸偏向葉青雲，突然的恢復記憶讓她憶起了當日車禍的真相。他們的感情線將何去何從？",
+    "popularity": 8.8722,
+    "poster_path": "/gnCURCXJgPvIsiHHneZo9Z0o7yg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2005-11-21",
+        "episode_count": 30,
+        "id": 136187,
+        "name": "第 1 季",
+        "overview": "香港飛行服務隊 (GFS) 二級空勤主任高可風 (鄭伊健飾) 和一級機師葉青雲 (林保怡飾) 一個負責拯救一個負責駕駛，合作默契。可風的女友康友嵐（佘詩曼飾）三年前因車禍昏迷，至今未醒。可風每天都去醫院探望，終於奇跡發生，友嵐蘇醒過來，但是失去所有記憶。在可風的熱情下重新接受他。葉青雲與妻子離婚多年，獨自帶著可愛的兒子 Jacket 生活，感覺不到房東兼同事小娟對他的愛意。GFS 新一屆的學員誕生，風、雲分別擔任施楚淇（鍾嘉欣飾）與見習機師蔣加諾（黎諾懿飾）的導師，淇自小被父親拋棄，在孤兒院長大，自卑感嚴重；而加諾是富家少爺，但家庭突遭巨變。面對種種壓力，他們能否順利畢業？而友嵐感覺被熱心助人的可風冷落，感情漸漸偏向葉青雲，突然的恢復記憶讓她憶起了當日車禍的真相。他們的感情線將何去何從？",
+        "poster_path": "/5omdfUg5Acn65Lb1MPiofr2l5fJ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 21909,
+          "known_for_department": "Acting",
+          "name": "鄭伊健",
+          "original_name": "鄭伊健",
+          "popularity": 2.4236,
+          "profile_path": "/dS42D99itm6n5ROUoGxJFRH802j.jpg",
+          "character": "Ko Hor-fung (Matthew)",
+          "credit_id": "5dd5e1427f1d830018611210",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552084,
+          "known_for_department": "Acting",
+          "name": "林保怡",
+          "original_name": "林保怡",
+          "popularity": 2.124,
+          "profile_path": "/7scIX24RyIlibdyeXljnEPjXeKO.jpg",
+          "character": "Yip Ching-wan (Benjamin)",
+          "credit_id": "5dd5e15028723c0012503899",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 123643,
+          "known_for_department": "Acting",
+          "name": "佘詩曼",
+          "original_name": "佘詩曼",
+          "popularity": 1.9962,
+          "profile_path": "/nacsBV6rdWH3rTy5cZpiwb9luFB.jpg",
+          "character": "Hong Yau-nam (Carrie)",
+          "credit_id": "5dd5e15928723c001450b530",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233366,
+          "known_for_department": "Acting",
+          "name": "楊思琦",
+          "original_name": "楊思琦",
+          "popularity": 1.2843,
+          "profile_path": "/xAZ36bayNij4diOzIm4HAkLcBMz.jpg",
+          "character": "Chow Siu-kuen (Nikki)",
+          "credit_id": "5dd5e163af85de00137cafab",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146654,
+          "known_for_department": "Acting",
+          "name": "鐘嘉欣",
+          "original_name": "鐘嘉欣",
+          "popularity": 1.7664,
+          "profile_path": "/ao0Hei6czNVCJq1m8n0lRFk9SqG.jpg",
+          "character": "Si Choh-kei (Sandra)",
+          "credit_id": "5dd5e1707f1d830013610cf6",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Chiang Ka-nok (Kelvin)",
+          "credit_id": "5dd5e17baf85de00157cb559",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "Tsang Siu-lun",
+          "credit_id": "5dd5e1ad2634620010b84250",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Siu Chi-ming",
+          "credit_id": "5dd5e195af85de00137cb012",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Ko Yue-cheung",
+          "credit_id": "5dd5e19faf85de00137cb049",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238099,
+          "known_for_department": "Acting",
+          "name": "司徒瑞祈",
+          "original_name": "司徒瑞祈",
+          "popularity": 0.3642,
+          "profile_path": "/du0wSLicvp8FU1uwz0M0dRNgSK6.jpg",
+          "character": "Chik Chi-kan",
+          "credit_id": "61ca18680102c90096f9529e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1240871,
+          "known_for_department": "Acting",
+          "name": "敖嘉年",
+          "original_name": "敖嘉年",
+          "popularity": 1.1382,
+          "profile_path": "/cvFz4MA8jN7GXbfaIgjho1XYPCJ.jpg",
+          "character": "Hong Yau-wah",
+          "credit_id": "61ca1875ce9e91001d9f1b97",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "Yiu Tak-keung",
+          "credit_id": "61ca188207291c0086203239",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1234807,
+          "known_for_department": "Acting",
+          "name": "姚子羚",
+          "original_name": "姚子羚",
+          "popularity": 1.345,
+          "profile_path": "/g81MksnCZfn9wtKPQXbb8ENkjeP.jpg",
+          "character": "Ko Hor-oi",
+          "credit_id": "61ca18b7f5f1c50061bb1712",
+          "order": 12
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "5dd5e38b2634620016b8874e",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2462559,
+          "known_for_department": "Creator",
+          "name": "羅永賢",
+          "original_name": "羅永賢",
+          "popularity": 0.8689,
+          "profile_path": "/nyjMiXzR2DpiYcLxnh1BKTNCXPO.jpg",
+          "credit_id": "61ca16d86743fa001cec7aed",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt0843182",
+      "freebase_mid": "/m/0fr_yx",
+      "freebase_id": "/en/always_ready",
+      "tvdb_id": 249501,
+      "tvrage_id": null,
+      "wikidata_id": "Q4738440",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Always Ready",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

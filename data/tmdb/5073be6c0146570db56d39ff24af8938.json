@@ -1,0 +1,375 @@
+{
+  "canonical_series_id": 522,
+  "title": "解決師",
+  "english_title": "The Man Who Kills Troubles",
+  "normalized_key": "解決師",
+  "md5": "5073be6c0146570db56d39ff24af8938",
+  "matched": true,
+  "query": "解決師",
+  "query_source": "title",
+  "tmdb_id": 94408,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/42XDIWzzJtoq7MDPRLckEzTnjOc.jpg",
+        "genre_ids": [
+          18,
+          80,
+          9648
+        ],
+        "id": 94408,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "解決師",
+        "overview": "澳洲華人黑幫「解決師」K，欲遠離黑道，摯愛 Chloe 意外身亡且被嫁禍追殺。K 到香港成為中學體育老師 O Sir，展開第二人生。5E 班新任班主任 Jovy，實為黑幫龍頭千金，父親金盆洗手令黑白兩道掀起巨浪，且殃及校園，O 再以解決師身份保護身邊的人。督察 Man Sir 矢志剷除黑勢力，一個真相令其道德觀崩潰，踏上成魔之路！Jovy 父被暗殺，為製衡亂局接管龍頭之位，O 協助保護。正邪世界重新定位，誰能撥亂反正？",
+        "popularity": 7.6599,
+        "poster_path": "/pCQthyc92NPLdomrhVnrNdd0w2n.jpg",
+        "first_air_date": "2019-10-14",
+        "softcore": false,
+        "name": "解決師",
+        "vote_average": 9.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5o8hXtpWA1U2jkcbao2HuYhH1GV.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 83881,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "ビンタ！～弁護士事務員ミノワが愛で解決します～",
+        "overview": "一臉兇相的箕輪文太（松本利夫 飾）是原暴走族的總長，已經過了而立之年的他仿佛仍然長不大的孩子，他靠著拳頭和一膀子力氣踐行著男子漢的勇氣，雖然擁有一班的好哥們，可是卻讓母親徒然落淚。某天，父親大作病故的消息突然傳來。在太平間他意外發現浪蕩的父親竟然有一個正在上小學的女兒加奈。為了充當起突如其來的妹妹的監護人，也為了守住父親的土地，文太總算決定踏踏實實找一份工作。在接連遭遇面試 20 連敗後，他竟然意外透過 通過了工藤洋平法律事務所的審核，搖身一變成為一名事務員。不會漢字，不會用電腦，他該怎樣和高高在上的律師高田夏美（山口紗彌加 飾）相處呢？",
+        "popularity": 3.1565,
+        "poster_path": "/zRuxSjmBWEup4bX8qsS03bls8R6.jpg",
+        "first_air_date": "2014-10-02",
+        "softcore": false,
+        "name": "辯護師新人王",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 2
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/42XDIWzzJtoq7MDPRLckEzTnjOc.jpg",
+    "created_by": [
+      {
+        "id": 1643639,
+        "credit_id": "5dec40946d000c001254f162",
+        "name": "劉家豪",
+        "original_name": "劉家豪",
+        "gender": 2,
+        "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg"
+      }
+    ],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2019-10-14",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/themanwhokillstroubles0001_123923/The-Man-Who-Kills-Troubles/",
+    "id": 94408,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-11-22",
+    "last_episode_to_air": {
+      "id": 1948503,
+      "name": "O Sir、Man Sir 黑白對決",
+      "overview": "(大結局) Ace 自責聯累 Jovy，Man Sir 仍用歪理説服 Ace。O Sir 與 Man Sir 聯手對付奕鋒，奕鋒欲潛逃，Man Sir 在碼頭有所行動，O Sir 早已暗中監視……為奪回罪證，Man Sir、O Sir 掀起最後對決，O Sir 更驚悉一個重大秘密。一個月後，改過自新的 Man Sir 與 Ace 盼望將來，奕鋒手下突然現身，槍頭直指 Man Sir……O Sir 醒來，向 Linda 打探 Jovy 下落…",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-11-22",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 94408,
+      "still_path": "/weimNgxcy8X8zd4U8aizaDETy2a.jpg"
+    },
+    "name": "解決師",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "解決師",
+    "overview": "澳洲華人黑幫「解決師」K，欲遠離黑道，摯愛 Chloe 意外身亡且被嫁禍追殺。K 到香港成為中學體育老師 O Sir，展開第二人生。5E 班新任班主任 Jovy，實為黑幫龍頭千金，父親金盆洗手令黑白兩道掀起巨浪，且殃及校園，O 再以解決師身份保護身邊的人。督察 Man Sir 矢志剷除黑勢力，一個真相令其道德觀崩潰，踏上成魔之路！Jovy 父被暗殺，為製衡亂局接管龍頭之位，O 協助保護。正邪世界重新定位，誰能撥亂反正？",
+    "popularity": 7.6599,
+    "poster_path": "/pCQthyc92NPLdomrhVnrNdd0w2n.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2019-10-14",
+        "episode_count": 30,
+        "id": 133779,
+        "name": "第 1 季",
+        "overview": "澳洲華人黑幫「解決師」K（王浩信飾），欲遠離黑道，摯愛 Chloe（張曦雯飾）意外身亡且被嫁禍追殺。K 到香港成為中學體育老師 O Sir，展開第二人生。5E 班新任班主任 Jovy（唐詩詠飾），實為黑幫龍頭千金，父親金盆洗手令黑白兩道掀起巨浪，且殃及校園，O 再以解決師身份保護身邊的人。督察 Man Sir（張穎康飾）矢志鏟除黑勢力，一個真相令其道德觀崩潰，踏上成魔之路！Jovy 父被暗殺，為制衡亂局接管龍頭之位，O 協助保護。正邪世界重新定位，誰能撥亂反正？",
+        "poster_path": "/iRrDmPEXSoZxHqrHFuxkKzrhWGw.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Karson Ka King-Chung",
+          "credit_id": "5d9c558a439be1001d795153",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1237978,
+          "known_for_department": "Acting",
+          "name": "唐詩詠",
+          "original_name": "唐詩詠",
+          "popularity": 1.5796,
+          "profile_path": "/jZHpp0BOnVW3M0NqH3TVpj0oGo6.jpg",
+          "character": "Jovy Chan Mei-Yu",
+          "credit_id": "5d9c55ac6b5fc2001ed87d40",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "Hung Chung-Yu",
+          "credit_id": "5d9c55d66d675a0033f2e872",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1775002,
+          "known_for_department": "Acting",
+          "name": "張頴康",
+          "original_name": "張頴康",
+          "popularity": 1.2411,
+          "profile_path": "/vfKaCwPlmnupA8Y7yxDThpk681h.jpg",
+          "character": "Man Hou Chun \"Man Sir\"",
+          "credit_id": "5d9c561f6d675a0033f2e969",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "Ma Kwok Hing \"Madam Ma\"",
+          "credit_id": "5dec433b85da12001747fb21",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070449,
+          "known_for_department": "Acting",
+          "name": "馮盈盈",
+          "original_name": "馮盈盈",
+          "popularity": 1.2363,
+          "profile_path": "/gXuY9TOeS0CP7hrq2pzg3rTnkT4.jpg",
+          "character": "Nicole Song Hau-Ching",
+          "credit_id": "5dec43300d9f5a001325aace",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254990,
+          "known_for_department": "Acting",
+          "name": "唐文龍",
+          "original_name": "唐文龍",
+          "popularity": 1.4638,
+          "profile_path": "/1oPPOKKrsrSlAIF3nddfeKnQFSs.jpg",
+          "character": "Cheung Tien-Yan",
+          "credit_id": "5dec43656905fb001a14a840",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "Cheung Tou",
+          "credit_id": "5dec435a32489b0012c08e6d",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2161069,
+          "known_for_department": "Acting",
+          "name": "張曦雯",
+          "original_name": "張曦雯",
+          "popularity": 1.8246,
+          "profile_path": "/iFafRPTmGBsL5A6v5GIrkfjfo58.jpg",
+          "character": "Chloe Wong",
+          "credit_id": "5dec42d632489b0016c0f193",
+          "order": 8
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "5dec420b6d000c0014559c5b",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 2428236,
+          "known_for_department": "Writing",
+          "name": "梁敏華",
+          "original_name": "梁敏華",
+          "popularity": 0.3716,
+          "profile_path": null,
+          "credit_id": "5d9c55166d675a0033f2e758",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1643639,
+          "known_for_department": "Creator",
+          "name": "劉家豪",
+          "original_name": "劉家豪",
+          "popularity": 0.728,
+          "profile_path": "/r5MBz9QSBiSePPKXSk3SGmxJVQ0.jpg",
+          "credit_id": "5d9c54ff6d675a0028f320eb",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 370659,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "解决师",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Solution Expert",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Solvers",
+          "type": "literal translation"
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Man Who Kills Troubles",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

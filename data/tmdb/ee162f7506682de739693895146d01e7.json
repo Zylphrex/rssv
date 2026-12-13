@@ -1,0 +1,332 @@
+{
+  "canonical_series_id": 646,
+  "title": "我愛牙擦蘇",
+  "english_title": "Wong Fei Hong Returns",
+  "normalized_key": "我愛牙擦蘇",
+  "md5": "ee162f7506682de739693895146d01e7",
+  "matched": true,
+  "query": "我愛牙擦蘇",
+  "query_source": "title",
+  "tmdb_id": 109732,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bwObLSDMGdWp3nFzcilBC4J7nHa.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 109732,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我愛牙擦蘇",
+        "overview": "牙擦蘇（張衞健 飾）出生在一個富貴的家庭之中，卻因為和告老還鄉的太監之間發生了衝突而不得不背井離鄉以保性命。來到了省城，牙擦蘇因為誤會而和黃飛鴻（關海山 飾）發生了糾葛，最終誤會被澄清了，牙擦蘇和黃飛鴻成為了莫逆之交。\n\n之後，牙擦蘇又結識了黃飛鴻的弟子淩雲佳（何寶生 飾）、鬼腳七（許志安 飾）、梁寬（曾偉權 飾）等人，一幫年輕人在一起打打鬧鬧，日子過得非常的輕松愉快。朱茵茵（劉小慧 飾）出國深造學成歸來，因為觀唸的不同常常和牙擦蘇之間發生爭吵，賣藝不賣身的妙珠（黎姿 飾）更是深深的吸引著牙擦蘇的目光，三人之間產生了一段糾葛的戀情。\n\n©豆瓣",
+        "popularity": 4.4563,
+        "poster_path": "/iJxaYmCVqvhGMxQSGMFMzt2C3s7.jpg",
+        "first_air_date": "1992-12-07",
+        "softcore": false,
+        "name": "我愛牙擦蘇",
+        "vote_average": 5.5,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/bwObLSDMGdWp3nFzcilBC4J7nHa.jpg",
+    "created_by": [
+      {
+        "id": 3370365,
+        "credit_id": "659811e1a698cf75ed43a002",
+        "name": "曾勵珍",
+        "original_name": "曾勵珍",
+        "gender": 1,
+        "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1992-12-07",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/wongfeihungreturns_102906/WONG-FEI-HUNG-RETURNS/",
+    "id": 109732,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1993-01-01",
+    "last_episode_to_air": {
+      "id": 2740415,
+      "name": "第 20 集",
+      "overview": "當眾人以為劉公公死去，他突然再出現，更要來黃飛鴻與他決鬥，鴻欣然接受挑戰。\n\n黃飛鴻知比武倘若輸給劉公公，林甦便會九死一生，要他趁早離開省城。林甦要與「寶芝林」共存亡，不肯離去。\n\n公、鴻比武，劉公公終被打敗，黯然而去。\n\n日發秘運軍火，其手下故意與林蘇等的藥材調亂，運回「寶芝林」。日發將計就計，報官誣告黃飛鴻私藏軍火，使他蒙上不白之冤，與梁寬被判槍決。\n\n林甦領眾師兄弟劫獄，但黃飛鴻只顧磊落，不肯逃獄。\n\n黃飛鴻已屆處決之時，眾弟子無奈，剛巧市長趕至，宣佈私運軍火另有其人，更揭發金家父子為幕後主使人。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1993-01-01",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 47,
+      "season_number": 1,
+      "show_id": 109732,
+      "still_path": null
+    },
+    "name": "我愛牙擦蘇",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我愛牙擦蘇",
+    "overview": "牙擦蘇（張衞健 飾）出生在一個富貴的家庭之中，卻因為和告老還鄉的太監之間發生了衝突而不得不背井離鄉以保性命。來到了省城，牙擦蘇因為誤會而和黃飛鴻（關海山 飾）發生了糾葛，最終誤會被澄清了，牙擦蘇和黃飛鴻成為了莫逆之交。\n\n之後，牙擦蘇又結識了黃飛鴻的弟子淩雲佳（何寶生 飾）、鬼腳七（許志安 飾）、梁寬（曾偉權 飾）等人，一幫年輕人在一起打打鬧鬧，日子過得非常的輕松愉快。朱茵茵（劉小慧 飾）出國深造學成歸來，因為觀唸的不同常常和牙擦蘇之間發生爭吵，賣藝不賣身的妙珠（黎姿 飾）更是深深的吸引著牙擦蘇的目光，三人之間產生了一段糾葛的戀情。\n\n©豆瓣",
+    "popularity": 4.4563,
+    "poster_path": "/iJxaYmCVqvhGMxQSGMFMzt2C3s7.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-12-07",
+        "episode_count": 20,
+        "id": 162607,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ws0S6H6asD6vbbRfZweH29Uzvu2.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83489,
+          "known_for_department": "Acting",
+          "name": "張衞健",
+          "original_name": "張衞健",
+          "popularity": 2.0141,
+          "profile_path": "/b2a2h0Xz4pDk7B0WDFADvzc5S1g.jpg",
+          "character": "林苏",
+          "credit_id": "638ae5021283e90083225fd6",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 67224,
+          "known_for_department": "Acting",
+          "name": "黎姿",
+          "original_name": "黎姿",
+          "popularity": 2.7721,
+          "profile_path": "/1lAKx9141UsF506bXGRLEaDztjO.jpg",
+          "character": "妙珠",
+          "credit_id": "638ae51e0e64af00deaaa7a4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "吴三贵",
+          "credit_id": "638ae58b1283e9007c73fe7a",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "金多宝",
+          "credit_id": "638ae5550e64af00c25d51d8",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1083956,
+          "known_for_department": "Acting",
+          "name": "蔣志光",
+          "original_name": "蔣志光",
+          "popularity": 1.5418,
+          "profile_path": "/7ikYgSecvhDXc8tQgqFucBitfG0.jpg",
+          "character": "林世荣",
+          "credit_id": "638ae5c28a84d2008c4b72f8",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "黄飞鸿",
+          "credit_id": "638ae598c3aa3f007a10ab67",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178931,
+          "known_for_department": "Acting",
+          "name": "劉小慧",
+          "original_name": "劉小慧",
+          "popularity": 0.7476,
+          "profile_path": "/9iaqBIDBQQBiOLHBw1PXN6KUtfn.jpg",
+          "character": "",
+          "credit_id": "642d9e7ea6a4c1011354f20e",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 125100,
+          "known_for_department": "Acting",
+          "name": "許志安",
+          "original_name": "許志安",
+          "popularity": 1.5998,
+          "profile_path": "/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg",
+          "character": "",
+          "credit_id": "642d9e88a6a4c100d5f38e70",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65942,
+          "known_for_department": "Acting",
+          "name": "何寶生",
+          "original_name": "何寶生",
+          "popularity": 1.2672,
+          "profile_path": "/4JGlBuDQ7dch94TcAgxcOjz527P.jpg",
+          "character": "",
+          "credit_id": "642d9e90158c8500bdcbac6f",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064581,
+          "known_for_department": "Acting",
+          "name": "曾偉權",
+          "original_name": "曾偉權",
+          "popularity": 1.3595,
+          "profile_path": "/7CMEmbU2Oet4xD2r7iPGW7eGFAO.jpg",
+          "character": "",
+          "credit_id": "642d9e9a158c85007710d9d8",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1568763,
+          "known_for_department": "Acting",
+          "name": "葉玉萍",
+          "original_name": "Yip Yuk-Ping",
+          "popularity": 0.5055,
+          "profile_path": "/ieub5chQDkbGkpjYxLwAWHxh21Z.jpg",
+          "character": "",
+          "credit_id": "642da0290d2f530097375543",
+          "order": 10
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3370365,
+          "known_for_department": "Directing",
+          "name": "曾勵珍",
+          "original_name": "曾勵珍",
+          "popularity": 0.7221,
+          "profile_path": "/lvQqIVq0WZC0PyvsGZVOEyHuKGA.jpg",
+          "credit_id": "6457791afe077a017335ba71",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt11401022",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 254333,
+      "tvrage_id": null,
+      "wikidata_id": "Q11074825",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Wong Fei Hung Returns",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

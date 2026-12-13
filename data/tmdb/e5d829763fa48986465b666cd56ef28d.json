@@ -1,0 +1,418 @@
+{
+  "canonical_series_id": 478,
+  "title": "战毒",
+  "english_title": "White War",
+  "normalized_key": "战毒",
+  "md5": "e5d829763fa48986465b666cd56ef28d",
+  "matched": true,
+  "query": "战毒",
+  "query_source": "title",
+  "tmdb_id": 154686,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9UJAYEykO49ErjgU4p7LOR1pGEq.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 154686,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "地火",
+        "overview": "根據真實的歷史事件改編而成，是一部以高智商方式展現越獄情節的電視劇。導演陳建一貫擅長軍旅、諜戰劇的拍攝，此次依舊帶給觀眾一個環環相扣、驚險刺激的故事。",
+        "popularity": 8.795,
+        "poster_path": "/iRYnERXk7NTixZrriKqnJNVVErk.jpg",
+        "first_air_date": "2012-06-23",
+        "softcore": false,
+        "name": "地火",
+        "vote_average": 8.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ki2V3d7DrQ79mYWvnXjTPLCgBdW.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 95281,
+        "origin_country": [
+          "ES"
+        ],
+        "original_language": "es",
+        "original_name": "S.O.Z: Soldados o Zombies",
+        "overview": "一名毒梟帶著兒子從戒備森嚴的墨西哥監獄越獄，在邊境美國一側的一個偏遠戒毒所避難，在那裏他們遇到了致命的變異殭屍。",
+        "popularity": 3.6805,
+        "poster_path": "/arYdHX708nDq6oWNOSjw6NczWc5.jpg",
+        "first_air_date": "2021-08-06",
+        "softcore": false,
+        "name": "毒梟大戰殭屍",
+        "vote_average": 7.2,
+        "vote_count": 712
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qE6ZlBZHyHPBc47E8IG5qCqI9tU.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 105841,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "戰毒",
+        "overview": "《戰毒》是由上海騰訊企鵝影視文化傳播有限公司、樂道互娛聯合出品，陳國華、何耀宗執導，黃育德編劇，黃宗澤、吳卓羲、關智斌、周秀娜、張雅卓、吳千語領銜主演的緝毒劇。\n\n該劇講述了香港緝毒大案告破後，緝毒警察程天、韋俊軒、許修平三兄弟的命運走向。韋俊軒變節，許修平受誣陷後加入其陣營，兩人製造「暗網」案。韋俊軒勢力膨脹，與泰國毒王衝突升級，引發東南亞毒品世界的激烈戰鬥。三人間的兄弟情誼在困境中重燃，他們並肩作戰，共同對抗敵人。",
+        "popularity": 6.3326,
+        "poster_path": "/ptfL3kuUShJ9bEXY1xujJ5827p3.jpg",
+        "first_air_date": "2020-07-09",
+        "softcore": false,
+        "name": "戰毒",
+        "vote_average": 6.0,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 317496,
+        "origin_country": [
+          "IT"
+        ],
+        "original_language": "it",
+        "original_name": "Virus Attack",
+        "overview": "",
+        "popularity": 3.3082,
+        "poster_path": "/eSUveCpwEeDCURrCvGTALsnOiqj.jpg",
+        "first_air_date": "2011-04-01",
+        "softcore": false,
+        "name": "Virus Attack",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jWaVZWIUHKIcOsjmPorVXhOyQjs.jpg",
+        "genre_ids": [
+          80,
+          99
+        ],
+        "id": 286287,
+        "origin_country": [
+          "ES",
+          "US"
+        ],
+        "original_language": "es",
+        "original_name": "Culiacanazo: Herederos del narco",
+        "overview": "",
+        "popularity": 1.4283,
+        "poster_path": "/bNWwoubAL02nTQegpvJOlwU3Pzx.jpg",
+        "first_air_date": "2025-03-13",
+        "softcore": false,
+        "name": "Culiacanazo: Herederos del narco",
+        "vote_average": 7.8,
+        "vote_count": 20
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/tv1oQmAaFsLFGK2C9M3Ys54bbpC.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 114763,
+        "origin_country": [
+          "GB",
+          "US",
+          "FR"
+        ],
+        "original_language": "en",
+        "original_name": "Narco Wars",
+        "overview": "《毒品戰爭》探討拉丁美洲的機會主義走私網絡如何變成強大而殘忍的販毒集團，甚至有能力破壞整個國家的穩定和造成分裂。本節目採訪了販毒集團成員以及針對他們的執法機構，並深入探索促成販毒集團崛起的地緣政治、社會和文化因素。",
+        "popularity": 1.6056,
+        "poster_path": "/7rtvTrRgRAYotNmayiuPbe1VYtZ.jpg",
+        "first_air_date": "2020-12-09",
+        "softcore": false,
+        "name": "毒品戰爭",
+        "vote_average": 6.9,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ziifqvSnGGYXocFCjlkGR58fY2P.jpg",
+        "genre_ids": [
+          99,
+          80,
+          10768
+        ],
+        "id": 75892,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Dope",
+        "overview": "這部生動的影集從毒販、施用者和警方的觀點拍攝，以鼓舞人心的態度探討對抗毒品之戰。",
+        "popularity": 1.7685,
+        "poster_path": "/lsqqr89sCIrmOhJceEHTCgPmKJ4.jpg",
+        "first_air_date": "2017-12-22",
+        "softcore": false,
+        "name": "毒",
+        "vote_average": 6.7,
+        "vote_count": 29
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 7
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9UJAYEykO49ErjgU4p7LOR1pGEq.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2012-06-23",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      }
+    ],
+    "homepage": "",
+    "id": 154686,
+    "in_production": false,
+    "languages": [
+      "zh"
+    ],
+    "last_air_date": "2017-10-06",
+    "last_episode_to_air": {
+      "id": 5238022,
+      "name": "第 43 集",
+      "overview": "禁毒所裏面大部分兄弟已經被日本人殺死了，就剩下劉華航的兩個親信仍然被困在倉庫裏面，兩人也知道自己已經出不去了，就決定用手榴彈引爆汽油，把整個倉庫炸了，也與所有的日本人同歸於盡。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-10-06",
+      "episode_number": 43,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 3,
+      "show_id": 154686,
+      "still_path": null
+    },
+    "name": "地火",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 126,
+    "number_of_seasons": 3,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "地火",
+    "overview": "根據真實的歷史事件改編而成，是一部以高智商方式展現越獄情節的電視劇。導演陳建一貫擅長軍旅、諜戰劇的拍攝，此次依舊帶給觀眾一個環環相扣、驚險刺激的故事。",
+    "popularity": 8.795,
+    "poster_path": "/iRYnERXk7NTixZrriKqnJNVVErk.jpg",
+    "production_companies": [
+      {
+        "id": 103206,
+        "logo_path": "/drenZ95biSG57iTuH0e0g5sUBcX.png",
+        "name": "China International Television Corporation 中国国际电视总公司 (CITVC)",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2012-06-23",
+        "episode_count": 38,
+        "id": 238220,
+        "name": "地火",
+        "overview": "我黨情報人員，代號“老康”的馬增君將從蘇聯經東北迴到延安，因為身負重要使命，這個消息引起中日各方勢力的關注。由於叛徒出賣，“老康”被日軍捕獲入獄，共產黨人黎仲明 (朱亞文 飾) 為救出“老康”，與國民黨精英尚青城 (杜志國 飾) 結成統一戰線入獄營救。黎仲明與尚青城暫且統一戰線，團結利用獄中軍幫、山幫、青幫多股力量，幾經險阻，終於逃出監獄。黎仲明與尚青城攜手對敵，終於擊斃武忠一郎，成功地完成了對馬增君的營救。",
+        "poster_path": "/oLORL0IogAl4RvTHTOYqsaO6sPQ.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-01-05",
+        "episode_count": 45,
+        "id": 385715,
+        "name": "絕對忠誠",
+        "overview": "1931 年中央蘇區發往上海的一筆特別經費（一百二十兩黃金）被竊丟失。為了破獲此案盡快追回黃金，蘇區中央造幣廠工程師許遠聲前往上海，與專案組成員蔣英等人一起進行調查。案情復雜線索全無，重壓之下，許遠聲置個人生死榮辱於度外，冒險犯難，繼續履行著自己的職責，憑著自己內心的堅定信念，一直堅持不懈地追查著黃金的下落，和陳九齡展開了一場場鬥智鬥勇的正邪較量。",
+        "poster_path": "/1dBe5ml0F2UISOI2tsqL8CB7LL9.jpg",
+        "season_number": 2,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2017-09-15",
+        "episode_count": 43,
+        "id": 385751,
+        "name": "地火熊熊",
+        "overview": "20 世紀二三十年代，中國東北。奉系軍閥張作霖被日本人炸死，其子張學良成為東北軍少帥。此時，日俄狼居東北，關內軍閥派系林立，身在關外的張學良打算易幟，歸入中華民國政府。奉天城內，共產黨地下黨、國民黨特務、奉系軍閥、日本關東軍以及當地黑社會幫派，各方勢力犬牙交錯，魚龍混雜。正直機智的奉天禁毒總局調查科長劉華航，周旋於各方勢力之間，運用奇謀妙計，沉重打擊了日本毒販和奉天黑幫在東北境內的毒品犯罪活動，並在中共南滿地下黨員馬青萍的感化下，從一個保守的奉系勢力維護者，蜕變為一名具有家國情懷的優秀的共產主義戰士。",
+        "poster_path": "/oW4j0MxVQa6Y1ZcaKo7cOzWhszU.jpg",
+        "season_number": 3,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Chinese",
+        "iso_639_1": "zh",
+        "name": "汉语"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2722638,
+          "known_for_department": "Acting",
+          "name": "林江國",
+          "original_name": "林江国",
+          "popularity": 1.2269,
+          "profile_path": "/7m7CeRwyE2dE0i0o3Nbr2NcPhpJ.jpg",
+          "character": "Liu Huahang",
+          "credit_id": "6603a743197de401861d8646",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1147531,
+          "known_for_department": "Acting",
+          "name": "林源",
+          "original_name": "Lin Yuan",
+          "popularity": 0.6574,
+          "profile_path": "/z7cWu0ePfJKvKrMH3YcDpkg8JT0.jpg",
+          "character": "Ma Qingping",
+          "credit_id": "6603a7df62f335014a515c68",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2598993,
+          "known_for_department": "Acting",
+          "name": "張天其",
+          "original_name": "Zhang Tianqi",
+          "popularity": 0.3907,
+          "profile_path": "/q5mZXqtiGZX5arOdUACULVZNOzX.jpg",
+          "character": "Zhang Tianqiang",
+          "credit_id": "6603aa2177070001630c0f53",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3018880,
+          "known_for_department": "Acting",
+          "name": "聞雨",
+          "original_name": "闻雨",
+          "popularity": 0.9296,
+          "profile_path": "/hmYX2VPhNWun5dYFADrvX8xzXic.jpg",
+          "character": "Zhao Huiqing",
+          "credit_id": "6603ab46dbf144017d034694",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2722639,
+          "known_for_department": "Acting",
+          "name": "江寧波",
+          "original_name": "Jiang Ningbo",
+          "popularity": 0.1727,
+          "profile_path": null,
+          "character": "Guan Shengcai",
+          "credit_id": "6603acda197de40149162fb7",
+          "order": 13
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 543166,
+          "known_for_department": "Directing",
+          "name": "陳健",
+          "original_name": "Jian Chen",
+          "popularity": 0.1831,
+          "profile_path": "/hnlWdzBJfCfRZwkLP6fmesZf04S.jpg",
+          "credit_id": "6601302b04733f0164ead19e",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "地火之拯救",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "生死越狱",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "地火熊熊",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "毒战",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "地火2之绝对忠诚",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "The Underground Fire",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "canonical_series_id": 753,
+  "title": "還我本色",
+  "english_title": "War Of The Dragon",
+  "normalized_key": "還我本色",
+  "md5": "c4dbee2e6a3d8d3e3b53ddbdc1d9fa8e",
+  "matched": true,
+  "query": "還我本色",
+  "query_source": "title",
+  "tmdb_id": 109628,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/69PeaWyy4KhExiOBY9RLDQ1lU1G.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109628,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "還我本色",
+        "overview": "時裝中篇劇《還我本色》，描述人在黑社會打滾，原因各異，際遇各有不同，一旦踏足，卻不能自拔，最終是潦倒一生，難道真的「人在江湖、身不由己」？黑道小卒高家寶重義氣，替李坤頂罪入獄。出獄後得知女友王佩佩已為坤妻。寶無奈之餘，得兄長高家傑支持，經營唱片生意，卻遭大嫂方綺媚白眼。黑幫兄弟王世亮被貴利王陷害，寶毅然相助，從此再捲入黑社會仇殺中。寶不時與黑幫對頭抗衡，因而認識大學生姚淑貞，兩人多次出生入死，感情漸生，而結為夫婦。寶之患難兄弟江明實為卧底，一方面替警方通風報信，一方面心中暗戀著貞。婚後，貞多次勸寶收山，但未被接納，因而黯然離去。時寶勢力漸大，引致坤嫉妒，設計陷害寶和明，寶再度入獄。寶出獄後重遇貞，為將功贖罪，他提供一切數據，將坤繩之於法。寶最後能否洗心革面，重新做人？貞與他會否破鏡重圓呢？",
+        "popularity": 6.6598,
+        "poster_path": "/mE5d9hFZxeqFW6kOWiyWWtx4a1Q.jpg",
+        "first_air_date": "1989-10-16",
+        "softcore": false,
+        "name": "還我本色",
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/69PeaWyy4KhExiOBY9RLDQ1lU1G.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1989-10-16",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/warofthedragon0001_116771/WAR-OF-THE-DRAGON/",
+    "id": 109628,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1989-11-10",
+    "last_episode_to_air": {
+      "id": 2497897,
+      "name": "李坤殺世亮林聰",
+      "overview": "淑貞開導子健接受家寶，但子健厭惡家寶曾經是黑社會人物，拒絕認他做父親。而江明見淑貞仍十分關懷家寶，心中甚感不是味兒。家寶重遇世亮與林聰，二人境況堪憐，家寶收留二人，安排二人在花圃工作，亮、聰勸家寶重出江湖對付李坤，家寶堅決拒絕。江明約會家寶等三人，亮、聰誤會江明有心炫耀，江明再次向淑貞求婚，淑貞藉詞拒絕，江明心灰意冷。及後淑貞在子健契爺影響下，終答允江明婚事。\n\n世亮與林聰以昔日救家寶的恩誼，逼家寶助天順對付李坤，趁其交易毒品時搶走其貨物，家寶矛盾不堪，終決定通知江明。\n\n家寶阻止亮、聰往截劫李坤，世亮打暈家寶，獨自行事，誰料李坤早有預備，亂鎗殺死世亮與林聰，江明率眾警趕至，李坤落荒而逃，家寶見亮、聰慘死，悲憤萬分。\n\n李坤大失常性，殺死天順，並濫殺其手下，弄至眾叛親離，李坤將一切歸咎於家寶，要殺他洩憤，淑貞、江明為救家寶而受重傷，家寶伺機制服李坤，欲殺他報仇。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1989-11-10",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 109628,
+      "still_path": null
+    },
+    "name": "還我本色",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "還我本色",
+    "overview": "時裝中篇劇《還我本色》，描述人在黑社會打滾，原因各異，際遇各有不同，一旦踏足，卻不能自拔，最終是潦倒一生，難道真的「人在江湖、身不由己」？黑道小卒高家寶重義氣，替李坤頂罪入獄。出獄後得知女友王佩佩已為坤妻。寶無奈之餘，得兄長高家傑支持，經營唱片生意，卻遭大嫂方綺媚白眼。黑幫兄弟王世亮被貴利王陷害，寶毅然相助，從此再捲入黑社會仇殺中。寶不時與黑幫對頭抗衡，因而認識大學生姚淑貞，兩人多次出生入死，感情漸生，而結為夫婦。寶之患難兄弟江明實為卧底，一方面替警方通風報信，一方面心中暗戀著貞。婚後，貞多次勸寶收山，但未被接納，因而黯然離去。時寶勢力漸大，引致坤嫉妒，設計陷害寶和明，寶再度入獄。寶出獄後重遇貞，為將功贖罪，他提供一切數據，將坤繩之於法。寶最後能否洗心革面，重新做人？貞與他會否破鏡重圓呢？",
+    "popularity": 6.6598,
+    "poster_path": "/mE5d9hFZxeqFW6kOWiyWWtx4a1Q.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-10-16",
+        "episode_count": 20,
+        "id": 162495,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/pPAIoqGO92IouHkHOQsCwQr7jAU.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 20519,
+          "known_for_department": "Acting",
+          "name": "任達華",
+          "original_name": "任達華",
+          "popularity": 6.2597,
+          "profile_path": "/eilxjMhfobctnzZ0kBcFmnqtFyd.jpg",
+          "character": "",
+          "credit_id": "5fa6596fffc9de003d8840fc",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090949,
+          "known_for_department": "Acting",
+          "name": "溫兆倫",
+          "original_name": "溫兆倫",
+          "popularity": 1.9585,
+          "profile_path": "/8G36AAt6fAS4CupaFKYnDNFsBtX.jpg",
+          "character": "",
+          "credit_id": "5fa6597f3a340b0041bf961f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "",
+          "credit_id": "5fa6598fdf857c003e516660",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 87945,
+          "known_for_department": "Acting",
+          "name": "藍潔瑛",
+          "original_name": "藍潔瑛",
+          "popularity": 1.9724,
+          "profile_path": "/tqJ5ALlLY6AGsbQrVuptyzFvhXO.jpg",
+          "character": "",
+          "credit_id": "5fa6599d8c7b0f003e76cde5",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 227782,
+          "known_for_department": "Acting",
+          "name": "梁家仁",
+          "original_name": "梁家仁",
+          "popularity": 3.6553,
+          "profile_path": "/541tNiNCEGnfjTqQPC9QNiSAsmZ.jpg",
+          "character": "",
+          "credit_id": "642cf09a0d2f5300b6cb7558",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1118407,
+          "known_for_department": "Acting",
+          "name": "劉錫明",
+          "original_name": "劉錫明",
+          "popularity": 1.5194,
+          "profile_path": "/8W7DzkYAK75tdTevSvY15pd3RZe.jpg",
+          "character": "",
+          "credit_id": "642cf0a2158c85012639fb27",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "",
+          "credit_id": "642cf0b4cca7de0103a9d2e5",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 66717,
+          "known_for_department": "Acting",
+          "name": "黃秋生",
+          "original_name": "黃秋生",
+          "popularity": 5.7061,
+          "profile_path": "/ijV0EFpwgWkRB7VRwKH7BpGkwTQ.jpg",
+          "character": "",
+          "credit_id": "642cf0bc2dffd800962da1dc",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "642cf11fcca7de0103a9d31b",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3432044,
+          "known_for_department": "Acting",
+          "name": "梁珊",
+          "original_name": "梁珊",
+          "popularity": 0.9898,
+          "profile_path": "/qighL7Wsot2JfVAceBRifLa522z.jpg",
+          "character": "",
+          "credit_id": "642cf13c158c85012639fb72",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175575,
+          "known_for_department": "Acting",
+          "name": "關朝聰",
+          "original_name": "關朝聰",
+          "popularity": 0.7179,
+          "profile_path": "/wZNFNkpNfqmdZa4cf5hC6OrUVOl.jpg",
+          "character": "",
+          "credit_id": "642cf14ecca7de00e0e11f25",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 127436,
+          "known_for_department": "Acting",
+          "name": "駱應鈞",
+          "original_name": "駱應鈞",
+          "popularity": 2.9872,
+          "profile_path": "/4tVJDVbhH9LNiubcGJ8qDYiQznh.jpg",
+          "character": "",
+          "credit_id": "642cf15554a8ac007753f8b7",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3767285,
+          "known_for_department": "Acting",
+          "name": "焦雄",
+          "original_name": "焦雄",
+          "popularity": 1.1096,
+          "profile_path": "/iXLJR1V3UuqMKbSixX5rq02wy5L.jpg",
+          "character": "",
+          "credit_id": "642cf1672dffd800f3fb8f1c",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552087,
+          "known_for_department": "Acting",
+          "name": "林韋辰",
+          "original_name": "林韋辰",
+          "popularity": 1.1204,
+          "profile_path": "/yqescWYne7BEDMn06hwRITMNJaQ.jpg",
+          "character": "",
+          "credit_id": "642cf17158361b00d338b860",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671097,
+          "known_for_department": "Acting",
+          "name": "黃成想",
+          "original_name": "黃成想",
+          "popularity": 0.6117,
+          "profile_path": "/tSLxGdqRsHBFErCJjZcF5JqDCCN.jpg",
+          "character": "",
+          "credit_id": "642cf17e6476540111d4a765",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134504,
+          "known_for_department": "Acting",
+          "name": "田青",
+          "original_name": "田青",
+          "popularity": 1.1557,
+          "profile_path": "/udgXCgkaf4VsQIxns0EtrlFP1RA.jpg",
+          "character": "",
+          "credit_id": "642cf18758361b009501221b",
+          "order": 15
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "WAR OF THE DRAGON",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "還我本色",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

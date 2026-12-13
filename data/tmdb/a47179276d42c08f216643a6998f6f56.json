@@ -1,0 +1,377 @@
+{
+  "canonical_series_id": 472,
+  "title": "萬水千山風雨情",
+  "english_title": "Love of A Forgotten Century",
+  "normalized_key": "萬水千山風雨情",
+  "md5": "a47179276d42c08f216643a6998f6f56",
+  "matched": true,
+  "query": "萬水千山風雨情",
+  "query_source": "title",
+  "tmdb_id": 130783,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7Sf5Y4lrlrzDpd38E2dPjeqDSrk.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 130783,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "萬水千山風雨情",
+        "overview": "《萬水千山風雨情》（英語：Love of A Forgotten Century）是一部於 2012 年拍攝制作，並在 2020 年播出的中國大陸民初劇。由鄭嘉穎及徐熙延領銜主演。劇集在於 1930 年代，九一八事變之後，中國抗日戰爭之事作為背景。講訴一間茶樓的老闆意外去世，二兒子誤殺大哥。",
+        "popularity": 5.0541,
+        "poster_path": "/ldc5txXotXJ9JrgBm1dGNCySnzL.jpg",
+        "first_air_date": "2020-09-28",
+        "softcore": false,
+        "name": "萬水千山風雨情",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/7Sf5Y4lrlrzDpd38E2dPjeqDSrk.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2020-09-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://m.weibo.cn/search?containerid=231522type%3D1%26t%3D10%26q%3D%23%E4%B8%87%E6%B0%B4%E5%8D%83%E5%B1%B1%E9%A3%8E%E9%9B%A8%E6%83%85%23&luicode=10000011&lfid=10080857b50ff9a65675ec8d9899470538bcfd_-_feed",
+    "id": 130783,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2021-04-19",
+    "last_episode_to_air": {
+      "id": 3124598,
+      "name": "第 30 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2021-04-19",
+      "episode_number": 30,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 60,
+      "season_number": 1,
+      "show_id": 130783,
+      "still_path": null
+    },
+    "name": "萬水千山風雨情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 30,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "萬水千山風雨情",
+    "overview": "《萬水千山風雨情》（英語：Love of A Forgotten Century）是一部於 2012 年拍攝制作，並在 2020 年播出的中國大陸民初劇。由鄭嘉穎及徐熙延領銜主演。劇集在於 1930 年代，九一八事變之後，中國抗日戰爭之事作為背景。講訴一間茶樓的老闆意外去世，二兒子誤殺大哥。",
+    "popularity": 5.0541,
+    "poster_path": "/ldc5txXotXJ9JrgBm1dGNCySnzL.jpg",
+    "production_companies": [
+      {
+        "id": 158958,
+        "logo_path": null,
+        "name": "上海星酷影视文化传播有限公司",
+        "origin_country": ""
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-09-28",
+        "episode_count": 30,
+        "id": 205161,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/6pH3UNBoSTMopG08vVPnOvw42oD.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1140044,
+          "known_for_department": "Acting",
+          "name": "鄭嘉穎",
+          "original_name": "鄭嘉穎",
+          "popularity": 2.0777,
+          "profile_path": "/rzT8YmWjBRbrfXii9is8uZAbiBQ.jpg",
+          "character": "杜雨樓",
+          "credit_id": "61154fc7f1759c0023776ad9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1183500,
+          "known_for_department": "Acting",
+          "name": "徐熙顏",
+          "original_name": "徐熙颜",
+          "popularity": 0.779,
+          "profile_path": "/6nJnZ7ieDJ3OfOSDgGMZBVRB6RJ.jpg",
+          "character": "夏方心",
+          "credit_id": "61154fde957e6d007341982b",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1910693,
+          "known_for_department": "Acting",
+          "name": "王詩槐",
+          "original_name": "Wang Shihuai",
+          "popularity": 0.8317,
+          "profile_path": "/eQgCdoyQq2vanJMN1MSqsCdzISY.jpg",
+          "character": "",
+          "credit_id": "643ff5b3dd471607c1813bc8",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2636707,
+          "known_for_department": "Acting",
+          "name": "李東霖",
+          "original_name": "Donglin Li",
+          "popularity": 0.4703,
+          "profile_path": "/zaLJ91HDXaSGxNr40SQf2JBlcKP.jpg",
+          "character": "",
+          "credit_id": "643ff5ba7e403d04b025a1e9",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1236265,
+          "known_for_department": "Acting",
+          "name": "戴春榮",
+          "original_name": "Dai Chunrong",
+          "popularity": 0.997,
+          "profile_path": "/dtY5OgDmUF35qy2nmtaPGaWHkk7.jpg",
+          "character": "",
+          "credit_id": "643ff5c2b0ba7e0527133196",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2716836,
+          "known_for_department": "Acting",
+          "name": "鄧英",
+          "original_name": "邓英",
+          "popularity": 0.8216,
+          "profile_path": "/s6odSFiL0rxocH1tAod9bPFzhuH.jpg",
+          "character": "",
+          "credit_id": "643ff5ca95665802fc01f8f1",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 554932,
+          "known_for_department": "Acting",
+          "name": "宋洋",
+          "original_name": "宋洋",
+          "popularity": 1.6148,
+          "profile_path": "/eVSUyv9a2ZiPUTrCV88aqADNmT0.jpg",
+          "character": "",
+          "credit_id": "643ff5d57e403d04b025a1ff",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2352840,
+          "known_for_department": "Acting",
+          "name": "張芷溪",
+          "original_name": "张芷溪",
+          "popularity": 1.421,
+          "profile_path": "/jlEJETevsRIhgWMCQ6dfeX63arK.jpg",
+          "character": "",
+          "credit_id": "643ff5db95665804de01f7bc",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2752841,
+          "known_for_department": "Acting",
+          "name": "李進榮",
+          "original_name": "李进荣",
+          "popularity": 1.233,
+          "profile_path": "/xitekjlcMFPIVl8OBISjw5WDvzW.jpg",
+          "character": "",
+          "credit_id": "643ff5e27e403d048425a1fb",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3768426,
+          "known_for_department": "Acting",
+          "name": "徐清風",
+          "original_name": "Simba",
+          "popularity": 0.1206,
+          "profile_path": "/z1WkIWLF3JRDCDxtG7txJjwGQJA.jpg",
+          "character": "",
+          "credit_id": "643ff5ebb0ba7e02fc13326e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3468496,
+          "known_for_department": "Acting",
+          "name": "施羽",
+          "original_name": "Shi Yu",
+          "popularity": 0.7002,
+          "profile_path": "/1KeUOdtoyKc7ZIRAL31icdNHq8b.jpg",
+          "character": "",
+          "credit_id": "643ff5f5dd471607c1813bdd",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 3916943,
+          "known_for_department": "Acting",
+          "name": "徐玉蘭",
+          "original_name": "徐玉兰",
+          "popularity": 0.0569,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "643ff603eb093205191e50b9",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3817360,
+          "known_for_department": "Acting",
+          "name": "王羽",
+          "original_name": "王正权",
+          "popularity": 0.5191,
+          "profile_path": "/nG3y5BGFQRuMoz0fSFb8R0f5GVl.jpg",
+          "character": "",
+          "credit_id": "643ff60add47160775813846",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784502,
+          "known_for_department": "Acting",
+          "name": "應昊茗",
+          "original_name": "应昊茗",
+          "popularity": 1.4031,
+          "profile_path": "/3j02iTQnCLugc9gFoXsYK6Fi929.jpg",
+          "character": "",
+          "credit_id": "643ff610dd4716075a813a22",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3993564,
+          "known_for_department": "Acting",
+          "name": "張晶",
+          "original_name": "张晶",
+          "popularity": 0.8241,
+          "profile_path": "/9aj3ByP0EdsqYk2H2r2jWsYKMxb.jpg",
+          "character": "",
+          "credit_id": "643ff61aeb0932049b1e4e44",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3854552,
+          "known_for_department": "Acting",
+          "name": "張如意",
+          "original_name": "张如意",
+          "popularity": 0.3758,
+          "profile_path": "/qggw1fmlCzsitqMjP4asRBRam9y.jpg",
+          "character": "",
+          "credit_id": "643ff62195665805320208f1",
+          "order": 15
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Love of A Forgotten Century",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

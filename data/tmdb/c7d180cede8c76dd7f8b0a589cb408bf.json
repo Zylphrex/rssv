@@ -1,0 +1,394 @@
+{
+  "canonical_series_id": 904,
+  "title": "性在有情",
+  "english_title": "Come With Me",
+  "normalized_key": "性在有情",
+  "md5": "c7d180cede8c76dd7f8b0a589cb408bf",
+  "matched": true,
+  "query": "性在有情",
+  "query_source": "title",
+  "tmdb_id": 109676,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zRUpIGMpYS7TxkOSamfXSRIHtYB.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 109676,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "性在有情",
+        "overview": "《性在有情》（Come With Me）是香港電視廣播有限公司拍攝制作的一部性喜劇電視劇，由張兆輝、陳敏之、沈震軒領銜主演，監制文偉鴻。陳敏之在劇中飾演一名性治療師，與張兆輝、沈震軒發生情愛糾葛。\n\n本劇 2014 年 11 月開機，2015 年播映。",
+        "popularity": 3.854,
+        "poster_path": "/cWPiCc9RyJc5xEc6bsMK6sGi0zd.jpg",
+        "first_air_date": "2016-09-09",
+        "softcore": false,
+        "name": "性在有情",
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/zRUpIGMpYS7TxkOSamfXSRIHtYB.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2016-09-09",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/comewithme0001_114108/Come-With-Me/",
+    "id": 109676,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2017-01-13",
+    "last_episode_to_air": {
+      "id": 2600942,
+      "name": "第 20 集",
+      "overview": "大雄向靜兒坦白得了暈血癥，靜兒不準他照顧女兒，並要接受認知行為治療。大雄向兄弟抱怨不能照顧女兒之苦，眾兄弟不勝其煩，帶他去野戰場欲以血腥治好他，結果令大雄病況加劇。靜兒召開家庭大會商討，想出可以制造場景，激發大雄的最大勇氣，克服恐懼。靜兒設局讓瑛敏擔當魔鬼褓母，大雄展示證據，責瑛敏想搶其女兒，可是大家都相信瑛敏。德基偷偷向大雄透露瑛敏的怪異行為，接著大雄得知瑛敏擄走女兒，慌忙趕去。大雄到達現場，只見前方發生交通意外，遍地流血傷者，鼓起勇氣克服恐懼，越過所有傷者後，突然有車子衝出來撞倒大雄。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2017-01-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 109676,
+      "still_path": null
+    },
+    "name": "性在有情",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "性在有情",
+    "overview": "《性在有情》（Come With Me）是香港電視廣播有限公司拍攝制作的一部性喜劇電視劇，由張兆輝、陳敏之、沈震軒領銜主演，監制文偉鴻。陳敏之在劇中飾演一名性治療師，與張兆輝、沈震軒發生情愛糾葛。\n\n本劇 2014 年 11 月開機，2015 年播映。",
+    "popularity": 3.854,
+    "poster_path": "/cWPiCc9RyJc5xEc6bsMK6sGi0zd.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2016-09-09",
+        "episode_count": 20,
+        "id": 162545,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/qxwvFFHFIaTavfof5Ig9wca0C2p.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "641980d0e004a600a025a1a3",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 994580,
+          "known_for_department": "Acting",
+          "name": "陳敏之",
+          "original_name": "陳敏之",
+          "popularity": 1.7467,
+          "profile_path": "/aIDl6WQnxqIyBFqakmYxfxm1Inp.jpg",
+          "character": "",
+          "credit_id": "641980f15690b50101639404",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 236195,
+          "known_for_department": "Acting",
+          "name": "江美儀",
+          "original_name": "江美儀",
+          "popularity": 1.7485,
+          "profile_path": "/8bN4miYaQ9YvqHedAah4bdHwZQB.jpg",
+          "character": "",
+          "credit_id": "641993ee0d5d8500f2d827f2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "",
+          "credit_id": "641993ff5690b5007a5601b0",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 579496,
+          "known_for_department": "Acting",
+          "name": "阮兆祥",
+          "original_name": "阮兆祥",
+          "popularity": 1.574,
+          "profile_path": "/9Ws35BMwo00MUOI53vCaLPhAdZ.jpg",
+          "character": "",
+          "credit_id": "641994140d5d85007b694897",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1629653,
+          "known_for_department": "Acting",
+          "name": "陳嘉佳",
+          "original_name": "陈嘉佳",
+          "popularity": 0.8025,
+          "profile_path": "/wxQOtUQ4tHTAALMDt8nRU8hlWEG.jpg",
+          "character": "",
+          "credit_id": "64199421e004a60081abb276",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 548053,
+          "known_for_department": "Acting",
+          "name": "羅蘭",
+          "original_name": "羅蘭",
+          "popularity": 4.9423,
+          "profile_path": "/fRKqfqmZgjfMdxoSQl5zZLsr4Bd.jpg",
+          "character": "",
+          "credit_id": "641997f2e74146007c836ce7",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1255467,
+          "known_for_department": "Acting",
+          "name": "王君馨",
+          "original_name": "王君馨",
+          "popularity": 0.9764,
+          "profile_path": "/2PsYpSJsnof2I7ncBMhd4m1hWta.jpg",
+          "character": "",
+          "credit_id": "6419980b0d5d85007b6949fc",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 226620,
+          "known_for_department": "Acting",
+          "name": "鍾景輝",
+          "original_name": "鍾景輝",
+          "popularity": 1.2623,
+          "profile_path": "/AdhedOfqMOC1wSTY66vNCRAStYR.jpg",
+          "character": "",
+          "credit_id": "641998155690b500d4026717",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3502196,
+          "known_for_department": "Acting",
+          "name": "沈卓盈",
+          "original_name": "沈卓盈",
+          "popularity": 0.566,
+          "profile_path": "/g7Ka5FW03y8iV8Y8G469WZPMfhP.jpg",
+          "character": "",
+          "credit_id": "643130441b729400d2b4ec7e",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1395247,
+          "known_for_department": "Acting",
+          "name": "盧宛茵",
+          "original_name": "盧宛茵",
+          "popularity": 1.5284,
+          "profile_path": "/i3xgUygPWn3TTFRpFwqTDmxM8T7.jpg",
+          "character": "",
+          "credit_id": "6431304b31032500e0dcb0f3",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3842976,
+          "known_for_department": "Acting",
+          "name": "楊瑞麟",
+          "original_name": "楊瑞麟",
+          "popularity": 0.7786,
+          "profile_path": "/5wPNL0IzgB7UROWEp76tYMbsn8E.jpg",
+          "character": "",
+          "credit_id": "643130ce31032500e0dcb11f",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1336683,
+          "known_for_department": "Acting",
+          "name": "魏惠文",
+          "original_name": "魏惠文",
+          "popularity": 0.7116,
+          "profile_path": "/43v6v9gNPRhgNUOaR9vOL3CpMFu.jpg",
+          "character": "",
+          "credit_id": "643130d61b729400d2b4ecda",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310286,
+          "known_for_department": "Acting",
+          "name": "孫慧雪",
+          "original_name": "孫慧雪",
+          "popularity": 0.871,
+          "profile_path": "/pKCf3iiNWN06ULjDNVaMmea7V9b.jpg",
+          "character": "",
+          "credit_id": "643130de1b72940094eb2498",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2183001,
+          "known_for_department": "Acting",
+          "name": "李忠希",
+          "original_name": "李忠希",
+          "popularity": 0.5222,
+          "profile_path": "/wpdmDUvtGiY9Rxjv0Hq9AcSPoj8.jpg",
+          "character": "",
+          "credit_id": "643130e79a643506f1b02b20",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3450480,
+          "known_for_department": "Acting",
+          "name": "祝文君",
+          "original_name": "祝文君",
+          "popularity": 0.7807,
+          "profile_path": "/3Vm1lCAP9cqfiwbGhNam6Xly6iO.jpg",
+          "character": "",
+          "credit_id": "643130efe92d830097c55485",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178950,
+          "known_for_department": "Acting",
+          "name": "梁舜燕",
+          "original_name": "梁舜燕",
+          "popularity": 1.4082,
+          "profile_path": "/n9tkHrLgvwahGmTI8vmmHJVTPGe.jpg",
+          "character": "",
+          "credit_id": "643130f631032501036ec778",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "643131196dea3a0096dbfd8e",
+          "order": 17
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

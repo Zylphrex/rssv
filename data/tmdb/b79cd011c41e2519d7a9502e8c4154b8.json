@@ -1,0 +1,293 @@
+{
+  "canonical_series_id": 923,
+  "title": "尖子攻略",
+  "english_title": "Your Class or Mine",
+  "normalized_key": "尖子攻略",
+  "md5": "b79cd011c41e2519d7a9502e8c4154b8",
+  "matched": true,
+  "query": "尖子攻略",
+  "query_source": "title",
+  "tmdb_id": 7698,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cMcZU1N5Y0tDYY1OqeP0b0nIpsL.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 7698,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "尖子攻略",
+        "overview": "彭錦秋是個投機主義者，因一次出錯，令他遇上生意失敗，變成一無所有。他認識一位曾幫他走水貨的青年聯長勝，長勝現為一支剛從丙組升為乙組的神奇球隊內當兼職球員。錦秋由此得知球隊贊助人程國柱正準備與國際品牌籤約，並用這支球隊做亞洲地區廣告代言人。\n\n錦秋認定這是千載難逢的翻身機會，於是假扮超級球迷，欺騙球隊班主兼教練樊大偉得以做球隊營運總監。",
+        "popularity": 6.133,
+        "poster_path": "/gTnV49151XoXm9kWsGYPDKVmRuW.jpg",
+        "first_air_date": "2008-08-25",
+        "softcore": false,
+        "name": "尖子攻略",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/cMcZU1N5Y0tDYY1OqeP0b0nIpsL.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "2008-08-25",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/yourclassormine0001_114139/Your-Class-Or-Mine/",
+    "id": 7698,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2008-09-19",
+    "last_episode_to_air": {
+      "id": 1991034,
+      "name": "錦秋拼博力挽狂瀾",
+      "overview": "（大結局）「基謹精神」與柱的球隊比賽；秋自薦落場，更為博罰球受傷，單自告奮勇上場比賽；最終「基謹精神」勝出成為甲組球隊。黑社會中人到茶餐廳找豪麻煩，原來豪前手下烏蠅在外四出惹事。奔無辜被打傷手，豪忍無可忍下與蠅劃清界線。柱在酒吧買醉時遇上蠅，柱酒後胡言要補習社消失，蠅信以為真收下金錢後到補習社放火。冬與偉指秋喜歡勵，秋決心自拍錄像向勵表白，勵感動又心甜。三寶與勝到補習社温習，秋亦回到補習社找勵，不約而同發現有人放火；蠅挾持秋後，把眾人綁起。秋與蠅糾纏間秋受傷昏迷。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2008-09-19",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 7698,
+      "still_path": null
+    },
+    "name": "尖子攻略",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "尖子攻略",
+    "overview": "彭錦秋是個投機主義者，因一次出錯，令他遇上生意失敗，變成一無所有。他認識一位曾幫他走水貨的青年聯長勝，長勝現為一支剛從丙組升為乙組的神奇球隊內當兼職球員。錦秋由此得知球隊贊助人程國柱正準備與國際品牌籤約，並用這支球隊做亞洲地區廣告代言人。\n\n錦秋認定這是千載難逢的翻身機會，於是假扮超級球迷，欺騙球隊班主兼教練樊大偉得以做球隊營運總監。",
+    "popularity": 6.133,
+    "poster_path": "/gTnV49151XoXm9kWsGYPDKVmRuW.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2008-08-25",
+        "episode_count": 20,
+        "id": 17861,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/fjac8j4msQ04anFaMQeBYkJ9OPh.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "Pang Kam-Chau",
+          "credit_id": "52578dbb760ee36aaa6a1d9c",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "Kelly Yim Ka-Lai",
+          "credit_id": "52578dbb760ee36aaa6a1dbc",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140479,
+          "known_for_department": "Acting",
+          "name": "郭政鴻",
+          "original_name": "郭政鴻",
+          "popularity": 1.5683,
+          "profile_path": "/cFypay2ZkDNThKVgpighp9msAfk.jpg",
+          "character": "Jason Ching Kwok-Chu",
+          "credit_id": "52578dbb760ee36aaa6a1dac",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Fan Dai-Wai",
+          "credit_id": "52578dbb760ee36aaa6a1dcc",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 237032,
+          "known_for_department": "Acting",
+          "name": "羅子溢",
+          "original_name": "羅子溢",
+          "popularity": 1.6673,
+          "profile_path": "/46mQOTy6vMPpZNaHnQ0gplEMFEp.jpg",
+          "character": "Fan Pui-Tung",
+          "credit_id": "5dd73fc8b5bc210016c27a72",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "Chan Lik-Ban",
+          "credit_id": "5dd73fd37a3c520015f14f79",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1233365,
+          "known_for_department": "Acting",
+          "name": "羅敏莊",
+          "original_name": "羅敏莊",
+          "popularity": 0.7986,
+          "profile_path": "/7adlBu98duQrsYe7MfJ8AAt9WMf.jpg",
+          "character": "Amanda Ko Ah-Hin",
+          "credit_id": "5dd7402b7a3c520018f13143",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "Ching Chun-Hing",
+          "credit_id": "5dd73fee8566d200131eacbb",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1690917,
+          "known_for_department": "Acting",
+          "name": "王浩信",
+          "original_name": "王浩信",
+          "popularity": 1.7355,
+          "profile_path": "/tjV6ap01OzpQZq4Wzi42nXQ3aBX.jpg",
+          "character": "Benny Ching Kwok-Ho",
+          "credit_id": "5dd73ffe3faba00019f7f58d",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Sun Man-Kwan",
+          "credit_id": "52578dbb760ee36aaa6a1ddc",
+          "order": 9
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/04gqww1",
+      "freebase_id": "/en/your_class_or_mine",
+      "tvdb_id": 88831,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Your Class or Mine",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

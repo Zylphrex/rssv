@@ -1,0 +1,461 @@
+{
+  "canonical_series_id": 885,
+  "title": "神劍魔刀",
+  "english_title": "The Blood - Stained Intrigue",
+  "normalized_key": "神劍魔刀",
+  "md5": "62e85bf66d6f089b3c67f9d8f2baa0f0",
+  "matched": true,
+  "query": "神劍魔刀",
+  "query_source": "title",
+  "tmdb_id": 108078,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yJFnMgJ5UkvSgCDVFi6ui8cdGby.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 108078,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "神劍魔刀",
+        "overview": "講述了白奉天夫婦被誣陷殺害四大正派掌門後，全家被屠，倖存的三子女白玉瑛、白展文、白展武各遭遇奇遇並最終得報家仇的故事。這部用嶄新手法表達的傳統武俠劇，懸疑曲折，扣人心絃，武打激烈，奇趣熱鬧，場面壯觀，寫出了人性醜惡，歪曲是非，權力鬥爭種種陰暗面。",
+        "popularity": 7.2257,
+        "poster_path": "/f1cZ5BTdQW7Z18t9ylyEvJHKNpi.jpg",
+        "first_air_date": "1986-08-11",
+        "softcore": false,
+        "name": "神劍魔刀",
+        "vote_average": 10.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yJFnMgJ5UkvSgCDVFi6ui8cdGby.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1986-08-11",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      },
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thebloodstainedintrigue_102870/The-Blood-Stained-Intrigue/",
+    "id": 108078,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1986-10-03",
+    "last_episode_to_air": {
+      "id": 3191439,
+      "name": "展文展武惡鬥鎮宇",
+      "overview": "與不凡火拼，竟發現不凡亦是活死人，眾人雖終將不凡打倒，搶回玉瑛，但已耗盡力氣，時鎮宇持神劍出現，欲殺眾人，楚君帶眾人進入地道乘鐵兜返回洪家逃走，鎮宇亦乘鐵兜加以追趕，眾人在地道內惡鬥，險象橫生，幸諸葛靜機智過人，展文等終於逃脱。眾人逃離洪家，玉瑛傷重而死，臨終囑咐諸葛靜好好照顧上官逸，二人感動不已。玉瑛之死，更激發起文、武報仇之心，終合力練成伏魔心法，成功地控制魔刀。新聖君即位當日，展文等當眾揭穿不凡乃活死人及鎮宇之奸計，鎮宇老羞成怒，直認一切，文、武以魔刀力拼鎮宇之神劍，文、武不敵，眾人唯撤退，鎮宇將楚君捉回。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1986-10-03",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 108078,
+      "still_path": null
+    },
+    "name": "神劍魔刀",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "神劍魔刀",
+    "overview": "講述了白奉天夫婦被誣陷殺害四大正派掌門後，全家被屠，倖存的三子女白玉瑛、白展文、白展武各遭遇奇遇並最終得報家仇的故事。這部用嶄新手法表達的傳統武俠劇，懸疑曲折，扣人心絃，武打激烈，奇趣熱鬧，場面壯觀，寫出了人性醜惡，歪曲是非，權力鬥爭種種陰暗面。",
+    "popularity": 7.2257,
+    "poster_path": "/f1cZ5BTdQW7Z18t9ylyEvJHKNpi.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1986-08-11",
+        "episode_count": 40,
+        "id": 160104,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/buhe1OqLTcUHNoaSgquv6Ihjhv.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1365933,
+          "known_for_department": "Acting",
+          "name": "歐瑞偉",
+          "original_name": "歐瑞偉",
+          "popularity": 1.6484,
+          "profile_path": "/67TWZynh4dEKpWX4J80QDBOfaT9.jpg",
+          "character": "",
+          "credit_id": "621b501efd6fa1001a37d756",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2536073,
+          "known_for_department": "Acting",
+          "name": "吳茜薇",
+          "original_name": "吳茜薇",
+          "popularity": 0.7758,
+          "profile_path": "/eKbBRlqlIuurWVPIWMTDyrsP5IH.jpg",
+          "character": "",
+          "credit_id": "621b50377776f0006c2e538e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2495153,
+          "known_for_department": "Acting",
+          "name": "容惠雯",
+          "original_name": "Yung Wai-Man",
+          "popularity": 0.6117,
+          "profile_path": "/gAtdT15Hxyyxp1378Owh6Ki3Eh0.jpg",
+          "character": "",
+          "credit_id": "621b505cbbcae00066416f28",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1374601,
+          "known_for_department": "Acting",
+          "name": "黎漢持",
+          "original_name": "黎漢持",
+          "popularity": 1.2274,
+          "profile_path": "/c72zuZdBwkmejCruFh28IgyxBJH.jpg",
+          "character": "",
+          "credit_id": "621b506c9824c8001c47d588",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2909515,
+          "known_for_department": "Acting",
+          "name": "黃韻材",
+          "original_name": "黃韻材",
+          "popularity": 1.7735,
+          "profile_path": "/nDqDIDe7vo22vB5mFPydQPTZY7d.jpg",
+          "character": "",
+          "credit_id": "621b5076d18572001df166e3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 10885,
+          "known_for_department": "Acting",
+          "name": "曾江",
+          "original_name": "曾江",
+          "popularity": 5.1832,
+          "profile_path": "/nqlO9OTaqPA38fEmWont8n6spms.jpg",
+          "character": "",
+          "credit_id": "621b508e297338001b1ef22b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "卓不凡",
+          "credit_id": "621b50af27d9cc0042b72736",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2820894,
+          "known_for_department": "Acting",
+          "name": "蔡嘉利",
+          "original_name": "Carrie Choi",
+          "popularity": 0.5254,
+          "profile_path": "/wswxKivvljvlcTLTEwpa0zzQftu.jpg",
+          "character": "",
+          "credit_id": "64340d53310325009a224bbe",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2820880,
+          "known_for_department": "Acting",
+          "name": "王敏明",
+          "original_name": "Stella Wong",
+          "popularity": 0.2828,
+          "profile_path": "/uakqdrCrld5sCMCOIpeCXIFjBjs.jpg",
+          "character": "",
+          "credit_id": "64340d68391b9c11e14926b0",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1178955,
+          "known_for_department": "Acting",
+          "name": "呂有慧",
+          "original_name": "呂有慧",
+          "popularity": 1.4505,
+          "profile_path": "/uoqoJmvFeIgQkMKBYy9G04IuclA.jpg",
+          "character": "",
+          "credit_id": "64340d73e92d8300f46d9019",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1711713,
+          "known_for_department": "Directing",
+          "name": "梁鴻華",
+          "original_name": "梁鴻華",
+          "popularity": 1.5009,
+          "profile_path": "/nlPVD0iGDwXE9S27I6To3MsuAUx.jpg",
+          "character": "",
+          "credit_id": "64340d793103250077295baf",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1601438,
+          "known_for_department": "Acting",
+          "name": "李龍基",
+          "original_name": "李龍基",
+          "popularity": 1.3775,
+          "profile_path": "/dyxfsOIDRq3n8PozBbDNwv55avf.jpg",
+          "character": "",
+          "credit_id": "64340d7f6dea3a00b54ffe38",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 87733,
+          "known_for_department": "Acting",
+          "name": "秦沛",
+          "original_name": "秦沛",
+          "popularity": 4.4008,
+          "profile_path": "/lsxGuBaBPmKu1yj9qcHzvLq5SGH.jpg",
+          "character": "",
+          "credit_id": "64340d85ec455200b5811f7c",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1188820,
+          "known_for_department": "Acting",
+          "name": "仙杜拉",
+          "original_name": "仙杜拉",
+          "popularity": 0.7518,
+          "profile_path": "/ApFrMYIMy2CGnpor5Fq3w2mRPQL.jpg",
+          "character": "",
+          "credit_id": "64340d8bec455201128131b3",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3971206,
+          "known_for_department": "Acting",
+          "name": "梁潔華",
+          "original_name": "Kit-wah Leung",
+          "popularity": 0.5598,
+          "profile_path": "/40FpOBZTXP8g0lhujARoZNZr4Iv.jpg",
+          "character": "",
+          "credit_id": "64340d92391b9c11e14926c9",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 56804,
+          "known_for_department": "Acting",
+          "name": "劉兆銘",
+          "original_name": "劉兆銘",
+          "popularity": 3.009,
+          "profile_path": "/qYtz9B0AwTSIJmObwCeZPYIGmcO.jpg",
+          "character": "",
+          "credit_id": "64340d986dea3a0112e55acc",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "",
+          "credit_id": "64340d9f1f98d102a62be344",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "64340da5e92d8300b6e5aaff",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1213165,
+          "known_for_department": "Acting",
+          "name": "江毅",
+          "original_name": "江毅",
+          "popularity": 1.8637,
+          "profile_path": "/5pCaUX7JGAh90kSie3EPGNHmcgM.jpg",
+          "character": "",
+          "credit_id": "64340dae3103250126983d63",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1195555,
+          "known_for_department": "Acting",
+          "name": "麥皓為",
+          "original_name": "麥皓為",
+          "popularity": 1.0146,
+          "profile_path": "/eVYZug66YVxNXZOzVWfhvjUYGGX.jpg",
+          "character": "",
+          "credit_id": "64340dbb31032501036ff324",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1269703,
+          "known_for_department": "Acting",
+          "name": "白文彪",
+          "original_name": "Pak Man-Biu",
+          "popularity": 0.8101,
+          "profile_path": "/ixO8Hx8gw1rudEqt5t3wZq4nGgY.jpg",
+          "character": "",
+          "credit_id": "64340dc0391b9c11e14926e2",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1909517,
+          "known_for_department": "Acting",
+          "name": "區嶽",
+          "original_name": "區嶽",
+          "popularity": 0.2379,
+          "profile_path": "/j8BF2v3JvgGfoMmFnqxyGda96Hu.jpg",
+          "character": "",
+          "credit_id": "64340dcd310325009a224c08",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70437,
+          "known_for_department": "Acting",
+          "name": "吳孟達",
+          "original_name": "吳孟達",
+          "popularity": 5.0716,
+          "profile_path": "/3c2rDkLmuJnRo00ObM4K82plqZO.jpg",
+          "character": "",
+          "credit_id": "64340dd431032500e0ddc83f",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

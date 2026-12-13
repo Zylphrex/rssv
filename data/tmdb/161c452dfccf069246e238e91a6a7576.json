@@ -1,0 +1,291 @@
+{
+  "canonical_series_id": 346,
+  "title": "我和僵尸有个约会 3",
+  "english_title": "My Date With A Vampire III",
+  "normalized_key": "我和僵尸有个约会3",
+  "md5": "161c452dfccf069246e238e91a6a7576",
+  "matched": true,
+  "query": "我和僵尸有个约会 3",
+  "query_source": "title",
+  "tmdb_id": 291141,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5cYvuNeyGPEh8l2OlEW5ca0uUXu.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 291141,
+        "origin_country": [
+          "CN",
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "我和殭屍有個約會3：永恆國度",
+        "overview": "自公元 2001 年，況天佑（尹天照飾）、馬小玲（萬綺雯飾）和他們的一班好友成功阻止女媧滅世危機後，世人度過了三年和平的日子。然而世上最後一個女神瑤池聖母（陳煒飾）為了重投人王伏羲（鄭浩南飾) 的懷抱，竟以紅雪病毒將整個盤古滅族。天佑更是身受病毒之苦，小玲因而回到宋朝，尋找天佑前世。為了拯救生死未卜的天佑，小玲孤注一擲地踏上了徵程。當天佑出現與小玲重逢時，命運卻再次捉弄世人。聖母、人王二人因為命運與憎恨決定開戰，馬小玲、況天佑又再次肩負起救世的重任。\n\n由香港亞洲電視推出的自制劇集《我和僵屍有個約會》共三部，自 1998 年推出第一輯，以新鮮的題材深受年輕人愛戴，掀翻“僵屍”熱潮。本系列劇集融合驚悚、激情、浪漫、靈異、特技等元素，一改以往僵屍片中的形象，開拓出港劇未曾踏足的領域，深受各地觀眾的歡迎。",
+        "popularity": 2.5654,
+        "poster_path": "/nbMMQ39kvdNCsCl0938iLOMpg40.jpg",
+        "first_air_date": "2004-10-25",
+        "softcore": false,
+        "name": "我和殭屍有個約會3：永恆國度",
+        "vote_average": 7.0,
+        "vote_count": 3
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/5cYvuNeyGPEh8l2OlEW5ca0uUXu.jpg",
+    "created_by": [
+      {
+        "id": 134183,
+        "credit_id": "681eb3c35e0477a6415a1fd3",
+        "name": "陳十三",
+        "original_name": "陳十三",
+        "gender": 2,
+        "profile_path": "/cSVBVELNFoiCPb2AejzMe0wudK.jpg"
+      },
+      {
+        "id": 2306825,
+        "credit_id": "681eb3db323ba67fdd863565",
+        "name": "梁立人",
+        "original_name": "Leung Lap-Yan",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2004-10-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "",
+    "id": 291141,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2004-11-03",
+    "last_episode_to_air": {
+      "id": 6221737,
+      "name": "第 8 集",
+      "overview": "天涯終於勸服小玲、天佑出戰，同時亦消失，眾人對天涯的記憶全失，小玲亦變回常人，不再是僵屍。人王、聖母開戰，世界陷於毀滅，不破、毛憂、大 r、Kary、小虎阻止二人開戰，眾人兇險時，小玲、天佑終於趕來，與眾並肩作戰。無淚賣身給狼魔，與不能自控的 Mr.X 作殊死一戰。無淚不願殺傷 Mr.X，自傷其身，倒在 Mr.X 懷中，沒有知覺，Mr.X 悲痛不已。大 r、Kary 率先犧牲，眾人大為憤慨，決定幫人王對付聖母。聖母被眾人圍攻，激憤莫名，發動病毒，幸而箭頭與當年宋金軍兵的亡靈及時出現，化成新的神龍，幫助小玲消滅病毒。最後人王射出伏羲箭，聖母重傷悲憤逃脱，眾人正欲追殺聖母之時，人王卻忽然挾持小虎，阻止眾人追趕聖母，眾人驚愕。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2004-11-03",
+      "episode_number": 8,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 291141,
+      "still_path": null
+    },
+    "name": "我和殭屍有個約會3：永恆國度",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 461,
+        "logo_path": "/94NJxCdLsn1tMd4EHiJPv2iUODt.png",
+        "name": "ATV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "我和殭屍有個約會3：永恆國度",
+    "overview": "自公元 2001 年，況天佑（尹天照飾）、馬小玲（萬綺雯飾）和他們的一班好友成功阻止女媧滅世危機後，世人度過了三年和平的日子。然而世上最後一個女神瑤池聖母（陳煒飾）為了重投人王伏羲（鄭浩南飾) 的懷抱，竟以紅雪病毒將整個盤古滅族。天佑更是身受病毒之苦，小玲因而回到宋朝，尋找天佑前世。為了拯救生死未卜的天佑，小玲孤注一擲地踏上了徵程。當天佑出現與小玲重逢時，命運卻再次捉弄世人。聖母、人王二人因為命運與憎恨決定開戰，馬小玲、況天佑又再次肩負起救世的重任。\n\n由香港亞洲電視推出的自制劇集《我和僵屍有個約會》共三部，自 1998 年推出第一輯，以新鮮的題材深受年輕人愛戴，掀翻“僵屍”熱潮。本系列劇集融合驚悚、激情、浪漫、靈異、特技等元素，一改以往僵屍片中的形象，開拓出港劇未曾踏足的領域，深受各地觀眾的歡迎。",
+    "popularity": 2.5654,
+    "poster_path": "/nbMMQ39kvdNCsCl0938iLOMpg40.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2004-10-25",
+        "episode_count": 8,
+        "id": 455761,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 3,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247371,
+          "known_for_department": "Acting",
+          "name": "尹天照",
+          "original_name": "尹天照",
+          "popularity": 1.4941,
+          "profile_path": "/eAygXJjiT3icxWdqyArHkkINsRr.jpg",
+          "character": "况天佑",
+          "credit_id": "681eb45959c38675ddad8729",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1191930,
+          "known_for_department": "Acting",
+          "name": "萬綺雯",
+          "original_name": "萬綺雯",
+          "popularity": 1.9404,
+          "profile_path": "/psgy9zBVkitGqsUWxU3HDXVs8LL.jpg",
+          "character": "马小玲",
+          "credit_id": "681eb47eacdd4e2fe373857d",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1247365,
+          "known_for_department": "Acting",
+          "name": "陳啟泰",
+          "original_name": "陳啟泰",
+          "popularity": 1.2351,
+          "profile_path": "/jbFYsinUPOAEsM11MypJsnH0g2R.jpg",
+          "character": "完颜不破",
+          "credit_id": "681eb4892186d5ae7ead870b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 112982,
+          "known_for_department": "Acting",
+          "name": "張文慈",
+          "original_name": "張文慈",
+          "popularity": 1.4573,
+          "profile_path": "/zGQaw0rNrOD6YYxI6HShVw4OidL.jpg",
+          "character": "完颜无泪",
+          "credit_id": "681eb4922521a7fafb7e7156",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1139045,
+          "known_for_department": "Acting",
+          "name": "吳廷燁",
+          "original_name": "吳廷燁",
+          "popularity": 1.516,
+          "profile_path": "/m5xPhFT6li4ZasJzVAZAgBWnPw3.jpg",
+          "character": "Mr.X",
+          "credit_id": "681eb49f97a5e2ce612d0ee3",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1021936,
+          "known_for_department": "Acting",
+          "name": "陳煒",
+          "original_name": "陳煒",
+          "popularity": 1.8299,
+          "profile_path": "/pLJfbppkOOYV7QZdA5U3euD3cA9.jpg",
+          "character": "瑶池圣母",
+          "credit_id": "681eb4aa2521a7fafb7e7159",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65197,
+          "known_for_department": "Acting",
+          "name": "鄭浩南",
+          "original_name": "鄭浩南",
+          "popularity": 2.2524,
+          "profile_path": "/bBL0SIcLDoytkoLCoMAUH2aBEf.jpg",
+          "character": "人王伏羲",
+          "credit_id": "681eb4b5a9d34f77027e7111",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1176155,
+          "known_for_department": "Acting",
+          "name": "陳保元",
+          "original_name": "陳保元",
+          "popularity": 0.6817,
+          "profile_path": "/h1eJXyiJPG2DAQWGhbrW2V2tHSd.jpg",
+          "character": "马小虎",
+          "credit_id": "681eb4c054d4f803507e7111",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 118352,
+          "known_for_department": "Acting",
+          "name": "劉以達",
+          "original_name": "劉以達",
+          "popularity": 1.374,
+          "profile_path": "/mhuULSAWeZO45rjZnFVltvmJfzg.jpg",
+          "character": "马大龙",
+          "credit_id": "681eb4cf68736a23834b392e",
+          "order": 8
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "我和僵尸有个约会3：永恒国度",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": [
+        {
+          "descriptors": [],
+          "iso_3166_1": "SG",
+          "rating": "PG13"
+        }
+      ]
+    }
+  }
+}

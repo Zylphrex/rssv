@@ -1,0 +1,269 @@
+{
+  "canonical_series_id": 473,
+  "title": "熟女強人",
+  "english_title": "Iron Ladies",
+  "normalized_key": "熟女強人",
+  "md5": "03053fdbe8c89a5527e081ed3bfd9375",
+  "matched": true,
+  "query": "熟女強人",
+  "query_source": "title",
+  "tmdb_id": 111348,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8xKOE0NmUxRXrJz0pQnr8vxAfMk.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 111348,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "熟女強人",
+        "overview": "人稱教主魏辰晞（吳家麗），是一個時尚女性，十多年前是名模，之後轉戰商界，一樣長袖善舞，事業成功。雖然轉型，依然是潮流教主，也是一眾追隨者的人生導師。每個月她都會為眾姊妹籌辦活動，每次都有一個特定主題，美食品酒、或討論攝影，甚至請來裸男作繪畫模特兒，此聚會風雨不改，姊妹們一起分享生活感受、分享品味、感情及人生。",
+        "popularity": 4.0626,
+        "poster_path": "/isyBBJEcBCK9jgoOsyvOHNSQaP7.jpg",
+        "first_air_date": "2020-09-28",
+        "softcore": false,
+        "name": "熟女強人",
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8xKOE0NmUxRXrJz0pQnr8vxAfMk.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      60
+    ],
+    "first_air_date": "2020-09-28",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/iron-ladies",
+    "id": 111348,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-10-23",
+    "last_episode_to_air": {
+      "id": 2475686,
+      "name": "暢飲歡聚",
+      "overview": "正當辰晞躊躕間，浩天突然回港，帶了一個希望給辰晞…… 警方至辰晞家調查張祥欺詐，浩天甚為關注，處處維護，並向警方提供有關張祥行蹤的資料。辰晞受張祥事拖累，甚感疲倦，決意賣屋離開香港過一個長假！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-10-23",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 111348,
+      "still_path": "/29h26vFvALsVlSaRkfJsRywBMsY.jpg"
+    },
+    "name": "熟女強人",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "熟女強人",
+    "overview": "人稱教主魏辰晞（吳家麗），是一個時尚女性，十多年前是名模，之後轉戰商界，一樣長袖善舞，事業成功。雖然轉型，依然是潮流教主，也是一眾追隨者的人生導師。每個月她都會為眾姊妹籌辦活動，每次都有一個特定主題，美食品酒、或討論攝影，甚至請來裸男作繪畫模特兒，此聚會風雨不改，姊妹們一起分享生活感受、分享品味、感情及人生。",
+    "popularity": 4.0626,
+    "poster_path": "/isyBBJEcBCK9jgoOsyvOHNSQaP7.jpg",
+    "production_companies": [
+      {
+        "id": 96521,
+        "logo_path": "/bIEruVnJ4g5WInPb0zEQF8nJNQt.png",
+        "name": "ViuTV",
+        "origin_country": ""
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-09-26",
+        "episode_count": 1,
+        "id": 166631,
+        "name": "特別篇",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 0,
+        "vote_average": 0.0
+      },
+      {
+        "air_date": "2020-09-28",
+        "episode_count": 20,
+        "id": 165362,
+        "name": "第 1 季",
+        "overview": "人稱教主魏辰晞（吳家麗），是一個時尚女性，十多年前是名模，之後轉戰商界，一樣長袖善舞，事業成功。雖然轉型，依然是潮流教主，也是一眾追隨者的人生導師。每個月她都會為眾姊妹籌辦活動，每次都有一個特定主題，美食品酒、或討論攝影，甚至請來裸男作繪畫模特兒，此聚會風雨不改，姊妹們一起分享生活感受、分享品味、感情及人生。",
+        "poster_path": "/jucx1QlOBjbHOijyBSKCO3UHuu0.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 109301,
+          "known_for_department": "Acting",
+          "name": "吳家麗",
+          "original_name": "吳家麗",
+          "popularity": 2.6136,
+          "profile_path": "/qLyGOZWhRCntGJDNYH9YErfPqec.jpg",
+          "character": "",
+          "credit_id": "68dd445706dc807f58e1d805",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 938251,
+          "known_for_department": "Acting",
+          "name": "胡杏兒",
+          "original_name": "胡杏兒",
+          "popularity": 1.6963,
+          "profile_path": "/WiF0XzHtSuwFyOS5NkGiYHT7y6.jpg",
+          "character": "",
+          "credit_id": "68dd4460358e0cdcdb531901",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 932680,
+          "known_for_department": "Acting",
+          "name": "吳千語",
+          "original_name": "吳千語",
+          "popularity": 1.6308,
+          "profile_path": "/6u97Dg9BNNQxd8ih7FrwW1pyobv.jpg",
+          "character": "",
+          "credit_id": "68dd4468bd6f2ac689b42712",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3502196,
+          "known_for_department": "Acting",
+          "name": "沈卓盈",
+          "original_name": "沈卓盈",
+          "popularity": 0.566,
+          "profile_path": "/g7Ka5FW03y8iV8Y8G469WZPMfhP.jpg",
+          "character": "",
+          "credit_id": "68dd446fdfa796eac8bb1b82",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 127437,
+          "known_for_department": "Acting",
+          "name": "陸詩韻",
+          "original_name": "陸詩韻",
+          "popularity": 0.4983,
+          "profile_path": "/xZXEuc1hhQHMudOBnErxIGmTCsP.jpg",
+          "character": "",
+          "credit_id": "68dd447a487421c8cb38ce36",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1156587,
+          "known_for_department": "Acting",
+          "name": "何佩瑜",
+          "original_name": "何佩瑜",
+          "popularity": 1.4817,
+          "profile_path": "/cDwvElqtOFLfzLfqzH09gHLVBzE.jpg",
+          "character": "",
+          "credit_id": "68dd44825f0a94b17c38cda7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3439868,
+          "known_for_department": "Acting",
+          "name": "曾樂彤",
+          "original_name": "曾樂彤",
+          "popularity": 0.3414,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68dd448bfc18143c40b9b245",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 390465,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Iron Ladies",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "The Age of Green Lady",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

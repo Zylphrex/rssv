@@ -1,0 +1,360 @@
+{
+  "canonical_series_id": 416,
+  "title": "美麗戰場",
+  "english_title": "The Beauty Of War",
+  "normalized_key": "美麗戰場",
+  "md5": "c12f02ea4237d231f502a5b509bda3c6",
+  "matched": true,
+  "query": "美麗戰場",
+  "query_source": "title",
+  "tmdb_id": 210115,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/95bxS8RmWY5JcI3UWuElHLMMuPN.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 210115,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "美麗戰場",
+        "overview": "鍾家寶、林小美、李靜兒三個姊妹情深，畢業後因不同緣故而逐漸各散東西。家寶被小美私下提名參加雜誌的校花選舉，最終脱穎而出後獲金牌經理人王一言招攬；一言鼓勵家寶參選香港小姐，但遭同屆佳麗兼繼妹鍾家琪惡意陷害……家寶及後成功踏進娛樂圈這個「戰場」，並結識到富豪之子龐振宇。二人共諧聯理後，家寶躋身另一個豪門「戰場」，更與兩位姊妹漸行漸遠，讓她們彼此走遠的，究竟是妒忌、尊嚴、財勢，還是其他？",
+        "popularity": 4.713,
+        "poster_path": "/2tvD6gpeJ1AjzqHp549oIRZMN2s.jpg",
+        "first_air_date": "2022-10-03",
+        "softcore": false,
+        "name": "美麗戰場",
+        "vote_average": 5.2,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/95bxS8RmWY5JcI3UWuElHLMMuPN.jpg",
+    "created_by": [
+      {
+        "id": 146083,
+        "credit_id": "632048e067dcc9007afb7731",
+        "name": "葉念琛",
+        "original_name": "葉念琛",
+        "gender": 2,
+        "profile_path": "/us6xkotkMTR1KlUcqqXMisGsCXz.jpg"
+      }
+    ],
+    "episode_run_time": [
+      43
+    ],
+    "first_air_date": "2022-10-03",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thebeautyofwar_136721/The-Beauty-Of-War/",
+    "id": 210115,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-10-28",
+    "last_episode_to_air": {
+      "id": 3985258,
+      "name": "家寶回想前塵往事",
+      "overview": "(大結局) 靜兒跟寶決裂後變得一無所有，富貴提出要聘用她出任旗下珠寶集團的公關主管。2022 年，振宇失蹤，家寶於港姐決賽開場前想起前塵往事，物是人非，突然一陣不祥之兆湧上心頭….",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-10-28",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 210115,
+      "still_path": "/afIFBHJLCRQfQPgrVkefmhaehdA.jpg"
+    },
+    "name": "美麗戰場",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "美麗戰場",
+    "overview": "鍾家寶、林小美、李靜兒三個姊妹情深，畢業後因不同緣故而逐漸各散東西。家寶被小美私下提名參加雜誌的校花選舉，最終脱穎而出後獲金牌經理人王一言招攬；一言鼓勵家寶參選香港小姐，但遭同屆佳麗兼繼妹鍾家琪惡意陷害……家寶及後成功踏進娛樂圈這個「戰場」，並結識到富豪之子龐振宇。二人共諧聯理後，家寶躋身另一個豪門「戰場」，更與兩位姊妹漸行漸遠，讓她們彼此走遠的，究竟是妒忌、尊嚴、財勢，還是其他？",
+    "popularity": 4.713,
+    "poster_path": "/2tvD6gpeJ1AjzqHp549oIRZMN2s.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-10-03",
+        "episode_count": 20,
+        "id": 308444,
+        "name": "第 1 季",
+        "overview": "鍾家寶、林小美、李靜兒三個姊妹情深，畢業後因不同緣故而逐漸各散東西。家寶被小美私下提名參加雜志的校花選舉，最終脱穎而出後獲金牌經理人王一言招攬；一言鼓勵家寶參選香港小姐，但遭同屆佳麗兼繼妹鍾家琪惡意陷害……家寶及後成功踏進娛樂圈這個“戰場”，並結識到富豪之子龐振宇。二人共諧聯理後，家寶躋身另一個豪門“戰場”，更與兩位姊妹漸行漸遠，讓她們彼此走遠的，究竟是妒忌、尊嚴、財勢，還是其他？",
+        "poster_path": "/2tvD6gpeJ1AjzqHp549oIRZMN2s.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.2,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206434,
+          "known_for_department": "Acting",
+          "name": "陳瀅",
+          "original_name": "陳瀅",
+          "popularity": 2.051,
+          "profile_path": "/ualtP0ijERgAcWXb2fqWqCnZ6g2.jpg",
+          "character": "Chung Ka-po",
+          "credit_id": "632046d7e9da69007cde4fac",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2363302,
+          "known_for_department": "Acting",
+          "name": "劉佩玥",
+          "original_name": "劉佩玥",
+          "popularity": 1.5715,
+          "profile_path": "/yIS4eovd6eaLqWfGrwbaH9LqZgo.jpg",
+          "character": "Lee Ching-yee",
+          "credit_id": "632046f9ce9e91007cd00921",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1206205,
+          "known_for_department": "Acting",
+          "name": "蔣家旻",
+          "original_name": "蔣家旻",
+          "popularity": 1.1336,
+          "profile_path": "/bum4zbpomdkKcP3zWoNoP8RkH9A.jpg",
+          "character": "Chung Ka-kei",
+          "credit_id": "6320476267dcc9007afb76a2",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Lam Siu-mei",
+          "credit_id": "63204741e9da69007cde4fd8",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 985095,
+          "known_for_department": "Acting",
+          "name": "朱晨麗",
+          "original_name": "朱晨麗",
+          "popularity": 1.2906,
+          "profile_path": "/t9NoLwsjROquMNFGAKr5i3aYzvw.jpg",
+          "character": "Tong Yan",
+          "credit_id": "63204798e55937009189eb21",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 545283,
+          "known_for_department": "Acting",
+          "name": "方力申",
+          "original_name": "方力申",
+          "popularity": 1.2016,
+          "profile_path": "/8Q64snS8ruOPW1jdA59DzkZVCMQ.jpg",
+          "character": "Pong Chun-yu",
+          "credit_id": "632046b6435011007ab5f92d",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1218777,
+          "known_for_department": "Acting",
+          "name": "陳山聰",
+          "original_name": "陳山聰",
+          "popularity": 1.4283,
+          "profile_path": "/sBVL7GLD2K6UF9FkzhamMMopyjn.jpg",
+          "character": "Wing Yat-yin",
+          "credit_id": "6320471a0bb076007b7a1318",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Pong Kwok Dong",
+          "credit_id": "6356513443250f007d04e8b2",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3229983,
+          "known_for_department": "Acting",
+          "name": "丁子朗",
+          "original_name": "丁子朗",
+          "popularity": 1.301,
+          "profile_path": "/e1tfmhKINHLHFeznGD1TCVAncdI.jpg",
+          "character": "Ching Yu Zeun",
+          "credit_id": "63565148385202007a032c37",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3196039,
+          "known_for_department": "Acting",
+          "name": "何依婷",
+          "original_name": "何依婷",
+          "popularity": 0.6855,
+          "profile_path": "/d6iLxeqc2toMRNfvjzPvcIuU7ax.jpg",
+          "character": "Pong Tze Shan",
+          "credit_id": "6356515ac9dbf9007a000613",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1292117,
+          "known_for_department": "Acting",
+          "name": "林盛斌",
+          "original_name": "林盛斌",
+          "popularity": 1.5228,
+          "profile_path": "/1WQkGJ2hAkMc9Cn2ztpAbMDZ5Mx.jpg",
+          "character": "Tsui Fu Kwai",
+          "credit_id": "63565167f8e982007c5d965d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3316074,
+          "known_for_department": "Acting",
+          "name": "張馳豪",
+          "original_name": "Aska Cheung",
+          "popularity": 0.5405,
+          "profile_path": null,
+          "character": "Au Ka Ming",
+          "credit_id": "635651793852020082c49adf",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146083,
+          "known_for_department": "Writing",
+          "name": "葉念琛",
+          "original_name": "葉念琛",
+          "popularity": 0.9477,
+          "profile_path": "/us6xkotkMTR1KlUcqqXMisGsCXz.jpg",
+          "credit_id": "6320481ae9da6900799a3434",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 146083,
+          "known_for_department": "Writing",
+          "name": "葉念琛",
+          "original_name": "葉念琛",
+          "popularity": 0.9477,
+          "profile_path": "/us6xkotkMTR1KlUcqqXMisGsCXz.jpg",
+          "credit_id": "6320480d7fcab30082eda0de",
+          "department": "Directing",
+          "job": "Director"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 425632,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "The Beauty Of War",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "美麗戰場",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

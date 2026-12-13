@@ -1,0 +1,402 @@
+{
+  "canonical_series_id": 273,
+  "title": "麻甩媽咪 (2025)",
+  "english_title": "Uncle Mum",
+  "normalized_key": "麻甩媽咪2025",
+  "md5": "110a7c0d5b87ebfdc7154cba40579ce5",
+  "matched": true,
+  "query": "Uncle Mum",
+  "query_source": "english_title",
+  "tmdb_id": 286442,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/trnry9WhVaTk9qZDBOyIJYu4zPJ.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 286442,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "麻甩媽咪",
+        "overview": "麻甩計程車司機口水發與賢妻良母程程，因一次交通意外被迫拉在一起，二人自此命運交纏。口水發靈魂進入了程程的肉身，成為了懷有身孕的「麻甩媽咪」。與口水發關係疎離的女兒 Rene，因擁有陰陽眼，而成為了唯一能看見口水發靈魂的人。在口水發母親張雅、好友「爸爸」、抗癌孕婦家寧、車房仔哈利等其他人眼中，肉眼見到的是程程，內裏實為口水發。口水發被迫與程程合作，學習成為程程老公安仔的好妻子和兒子林昇的好媽媽，同時要面對怪獸奶奶美麗，應付妹妹暐賢與母親娣姐、父親誠哥之間的家事。中間鬧出不少笑話，也經歷不少難題。口水發與程程日漸互相學習、幫忙，一同面對生活，成為更好的人，務求把肚裏的 BB 帶到世上。",
+        "popularity": 2.9961,
+        "poster_path": "/j24HU4YK3F8FXOVUQ7TNRzQQiyF.jpg",
+        "first_air_date": "2025-04-14",
+        "softcore": false,
+        "name": "麻甩媽咪",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/trnry9WhVaTk9qZDBOyIJYu4zPJ.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-04-14",
+    "genres": [
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://viu.tv/encore/uncle-mum",
+    "id": 286442,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-05-02",
+    "last_episode_to_air": {
+      "id": 6121960,
+      "name": "歡迎來到這個世界",
+      "overview": "口水發首次以靈魂現身，與程程接觸。二人喜極而泣，互相擁抱。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-05-02",
+      "episode_number": 15,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 286442,
+      "still_path": "/jvJSLQ7RPS0sQG7k3Kl96b1NQgn.jpg"
+    },
+    "name": "麻甩媽咪",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 2146,
+        "logo_path": "/mmQOH5hoPd9ZieQPr5FFsjAMgD8.png",
+        "name": "ViuTV",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "麻甩媽咪",
+    "overview": "麻甩計程車司機口水發與賢妻良母程程，因一次交通意外被迫拉在一起，二人自此命運交纏。口水發靈魂進入了程程的肉身，成為了懷有身孕的「麻甩媽咪」。與口水發關係疎離的女兒 Rene，因擁有陰陽眼，而成為了唯一能看見口水發靈魂的人。在口水發母親張雅、好友「爸爸」、抗癌孕婦家寧、車房仔哈利等其他人眼中，肉眼見到的是程程，內裏實為口水發。口水發被迫與程程合作，學習成為程程老公安仔的好妻子和兒子林昇的好媽媽，同時要面對怪獸奶奶美麗，應付妹妹暐賢與母親娣姐、父親誠哥之間的家事。中間鬧出不少笑話，也經歷不少難題。口水發與程程日漸互相學習、幫忙，一同面對生活，成為更好的人，務求把肚裏的 BB 帶到世上。",
+    "popularity": 2.9961,
+    "poster_path": "/j24HU4YK3F8FXOVUQ7TNRzQQiyF.jpg",
+    "production_companies": [
+      {
+        "id": 179050,
+        "logo_path": "/9ieuZrJTDeJqRlO4EGpy4PeIwHw.png",
+        "name": "MakerVille",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2025-04-14",
+        "episode_count": 15,
+        "id": 446385,
+        "name": "第 1 季",
+        "overview": "麻甩計程車司機口水發與賢妻良母程程，因一次交通意外被迫拉在一起，二人自此命運交纏。口水發靈魂進入了程程的肉身，成為了懷有身孕的「麻甩媽咪」。與口水發關係疎離的女兒 Rene，因擁有陰陽眼，而成為了唯一能看見口水發靈魂的人。在口水發母親張雅、好友「爸爸」、抗癌孕婦家寧、車房仔哈利等其他人眼中，肉眼見到的是程程，內裏實為口水發。口水發被迫與程程合作，學習成為程程老公安仔的好妻子和兒子林昇的好媽媽，同時要面對怪獸奶奶美麗，應付妹妹暐賢與母親娣姐、父親誠哥之間的家事。中間鬧出不少笑話，也經歷不少難題。口水發與程程日漸互相學習、幫忙，一同面對生活，成為更好的人，務求把肚裏的 BB 帶到世上。",
+        "poster_path": "/j24HU4YK3F8FXOVUQ7TNRzQQiyF.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70108,
+          "known_for_department": "Acting",
+          "name": "黃德斌",
+          "original_name": "黃德斌",
+          "popularity": 1.7271,
+          "profile_path": "/fSSna59ChOc0OA8ju2xRf8jxOvT.jpg",
+          "character": "",
+          "credit_id": "67d50b5f790d78633a011404",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2067022,
+          "known_for_department": "Acting",
+          "name": "余香凝",
+          "original_name": "余香凝",
+          "popularity": 0.9974,
+          "profile_path": "/xCHEHTNBy8frk4w5riDpm2IodCp.jpg",
+          "character": "",
+          "credit_id": "67d50b63790d78633a011407",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4993684,
+          "known_for_department": "Acting",
+          "name": "沈貞巧",
+          "original_name": "沈貞巧",
+          "popularity": 0.6684,
+          "profile_path": "/gjhIE9YdydPkM6J0kT8ext0miRS.jpg",
+          "character": "",
+          "credit_id": "67d50b6731538de608f15437",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789202,
+          "known_for_department": "Acting",
+          "name": "陳瑞輝",
+          "original_name": "Frankie Chan",
+          "popularity": 0.2393,
+          "profile_path": "/n0FttZBiIGxVKUPb0bmsorN7qMV.jpg",
+          "character": "",
+          "credit_id": "67d50b6c25f01d54167b95c8",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3789215,
+          "known_for_department": "Acting",
+          "name": "邱傲然",
+          "original_name": "Tiger Yau",
+          "popularity": 0.2632,
+          "profile_path": "/fVsRQ1jgDeYdbISrmxgFoS3nKBN.jpg",
+          "character": "",
+          "credit_id": "67d50b7125f01d54167b95cd",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2268078,
+          "known_for_department": "Acting",
+          "name": "陳子豐",
+          "original_name": "陳子豐",
+          "popularity": 0.6833,
+          "profile_path": "/5LkBsUE7YZqdVoOuDjV3WfrZ2PJ.jpg",
+          "character": "",
+          "credit_id": "67d50bab25f01d54167b95e7",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2456453,
+          "known_for_department": "Acting",
+          "name": "岑樂怡",
+          "original_name": "Bonde Sham",
+          "popularity": 0.4554,
+          "profile_path": "/izMft6ifyKajKjA9kpAQU0e2woB.jpg",
+          "character": "",
+          "credit_id": "67d50bc6577665ace5f15106",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4863726,
+          "known_for_department": "Acting",
+          "name": "許寶恆",
+          "original_name": "許寶恆",
+          "popularity": 0.4465,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "67d50bca25f01d54167b95fe",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1398218,
+          "known_for_department": "Acting",
+          "name": "黃文慧",
+          "original_name": "黃文慧",
+          "popularity": 1.4255,
+          "profile_path": "/xjavf8pgisVnrFRKVCjd8BqVCiE.jpg",
+          "character": "",
+          "credit_id": "67d50bce25f01d54167b9605",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1318187,
+          "known_for_department": "Acting",
+          "name": "陳秀珠",
+          "original_name": "陳秀珠",
+          "popularity": 1.3098,
+          "profile_path": "/fnb4rwgd7lGdtSVHcz7YCGakj5E.jpg",
+          "character": "",
+          "credit_id": "67d50bd231538de608f1546b",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 999460,
+          "known_for_department": "Acting",
+          "name": "陳輝虹",
+          "original_name": "陳輝虹",
+          "popularity": 1.241,
+          "profile_path": "/1yc4mSSozjeXdcKJARY9Wy9bTTl.jpg",
+          "character": "",
+          "credit_id": "67d50bd725f01d54167b960d",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1582036,
+          "known_for_department": "Acting",
+          "name": "陳安瑩",
+          "original_name": "陳安瑩",
+          "popularity": 1.4578,
+          "profile_path": "/wkGZJCmX26ngYMfKeWta2AYtHlz.jpg",
+          "character": "",
+          "credit_id": "67d50bdc25f01d54167b9610",
+          "order": 11
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2024588,
+          "known_for_department": "Directing",
+          "name": "萬芫澄",
+          "original_name": "萬芫澄",
+          "popularity": 0.6058,
+          "profile_path": null,
+          "credit_id": "67d50b2f31538de608f15434",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5892596,
+          "known_for_department": "Writing",
+          "name": "羅韻貽",
+          "original_name": "Edith Law Wan I",
+          "popularity": 0.0837,
+          "profile_path": null,
+          "credit_id": "694954b8e5069b831d7ac3c3",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5892596,
+          "known_for_department": "Writing",
+          "name": "羅韻貽",
+          "original_name": "Edith Law Wan I",
+          "popularity": 0.0837,
+          "profile_path": null,
+          "credit_id": "694954c51f1f9300167ac2a2",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3306446,
+          "known_for_department": "Editing",
+          "name": "梁汶姍",
+          "original_name": "梁汶姍",
+          "popularity": 0.332,
+          "profile_path": null,
+          "credit_id": "69715a3c85ad1da78914d228",
+          "department": "Editing",
+          "job": "Editor"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2427319,
+          "known_for_department": "Production",
+          "name": "吳凱恩",
+          "original_name": "Heidi Ng Hoi-Yan",
+          "popularity": 0.1269,
+          "profile_path": null,
+          "credit_id": "69ca842a753452626dce3a53",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 6140710,
+          "known_for_department": "Directing",
+          "name": "Oscar Wong Kam",
+          "original_name": "Oscar Wong Kam",
+          "popularity": 0.0795,
+          "profile_path": null,
+          "credit_id": "69dda73390817cb973027f5c",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "麻甩媽咪",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Uncle Mum",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  },
+  "fallback_query": "Uncle Mum"
+}

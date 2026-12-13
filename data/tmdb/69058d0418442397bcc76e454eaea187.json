@@ -1,0 +1,593 @@
+{
+  "canonical_series_id": 1087,
+  "title": "俠客行",
+  "english_title": "Hap Hak Hang",
+  "normalized_key": "俠客行",
+  "md5": "69058d0418442397bcc76e454eaea187",
+  "matched": true,
+  "query": "俠客行",
+  "query_source": "title",
+  "tmdb_id": 32857,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ihSskdOZebfa1BQTnHjapW9gFzy.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 32857,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "俠客行",
+        "overview": "石破天與石中玉乃失散多年的孿生兄弟，石破天老實；石中玉風流，一次機緣巧合兩人身份對調，故事就此展開。後來兄弟相認，同赴俠客島，中玉與破天一起解開俠客島之謎，並合力對抗長樂幫之大魔王貝海石。",
+        "popularity": 7.2417,
+        "poster_path": "/bRdadBjFvUrchZS9PI5VEUno7j5.jpg",
+        "first_air_date": "1989-12-25",
+        "softcore": false,
+        "name": "俠客行",
+        "vote_average": 7.5,
+        "vote_count": 2
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mOaOgJs5usrwt55RRyyvKqdkWOw.jpg",
+        "genre_ids": [
+          10759,
+          18
+        ],
+        "id": 94070,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "侠客行",
+        "overview": "“玄鐵令”吸引了江湖各路豪傑匯集中原古鎮，不料此寶被小丐狗雜種所得，正當眾人上前索要之際，謝煙客橫空將狗雜種擄走，後來因一已之私，謝煙客想用錯位功法逼狗雜種自生自滅。雪山派掌門白自在狂妄且懼內，他為證明老子天下第一，向謝煙客發出了打擂令。黑白雙俠石青夫婦浪跡江湖數載，一心追殺仇人梅芳姑，可謂歷盡千難萬險。大難不死的狗雜種由於當年謝煙客的錯位調教，現已走到黃泉路口，但他渾然不覺。石清次子石中玉早年被送到雪山派門下學藝，但生性輕浮的他竟然調戲同門師妹阿秀，致阿秀墜入深谷. . . . . .\n\n本劇根據金庸小説改編",
+        "popularity": 7.561,
+        "poster_path": "/iBslOGPJTOZiBIQYvG1nAxaIcH3.jpg",
+        "first_air_date": "2002-01-06",
+        "softcore": false,
+        "name": "俠客行",
+        "vote_average": 6.8,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zRxCmmIsO9aG9wIzCyDRWV4tEZo.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 117872,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "侠客行",
+        "overview": "《新俠客行》是由中央電視台、上海紀中文化發展股份有限公司出品的古裝武俠劇，由韋雄、趙箭執導，蔡宜達、張嘉倪、鄭文森、李淨洋領銜主演。\n\n該劇講述了石中玉兄弟二人齊心協力揭開了俠客島之謎，守護了各自的愛情的故事。",
+        "popularity": 4.841,
+        "poster_path": "/tmt4yKr10ez2quCOdCKT0MCID9h.jpg",
+        "first_air_date": "2017-07-07",
+        "softcore": false,
+        "name": "俠客行",
+        "vote_average": 6.4,
+        "vote_count": 5
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kFswL4hTx73TLt243ktm82UxPqj.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 263046,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "侠客行不通",
+        "overview": "天生兇相卻心地善良的苟淩風懷揣一個大俠夢，陰差陽錯地誤學了一身魔教武功踏入江湖，在世人的偏見與刁難之中，朝著自己的夢想艱難前行。路遇毒仙谷“百花俠”馬纓丹、劍聖之子諸葛恆，與二人並肩闖盪江湖，偵破種種離奇案件，苟淩風逐漸明白“俠無大小，武無正邪”的真理，最終成為真正的大俠。",
+        "popularity": 4.9947,
+        "poster_path": "/2NAbzug3thmsVC1Vv8Xsqgs2lCi.jpg",
+        "first_air_date": "2025-04-11",
+        "softcore": false,
+        "name": "俠客行不通",
+        "vote_average": 6.0,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kBqppvDh55OjYSoqXSIcJQrBOAA.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 231836,
+        "origin_country": [
+          "TW"
+        ],
+        "original_language": "zh",
+        "original_name": "侠客行",
+        "overview": "主人公石破天自小沒名沒姓，和一個他以為是自己母親的女人，僻居於一座不知名的荒山上。那女人叫他做狗雜種，他便以為這就是他自己的名字。那女人脾氣古怪，動輒打罵於他，他也習以為常。他從小學會了砍柴、做飯等種種家務，卻大字不識一個，於世事、人心更是一無所知。一天那女人忽然不見了，他自小相伴的那條叫“阿黃”的狗也不見了，便出去到處尋找。結果人和狗都沒找著，自己卻迷了路。",
+        "popularity": 2.5684,
+        "poster_path": "/t8TquY4MSaF35j1teZLeVOvSPdv.jpg",
+        "first_air_date": "1985-02-26",
+        "softcore": false,
+        "name": "俠客行",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8orXt0HxTXWKzFd7Ou1tmAXva7z.jpg",
+        "genre_ids": [],
+        "id": 316376,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "俠客行 (數碼修復版)",
+        "overview": "",
+        "popularity": 2.8383,
+        "poster_path": "/kFbcYKSDsUrTzcQTxi65Q1CQ4wW.jpg",
+        "first_air_date": "1989-12-25",
+        "softcore": false,
+        "name": "俠客行 (數碼修復版)",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 6
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ihSskdOZebfa1BQTnHjapW9gFzy.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1989-12-25",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/whereheroesdarehaphakhang_102893/Where-Heroes-Dare-(Hap-Hak-Hang)/",
+    "id": 32857,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1990-01-19",
+    "last_episode_to_air": {
+      "id": 2494451,
+      "name": "第 20 集",
+      "overview": "丁璫為替不三不四贖罪，以全身內力輸入破天體內，破天得以痊癒，但丁璫則因此而四肢殘廢。\n\n破天中玉同練俠客神功，但因中玉不能集中精神而未有所成。\n\n海石闖進無名谷內，殺石清夫婦，但因受石陣所困，唯有退走，但聲稱若破天不屈服，便殘殺武林。\n\n中玉見父母慘死，悲憤之餘，專注練武，終與破天心靈相通，練成俠客神功。\n\n破天及中玉為恐牽聯珊瑚等人，著慕容白用計騙走眾女，然後才與海石決戰，眾女發現，聯忙趕返，見破天中玉正與海石惡鬥，破天中玉不敵，陷入險境。\n\n到底破天及中玉能否打敗海石？",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1990-01-19",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 32857,
+      "still_path": "/e2RzMvKphjVxWXSrLizAhX5OTSX.jpg"
+    },
+    "name": "俠客行",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "俠客行",
+    "overview": "石破天與石中玉乃失散多年的孿生兄弟，石破天老實；石中玉風流，一次機緣巧合兩人身份對調，故事就此展開。後來兄弟相認，同赴俠客島，中玉與破天一起解開俠客島之謎，並合力對抗長樂幫之大魔王貝海石。",
+    "popularity": 7.2417,
+    "poster_path": "/bRdadBjFvUrchZS9PI5VEUno7j5.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1989-12-25",
+        "episode_count": 20,
+        "id": 88787,
+        "name": "俠客行",
+        "overview": "",
+        "poster_path": "/bRdadBjFvUrchZS9PI5VEUno7j5.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1337,
+          "known_for_department": "Acting",
+          "name": "梁朝偉",
+          "original_name": "梁朝偉",
+          "popularity": 6.497,
+          "profile_path": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg",
+          "character": "石破天 / 石中玉",
+          "credit_id": "592bc8f59251413b5406be08",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 997296,
+          "known_for_department": "Acting",
+          "name": "鄧萃雯",
+          "original_name": "鄧萃雯",
+          "popularity": 2.3452,
+          "profile_path": "/sJ9nrY567ikJ4c2T5wxxuVTB9Ft.jpg",
+          "character": "丁珰",
+          "credit_id": "592bc9019251413b4106f26f",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 224034,
+          "known_for_department": "Acting",
+          "name": "秦煌",
+          "original_name": "秦煌",
+          "popularity": 2.8427,
+          "profile_path": "/zXcDYl1bVFj6Dkop6y68y9Dy5W4.jpg",
+          "character": "丁不三",
+          "credit_id": "5f780283532acb003879ac8b",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1135238,
+          "known_for_department": "Acting",
+          "name": "關海山",
+          "original_name": "關海山",
+          "popularity": 2.5214,
+          "profile_path": "/d8j4tk2ACa61zw3wKF0NEdhNbKe.jpg",
+          "character": "白自在",
+          "credit_id": "642ba39bf1b57100b614cb80",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1576145,
+          "known_for_department": "Acting",
+          "name": "梁葆貞",
+          "original_name": "梁葆貞",
+          "popularity": 0.9279,
+          "profile_path": "/vkFhg53LQgWXQXi22p6DH2LmN5B.jpg",
+          "character": "史小翠",
+          "credit_id": "642ba3a7c0442901e818612b",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1134504,
+          "known_for_department": "Acting",
+          "name": "田青",
+          "original_name": "田青",
+          "popularity": 1.1557,
+          "profile_path": "/udgXCgkaf4VsQIxns0EtrlFP1RA.jpg",
+          "character": "封万里",
+          "credit_id": "642ba3c39cc67b057158caee",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 126831,
+          "known_for_department": "Acting",
+          "name": "張翼",
+          "original_name": "張翼",
+          "popularity": 1.8541,
+          "profile_path": "/9Kb0IVLfTrGsT7QJgWY2beawSaD.jpg",
+          "character": "贝海石",
+          "credit_id": "642ba3d8c0a30800f2e32ec0",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1615873,
+          "known_for_department": "Acting",
+          "name": "鄭艷麗",
+          "original_name": "Julia Cheng Yim-Lai",
+          "popularity": 1.9682,
+          "profile_path": "/5x3tJ6DJUenQvlsckIY1aLYfMgB.jpg",
+          "character": "侍剑",
+          "credit_id": "643c6eb741ad8d02eb6491e8",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2694412,
+          "known_for_department": "Acting",
+          "name": "姚正菁",
+          "original_name": "Ching-Ching Yiu",
+          "popularity": 0.7423,
+          "profile_path": "/jQyoWjidlBKWU9MpfbQNpOPXLz6.jpg",
+          "character": "倪冬儿",
+          "credit_id": "643c70a037806202eb162a49",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797542,
+          "known_for_department": "Acting",
+          "name": "劉淑華",
+          "original_name": "劉淑華",
+          "popularity": 0.5644,
+          "profile_path": "/wwv3dOezjnGK1nqN14ZWoR2G2Dx.jpg",
+          "character": "铁珊瑚",
+          "credit_id": "643c70b131d09b051c1cb259",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "石清",
+          "credit_id": "643c70f925b95504caf72647",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1415248,
+          "known_for_department": "Acting",
+          "name": "上官玉",
+          "original_name": "上官玉",
+          "popularity": 0.8853,
+          "profile_path": "/qkEC5JoYGQDrKjIa66Q2qMz9xRl.jpg",
+          "character": "闵柔",
+          "credit_id": "643c70ff46aed4049e4fcc10",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123654,
+          "known_for_department": "Acting",
+          "name": "黎耀祥",
+          "original_name": "黎耀祥",
+          "popularity": 3.1529,
+          "profile_path": "/qm3knPxzkZPgq2SVo1ZTru7MkIM.jpg",
+          "character": "雪山派弟子",
+          "credit_id": "643c710ca0f1a2050fd632d7",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1418121,
+          "known_for_department": "Acting",
+          "name": "張英才",
+          "original_name": "張英才",
+          "popularity": 1.5018,
+          "profile_path": "/uYc3StaFWT9SmdxNJXcr4uQYgDx.jpg",
+          "character": "龙岛主",
+          "credit_id": "643c71192ea6b90546518ecf",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 552085,
+          "known_for_department": "Acting",
+          "name": "歐陽震華",
+          "original_name": "歐陽震華",
+          "popularity": 1.9123,
+          "profile_path": "/oCz5dIy1gHGLvE31ZoFbaeY7fzD.jpg",
+          "character": "张三",
+          "credit_id": "643c711fda10f01baf64f5a2",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2818160,
+          "known_for_department": "Acting",
+          "name": "陳榮峻",
+          "original_name": "陳榮峻",
+          "popularity": 1.4325,
+          "profile_path": "/odd4N09k00cTTGwA4dwwHh6lll6.jpg",
+          "character": "李四",
+          "credit_id": "643c712525b95504f4f725de",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1275567,
+          "known_for_department": "Acting",
+          "name": "林聰",
+          "original_name": "林聰",
+          "popularity": 1.1163,
+          "profile_path": "/hWWbQrzZLxdrWvAv1XbhxfvAkgk.jpg",
+          "character": "谢烟客",
+          "credit_id": "643c712eda10f01bd764f7a5",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "妙谛大师",
+          "credit_id": "643c713446aed4051c4fcaba",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2030514,
+          "known_for_department": "Acting",
+          "name": "余家倫",
+          "original_name": "Alan Yu Ga-Lun",
+          "popularity": 0.436,
+          "profile_path": "/sKB9xSSRkJ5jMOXZcs9AHw6fYEW.jpg",
+          "character": "慕容白",
+          "credit_id": "643c713a46aed402eb4fc859",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 123218,
+          "known_for_department": "Directing",
+          "name": "葉天行",
+          "original_name": "葉天行",
+          "popularity": 0.8628,
+          "profile_path": "/g0fPTWl1k4sw8iE1aecfZKKIvaw.jpg",
+          "character": "易天行",
+          "credit_id": "643c714041ad8d04456489a4",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1918366,
+          "known_for_department": "Acting",
+          "name": "麥天恩",
+          "original_name": "麥天恩",
+          "popularity": 0.8179,
+          "profile_path": "/lRWikoQthhazOh7onTOM00MF3Bv.jpg",
+          "character": "白万剑",
+          "credit_id": "643c710541ad8d0499648825",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 1415250,
+          "known_for_department": "Acting",
+          "name": "何偉龍",
+          "original_name": "Jeffrey Ho Wai-Lung",
+          "popularity": 0.3368,
+          "profile_path": "/zHvssvoKJLK3wAy4N3PfbybmW6R.jpg",
+          "character": "",
+          "credit_id": "643c71132ea6b90546518ecb",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1415799,
+          "known_for_department": "Acting",
+          "name": "曾健明",
+          "original_name": "曾健明",
+          "popularity": 0.8688,
+          "profile_path": "/6ZltIfcwojNfYwIIUAbUXhAu3MF.jpg",
+          "character": "",
+          "credit_id": "643c714831d09b051c1cb26d",
+          "order": 22
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": "/m/0c02x7r",
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Hap Hak Hang",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "侠客行",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "侠客行 1989",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Ode to Gallantry",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Where Heroes Dare",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

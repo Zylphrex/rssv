@@ -1,0 +1,304 @@
+{
+  "canonical_series_id": 479,
+  "title": "迷網",
+  "english_title": "On-Lie Game",
+  "normalized_key": "迷網",
+  "md5": "012c504af376092ff415a2b1cc8f7468",
+  "matched": true,
+  "query": "迷網",
+  "query_source": "title",
+  "tmdb_id": 105766,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8lA3hYEmfh6WCZ7rZAn97F78Xil.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 105766,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "迷網",
+        "overview": "科技罪案組高級督察司徒忠（楊明 飾）與督察蕭美婷（陳曉華 飾）在工作上亦師亦友，屢破各種電話、網絡、科技騙案。司徒忠在偵查一宗網上情緣案件的過程中，重遇前度女友張慧（高海寧 飾），碰巧她與丈夫沉子浩（黃祥興 飾）關係破裂，司徒忠與張慧愛火得以重燃。\n\n美婷及後誤令家人被騙財，情緒大受打擊，幸得司徒忠從旁扶持，重新站起。與此同時，倫敦金騙案鬧得滿城風雨，而子浩與張慧亦牽連其中，危機四伏。騙案其實由勢力龐大的集團控制，幕後主腦更是欺騙美婷家人的匪徒，司徒忠與美婷攜手並肩，誓要將騙徒繩之以法。",
+        "popularity": 3.8219,
+        "poster_path": "/wKasB6G4i27dasSgj3j8YGCaxbx.jpg",
+        "first_air_date": "2020-07-13",
+        "softcore": false,
+        "name": "迷網",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6djLkqujDJ3aQZo1GCLPLvhZuhx.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 46037,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "そふてにっ",
+        "overview": "愛吃美食又擅長精打細算的社長－秋山千歲、總是愛胡思亂想的春風明日菜、動不動就亂發脾氣的澤夏琴音、球技一流但卻愛穿奇裝異服的冬川來棲，由這四位古靈精怪的小女生，再加上一位生性慵懶但球技一流的教練所組成的白玉國中軟式網球社。\n\n這個位於北海道的國中軟網社，雖然沒有參加過軟網大賽的經驗，但在天真的社長和熱血的社員們的努力下，一步步地朝著北海道大賽邁進。",
+        "popularity": 6.15,
+        "poster_path": "/woM0egxLAx6BMQ3E9U9CB3GMbS4.jpg",
+        "first_air_date": "2011-04-08",
+        "softcore": false,
+        "name": "迷糊軟網社",
+        "vote_average": 6.9,
+        "vote_count": 9
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/w3jA7mvNW2TjrnNCe2MmTzV7rtY.jpg",
+        "genre_ids": [
+          10765,
+          9648,
+          10759
+        ],
+        "id": 135894,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "그리드",
+        "overview": "在地球防護網迷網的保護下，地球成功抵禦太陽風帶來的災難。管理局職員金世河遇上一名殺人犯，而刑警鄭拂曉則出動拘捕殺人犯。在追緝犯人時，她目睹一件不可思議的事－－創造「迷網」的古代幽靈，於研發防護網 24 年後再次現身。不過，她為何要教唆殺人犯？人類獲得拯救，免於滅頂之災背後，藏著甚麼神秘真相？這齣驚悚劇會一一揭開。",
+        "popularity": 5.5383,
+        "poster_path": "/sBtUZbAn1Rlmk1wABiJVLozp0ty.jpg",
+        "first_air_date": "2022-02-16",
+        "softcore": false,
+        "name": "迷網追兇",
+        "vote_average": 7.0,
+        "vote_count": 67
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 3
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/8lA3hYEmfh6WCZ7rZAn97F78Xil.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2020-07-13",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/onliegame0001",
+    "id": 105766,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-08-14",
+    "last_episode_to_air": {
+      "id": 2341802,
+      "name": "- 張慧遇襲昏迷",
+      "overview": "(大結局) 泛奕金融集團幕後人指子浩私下提取了公司二千萬，遂搜查子浩的辦公室，找出偷拍裝置。張慧發現幕後人的犯罪記錄；子浩來電，張慧向他提到罪證一事，誰知一切被幕後人聽在耳內。子浩及後成功逃脱，遂致電張慧著她立即離家，卻被幕後人的手下捷足先登；張慧遭襲擊，受傷昏迷。倫敦金騙案告一段落，司徒忠對張慧不離不棄，默默等待她蘇醒……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-08-14",
+      "episode_number": 25,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 105766,
+      "still_path": null
+    },
+    "name": "迷網",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "迷網",
+    "overview": "科技罪案組高級督察司徒忠（楊明 飾）與督察蕭美婷（陳曉華 飾）在工作上亦師亦友，屢破各種電話、網絡、科技騙案。司徒忠在偵查一宗網上情緣案件的過程中，重遇前度女友張慧（高海寧 飾），碰巧她與丈夫沉子浩（黃祥興 飾）關係破裂，司徒忠與張慧愛火得以重燃。\n\n美婷及後誤令家人被騙財，情緒大受打擊，幸得司徒忠從旁扶持，重新站起。與此同時，倫敦金騙案鬧得滿城風雨，而子浩與張慧亦牽連其中，危機四伏。騙案其實由勢力龐大的集團控制，幕後主腦更是欺騙美婷家人的匪徒，司徒忠與美婷攜手並肩，誓要將騙徒繩之以法。",
+    "popularity": 3.8219,
+    "poster_path": "/wKasB6G4i27dasSgj3j8YGCaxbx.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-07-13",
+        "episode_count": 25,
+        "id": 155847,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/lpB3Hdl50lNF8O3tXiiPpJQ00Hl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1588970,
+          "known_for_department": "Acting",
+          "name": "楊明",
+          "original_name": "楊明",
+          "popularity": 1.4731,
+          "profile_path": "/xzEKki0t39MPiyHxNBblPMDGC1T.jpg",
+          "character": "Sze To Chong (Sunny)",
+          "credit_id": "5f05644bd5ffcb00357e8e2b",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Cheung Wai (Vincy)",
+          "credit_id": "5f05687820af770035e77af8",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2071064,
+          "known_for_department": "Acting",
+          "name": "黃祥興",
+          "original_name": "黃祥興",
+          "popularity": 0.8895,
+          "profile_path": "/gNSh32MxKsR5SIZ5A9MQnmXl6On.jpg",
+          "character": "Shum Chi Ho (Michael)",
+          "credit_id": "610f7b69223e20002cebf309",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2705746,
+          "known_for_department": "Acting",
+          "name": "陳曉華",
+          "original_name": "陳曉華",
+          "popularity": 2.1125,
+          "profile_path": "/ntMcYP1NMVxsQcSIcLaGR9JCbtu.jpg",
+          "character": "Siu Mei Ting (Denise)",
+          "credit_id": "5f05689d0c27100035813057",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "",
+          "credit_id": "5f056ac0cffeed0036966435",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 65986,
+          "known_for_department": "Acting",
+          "name": "姜大衞",
+          "original_name": "姜大衞",
+          "popularity": 3.6692,
+          "profile_path": "/5nkarhx9wDXxbjhXEp3TDUn7miz.jpg",
+          "character": "Sze To Cham",
+          "credit_id": "5f056b1d1f98d10036154a5b",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1081493,
+          "known_for_department": "Acting",
+          "name": "馬海倫",
+          "original_name": "馬海倫",
+          "popularity": 1.3909,
+          "profile_path": "/T4Vkx28FyULIH7s2M7swU3K1Xc.jpg",
+          "character": "Mok Suet Fong",
+          "credit_id": "5f056b4161bac400369ed172",
+          "order": 6
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 385116,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "迷網",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

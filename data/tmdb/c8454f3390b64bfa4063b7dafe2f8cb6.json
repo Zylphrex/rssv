@@ -1,0 +1,443 @@
+{
+  "canonical_series_id": 471,
+  "title": "C9特工",
+  "english_title": "Go! Go! Go! Operation C9",
+  "normalized_key": "c9特工",
+  "md5": "c8454f3390b64bfa4063b7dafe2f8cb6",
+  "matched": true,
+  "query": "C9特工",
+  "query_source": "title",
+  "tmdb_id": 110322,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ooSUxJbkFhKRYKEsD92Lvtk7cwN.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 110322,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "C9特工",
+        "overview": "特工 C9 餘小嬌所屬組織被殲滅，孤獨的小嬌邂逅菜販高大勁，婚後照顧其父高歐、姊高清麗、弟高大翹和繼子高希朗這個愛生事家庭，五年間成為不折不扣的師奶。誰知昔日拍檔、死裏逃生的 B3 突然出現，要求小嬌合力尋找殲滅組織的元兇。小嬌瞞著大勁一邊照顧家庭，一邊當特工，經常顧此失彼。小嬌身分曝露，惹來恐怖組織黑洞撲擊，小嬌為保護家人，奮勇抵抗黑洞。過程中，更揭發驚人真相，迫使小嬌、大勁等合力跟恐怖勢力決一死戰！",
+        "popularity": 5.7203,
+        "poster_path": "/x3Z5mGJASI7EhmtUvW9WdfQsAk3.jpg",
+        "first_air_date": "2020-09-21",
+        "softcore": false,
+        "name": "C9 特工",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/ooSUxJbkFhKRYKEsD92Lvtk7cwN.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      40
+    ],
+    "first_air_date": "2020-09-21",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/drama/gogogooperationc90001/",
+    "id": 110322,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2020-10-16",
+    "last_episode_to_air": {
+      "id": 2434301,
+      "name": "- 小嬌要與閃靈同歸於盡",
+      "overview": "(大結局) B3 悉破屋外的機關，還以高歐的安全來要脅小嬌對付閃靈。小嬌為家人答應行動，出發前特意感謝大勁曾救她一命，大勁不明所以……B3 為小嬌準備了手榴彈，必要時要她與閃靈同歸於盡。大勁成功逃出，趕到小嬌追截閃靈的馬路附近，卻遠遠看到手榴彈爆炸的火焰。大勁難以接受小嬌的死訊，在房內望著二人的婚照，傷心痛哭。B3 再與委託人見面期間發生衝突，意外吸入了病毒，B3 離開時竟遇上大勁，而大勁還手持解毒劑……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2020-10-16",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 40,
+      "season_number": 1,
+      "show_id": 110322,
+      "still_path": "/nmBWBFiOMr9Sil3wVrFYpKEVhEJ.jpg"
+    },
+    "name": "C9 特工",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "C9特工",
+    "overview": "特工 C9 餘小嬌所屬組織被殲滅，孤獨的小嬌邂逅菜販高大勁，婚後照顧其父高歐、姊高清麗、弟高大翹和繼子高希朗這個愛生事家庭，五年間成為不折不扣的師奶。誰知昔日拍檔、死裏逃生的 B3 突然出現，要求小嬌合力尋找殲滅組織的元兇。小嬌瞞著大勁一邊照顧家庭，一邊當特工，經常顧此失彼。小嬌身分曝露，惹來恐怖組織黑洞撲擊，小嬌為保護家人，奮勇抵抗黑洞。過程中，更揭發驚人真相，迫使小嬌、大勁等合力跟恐怖勢力決一死戰！",
+    "popularity": 5.7203,
+    "poster_path": "/x3Z5mGJASI7EhmtUvW9WdfQsAk3.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2020-09-21",
+        "episode_count": 20,
+        "id": 163504,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/vLr6H1lmF42m7TTunCT0z4YlX0d.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1232198,
+          "known_for_department": "Acting",
+          "name": "馬國明",
+          "original_name": "馬國明",
+          "popularity": 2.4158,
+          "profile_path": "/6DejZHB8htcmosNwuOGJeDUgfJr.jpg",
+          "character": "Ko Dai Ching / Ah Ching / Ching Gor / \"B12\" / \"Bravo\"",
+          "credit_id": "5f681a86c1ffbd0036d29bb9",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Yu Siu Kiu / \"C9\"/ \"Cute Ma\"",
+          "credit_id": "5f681a6efbe36f00384138ea",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 112986,
+          "known_for_department": "Acting",
+          "name": "黎諾懿",
+          "original_name": "黎諾懿",
+          "popularity": 1.31,
+          "profile_path": "/en9t651XkkOpdfIZRQdtqmZD6YG.jpg",
+          "character": "Ma Leoi Si / Biu Gor / Ngau Pa / \"B3\"/ \"Aries\"",
+          "credit_id": "5f681ad8a6e2d200385571ad",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2705751,
+          "known_for_department": "Acting",
+          "name": "朱敏瀚",
+          "original_name": "朱敏瀚",
+          "popularity": 1.1069,
+          "profile_path": "/lZzBMzKAN8s9KNY2fXJ21xDgNeu.jpg",
+          "character": "Ko Tai-kiu",
+          "credit_id": "5f681af7e267de0035127b40",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853573,
+          "known_for_department": "Acting",
+          "name": "袁潔儀",
+          "original_name": "袁潔儀",
+          "popularity": 1.074,
+          "profile_path": "/ngfj7XBUbepu8arrkibnJVrv4oS.jpg",
+          "character": "Ko Ching Lai / Lai Jie / Ah Lai",
+          "credit_id": "644d60d7be4b360499546ebf",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2548590,
+          "known_for_department": "Acting",
+          "name": "楊卓娜",
+          "original_name": "楊卓娜",
+          "popularity": 0.8369,
+          "profile_path": "/iupNSLL7GBq3ePtGzMhXdp5JmCe.jpg",
+          "character": "Betty Leung / Bei Tai / \"Betty\"",
+          "credit_id": "644d60ddbe4b36046e546e96",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1166375,
+          "known_for_department": "Acting",
+          "name": "李家鼎",
+          "original_name": "李家鼎",
+          "popularity": 2.0132,
+          "profile_path": "/9YgnU7dd3EOAefdaLOgfc6LIgBn.jpg",
+          "character": "Ko Au / Au Jay / Au Bak",
+          "credit_id": "644d60e3f3b49a0531afaf8d",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2165679,
+          "known_for_department": "Acting",
+          "name": "簡淑兒",
+          "original_name": "簡淑兒",
+          "popularity": 0.6572,
+          "profile_path": "/hhpFepjAl8YDSojSZbOuCiOh0c1.jpg",
+          "character": "Suen Law Na / \"Laura\"",
+          "credit_id": "644d60e9d1ca2a04c5b2d1dd",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1258592,
+          "known_for_department": "Acting",
+          "name": "林綺雯",
+          "original_name": "林綺雯",
+          "popularity": 1.2194,
+          "profile_path": "/wwnQb7RyEsrkKWTzo1YQrcU3SqM.jpg",
+          "character": "Suen Tai",
+          "credit_id": "644d60f0be4b360520546ed7",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1175765,
+          "known_for_department": "Acting",
+          "name": "黃子雄",
+          "original_name": "黃子雄",
+          "popularity": 0.8379,
+          "profile_path": "/r5SdPiWe3XnSJNf2XyyVQ2lBfdc.jpg",
+          "character": "S Man / \"Solar\"",
+          "credit_id": "644d60f66beaea04a62b4cff",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3197912,
+          "known_for_department": "Acting",
+          "name": "李璧琦",
+          "original_name": "李璧琦",
+          "popularity": 0.4775,
+          "profile_path": "/iP32JCqpoX1uTyPz8sK8jSo4yE8.jpg",
+          "character": "Hong Dak Lei / \"A5\"/ \"Kelly\"",
+          "credit_id": "644d60fc4d23dd02fc92b64c",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3842976,
+          "known_for_department": "Acting",
+          "name": "楊瑞麟",
+          "original_name": "楊瑞麟",
+          "popularity": 0.7786,
+          "profile_path": "/5wPNL0IzgB7UROWEp76tYMbsn8E.jpg",
+          "character": "",
+          "credit_id": "644d6179f3b49a0531afafb5",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3847710,
+          "known_for_department": "Acting",
+          "name": "陳國峰",
+          "original_name": "Chan Kwok-Fung",
+          "popularity": 0.2995,
+          "profile_path": "/4nRfkNc6IUnjQPjURU1T9GZDJ6I.jpg",
+          "character": "",
+          "credit_id": "644d6184d4d509054ef918d8",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "",
+          "credit_id": "644d6191c740d902fd47a2bf",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3394601,
+          "known_for_department": "Acting",
+          "name": "李啟傑",
+          "original_name": "李啟傑",
+          "popularity": 0.7566,
+          "profile_path": "/zKkUnFx6tW3ymTMirOxuDNHRZ3z.jpg",
+          "character": "",
+          "credit_id": "644d6197d4d50902fbf918f6",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3394863,
+          "known_for_department": "Acting",
+          "name": "梁珈詠",
+          "original_name": "梁珈詠",
+          "popularity": 0.6906,
+          "profile_path": "/yWtDyXlGHqFxmxMCcDBCMOpWaGK.jpg",
+          "character": "",
+          "credit_id": "644d61b0be4b3602fb546e33",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "644d629abe4b3602fb546e7b",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1369272,
+          "known_for_department": "Acting",
+          "name": "曾航生",
+          "original_name": "曾航生",
+          "popularity": 0.8795,
+          "profile_path": "/kmhu8JIJ9FWY2C84ZkcjMxFZBb2.jpg",
+          "character": "",
+          "credit_id": "644d62a04d23dd04b792b680",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1784517,
+          "known_for_department": "Acting",
+          "name": "鄭恕峰",
+          "original_name": "鄭恕峰",
+          "popularity": 1.3355,
+          "profile_path": "/c3b2gLH1jLZHHBuZykwRy80eZw8.jpg",
+          "character": "",
+          "credit_id": "644d62a7ca83540327e26370",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 5408245,
+          "known_for_department": "Acting",
+          "name": "徐玟晴",
+          "original_name": "徐玟晴",
+          "popularity": 0.4247,
+          "profile_path": null,
+          "character": "",
+          "credit_id": "68133343cc3efb5ae3b75238",
+          "order": 19
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 388773,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "Go! Go! Go! Operdtion",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "C9特工",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Operation C9",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Go Go Go Operation C9",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "canonical_series_id": 892,
+  "title": "烏金血劍",
+  "english_title": "The Hunter's Prey",
+  "normalized_key": "烏金血劍",
+  "md5": "311b34ace7871bc270ecb29defe4956b",
+  "matched": true,
+  "query": "烏金血劍",
+  "query_source": "title",
+  "tmdb_id": 100132,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9CmvyfZDUTToxBQ15pyWRYKidu0.jpg",
+        "genre_ids": [
+          18,
+          10759
+        ],
+        "id": 100132,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "烏金血劍",
+        "overview": "風亦飛（劉錫明）出生於村內一獵戶家庭，十年前父親上山捕豹失蹤，兄風亦樂（羅嘉良）因目睹慘變而刺激至雙目失明。從此飛與母、兄、姊風玉蓮（王敏明）相依為命，採藥為生。飛在村中更結識了一班退隱高人，學得一身武藝。一次，飛代母出城交藥，遇上財主之女唐劍兒（周慧敏），二人由誤會鬥氣而變成情侶。此外，樂亦一直暗戀鄰家少女慕青思（關秀媚），但好事多磨，思的美貌又惹來小王子朱君宇（張兆輝）的追求。宇與父朱勝北野心密謀作反，販運私鹽，及後得悉村中藏有烏金，乃千方百計趕走村民。此時朝廷亦在意北之舉動，派密探田仲謀微服出查，田在飛相助之下，終獲北造反之書函；北為奪回，竟派情婦祝夢（林穎嫻）假意親近飛，到底飛能否揭破北之陰謀，烏金最後又鹿死誰手……",
+        "popularity": 5.3469,
+        "poster_path": "/yoSh1et3DxSjaIgsSjIwh3Po7Pg.jpg",
+        "first_air_date": "1990-11-05",
+        "softcore": false,
+        "name": "烏金血劍",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/9CmvyfZDUTToxBQ15pyWRYKidu0.jpg",
+    "created_by": [
+      {
+        "id": 3080791,
+        "credit_id": "67a679f5bf0a9f6f54e04a64",
+        "name": "Lau Ka Ho",
+        "original_name": "Lau Ka Ho",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1990-11-05",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 10759,
+        "name": "动作冒险"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/thehuntersprey_102895/The-Hunter%26apos%3Bs-Prey/",
+    "id": 100132,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1990-11-30",
+    "last_episode_to_air": {
+      "id": 2182912,
+      "name": "亦飛勝北決鬥",
+      "overview": "劍兒遇上仲謀，向他查問亡父當年販賣私鹽之事，仲謀和盤託出，並聲稱其父被勝北所殺。劍兒對勝北恨之刺骨，決拚命向他報仇。\n\n亦飛被困山崖下，以食奇形異果維生，令武力大增，終找得上崖之路，與劍兒等重聚。\n\n亦飛與劍兒重聚，彷如隔世，終能冰釋前嫌，更加深瞭解。\n\n勝北拆穿祝夢假裝有喜威脅他立為王妃之事，與她爭執，終一怒之下將她刺死。\n\n亦飛獲悉勝北已調動兵馬，準備揮軍北上，懇求長醉傳授「剛柔合一」武功，以烏金血劍之助對付勝北。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1990-11-30",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 44,
+      "season_number": 1,
+      "show_id": 100132,
+      "still_path": null
+    },
+    "name": "烏金血劍",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "烏金血劍",
+    "overview": "風亦飛（劉錫明）出生於村內一獵戶家庭，十年前父親上山捕豹失蹤，兄風亦樂（羅嘉良）因目睹慘變而刺激至雙目失明。從此飛與母、兄、姊風玉蓮（王敏明）相依為命，採藥為生。飛在村中更結識了一班退隱高人，學得一身武藝。一次，飛代母出城交藥，遇上財主之女唐劍兒（周慧敏），二人由誤會鬥氣而變成情侶。此外，樂亦一直暗戀鄰家少女慕青思（關秀媚），但好事多磨，思的美貌又惹來小王子朱君宇（張兆輝）的追求。宇與父朱勝北野心密謀作反，販運私鹽，及後得悉村中藏有烏金，乃千方百計趕走村民。此時朝廷亦在意北之舉動，派密探田仲謀微服出查，田在飛相助之下，終獲北造反之書函；北為奪回，竟派情婦祝夢（林穎嫻）假意親近飛，到底飛能否揭破北之陰謀，烏金最後又鹿死誰手……",
+    "popularity": 5.3469,
+    "poster_path": "/yoSh1et3DxSjaIgsSjIwh3Po7Pg.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1990-11-05",
+        "episode_count": 20,
+        "id": 144673,
+        "name": "第 1 季",
+        "overview": "《烏金血劍》，原著黃易。1990 年由香港電視廣播有限公司改編成電視劇版本。共 20 集。由劉家豪監制。周慧敏，劉錫明，張兆輝主演。此劇亦是 23 週年台慶劇。該劇講述了一段江湖故事。武林後起之秀風亦飛所持神劍，精於冶煉之術的兵甲派歷代相傳。烏金，系從天而降的異質寶物，埋於地下十萬年之後，通體將變成烏黑色，且泛金光；但再過百年，則化為平凡黑石。如若在百年之內，採出此物，並配以鑄煉秘術，就能煉成具有生命靈性的寶劍。雲上村開採出烏金寶礦，但見風即成頑鐵。兵甲派鑄劍高手鐵隱、宗丹師兄弟苦心孤詣，終於探得烏金劍冶煉之法。宗丹不惜以身投爐，鑄煉成這柄烏金血劍，贈與少俠風亦飛，以禦魔道第一高手歐陽逆天。靈劍與第一個接觸的人風亦飛果然心意相通，劍人合一，劍斃歐陽逆天。（見黃易《烏金血劍》）\n\n劃破武俠劇傳統典範，激情動感全新接觸，\"烏金血劍”破空出鞘。無線經典古裝武俠劇，是香港 90 年代當紅小生劉錫明，聯袂玉女派掌門人周慧敏聯手打造這段亂世梟雄演義。而當時羅嘉良還未大紅大紫，只是飾演配角，直到 1996 年的《天地男兒》才成就了羅嘉良。二十集古裝劇[烏金血劍]道出了中國多少梟雄為了權力皇座而興風作浪，視民命如草芥。但亂世往往又能激勵出不少英雄豪傑，抱仁人俠客之心，與野心爭權者周旋到底。\n\n劇中主角風亦飛（劉錫明）出生於村內一獵戶家庭，父親上山捕豹失蹤，兄風亦樂（羅嘉良）因目睹慘變而刺激至雙目失明。從此飛與母、兄、姊風玉蓮（王敏明）相依為命，採藥為生。飛在村中更結識了一班退隱高人，學得一身武藝。一次，飛代母出城交藥，遇上財主之女唐劍兒（周慧敏），二人由誤會鬥氣而變成情侶。此外，樂亦一直暗戀鄰家少女慕青思（關秀媚），但好事多磨，思的美貌又惹來小王子朱君宇（張兆輝）的追求。宇與父朱勝北野心密謀作反，販運私鹽，及後得悉村中藏有烏金，乃千方百計趕走村民。此時朝廷亦在意北之舉動，派密探田仲謀微服出查，田在飛相助之下，終獲北造反之書函；北為地回，竟派情婦祝夢（林穎嫻）假意親近飛，到底飛能否揭破北之陰謀，烏金最後又鹿死誰手……",
+        "poster_path": "/yoSh1et3DxSjaIgsSjIwh3Po7Pg.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 146624,
+          "known_for_department": "Acting",
+          "name": "周慧敏",
+          "original_name": "周慧敏",
+          "popularity": 1.8227,
+          "profile_path": "/mejpx1shZduknSiB395pa4eR0mz.jpg",
+          "character": "",
+          "credit_id": "614490105e12000063c90ba8",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1118407,
+          "known_for_department": "Acting",
+          "name": "劉錫明",
+          "original_name": "劉錫明",
+          "popularity": 1.5194,
+          "profile_path": "/8W7DzkYAK75tdTevSvY15pd3RZe.jpg",
+          "character": "",
+          "credit_id": "6144901885c0a20029584a2e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 72732,
+          "known_for_department": "Acting",
+          "name": "張兆輝",
+          "original_name": "張兆輝",
+          "popularity": 5.2823,
+          "profile_path": "/jTrBt3y43LsO8XYsQnWg8bdwsP2.jpg",
+          "character": "",
+          "credit_id": "6144901f5e1200008da84a08",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "",
+          "credit_id": "614490255e1200004233aea4",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 556802,
+          "known_for_department": "Acting",
+          "name": "林穎嫻",
+          "original_name": "林穎嫻",
+          "popularity": 1.3586,
+          "profile_path": "/kqNqz5PGJiLSv5s41N1YSkSCabR.jpg",
+          "character": "",
+          "credit_id": "642536ec8de0ae01134e2b1c",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2820880,
+          "known_for_department": "Acting",
+          "name": "王敏明",
+          "original_name": "Stella Wong",
+          "popularity": 0.2828,
+          "profile_path": "/uakqdrCrld5sCMCOIpeCXIFjBjs.jpg",
+          "character": "",
+          "credit_id": "643bcca646aed4049e4f8846",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "",
+          "credit_id": "643bccae378062051015e9e4",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1266032,
+          "known_for_department": "Acting",
+          "name": "吳剛",
+          "original_name": "Ng Gong",
+          "popularity": 0.6178,
+          "profile_path": "/oSqLJxPGHqkFXWlwif8snbc5c8u.jpg",
+          "character": "",
+          "credit_id": "643bccb746aed402eb4f85bf",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1340265,
+          "known_for_department": "Acting",
+          "name": "方偉傑",
+          "original_name": "Ian Fang",
+          "popularity": 0.3691,
+          "profile_path": "/61KxaDimU1hfqj7ENLw00PnooHW.jpg",
+          "character": "",
+          "credit_id": "643bccbfda10f01bd764b135",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1407527,
+          "known_for_department": "Acting",
+          "name": "羅國維",
+          "original_name": "羅國維",
+          "popularity": 1.0077,
+          "profile_path": "/4QcjG1q9HUXqLDXBcuT8pnjlDwN.jpg",
+          "character": "",
+          "credit_id": "643bccc64d67910521d78f03",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2611122,
+          "known_for_department": "Acting",
+          "name": "劉桂芳",
+          "original_name": "劉桂芳",
+          "popularity": 0.7589,
+          "profile_path": "/tX7SQJBP6lFcEQUeNzfg50opz84.jpg",
+          "character": "",
+          "credit_id": "643bcccc4d679104f3d78edb",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3444638,
+          "known_for_department": "Acting",
+          "name": "關菁",
+          "original_name": "關菁",
+          "popularity": 1.2509,
+          "profile_path": "/9ItgkyBLMuR1GZZ3WUJMT85HgnS.jpg",
+          "character": "",
+          "credit_id": "643bccd24d67910495d78d24",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 83820,
+          "known_for_department": "Acting",
+          "name": "林家棟",
+          "original_name": "林家棟",
+          "popularity": 3.6106,
+          "profile_path": "/1IbIMJ4vfUgzlkiJcufNCyMWqSh.jpg",
+          "character": "",
+          "credit_id": "643bccd88ec4ab04eeaed962",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1134737,
+          "known_for_department": "Acting",
+          "name": "白茵",
+          "original_name": "白茵",
+          "popularity": 1.5646,
+          "profile_path": "/doDoLeklQcP425eNgvmW2ZlR7Yv.jpg",
+          "character": "",
+          "credit_id": "643bccdf8ec4ab04c4aeda5a",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1575541,
+          "known_for_department": "Acting",
+          "name": "朱鐵和",
+          "original_name": "Chu Tit-Wo",
+          "popularity": 0.6407,
+          "profile_path": "/mMrzg1XHDfGvkRXCW6xlzCOxgOz.jpg",
+          "character": "",
+          "credit_id": "643bcce78ec4ab04eeaed96d",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191924,
+          "known_for_department": "Acting",
+          "name": "羅樂林",
+          "original_name": "羅樂林",
+          "popularity": 2.7583,
+          "profile_path": "/uAXkwd18mNY9Pe436J7K9CVUVWV.jpg",
+          "character": "",
+          "credit_id": "643bccef378062051015ea14",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1329775,
+          "known_for_department": "Acting",
+          "name": "黃一山",
+          "original_name": "黃一山",
+          "popularity": 1.4364,
+          "profile_path": "/e3om7myl5ZKXt1KaRbSYvAd0N35.jpg",
+          "character": "",
+          "credit_id": "643bccfe37806204e615ebd3",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1539924,
+          "known_for_department": "Acting",
+          "name": "蔡國慶",
+          "original_name": "蔡國慶",
+          "popularity": 1.2159,
+          "profile_path": "/Lc4RyaubBFFECBumqeFRBlVZs.jpg",
+          "character": "",
+          "credit_id": "643bcd068ec4ab04eeaed982",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140481,
+          "known_for_department": "Acting",
+          "name": "劉江",
+          "original_name": "劉江",
+          "popularity": 4.0834,
+          "profile_path": "/gPpIoMRW6XSnqmRFIT1GrrHFXF8.jpg",
+          "character": "",
+          "credit_id": "643bcd15da10f01bff64b122",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227804,
+          "known_for_department": "Acting",
+          "name": "關秀媚",
+          "original_name": "關秀媚",
+          "popularity": 1.7599,
+          "profile_path": "/tHHsZzWsfInMPT8kJJO6JW0DNv0.jpg",
+          "character": "",
+          "credit_id": "643bcd1cda10f01bff64b12a",
+          "order": 19
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 25253,
+          "known_for_department": "Acting",
+          "name": "艾威",
+          "original_name": "艾威",
+          "popularity": 1.8692,
+          "profile_path": "/szSsgZ32lyI32lEvo7xYgQbo01x.jpg",
+          "character": "",
+          "credit_id": "643bcd2337806204e615ebea",
+          "order": 20
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3546326,
+          "known_for_department": "Acting",
+          "name": "孫季卿",
+          "original_name": "孫季卿",
+          "popularity": 0.8982,
+          "profile_path": "/nLSrvO80TnMLzIfwVQ38R7RHg14.jpg",
+          "character": "",
+          "credit_id": "643bcd2c8ec4ab04c4aeda8b",
+          "order": 21
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3671097,
+          "known_for_department": "Acting",
+          "name": "黃成想",
+          "original_name": "黃成想",
+          "popularity": 0.6117,
+          "profile_path": "/tSLxGdqRsHBFErCJjZcF5JqDCCN.jpg",
+          "character": "",
+          "credit_id": "643bcd342ea6b904c7514f3b",
+          "order": 22
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 956575,
+          "known_for_department": "Acting",
+          "name": "黃一飛",
+          "original_name": "黃一飛",
+          "popularity": 3.1243,
+          "profile_path": "/wheHzGAKymdMeOVneeXwt1GJwew.jpg",
+          "character": "",
+          "credit_id": "643bcd3a2ea6b9048551483c",
+          "order": 23
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "乌金血剑",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "The Hunter’s Prey",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Black Gold Blood Sword",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

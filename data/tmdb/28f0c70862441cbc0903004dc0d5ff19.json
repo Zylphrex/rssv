@@ -1,0 +1,186 @@
+{
+  "canonical_series_id": 1170,
+  "title": "美食強人",
+  "english_title": "Big Feast Duel",
+  "normalized_key": "美食強人",
+  "md5": "28f0c70862441cbc0903004dc0d5ff19",
+  "matched": true,
+  "query": "美食強人",
+  "query_source": "title",
+  "tmdb_id": 339646,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uF0ZWclVujTCkc7UMAxBnBTmgsF.jpg",
+        "genre_ids": [],
+        "id": 339646,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "美食強人",
+        "overview": "由名廚權威品評、食家真實試煉，四十間餐廳角逐十強美食代表！「視帝」陳豪、「視后」龔嘉欣化身《美食強人》，以焗豬扒飯、雲吞麵、西多士、乳鴿、漢堡包、蝦餃等十大主題，嚴選大灣區最強美食指南。團隊深入餐廳重地，一探鮮為人知的美味故事。城中名廚、知名食家、嘴刁藝人等組成試食團，也會秘密探店，將真實食評報告帶回錄影廠。一輪舌戰與點評，主題美食的強人認證店隨即誕生！觀眾亦可參與投票，選出「我最喜愛的美食」。",
+        "popularity": 1.0909,
+        "poster_path": "/skn2ShQUNCSqlSrBg2oerNaa6Rx.jpg",
+        "first_air_date": "2026-10-19",
+        "softcore": false,
+        "name": "美食強人",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/uF0ZWclVujTCkc7UMAxBnBTmgsF.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-19",
+    "genres": [],
+    "homepage": "",
+    "id": 339646,
+    "in_production": true,
+    "languages": [],
+    "last_air_date": "2026-10-23",
+    "last_episode_to_air": {
+      "id": 8026492,
+      "name": "第 20 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-11-13",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 339646,
+      "still_path": "/e3xAcnBlV466J91mMEqpfBrdIbd.jpg"
+    },
+    "name": "美食強人",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "美食強人",
+    "overview": "由名廚權威品評、食家真實試煉，四十間餐廳角逐十強美食代表！「視帝」陳豪、「視后」龔嘉欣化身《美食強人》，以焗豬扒飯、雲吞麵、西多士、乳鴿、漢堡包、蝦餃等十大主題，嚴選大灣區最強美食指南。團隊深入餐廳重地，一探鮮為人知的美味故事。城中名廚、知名食家、嘴刁藝人等組成試食團，也會秘密探店，將真實食評報告帶回錄影廠。一輪舌戰與點評，主題美食的強人認證店隨即誕生！觀眾亦可參與投票，選出「我最喜愛的美食」。",
+    "popularity": 1.0909,
+    "poster_path": "/skn2ShQUNCSqlSrBg2oerNaa6Rx.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2026-10-19",
+        "episode_count": 20,
+        "id": 552471,
+        "name": "Season 1",
+        "overview": "由名廚權威品評、食家真實試煉，四十間餐廳角逐十強美食代表！「視帝」陳豪、「視后」龔嘉欣化身《美食強人》，以焗豬扒飯、雲吞麵、西多士、乳鴿、漢堡包、蝦餃等十大主題，嚴選大灣區最強美食指南。團隊深入餐廳重地，一探鮮為人知的美味故事。城中名廚、知名食家、嘴刁藝人等組成試食團，也會秘密探店，將真實食評報告帶回錄影廠。一輪舌戰與點評，主題美食的強人認證店隨即誕生！觀眾亦可參與投票，選出「我最喜愛的美食」。",
+        "poster_path": "/skn2ShQUNCSqlSrBg2oerNaa6Rx.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 551869,
+          "known_for_department": "Acting",
+          "name": "陳豪",
+          "original_name": "陳豪",
+          "popularity": 2.3869,
+          "profile_path": "/2jNzC5xb2gSPyNckZ40AiK5Ecxs.jpg",
+          "character": "主持",
+          "credit_id": "6ada55660b30605c292154e7",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1622984,
+          "known_for_department": "Acting",
+          "name": "龔嘉欣",
+          "original_name": "龔嘉欣",
+          "popularity": 1.1828,
+          "profile_path": "/jgwqhoRtM4v5SEIEOfIvFCkHyeG.jpg",
+          "character": "主持",
+          "credit_id": "6ada55778369caeb672154f4",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3007594,
+          "known_for_department": "Acting",
+          "name": "林秀怡",
+          "original_name": "林秀怡",
+          "popularity": 0.8658,
+          "profile_path": "/szcaHjlB62vP5OmCjbD3ag5A5AG.jpg",
+          "character": "探店專員",
+          "credit_id": "6ada55f41a939aeb9cb5c819",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4027124,
+          "known_for_department": "Acting",
+          "name": "陳浚霆",
+          "original_name": "Andrew Chan",
+          "popularity": 0.5423,
+          "profile_path": "/nZtTpLcVPPYBqAXeuycKmzU2bBw.jpg",
+          "character": "探店專員",
+          "credit_id": "6ada561a363d4b550c31fdac",
+          "order": 3
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "US",
+          "title": "Big Feast Duel",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

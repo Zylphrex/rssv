@@ -1,0 +1,417 @@
+{
+  "canonical_series_id": 303,
+  "title": "法证先锋6",
+  "english_title": "Forensic Heroes 6",
+  "normalized_key": "法证先锋6",
+  "md5": "e1102a0f23863387b4294dc0f5163a97",
+  "matched": true,
+  "query": "法证先锋6",
+  "query_source": "title",
+  "tmdb_id": 260725,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qaQVyKileGNnGasYOXpT65mPRB.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 260725,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "法證先鋒VI:倖存者的救贖",
+        "overview": "面對一個個錯綜復雜的懸疑案件，法證部高級化驗師餘星柏、重案組高級督察井浩然、法醫科高級醫生範佩清三人團將如何一步步抽絲剝繭，在危機四伏的謎團中，用科學揭露事實尋覓真相？在面臨生死時，他們又將如何堅守本心，完成對自我和他人的救贖？一切答案都將在本季劇集中揭曉。",
+        "popularity": 9.8377,
+        "poster_path": "/yDZSHnfuEg7qfjY8Tfb6ZXNnofx.jpg",
+        "first_air_date": "2024-08-07",
+        "softcore": false,
+        "name": "法證先鋒VI:倖存者的救贖",
+        "vote_average": 5.0,
+        "vote_count": 2
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/qaQVyKileGNnGasYOXpT65mPRB.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-08-07",
+    "genres": [
+      {
+        "id": 80,
+        "name": "犯罪"
+      },
+      {
+        "id": 9648,
+        "name": "悬疑"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/forensicheroesviredemption_141549/%E6%B3%95%E8%AD%89%E5%85%88%E9%8B%92VI%EF%B9%95%E5%80%96%E5%AD%98%E8%80%85%E7%9A%84%E6%95%91%E8%B4%96",
+    "id": 260725,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2024-08-23",
+    "last_episode_to_air": {
+      "id": 5545036,
+      "name": "日本警方接寶英求救電話",
+      "overview": "(大結局) 日本警員服部研一郎通知星拍，指報案中心曾收到寶英的求救電話。根據種種線索，日本警方終於找到寶英所在的地點。星柏與研一郎等進入地下室，找到一個大鐵籠，卻不見寶英！星柏、研一郎及後找到線索，循著線索找至一座森林，星柏急於追尋寶英的下落，不顧危險闖進森林，研一郎追至欲阻止，此時有人向二人迎面走來，那人手持一把染了血的利刀……另一方面，浩然致電書婷，書婷提到她對赴巴黎工作之事已有決定……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2024-08-23",
+      "episode_number": 24,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 43,
+      "season_number": 1,
+      "show_id": 260725,
+      "still_path": "/pxOLQEwgnWvmsPPWmIGi4yqTPAs.jpg"
+    },
+    "name": "法證先鋒VI:倖存者的救贖",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      },
+      {
+        "id": 1419,
+        "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      },
+      {
+        "id": 7083,
+        "logo_path": "/6791fHgdI5pFQGanQfaaSPdI7Yd.png",
+        "name": "TVB Anywhere",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "法證先鋒VI:倖存者的救贖",
+    "overview": "面對一個個錯綜復雜的懸疑案件，法證部高級化驗師餘星柏、重案組高級督察井浩然、法醫科高級醫生範佩清三人團將如何一步步抽絲剝繭，在危機四伏的謎團中，用科學揭露事實尋覓真相？在面臨生死時，他們又將如何堅守本心，完成對自我和他人的救贖？一切答案都將在本季劇集中揭曉。",
+    "popularity": 9.8377,
+    "poster_path": "/yDZSHnfuEg7qfjY8Tfb6ZXNnofx.jpg",
+    "production_companies": [
+      {
+        "id": 235472,
+        "logo_path": null,
+        "name": "77 Atelier Limited",
+        "origin_country": "HK"
+      },
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      },
+      {
+        "id": 48460,
+        "logo_path": "/7m3BMwdstKRqw7qg5vSYW2S0HrR.png",
+        "name": "Youku",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "CN",
+        "name": "China"
+      },
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2024-08-07",
+        "episode_count": 24,
+        "id": 405028,
+        "name": "法證先鋒 6：倖存者的救贖",
+        "overview": "面對一個個錯綜復雜的懸疑案件，法證部高級化驗師餘星柏（黃宗澤 飾）、重案組高級督察井浩然（袁偉豪 飾）、法醫科高級醫生範佩清（蔡潔 飾）三人團將如何一步步抽絲剝繭，在危機四伏的謎團中，用科學揭露事實尋覓真相？在面臨生死時，他們又將如何堅守本心，完成對自我和他人的救贖？一切答案都將在本季劇集中揭曉。",
+        "poster_path": "/yDZSHnfuEg7qfjY8Tfb6ZXNnofx.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Yu Sing-pak",
+          "credit_id": "66ada588cf3b9f06b9b2cc45",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1615007,
+          "known_for_department": "Acting",
+          "name": "袁偉豪",
+          "original_name": "袁偉豪",
+          "popularity": 1.6631,
+          "profile_path": "/l2I4dLefQPTFZ0N2gkXm8KEgX1h.jpg",
+          "character": "Tseng Ho-yin",
+          "credit_id": "66ada594c1afc0fa87c049e6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1450374,
+          "known_for_department": "Acting",
+          "name": "蔡潔",
+          "original_name": "蔡洁",
+          "popularity": 2.0067,
+          "profile_path": "/rt0aCtGoKIiCObfdV9JhP6nRiUE.jpg",
+          "character": "Fan Pui-ching",
+          "credit_id": "66ada59c6bf1c9f78350bdb6",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3386075,
+          "known_for_department": "Acting",
+          "name": "林正峰",
+          "original_name": "林正峰",
+          "popularity": 0.6537,
+          "profile_path": "/4kSuZ4Qly2BDMVKdB3iqi27GyKj.jpg",
+          "character": "Ching Long",
+          "credit_id": "66c9600f835326732a5eecc8",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4894670,
+          "known_for_department": "Acting",
+          "name": "阮嘉敏",
+          "original_name": "阮嘉敏",
+          "popularity": 0.7497,
+          "profile_path": "/fJ9ix3mWO65IDMdueOp9ciZqfuj.jpg",
+          "character": "Wong Ching",
+          "credit_id": "66c9601bdf0b5a7d3315bf11",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3128023,
+          "known_for_department": "Acting",
+          "name": "戴祖儀",
+          "original_name": "戴祖儀",
+          "popularity": 1.1567,
+          "profile_path": "/rJFWTXdqhmoeaI1mkI7kwpcHUf2.jpg",
+          "character": "Fong Hoi-yan",
+          "credit_id": "66c9602ad48f92d38f94ab15",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3492703,
+          "known_for_department": "Acting",
+          "name": "吳兆麟",
+          "original_name": "吴兆麟",
+          "popularity": 0.6689,
+          "profile_path": "/a3Zr4UFvo3qUDqi7Hdv8hNDieAF.jpg",
+          "character": "",
+          "credit_id": "6ac99c5ec294327689d3306f",
+          "order": 6
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2774512,
+          "known_for_department": "Writing",
+          "name": "方世強",
+          "original_name": "方世強",
+          "popularity": 0.4424,
+          "profile_path": null,
+          "credit_id": "66be9fcc94f8acdda25ab905",
+          "department": "Directing",
+          "job": "Script Supervisor"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "66bea0211b7f6ea67150d559",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3546816,
+          "known_for_department": "Production",
+          "name": "謝穎",
+          "original_name": "谢颖",
+          "popularity": 0.8124,
+          "profile_path": "/jLcXoZpNoWnKHaLkVtsc5PRTybB.jpg",
+          "credit_id": "66bea031b35e91e15705d3b7",
+          "department": "Production",
+          "job": "Executive Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3390479,
+          "known_for_department": "Directing",
+          "name": "黃國輝",
+          "original_name": "黃國輝",
+          "popularity": 0.1284,
+          "profile_path": null,
+          "credit_id": "66be9f90e098d815045ab8cd",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4888506,
+          "known_for_department": "Writing",
+          "name": "葉泳洪",
+          "original_name": "葉泳洪",
+          "popularity": 0.1037,
+          "profile_path": null,
+          "credit_id": "66bea15722d6ffe9d15ab92f",
+          "department": "Writing",
+          "job": "Screenplay"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "66ada44551213af091bd78c9",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1928310,
+          "known_for_department": "Writing",
+          "name": "伍立光",
+          "original_name": "伍立光",
+          "popularity": 0.3087,
+          "profile_path": null,
+          "credit_id": "6ac2aed1353a509333ff40b1",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 452998,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋6之幸存者的救赎",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋6",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋VI",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "CN",
+          "title": "法证先锋6：幸存者的救赎",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Forensic Heroes VI: Redemption",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "Forensic Heroes VI",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "法證先鋒VI",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "法證先鋒6",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "法證先鋒6 倖存者的救贖",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

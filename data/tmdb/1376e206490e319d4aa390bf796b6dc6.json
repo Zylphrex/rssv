@@ -1,0 +1,177 @@
+{
+  "canonical_series_id": 1357,
+  "title": "獨嘉瞓過界指南",
+  "english_title": "Overnighters",
+  "normalized_key": "獨嘉瞓過界指南",
+  "md5": "1376e206490e319d4aa390bf796b6dc6",
+  "matched": true,
+  "query": "獨嘉瞓過界指南",
+  "query_source": "title",
+  "tmdb_id": 302971,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q7s89FUUlTJsyblyPZkEUxVw2eu.jpg",
+        "genre_ids": [],
+        "id": 302971,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "zh",
+        "original_name": "獨嘉瞓過界指南",
+        "overview": "《獨嘉瞓過界指南》（英文：Overnighters）係香港無綫電視製作嘅遊埠節目，《獨嘉登機指南》續作，一樣由謝茜嘉、馮皓揚同蔡景行主持，由2025年9月25號開始逢禮拜四、五21:30-22:00[註 1]喺TVB Plus播。節目會係越南、日本、中國內地發掘獨家宿一宵嘅移動交通工具。",
+        "popularity": 0.452,
+        "poster_path": "/nWnkIu1IGBHmYEg03rgdD0Z7YHl.jpg",
+        "first_air_date": "2025-09-25",
+        "softcore": false,
+        "name": "獨嘉瞓過界指南",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/q7s89FUUlTJsyblyPZkEUxVw2eu.jpg",
+    "created_by": [
+      {
+        "id": 5748214,
+        "credit_id": "68ede61a79615af5e4a73089",
+        "name": "謝茜嘉",
+        "original_name": "謝茜嘉",
+        "gender": 0,
+        "profile_path": "/aveHBNFSfj5QcIQ9JRPhZtdJax3.jpg"
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-25",
+    "genres": [],
+    "homepage": "https://programme.tvb.com/tc/theterminals2_144251/%E7%8D%A8%E5%98%89%E7%9E%93%E9%81%8E%E7%95%8C%E6%8C%87%E5%8D%97",
+    "id": 302971,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2025-10-24",
+    "last_episode_to_air": {
+      "id": 6628955,
+      "name": "山上「古老」遊樂園、豪華巴士宿一宵",
+      "overview": "乘卡通纜車闖進「奇妙國度」，三主持要在生駒山遊樂園尋回童真。輕鬆體驗單軌腳踏車，同時遠眺大阪市景，寫意中卻帶點怯？試玩日本最古老的大型機動遊戲，三人「登機」拾初心，山頂觀景台也是打卡熱點。\n\n延續「歡樂時光」，團隊找到奈良釀酒廠附設酒吧，品嚐四款鮮釀啤酒與小食組合，味道有幾夾？行仔、羊羊帶來試食報告。\n\n開往東京的豪華過夜巴士設獨立房間，嘉姐突襲拍檔房，卻見羊羊正更衣？途經休息站，兩「餓男」下車速買速食！",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2025-10-24",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 1,
+      "show_id": 302971,
+      "still_path": "/jBTbqmzOXqWEKpkoy3ztQGXFEQO.jpg"
+    },
+    "name": "獨嘉瞓過界指南",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "zh",
+    "original_name": "獨嘉瞓過界指南",
+    "overview": "《獨嘉瞓過界指南》（英文：Overnighters）係香港無綫電視製作嘅遊埠節目，《獨嘉登機指南》續作，一樣由謝茜嘉、馮皓揚同蔡景行主持，由2025年9月25號開始逢禮拜四、五21:30-22:00[註 1]喺TVB Plus播。節目會係越南、日本、中國內地發掘獨家宿一宵嘅移動交通工具。",
+    "popularity": 0.452,
+    "poster_path": "/nWnkIu1IGBHmYEg03rgdD0Z7YHl.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+      {
+        "air_date": "2025-09-25",
+        "episode_count": 10,
+        "id": 479821,
+        "name": "Season 1",
+        "overview": "",
+        "poster_path": "/nWnkIu1IGBHmYEg03rgdD0Z7YHl.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5748214,
+          "known_for_department": "Acting",
+          "name": "謝茜嘉",
+          "original_name": "謝茜嘉",
+          "popularity": 0.2353,
+          "profile_path": "/aveHBNFSfj5QcIQ9JRPhZtdJax3.jpg",
+          "character": "As self",
+          "credit_id": "68ede459a4dea7aca4a72ebb",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 5748216,
+          "known_for_department": "Acting",
+          "name": "蔡景行",
+          "original_name": "蔡景行",
+          "popularity": 0.1491,
+          "profile_path": "/uv5KQJsu1arXONrNTCXfg2ZbUyy.jpg",
+          "character": "As self",
+          "credit_id": "68ede644caf7b786d62828e6",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3165947,
+          "known_for_department": "Acting",
+          "name": "馮皓揚",
+          "original_name": "馮皓揚",
+          "popularity": 0.7518,
+          "profile_path": "/4Kmxgkd1JbcsTxaF8KKMu8rBO4N.jpg",
+          "character": "As self",
+          "credit_id": "68ede88d07406d29705eec6e",
+          "order": 2
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

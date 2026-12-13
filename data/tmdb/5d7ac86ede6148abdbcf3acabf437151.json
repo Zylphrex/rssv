@@ -1,0 +1,217 @@
+{
+  "canonical_series_id": 1229,
+  "title": "走過歷史大地",
+  "english_title": "Pilgrimage of History",
+  "normalized_key": "走過歷史大地",
+  "md5": "5d7ac86ede6148abdbcf3acabf437151",
+  "matched": true,
+  "query": "走過歷史大地",
+  "query_source": "title",
+  "tmdb_id": 325565,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dZLj01RMtlOYGdudj3KRSWq68O5.jpg",
+        "genre_ids": [
+          10764
+        ],
+        "id": 325565,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "cn",
+        "original_name": "走過歷史大地",
+        "overview": "",
+        "popularity": 0.8622,
+        "poster_path": "/b9mzI2c44GC4kSH23VSQyMVpyfn.jpg",
+        "first_air_date": "2026-06-15",
+        "softcore": false,
+        "name": "走過歷史大地",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/dZLj01RMtlOYGdudj3KRSWq68O5.jpg",
+    "created_by": [
+      {
+        "id": 6288391,
+        "credit_id": "6a3098648112cb1b6a545071",
+        "name": "劉美琪",
+        "original_name": "劉美琪",
+        "gender": 0,
+        "profile_path": null
+      },
+      {
+        "id": 6288392,
+        "credit_id": "6a30986b73f3983b1f175bdd",
+        "name": "姜彥愷",
+        "original_name": "姜彥愷",
+        "gender": 0,
+        "profile_path": null
+      }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-06-15",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "真人秀"
+      }
+    ],
+    "homepage": "https://programme.tvb.com/tc/pilgrimageofhistory_146460/episodes/%E8%B5%B0%E9%81%8E%E6%AD%B7%E5%8F%B2%E5%A4%A7%E5%9C%B0",
+    "id": 325565,
+    "in_production": true,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2026-06-26",
+    "last_episode_to_air": {
+      "id": 7424134,
+      "name": "第 10 集",
+      "overview": "",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2026-06-26",
+      "episode_number": 10,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 23,
+      "season_number": 1,
+      "show_id": 325565,
+      "still_path": null
+    },
+    "name": "走過歷史大地",
+    "next_episode_to_air": null,
+    "networks": [],
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "CN"
+    ],
+    "original_language": "cn",
+    "original_name": "走過歷史大地",
+    "overview": "",
+    "popularity": 0.8622,
+    "poster_path": "/b9mzI2c44GC4kSH23VSQyMVpyfn.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2026-06-15",
+        "episode_count": 10,
+        "id": 522664,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/ufxqMetY4z56YllRAH2PUbr7HQR.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2214358,
+          "known_for_department": "Acting",
+          "name": "洪永城",
+          "original_name": "洪永城",
+          "popularity": 1.1145,
+          "profile_path": "/vsJtcHg5IIOmZTIHrhntjjwZ5zl.jpg",
+          "character": "",
+          "credit_id": "6a309758ffb22f52cdcc1445",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227741,
+          "known_for_department": "Acting",
+          "name": "黃翠如",
+          "original_name": "黃翠如",
+          "popularity": 1.2227,
+          "profile_path": "/yjZHT5RSQunnEc1yLkyyPKLR3Lm.jpg",
+          "character": "",
+          "credit_id": "6a309761e4db18d6c256c82d",
+          "order": 1
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "GB",
+          "title": "Pilgrimage Of History",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "走過歷史大地",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "MO",
+          "title": "走過歷史大地",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "TW",
+          "title": "走過歷史大地",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Pilgrimage Of History",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

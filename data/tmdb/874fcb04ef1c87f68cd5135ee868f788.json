@@ -1,0 +1,368 @@
+{
+  "canonical_series_id": 421,
+  "title": "童时爱上你",
+  "english_title": "Childhood In A Capsule",
+  "normalized_key": "童时爱上你",
+  "md5": "874fcb04ef1c87f68cd5135ee868f788",
+  "matched": true,
+  "query": "童时爱上你",
+  "query_source": "title",
+  "tmdb_id": 204865,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yMj5vzZM1mpMMW8oCblvPvV4bSy.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 204865,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "童時愛上你",
+        "overview": "化妝 KOL 丁宥迎憑毒舌贏得人氣，集團接班人兼化妝品牌行政總裁雷紫彤高傲自我，她得知自家產品被宥迎狠批，兩人相遇即針鋒相對。一次意外，紫彤腦部受傷，心智變成了小童。紫彤的父親雷鎮嶽及助手商查禮要宥迎跟紫彤扮作夫妻，以制衡雷家長子雷德信。查禮盡力協助紫彤掩飾真相，卻遭德信抓到痛腳要脅……紫彤的率真與無機心融化身邊眾人，也提醒宥迎重拾赤子初心，二人互生情愫，過著甜蜜幸福日子之際，紫彤的腦傷出現惡化……",
+        "popularity": 3.7206,
+        "poster_path": "/lqrVCUsixVOVpPv1Il0d68MA7LQ.jpg",
+        "first_air_date": "2022-06-27",
+        "softcore": false,
+        "name": "童時愛上你",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/yMj5vzZM1mpMMW8oCblvPvV4bSy.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      42
+    ],
+    "first_air_date": "2022-06-27",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      },
+      {
+        "id": 35,
+        "name": "喜剧"
+      }
+    ],
+    "homepage": "",
+    "id": 204865,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2022-07-22",
+    "last_episode_to_air": {
+      "id": 3807769,
+      "name": "宥迎決定赴日發展",
+      "overview": "(大結局) 德信向鎮嶽道歉，父子和好，雷家回復昔日和睦。宥迎看到查禮於紫彤發放的全家福照片出現，宥基目睹後勸宥迎前赴日本發展，放下紫彤。宥迎主動約見日本公司代表加藤先生，聽他訴説愛情故事，及後重踏與紫彤經歷的蹤跡，感慨萬分。宥迎藉故跟紫彤見面，指自己決定赴日發展……查禮接手 Double P，德信著查禮追求紫彤，並安排兩人一同出埠工作。宥迎與紫彤分別出發離港，宥迎不捨紫彤，鼓起勇氣約見紫彤……",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2022-07-22",
+      "episode_number": 20,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 42,
+      "season_number": 1,
+      "show_id": 204865,
+      "still_path": null
+    },
+    "name": "童時愛上你",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "童時愛上你",
+    "overview": "化妝 KOL 丁宥迎憑毒舌贏得人氣，集團接班人兼化妝品牌行政總裁雷紫彤高傲自我，她得知自家產品被宥迎狠批，兩人相遇即針鋒相對。一次意外，紫彤腦部受傷，心智變成了小童。紫彤的父親雷鎮嶽及助手商查禮要宥迎跟紫彤扮作夫妻，以制衡雷家長子雷德信。查禮盡力協助紫彤掩飾真相，卻遭德信抓到痛腳要脅……紫彤的率真與無機心融化身邊眾人，也提醒宥迎重拾赤子初心，二人互生情愫，過著甜蜜幸福日子之際，紫彤的腦傷出現惡化……",
+    "popularity": 3.7206,
+    "poster_path": "/lqrVCUsixVOVpPv1Il0d68MA7LQ.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2022-06-27",
+        "episode_count": 20,
+        "id": 298765,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1613713,
+          "known_for_department": "Acting",
+          "name": "張振朗",
+          "original_name": "張振朗",
+          "popularity": 1.6251,
+          "profile_path": "/xwg4ha6y8nk6P9V8NHQLV0iKRmL.jpg",
+          "character": "Ding Yau-ying",
+          "credit_id": "62b8b488e1faed0b80234eea",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173598,
+          "known_for_department": "Acting",
+          "name": "高海寧",
+          "original_name": "高海寧",
+          "popularity": 2.8879,
+          "profile_path": "/trFirFO6af8zjdwbVNQI4YMpKf6.jpg",
+          "character": "Lui Zi-tung",
+          "credit_id": "62b8b496f0317400512084bf",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1238985,
+          "known_for_department": "Acting",
+          "name": "陳展鵬",
+          "original_name": "陳展鵬",
+          "popularity": 1.8182,
+          "profile_path": "/jD9jx5wiF3Y0XYzvcCNC2oRBrvT.jpg",
+          "character": "Sheung Cha-lai",
+          "credit_id": "62b8b4a86d97e60093fd1fdf",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 102883,
+          "known_for_department": "Acting",
+          "name": "胡楓",
+          "original_name": "胡楓",
+          "popularity": 3.3523,
+          "profile_path": "/o5MHNXhT5GUATZoYxuXhw4ts3jK.jpg",
+          "character": "Lui Zhen-ngok",
+          "credit_id": "62b8b4bb3d43e0006166f7eb",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064589,
+          "known_for_department": "Acting",
+          "name": "袁文傑",
+          "original_name": "袁文傑",
+          "popularity": 1.2137,
+          "profile_path": "/r9UznJQuycGBgy0gSG9jwUQ0DUP.jpg",
+          "character": "Lui Tak-shun",
+          "credit_id": "62b8b4cb2e2b2c031eb53b2d",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2070063,
+          "known_for_department": "Acting",
+          "name": "糖妹",
+          "original_name": "糖妹",
+          "popularity": 0.9381,
+          "profile_path": "/gQ1ak4CR7kloUq8iKjKFIXk5GKT.jpg",
+          "character": "",
+          "credit_id": "643a3c88b6c26404c039ad4f",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1258593,
+          "known_for_department": "Acting",
+          "name": "吳家樂",
+          "original_name": "吳家樂",
+          "popularity": 1.0049,
+          "profile_path": "/uyiHcvCdPedEfgbbft6a5FopLEg.jpg",
+          "character": "",
+          "credit_id": "643a3c9e8d22fc0466dea138",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3853495,
+          "known_for_department": "Acting",
+          "name": "尹詩沛",
+          "original_name": "尹詩沛",
+          "popularity": 0.6213,
+          "profile_path": "/7SIepYUyvsQCLALOXSqWsPz4lYr.jpg",
+          "character": "",
+          "credit_id": "643a3ca7651fcf05136ee2d5",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2726424,
+          "known_for_department": "Acting",
+          "name": "黃建東",
+          "original_name": "黃建東",
+          "popularity": 0.6102,
+          "profile_path": "/ox5b6lqp98JFJqbhenvf86PylU7.jpg",
+          "character": "",
+          "credit_id": "643a3cae651fcf02eb6ee070",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 4011360,
+          "known_for_department": "Acting",
+          "name": "關曜儁",
+          "original_name": "關曜儁",
+          "popularity": 0.5137,
+          "profile_path": "/et7Hpsf1ebd7VYi5rj4JJ6mfzJZ.jpg",
+          "character": "",
+          "credit_id": "643a3d04091e6205055dfe52",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 240164,
+          "known_for_department": "Acting",
+          "name": "文雪兒",
+          "original_name": "文雪兒",
+          "popularity": 1.4953,
+          "profile_path": "/uEiYm0iTAOnWNJHFNwhnBJ11c0K.jpg",
+          "character": "",
+          "credit_id": "643a3d8ae8d0b4051d9e0bf9",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 2064594,
+          "known_for_department": "Acting",
+          "name": "楊證樺",
+          "original_name": "楊證樺",
+          "popularity": 0.8677,
+          "profile_path": "/pwdViwwBvYHDVP1XmOyquIkK0k7.jpg",
+          "character": "",
+          "credit_id": "643a3d92091e6202eb5dfd74",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3767248,
+          "known_for_department": "Acting",
+          "name": "曾慧雲",
+          "original_name": "曾慧雲",
+          "popularity": 0.8422,
+          "profile_path": "/gwHm21hjtRwLFKQsbfwUHd2fwEa.jpg",
+          "character": "",
+          "credit_id": "643a3d99e3294302ebf9987f",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3390465,
+          "known_for_department": "Acting",
+          "name": "蘇恩磁",
+          "original_name": "蘇恩磁",
+          "popularity": 0.7608,
+          "profile_path": "/uIgBLgLISWJqBwfBC6sgmrqt7Hn.jpg",
+          "character": "",
+          "credit_id": "643a3da0651fcf04b86ee359",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 3522802,
+          "known_for_department": "Acting",
+          "name": "李君妍",
+          "original_name": "李君妍",
+          "popularity": 0.5699,
+          "profile_path": "/ta7XKw5il7JxzSYseu6dCtsWo0I.jpg",
+          "character": "",
+          "credit_id": "643a3da631234504c4d82747",
+          "order": 14
+        }
+      ],
+      "crew": []
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 421753,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "HK",
+          "title": "Childhood In A Capsule",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "HK",
+          "title": "童時愛上你",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

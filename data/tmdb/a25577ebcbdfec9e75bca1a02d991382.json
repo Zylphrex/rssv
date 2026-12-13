@@ -1,0 +1,370 @@
+{
+  "canonical_series_id": 1016,
+  "title": "火玫瑰",
+  "english_title": "Vengeance",
+  "normalized_key": "火玫瑰",
+  "md5": "a25577ebcbdfec9e75bca1a02d991382",
+  "matched": true,
+  "query": "火玫瑰",
+  "query_source": "title",
+  "tmdb_id": 89723,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gPHT8fWjiTl4a9YkRUyDr7q4kn9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 89723,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "火玫瑰",
+        "overview": "歐陽海潮（温碧霞飾）自幼生活在育幼院，多年來，她的助養人 Uncle Rain 一直是她認知外面世界的窗口，不間斷的通信令兩人建立了深厚的感情，遺憾在緣慳一面。踏入社會的海潮與失散多年的母親（羅蘭 飾）重逢，得知自己的悲慘身世，決定向迫使她家破人亡的喬永發（王偉 飾）報仇。\n\n更目睹生母被害，且永發要斬草除根，故她決定報復；忍痛與初戀情人方有為（尹揚明）分手，假意與永發三子喬歷（羅嘉良）拍拖，喬立見自己所愛與親弟訂婚而無法向海潮吐露真情，感到忐忑不安。\n\n海潮掌握了永發犯罪證據，向警方舉報卻反被牽聯，喬歷為了避禍將海潮騙出公海謀害，結果海潮流落越柬邊界受盡折磨摧殘。幸在一次戰火中逃出卻淪為乞丐。喬立拋棄優厚的測師工作，千裏尋海潮，二人終重逢，海潮被喬立之真情打動，二人結婚過上新生活。\n\n然而海潮心底仍想復仇，於是暗中藉助契爺之財力令永發家散人亡。海潮大仇終報。但喬立能否原諒海潮？海潮與喬立的一段情緣又是否就此告終呢？",
+        "popularity": 5.0291,
+        "poster_path": "/A0ORgwQEDCGNwK44eNsZ1sMF9Vl.jpg",
+        "first_air_date": "1992-05-04",
+        "softcore": false,
+        "name": "火玫瑰",
+        "vote_average": 7.5,
+        "vote_count": 4
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/emE44o2dPVm5bLJgx3MbcPRQTHc.jpg",
+        "genre_ids": [],
+        "id": 312810,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "กุหลาบเล่นไฟ",
+        "overview": "",
+        "popularity": 2.0312,
+        "poster_path": "/uiZdSG7YuN7OUFnhcNTSqqMrC83.jpg",
+        "first_air_date": "2026-02-09",
+        "softcore": false,
+        "name": "กุหลาบเล่นไฟ",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/1WwHh2jk9zRYUsPXlui0gN8YwIS.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 123433,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "烽火铁骑",
+        "overview": "全國第一部講述滇西少數民族抗戰歷史的電視劇《邊寨烽火》演繹抗日戰爭時期傣家姐妹花與抗日遊擊隊聯手狙敵的熱血戰歌。",
+        "popularity": 1.3272,
+        "poster_path": "/fm33sSs1n72LPBJQ4SglYtcMaLx.jpg",
+        "first_air_date": "2013-01-25",
+        "softcore": false,
+        "name": "烽火鐵騎",
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aXtD6Fpm6xNMMprLaEHk7XccKph.jpg",
+        "genre_ids": [
+          10766,
+          18
+        ],
+        "id": 60143,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "กุหลาบไฟ",
+        "overview": "",
+        "popularity": 2.1091,
+        "poster_path": "/rWUeWmU6Rchyt6uSfelWTwk8dLC.jpg",
+        "first_air_date": "2013-07-24",
+        "softcore": false,
+        "name": "กุหลาบไฟ",
+        "vote_average": 6.8,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 312576,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "我与玫瑰",
+        "overview": "",
+        "popularity": 0.314,
+        "poster_path": "/3YpBVPVl0pMbOccGoCZeACYfw9a.jpg",
+        "first_air_date": "2025-05-16",
+        "softcore": false,
+        "name": "我与玫瑰",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 5
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/gPHT8fWjiTl4a9YkRUyDr7q4kn9.jpg",
+    "created_by": [],
+    "episode_run_time": [
+      45
+    ],
+    "first_air_date": "1992-05-04",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/vengeance_103221/Vengeance/",
+    "id": 89723,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "1992-06-26",
+    "last_episode_to_air": {
+      "id": 1855303,
+      "name": "第 40 集",
+      "overview": "海潮深謀遠慮，不動聲色讓喬歷逐一踩上自己佈下的陷阱。喬歷以為處處都擊敗海潮，被勝利沖昏頭腦。\n\n海潮終窺準機會，攻其不備下重注打敗他，令喬歷事業一敗塗地，更因被控訛騙偽造假賬等罪，致身敗名裂。\n\n喬歷心深不忿，利用喬立引海潮露面，以圖將她置諸死地，幸警方及時趕至，喬立、海潮倖免於難。\n\n喬立此時才知道原來海潮一直沒拋棄報仇，傷心之餘，勸她就此罷休，海潮口頭上答應。\n\n永發飽受打擊，垂垂老矣，但海潮仍不放過他，繼續折磨永發。喬立明白海潮已變成一個復仇機械，對她已死心，遠走高飛。",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "1992-06-26",
+      "episode_number": 40,
+      "episode_type": "finale",
+      "production_code": "",
+      "runtime": 45,
+      "season_number": 1,
+      "show_id": 89723,
+      "still_path": null
+    },
+    "name": "火玫瑰",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "火玫瑰",
+    "overview": "歐陽海潮（温碧霞飾）自幼生活在育幼院，多年來，她的助養人 Uncle Rain 一直是她認知外面世界的窗口，不間斷的通信令兩人建立了深厚的感情，遺憾在緣慳一面。踏入社會的海潮與失散多年的母親（羅蘭 飾）重逢，得知自己的悲慘身世，決定向迫使她家破人亡的喬永發（王偉 飾）報仇。\n\n更目睹生母被害，且永發要斬草除根，故她決定報復；忍痛與初戀情人方有為（尹揚明）分手，假意與永發三子喬歷（羅嘉良）拍拖，喬立見自己所愛與親弟訂婚而無法向海潮吐露真情，感到忐忑不安。\n\n海潮掌握了永發犯罪證據，向警方舉報卻反被牽聯，喬歷為了避禍將海潮騙出公海謀害，結果海潮流落越柬邊界受盡折磨摧殘。幸在一次戰火中逃出卻淪為乞丐。喬立拋棄優厚的測師工作，千裏尋海潮，二人終重逢，海潮被喬立之真情打動，二人結婚過上新生活。\n\n然而海潮心底仍想復仇，於是暗中藉助契爺之財力令永發家散人亡。海潮大仇終報。但喬立能否原諒海潮？海潮與喬立的一段情緣又是否就此告終呢？",
+    "popularity": 5.0291,
+    "poster_path": "/A0ORgwQEDCGNwK44eNsZ1sMF9Vl.jpg",
+    "production_companies": [
+      {
+        "id": 79261,
+        "logo_path": "/4OKzkasr0IV8CSqejjgRfKw7e0m.png",
+        "name": "TVB",
+        "origin_country": "HK"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "1992-05-04",
+        "episode_count": 40,
+        "id": 124846,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/f2L3vfjqtX1HAwKrc1IlK53kDun.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 4,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227780,
+          "known_for_department": "Acting",
+          "name": "溫碧霞",
+          "original_name": "溫碧霞",
+          "popularity": 2.184,
+          "profile_path": "/txSDR7eyQT9YqaYShK084gooPbz.jpg",
+          "character": "海潮",
+          "credit_id": "5d5f678f69d28041420019a5",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1090949,
+          "known_for_department": "Acting",
+          "name": "溫兆倫",
+          "original_name": "溫兆倫",
+          "popularity": 1.9585,
+          "profile_path": "/8G36AAt6fAS4CupaFKYnDNFsBtX.jpg",
+          "character": "乔立",
+          "credit_id": "5d5f67b369d2800eb2001c9e",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1223043,
+          "known_for_department": "Acting",
+          "name": "羅嘉良",
+          "original_name": "羅嘉良",
+          "popularity": 2.6089,
+          "profile_path": "/6ZCTOMeRktYL7iTEz7lg7N3XXPc.jpg",
+          "character": "乔历",
+          "credit_id": "5d5f67a7a894d63c769b53bf",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1191925,
+          "known_for_department": "Acting",
+          "name": "鮑方",
+          "original_name": "鮑方",
+          "popularity": 2.3454,
+          "profile_path": "/rWbJLwyjpWm4eQPgso798ia3Kpj.jpg",
+          "character": "傅玉麟",
+          "credit_id": "621b47ac21621d00703ff512",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 4315812,
+          "known_for_department": "Acting",
+          "name": "蔡嘉利",
+          "original_name": "Cary Choi",
+          "popularity": 0.3436,
+          "profile_path": "/yG7Cs1t93WPtmFhHXVfPudqPtuz.jpg",
+          "character": "范一珠",
+          "credit_id": "65268c2fd399e600c67750ee",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2797506,
+          "known_for_department": "Acting",
+          "name": "崔加寶",
+          "original_name": "崔加寶",
+          "popularity": 0.8273,
+          "profile_path": "/klORe2aqulLZjlZ5ddxhIXrWnAz.jpg",
+          "character": "汤金莲",
+          "credit_id": "65268b1fcedac4013faba5aa",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 92833,
+          "known_for_department": "Acting",
+          "name": "尹揚明",
+          "original_name": "尹揚明",
+          "popularity": 1.089,
+          "profile_path": "/8agLdueNkpvOvwXVthDbuaO0bEW.jpg",
+          "character": "方有为",
+          "credit_id": "65268e0cfd63005d7d91ce49",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 943779,
+          "known_for_department": "Acting",
+          "name": "王偉",
+          "original_name": "王偉",
+          "popularity": 1.4838,
+          "profile_path": "/mekHAh0mDXYRhg6Z9x4rt88YMzU.jpg",
+          "character": "乔永发",
+          "credit_id": "65268dd4cedac400ace47cd9",
+          "order": 7
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1188920,
+          "known_for_department": "Directing",
+          "name": "劉仕裕",
+          "original_name": "劉仕裕",
+          "popularity": 0.6204,
+          "profile_path": "/vUr3F0MjGvdJLD0RWTSd4N7XJL3.jpg",
+          "credit_id": "65268ea9fd63005d78d77b49",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 0,
+          "id": 4315823,
+          "known_for_department": "Writing",
+          "name": "Suk-Ngo Mok",
+          "original_name": "Suk-Ngo Mok",
+          "popularity": 0.0465,
+          "profile_path": null,
+          "credit_id": "65268ecb81383101390db696",
+          "department": "Writing",
+          "job": "Writer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": "tt10394252",
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 384524,
+      "tvrage_id": null,
+      "wikidata_id": "Q15909827",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": []
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}

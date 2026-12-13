@@ -1,0 +1,488 @@
+{
+  "canonical_series_id": 584,
+  "title": "守護神之保險調查",
+  "english_title": "Guardian Angel",
+  "normalized_key": "守護神之保險調查",
+  "md5": "4a86aa413f84f6c94392f216f7fb691a",
+  "matched": true,
+  "query": "守護神之保險調查",
+  "query_source": "title",
+  "tmdb_id": 84817,
+  "search": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hqDjkCiwNbvsEyT8bstRVi8UvPO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 84817,
+        "origin_country": [
+          "HK"
+        ],
+        "original_language": "cn",
+        "original_name": "守護神之保險調查",
+        "overview": "以“保險理賠員”為視角，追查保險事故真相，集動作燒腦、懸疑推理於一身的虐心而又温情的行業故事。",
+        "popularity": 10.2574,
+        "poster_path": "/kFbuVbky6ZglouXmv71f8nU7kO0.jpg",
+        "first_air_date": "2018-12-24",
+        "softcore": false,
+        "name": "守護神之保險調查",
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "details": {
+    "adult": false,
+    "backdrop_path": "/hqDjkCiwNbvsEyT8bstRVi8UvPO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2018-12-24",
+    "genres": [
+      {
+        "id": 18,
+        "name": "剧情"
+      }
+    ],
+    "homepage": "https://www.mytvsuper.com/en/programme/guardianangel0001_119557/Guardian-Angel/",
+    "id": 84817,
+    "in_production": false,
+    "languages": [
+      "cn"
+    ],
+    "last_air_date": "2019-02-06",
+    "last_episode_to_air": {
+      "id": 1768708,
+      "name": "第 35, 36 集 張東決要為葉子報仇",
+      "overview": "阿百借酒消愁，小杜終於下定決心和他分手。張東要為葉子報仇，進入精神病院找到 Vincent，並拿到了金先生的罪證。金先生伏法。小杜和袁俊一起騎車旅行，Rachel 陪著張東，而葉子説她將在天堂等著張東",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "air_date": "2019-02-06",
+      "episode_number": 33,
+      "episode_type": "standard",
+      "production_code": "",
+      "runtime": 85,
+      "season_number": 1,
+      "show_id": 84817,
+      "still_path": "/qpaWDOQvnYf0kdna2pwQvNk2s28.jpg"
+    },
+    "name": "守護神之保險調查",
+    "next_episode_to_air": null,
+    "networks": [
+      {
+        "id": 1330,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQiyi",
+        "origin_country": "CN"
+      },
+      {
+        "id": 48,
+        "logo_path": "/v78f4q6DYdRB8dLj4rQBpqQG8pW.png",
+        "name": "TVB Jade",
+        "origin_country": "HK"
+      }
+    ],
+    "number_of_episodes": 36,
+    "number_of_seasons": 1,
+    "origin_country": [
+      "HK"
+    ],
+    "original_language": "cn",
+    "original_name": "守護神之保險調查",
+    "overview": "以“保險理賠員”為視角，追查保險事故真相，集動作燒腦、懸疑推理於一身的虐心而又温情的行業故事。",
+    "popularity": 10.2574,
+    "poster_path": "/kFbuVbky6ZglouXmv71f8nU7kO0.jpg",
+    "production_companies": [
+      {
+        "id": 5798,
+        "logo_path": "/tmuI9BGXgpWLmokhlxpnG3IGNQB.png",
+        "name": "Shaw Brothers",
+        "origin_country": "HK"
+      },
+      {
+        "id": 172414,
+        "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+        "name": "iQIYI",
+        "origin_country": "CN"
+      }
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "HK",
+        "name": "Hong Kong SAR China"
+      }
+    ],
+    "seasons": [
+      {
+        "air_date": "2018-12-24",
+        "episode_count": 36,
+        "id": 114118,
+        "name": "第 1 季",
+        "overview": "",
+        "poster_path": "/3vr4FUqlxt2iTwehlgHM9Vqa62.jpg",
+        "season_number": 1,
+        "vote_average": 0.0
+      }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+      {
+        "english_name": "Cantonese",
+        "iso_639_1": "cn",
+        "name": "广州话 / 廣州話"
+      }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "credits": {
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 236075,
+          "known_for_department": "Acting",
+          "name": "苗僑偉",
+          "original_name": "苗僑偉",
+          "popularity": 2.9002,
+          "profile_path": "/15aosKBEwp0EfbKCC9stQ4X10Mz.jpg",
+          "character": "Cheung Dong",
+          "credit_id": "5c0c79fc0e0a2638c509a347",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 144586,
+          "known_for_department": "Acting",
+          "name": "黃宗澤",
+          "original_name": "黃宗澤",
+          "popularity": 2.8287,
+          "profile_path": "/o6RGUQXQRobk2PhoTc6zqpOC9yr.jpg",
+          "character": "Bak Tin Ming",
+          "credit_id": "5c0c79e00e0a2638cc0969dc",
+          "order": 1
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 104752,
+          "known_for_department": "Acting",
+          "name": "劉心悠",
+          "original_name": "劉心悠",
+          "popularity": 1.6901,
+          "profile_path": "/ogzlGNWSVUVs6DJPWF6YFwkHE08.jpg",
+          "character": "Do Sam Yu",
+          "credit_id": "5c0c7aad92514147aa08883e",
+          "order": 2
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 131256,
+          "known_for_department": "Acting",
+          "name": "徐子珊",
+          "original_name": "徐子珊",
+          "popularity": 1.6499,
+          "profile_path": "/d1YkPN0x4o46Jz7ws5WowWgOoW8.jpg",
+          "character": "Yip Chi",
+          "credit_id": "5c0c7abbc3a3682520095def",
+          "order": 3
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 63582,
+          "known_for_department": "Acting",
+          "name": "許紹雄",
+          "original_name": "許紹雄",
+          "popularity": 4.9051,
+          "profile_path": "/bgC8VLG8bBdbQTuiHQtjFlEXo6E.jpg",
+          "character": "Fong Chi Keung",
+          "credit_id": "5c0c7b95925141479808e038",
+          "order": 4
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1822751,
+          "known_for_department": "Acting",
+          "name": "徐鼕鼕",
+          "original_name": "徐冬冬",
+          "popularity": 1.8981,
+          "profile_path": "/wxTn9FOTVsG4pL5lU51ExD3dERN.jpg",
+          "character": "Ho Yuk Lin",
+          "credit_id": "5dd748737a3c520013f15451",
+          "order": 5
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1187932,
+          "known_for_department": "Acting",
+          "name": "吳岱融",
+          "original_name": "吳岱融",
+          "popularity": 2.0152,
+          "profile_path": "/1FNy7eOKdfjQcKT1aIjv6G0akTs.jpg",
+          "character": "Chung",
+          "credit_id": "5dd7488528723c001453966b",
+          "order": 6
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 140478,
+          "known_for_department": "Acting",
+          "name": "姜皓文",
+          "original_name": "姜皓文",
+          "popularity": 3.1864,
+          "profile_path": "/sy07oaWguC4Q4c45dRkFuRTYld0.jpg",
+          "character": "",
+          "credit_id": "643861051d53860077a47493",
+          "order": 7
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1518224,
+          "known_for_department": "Acting",
+          "name": "翟天臨",
+          "original_name": "翟天臨",
+          "popularity": 1.2973,
+          "profile_path": "/weEnyU5Kd72XdOUFVpRDymv37yS.jpg",
+          "character": "",
+          "credit_id": "6438610f81a7fc00be45b019",
+          "order": 8
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1260865,
+          "known_for_department": "Acting",
+          "name": "海陸",
+          "original_name": "海陆",
+          "popularity": 1.0629,
+          "profile_path": "/vpTJRDYxeb22vEcYaBCKIo0thom.jpg",
+          "character": "",
+          "credit_id": "6438611c81a7fc009ba55d00",
+          "order": 9
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1143685,
+          "known_for_department": "Acting",
+          "name": "梁競徽",
+          "original_name": "梁競徽",
+          "popularity": 1.4891,
+          "profile_path": "/ftnBNSi7RriYNkHarXrh5ExA74s.jpg",
+          "character": "",
+          "credit_id": "643861234a52f80077b8fa0a",
+          "order": 10
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 8178,
+          "known_for_department": "Acting",
+          "name": "歐陽靖",
+          "original_name": "歐陽靖",
+          "popularity": 1.3731,
+          "profile_path": "/uZRNsDfYl5fnKtcLp7MQ3t90ZtS.jpg",
+          "character": "",
+          "credit_id": "6438612a87f3f20112006d74",
+          "order": 11
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1282640,
+          "known_for_department": "Acting",
+          "name": "林德信",
+          "original_name": "Alex Lam Tak-Shun",
+          "popularity": 0.7476,
+          "profile_path": "/she3Gt5LTnD8mMtDiDEHunB80Ra.jpg",
+          "character": "",
+          "credit_id": "6438613137b3a900b5e692fd",
+          "order": 12
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1147121,
+          "known_for_department": "Acting",
+          "name": "徐正希",
+          "original_name": "徐正溪",
+          "popularity": 1.7607,
+          "profile_path": "/5GZU4Wa1SfBxoLe1XpAUGHd7zVQ.jpg",
+          "character": "",
+          "credit_id": "64386140ab684900e01afab3",
+          "order": 13
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 2328667,
+          "known_for_department": "Acting",
+          "name": "王希維",
+          "original_name": "Wang Xiwei",
+          "popularity": 0.3278,
+          "profile_path": "/cIP3t6tTQ8eNkZ4ncDYjkz1Ez8i.jpg",
+          "character": "",
+          "credit_id": "6438614787f3f200d44a5393",
+          "order": 14
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1173600,
+          "known_for_department": "Acting",
+          "name": "邵美琪",
+          "original_name": "邵美琪",
+          "popularity": 1.9065,
+          "profile_path": "/smUbYgh0zhsCba0nz8Nmb3ODOeP.jpg",
+          "character": "",
+          "credit_id": "6438614dab684900e01afabe",
+          "order": 15
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 227780,
+          "known_for_department": "Acting",
+          "name": "溫碧霞",
+          "original_name": "溫碧霞",
+          "popularity": 2.184,
+          "profile_path": "/txSDR7eyQT9YqaYShK084gooPbz.jpg",
+          "character": "",
+          "credit_id": "64386154ab6849009825b528",
+          "order": 16
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1310288,
+          "known_for_department": "Acting",
+          "name": "龔慈恩",
+          "original_name": "龔慈恩",
+          "popularity": 1.9776,
+          "profile_path": "/lxO9YoUGsqn95XXrgVrn39T8XJd.jpg",
+          "character": "",
+          "credit_id": "6438615b37b3a9007845197c",
+          "order": 17
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1254216,
+          "known_for_department": "Acting",
+          "name": "湯鎮業",
+          "original_name": "湯鎮業",
+          "popularity": 2.8349,
+          "profile_path": "/r6p6QSyynm0b1WZ5H9PCh5jR9sy.jpg",
+          "character": "",
+          "credit_id": "6438616137b3a900b5e6930b",
+          "order": 18
+        },
+        {
+          "adult": false,
+          "gender": 1,
+          "id": 1035980,
+          "known_for_department": "Acting",
+          "name": "鮑起靜",
+          "original_name": "鮑起靜",
+          "popularity": 2.2007,
+          "profile_path": "/wQFuXG8F4LIMcO2vtH5IxBGE5wx.jpg",
+          "character": "",
+          "credit_id": "6438616bc2679600e039cc15",
+          "order": 19
+        }
+      ],
+      "crew": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 1026359,
+          "known_for_department": "Directing",
+          "name": "鍾澍佳",
+          "original_name": "鍾澍佳",
+          "popularity": 1.2025,
+          "profile_path": "/77j5dnAdJcJvUsZlO1II9Qw5L4a.jpg",
+          "credit_id": "5cbffafac3a368596a823d2d",
+          "department": "Directing",
+          "job": "Director"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 134183,
+          "known_for_department": "Writing",
+          "name": "陳十三",
+          "original_name": "陳十三",
+          "popularity": 0.9627,
+          "profile_path": "/cSVBVELNFoiCPb2AejzMe0wudK.jpg",
+          "credit_id": "5cbffb0f92514108d10191af",
+          "department": "Writing",
+          "job": "Writer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 3877432,
+          "known_for_department": "Production",
+          "name": "董嘉琦",
+          "original_name": "Dong Jiaqi",
+          "popularity": 0.0937,
+          "profile_path": null,
+          "credit_id": "63c67f9cc51acd007d56beb6",
+          "department": "Production",
+          "job": "Producer"
+        }
+      ]
+    },
+    "external_ids": {
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 357021,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": {
+      "results": [
+        {
+          "iso_3166_1": "AZ",
+          "title": "Qoruyucu Mələk",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Guardian God Of Insurance Investigation",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "US",
+          "title": "Guardian Angel",
+          "type": ""
+        },
+        {
+          "iso_3166_1": "VN",
+          "title": "Thủ Hộ Thần",
+          "type": ""
+        }
+      ]
+    },
+    "content_ratings": {
+      "results": []
+    }
+  }
+}
